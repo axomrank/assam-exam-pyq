@@ -1,0 +1,43 @@
+name: Publish dashboard and practice site
+
+on:
+  push:
+    branches: [main]
+    paths: ['dashboard/**', 'practice/**', '.github/workflows/pages.yml']
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages
+  cancel-in-progress: true
+
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          sparse-checkout: |
+            dashboard
+            practice
+      - name: Assemble site
+        run: |
+          mkdir _site
+          cp -r dashboard practice _site/
+          cat > _site/index.html <<'HTML'
+          <!doctype html><meta charset="utf-8"><title>Assam PYQ</title>
+          <meta http-equiv="refresh" content="0; url=dashboard/">
+          <p><a href="dashboard/">Analysis dashboard</a> · <a href="practice/">Practice papers</a></p>
+          HTML
+          touch _site/.nojekyll
+      - uses: actions/configure-pages@v5
+      - uses: actions/upload-pages-artifact@v3
+      - id: deployment
+        uses: actions/deploy-pages@v4
