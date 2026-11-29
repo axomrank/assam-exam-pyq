@@ -3,3 +3,5 @@ __pycache__/
 *.pyc
 .DS_Store
 .ocr_cache/
+.reparse_backup/
+pipeline/ocr_cache/
