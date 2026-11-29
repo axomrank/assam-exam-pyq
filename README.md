@@ -1,12 +1,12 @@
-# Assam Exam PYQ: 2,398 previous-year questions with answers (ADRE, APSC, TET, Police)
+# Assam Exam PYQ: 2,398 previous-year questions with answers (ADRE, APSC, TET, HS TET, Police)
 
-> 2,398 previous-year questions from 23 Assam recruitment papers (ADRE, APSC CCE, TET, Assam Police, DME), with answers, topic tags and source PDFs.
+> 2,398 previous-year questions from 23 Assam recruitment papers (ADRE, APSC CCE, TET, HS TET, Assam Police, DME), with answers, topic tags and source PDFs.
 
 **[Live site](https://axomrank.github.io/axomrank-blog/adre-previous-year-questions-analysis/)** · [Part of AxomRank](https://github.com/axomrank)
 
 ## At a glance
 
-- **2,398 questions** from **23 papers** across six exams: ADRE 2022 and 2024, APSC CCE Prelims 2023–2025, Assam Police SI and Constable 2025, Assam TET 2021, DME 2025
+- **2,398 questions** from **23 papers** across seven exams: ADRE 2022 and 2024, APSC CCE Prelims 2023–2025, Assam Police SI and Constable 2025, Assam Special TET 2021, Assam HS TET 2021, DME 2025
 - **Every question has an answer.** The source is stated: official final key, official provisional key, or a worked solution with its reasoning
 - **Three-level topic tags** (subject → topic → subtopic) for analysis and practice sets
 - **Start with [`questions.csv`](questions.csv).** Per-paper JSON files are the canonical data
@@ -27,7 +27,7 @@ key where one is available, and an image of the question whenever it cannot be
 represented as plain text. English only.
 
 **Start with [questions.csv](questions.csv)** — all 2,398 extracted questions from
-23 papers across six exams, with subject/topic/subtopic hierarchy, answer keys,
+23 papers across seven exams, with subject/topic/subtopic hierarchy, answer keys,
 review flags, and paths to the source PDFs and question images. Filter `exam`,
 `year`, and `paper_code` to select a paper. CSV booleans use `0`/`1`; list fields
 use `|` separators (`review_notes` uses ` ; `). A blank answer means no unique
@@ -63,7 +63,8 @@ with `python scripts/answers.py`; PDF extraction reapplies these annotations too
 | APSC CCE Prelims | 2023–2025: GS-I and GS-II | apsc.nic.in (scanned, OCR) | official provisional |
 | Assam Police Constable | CWT-2025 Paper II | slprbassam.in | official provisional |
 | Assam Police SI | CWT-2025 Paper I | slprbassam.in | official final |
-| Assam TET | 2021 Paper I, Paper II, Special TET Paper I | AglaSem Docs (unofficial copies) | none |
+| Assam HS TET (Higher Secondary) | 2021 Paper I (GHT-21), Paper II Option A Commerce (OHT-21) | AglaSem Docs (unofficial copies) | none |
+| Assam TET | 2021 Special TET Paper I | AglaSem Docs (unofficial copies) | none |
 | DME (Grade III) | 2025 Technical, Non-Technical (partial scans: Q1–50 with gaps) | third-party copies (scanned, OCR) | none |
 
 `catalog.json` lists every extracted paper with its counts and any question numbers that could not be read (`missing_q_nos`); `scripts/booklets.json`
