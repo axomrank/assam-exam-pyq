@@ -13,15 +13,27 @@
 `questions.csv` has every question; `catalog.csv` has one row per paper.
 
 ## Fields to know
-- `answer_source`: `official_final_key`, `official_provisional_key`, `worked_solution`, `editorial_solution`, `third_party_memory_based`, `ai_answer`, or empty. Never treat the last five as official. `ai_answer` means Claude answered from general knowledge where no official key could be matched; it has not been checked by a person.
+- `answer_source`: `official_final_key`, `official_provisional_key`, `worked_solution`, `editorial_solution`, `third_party_memory_based`, `printed_in_copy`, `ai_answer`, or empty. Never treat anything after the first two as official. `printed_in_copy` means the answer was printed in a third-party copy of the paper. `ai_answer` means Claude answered from general knowledge where no official key could be matched; it has not been checked by a person.
 - An official key is used only when its subject matches the paper and the booklet series could be read.
-- `text_source`: `ocr` text is machine-read and not proofread. `flags` lists what looked wrong.
+- `text_source`: `ocr` text is machine-read and not proofread; `transcribed` text was read from page images by a model (papers whose layout the OCR parser could not handle). `flags` lists what looked wrong; `match_unverified` and `low_confidence` mean the question keeps an image of the printed version.
+- Match-the-following questions are stored as text: the lists as `List-I:` / `List-II:` lines in `question`, and the code-grid options as pairs (`a-3, b-1, c-4, d-2`), as the papers print them.
+- `images` is filled only where text cannot carry the question: figures, lost maths symbols, low OCR confidence, options that could not be recovered, or a match list that failed the consistency check.
 - `in_site`: 1 if the question is usable on the website.
 - For APSC posts the cycle is the advertisement year, not the exam date.
 
 ## All questions in one table
-- `assam_pyq_all_questions.csv` and `assam_pyq.sqlite` (table `questions`): all 16,944 items, one row each. `status` is `classified` for the 15,878 real questions; the rest are exam instructions or blank items.
+- `assam_pyq_all_questions.csv` and `assam_pyq.sqlite` (table `questions`): all 19,219 items, one row each. `status` is `classified` for the 19,017 real questions; the rest are exam instructions or blank items.
 - Classification columns: `scope` (General or Specialist), `subject`, `topic`, `subtopic`, `subsubtopic`, `method` (hand label, model, rules), `model_conf`.
 - History, Geography and Polity also have `theme_group`, `theme`, `key_terms`, `entities` (Articles, amendments, schedules) and `years_mentioned`.
 - Analysis columns: `is_statement_type`, `is_match_type`, `is_negative`, `is_multistep`, `complexity`, `assam_related`, `subtopic_importance`, `subtopic_depth`.
 - `analysis/` holds the per-level importance and depth tables (`general_level1_subject.csv` … `specialist_level4_subsubtopic.csv`), subject-by-exam-group and by-year shares, and repeated questions.
+
+## Rebuilding
+Scanned papers are parsed from OCR line geometry kept in `pipeline/ocr_cache/` (one JSON per page with box coordinates; local only, rebuilt with `ocr_cache.py`). Needs `pymupdf`, `pillow`, `rapidocr`, `onnxruntime`, `pandas`, `scikit-learn`.
+
+```
+python pipeline/scripts/ocr_cache.py dataset/exams/<Exam>/<Cycle>/papers/<paper>.pdf   # text layer or OCR lines
+python pipeline/scripts/apply_reparse.py --new    # questions/*.json from the cache, keys and transcriptions
+python pipeline/scripts/rebuild.py                # questions.csv, catalog.csv, practice/data, practice/img
+```
+Then `pipeline/analysis/`: `classify.py`, `metrics.py`, `build_db.py`, `deepdive.py`, `dashboard_data.py`.

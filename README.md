@@ -12,17 +12,17 @@
 - **Start with [`questions.csv`](questions.csv).** Per-paper JSON files are the canonical data
 - Analysis built from this data: [ADRE](https://axomrank.github.io/axomrank-blog/adre-previous-year-questions-analysis/) and [APSC](https://axomrank.github.io/axomrank-blog/apsc-cce-prelims-previous-year-questions-analysis/)
 
-## Full dataset: 182 papers, 16,944 questions, analysis dashboard
+## Full dataset: 219 papers, 19,219 questions, analysis dashboard
 
 Alongside the curated bank above, this repository holds a wider set built from every Assam paper that could be found:
 
-- **[`dataset/`](dataset/)**: 182 papers from 73 exams and posts (2012–2026), with original PDFs, official keys, extracted text and one JSON file per paper. See [`dataset/README.md`](dataset/README.md)
+- **[`dataset/`](dataset/)**: 219 papers from 77 exams and posts (2012–2026), with original PDFs, official keys, extracted text and one JSON file per paper. See [`dataset/README.md`](dataset/README.md)
 - **[`dataset/assam_pyq_all_questions.csv`](dataset/assam_pyq_all_questions.csv)** and **[`dataset/assam_pyq.sqlite`](dataset/assam_pyq.sqlite)**: every question in one table, with subject → topic → subtopic → sub-subtopic, question-format flags, complexity, and importance and depth scores
 - **[`dashboard/`](dashboard/)**: interactive analysis of what is asked most and how deeply, with deep dives into History, Geography and Polity. Live at **[axomrank.github.io/assam-exam-pyq/dashboard](https://axomrank.github.io/assam-exam-pyq/dashboard/)**, or run locally with `python -m http.server -d dashboard`
 - **[`practice/`](practice/)**: a mobile-friendly site to attempt any paper, live at [axomrank.github.io/assam-exam-pyq/practice](https://axomrank.github.io/assam-exam-pyq/practice/)
 - **[`pipeline/`](pipeline/)**: the scripts that built the dataset, the classification and the dashboard data
 
-Labels in the full dataset are machine-made (topic right about 70% of the time on a check) and about 80% of its text is OCR. Where no official key was found, answers were written by Claude and are marked `ai_answer`. The curated 23-paper bank above remains the checked reference.
+Labels in the full dataset are machine-made (topic right about 70% of the time on a check) and about 80% of its text is OCR. Match-the-following questions are text, with options as pairs (`a-3, b-1, ...`); page images are kept only where text cannot carry the question. Where no official key was found, answers were written by Claude and are marked `ai_answer`. The curated 23-paper bank above remains the checked reference.
 
 ## Quick start
 

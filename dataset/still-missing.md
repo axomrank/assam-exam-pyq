@@ -1,13 +1,9 @@
-# Manual downloads
+# Still missing
 
-Only D.El.Ed PET is left. Save under a local `downloads/` folder.
+D.El.Ed PET 2022, 2024 and 2025 and HS TET 2021 Paper II Option B are now in the dataset (added 30 Nov 2026). The PET copies are third-party: 2022 is memory-based, 2024 gives answers without options, and Assamese-only items are left out.
 
-| Paper | Link | Save as |
-| --- | --- | --- |
-| D.El.Ed PET 2025 | [open](<https://docs.aglasem.com/view/97b20222-757e-11f1-bf89-0aa932765c8b>) | `DElEd-PET/2025/source/PET-2025.pdf` |
-| D.El.Ed PET 2024 | [open](<https://docs.aglasem.com/view/5f038a08-75e8-11f1-a510-0aa932765c8b>) | `DElEd-PET/2024/source/PET-2024.pdf` |
-| D.El.Ed PET 2022 | [open](<https://docs.aglasem.com/view/5e52cbf8-3b55-11ee-ae66-0a5e36bc6706>) | `DElEd-PET/2022/source/PET-2022.pdf` |
+Incomplete: Commando Constable 2019 Q2 and TET 2019 Paper II Set L (third-party copies are saved). Only the English part of Secondary TET 2013 is available (3 questions).
 
-Incomplete (Internet Archive copies cut at 1 MiB, in `_truncated`): HS TET 2021 Paper II Option B; Commando Constable 2019 Q2 and TET 2019 Paper II Set L (third-party copies are saved).
+No official answer key matched yet: DHS Grade IV 2019, DHSFW 2019, PNRD 2018 (both papers), HS TET 2021 Paper II Option B, D.El.Ed PET 2025. The DME 2025 Grade III Non-Technical provisional key is saved in `exams/DME/2025/answer_keys/` but not yet applied (it covers booklets A-C).
 
-No paper found: Assam University (Silchar) B.Ed CET; Gauhati University B.Ed 2018-2020, 2022, 2025, 2026; Dibrugarh B.Ed 2021, 2024-2026; D.El.Ed PET 2023, 2026, 2021 and earlier.
+No paper found: Assam University (Silchar) B.Ed CET; Gauhati University B.Ed 2018-2020, 2022, 2025, 2026; Dibrugarh B.Ed 2021, 2024-2026; D.El.Ed PET 2023, 2026, 2021 and earlier; DHS/DHSFW 2019 Grade III (LDA, Computor) — the copy found was a mislabelled D.El.Ed PET 2025 paper.
