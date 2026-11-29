@@ -1,0 +1,392 @@
+[
+ {
+  "id": "APSC-Inspector-of-Statistics-2025-QP-Insp-Stat-Stats-03-2025-Q002",
+  "exam": "APSC-Inspector-of-Statistics",
+  "cycle": "2025",
+  "paper": "QP-Insp-Stat-Stats-03-2025",
+  "q_no": 2,
+  "context": null,
+  "question": "",
+  "options": {
+   "A": "Obtain the mean and variance of Poisson distribution. 4",
+   "B": "The average salary of male employees in a firm was 5,200 and that of female employees was 4,200. The average salary of all the employees was 5,000. Find the percentage of male and female employees. 3",
+   "C": "There are three candidates for the post of principal of a girls' college viz. Mr. Chatterji, Mr. Ayengar and Mr. Singh. Their chances of being appointed are in the proportion 4:2:3, respectively. If Mr. Chatterji is selected, then the probability that he would introduce co-education in the college is 0·3. Similarly, the probabilities of Mr. Ayengar and Mr. Singh introducing co-education are 0. 5 and 0·8, respectively. What is the probability that co-education will be introduced in the college? 3",
+   "D": "26T/6 (Continued (3"
+  },
+  "answer": null,
+  "answer_text": null,
+  "answer_note": null,
+  "answer_source": null,
+  "has_visual": false,
+  "text_source": "ocr",
+  "page": 2,
+  "series": null,
+  "subject": "",
+  "topic": "",
+  "subtopic": "",
+  "flags": [
+   "possibly_merged",
+   "question_short"
+  ],
+  "images": [
+   "images/APSC-Inspector-of-Statistics-2025-QP-Insp-Stat-Stats-03-2025/q002.webp",
+   "images/APSC-Inspector-of-Statistics-2025-QP-Insp-Stat-Stats-03-2025/q002-1.webp"
+  ],
+  "in_site": true
+ },
+ {
+  "id": "APSC-Inspector-of-Statistics-2025-QP-Insp-Stat-Stats-03-2025-Q003",
+  "exam": "APSC-Inspector-of-Statistics",
+  "cycle": "2025",
+  "paper": "QP-Insp-Stat-Stats-03-2025",
+  "q_no": 3,
+  "context": null,
+  "question": "",
+  "options": {
+   "A": "Let X and Ybe i.i.d. N(1, 1) variates. FindP(2X + 4Y ≤ 6). 4",
+   "B": "The diameter, say X, of an electric cable is assumed to be a continuous random variable with p.d.f.",
+   "C": "[kx(1-x)0<x<1 f(x==$ 0, otherwise",
+   "D": "(i Find k. (ii) Obtain the distribution function of X. > pid 2+2+2=6"
+  },
+  "answer": null,
+  "answer_text": null,
+  "answer_note": null,
+  "answer_source": null,
+  "has_visual": false,
+  "text_source": "ocr",
+  "page": 3,
+  "series": null,
+  "subject": "",
+  "topic": "",
+  "subtopic": "",
+  "flags": [
+   "symbols",
+   "question_short",
+   "math"
+  ],
+  "images": [
+   "images/APSC-Inspector-of-Statistics-2025-QP-Insp-Stat-Stats-03-2025/q003.webp"
+  ],
+  "in_site": true
+ },
+ {
+  "id": "APSC-Inspector-of-Statistics-2025-QP-Insp-Stat-Stats-03-2025-Q004",
+  "exam": "APSC-Inspector-of-Statistics",
+  "cycle": "2025",
+  "paper": "QP-Insp-Stat-Stats-03-2025",
+  "q_no": 4,
+  "context": null,
+  "question": "",
+  "options": {
+   "A": "Find the maximum likelihood estimate (MLE) of the parameter λ of a Poisson distribution on the basis of a sample of size n. Also find its variance. 4",
+   "B": "Let X1, X2and X3 be a random sample of size 3 from a population with mean μ and variance σ2. Let T1, T2 and T3 be estimators, where 1 = X1 + X2− X3 T2 = 2X1 +3X3-4X2 T3 = (kX1 + X2 + X3) / 3 (i) Find the value of k so that T3 is an unbiased estimator of μ.",
+   "C": "26T/6 (Turn Over (4",
+   "D": "(ii) Find var(T1), var(T2) and var(T3), and indicate which is the best estimator of μ in the sense of 2+4=6 minimum variance."
+  },
+  "answer": null,
+  "answer_text": null,
+  "answer_note": null,
+  "answer_source": null,
+  "has_visual": false,
+  "text_source": "ocr",
+  "page": 3,
+  "series": null,
+  "subject": "",
+  "topic": "",
+  "subtopic": "",
+  "flags": [
+   "symbols",
+   "possibly_merged",
+   "question_short",
+   "math"
+  ],
+  "images": [
+   "images/APSC-Inspector-of-Statistics-2025-QP-Insp-Stat-Stats-03-2025/q004.webp",
+   "images/APSC-Inspector-of-Statistics-2025-QP-Insp-Stat-Stats-03-2025/q004-1.webp"
+  ],
+  "in_site": true
+ },
+ {
+  "id": "APSC-Inspector-of-Statistics-2025-QP-Insp-Stat-Stats-03-2025-Q005",
+  "exam": "APSC-Inspector-of-Statistics",
+  "cycle": "2025",
+  "paper": "QP-Insp-Stat-Stats-03-2025",
+  "q_no": 5,
+  "context": null,
+  "question": "Define and briefly explain the following : 2×5=10",
+  "options": {
+   "A": "Type 1 error",
+   "B": "Type 2 error",
+   "C": "Critical region",
+   "D": "Null hypothesis (e) Composite hypothesis"
+  },
+  "answer": null,
+  "answer_text": null,
+  "answer_note": null,
+  "answer_source": null,
+  "has_visual": false,
+  "text_source": "ocr",
+  "page": 4,
+  "series": null,
+  "subject": "",
+  "topic": "",
+  "subtopic": "",
+  "flags": [
+   "math"
+  ],
+  "images": [
+   "images/APSC-Inspector-of-Statistics-2025-QP-Insp-Stat-Stats-03-2025/q005.webp"
+  ],
+  "in_site": true
+ },
+ {
+  "id": "APSC-Inspector-of-Statistics-2025-QP-Insp-Stat-Stats-03-2025-Q006",
+  "exam": "APSC-Inspector-of-Statistics",
+  "cycle": "2025",
+  "paper": "QP-Insp-Stat-Stats-03-2025",
+  "q_no": 6,
+  "context": null,
+  "question": "Obtain the characteristic equation of the\nfollowing matrix :\n2 -1 1\nA= -1 2 -1\n1 -1 2\nAlso obtain A-1.\t4\nFind the rank of the following matrix by\nreducing it to canonical form :\t3\n1 2 1 Lo\nB = -2 4 0\n1 0 2 -8\n(i) Define correlation coefficient.\n(ii) State the two lines of regression.\n1+2=3\n(Continued\n26T/6\nPART-2\nAnswer any five questions",
+  "options": {
+   "A": "",
+   "B": "",
+   "C": "",
+   "D": ""
+  },
+  "answer": null,
+  "answer_text": null,
+  "answer_note": null,
+  "answer_source": null,
+  "has_visual": false,
+  "text_source": "ocr",
+  "page": 4,
+  "series": null,
+  "subject": "",
+  "topic": "",
+  "subtopic": "",
+  "flags": [
+   "options_incomplete",
+   "options_repeat",
+   "math"
+  ],
+  "images": [
+   "images/APSC-Inspector-of-Statistics-2025-QP-Insp-Stat-Stats-03-2025/q006.webp",
+   "images/APSC-Inspector-of-Statistics-2025-QP-Insp-Stat-Stats-03-2025/q006-1.webp"
+  ],
+  "in_site": true
+ },
+ {
+  "id": "APSC-Inspector-of-Statistics-2025-QP-Insp-Stat-Stats-03-2025-Q007",
+  "exam": "APSC-Inspector-of-Statistics",
+  "cycle": "2025",
+  "paper": "QP-Insp-Stat-Stats-03-2025",
+  "q_no": 7,
+  "context": null,
+  "question": "State the advantages and disadvantages\nof randomised block design (RBD).\t4\nWhat are the three principles of design\nof experiments? Explain them briefly. 3\n(3) Explainhow the three principles of\ndesign are implemented in RBD.\t3",
+  "options": {
+   "A": "",
+   "B": "",
+   "C": "",
+   "D": ""
+  },
+  "answer": null,
+  "answer_text": null,
+  "answer_note": null,
+  "answer_source": null,
+  "has_visual": false,
+  "text_source": "ocr",
+  "page": 5,
+  "series": null,
+  "subject": "",
+  "topic": "",
+  "subtopic": "",
+  "flags": [
+   "options_incomplete",
+   "options_repeat"
+  ],
+  "images": [
+   "images/APSC-Inspector-of-Statistics-2025-QP-Insp-Stat-Stats-03-2025/q007.webp"
+  ],
+  "in_site": true
+ },
+ {
+  "id": "APSC-Inspector-of-Statistics-2025-QP-Insp-Stat-Stats-03-2025-Q008",
+  "exam": "APSC-Inspector-of-Statistics",
+  "cycle": "2025",
+  "paper": "QP-Insp-Stat-Stats-03-2025",
+  "q_no": 8,
+  "context": null,
+  "question": "Show that in SRSwOR, the variance of\nthe sample mean is given by\nN-n S2\nvar (n)=\t4\nNn\nWith usual notations, show that\nvar (st)Ney ≤ var (st)p\t6",
+  "options": {
+   "A": "",
+   "B": "",
+   "C": "",
+   "D": ""
+  },
+  "answer": null,
+  "answer_text": null,
+  "answer_note": null,
+  "answer_source": null,
+  "has_visual": false,
+  "text_source": "ocr",
+  "page": 5,
+  "series": null,
+  "subject": "",
+  "topic": "",
+  "subtopic": "",
+  "flags": [
+   "options_incomplete",
+   "options_repeat",
+   "math"
+  ],
+  "images": [
+   "images/APSC-Inspector-of-Statistics-2025-QP-Insp-Stat-Stats-03-2025/q008.webp"
+  ],
+  "in_site": true
+ },
+ {
+  "id": "APSC-Inspector-of-Statistics-2025-QP-Insp-Stat-Stats-03-2025-Q009",
+  "exam": "APSC-Inspector-of-Statistics",
+  "cycle": "2025",
+  "paper": "QP-Insp-Stat-Stats-03-2025",
+  "q_no": 9,
+  "context": null,
+  "question": "",
+  "options": {
+   "A": "(i) Define Laspeyre's and Paasche's price index number. (ii) If L(p) respectively the Laspeyre's index number for prices and Paasche's index number for quantities, show that",
+   "B": "L(p) P(p) L(q) P(q) 2+2=4 Show that Fisher's index number satisfies the time-reversal test. 3",
+   "C": "26T/6 (Turn Over (6 What is cost of living index number? Briefly describe a method for its construction. 1+2=3",
+   "D": ""
+  },
+  "answer": null,
+  "answer_text": null,
+  "answer_note": null,
+  "answer_source": null,
+  "has_visual": false,
+  "text_source": "ocr",
+  "page": 5,
+  "series": null,
+  "subject": "",
+  "topic": "",
+  "subtopic": "",
+  "flags": [
+   "options_incomplete",
+   "question_short",
+   "math"
+  ],
+  "images": [
+   "images/APSC-Inspector-of-Statistics-2025-QP-Insp-Stat-Stats-03-2025/q009.webp",
+   "images/APSC-Inspector-of-Statistics-2025-QP-Insp-Stat-Stats-03-2025/q009-1.webp"
+  ],
+  "in_site": true
+ },
+ {
+  "id": "APSC-Inspector-of-Statistics-2025-QP-Insp-Stat-Stats-03-2025-Q010",
+  "exam": "APSC-Inspector-of-Statistics",
+  "cycle": "2025",
+  "paper": "QP-Insp-Stat-Stats-03-2025",
+  "q_no": 10,
+  "context": null,
+  "question": "",
+  "options": {
+   "A": "With the data given below, complete the life table of the population of a certain type of insects, x being the age in days and lx =1000 for x=0 : 4 1 2 3 4 5 6 7 8 x : 0 qx : 0·120 0·005 0·010 0·050 0·100 0·500 0·800 0·900 0·950",
+   "B": "Compute— (i) GFR (General Fertility Rate) (ii)TFR (Total Fertility Rate) (i) GRR (Gross Reproduction Rate) from the data given below (assume that the proportion of female births is 46. 2 percent) :",
+   "C": "Age group Number of women (in '000) Total birth 15-19 16·0 260 20-24 16·4 2244 25-29 15·8 1894 3034 15·2 1320 3539 14·8 916 4044 15·0 280 4549 14·5 145 2+2+2=6",
+   "D": "26T/6 (Continued (7)"
+  },
+  "answer": null,
+  "answer_text": null,
+  "answer_note": null,
+  "answer_source": null,
+  "has_visual": false,
+  "text_source": "ocr",
+  "page": 6,
+  "series": null,
+  "subject": "",
+  "topic": "",
+  "subtopic": "",
+  "flags": [
+   "possibly_merged",
+   "question_short",
+   "math"
+  ],
+  "images": [
+   "images/APSC-Inspector-of-Statistics-2025-QP-Insp-Stat-Stats-03-2025/q010.webp",
+   "images/APSC-Inspector-of-Statistics-2025-QP-Insp-Stat-Stats-03-2025/q010-1.webp"
+  ],
+  "in_site": true
+ },
+ {
+  "id": "APSC-Inspector-of-Statistics-2025-QP-Insp-Stat-Stats-03-2025-Q011",
+  "exam": "APSC-Inspector-of-Statistics",
+  "cycle": "2025",
+  "paper": "QP-Insp-Stat-Stats-03-2025",
+  "q_no": 11,
+  "context": null,
+  "question": "Distinguish between parametric and\nparametric tests.\nConsider a Markov chain with transition\nprobability matrix\n0 0\n0 0·5\nP = 0. 5 0\n0 0. 5\n0. 5\nShow that the chain is aperiodic.\nDescribe the different components of a\ntime series.",
+  "options": {
+   "A": "",
+   "B": "",
+   "C": "",
+   "D": ""
+  },
+  "answer": null,
+  "answer_text": null,
+  "answer_note": null,
+  "answer_source": null,
+  "has_visual": false,
+  "text_source": "ocr",
+  "page": 7,
+  "series": null,
+  "subject": "",
+  "topic": "",
+  "subtopic": "",
+  "flags": [
+   "options_incomplete",
+   "options_repeat",
+   "math"
+  ],
+  "images": [
+   "images/APSC-Inspector-of-Statistics-2025-QP-Insp-Stat-Stats-03-2025/q011.webp"
+  ],
+  "in_site": true
+ },
+ {
+  "id": "APSC-Inspector-of-Statistics-2025-QP-Insp-Stat-Stats-03-2025-Q012",
+  "exam": "APSC-Inspector-of-Statistics",
+  "cycle": "2025",
+  "paper": "QP-Insp-Stat-Stats-03-2025",
+  "q_no": 12,
+  "context": null,
+  "question": "",
+  "options": {
+   "A": "Why do we use control chart for attributes? In this context, define p-chart and c-chart.",
+   "B": "If the third differences are constant, prove that $ {1 x=$ 213",
+   "C": "Define Hotelling T2-statistic. Discuss its use.",
+   "D": "** 26T-140/6 non-parametric tests. Write down the advantages and disadvantages of non- 0·5 0 0. 5 0 0·5 0 0 0 0·5 0 0. 5 0 0·5 0 0 1+2=3 INSST/TDD/V/25/7 uiens Dab, YAW anj f Saaw hisde"
+  },
+  "answer": null,
+  "answer_text": null,
+  "answer_note": null,
+  "answer_source": null,
+  "has_visual": false,
+  "text_source": "ocr",
+  "page": 7,
+  "series": null,
+  "subject": "",
+  "topic": "",
+  "subtopic": "",
+  "flags": [
+   "symbols",
+   "possibly_merged",
+   "question_short",
+   "math"
+  ],
+  "images": [
+   "images/APSC-Inspector-of-Statistics-2025-QP-Insp-Stat-Stats-03-2025/q012.webp",
+   "images/APSC-Inspector-of-Statistics-2025-QP-Insp-Stat-Stats-03-2025/q012-1.webp",
+   "images/APSC-Inspector-of-Statistics-2025-QP-Insp-Stat-Stats-03-2025/q012-2.webp"
+  ],
+  "in_site": true
+ }
+]

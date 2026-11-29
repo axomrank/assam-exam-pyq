@@ -399,38 +399,38 @@
   "source_pdf": "exams/DME/2025/source/G3-Technical.pdf"
  },
  {
-  "exam": "TET",
+  "exam": "HS-TET",
   "year": 2021,
   "paper_code": "Paper-I",
-  "paper_title": "Assam TET 2021, Paper I (Lower Primary)",
+  "paper_title": "Assam Higher Secondary (HS) TET 2021, Paper I, held 10-01-2021",
   "questions": 100,
   "missing_q_nos": [],
   "text_source": "pdf_text",
   "booklet_source": "AglaSem Docs (unofficial copy)",
-  "note": null,
+  "note": "Booklet code GHT-21; previously filed as TET 2021 (LP/UP) Paper I. Identified from the booklet code, the HS TET date and the PDF creation date (11-01-2021).",
   "with_answer": 100,
   "with_visual": 17,
   "needs_review": 4,
-  "json": "exams/TET/2021/data/Paper-I.json",
+  "json": "exams/HS-TET/2021/data/Paper-I.json",
   "csv": "questions.csv",
-  "source_pdf": "exams/TET/2021/source/Paper-I.pdf"
+  "source_pdf": "exams/HS-TET/2021/source/Paper-I.pdf"
  },
  {
-  "exam": "TET",
+  "exam": "HS-TET",
   "year": 2021,
   "paper_code": "Paper-II",
-  "paper_title": "Assam TET 2021, Paper II (Upper Primary), Option A",
+  "paper_title": "Assam Higher Secondary (HS) TET 2021, Paper II, Option A (Commerce), held 10-01-2021",
   "questions": 100,
   "missing_q_nos": [],
   "text_source": "pdf_text",
   "booklet_source": "AglaSem Docs (unofficial copy)",
-  "note": null,
+  "note": "Booklet code OHT-21; previously filed as TET 2021 (LP/UP) Paper II. Identified from the booklet code, the HS TET date and the PDF creation date (11-01-2021).",
   "with_answer": 100,
   "with_visual": 4,
   "needs_review": 2,
-  "json": "exams/TET/2021/data/Paper-II.json",
+  "json": "exams/HS-TET/2021/data/Paper-II.json",
   "csv": "questions.csv",
-  "source_pdf": "exams/TET/2021/source/Paper-II.pdf"
+  "source_pdf": "exams/HS-TET/2021/source/Paper-II.pdf"
  },
  {
   "exam": "TET",

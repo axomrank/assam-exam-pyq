@@ -1,0 +1,90 @@
+# Discipline group|Discipline|Subtopic|regex  (sub-subtopic = the matched term). Used for questions from specialist papers.
+Life Sciences|Botany|Plant physiology|photosynth|respiration|transpiration|stomata|hormone|auxin|gibberellin|cytokinin|ethylene|abscisic|nitrogen fixation|photoperiod|vernaliz|water potential|mineral nutrition
+Life Sciences|Botany|Plant taxonomy and diversity|famil(y|ies)|taxonom|binomial|bryophyt|pteridophyt|gymnosperm|angiosperm|monocot|dicot|algae|fungi|lichen|herbarium|bentham|engler|ICBN|species
+Life Sciences|Botany|Plant anatomy and morphology|xylem|phloem|cambium|meristem|anatomy|morpholog|inflorescence|placentation|stele|tissue|root|stem|leaf
+Life Sciences|Botany|Reproduction and embryology|pollen|pollination|ovule|embryo|endosperm|fertili[sz]ation|apomixis|parthenocarp|seed|fruit|flower
+Life Sciences|Botany|Genetics and cell biology|gene|chromosom|DNA|RNA|mitosis|meiosis|mendel|mutation|linkage|cell|nucleus|plasmid|cloning|biotechnolog|PCR
+Life Sciences|Botany|Ecology and economic botany|ecolog|succession|ecosystem|biome|economic|fibre|timber|medicinal|crop|weed
+Life Sciences|Zoology|Animal diversity and taxonomy|phylum|class\b|chordat|vertebrat|invertebrat|arthropod|mollus|annelid|insect|amphibi|reptil|mammal|aves|bird|fish|protozoa|porifera|cnidaria|taxonom
+Life Sciences|Zoology|Animal physiology|hormone|gland|blood|heart|kidney|nephron|neuron|nerve|muscle|digest|respirat|excret|enzyme|vitamin|immun|antibod
+Life Sciences|Zoology|Genetics and evolution|gene|chromosom|DNA|RNA|mendel|evolution|darwin|lamarck|mutation|hardy|linkage|sex[- ]linked
+Life Sciences|Zoology|Developmental biology and ecology|embryo|gastrul|cleavage|blastula|fertili[sz]ation|ecolog|population|ecosystem|wildlife|conservation
+Physical Sciences|Chemistry|Physical chemistry|thermodynamic|enthalpy|entropy|equilibrium|kinetic|rate constant|order of reaction|electrochem|cell potential|nernst|colligative|osmotic|pH|buffer|ideal gas|van der waals|quantum|orbital|spectroscop|adsorption|catalys
+Physical Sciences|Chemistry|Organic chemistry|organic|alkane|alkene|alkyne|benzene|aromatic|alcohol|aldehyde|ketone|carboxylic|ester|amine|isomer|SN1|SN2|polymer|nylon|named reaction|grignard|chiral|stereo
+Physical Sciences|Chemistry|Inorganic chemistry|periodic|transition metal|coordination|complex|ligand|crystal field|hybridi[sz]ation|VSEPR|lanthan|actinide|s-block|p-block|d-block|metallurg|ore|oxid(e|ation)|spinel|bond
+Physical Sciences|Chemistry|Analytical and environmental chemistry|titration|chromatograph|spectro|gravimetric|indicator|analysis|pollut|water quality|BOD|COD|hardness
+Physical Sciences|Physics|Mechanics|force|motion|newton|momentum|torque|rotation|gravitat|projectile|friction|work|energy|oscillat|pendulum|elastic|fluid|viscos
+Physical Sciences|Physics|Electricity and magnetism|electric|charge|current|resistance|capacitor|inductance|magnetic|field|coulomb|ohm|kirchhoff|faraday|lenz|AC|transformer|semiconductor|diode|transistor
+Physical Sciences|Physics|Optics and waves|light|lens|mirror|refract|reflect|interference|diffraction|polari[sz]ation|wave|sound|doppler|resonance
+Physical Sciences|Physics|Heat and thermodynamics|heat|temperature|thermodynamic|entropy|specific heat|carnot|kinetic theory|radiation|black body
+Physical Sciences|Physics|Modern physics and mathematics|photon|photoelectric|nucle|radioactiv|relativity|quantum|atom|x-ray|vector|matrix|complex|integral|differential|residue
+Physical Sciences|Geology|Mineralogy and petrology|mineral|crystal|igneous|sedimentary|metamorphic|rock|granite|basalt|feldspar|quartz|petrolog|magma
+Physical Sciences|Geology|Structural geology and geomorphology|fold|fault|joint|tectonic|plate|earthquake|seism|geomorph|landform|weathering|erosion
+Physical Sciences|Geology|Stratigraphy and economic geology|stratigraph|fossil|era|period|jurassic|cretaceous|gondwana|ore|coal|petroleum|groundwater|hydrogeolog|aquifer|rare earth
+Agriculture & Allied|Agriculture|Agronomy and crops|crop|rice|paddy|wheat|maize|pulse|oilseed|jute|sugarcane|tea|sowing|seed rate|irrigation|weed|cropping|kharif|rabi|yield
+Agriculture & Allied|Agriculture|Soil science|soil|nitrogen|phosphorus|potassium|NPK|fertili[sz]er|manure|compost|pH|acidic|lime|micronutrient|humus|cation exchange
+Agriculture & Allied|Agriculture|Plant protection|pest|insect|disease|blight|rust|wilt|fungicide|insecticide|pesticide|IPM|nematode|virus
+Agriculture & Allied|Agriculture|Genetics, breeding and extension|breeding|variety|hybrid|heterosis|genetic|male steril|extension|KVK|economics|marketing|cooperative
+Agriculture & Allied|Agriculture|Agricultural engineering|tractor|implement|plough|harvester|machinery|drainage|farm power
+Agriculture & Allied|Horticulture|Fruit and vegetable crops|fruit|mango|banana|citrus|orange|pineapple|guava|papaya|vegetable|tomato|potato|brinjal|chilli|cabbage|onion
+Agriculture & Allied|Horticulture|Propagation and management|propagat|grafting|budding|layering|cutting|rootstock|pruning|training|nursery|orchard|plant growth regulator|ripening|post[- ]harvest
+Agriculture & Allied|Horticulture|Floriculture, spices and plantation|flower|rose|orchid|floricultur|spice|ginger|turmeric|cardamom|pepper|plantation|coconut|arecanut|tea|coffee|rubber
+Agriculture & Allied|Forestry|Silviculture|silvicultur|regeneration|coppice|thinning|nursery|seed|plantation|rotation|clear felling|selection system
+Agriculture & Allied|Forestry|Forest ecology and types|forest type|champion|ecolog|tropical|evergreen|deciduous|biodiversity|wildlife|protected area|national park|sanctuary
+Agriculture & Allied|Forestry|Forest management and policy|working plan|management|forest policy|act|JFM|joint forest|mensuration|volume|basal area|yield|agroforestry|social forestry|NTFP|timber
+Agriculture & Allied|Veterinary Science|Animal health|disease|vaccine|virus|bacteri|parasite|anthrax|brucell|foot and mouth|mastitis|rabies|swine fever|treatment|drug
+Agriculture & Allied|Veterinary Science|Animal production|breed|cattle|buffalo|goat|sheep|pig|poultry|milk|dairy|feed|nutrition|reproduction|artificial insemination|estrus
+Agriculture & Allied|Environmental Science|Pollution and management|pollut|waste|effluent|BOD|COD|air quality|noise|EIA|environmental impact|treatment
+Agriculture & Allied|Environmental Science|Ecology and climate|ecosystem|ecolog|biodiversity|climate|greenhouse|ozone|carbon|global warming|biome|succession|food chain
+Economics & Statistics|Statistics|Probability and distributions|probabilit|distribution|binomial|poisson|normal|random variable|expectation|variance|moment|generating function
+Economics & Statistics|Statistics|Inference and sampling|estimat|hypothesis|test|chi[- ]square|t-test|F-test|confidence|sampling|sample|population|unbiased|likelihood|type I|significance
+Economics & Statistics|Statistics|Descriptive statistics and correlation|mean|median|mode|dispersion|skewness|kurtosis|correlation|regression|rank|index number|time series|vital statistics
+Economics & Statistics|Statistics|Applied statistics|census|survey|NSSO|index|demograph|fertility|mortality|life table|quality control|control chart|design of experiment|ANOVA
+Economics & Statistics|Mathematics|Algebra and analysis|group|ring|field|matrix|eigen|vector space|limit|continu|differentiab|series|sequence|convergen|real analysis
+Economics & Statistics|Mathematics|Calculus and differential equations|derivative|integral|differential equation|integrat|maxima|minima|partial|laplace|fourier
+Economics & Statistics|Mathematics|Geometry, vectors and complex numbers|vector|curl|divergence|gradient|complex|residue|conic|plane|sphere|coordinate|line
+Economics & Statistics|Economics|Microeconomics|demand|supply|elasticity|utility|indifference|consumer|producer|cost|revenue|market|monopoly|oligopoly|perfect competition|equilibrium
+Economics & Statistics|Economics|Macroeconomics and money|national income|GDP|GNP|keynes|multiplier|consumption function|investment|inflation|money|bank|monetary|fiscal|interest rate|IS-LM|seigniorage
+Economics & Statistics|Economics|Development and Indian economy|development|growth|poverty|inequality|HDI|planning|five[- ]year|NITI|agricultur|industr|unemployment|india
+Economics & Statistics|Economics|International economics and public finance|trade|tariff|balance of payments|exchange rate|WTO|tax|budget|public finance|deficit|GST
+Commerce & Management|Accountancy|Financial accounting|journal|ledger|trial balance|balance sheet|depreciation|final account|capital|revenue|bank reconciliation|error|accounting|double entry|debit|credit
+Commerce & Management|Accountancy|Partnership and company accounts|partner|goodwill|revaluation|admission|retirement|share|debenture|company|forfeiture|dividend
+Commerce & Management|Accountancy|Cost and management accounting|cost|marginal|break[- ]even|standard costing|variance|budget|ratio|working capital|cash flow|fund flow
+Commerce & Management|Accountancy|Audit and taxation|audit|tax|GST|income tax|TDS|assessee
+Commerce & Management|Human Resource Management|HRM functions|recruitment|selection|training|performance appraisal|compensation|wage|job analysis|job evaluation|HR planning|career|induction
+Commerce & Management|Human Resource Management|Organisational behaviour|motivation|leadership|maslow|herzberg|mcgregor|theory x|group|team|conflict|organisational|culture|change|stress
+Commerce & Management|Human Resource Management|Industrial relations and labour law|industrial relation|trade union|collective bargaining|labour|dispute|strike|lockout|factories act|grievance|dunlop|ILO
+Social Sciences|Anthropology|Physical anthropology|human evolution|primate|homo|fossil|race|blood group|genetic|osteolog|skull|australopith|neanderthal
+Social Sciences|Anthropology|Social and cultural anthropology|kinship|clan|lineage|family|marriage|tribe|tribal|religion|magic|totem|culture|ethnograph|fieldwork|levirate|sororate
+Social Sciences|Anthropology|Archaeology and prehistory|palaeolithic|mesolithic|neolithic|microlith|tool|stone age|chalcolithic|megalith|archaeolog|excavat
+Social Sciences|Sociology|Social theory|durkheim|weber|marx|comte|spencer|parsons|merton|functional|conflict theory|theor
+Social Sciences|Sociology|Social institutions and stratification|caste|class|stratification|family|marriage|kinship|religion|education|social mobility|status|role|group|community
+Social Sciences|Sociology|Social change and problems|social change|modernization|sanskriti[sz]ation|westerni[sz]ation|urbani[sz]ation|globali[sz]ation|social problem|movement|deviance
+Social Sciences|Social Work|Social work methods|case ?work|group work|community organi[sz]ation|social action|social work research|method|counsel|interview|record
+Social Sciences|Social Work|Welfare and fields|welfare|child|women|elderly|disab|NGO|scheme|policy|rights|legislation
+Social Sciences|Criminology|Theories of crime|theory|lombroso|differential association|anomie|strain|labell|positive school|classical school|criminolog
+Social Sciences|Criminology|Penology and criminal justice|punishment|prison|probation|parole|police|victim|juvenile|correction|court|law
+Social Sciences|Philosophy|Indian philosophy|vedanta|nyaya|vaisheshika|samkhya|sankhya|yoga|mimamsa|charvaka|buddhis|jain|upanishad|gita|karma|moksha|purushartha
+Social Sciences|Philosophy|Western philosophy and logic|plato|aristotle|socrates|descartes|kant|hume|locke|empiric|rational|ethic|logic|syllogism|epistemolog|metaphysic
+Social Sciences|Labour and Social Welfare|Labour welfare and law|labour|wage|welfare|trade union|industrial|factories|social security|ESI|provident fund|ILO|minimum wage|bonus|gratuity
+Education & Child Development|Child Development|Developmental psychology|development|growth|infan|childhood|adolescen|piaget|erikson|freud|attachment|motor|language development|cognitive
+Education & Child Development|Child Development|Child health and care|nutrition|immuni[sz]ation|ICDS|anganwadi|malnutrition|breast|growth chart|health
+Education & Child Development|Education and Psychology|Educational psychology|learning|motivation|intelligence|personality|memory|attention|transfer|conditioning|reinforcement|maslow|creativ
+Education & Child Development|Education and Psychology|Education system and philosophy|philosoph|NEP|commission|curriculum|evaluation|guidance|counselling|teacher|education|school
+Education & Child Development|Home Science|Family resource and textiles|resource management|home management|textile|fibre|fabric|interior|housing|consumer
+Education & Child Development|Home Science|Human development and extension|development|child|extension|communication|family
+Education & Child Development|Nutrition|Nutrients and deficiency|protein|carbohydrate|fat|vitamin|mineral|iron|iodine|calcium|deficienc|anaemia|kwashiorkor|marasmus|RDA|calorie|energy
+Education & Child Development|Nutrition|Community and clinical nutrition|diet|therapeutic|community nutrition|food security|programme|food|ICDS|mid[- ]day|fortif|BMI
+Law|Law|Constitutional law|constitution|article|fundamental right|writ|parliament|president|judiciary|supreme court
+Law|Law|Criminal law|IPC|penal code|BNS|crime|offence|murder|theft|CrPC|bail|FIR|evidence act|cognizable
+Law|Law|Civil, labour and other laws|contract|property|succession|hindu|marriage|tort|factories act|labour|act\b|section
+Forensic Science|Forensic Biology and Serology|Serology and DNA|blood|semen|saliva|stain|serolog|antigen|antibody|DNA|STR|PCR|precipitin|blood group|diatom|hair|fibre
+Forensic Science|Forensic Toxicology and Drugs|Toxicology and narcotics|poison|toxic|arsenic|cyanide|alcohol|drug|narcotic|NDPS|opium|cannabis|cocaine|heroin|barbiturat|organophosph|TLC|GC|HPLC|extraction
+Forensic Science|Forensic Chemistry and Explosives|Explosives and trace evidence|explosive|TNT|RDX|detonat|gunpowder|petrol|adulterat|cement|glass|soil|paint|fire|arson
+Forensic Science|Forensic Physics and Ballistics|Ballistics and instrumentation|ballistic|firearm|bullet|cartridge|rifling|gunshot|primer|instrument|microscop|spectro|speech|voice|spectrograph|acoustic
+Forensic Science|Questioned Documents|Documents and handwriting|document|handwriting|signature|forgery|ink|paper|typewrit|printer|counterfeit|currency
+Forensic Science|Forensic Science (general)|Crime scene and law|crime scene|evidence|locard|fingerprint|dactylo|chain of custody|forensic|expert|section 45|court
+Computer Science|Computer Application|Programming and data structures|program|algorithm|data structure|array|stack|queue|tree|graph|sorting|searching|C\+\+|java|python|function|loop|pointer|object[- ]oriented|class
+Computer Science|Computer Application|Databases, OS and networks|database|SQL|DBMS|normal form|operating system|process|thread|deadlock|memory|network|TCP|IP|protocol|OSI|router
+Computer Science|Computer Application|Computer fundamentals|binary|boolean|logic gate|computer|hardware|software|CPU|memory|byte
+Library & Museum Studies|Library and Museum Studies|Library science and museology|librar|catalog|classification|DDC|colon|ranganathan|museum|conservation|archive|manuscript|accession

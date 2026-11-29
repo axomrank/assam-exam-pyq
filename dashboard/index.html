@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Assam PYQ Analysis</title>
+<meta name="description" content="Interactive analysis of 15,878 Assam recruitment exam questions: subject, topic, subtopic and concept weightage, with deep dives into History, Geography and Polity.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <div class="bar">
+    <h1>Assam PYQ Analysis</h1>
+    <nav id="nav">
+      <a href="#overview">Overview</a><a href="#explore">Explore</a><a href="#history">History</a><a href="#geography">Geography</a><a href="#polity">Polity</a><a href="#questions">Questions</a><a href="#method">Method</a>
+    </nav>
+  </div>
+  <div class="filters" id="filters">
+    <label>Scope <select id="f-scope"><option value="0">General studies</option><option value="1">Specialist papers</option><option value="">Both</option></select></label>
+    <label>Exam group <select id="f-family"><option value="">All</option></select></label>
+    <label>Exam <select id="f-exam"><option value="">All</option></select></label>
+    <label>Years <input type="number" id="f-y1" min="2000" max="2030"> – <input type="number" id="f-y2" min="2000" max="2030"></label>
+    <button id="f-reset" type="button">Reset</button>
+    <span id="f-count"></span>
+  </div>
+</header>
+<main>
+  <section class="view" id="v-overview">
+    <div><h2>Which subjects and topics matter most</h2>
+    <p class="lead">Every chart follows the filters above. Importance (0–100) blends questions per paper, how many papers, exam groups and years ask it, and whether it is rising. Depth (0–100) blends how hard its questions are built with how many distinct concepts it covers.</p></div>
+    <div class="kpis" id="ov-kpis"></div>
+    <div class="card">
+      <h3>Importance and depth</h3>
+      <p class="sub">Bubble size is questions. Click a bubble to go one level down.</p>
+      <div class="crumbs" id="ov-crumbs"></div>
+      <div class="chart" id="ov-scatter"></div>
+    </div>
+    <div class="grid2">
+      <div class="card"><h3>Questions per 100 in a paper</h3><p class="sub">Average share, each paper counted once. Click a bar to drill down.</p><div class="chart" id="ov-bars"></div></div>
+      <div class="card"><h3>Subject mix by exam group</h3><p class="sub">Percent of each group's questions. Darker weighs more.</p><div class="chart" id="ov-heat"></div></div>
+    </div>
+    <div class="card"><h3>Subject share by year</h3><p class="sub">Choose subjects to compare. Years with few papers move more.</p><div class="chips" id="ov-trend-pick"></div><div class="chart" id="ov-trend" style="margin-top:8px"></div></div>
+    <div class="card"><h3>Map of the syllabus</h3><p class="sub">Area is questions. Click a subject to open its topics, click again to go back.</p><div class="chart" id="ov-tree"></div></div>
+  </section>
+
+  <section class="view" id="v-explore" hidden>
+    <div><h2>Explore every level</h2><p class="lead">Subject → topic → subtopic → sub-subtopic. Click a row to go down, and use the path to go back. Click a column heading to sort.</p></div>
+    <div class="crumbs" id="ex-crumbs"></div>
+    <div class="card tw"><table id="ex-table"></table></div>
+    <div class="card"><h3 id="ex-qtitle">Questions</h3><div class="qlist" id="ex-q"></div><div class="pager" id="ex-pager"></div></div>
+  </section>
+
+  <section class="view deep" id="v-history" hidden data-subject="History"></section>
+  <section class="view deep" id="v-geography" hidden data-subject="Geography"></section>
+  <section class="view deep" id="v-polity" hidden data-subject="Polity"></section>
+
+  <section class="view" id="v-questions" hidden>
+    <div><h2>Browse questions</h2><p class="lead">Search the question text and options. Filters above apply.</p></div>
+    <div class="row"><input type="search" id="qs-text" placeholder="Search, e.g. Kaziranga, Article 21, Saraighat" style="flex:1;min-width:200px">
+      <select id="qs-subject"><option value="">All subjects</option></select>
+      <select id="qs-type"><option value="">Any type</option><option value="1">Statement type</option><option value="2">Match the list</option><option value="16">Assam related</option></select>
+      <label class="note"><input type="checkbox" id="qs-ans"> Show answers</label></div>
+    <div class="qlist" id="qs-list"></div><div class="pager" id="qs-pager"></div>
+  </section>
+
+  <section class="view" id="v-method" hidden>
+    <div><h2>How this was built</h2></div>
+    <div class="card"><dl>
+      <dt>Source</dt><dd>182 question papers from 73 Assam recruitment exams and posts (ADRE, APSC CCE Prelims, APSC departmental posts, Assam Police, TET, HS TET, B.Ed entrance, DHS, DME, Gauhati High Court and others), 2012–2025. 16,944 items were extracted; 1,066 exam instructions and blank items were dropped, leaving 15,878 questions.</dd>
+      <dt>Taxonomy</dt><dd>Four levels: subject, topic, subtopic, sub-subtopic. General questions use 16 subjects and about 60 topics. Specialist papers use the discipline of the paper as the topic. History, Geography and Polity also get a finer theme layer and key terms for the deep dives.</dd>
+      <dt>Classification</dt><dd>2,360 questions keep hand labels. The rest were placed by a TF-IDF and logistic regression model trained on those labels and retrained on its confident predictions, combined with about 300 keyword rules. Rules name the subtopic and sub-subtopic.</dd>
+      <dt>Accuracy</dt><dd>On the hand labels, cross-validated: subject right 75.6% of the time, topic right 67.1%. A blind check of 70 machine-placed questions found the topic right in 74%. Shares and rankings are dependable; a single question's label may be wrong. In the deep dives, "Unmatched (some misfiled)" collects questions with no theme term, some of which belong to another subject.</dd>
+      <dt>Importance</dt><dd>45% questions per 100 in a paper (log), 25% share of papers asking it, 15% share of exam groups asking it, 10% share of years, 5% recent rise (2023 on). Scaled 0–100 among the items shown, so it changes with filters.</dd>
+      <dt>Depth</dt><dd>50% construction complexity (statement or assertion format +1, match-the-list +1, multi-step numbers +0.6, negative wording +0.3, length up to +1.5) and 50% breadth, the effective number of distinct concepts underneath. Scaled 0–100 among the items shown.</dd>
+      <dt>Answers</dt><dd>Official keys where found. Where none exists, answers were written by Claude and are labelled so. About 80% of the text was read from scans and is not proofread.</dd>
+      <dt>Data</dt><dd>Full table: <code>dataset/assam_pyq_all_questions.csv</code> and <code>dataset/assam_pyq.sqlite</code> in this repository. Rebuild this page's data with <code>pipeline/analysis/dashboard_data.py</code>.</dd>
+    </dl></div>
+  </section>
+</main>
+<div class="tip" id="tip" hidden></div>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/d3/7.9.0/d3.min.js"></script>
+<script src="data.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
