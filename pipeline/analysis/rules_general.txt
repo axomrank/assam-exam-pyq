@@ -1,0 +1,140 @@
+# Subject|Topic|Subtopic|Sub-subtopic|regex (case-insensitive). First match wins. Applied to question + options.
+English|Vocabulary|Synonyms|Synonyms|\bsynonym|nearest in meaning|most nearly the same|similar in meaning|same meaning
+English|Vocabulary|Antonyms|Antonyms|\bantonym|opposite in meaning|opposite of|most nearly opposite|opposite meaning
+English|Vocabulary|Idioms and phrases|Idioms|\bidiom|phrase\b.*mean|the expression .* means
+English|Vocabulary|One word substitution|One word substitution|one[- ]word|substitut\w* for the (given )?(phrase|expression|sentence)|single word for
+English|Vocabulary|Spelling|Correct/incorrect spelling|spell(ing|t)\b|correctly spelt|misspelt
+English|Vocabulary|Collective nouns|Collective nouns|collective noun|a (bevy|swarm|herd|pride|flock|school|gang|band|pack) of
+English|Grammar|Fill in the blanks|Fill in the blanks|fill (in|up) (the |each )?blanks?|_{3,}|\.{4,}|\(use correct tense\)|correct (option|word|alternative) to (fill|complete)|complete the (sentence|following sentence)|semicolon|punctuat
+English|Grammar|Question tags|Question tags|question tag|\btag\b
+English|Grammar|Voice|Active and passive voice|passive|active voice|active form
+English|Grammar|Narration|Direct and indirect speech|indirect (speech|narration)|reported speech|direct speech|narration
+English|Grammar|Articles|Articles|\barticles?\b|_+ (university|honest|european|hour)
+English|Grammar|Prepositions|Prepositions|preposition|fill .* (with|by|at|on|in|of) \w+ \|
+English|Grammar|Tenses|Tenses|\btense|correct form of (the )?verb|bracketed verb
+English|Grammar|Parts of speech|Parts of speech|part of speech|parts of speech|\b(noun|pronoun|adverb|adjective|conjunction|interjection)\b.*(sentence|underlined|word)
+English|Grammar|Degrees of comparison|Degrees of comparison|degree of comparison|comparative degree|superlative|positive degree
+English|Grammar|Sentence transformation|Simple/compound/complex|\b(simple|compound|complex) sentence|transform|assertive|negative sentence|interrogative sentence
+English|Usage & Sentence Structure|Error spotting|Error spotting|\berror\b|incorrect usage|grammatically correct|correct the sentence
+English|Usage & Sentence Structure|Sentence arrangement|Jumbled parts|rearrang|jumbled|proper (order|sequence)|meaningful sentence|PQRS|logical (order|sequence)
+English|Usage & Sentence Structure|Sentence improvement|Sentence improvement|improve(ment)? (the|of)|underlined part
+English|Usage & Sentence Structure|Literary devices|Figures of speech|alliteration|metaphor|simile|oxymoron|sonnet|elegy|soliloquy|figure of speech
+English|Reading Comprehension|Passage questions|Passage questions|passage|the author|the writer|according to the (text|poem)
+Pedagogy|Child Development|Piaget|Cognitive stages|piaget|sensori ?motor|pre-?operational|concrete operational|formal operational
+Pedagogy|Child Development|Developmental stages|Adolescence|adolescen|storm and stress|puberty
+Pedagogy|Child Development|Developmental stages|Childhood and infancy|infancy|childhood|growth and development|cephalocaudal|principles? of development
+Pedagogy|Child Development|Personality|Personality theories|personality|introvert|extrovert|kretschmer|freud|\bid\b.*ego|psychoanaly
+Pedagogy|Child Development|Intelligence and creativity|Intelligence and IQ|intelligence|\bI\.?Q\b|binet|gardner|spearman|thurstone|guilford
+Pedagogy|Child Development|Intelligence and creativity|Creativity|creativ|divergent|convergent
+Pedagogy|Child Development|Motivation|Maslow and needs|maslow|self-?actuali[sz]|hierarchy of needs
+Pedagogy|Child Development|Motivation|Motivation|motivat|reinforcement|reward|incentive
+Pedagogy|Child Development|Learning theories|Conditioning and behaviourism|conditioning|pavlov|skinner|thorndike|law of (readiness|effect|exercise)|trial and error|behaviouris
+Pedagogy|Child Development|Learning theories|Constructivism and social learning|vygotsky|scaffold|zone of proximal|bandura|social learning|constructivis|gestalt|insight
+Pedagogy|Child Development|Kohlberg and Erikson|Moral and psychosocial development|kohlberg|erikson|moral development|identity (vs|versus)
+Pedagogy|Inclusive Education|Special needs|Learning disabilities|dyslexi|dysgraphi|dyscalculi|dyspraxi|aphasia|autism|ADHD|attention deficit|learning disabilit
+Pedagogy|Inclusive Education|Special needs|Inclusive education|inclusive|special needs|CWSN|exceptional|gifted|differently[- ]abled|disabilit
+Pedagogy|Assessment|Evaluation|Formative and summative|formative|summative|diagnostic|evaluation|assessment|CCE|continuous (and|&) comprehensive
+Pedagogy|Teaching Methods|Teaching skills|Micro teaching|micro ?teaching|skill of|stimulus variation|questioning skill
+Pedagogy|Teaching Methods|Methods|Teaching methods|project method|heuristic|lecture method|demonstration|inductive|deductive|play.?way|kindergarten|montessori|froebel|dalton
+Pedagogy|Teaching Methods|Policy and frameworks|NEP and NCF|\bNEP\b|national education policy|NCF|RTE|right to education|NCERT|SCERT|DIET|NCTE|samagra|kothari|mudaliar|commission on education
+Pedagogy|Child Development|Learning and development|Learning and growth|maturation|learning (is|process|disabilit|style|outcome)|meaningful learning|rote|child[- ]cent|learner|language (skill|acquisition|development)|communicative|listening|speaking skill|reading skill|writing skill
+Pedagogy|Teaching Methods|Classroom practice|Classroom management|classroom|teacher should|a teacher|lesson plan|TLM|teaching[- ]learning|pedagog|students? (who|with|in)
+Mathematics|Number System|LCM and HCF|LCM and HCF|\bL\.?C\.?M\b|\bH\.?C\.?F\b|\bG\.?C\.?D\b|least common|highest common|greatest number that divides
+Mathematics|Number System|Divisibility and remainders|Divisibility|divisible|remainder|unit(s)? (place|digit)|last digit
+Mathematics|Number System|Surds, powers and roots|Surds and indices|square root|cube root|√|surd|exponent|power of|\^\d
+Mathematics|Number System|Number types|Prime, rational, irrational|prime number|rational|irrational|composite|natural number|whole number|integer
+Mathematics|Number System|Fractions and decimals|Fractions and decimals|fraction|decimal|recurring
+Mathematics|Number System|Number representation|Roman and binary|roman|binary|numeral
+Mathematics|Arithmetic|Percentage|Percentage|percent|\d\s?%
+Mathematics|Arithmetic|Profit and loss|Profit, loss and discount|profit|loss|discount|cost price|selling price|marked price
+Mathematics|Arithmetic|Interest|Simple and compound interest|simple interest|compound interest|per annum|interest
+Mathematics|Arithmetic|Ratio and proportion|Ratio, partnership, mixtures|ratio|proportion|mixture|alligation|partnership
+Mathematics|Arithmetic|Averages|Averages|average|\bmean of\b
+Mathematics|Arithmetic|Time and work|Time, work, pipes|time and work|complete (a|the) (piece of )?work|men can|pipe|tap|fill the tank
+Mathematics|Arithmetic|Time, speed, distance|Speed, trains, boats|speed|km/h|kmph|train|upstream|downstream|boat|distance
+Mathematics|Arithmetic|Ages|Age problems|\bages?\b.*(years|older|younger)|years (ago|hence)
+Mathematics|Algebra|Equations|Linear and quadratic equations|equation|roots of|quadratic|solve for|value of x
+Mathematics|Algebra|Polynomials and identities|Polynomials and identities|polynomial|identity|factor of|x ?\+ ?1/x|a\+b\+c|expand
+Mathematics|Algebra|Sequences and series|AP/GP and series|sum of (the )?series|arithmetic progression|geometric progression|\bA\.?P\.?\b|n-?th term
+Mathematics|Algebra|Sets, functions, matrices|Sets and matrices|\bset\b|matrix|matrices|determinant|function|log|logarithm
+Mathematics|Geometry & Mensuration|Mensuration 3D|Cube, cylinder, cone, sphere|volume|cylinder|cone|sphere|hemisphere|cube|cuboid|surface area
+Mathematics|Geometry & Mensuration|Mensuration 2D|Area and perimeter|area|perimeter|rectangle|square|rhombus|trapezium|parallelogram
+Mathematics|Geometry & Mensuration|Geometry|Triangles, circles, angles|triangle|circle|angle|chord|tangent|radius|diameter|polygon|quadrilateral|pythagor|coordinate|line segment
+Mathematics|Trigonometry|Trigonometry|Ratios and heights|\b(sin|cos|tan|cot|sec|cosec)\b|trigonometr|height and distance|angle of elevation|radian
+Mathematics|Statistics & Probability|Statistics|Mean, median, mode|median|mode\b|standard deviation|variance|frequency|class interval
+Mathematics|Statistics & Probability|Probability and counting|Probability, P&C|probabilit|permutation|combination|ways can|dice|coin
+Reasoning|Verbal Reasoning|Coding-decoding|Coding-decoding|\bcode[ds]?\b|coded|coding|code language
+Reasoning|Verbal Reasoning|Series|Number and letter series|number series|letter series|next (term|number) in|missing (number|term)|what (will|should) come (next|in place)
+Reasoning|Verbal Reasoning|Analogy|Analogy|analog|is related to|::|\bas\b.*\bis to\b|in the same way
+Reasoning|Verbal Reasoning|Classification|Odd one out|odd (one|man|pair)|different from (the )?others|does not belong|odd to the others
+Reasoning|Verbal Reasoning|Alphabet|Alphabet and dictionary order|alphabet|dictionary|letters? of the word
+Reasoning|Logical & Analytical|Blood relations|Blood relations|blood relation|how is .* related to|(brother|sister|son|daughter|father|mother) of (the|my|his|her) (brother|sister|son|daughter|father|mother|husband|wife)|grand(father|mother|son|daughter) of|only son|maternal|paternal
+Reasoning|Logical & Analytical|Direction sense|Direction sense|walks? \d+ ?(km|m)|turns? (to (his|her) )?(left|right)|towards (north|south|east|west).*(then|turns)|facing (north|south|east|west)
+Reasoning|Logical & Analytical|Ranking and arrangement|Ranking and seating|th from (the )?(top|bottom|left|right)|sitting (in|around)|seated|in a row|tallest|shortest
+Reasoning|Logical & Analytical|Calendar and clock|Calendar and clock|day of the week|calendar|clock|o'clock|minute hand|hour hand
+Reasoning|Logical & Analytical|Syllogism and statements|Statements, conclusions, assumptions|conclusions? (follows?|I and II)|assumptions? (is|are) implicit|syllogism|\ball \w+ are \w+.*\bsome\b|courses? of action
+Reasoning|Logical & Analytical|Mathematical operations|Symbol substitution|stands for [+×÷-]|'[+×÷-]' means|mathematical operation|interchang\w+ (the )?signs
+Reasoning|Non-Verbal Reasoning|Figures and diagrams|Venn diagrams and figures|venn|figure|diagram|mirror|water image|paper (is )?fold|dice|cube is painted|count the number of
+Aptitude|Data Interpretation|Data interpretation|Tables and charts|table (given|below|above)|bar (graph|chart|diagram)|pie (chart|diagram)|line graph|graph given
+Aptitude|Decision Making|Situational judgement|Situational judgement|what would you do|you would|you will|as a (teacher|officer|manager)|best (way|course)
+Computer|Computer & IT|Software and OS|Operating systems and software|operating system|software|\blinux\b|windows|\bMS[- ]?(word|excel|office|power)|excel|spreadsheet|word processor|shortcut|\bctrl\b|menu
+Computer|Computer & IT|Internet and networks|Internet, networks, security|internet|\bwww\b|http|URL|e-?mail|\bLAN\b|\bWAN\b|network|router|browser|phishing|virus|malware|cyber|password|IP address|TCP|website
+Computer|Computer & IT|Hardware and memory|Hardware, memory, units|\bRAM\b|\bROM\b|CPU|memory|byte|\bbit\b|hard disk|keyboard|mouse|printer|monitor|input device|output device|processor
+Computer|Computer & IT|Emerging technology|AI, blockchain, quantum|artificial intelligence|\bAI\b|machine learning|blockchain|cryptocurrenc|quantum|chatgpt|metaverse
+History|Assam History|Ahom kingdom|Ahom rulers and administration|\bahom|swargadeo|sukapha|suhungmung|rudra singha|siva singha|gadadhar|rajeswar|pratap singha|paik|phukan|barphukan|borbarua|gohain|lachit|saraighat|moamoria|charaideo|garhgaon|gargaon|rangpur
+History|Assam History|Ancient Assam|Kamarupa dynasties|kamarupa|varman|varma|salastambha|pala dynasty|bhaskar|pushya|copper ?plate|nidhanpur|hiuen|xuanzang|pragjyotish
+History|Assam History|Koch and other kingdoms|Koch, Kachari, Chutiya, Jaintia|\bkoch\b|naranarayan|chilarai|biswa ?singha|kachari|dimasa|chutiya|jaintia|manikya|kamata|bhuyan|sadiya
+History|Assam History|Colonial Assam|Burmese invasions and British rule|burmese|maan|yandabo|david scott|east india company|1826|purandar|gomdhar|piyali|maniram|1857 .*assam|tea (garden|plantation).*(british|colonial)|line system
+History|Assam History|Freedom struggle in Assam|Assam in national movement|kanaklata|kushal konwar|bhogeswari|tarun ram|gopinath bordoloi|ambikagiri|nabin chandra|chandraprabha|phulaguri|patharughat|rangia|swaraj party.*assam|assam association|assam (pradesh )?congress|shanti sena|mrityu bahini
+History|Ancient India|Ancient India|Indus, Vedic, Mauryas, Guptas|harappa|indus|mohenjo|vedic|rigveda|maurya|ashoka|chandragupta|gupta|kushan|kanishka|harsha|buddha|mahavira|jain|buddhis|sangam|chola|pallava|satavahana|megasthenes|kautilya|chanakya
+History|Medieval India|Medieval India|Sultanate, Mughals, regional kingdoms|sultanate|mughal|babur|akbar|humayun|aurangzeb|shah jahan|jahangir|panipat|vijayanagara|maratha|shivaji|sher shah|lodi|khilji|tughlaq|bhakti|sufi|ibn battuta
+History|Modern India & Freedom Struggle|Freedom struggle|Movements and leaders|congress|gandhi|non-?cooperation|civil disobedience|quit india|swadeshi|khilafat|dandi|salt satyagraha|jallianwala|simon commission|round table|cabinet mission|mountbatten|partition|home rule|subhas|azad hind|INA|bhagat singh|1857|sepoy|revolt|nehru|tilak|gokhale|tagore
+History|Modern India & Freedom Struggle|British policy and reform|Acts and reformers|regulating act|pitt|charter act|government of india act|morley|montagu|dalhousie|doctrine of lapse|permanent settlement|zamindari|ryotwari|brahmo|arya samaj|ram mohan|vidyasagar|governor[- ]general|viceroy
+History|World History|World History|Wars, revolutions, world leaders|world war|french revolution|russian revolution|napoleon|renaissance|american (revolution|civil war)|cold war|hitler|lenin
+Art & Culture|Assam Culture|Neo-Vaishnavism and Satras|Sankardeva, Madhavdeva, Satras|sankardev|sankardeva|madhavdev|damodardev|satra|namghar|ankia|bhaona|borgeet|nam ?ghosa|kirtan ghosa|vaishnav|ek ?saran
+Art & Culture|Assam Culture|Festivals and dances|Bihu and tribal festivals|bihu|ali-?aye|ali ai ligang|bohag|magh|bwisagu|baikho|me-?dam-?me-?phi|rongker|bushu|sattriya|bagurumba|ojapali|deodhani|dhuliya|jhumur|bhortal|dance of assam|festival of (the )?(mishing|bodo|karbi|tiwa|rabha|dimasa|deori)
+Art & Culture|Assam Culture|Literature and language|Assamese literature and authors|asam sahitya sabha|jonaki|bezbarua|bezbaroa|jyoti ?prasad|bishnu (prasad )?rabha|birendra kumar|mamoni|indira goswami|nilamani|homen borgohain|rajanikanta|padmanath|hem ?barua|assamese (novel|poet|literature|language|writer|film|cinema)|jnanpith.*assam|sahitya akademi.*assam
+Art & Culture|Assam Culture|Cinema and music|Assamese cinema and music|joymati|bhupen|zubeen|assamese film|national award.*assam|parvati prasad|pratima|music of assam
+Art & Culture|Assam Culture|Monuments and religious places|Temples and monuments of Assam|kamakhya|umananda|rang ?ghar|kareng ?ghar|talatal|madan kamdev|hajo|hayagriva|poa mecca|sivadol|shiva ?doul|navagraha|basistha|surya ?pahar|maidam|batadrava|barpeta satra|majuli
+Art & Culture|Assam Culture|Crafts and textiles|Muga, gamosa, crafts, GI|muga|eri|pat silk|gamosa|japi|sualkuchi|bell metal|sarthebari|GI tag|geographical indication|mask making|terracotta
+Art & Culture|Indian Culture|Dances and music|Classical and folk dances|kathak|bharatanatyam|kathakali|kuchipudi|odissi|manipuri|mohiniyattam|sattriya|classical dance|folk dance|raga|gharana|instrument|tabla|sitar|veena
+Art & Culture|Indian Culture|Monuments and heritage|Monuments and UNESCO sites|temple|stupa|fort|monument|UNESCO|world heritage|cave|minar|mahal|ajanta|ellora|konark|khajuraho
+Art & Culture|Indian Culture|Literature|Books and classical literature|written by|author of|wrote|book|novel|autobiography|poem|play\b
+Art & Culture|Indian Culture|Festivals and traditions|Festivals of India|festival|celebrated|onam|pongal|lohri|losar|hornbill|hojagiri|cheraw|nongkrem|wangala
+Geography|Assam Geography|Rivers and wetlands of Assam|Brahmaputra, Barak, beels|brahmaputra|barak|subansiri|manas river|kopili|dhansiri|jia ?bharali|dihing|lohit|siang|beel|deepor|chandubi|son ?beel|majuli|tributar.*assam
+Geography|Assam Geography|Protected areas of Assam|National parks and sanctuaries|kaziranga|manas|nameri|orang|dibru|dehing patkai|raimona|pobitora|chakrashila|bornadi|laokhowa|sonai|garampani|panidihing|hoollongapar|amchang|tiger reserve.*assam|biosphere.*assam
+Geography|Assam Geography|Districts and places|Districts, towns, borders|district of assam|districts? .*assam|haflong|dibrugarh|tezpur|jorhat|sivasagar|silchar|kokrajhar|diphu|goalpara|dhubri|tinsukia|bongaigaon|nagaon|guwahati|dispur|assam (shares|borders?|boundary)|neighbouring state|BTR|BTC
+Geography|Assam Geography|Resources and economy of Assam|Oil, tea, minerals|digboi|naharkatia|oil (field|refinery)|numaligarh|tea|coal.*assam|limestone|petroleum.*assam|tocklai|ONGC|OIL\b
+Geography|Indian Geography|North-East India|North-East states|north[- ]?east|arunachal|meghalaya|manipur|mizoram|nagaland|tripura|sikkim|loktak|namdapha|seven sisters
+Geography|Indian Geography|Rivers, mountains, physiography|Rivers, mountains, passes|river|himalaya|ghats|plateau|pass\b|peak|glacier|lake|delta|thar|aravalli|vindhya|satpura
+Geography|Indian Geography|Resources and agriculture|Soils, crops, minerals, energy|soil|crop|kharif|rabi|mineral|bauxite|iron ore|coal|mica|dam|irrigation|hydro|power (plant|station|project)|nuclear power
+Geography|Indian Geography|States and cities|States, capitals, census|capital of|state of india|union territor|census|population|literacy rate|sex ratio|largest state|smallest state|city
+Geography|Physical Geography|Earth and universe|Solar system and earth|planet|solar system|moon|sun\b|star|galaxy|earth's|latitude|longitude|meridian|equator|tropic|time zone|date line|eclipse
+Geography|Physical Geography|Landforms and climate|Atmosphere, climate, disasters|atmosphere|stratosphere|troposphere|cyclone|monsoon|wind|climate|rainfall|earthquake|volcano|tsunami|landslide|flood|weathering|erosion|rock|ocean current|tide
+Geography|World Geography|World Geography|Countries, capitals, features|capital of|currency|strait|canal|desert|island|continent|ocean|sea\b|country|countries|parliament of|world's (largest|longest|highest)
+Polity|Indian Constitution|Fundamental Rights and Duties|Rights, DPSP, Duties|fundamental right|fundamental dut|directive principle|DPSP|right to (equality|freedom|constitutional remed)|writ|habeas|mandamus|certiorari|article (1[4-9]|2\d|3[0-2])\b
+Polity|Indian Constitution|Constitution making and features|Preamble, schedules, amendments|preamble|schedule|amendment|constituent assembly|drafting committee|ambedkar|borrowed|federal|quasi-federal|secular|sovereign|constitution of india
+Polity|Indian Constitution|Union executive and legislature|President, PM, Parliament|president|vice[- ]president|prime minister|council of ministers|parliament|lok sabha|rajya sabha|speaker|money bill|joint (session|sitting)|impeachment|ordinance
+Polity|Indian Constitution|Judiciary|Supreme Court and High Courts|supreme court|high court|chief justice|judge|judicial review|PIL|tribunal
+Polity|Indian Constitution|States and local government|Governor, state legislature, Panchayati Raj|governor|chief minister|legislative assembly|vidhan|panchayat|municipal|73rd|74th|local self|gram sabha|zila parishad|sixth schedule|autonomous council
+Polity|Governance & Institutions|Constitutional and statutory bodies|EC, CAG, UPSC, commissions|election commission|CAG|comptroller|UPSC|public service commission|finance commission|NITI|planning commission|human rights commission|NHRC|lokpal|lokayukta|CVC|attorney general|advocate general
+Polity|Governance & Institutions|Laws and schemes|Acts and welfare schemes|\bact\b|yojana|scheme|mission|abhiyan|RTI|POCSO|consumer protection|right to information|\bPM[- ]?\w+|pradhan mantri
+Polity|Assam Administration|Assam administration|Assam governance and schemes|assam (government|legislative|cabinet|accord|budget)|orunodoi|nijut moina|chief minister of assam|governor of assam|gunotsav|assam baibhav|apsc|assam (state|police)
+Polity|International Relations|International organisations|UN, SAARC, BRICS etc.|united nations|\bUN\b|UNESCO|UNICEF|WHO|WTO|IMF|world bank|SAARC|ASEAN|BIMSTEC|BRICS|G-?20|G-?7|NATO|SCO|commonwealth|headquarters?
+Economy|Banking & Finance|Banking and monetary policy|RBI, banks, money|RBI|reserve bank|repo|bank rate|CRR|SLR|inflation|monetary|currency|NABARD|SIDBI|bank|NPA|digital rupee|UPI
+Economy|Indian Economy|Planning and budget|Five-year plans, budget, taxes|five[- ]year plan|budget|fiscal deficit|GST|tax|NITI aayog|GDP|national income|economic survey|disinvestment|poverty|unemployment|HDI|human development
+Economy|Economic Concepts|Economic concepts|Demand, markets, trade|demand|supply|elasticity|market|monopoly|economics|balance of payments|export|import|trade|capital|investment|stock|share market|sensex|SEBI
+Environment|Ecology & Environment|Biodiversity and conservation|Wildlife, species, conservation|biodiversity|endangered|red (data|list)|IUCN|wildlife|sanctuary|national park|tiger|rhino|elephant|hoolock|golden langur|dolphin|vulture|species|ramsar|wetland|conservation|CITES
+Environment|Ecology & Environment|Ecology|Ecosystem and food chain|ecosystem|food chain|food web|trophic|ecolog|biome|energy pyramid|niche|succession
+Environment|Ecology & Environment|Pollution and climate change|Pollution, climate, agreements|pollut|greenhouse|global warming|climate change|ozone|CFC|kyoto|paris agreement|COP|carbon|acid rain|smog|e-?waste|plastic|waste
+Science|Biology|Human body and health|Organs, diseases, nutrition|vitamin|disease|deficienc|blood|heart|kidney|liver|lung|brain|bone|hormone|insulin|gland|digest|enzyme|virus|bacteri|vaccine|immun|malaria|dengue|tuberculosis|AIDS|HIV|covid|protein|carbohydrate|nutrition|diabetes
+Science|Biology|Plants and cell biology|Cell, genetics, plants|cell|chromosome|DNA|RNA|gene|photosynthesis|chlorophyll|xylem|phloem|plant|seed|flower|pollination|fruit|root|leaf|stomata|evolution|mendel
+Science|Chemistry|Chemistry|Elements, acids, reactions|acid|base|\bpH\b|salt|element|compound|metal|alloy|atom|molecule|electron|proton|neutron|isotope|periodic|oxide|reaction|chemical|carbon|oxygen|hydrogen|nitrogen|gas
+Science|Physics|Physics|Motion, light, sound, electricity|force|motion|velocity|acceleration|gravit|newton|mass|weight|pressure|energy|work done|power|light|mirror|lens|refraction|reflection|sound|wave|frequency|electric|current|voltage|resistance|magnet|heat|temperature|thermometer|unit of|SI unit
+Science|Science & Technology|Space and defence technology|ISRO, missions, missiles|ISRO|satellite|chandrayaan|mangalyaan|aditya|gaganyaan|rocket|launch vehicle|PSLV|GSLV|NASA|missile|DRDO|agni|prithvi|brahmos|submarine|INS\b|aircraft|tejas|drone|nuclear
+General Awareness|Sports|Sports|Tournaments, players, trophies|olympic|cricket|football|hockey|tennis|badminton|chess|boxing|wrestling|athlet|world cup|trophy|cup\b|medal|commonwealth games|asian games|IPL|wimbledon|grand slam|sport|player|stadium
+General Awareness|Awards & Honours|Awards|Bharat Ratna, Padma, Nobel, literary|award|prize|bharat ratna|padma|nobel|jnanpith|booker|sahitya akademi|dadasaheb|magsaysay|honou?r
+General Awareness|Books & Authors|Books and authors|Books and authors|written by|author|book|novel|autobiography|wrote
+General Awareness|Important Days|Important days|National and international days|day is (observed|celebrated)|observed on|celebrated on|world .* day|international .* day|national .* day|diwas|divas
+General Awareness|Important Persons|Personalities|Firsts and titles|first (indian|woman|person)|known as|called the|father of|nicknamed|regarded as
+Driving|Traffic Rules & Motor Law|Driving|Traffic rules, signs, licences|traffic|driving|licen[cs]e|vehicle|motor|road sign|zebra|lane|overtak|speed limit|helmet|seat ?belt|registration
