@@ -1,5 +1,33 @@
 [
  {
+  "id": "APSC-AEGCL-Assistant-Accounts-Officer-2024-Paper-II-Part-I-General-Mathematics-AAO-AEGCL-Q001",
+  "exam": "APSC-AEGCL-Assistant-Accounts-Officer",
+  "cycle": "2024",
+  "paper": "Paper-II-Part-I-General-Mathematics-AAO-AEGCL",
+  "q_no": 1,
+  "context": null,
+  "question": "A train travels a distance of 300 km at constant speed. If the speed of the train is increased by 5km an hour, the journey would have taken 2 hours less. Find the original speed of the train. 5",
+  "options": {},
+  "answer": null,
+  "answer_text": null,
+  "answer_note": null,
+  "answer_source": null,
+  "has_visual": false,
+  "text_source": "ocr",
+  "page": 1,
+  "series": null,
+  "subject": "",
+  "topic": "",
+  "subtopic": "",
+  "flags": [
+   "options_incomplete"
+  ],
+  "images": [
+   "images/APSC-AEGCL-Assistant-Accounts-Officer-2024-Paper-II-Part-I-General-Mathematics-AAO-AEGCL/q001.webp"
+  ],
+  "in_site": true
+ },
+ {
   "id": "APSC-AEGCL-Assistant-Accounts-Officer-2024-Paper-II-Part-I-General-Mathematics-AAO-AEGCL-Q002",
   "exam": "APSC-AEGCL-Assistant-Accounts-Officer",
   "cycle": "2024",
@@ -27,9 +55,7 @@
   "flags": [
    "math"
   ],
-  "images": [
-   "images/APSC-AEGCL-Assistant-Accounts-Officer-2024-Paper-II-Part-I-General-Mathematics-AAO-AEGCL/q002.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -39,13 +65,8 @@
   "paper": "Paper-II-Part-I-General-Mathematics-AAO-AEGCL",
   "q_no": 3,
   "context": null,
-  "question": "Two circles touch externally. The sum of their\nareas is 130 π square centimetre and the\ndistance between their centres is 14 cm. Find\nthe radii of the circles.\t5\nT25/1201\t(Turn Over\n(2",
-  "options": {
-   "A": "",
-   "B": "",
-   "C": "",
-   "D": ""
-  },
+  "question": "Two circles touch externally. The sum of their areas is 130 π square centimetre and the distance between their centres is 14 cm. Find the radii of the circles. 5\nT25/1201 ( Turn Over )",
+  "options": {},
   "answer": null,
   "answer_text": null,
   "answer_note": null,
@@ -58,12 +79,10 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete",
-   "options_repeat"
+   "options_incomplete"
   ],
   "images": [
-   "images/APSC-AEGCL-Assistant-Accounts-Officer-2024-Paper-II-Part-I-General-Mathematics-AAO-AEGCL/q003.webp",
-   "images/APSC-AEGCL-Assistant-Accounts-Officer-2024-Paper-II-Part-I-General-Mathematics-AAO-AEGCL/q003-1.webp"
+   "images/APSC-AEGCL-Assistant-Accounts-Officer-2024-Paper-II-Part-I-General-Mathematics-AAO-AEGCL/q003.webp"
   ],
   "in_site": true
  },
@@ -74,12 +93,12 @@
   "paper": "Paper-II-Part-I-General-Mathematics-AAO-AEGCL",
   "q_no": 4,
   "context": null,
-  "question": "At a point on the level ground, the angle of\nelevation of a vertical tower is found to be\nsuch that its tangent is On walking\n192 metres towards the tower, the tangent of\nthe angle of elevation is Find the height of\nthe tower.\t5",
+  "question": "At a point on the level ground, the angle of elevation of a vertical tower is found to be",
   "options": {
-   "A": "",
-   "B": "",
-   "C": "",
-   "D": ""
+   "A": "such that its tangent is On walking",
+   "B": "192 metres towards the tower, the tangent of",
+   "C": "the angle of elevation is 3 Find the height of",
+   "D": "the tower. 5"
   },
   "answer": null,
   "answer_text": null,
@@ -92,13 +111,8 @@
   "subject": "",
   "topic": "",
   "subtopic": "",
-  "flags": [
-   "options_incomplete",
-   "options_repeat"
-  ],
-  "images": [
-   "images/APSC-AEGCL-Assistant-Accounts-Officer-2024-Paper-II-Part-I-General-Mathematics-AAO-AEGCL/q004.webp"
-  ],
+  "flags": [],
+  "images": [],
   "in_site": true
  },
  {
@@ -108,13 +122,8 @@
   "paper": "Paper-II-Part-I-General-Mathematics-AAO-AEGCL",
   "q_no": 5,
   "context": null,
-  "question": "Two dice, one blue and one grey are thrown\nat the same time. Write down all possible\noutcomes. What is the probability that the\nsum of the two numbers appearing on the\ntop of the dice is-\n8;\n13;\nless than or equal to 12 ?\t5",
-  "options": {
-   "A": "",
-   "B": "",
-   "C": "",
-   "D": ""
-  },
+  "question": "Two dice, one blue and one grey are thrown at the same time. Write down all possible outcomes. What is the probability that the sum of the two numbers appearing on the top of the dice is-\n(a) 8;\n(b) 13;\n(c) less than or equal to 12 ? : 5",
+  "options": {},
   "answer": null,
   "answer_text": null,
   "answer_note": null,
@@ -127,8 +136,7 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete",
-   "options_repeat"
+   "options_incomplete"
   ],
   "images": [
    "images/APSC-AEGCL-Assistant-Accounts-Officer-2024-Paper-II-Part-I-General-Mathematics-AAO-AEGCL/q005.webp"
@@ -142,13 +150,8 @@
   "paper": "Paper-II-Part-I-General-Mathematics-AAO-AEGCL",
   "q_no": 6,
   "context": null,
-  "question": "The sum of the reciprocals of Rahman's age\n(in years) 3 years ago and 5 years from now\nis i3 Find his present age.",
-  "options": {
-   "A": "",
-   "B": "",
-   "C": "",
-   "D": ""
-  },
+  "question": "The sum of the reciprocals of Rahman's age (in years) 3 years ago and 5 years from now is 1 Find his present age. i3 5",
+  "options": {},
   "answer": null,
   "answer_text": null,
   "answer_note": null,
@@ -161,8 +164,7 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete",
-   "options_repeat"
+   "options_incomplete"
   ],
   "images": [
    "images/APSC-AEGCL-Assistant-Accounts-Officer-2024-Paper-II-Part-I-General-Mathematics-AAO-AEGCL/q006.webp"
@@ -176,12 +178,12 @@
   "paper": "Paper-II-Part-I-General-Mathematics-AAO-AEGCL",
   "q_no": 7,
   "context": null,
-  "question": "A group consists of 4 girls and 7 boys. In how\nmany ways can a team of 5 members be\nselected if the team has",
+  "question": "A group consists of 4 girls and 7 boys. In how many ways can a team of 5 members be\nselected if the team has (a) no girl and",
   "options": {
-   "A": "no girl and",
-   "B": "at least one boy and at least one girl? 1+4=5",
-   "C": "T25/1201 (Continued (3",
-   "D": ""
+   "A": "at least one boy and at least one girl? 1+4=5",
+   "B": "T25/1201",
+   "C": "ontinued )",
+   "D": "3 )"
   },
   "answer": null,
   "answer_text": null,
@@ -195,13 +197,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete",
    "math"
   ],
-  "images": [
-   "images/APSC-AEGCL-Assistant-Accounts-Officer-2024-Paper-II-Part-I-General-Mathematics-AAO-AEGCL/q007.webp",
-   "images/APSC-AEGCL-Assistant-Accounts-Officer-2024-Paper-II-Part-I-General-Mathematics-AAO-AEGCL/q007-1.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -211,13 +209,8 @@
   "paper": "Paper-II-Part-I-General-Mathematics-AAO-AEGCL",
   "q_no": 8,
   "context": null,
-  "question": "The sum of n terms of two arithmetic\nprogressions are in the ratio (3n + 8) :(7n + 15).\nFind the ratio of their 12th terms.\t5",
-  "options": {
-   "A": "",
-   "B": "",
-   "C": "",
-   "D": ""
-  },
+  "question": "The sum of n terms of two arithmetic progressions are in the ratio (3n + 8) :(7n + 15). Find the ratio of their 12th terms. 5",
+  "options": {},
   "answer": null,
   "answer_text": null,
   "answer_note": null,
@@ -230,8 +223,7 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete",
-   "options_repeat"
+   "options_incomplete"
   ],
   "images": [
    "images/APSC-AEGCL-Assistant-Accounts-Officer-2024-Paper-II-Part-I-General-Mathematics-AAO-AEGCL/q008.webp"
@@ -245,13 +237,8 @@
   "paper": "Paper-II-Part-I-General-Mathematics-AAO-AEGCL",
   "q_no": 9,
   "context": null,
-  "question": "Find the value of k, so that the function\nf defined by\nkcosx\n$f(xc=$\tif x≠π/2\nπ-2x\nl 3, if x=π/2\nis continuous at x = π/2.\t5",
-  "options": {
-   "A": "",
-   "B": "",
-   "C": "",
-   "D": ""
-  },
+  "question": "Find the value of k, so that the function f defined by kcosx $f(xc=$ if x≠π/2 π-2x l 3, if x=π/2 is continuous at x = π/2. 5",
+  "options": {},
   "answer": null,
   "answer_text": null,
   "answer_note": null,
@@ -265,7 +252,6 @@
   "subtopic": "",
   "flags": [
    "options_incomplete",
-   "options_repeat",
    "symbols",
    "math"
   ],
@@ -281,13 +267,8 @@
   "paper": "Paper-II-Part-I-General-Mathematics-AAO-AEGCL",
   "q_no": 10,
   "context": null,
-  "question": "Using integration, find the area enclosed by\nthe parabola 4y=3x² and the line\n2y=3x+12.\t5\nT25—22*/1201\tAAO/AEGCL/P-II\n.01",
-  "options": {
-   "A": "",
-   "B": "",
-   "C": "",
-   "D": ""
-  },
+  "question": "Using integration, find the area enclosed by the parabola 4y=3x² and the line 2y=3x+12. 5\nT25—22*/1201 AAO/AEGCL/P-II .01",
+  "options": {},
   "answer": null,
   "answer_text": null,
   "answer_note": null,
@@ -301,7 +282,6 @@
   "subtopic": "",
   "flags": [
    "options_incomplete",
-   "options_repeat",
    "math"
   ],
   "images": [

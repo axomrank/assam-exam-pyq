@@ -1,17 +1,17 @@
 [
  {
-  "id": "APSC-AE-WRD-Civil-2025-AE-Civil-WRD-GS-Paper-I-13-2025-Q003",
+  "id": "APSC-AE-WRD-Civil-2025-AE-Civil-WRD-GS-Paper-I-13-2025-Q001",
   "exam": "APSC-AE-WRD-Civil",
   "cycle": "2025",
   "paper": "AE-Civil-WRD-GS-Paper-I-13-2025",
-  "q_no": 3,
+  "q_no": 1,
   "context": null,
-  "question": "All questions carry equal marks.\nThe Answer-Sheet should be submitted to the Invigilator.\nDirections for giving the answers: Directions for answering questions have already been issued to the respective\ncandidates in the 'Instructions for marking in the OMR Answer-Sheet' along with the Admit Card and Specimen\nCopy of the OMR Answer-Sheet.\nExample:\nSuppose the following question is asked :\nThe capital of Bangladesh is\nChennai\nB London\nDhaka\nDhubri\nYou will have four alternatives in the Answer-Sheet for your response corresponding to each question of the\nTest Booklet as below :\tSEAL\nIn the above illustration, if your chosen response is alternative (C), i.e., Dhaka, then the same should be marked\non the Answer-Sheet by blackening the relevant circle with a Black/Blue ballpoint pen only as below :\nThe example shown above is the only correct method of answering.",
+  "question": "The first State in India which has made rooftop rainwater harvesting structure compulsory to all houses is",
   "options": {
-   "A": "",
-   "B": "",
-   "C": "",
-   "D": ""
+   "A": "Kerala",
+   "B": "Meghalaya",
+   "C": "Tamil Nadu",
+   "D": "Sikkim"
   },
   "answer": "C",
   "answer_text": null,
@@ -19,14 +19,71 @@
   "answer_source": "official_provisional_key",
   "has_visual": false,
   "text_source": "ocr",
-  "page": 1,
+  "page": 2,
+  "series": "A",
+  "subject": "",
+  "topic": "",
+  "subtopic": "",
+  "flags": [],
+  "images": [],
+  "in_site": true
+ },
+ {
+  "id": "APSC-AE-WRD-Civil-2025-AE-Civil-WRD-GS-Paper-I-13-2025-Q002",
+  "exam": "APSC-AE-WRD-Civil",
+  "cycle": "2025",
+  "paper": "AE-Civil-WRD-GS-Paper-I-13-2025",
+  "q_no": 2,
+  "context": null,
+  "question": "The Kulsi river is famous for river 'dolphins'. The river flows through\nwhich of the following States?",
+  "options": {
+   "A": "Assam and Manipur",
+   "B": "Meghalaya and Assam",
+   "C": "Arunachal Pradesh and Assam",
+   "D": "Assam, Manipur and Nagaland"
+  },
+  "answer": "B",
+  "answer_text": null,
+  "answer_note": null,
+  "answer_source": "official_provisional_key",
+  "has_visual": false,
+  "text_source": "ocr",
+  "page": 2,
+  "series": "A",
+  "subject": "",
+  "topic": "",
+  "subtopic": "",
+  "flags": [],
+  "images": [],
+  "in_site": true
+ },
+ {
+  "id": "APSC-AE-WRD-Civil-2025-AE-Civil-WRD-GS-Paper-I-13-2025-Q003",
+  "exam": "APSC-AE-WRD-Civil",
+  "cycle": "2025",
+  "paper": "AE-Civil-WRD-GS-Paper-I-13-2025",
+  "q_no": 3,
+  "context": null,
+  "question": "Which of the following is replaced by Bharatiya Nyaya Sanhita (BNS), 2023?\n(A) The Indian Evidence Act, 1872",
+  "options": {
+   "A": "The Code of Criminal Procedure",
+   "B": "rPC), 1973",
+   "C": "The Indian Penal Code, 1860",
+   "D": "The Contempt of Courts Act, 1971"
+  },
+  "answer": "C",
+  "answer_text": null,
+  "answer_note": null,
+  "answer_source": "official_provisional_key",
+  "has_visual": false,
+  "text_source": "ocr",
+  "page": 2,
   "series": "A",
   "subject": "",
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete",
-   "options_repeat"
+   "match_unverified"
   ],
   "images": [
    "images/APSC-AE-WRD-Civil-2025-AE-Civil-WRD-GS-Paper-I-13-2025/q003.webp"
@@ -40,12 +97,12 @@
   "paper": "AE-Civil-WRD-GS-Paper-I-13-2025",
   "q_no": 4,
   "context": null,
-  "question": "Use of eraser, blade, chemical whitener fluid to rectify any response is prohibited.",
+  "question": "Assamese film director Rima Das has won the International Feature Film Competition for Women Directors at the 42nd Internationales Frauen Film Fest, Germany, 2025 for her film\n(i) Village Rockstars\n(ii) Village Rockstars 2\n(iii) Bulbul Can Sing\n(iv) Tora's Husband\nChoose the correct answer from the\ncodes given below.",
   "options": {
-   "A": "",
-   "B": "",
-   "C": "",
-   "D": ""
+   "A": "(ii)",
+   "B": "iii)",
+   "C": "i) and' (iv)",
+   "D": "(iv)"
   },
   "answer": "B",
   "answer_text": null,
@@ -53,18 +110,13 @@
   "answer_source": "official_provisional_key",
   "has_visual": false,
   "text_source": "ocr",
-  "page": 1,
+  "page": 2,
   "series": "A",
   "subject": "",
   "topic": "",
   "subtopic": "",
-  "flags": [
-   "options_incomplete",
-   "options_repeat"
-  ],
-  "images": [
-   "images/APSC-AE-WRD-Civil-2025-AE-Civil-WRD-GS-Paper-I-13-2025/q004.webp"
-  ],
+  "flags": [],
+  "images": [],
   "in_site": true
  },
  {
@@ -74,12 +126,12 @@
   "paper": "AE-Civil-WRD-GS-Paper-I-13-2025",
   "q_no": 5,
   "context": null,
-  "question": "Please ensure that the Test Booklet has the required number of pages (24) and 100 questions immediately after",
+  "question": "Arimatta Rampart (Arimatta Garh), constructed by the King Arimatta, is situated near",
   "options": {
-   "A": "",
-   "B": "",
-   "C": "",
-   "D": ""
+   "A": "Jorhat",
+   "B": "Rangia",
+   "C": "Palashbari",
+   "D": "Hajo"
   },
   "answer": "B",
   "answer_text": null,
@@ -87,18 +139,13 @@
   "answer_source": "official_provisional_key",
   "has_visual": false,
   "text_source": "ocr",
-  "page": 1,
+  "page": 2,
   "series": "A",
   "subject": "",
   "topic": "",
   "subtopic": "",
-  "flags": [
-   "options_incomplete",
-   "options_repeat"
-  ],
-  "images": [
-   "images/APSC-AE-WRD-Civil-2025-AE-Civil-WRD-GS-Paper-I-13-2025/q005.webp"
-  ],
+  "flags": [],
+  "images": [],
   "in_site": true
  },
  {
@@ -108,12 +155,12 @@
   "paper": "AE-Civil-WRD-GS-Paper-I-13-2025",
   "q_no": 6,
   "context": null,
-  "question": "opening the Booklet. In case of any discrepancy, please report the same to the Invigilator.\nNo candidate shall be admitted to the Examination Hall/Room 20 minutes after the commencement of the",
+  "question": "When were Charaideo Maidams declared as World Heritage Site by UNESCO?",
   "options": {
-   "A": "",
-   "B": "",
-   "C": "",
-   "D": ""
+   "A": "21 April, 2024",
+   "B": "31 July, 2023",
+   "C": "26 July, 2024",
+   "D": "24 April, 2025"
   },
   "answer": "C",
   "answer_text": null,
@@ -121,18 +168,13 @@
   "answer_source": "official_provisional_key",
   "has_visual": false,
   "text_source": "ocr",
-  "page": 1,
+  "page": 2,
   "series": "A",
   "subject": "",
   "topic": "",
   "subtopic": "",
-  "flags": [
-   "options_incomplete",
-   "options_repeat"
-  ],
-  "images": [
-   "images/APSC-AE-WRD-Civil-2025-AE-Civil-WRD-GS-Paper-I-13-2025/q006.webp"
-  ],
+  "flags": [],
+  "images": [],
   "in_site": true
  },
  {
@@ -142,12 +184,12 @@
   "paper": "AE-Civil-WRD-GS-Paper-I-13-2025",
   "q_no": 7,
   "context": null,
-  "question": "examination.\nNo candidate shall leave the Examination Hall/Room without prior permission of the Supervisor/Invigilator. No\ncandidate shall be permitted to hand over his/her Answer-Sheet and leave the Examination Hall/Room before",
+  "question": "The blowout at a well in ONGC's oil field occurred on 12th June, 2025. This well is situated at",
   "options": {
-   "A": "",
-   "B": "",
-   "C": "",
-   "D": ""
+   "A": "Digboi oil field",
+   "B": "Duliajan oil field",
+   "C": "Jaysagar oil field",
+   "D": "Rudrasagar oil field"
   },
   "answer": "D",
   "answer_text": null,
@@ -155,18 +197,13 @@
   "answer_source": "official_provisional_key",
   "has_visual": false,
   "text_source": "ocr",
-  "page": 1,
+  "page": 3,
   "series": "A",
   "subject": "",
   "topic": "",
   "subtopic": "",
-  "flags": [
-   "options_incomplete",
-   "options_repeat"
-  ],
-  "images": [
-   "images/APSC-AE-WRD-Civil-2025-AE-Civil-WRD-GS-Paper-I-13-2025/q007.webp"
-  ],
+  "flags": [],
+  "images": [],
   "in_site": true
  },
  {
@@ -176,12 +213,12 @@
   "paper": "AE-Civil-WRD-GS-Paper-I-13-2025",
   "q_no": 8,
   "context": null,
-  "question": "expiry of the full time allotted for each paper.\nNo Mobile Phone, Electronic Communication Device, etc., are allowed to be carried inside the Examination\nHall/Room by the candidates. Any Mobile Phone, Electronic Communication Device, etc., found in possession\nof the candidate inside the Examination Hall/Room, even if on off mode, shall be liable for confiscation.",
+  "question": "Which of the following books is/are not written by the former President of India, Dr. A. P. J. Abdul Kalam?\n(i) Wings of Fire\n(ii) You are Unique\n(iii) Indomitable Spirit\n(iv) My Country My Life\nChoose the correct answer from the\ncodes given below.",
   "options": {
-   "A": "",
-   "B": "",
-   "C": "",
-   "D": ""
+   "A": "(iv)",
+   "B": "and (iv)",
+   "C": "(iii)",
+   "D": "(ii)"
   },
   "answer": "C",
   "answer_text": null,
@@ -189,18 +226,13 @@
   "answer_source": "official_provisional_key",
   "has_visual": false,
   "text_source": "ocr",
-  "page": 1,
+  "page": 3,
   "series": "A",
   "subject": "",
   "topic": "",
   "subtopic": "",
-  "flags": [
-   "options_incomplete",
-   "options_repeat"
-  ],
-  "images": [
-   "images/APSC-AE-WRD-Civil-2025-AE-Civil-WRD-GS-Paper-I-13-2025/q008.webp"
-  ],
+  "flags": [],
+  "images": [],
   "in_site": true
  },
  {
@@ -210,12 +242,12 @@
   "paper": "AE-Civil-WRD-GS-Paper-I-13-2025",
   "q_no": 9,
   "context": null,
-  "question": "",
+  "question": "'Lebang Boomani Dance' is a popular dance of which State of Northeast India?",
   "options": {
-   "A": "",
-   "B": "",
-   "C": "",
-   "D": ""
+   "A": "Nagaland",
+   "B": "Mizoram",
+   "C": "Manipur",
+   "D": "Tripura"
   },
   "answer": "A",
   "answer_text": null,
@@ -223,19 +255,13 @@
   "answer_source": "official_provisional_key",
   "has_visual": false,
   "text_source": "ocr",
-  "page": 1,
+  "page": 3,
   "series": "A",
   "subject": "",
   "topic": "",
   "subtopic": "",
-  "flags": [
-   "options_incomplete",
-   "options_repeat",
-   "question_short"
-  ],
-  "images": [
-   "images/APSC-AE-WRD-Civil-2025-AE-Civil-WRD-GS-Paper-I-13-2025/q009.webp"
-  ],
+  "flags": [],
+  "images": [],
   "in_site": true
  },
  {
@@ -245,12 +271,12 @@
   "paper": "AE-Civil-WRD-GS-Paper-I-13-2025",
   "q_no": 10,
   "context": null,
-  "question": "paper, except his/her Admission Certificate and other connected papers permitted by the Commission.\nComplete silence must be observed in the Examination Hall/Room. No candidate shall copy from the paper of\nto obtain irregular assistance of any kind.",
+  "question": "The 'Jirkedam' is a traditional house in Northeast India. To which community does it belong?",
   "options": {
-   "A": "",
-   "B": "",
-   "C": "",
-   "D": ""
+   "A": "Rabha",
+   "B": "Karbi",
+   "C": "Mising",
+   "D": "Garo"
   },
   "answer": "A",
   "answer_text": null,
@@ -258,18 +284,13 @@
   "answer_source": "official_provisional_key",
   "has_visual": false,
   "text_source": "ocr",
-  "page": 1,
+  "page": 3,
   "series": "A",
   "subject": "",
   "topic": "",
   "subtopic": "",
-  "flags": [
-   "options_incomplete",
-   "options_repeat"
-  ],
-  "images": [
-   "images/APSC-AE-WRD-Civil-2025-AE-Civil-WRD-GS-Paper-I-13-2025/q010.webp"
-  ],
+  "flags": [],
+  "images": [],
   "in_site": true
  },
  {
@@ -279,12 +300,12 @@
   "paper": "AE-Civil-WRD-GS-Paper-I-13-2025",
   "q_no": 11,
   "context": null,
-  "question": "This Test Booklet can be carried with you after answering the questions in the prescribed Answer-Sheet.",
+  "question": "Match the following Rivers in List—I with the States in List—II through which they flow :\nList-I:\n  a. Bhima\n  b.Brahmani\n  c. Tlawng\n  d. Ghaggar\nList-II:\n  1. Odisha\n  2. Himachal Pradesh\n  3. Maharashtra\n  4.Mizoram\nChoose the correct answer from the codes given below.",
   "options": {
-   "A": "",
-   "B": "",
-   "C": "",
-   "D": ""
+   "A": "a-2, b-3, c-4, d-1",
+   "B": "a-3, b-2, c-1, d-4",
+   "C": "a-1, b-4, c-2, d-3",
+   "D": "a-3, b-1, c-4, d-2"
   },
   "answer": "D",
   "answer_text": null,
@@ -292,18 +313,14 @@
   "answer_source": "official_provisional_key",
   "has_visual": false,
   "text_source": "ocr",
-  "page": 1,
+  "page": 3,
   "series": "A",
   "subject": "",
   "topic": "",
   "subtopic": "",
-  "flags": [
-   "options_incomplete",
-   "options_repeat"
-  ],
-  "images": [
-   "images/APSC-AE-WRD-Civil-2025-AE-Civil-WRD-GS-Paper-I-13-2025/q011.webp"
-  ],
+  "match": true,
+  "flags": [],
+  "images": [],
   "in_site": true
  },
  {
@@ -313,86 +330,14 @@
   "paper": "AE-Civil-WRD-GS-Paper-I-13-2025",
   "q_no": 12,
   "context": null,
-  "question": "Noncompliance with any of the above instructions will render a candidate liable to penalty as may be\ndeemed fit.",
+  "question": "Which of the following statements are true about agricultural geography?\n(i) It is a sub-discipline of human and economic geography.\n(ii) It is the study of the spatial relationships between humans and agriculture.\n(iii) It deals with allocation, distri-bution and utilization of farming resources.\n(iv) It refers to the spatial distribution and location of agricultural activities on the earth's surface.\nChoose the correct answer from the\ncodes given below.",
   "options": {
-   "A": "",
-   "B": "",
-   "C": "",
-   "D": ""
+   "A": "i), (ii) and (ii) only",
+   "B": "i)(ii)andv only",
+   "C": "ii), (ii) and (v) only",
+   "D": "i)(ii),(ii) and iv)"
   },
   "answer": "B",
-  "answer_text": null,
-  "answer_note": null,
-  "answer_source": "official_provisional_key",
-  "has_visual": false,
-  "text_source": "ocr",
-  "page": 1,
-  "series": "A",
-  "subject": "",
-  "topic": "",
-  "subtopic": "",
-  "flags": [
-   "options_incomplete",
-   "options_repeat"
-  ],
-  "images": [
-   "images/APSC-AE-WRD-Civil-2025-AE-Civil-WRD-GS-Paper-I-13-2025/q012.webp"
-  ],
-  "in_site": true
- },
- {
-  "id": "APSC-AE-WRD-Civil-2025-AE-Civil-WRD-GS-Paper-I-13-2025-Q013",
-  "exam": "APSC-AE-WRD-Civil",
-  "cycle": "2025",
-  "paper": "AE-Civil-WRD-GS-Paper-I-13-2025",
-  "q_no": 13,
-  "context": null,
-  "question": "No rough work is to be done on the OMR Answer-Sheet. You can do the rough work on the space provided in the\nTest Booklet.\nN.B. : There will be negative marking @ O·25 per 1 (one) mark against each wrong answer.\n/16-A\t[ No. of Questions : 100 (?)\n1. The first State in India which has\nmade rooftop rainwater harvesting\nstructure compulsory to all houses\nis\n(?) Kerala\nMeghalaya\nTamil Nadu\nSikkim\n2. The Kulsi river is famous for river\n'dolphins'. The river flows through\nwhich of the following States?\n(A) Assam and Manipur\n(B) Meghalaya and Assam\n(C) Arunachal Pradesh and Assam\n(D) Assam, Manipur and Nagaland\n3. Which of the following is replaced by\nBharatiya Nyaya Sanhita (BNS),\n2023?\n(A) The Indian Evidence Act, 1872\nThe Code of Criminal Procedure\n(C) rPC), 1973\nThe Indian Penal Code, 1860\n(D) The Contempt of Courts Act,\n1971\nEAC/DWR/I/25/8/16-A\n4. Assamese film director Rima Das has\nwon the International Feature Film\nCompetition for Women Directors at\nthe 42nd Internationales Frauen Film\nFest, Germany, 2025 for her film\n(i) Village Rockstars\n(ii) Village Rockstars 2\n(iii) Bulbul Can Sing\n(iv) Tora's Husband\nChoose the correct answer from the\ncodes given below.\n(A) (ii)\n(?) (iii)\n(i) and' (iv)\n((iv)\n5. Arimatta Rampart (Arimatta Garh),\nconstructed by the King Arimatta, is\nsituated near\n(?) Jorhat\nRangia\nPalashbari\nHajo\n6. When were Charaideo Maidams\ndeclared as World Heritage Site by\nUNESCO?\n(A) 21 April, 2024\n31 July, 2023\n26 July, 2024\n24 April, 2025\n7. The blowout at a well in ONGC's oil\nfield occurred on 12th June, 2025.\nThis well is situated at\nDigboi oil field\nDuliajan oil field\nJaysagar oil field\n(D)Rudrasagar (D)Rudrasagar oil field\n8. Which of the following books is/are\nnot written by the former President\nof India, Dr. A. P. J. Abdul Kalam?\n(i) Wings of Fire\n(ii) You are Unique\n(iii) Indomitable Spirit\n(iv) My Country My Life\nChoose the correct answer from the\ncodes given below.\n(A) (iv)\n(?) and (iv)\n)(iii)\n((ii)\n9. 'Lebang Boomani Dance' is a popular\ndance of which State of Northeast\nIndia?\n(?) Nagaland\n(B) Mizoram\nManipur\nTripura\nEAC/DWR/I/25/8/16-A\t3\n10. The 'Jirkedam' is a traditional house\nin Northeast India. To which\ncommunity does it belong?\n(?) Rabha\n(B) Karbi\nMising\nGaro\n11. Match the following Rivers in List—I\nwith the States in List—II through\nwhich they flow :\nList—I\tList—II\na. Bhima\t1. Odisha\nb.Brahmani 2. Himachal Pradesh\nc. Tlawng\t3. Maharashtra\nd. Ghaggar 4. Mizoram\nChoose the correct answer from the\ncodes given below.\n(A) a b c d\n2 3 4 1\n(B) a b c d\n3 2 1 4\n(C) a b c d\n1 4 2 3\n(D) a b c d\n3 1 4 2\n12. Which of the following statements\nare true about agricultural\ngeography?\n(i) It is a sub-discipline of human\nand economic geography.\n(ii) It is the study of the spatial\nrelationships between humans\nand agriculture.\n(iii) It deals with allocation, distri-\nbution and utilization of\nfarming resources.\n(iv) It refers to the spatial\ndistribution and location of\nagricultural activities on the\nearth's surface.\nChoose the correct answer from the\ncodes given below.",
-  "options": {
-   "A": "(i), (ii) and (ii) only",
-   "B": "i)(ii)andv only",
-   "C": "(ii), (ii) and (v) only",
-   "D": "(i)(ii),(ii) and iv)"
-  },
-  "answer": "A",
-  "answer_text": null,
-  "answer_note": null,
-  "answer_source": "official_provisional_key",
-  "has_visual": false,
-  "text_source": "ocr",
-  "page": 1,
-  "series": "A",
-  "subject": "",
-  "topic": "",
-  "subtopic": "",
-  "flags": [
-   "possibly_merged"
-  ],
-  "images": [
-   "images/APSC-AE-WRD-Civil-2025-AE-Civil-WRD-GS-Paper-I-13-2025/q013.webp",
-   "images/APSC-AE-WRD-Civil-2025-AE-Civil-WRD-GS-Paper-I-13-2025/q013-1.webp",
-   "images/APSC-AE-WRD-Civil-2025-AE-Civil-WRD-GS-Paper-I-13-2025/q013-2.webp",
-   "images/APSC-AE-WRD-Civil-2025-AE-Civil-WRD-GS-Paper-I-13-2025/q013-3.webp",
-   "images/APSC-AE-WRD-Civil-2025-AE-Civil-WRD-GS-Paper-I-13-2025/q013-4.webp",
-   "images/APSC-AE-WRD-Civil-2025-AE-Civil-WRD-GS-Paper-I-13-2025/q013-5.webp"
-  ],
-  "in_site": true
- },
- {
-  "id": "APSC-AE-WRD-Civil-2025-AE-Civil-WRD-GS-Paper-I-13-2025-Q014",
-  "exam": "APSC-AE-WRD-Civil",
-  "cycle": "2025",
-  "paper": "AE-Civil-WRD-GS-Paper-I-13-2025",
-  "q_no": 14,
-  "context": null,
-  "question": "Meanders are the features formed by\n(i) oceans\n(ii) glaciers\n(ii) rivers\nivstreams\nChoose the correct answer from the\ncodes given below.",
-  "options": {
-   "A": "(i) and (ii) only",
-   "B": "ii) and (iii) only",
-   "C": "i) and v) only",
-   "D": "(i)(ii),(ii)and (iv)"
-  },
-  "answer": "C",
   "answer_text": null,
   "answer_note": null,
   "answer_source": "official_provisional_key",
@@ -408,18 +353,80 @@
   "in_site": true
  },
  {
+  "id": "APSC-AE-WRD-Civil-2025-AE-Civil-WRD-GS-Paper-I-13-2025-Q013",
+  "exam": "APSC-AE-WRD-Civil",
+  "cycle": "2025",
+  "paper": "AE-Civil-WRD-GS-Paper-I-13-2025",
+  "q_no": 13,
+  "context": null,
+  "question": "Which of the following terminologies is/are associated with monitoring of air pollution?\n(i) Air Quality System (AQS)\n(ii) National Ambient Air Quality Standards (NAAQS)\n(iii) Air Quality Index (AQI)\n(iv Air Quality Control (AQC)\nChoose the correct answer from the\ncodes given below.",
+  "options": {
+   "A": "i), (ii) and (ii) only",
+   "B": ",(iiandvonly",
+   "C": "ii), iii) and iv) only",
+   "D": "i)ii),(iii) and (iv)"
+  },
+  "answer": "A",
+  "answer_text": null,
+  "answer_note": null,
+  "answer_source": "official_provisional_key",
+  "has_visual": false,
+  "text_source": "ocr",
+  "page": 4,
+  "series": "A",
+  "subject": "",
+  "topic": "",
+  "subtopic": "",
+  "flags": [],
+  "images": [],
+  "in_site": true
+ },
+ {
+  "id": "APSC-AE-WRD-Civil-2025-AE-Civil-WRD-GS-Paper-I-13-2025-Q014",
+  "exam": "APSC-AE-WRD-Civil",
+  "cycle": "2025",
+  "paper": "AE-Civil-WRD-GS-Paper-I-13-2025",
+  "q_no": 14,
+  "context": null,
+  "question": "Meanders are the features formed by\n(i) oceans\n(ii) glaciers\n(ii) rivers ivstreams",
+  "options": {
+   "A": "Choose the correct answer from the codes given below.",
+   "B": "i) and (ii) only",
+   "C": "ii) and (iii) only i) and v) only",
+   "D": "i)(ii),(ii)and (iv)"
+  },
+  "answer": "C",
+  "answer_text": null,
+  "answer_note": null,
+  "answer_source": "official_provisional_key",
+  "has_visual": false,
+  "text_source": "ocr",
+  "page": 4,
+  "series": "A",
+  "subject": "",
+  "topic": "",
+  "subtopic": "",
+  "flags": [
+   "match_unverified"
+  ],
+  "images": [
+   "images/APSC-AE-WRD-Civil-2025-AE-Civil-WRD-GS-Paper-I-13-2025/q014.webp"
+  ],
+  "in_site": true
+ },
+ {
   "id": "APSC-AE-WRD-Civil-2025-AE-Civil-WRD-GS-Paper-I-13-2025-Q015",
   "exam": "APSC-AE-WRD-Civil",
   "cycle": "2025",
   "paper": "AE-Civil-WRD-GS-Paper-I-13-2025",
   "q_no": 15,
   "context": null,
-  "question": "In the earth's atmosphere, which of\nthe following air movements is/are\nknown as local wind?\n(i) Monsoon\n(ii) Loo\n(ii) Easterlies\niMistral\nChoose the correct answer from the\ncodes given below.",
+  "question": "In the earth's atmosphere, which of the following air movements is/are known as local wind?\n(i) Monsoon\n(ii) Loo\n(ii) Easterlies iMistral\nChoose the correct answer from the\ncodes given below.",
   "options": {
-   "A": "(ii) only",
+   "A": "ii) only",
    "B": "iv only",
-   "C": "(i) and (ii) only",
-   "D": "(ii)and vonly"
+   "C": "i) and (ii) only",
+   "D": "ii)and vonly"
   },
   "answer": "D",
   "answer_text": null,
@@ -443,12 +450,12 @@
   "paper": "AE-Civil-WRD-GS-Paper-I-13-2025",
   "q_no": 16,
   "context": null,
-  "question": "Match the following Wildlife\nSanctuaries in List-I with their\nGeographic Locations in List—II :\nList-I\tList—II\na.Borail Wildlife 1. Karbi Anglong\nSanctuary\nb. Chakrashila 2. Cachar\nWildlife\nSanctuary\nc. Marat Longri 3. Sonitpur\nWildlife\nSanctuary\nd. Sonai Rupai 4. Kokrajhar and\nWildlife\tDhubri\nSanctuary\nChoose the correct answer from the\ncodes given below.",
+  "question": "Match the following Wildlife Sanctuaries in List-I with their Geographic Locations in List—II :\nList-I:\n  a.Borail Wildlife Sanctuary\n  b. Chakrashila Wildlife Sanctuary\n  c. Marat Longri Wildlife Sanctuary\n  d. Sonai Rupai Wildlife Sanctuary\nList-II:\n  1. Karbi Anglong\n  2. Cachar\n  3. Sonitpur\n  4. Kokrajhar and Dhubri\nChoose the correct answer from the codes given below.",
   "options": {
-   "A": "a b c d 2 4 1 3",
-   "B": "a b c d 3 1 2 4",
-   "C": "a b c d 1 2 4 3",
-   "D": "a b c d 2 3 4 1"
+   "A": "a-2, b-4, c-1, d-3",
+   "B": "a-3, b-1, c-2, d-4",
+   "C": "a-1, b-2, c-4, d-3",
+   "D": "a-2, b-3, c-4, d-1"
   },
   "answer": "A",
   "answer_text": null,
@@ -461,12 +468,9 @@
   "subject": "",
   "topic": "",
   "subtopic": "",
-  "flags": [
-   "layout"
-  ],
-  "images": [
-   "images/APSC-AE-WRD-Civil-2025-AE-Civil-WRD-GS-Paper-I-13-2025/q016.webp"
-  ],
+  "match": true,
+  "flags": [],
+  "images": [],
   "in_site": true
  },
  {
@@ -476,11 +480,11 @@
   "paper": "AE-Civil-WRD-GS-Paper-I-13-2025",
   "q_no": 17,
   "context": null,
-  "question": "Consider the following statements :\n(i) There are two types of Tundra\nbiome—arctic and alpine.\n(ii) The Tundra biome is usually\ntreeless.\n(iii) Tall grasses are common in\nTundra biome.\n(iv) Reptiles and amphibians are\nalmost absent in Tundra biome.\nEAC/DWR/I/25/8/16-A\t5\nWhich of the above statements about\nTundra biome are correct?",
+  "question": "Consider the following statements :\n(i) There are two types of Tundra biome—arctic and alpine.\n(ii) The Tundra biome is usually treeless.\n(iii) Tall grasses are common in Tundra biome.\n(iv) Reptiles and amphibians are almost absent in Tundra biome.\nWhich of the above statements about Tundra biome are correct?",
   "options": {
    "A": "(i) and (ii) only",
-   "B": "(ii) and v only",
-   "C": "(i), (ii) and (iii) only",
+   "B": "ii) and v only",
+   "C": "i), (ii) and (iii) only",
    "D": "(ii)andvonly"
   },
   "answer": "D",
@@ -505,7 +509,7 @@
   "paper": "AE-Civil-WRD-GS-Paper-I-13-2025",
   "q_no": 18,
   "context": null,
-  "question": "Match the following Grasslands in\nList-I with the Continents in List—II\nin which they are found :\nList—I\tList—II\na. Puszta\t1. Australia\nb. Downs\t2 New Zealand\nc. Canterbury 3. South Africa\nd. Veld\t4. Hungary\nChoose the correct answer from the\ncodes given below.",
+  "question": "Match the following Grasslands in\nList-I with the Continents in List—II in which they are found : List-I:\n  a. Puszta\n  b. Downs\n  c. Canterbury\n  d. Veld\nList-II:\n  1. Australia\n  2 New Zealand\n  3.South Africa\n  4. Hungary\nChoose the correct answer from the codes given below.",
   "options": {
    "A": "a b c d 4 3 1 2",
    "B": "a b c p 4 1 2 3",
@@ -523,12 +527,9 @@
   "subject": "",
   "topic": "",
   "subtopic": "",
-  "flags": [
-   "layout"
-  ],
-  "images": [
-   "images/APSC-AE-WRD-Civil-2025-AE-Civil-WRD-GS-Paper-I-13-2025/q018.webp"
-  ],
+  "match": true,
+  "flags": [],
+  "images": [],
   "in_site": true
  },
  {
@@ -538,12 +539,12 @@
   "paper": "AE-Civil-WRD-GS-Paper-I-13-2025",
   "q_no": 19,
   "context": null,
-  "question": "The Brahmaputra, Indus and Sutlej\nare antecedent rivers. Which of the\nfollowing statements are true about\nantecedent rivers?\n(i) The rivers flowed along the\ninitial slope of the Himalayas.\n(ii) The rivers originated before the\nuplift of the Himalayas.\n(iii) The rivers originated after the\nuplift of the Himalayas.\n(ivThe rivers flow by cutting deep\ngorges through the mountains\nthrough which they flow.\nChoose the correct answer from the\ncodes given below.",
+  "question": "The Brahmaputra, Indus and Sutlej are antecedent rivers. Which of the following statements are true about antecedent rivers?\n(i) The rivers flowed along the initial slope of the Himalayas.\n(ii) The rivers originated before the uplift of the Himalayas.\n(iii) The rivers originated after the uplift of the Himalayas. (ivThe rivers flow by cutting deep gorges through the mountains through which they flow.\nChoose the correct answer from the\ncodes given below.",
   "options": {
-   "A": "(i) and (ii) only",
+   "A": "i) and (ii) only",
    "B": "i) and i) only",
-   "C": "(ii) and iv) only",
-   "D": "(i) and v) only"
+   "C": "ii) and iv) only",
+   "D": "i) and v) only"
   },
   "answer": "C",
   "answer_text": null,
@@ -567,12 +568,12 @@
   "paper": "AE-Civil-WRD-GS-Paper-I-13-2025",
   "q_no": 20,
   "context": null,
-  "question": "Identify the correct zones of the\nearth from the options given below :\n(i) Torrid zone\n(ii)Tropical zone\n(iii) Temperate zone\nv Frigid zone\nChoose the correct answer from the\ncodes given below.\n(i),(iii) and iv) only\nii) and iii) only\n(i) and (v) only\n(i)(ii) and(ii) only\nEAC/DWR/I/25/8/16-A\t6",
+  "question": "Identify the correct zones of the earth from the options given below :\n(i) Torrid zone\n(ii)Tropical zone\n(iii) Temperate zone v Frigid zone\nChoose the correct answer from the\ncodes given below.",
   "options": {
-   "A": "",
-   "B": "",
-   "C": "",
-   "D": ""
+   "A": "i),(iii) and iv) only",
+   "B": "ii) and iii) only",
+   "C": "i) and (v) only",
+   "D": "i)(ii) and(ii) only"
   },
   "answer": "A",
   "answer_text": null,
@@ -585,13 +586,8 @@
   "subject": "",
   "topic": "",
   "subtopic": "",
-  "flags": [
-   "options_incomplete",
-   "options_repeat"
-  ],
-  "images": [
-   "images/APSC-AE-WRD-Civil-2025-AE-Civil-WRD-GS-Paper-I-13-2025/q020.webp"
-  ],
+  "flags": [],
+  "images": [],
   "in_site": true
  },
  {
@@ -601,12 +597,12 @@
   "paper": "AE-Civil-WRD-GS-Paper-I-13-2025",
   "q_no": 21,
   "context": null,
-  "question": "The 'Green Belts' are mainly\nassociated with\n(i) protection of forest ecosystem\n(ii) protection of defence areas\n(iii) protection of coastal areas\n(iv) protection of natural environ-\nments\nChoose the correct answer from the\ncodes given below.",
+  "question": "The 'Green Belts' are mainly associated with\n(i) protection of forest ecosystem\n(ii) protection of defence areas\n(iii) protection of coastal areas\n(iv) protection of natural environments\nChoose the correct answer from the\ncodes given below.",
   "options": {
-   "A": "(i) and iv) only",
-   "B": "(ii) and ii) only",
-   "C": "(i), (ii) and v) only",
-   "D": "(i),(ii) and v) only"
+   "A": "i) and iv) only",
+   "B": "ii) and ii) only",
+   "C": "i), (ii) and v) only",
+   "D": "i),(ii) and v) only"
   },
   "answer": "D",
   "answer_text": null,
@@ -630,12 +626,12 @@
   "paper": "AE-Civil-WRD-GS-Paper-I-13-2025",
   "q_no": 22,
   "context": null,
-  "question": "Match the Year of Conference of the\nParties (COP) held by the United\nNations Framework Convention on\nClimate Change (UNFCCC) in List—I\nwith their Host Countries in List—II:\nList-I\tList—II\na. COP 1 (1995)\t1. Canada\nb. COP 11 (2005) 2. Azerbaijan\nc. COP 21 (2015) 3. Germany\nd. COP 29 (2024) 4. France\nChoose the correct answer from the\ncodes given below.",
+  "question": "Match the Year of Conference of the Parties (COP) held by the United Nations Framework Convention on Climate Change (UNFCCC) in List—I with their Host Countries in List—II:\nList-I:\n  a. COP 1 (1995)\n  b. COP 11 (2005)\n  c. COP 21 (2015)\n  d. COP 29 (2024)\nList-II:\n  1. Canada\n  2.Azerbaijan\n  3. Germany\n  4.France\nChoose the correct answer from the codes given below.",
   "options": {
-   "A": "a b c d 3 1 4 2",
-   "B": "B a b c d 1 3 4 2",
-   "C": "a b c d 1 4 2 3",
-   "D": "a b c d 2 1 3 4"
+   "A": "a-3, b-1, c-4, d-2",
+   "B": "a-1, b-3, c-4, d-2",
+   "C": "a-1, b-4, c-2, d-3",
+   "D": "a-2, b-1, c-3, d-4"
   },
   "answer": "A",
   "answer_text": null,
@@ -648,12 +644,9 @@
   "subject": "",
   "topic": "",
   "subtopic": "",
-  "flags": [
-   "layout"
-  ],
-  "images": [
-   "images/APSC-AE-WRD-Civil-2025-AE-Civil-WRD-GS-Paper-I-13-2025/q022.webp"
-  ],
+  "match": true,
+  "flags": [],
+  "images": [],
   "in_site": true
  },
  {
@@ -663,12 +656,12 @@
   "paper": "AE-Civil-WRD-GS-Paper-I-13-2025",
   "q_no": 23,
   "context": null,
-  "question": "The Sustainable Development Goals\n(SDGs) were adopted by the United\nNations in 2015 to address the\nglobal challenges by 2023. Match the\nSDGs in List-I with their areas in\nList—II:\nList—I\tList-II\na. SDG 1\t1. Clean water and\nsanitation\nb. SDG 6\t2. Sustainable cities\nand communities\nC. SDG 11\t3. Climate action\nd. SDG 13\t4. Poverty\nChoose the correct answer from the\ncodes given below.",
+  "question": "The Sustainable Development Goals (SDGs) were adopted by the United Nations in 2015 to address the global challenges by 2023. Match the SDGs in List-I with their areas in List—II:\nList-I:\n  a. SDG 1\n  b. SDG 6\n  C. SDG 11\n  d. SDG 13\nList-II:\n  1. Clean water and sanitation\n  2. Sustainable cities and communities\n  3. Climate action\n  4. Poverty\nChoose the correct answer from the codes given below.",
   "options": {
-   "A": "a b c d 1 3 4 2",
-   "B": "a b c d 4 1 2 3",
-   "C": "a b c d 3 4 2 1",
-   "D": "a b c d 2 1 4 3"
+   "A": "a-1, b-3, c-4, d-2",
+   "B": "a-4, b-1, c-2, d-3",
+   "C": "a-3, b-4, c-2, d-1",
+   "D": "a-2, b-1, c-4, d-3"
   },
   "answer": "B",
   "answer_text": null,
@@ -681,12 +674,9 @@
   "subject": "",
   "topic": "",
   "subtopic": "",
-  "flags": [
-   "layout"
-  ],
-  "images": [
-   "images/APSC-AE-WRD-Civil-2025-AE-Civil-WRD-GS-Paper-I-13-2025/q023.webp"
-  ],
+  "match": true,
+  "flags": [],
+  "images": [],
   "in_site": true
  },
  {
@@ -696,11 +686,11 @@
   "paper": "AE-Civil-WRD-GS-Paper-I-13-2025",
   "q_no": 24,
   "context": null,
-  "question": "Climate Action Tracker (CAT), an\nindependent scientific project to\nmonitor greenhouse gas emissions,\nis collectively developed by which of\nthe following organizations?\n(i) National Aeronautics and Space\nAdministration\n(ii) New-Climate Institute\n(iii) Climate Analytics\n(iv) National Oceanic and Atmos-\npheric Administration\nEAC/DWR/I/25/8/16-A\t7\nChoose the correct answer from the\ncodes given below.",
+  "question": "Climate Action Tracker (CAT), an independent scientific project to monitor greenhouse gas emissions, is collectively developed by which of the following organizations?\n(i) National Aeronautics and Space Administration\n(ii) New-Climate Institute\n(iii) Climate Analytics\n(iv) National Oceanic and Atmos-pheric Administration\nChoose the correct answer from the\ncodes given below.",
   "options": {
-   "A": "(i) and (iv) only",
-   "B": "(ii) and ii) only",
-   "C": "(iii) and v) only",
+   "A": "i) and (iv) only",
+   "B": "ii) and ii) only",
+   "C": "iii) and v) only",
    "D": "(i),(ii)andiv)"
   },
   "answer": "B",
@@ -725,12 +715,12 @@
   "paper": "AE-Civil-WRD-GS-Paper-I-13-2025",
   "q_no": 25,
   "context": null,
-  "question": "According to the Plastic Waste\nManagement Amendment Rules,\n2021witheffect from 31st\nDecember, 2022, which of the\nfollowing are true?\n(i) The thickness of plastic carry\nbags has been increased from\n50 to 120 microns\n(ii) Reuse of plastic carry bags due\nto increase in thickness\n(ii) The thickness of plastic carry\nbags has been increased from\n50 to 76 microns\n(iv) Discard the plastic carry bags\ndue to increase in thickness\nChoose the correct answer from the\ncodes given below :",
+  "question": "According to the Plastic Waste Management Amendment Rules, 2021witheffect from 31st December, 2022, which of the following are true?\n(i) The thickness of plastic carry bags has been increased from 50 to 120 microns\n(ii) Reuse of plastic carry bags due to increase in thickness\n(ii) The thickness of plastic carry bags has been increased from 50 to 76 microns\n(iv) Discard the plastic carry bags due to increase in thickness\nChoose the correct answer from the\ncodes given below :",
   "options": {
-   "A": "(i) and ii) only",
+   "A": "i) and ii) only",
    "B": "and (ii) only",
-   "C": "(i) (ii) and (iii) only",
-   "D": "(ii),(iii)andiv only"
+   "C": "i) (ii) and (iii) only",
+   "D": "ii),(iii)andiv only"
   },
   "answer": "A",
   "answer_text": null,
@@ -754,12 +744,12 @@
   "paper": "AE-Civil-WRD-GS-Paper-I-13-2025",
   "q_no": 26,
   "context": null,
-  "question": "Which of the following international\nplatforms are associated with the\ngenesis and implementation of\nthe concept of 'sustainable\ndevelopment?\n(i) The United Nations Conference\non Human Environment (1972)\n(ii) The World Commission on\nEnvironment and Development\n(1987)\n(iii) The Earth Summit (1992)\n(iv) The United Nations General\nAssembly (2015)\nChoose the correct answer from the\ncodes given below.",
+  "question": "Which of the following international platforms are associated with the genesis and implementation of the concept of 'sustainable development?\n(i) The United Nations Conference on Human Environment (1972)\n(ii) The World Commission on Environment and Development (1987)\n(iii) The Earth Summit (1992)\n(iv) The United Nations General Assembly (2015)\nChoose the correct answer from the\ncodes given below.",
   "options": {
-   "A": "(i) and (ii) only",
+   "A": "i) and (ii) only",
    "B": "ii) and (iii) only",
-   "C": "(ii) andiv) only",
-   "D": "(i),(ii), (ii) and (iv)"
+   "C": "ii) andiv) only",
+   "D": "i),(ii), (ii) and (iv)"
   },
   "answer": "B",
   "answer_text": null,
@@ -783,12 +773,12 @@
   "paper": "AE-Civil-WRD-GS-Paper-I-13-2025",
   "q_no": 27,
   "context": null,
-  "question": "Which of the following statements\nare true about Environmental\nImpact Assessment (EIA) and\nStrategic Environmental Assessment\n(SEA)?\nEIA deals with specific project\nwhile SEA focuses on the\nenvironmental\timpacts\nassociated with a program, plan\nor policy.\n(ii) Both EIA and SEA are essential\nin the European Union.\nEAC/DWR/I/25/8/16-A\n(iii EIA is mandatory but SEA is\nnot mandatory in India.\n(iv) SEA does not focus on public\nand stakeholder participations.\nChoose the correct answer from the\ncodes given below.",
+  "question": "Which of the following statements are true about Environmental Impact Assessment (EIA) and Strategic Environmental Assessment (SEA)? EIA deals with specific project while SEA focuses on the environmental impacts associated with a program, plan or policy.\n(ii) Both EIA and SEA are essential in the European Union. (iii EIA is mandatory but SEA is not mandatory in India.\n(iv) SEA does not focus on public and stakeholder participations.\nChoose the correct answer from the\ncodes given below.",
   "options": {
    "A": "(), (ii) and (ii) only",
-   "B": "((ii)and vonly",
+   "B": "(ii)and vonly",
    "C": "ii),(ii) and iv only",
-   "D": "(i),(ii),(ii) and (iv)"
+   "D": "i),(ii),(ii) and (iv)"
   },
   "answer": "A",
   "answer_text": null,
@@ -812,12 +802,12 @@
   "paper": "AE-Civil-WRD-GS-Paper-I-13-2025",
   "q_no": 28,
   "context": null,
-  "question": "The term 'green muffler' refers to a\nmethod of\n(i) reducing noise pollution\n(ii) reducing air pollution\n(iii planting Ashoka and Neem\nplants to absorb sound\n(iv) planting Neem and Bamboo\nplants to absorb air pollutants\nChoose the correct answer from the\ncodes given below.",
+  "question": "The term 'green muffler' refers to a method of\n(i) reducing noise pollution\n(ii) reducing air pollution\n(iii planting Ashoka and Neem plants to absorb sound\n(iv) planting Neem and Bamboo plants to absorb air pollutants\nChoose the correct answer from the\ncodes given below.",
   "options": {
-   "A": "(i) and (ii) only",
-   "B": "(i) and i) only",
-   "C": "(ii) and (iii) only",
-   "D": "(i) and (iv) only"
+   "A": "i) and (ii) only",
+   "B": "i) and i) only",
+   "C": "ii) and (iii) only",
+   "D": "i) and (iv) only"
   },
   "answer": "B",
   "answer_text": null,
@@ -841,12 +831,12 @@
   "paper": "AE-Civil-WRD-GS-Paper-I-13-2025",
   "q_no": 29,
   "context": null,
-  "question": "The Kyoto Protocol (2008-2012)\nintroduced three flexible market\nmechanisms to reduce greenhouse\ngas (GHG) emissions globally. Which\nof the following mechanisms allow a\ncountry to invest in a project to\nreduce GHG emissions?\n(i) Joint implementation\n(ii) Carbon trading scheme\n(iii) Clean development mechanism\n(iv) International emissions trading\nChoose the correct answer from the\ncodes given below.",
+  "question": "The Kyoto Protocol (2008-2012) introduced three flexible market mechanisms to reduce greenhouse gas (GHG) emissions globally. Which of the following mechanisms allow a country to invest in a project to reduce GHG emissions?\n(i) Joint implementation\n(ii) Carbon trading scheme\n(iii) Clean development mechanism\n(iv) International emissions trading\nChoose the correct answer from the\ncodes given below.",
   "options": {
    "A": ",(ii) and (iii) only",
    "B": "(ii)andvonly",
-   "C": "(i),(iii) and (iv) only",
-   "D": "(ii),iii) and v) only"
+   "C": "i),(iii) and (iv) only",
+   "D": "ii),iii) and v) only"
   },
   "answer": "C",
   "answer_text": null,
@@ -870,12 +860,12 @@
   "paper": "AE-Civil-WRD-GS-Paper-I-13-2025",
   "q_no": 30,
   "context": null,
-  "question": "According to the Noise Pollution\n(Regulation and Control) Rules,\n2000, in India, the noise limits\n(dB = decibel) in residential area are\nand\n(i) 50 dB during daytime\n(ii) 60 dB during nighttime\n(iii) 55 dB during daytime\n(iv) 45 dB during nighttime\nChoose the correct answer from the\ncodes given below.\n(i) and (ii) only\n()andiv only\n(ii) ad iii) only\n(iii andvonly\nEAC/DWR/I/25/8/16-A\t9",
+  "question": "According to the Noise Pollution (Regulation and Control) Rules, 2000, in India, the noise limits (dB = decibel) in residential area are and\n(i) 50 dB during daytime\n(ii) 60 dB during nighttime\n(iii) 55 dB during daytime\n(iv) 45 dB during nighttime\nChoose the correct answer from the\ncodes given below.",
   "options": {
-   "A": "",
-   "B": "",
-   "C": "",
-   "D": ""
+   "A": "i) and (ii) only",
+   "B": "andiv only",
+   "C": "ii) ad iii) only",
+   "D": "iii andvonly"
   },
   "answer": "D",
   "answer_text": null,
@@ -889,13 +879,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete",
-   "options_repeat",
    "math"
   ],
-  "images": [
-   "images/APSC-AE-WRD-Civil-2025-AE-Civil-WRD-GS-Paper-I-13-2025/q030.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -905,12 +891,12 @@
   "paper": "AE-Civil-WRD-GS-Paper-I-13-2025",
   "q_no": 31,
   "context": null,
-  "question": "Some of the highly flood-prone river\nbasins are listed below :\n(i) The Brahmaputra\n(ii) The Ganges\n(iii The Indus\n(iv) The Narmada\nChoose the correct sequence of\ndescending order of intensity of\nflooding in the river basins from the\nfollowing codes.\n(i)(ii),(iiiiv)\n(iii)ii))v)\n(ii),),(iii),v)\n(ii),(i),(v),(ii",
+  "question": "Some of the highly flood-prone river basins are listed below :\n(i) The Brahmaputra\n(ii) The Ganges (iii The Indus\n(iv) The Narmada\nChoose the correct sequence of descending order of intensity of flooding in the river basins from the following codes.\n(i)(ii),(iiiiv)\n(iii)ii))v)\n(ii),),(iii),v)\n(ii),(i),(v),(ii\n32. Which of the following methods and approaches is/are used to estimate floods?\n(i) Flood routing\n(ii) Flood frequency analysis\n(iii) Unit hydrograph\n(iv) Watershed models\nChoose the correct answer from the\ncodes given below.\n)(ii) only",
   "options": {
-   "A": "",
-   "B": "",
-   "C": "",
-   "D": ""
+   "A": "ii) and ii) only",
+   "B": "ii), (iii) and v) only",
+   "C": "i)(ii),(iii)and(v)",
+   "D": "9 [ P.T.O."
   },
   "answer": "A",
   "answer_text": null,
@@ -924,8 +910,7 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete",
-   "options_repeat"
+   "match_unverified"
   ],
   "images": [
    "images/APSC-AE-WRD-Civil-2025-AE-Civil-WRD-GS-Paper-I-13-2025/q031.webp"
@@ -968,11 +953,11 @@
   "paper": "AE-Civil-WRD-GS-Paper-I-13-2025",
   "q_no": 33,
   "context": null,
-  "question": "Which of the following are earth\nembankments that help in the\nprotection from floods?\n(i) Levee\n(ii) Groyne\n(ii) Guide banks\nv Dyke\nChoose the correct answer from the\ncodes given below.",
+  "question": "Which of the following are earth embankments that help in the protection from floods?\n(i) Levee\n(ii) Groyne\n(ii) Guide banks",
   "options": {
-   "A": "(i) and (ii) only",
-   "B": "(i) and (iii) only",
-   "C": "ii) and iv) only",
+   "A": "v Dyke Choose the correct answer from the codes given below.",
+   "B": "i) and (ii) only",
+   "C": "i) and (iii) only ii) and iv) only",
    "D": "and v only"
   },
   "answer": "D",
@@ -986,8 +971,12 @@
   "subject": "",
   "topic": "",
   "subtopic": "",
-  "flags": [],
-  "images": [],
+  "flags": [
+   "match_unverified"
+  ],
+  "images": [
+   "images/APSC-AE-WRD-Civil-2025-AE-Civil-WRD-GS-Paper-I-13-2025/q033.webp"
+  ],
   "in_site": true
  },
  {
@@ -997,12 +986,12 @@
   "paper": "AE-Civil-WRD-GS-Paper-I-13-2025",
   "q_no": 34,
   "context": null,
-  "question": "Coastal Risk Index (CRI) and Coastal\nVulnerability Index (CVI) are the\ntools to measure\n(i) coastal flooding\n(ii) marine biodiversity\n(iii coastal erosion\n(iv) rise in sea level\nChoose the correct answer from the\ncodes given below.",
+  "question": "Coastal Risk Index (CRI) and Coastal Vulnerability Index (CVI) are the tools to measure\n(i) coastal flooding\n(ii) marine biodiversity (iii coastal erosion\n(iv) rise in sea level\nChoose the correct answer from the\ncodes given below.",
   "options": {
-   "A": "(i), (ii) and (ii) only",
-   "B": "(i)(ii) and iv) only",
-   "C": "(i),(ii) and v) only",
-   "D": "(i),(ii), (ii) and (iv)"
+   "A": "i), (ii) and (ii) only",
+   "B": "i)(ii) and iv) only",
+   "C": "i),(ii) and v) only",
+   "D": "i),(ii), (ii) and (iv)"
   },
   "answer": "C",
   "answer_text": null,
@@ -1026,12 +1015,12 @@
   "paper": "AE-Civil-WRD-GS-Paper-I-13-2025",
   "q_no": 35,
   "context": null,
-  "question": "Which of the following are non-\nprecipitation floods?\n(i) Urban flood\n(ii) Flash flood\n(ii Coastal flood\n(iv Ice jam flood\nEAC/DWR/I/25/8/16-A\nChoose the correct answer from the\ncodes given below.",
+  "question": "Which of the following are non-precipitation floods?\n(i) Urban flood\n(ii) Flash flood (ii Coastal flood (iv Ice jam flood",
   "options": {
-   "A": "(i) and (ii) only",
-   "B": "ii) and i) only",
-   "C": "(iii) and iv) only",
-   "D": "(i)andiv) only"
+   "A": "Choose the correct answer from the codes given below.",
+   "B": "i) and (ii) only ii) and i) only",
+   "C": "iii) and iv) only",
+   "D": "i)andiv) only"
   },
   "answer": "C",
   "answer_text": null,
@@ -1044,8 +1033,12 @@
   "subject": "",
   "topic": "",
   "subtopic": "",
-  "flags": [],
-  "images": [],
+  "flags": [
+   "match_unverified"
+  ],
+  "images": [
+   "images/APSC-AE-WRD-Civil-2025-AE-Civil-WRD-GS-Paper-I-13-2025/q035.webp"
+  ],
   "in_site": true
  },
  {
@@ -1055,12 +1048,12 @@
   "paper": "AE-Civil-WRD-GS-Paper-I-13-2025",
   "q_no": 36,
   "context": null,
-  "question": "What are the major causes of\nflooding?\n(i) Urban development\n(ii) Climate patterns\n(ii) Flood zoning\nFlood barriers\nChoose the correct answer from the\ncodes given below.",
+  "question": "What are the major causes of flooding?\n(i) Urban development\n(ii) Climate patterns",
   "options": {
-   "A": "i) and (ii) only",
-   "B": "(ii) and ii) only",
-   "C": "(i),(ii) and v) only",
-   "D": "(ii),(iii) and v) only"
+   "A": "ii) Flood zoning Flood barriers Choose the correct answer from the codes given below. i) and (ii) only",
+   "B": "ii) and ii) only",
+   "C": "i),(ii) and v) only",
+   "D": "ii),(iii) and v) only"
   },
   "answer": "A",
   "answer_text": null,
@@ -1073,8 +1066,12 @@
   "subject": "",
   "topic": "",
   "subtopic": "",
-  "flags": [],
-  "images": [],
+  "flags": [
+   "match_unverified"
+  ],
+  "images": [
+   "images/APSC-AE-WRD-Civil-2025-AE-Civil-WRD-GS-Paper-I-13-2025/q036.webp"
+  ],
   "in_site": true
  },
  {
@@ -1084,12 +1081,12 @@
   "paper": "AE-Civil-WRD-GS-Paper-I-13-2025",
   "q_no": 37,
   "context": null,
-  "question": "Which of the following organizations\nare directly associated with flood\nmanagement in Assam?\n(i) The Assam State Disaster\nManagement Authority\n(ii)The Water Resources Department\nof the Government of Assam\n(ii) The Flood and River Erosion\nManagement Agency of Assam\n(iv) The North Eastern Council\nChoose the correct answer from the\ncodes given below.",
+  "question": "Which of the following organizations are directly associated with flood management in Assam?\n(i) The Assam State Disaster Management Authority\n(ii)The Water Resources Department of the Government of Assam",
   "options": {
-   "A": "(i) and ii) only",
-   "B": "(i) and (iii) only",
-   "C": "i), (ii) and (iii) only",
-   "D": "ii),(ii)and vonly"
+   "A": "ii) The Flood and River Erosion Management Agency of Assam",
+   "B": "iv) The North Eastern Council Choose the correct answer from the codes given below.",
+   "C": "i) and ii) only",
+   "D": "i) and (iii) only i), (ii) and (iii) only ii),(ii)and vonly"
   },
   "answer": "C",
   "answer_text": null,
@@ -1102,8 +1099,12 @@
   "subject": "",
   "topic": "",
   "subtopic": "",
-  "flags": [],
-  "images": [],
+  "flags": [
+   "match_unverified"
+  ],
+  "images": [
+   "images/APSC-AE-WRD-Civil-2025-AE-Civil-WRD-GS-Paper-I-13-2025/q037.webp"
+  ],
   "in_site": true
  },
  {
@@ -1113,10 +1114,10 @@
   "paper": "AE-Civil-WRD-GS-Paper-I-13-2025",
   "q_no": 38,
   "context": null,
-  "question": "Consider the following statements :\ni) Asiatic lion is naturally found\nin India only.\n(ii) Double-humped camel\nnaturally found in India only.\n(iii) One-horned rhinoceros is\nnaturally found in India only.\nWhich of the statements given above\nis/are correct?",
+  "question": "Consider the following statements :\ni) Asiatic lion is naturally found in India only.\n(ii) Double-humped camel naturally found in India only.\n(iii) One-horned rhinoceros is naturally found in India only.\nWhich of the statements given above is/are correct?",
   "options": {
    "A": "(i) only",
-   "B": "(ii) only",
+   "B": "ii) only",
    "C": "i) and (ii) only",
    "D": "i)(ii) and (iii)"
   },
@@ -1142,46 +1143,12 @@
   "paper": "AE-Civil-WRD-GS-Paper-I-13-2025",
   "q_no": 39,
   "context": null,
-  "question": "Which of the following methods use\nheight information to identify the\nareas prone to a flooding?\n(i) Satellite and radar images\n(ii) Flood maps\n(ii) Floodplain hydraulic models\n(iv) River gauging stations\nChoose the correct answer from the\ncodes given below.\n(i) and (ii) only\ni) and i) only\n(ii) and (iii) only\n(i)(ii),(ii) and (iv)\nEAC/DWR/I/25/8/16-A",
+  "question": "Which of the following methods use height information to identify the areas prone to a flooding?\n(i) Satellite and radar images\n(ii) Flood maps\n(ii) Floodplain hydraulic models\n(iv) River gauging stations\nChoose the correct answer from the\ncodes given below.",
   "options": {
-   "A": "",
-   "B": "",
-   "C": "",
-   "D": ""
-  },
-  "answer": "C",
-  "answer_text": null,
-  "answer_note": null,
-  "answer_source": "official_provisional_key",
-  "has_visual": false,
-  "text_source": "ocr",
-  "page": 11,
-  "series": "A",
-  "subject": "",
-  "topic": "",
-  "subtopic": "",
-  "flags": [
-   "options_incomplete",
-   "options_repeat"
-  ],
-  "images": [
-   "images/APSC-AE-WRD-Civil-2025-AE-Civil-WRD-GS-Paper-I-13-2025/q039.webp"
-  ],
-  "in_site": true
- },
- {
-  "id": "APSC-AE-WRD-Civil-2025-AE-Civil-WRD-GS-Paper-I-13-2025-Q040",
-  "exam": "APSC-AE-WRD-Civil",
-  "cycle": "2025",
-  "paper": "AE-Civil-WRD-GS-Paper-I-13-2025",
-  "q_no": 40,
-  "context": null,
-  "question": "Which of the following statements\nrefer to an ablation zone?\n(i) A region where there is a net\nremoval of glacier.\n(ii) A region where there is a net\nformation of glacier.\n(iii) A region where there is no\nglacier or ice sheets or snow.\n(iv) A region where glacier or ice\nsheets are lost by melting and\nevaporation or due to wind and\navalanche.\nChoose the correct answer from the\ncodes given below.",
-  "options": {
-   "A": "(i) and (iii) only",
-   "B": "(ii) and ii) only",
-   "C": "(i) and iv) only",
-   "D": "(i)(ii),(ii) and iv)"
+   "A": "i) and (ii) only",
+   "B": "i) and i) only",
+   "C": "ii) and (iii) only",
+   "D": "i)(ii),(ii) and (iv)"
   },
   "answer": "C",
   "answer_text": null,
@@ -1196,6 +1163,39 @@
   "subtopic": "",
   "flags": [],
   "images": [],
+  "in_site": true
+ },
+ {
+  "id": "APSC-AE-WRD-Civil-2025-AE-Civil-WRD-GS-Paper-I-13-2025-Q040",
+  "exam": "APSC-AE-WRD-Civil",
+  "cycle": "2025",
+  "paper": "AE-Civil-WRD-GS-Paper-I-13-2025",
+  "q_no": 40,
+  "context": null,
+  "question": "Which of the following statements refer to an ablation zone?\n(i) A region where there is a net removal of glacier.\n(ii) A region where there is a net formation of glacier.\n(iii) A region where there is no glacier or ice sheets or snow.\n(iv) A region where glacier or ice sheets are lost by melting and evaporation or due to wind and avalanche.\nChoose the correct answer from the\ncodes given below.\n(i) and (iii) only\n(ii) and ii) only\n(i) and iv) only\n(i)(ii),(ii) and iv)\n41. The Northeast India is one of the six most seismically active regions of the world. The other regions are\n(i) Mexico\n(ii) Taiwan iiCalifornia\niv) Syria\nChoose the correct answer from the\ncodes given below.",
+  "options": {
+   "A": "i) and (ii) only ii)and iv)only",
+   "B": "i), (ii) and (ii) only",
+   "C": "ii), (iii) and v only",
+   "D": "11 [ P.T.O."
+  },
+  "answer": "C",
+  "answer_text": null,
+  "answer_note": null,
+  "answer_source": "official_provisional_key",
+  "has_visual": false,
+  "text_source": "ocr",
+  "page": 11,
+  "series": "A",
+  "subject": "",
+  "topic": "",
+  "subtopic": "",
+  "flags": [
+   "match_unverified"
+  ],
+  "images": [
+   "images/APSC-AE-WRD-Civil-2025-AE-Civil-WRD-GS-Paper-I-13-2025/q040.webp"
+  ],
   "in_site": true
  },
  {
@@ -1234,10 +1234,10 @@
   "paper": "AE-Civil-WRD-GS-Paper-I-13-2025",
   "q_no": 42,
   "context": null,
-  "question": "Which of the following represent(s)\nan intensity scale for measurement\nof earthquake?\n(i) Rossi-Forel scale\n(ii) Richter scale\n(ii) Modified Mercalli intensity scale\n(iv Pauling scale\nChoose the correct answer from the\ncodes given below.",
+  "question": "Which of the following represent(s) an intensity scale for measurement of earthquake?\n(i) Rossi-Forel scale\n(ii) Richter scale\n(ii) Modified Mercalli intensity scale (iv Pauling scale\nChoose the correct answer from the\ncodes given below.",
   "options": {
    "A": "(i) and (ii) only",
-   "B": "(ii) only",
+   "B": "ii) only",
    "C": "(ii) only",
    "D": "ii)and v) only"
   },
@@ -1252,12 +1252,8 @@
   "subject": "",
   "topic": "",
   "subtopic": "",
-  "flags": [
-   "options_repeat"
-  ],
-  "images": [
-   "images/APSC-AE-WRD-Civil-2025-AE-Civil-WRD-GS-Paper-I-13-2025/q042.webp"
-  ],
+  "flags": [],
+  "images": [],
   "in_site": true
  },
  {
@@ -1267,12 +1263,12 @@
   "paper": "AE-Civil-WRD-GS-Paper-I-13-2025",
   "q_no": 43,
   "context": null,
-  "question": "Which of the following agencies\nare associated with disaster\nmanagement in India?\n(i) The Ministry of Environment,\nForest and Climate Change\n(MoEFCC)\n(ii) The National Disaster Response\nForce (NDRF)\nii) The National Executive\nCommittee (NEC)\n(iv) The National Disaster Manage-\nment Authority (NDMA)\nChoose the correct answer from the\ncodes given below.\n(i), (ii) and (iv) only\n(i), (ii) and (ii) only\n(i), (ii), (ii) and (iv)\n(ii), (iii) and (v) only\nEAC/DWR/I/25/8/16-A\t12\n44. Match the worldwide terminologies\nin List-I with their names in\ndifferent regions of the world in\nList-II :\nList—I\tList—II\na. Typhoon\t1. Guinea lands\nof West Africa\nand Southern\nUSA\nb. Hurricane\t2. China Sea and\nPacific Ocean\nc. Tornado\t3. Northwestern\nAustralia\nd.Willy-Willy\t4. Caribbean Sea\nand Atlantic\nOcean\nChoose the correct answer from the\ncodes given below.",
+  "question": "Which of the following agencies are associated with disaster management in India?\n(i) The Ministry of Environment, Forest and Climate Change (MoEFCC)\n(ii) The National Disaster Response Force (NDRF)\nii) The National Executive Committee (NEC)\n(iv) The National Disaster Management Authority (NDMA)\nChoose the correct answer from the\ncodes given below.",
   "options": {
-   "A": "a b c d 2 4 1 3",
-   "B": "a b c d 3 1 2 4",
-   "C": "a b c d 1 2 4 3",
-   "D": "a b c d 2 3 4 1"
+   "A": "i), (ii) and (iv) only",
+   "B": "i), (ii) and (ii) only",
+   "C": "i), (ii), (ii) and (iv)",
+   "D": "ii), (iii) and (v) only"
   },
   "answer": "D",
   "answer_text": null,
@@ -1285,13 +1281,38 @@
   "subject": "",
   "topic": "",
   "subtopic": "",
-  "flags": [
-   "layout"
-  ],
-  "images": [
-   "images/APSC-AE-WRD-Civil-2025-AE-Civil-WRD-GS-Paper-I-13-2025/q043.webp",
-   "images/APSC-AE-WRD-Civil-2025-AE-Civil-WRD-GS-Paper-I-13-2025/q043-1.webp"
-  ],
+  "flags": [],
+  "images": [],
+  "in_site": true
+ },
+ {
+  "id": "APSC-AE-WRD-Civil-2025-AE-Civil-WRD-GS-Paper-I-13-2025-Q044",
+  "exam": "APSC-AE-WRD-Civil",
+  "cycle": "2025",
+  "paper": "AE-Civil-WRD-GS-Paper-I-13-2025",
+  "q_no": 44,
+  "context": null,
+  "question": "Match the worldwide terminologies in List-I with their names in different regions of the world in List-II :\nList-I:\n  a. Typhoon\n  b. Hurricane\n  c. Tornado\n  d.Willy-Willy\nList-II:\n  1. Guinea lands of West Africa and Southern USA\n  2. China Sea and Pacific Ocean\n  3. Northwestern Australia\n  4. Caribbean Sea and Atlantic Ocean\nChoose the correct answer from the codes given below.",
+  "options": {
+   "A": "a-2, b-4, c-1, d-3",
+   "B": "a-3, b-1, c-2, d-4",
+   "C": "a-1, b-2, c-4, d-3",
+   "D": "a-2, b-3, c-4, d-1"
+  },
+  "answer": "A",
+  "answer_text": null,
+  "answer_note": null,
+  "answer_source": "official_provisional_key",
+  "has_visual": false,
+  "text_source": "ocr",
+  "page": 12,
+  "series": "A",
+  "subject": "",
+  "topic": "",
+  "subtopic": "",
+  "match": true,
+  "flags": [],
+  "images": [],
   "in_site": true
  },
  {
@@ -1334,12 +1355,12 @@
   "paper": "AE-Civil-WRD-GS-Paper-I-13-2025",
   "q_no": 46,
   "context": null,
-  "question": "A tsunami is a catastrophic ocean\nwave primarily caused by\n(i) hurricane\n(ii) volcanic eruptions\n(iii earthquakes\n(iv undersea landslides\nChoose the correct answer from the\ncodes given below.",
+  "question": "A tsunami is a catastrophic ocean wave primarily caused by\n(i) hurricane\n(ii) volcanic eruptions\n(iii earthquakes\n(iv undersea landslides\nChoose the correct answer from the\ncodes given below.",
   "options": {
-   "A": "(i), (ii) and (iv) only",
-   "B": "(i),(ii) and iv only",
-   "C": "(ii), (ii) and iv) only",
-   "D": "(i)(ii),(ii)and(iv)"
+   "A": "i), (ii) and (iv) only",
+   "B": "i),(ii) and iv only",
+   "C": "ii), (ii) and iv) only",
+   "D": "i)(ii),(ii)and(iv)"
   },
   "answer": "C",
   "answer_text": null,
@@ -1363,12 +1384,12 @@
   "paper": "AE-Civil-WRD-GS-Paper-I-13-2025",
   "q_no": 47,
   "context": null,
-  "question": "The tropical cyclone Remal, the first\ncyclonic storm of the 2024 North\nIndian Ocean cyclone season, mainly\naffected\n(i) West Bengal\n(ii) Odisha\n(iii Assam\n(iv Mizoram\nChoose the correct answer from the\ncodes given below.\n(i), (ii) and iv) only\n(i),(ii) and v) only\n(ii),(iii) and v) only\n(i)(ii),(ii)andiv)\nEAC/DWR/I/25/8/16-A",
+  "question": "The tropical cyclone Remal, the first cyclonic storm of the 2024 North Indian Ocean cyclone season, mainly affected\n(i) West Bengal\n(ii) Odisha\n(iii Assam\n(iv Mizoram\nChoose the correct answer from the\ncodes given below.\n(i), (ii) and iv) only\n(i),(ii) and v) only\n(ii),(iii) and v) only\n(i)(ii),(ii)andiv)\n48. Considering the Assam Flood Hazard Atlas, IS Code 8835 : 1978 stipulates that the drains are broadly classified into the following categories according to the purpose for which these are constructed. Match the following List :\nTypes of Purpose of Construction Drains\na. Cunnette 1. A small drain constructed in the bed of main drain at level lower than the normal bed levels of the main drain of carrying\ndischarge without allowing it to spread across the entire section of the main drain\nb. Link 2. Subcatchment into the drains outfall drain\nc. Outfall 3. To drain the water by drains connecting borrow pits along roads, railway lines, etc.\nd. Ditch 4. Drains into a nullah or a drains river from a particular catchment.\nChoose the correct answer from the\ncodes given below.\n(A) a b c d 2 3 4 1",
   "options": {
-   "A": "",
-   "B": "",
-   "C": "",
-   "D": ""
+   "A": "a b c d 1 4 3 2",
+   "B": "a b c d 1 2 4 3",
+   "C": "a b c d 3 4 2 1",
+   "D": "13 [ P.T.O."
   },
   "answer": "B",
   "answer_text": null,
@@ -1382,8 +1403,7 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete",
-   "options_repeat"
+   "match_unverified"
   ],
   "images": [
    "images/APSC-AE-WRD-Civil-2025-AE-Civil-WRD-GS-Paper-I-13-2025/q047.webp"
@@ -1397,12 +1417,12 @@
   "paper": "AE-Civil-WRD-GS-Paper-I-13-2025",
   "q_no": 48,
   "context": null,
-  "question": "Considering the Assam Flood Hazard\nAtlas, IS Code 8835 : 1978 stipulates\nthat the drains are broadly classified\ninto the following categories\naccording to the purpose for which\nthese are constructed. Match the\nfollowing List :\nTypes of Purpose of Construction\nDrains\na. Cunnette 1. A small drain constructed\nin the bed of main drain at\nlevel lower than the\nnormal bed levels of the\nmain drain of carrying\nnon-monsoon/seepage\ndischarge\twithout\nallowing it to spread\nacross the entire section\nof the main drain\nb. Link 2. Subcatchment into the\ndrains\toutfall drain\nc. Outfall 3. To drain the water by\ndrains\tconnecting borrow pits\nalong roads, railway lines,\netc.\nd. Ditch 4. Drains into a nullah or a\ndrains\triver from a particular\ncatchment.\nChoose the correct answer from the\ncodes given below.",
+  "question": "Considering the Assam Flood Hazard\nAtlas, IS Code 8835 : 1978 stipulates\nthat the drains are broadly classified\ninto the following categories\naccording to the purpose for which\nthese are constructed. Match the\nfollowing List :\nTypes of Purpose of Construction\nDrains\nList-I:\n  a. Cunnette discharge\n  b. Link drains\n  c. Outfall drains\n  d. Ditch\nList-II:\n  1. A small drain constructed in the bed of main drain at level lower than the normal bed levels of the main drain of carrying non-monsoon/seepage without allowing it to spread across the entire section of the main drain\n  2. Subcatchment into the outfall drain\n  3. To drain the water by connecting borrow pits along roads, railway lines, etc.\n  4. Drains into a nullah or a\ndrains\triver from a particular\ncatchment.\nChoose the correct answer from the\ncodes given below.",
   "options": {
-   "A": "a b c d 2 3 4 1",
-   "B": "a b c d 1 4 3 2",
-   "C": "a b c d 1 2 4 3",
-   "D": "a b c d 3 4 2 1"
+   "A": "a-2, b-3, c-4, d-1",
+   "B": "a-1, b-4, c-3, d-2",
+   "C": "a-1, b-2, c-4, d-3",
+   "D": "a-3, b-4, c-2, d-1"
   },
   "answer": "C",
   "answer_text": null,
@@ -1426,12 +1446,12 @@
   "paper": "AE-Civil-WRD-GS-Paper-I-13-2025",
   "q_no": 49,
   "context": null,
-  "question": "The devastating wildfires in several\nparts of the Los Angeles city and\nsurrounding areas in the United\nStates in January, 2025 occurred\ndue to\n(i) human campfire\n(ii) excessive drought\n(iiidry winds\n(iv) high temperature\nChoose the correct answer from the\ncodes given below.",
+  "question": "The devastating wildfires in several parts of the Los Angeles city and surrounding areas in the United States in January, 2025 occurred due to\n(i) human campfire\n(ii) excessive drought (iiidry winds\n(iv) high temperature\nChoose the correct answer from the\ncodes given below.",
   "options": {
-   "A": "(i), (ii) and (ii) only",
-   "B": "(i)(ii) and v only",
-   "C": "(ii), (ii) and iv) only",
-   "D": "(i)ii),(iii)and(iv)"
+   "A": "i), (ii) and (ii) only",
+   "B": "i)(ii) and v only",
+   "C": "ii), (ii) and iv) only",
+   "D": "i)ii),(iii)and(iv)"
   },
   "answer": "C",
   "answer_text": null,
@@ -1455,12 +1475,12 @@
   "paper": "AE-Civil-WRD-GS-Paper-I-13-2025",
   "q_no": 50,
   "context": null,
-  "question": "Which of the following apps\n(applications) are designed for\ndisaster alerts and management in\nIndia?\nSACHET\n(iiIndia Quake\n(iii InciWeb\niv Sagar Vani\nChoose the correct answer from the\ncodes given below.\n(i), (ii) and (ii) only\n(i)(ii) and iv only\n(ii),(ii) and (iv) only\n()ii)(ii)and v)\nEAC/DWR/I/25/8/16-A\t14",
+  "question": "Which of the following apps (applications) are designed for disaster alerts and management in India? SACHET (iiIndia Quake (iii InciWeb iv Sagar Vani\nChoose the correct answer from the\ncodes given below.",
   "options": {
-   "A": "",
-   "B": "",
-   "C": "",
-   "D": ""
+   "A": "i), (ii) and (ii) only",
+   "B": "i)(ii) and iv only",
+   "C": "ii),(ii) and (iv) only",
+   "D": "ii)(ii)and v)"
   },
   "answer": "B",
   "answer_text": null,
@@ -1473,13 +1493,8 @@
   "subject": "",
   "topic": "",
   "subtopic": "",
-  "flags": [
-   "options_incomplete",
-   "options_repeat"
-  ],
-  "images": [
-   "images/APSC-AE-WRD-Civil-2025-AE-Civil-WRD-GS-Paper-I-13-2025/q050.webp"
-  ],
+  "flags": [],
+  "images": [],
   "in_site": true
  },
  {
@@ -1489,7 +1504,7 @@
   "paper": "AE-Civil-WRD-GS-Paper-I-13-2025",
   "q_no": 51,
   "context": null,
-  "question": "The average of the ages of Sumit,\nKrishna and Rishabh is 43 and the\naverage of the ages of Sumit,\nRishabh and Rohit is 49. If Rohit is\n54 years old, what is Krishna's age?",
+  "question": "The average of the ages of Sumit, Krishna and Rishabh is 43 and the average of the ages of Sumit, Rishabh and Rohit is 49. If Rohit is 54 years old, what is Krishna's age?",
   "options": {
    "A": "24 years",
    "B": "36 years",
@@ -1518,10 +1533,10 @@
   "paper": "AE-Civil-WRD-GS-Paper-I-13-2025",
   "q_no": 52,
   "context": null,
-  "question": "If +- 1\n=-2, then find the value of\nx\n$x$ 1\n+",
+  "question": "If +- 1 =-2, then find the value of x $x$ 1 +",
   "options": {
    "A": "4",
-   "B": "B)2",
+   "B": "2",
    "C": "-2",
    "D": "-4"
   },
@@ -1540,9 +1555,7 @@
    "symbols",
    "math"
   ],
-  "images": [
-   "images/APSC-AE-WRD-Civil-2025-AE-Civil-WRD-GS-Paper-I-13-2025/q052.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -1552,12 +1565,12 @@
   "paper": "AE-Civil-WRD-GS-Paper-I-13-2025",
   "q_no": 53,
   "context": null,
-  "question": "A's income is 20% more than B's\nincome and B's income is 25% less\nthan C's income. By what percentage\nis A's income more or less than C's\nincome?",
+  "question": "A's income is 20% more than B's income and B's income is 25% less than C's income. By what percentage is A's income more or less than C's income?",
   "options": {
    "A": "10%",
    "B": "0%",
    "C": "15%",
-   "D": "D 20%"
+   "D": "20%"
   },
   "answer": "A",
   "answer_text": null,
@@ -1581,12 +1594,12 @@
   "paper": "AE-Civil-WRD-GS-Paper-I-13-2025",
   "q_no": 54,
   "context": null,
-  "question": "What is the smallest number which\nwhen divided by 5, 6, 7 and 8 leaves\na remainder 3, but is exactly\ndivisible by 9?\n843\t1683\n846\t1980",
+  "question": "What is the smallest number which when divided by 5, 6, 7 and 8 leaves a remainder 3, but is exactly divisible by 9?",
   "options": {
-   "A": "",
-   "B": "",
-   "C": "",
-   "D": ""
+   "A": "843",
+   "B": "1683",
+   "C": "846",
+   "D": "1980"
   },
   "answer": "B",
   "answer_text": null,
@@ -1599,13 +1612,8 @@
   "subject": "",
   "topic": "",
   "subtopic": "",
-  "flags": [
-   "options_incomplete",
-   "options_repeat"
-  ],
-  "images": [
-   "images/APSC-AE-WRD-Civil-2025-AE-Civil-WRD-GS-Paper-I-13-2025/q054.webp"
-  ],
+  "flags": [],
+  "images": [],
   "in_site": true
  },
  {
@@ -1615,7 +1623,7 @@
   "paper": "AE-Civil-WRD-GS-Paper-I-13-2025",
   "q_no": 55,
   "context": null,
-  "question": "In a triangle ABC, ∠C=90°; if\ntan A = 314 and the area of ABC is\n150 cm²2, then find the length of AB.",
+  "question": "In a triangle ABC, ∠C=90°; if tan A = 314 and the area of ABC is 150 cm²2, then find the length of AB.",
   "options": {
    "A": "20 cm",
    "B": "25 cm",
@@ -1637,9 +1645,7 @@
    "symbols",
    "math"
   ],
-  "images": [
-   "images/APSC-AE-WRD-Civil-2025-AE-Civil-WRD-GS-Paper-I-13-2025/q055.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -1649,13 +1655,8 @@
   "paper": "AE-Civil-WRD-GS-Paper-I-13-2025",
   "q_no": 56,
   "context": null,
-  "question": "If a and b are the roots of the\nequation x{ -5x+9=0, then find\nthe value of a³3 +b³3.\n-10\t10\n-20\t20",
-  "options": {
-   "A": "",
-   "B": "",
-   "C": "",
-   "D": ""
-  },
+  "question": "If a and b are the roots of the equation x{ -5x+9=0, then find the value of a³3 +b³3.\n(A) -10 10 ) -20 20",
+  "options": {},
   "answer": "A",
   "answer_text": null,
   "answer_note": null,
@@ -1669,7 +1670,6 @@
   "subtopic": "",
   "flags": [
    "options_incomplete",
-   "options_repeat",
    "symbols",
    "math"
   ],
@@ -1685,12 +1685,12 @@
   "paper": "AE-Civil-WRD-GS-Paper-I-13-2025",
   "q_no": 57,
   "context": null,
-  "question": "A 24-hour clock is set to the correct\ntime at 06:00 hrs. It gains\n8 minutes in every hour. At a certain\ninstant within the next 24 hours, the\nclock shows 17: 20 hrs. What is the\ntrue time at that instant?\n15:00 hrs\n16:00 hrs\n16: 30 hrs\n17:00 hrs\nEAC/DWR/I/25/8/16-A",
+  "question": "A 24-hour clock is set to the correct time at 06:00 hrs. It gains 8 minutes in every hour. At a certain instant within the next 24 hours, the clock shows 17: 20 hrs. What is the true time at that instant?",
   "options": {
-   "A": "",
-   "B": "",
-   "C": "",
-   "D": ""
+   "A": "15:00 hrs",
+   "B": "16:00 hrs",
+   "C": "16: 30 hrs",
+   "D": "17:00 hrs"
   },
   "answer": "B",
   "answer_text": null,
@@ -1703,13 +1703,8 @@
   "subject": "",
   "topic": "",
   "subtopic": "",
-  "flags": [
-   "options_incomplete",
-   "options_repeat"
-  ],
-  "images": [
-   "images/APSC-AE-WRD-Civil-2025-AE-Civil-WRD-GS-Paper-I-13-2025/q057.webp"
-  ],
+  "flags": [],
+  "images": [],
   "in_site": true
  },
  {
@@ -1719,7 +1714,7 @@
   "paper": "AE-Civil-WRD-GS-Paper-I-13-2025",
   "q_no": 58,
   "context": null,
-  "question": "Let A and B be the endpoints of the\nlongest diagonal of a unit cube.\nWhat is the length of the shortest\npath from A to B along the surface?",
+  "question": "Let A and B be the endpoints of the longest diagonal of a unit cube. What is the length of the shortest path from A to B along the surface?",
   "options": {
    "A": "1+√\\sqrt{2}$",
    "B": "\\sqrt3 }$",
@@ -1753,11 +1748,11 @@
   "paper": "AE-Civil-WRD-GS-Paper-I-13-2025",
   "q_no": 59,
   "context": null,
-  "question": "Consider the following :\n(i) 8×2=71\n(ii) 7×3=62\niii 6×4=53\niv) 5×5=44\n(v) 4×6=?",
+  "question": "Consider the following :\n(i) 8×2=71\n(ii) 7×3=62 iii 6×4=53\niv) 5×5=44\n(v) 4×6=?",
   "options": {
    "A": "Find the missing number.",
    "B": "34",
-   "C": "B)35",
+   "C": "35",
    "D": "40"
   },
   "answer": "B",
@@ -1774,9 +1769,7 @@
   "flags": [
    "math"
   ],
-  "images": [
-   "images/APSC-AE-WRD-Civil-2025-AE-Civil-WRD-GS-Paper-I-13-2025/q059.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -1786,7 +1779,7 @@
   "paper": "AE-Civil-WRD-GS-Paper-I-13-2025",
   "q_no": 60,
   "context": null,
-  "question": "Find the next term of the following\nsequence :\n-1,4, -27, 256, ?",
+  "question": "Find the next term of the following sequence : -1,4, -27, 256, ?",
   "options": {
    "A": "-3125",
    "B": "3125",
@@ -1815,7 +1808,7 @@
   "paper": "AE-Civil-WRD-GS-Paper-I-13-2025",
   "q_no": 61,
   "context": null,
-  "question": "What should come in the place of\nquestion mark in the following letter\nseries?\nQPO, NML, KJI, ?, EDC",
+  "question": "What should come in the place of question mark in the following letter series? QPO, NML, KJI, ?, EDC",
   "options": {
    "A": "CAB",
    "B": "JKL",
@@ -1844,12 +1837,12 @@
   "paper": "AE-Civil-WRD-GS-Paper-I-13-2025",
   "q_no": 62,
   "context": null,
-  "question": "Identify the odd one from the given\nalternatives.\nRY:SZ\n(MP:NO\nQW : RV\n(CE :DD",
+  "question": "Identify the odd one from the given alternatives.",
   "options": {
-   "A": "",
-   "B": "",
-   "C": "",
-   "D": ""
+   "A": "RY:SZ",
+   "B": "MP:NO",
+   "C": "QW : RV",
+   "D": "E :DD"
   },
   "answer": "A",
   "answer_text": null,
@@ -1862,13 +1855,8 @@
   "subject": "",
   "topic": "",
   "subtopic": "",
-  "flags": [
-   "options_incomplete",
-   "options_repeat"
-  ],
-  "images": [
-   "images/APSC-AE-WRD-Civil-2025-AE-Civil-WRD-GS-Paper-I-13-2025/q062.webp"
-  ],
+  "flags": [],
+  "images": [],
   "in_site": true
  },
  {
@@ -1878,12 +1866,12 @@
   "paper": "AE-Civil-WRD-GS-Paper-I-13-2025",
   "q_no": 63,
   "context": null,
-  "question": "The total of the ages of 4 persons is\n86 years. What was their average\nage 4 years ago?",
+  "question": "The total of the ages of 4 persons is 86 years. What was their average age 4 years ago?",
   "options": {
    "A": "20·5 years",
-   "B": "19. 5 years",
+   "B": "19.5 years",
    "C": "20·0 years",
-   "D": "17. 5 years EAC/DWR/I/25/8/16-A 16"
+   "D": "17.5 years"
   },
   "answer": "D",
   "answer_text": null,
@@ -1907,9 +1895,9 @@
   "paper": "AE-Civil-WRD-GS-Paper-I-13-2025",
   "q_no": 64,
   "context": null,
-  "question": "Read the given statements and\nconclusions carefully. Assuming that\nthe information given in the\nstatements is true, even if it appears\nto be at variance with commonly\nknown facts, decide which of the\ngiven conclusions logically follow\nfrom the statements.\nStatements :\nAll needles are pins.\nSome pins are woods.\nAll woods are cups.\nConclusions :\n(I) Some needles are woods.\n(II) All cups are pins.\nChoose the correct answer by using\nthe codes given below.",
+  "question": "Read the given statements and conclusions carefully. Assuming that the information given in the statements is true, even if it appears to be at variance with commonly known facts, decide which of the given conclusions logically follow from the statements. Statements : All needles are pins. Some pins are woods. All woods are cups. Conclusions : (I) Some needles are woods. (II) All cups are pins.\nChoose the correct answer by using the codes given below.",
   "options": {
-   "A": "Neither conclusion I nor conclu- sion II follows",
+   "A": "Neither conclusion I nor conclusion II follows",
    "B": "Only conclusion II follows",
    "C": "Both conclusions I and II follow",
    "D": "Only conclusion I follows"
@@ -1936,7 +1924,7 @@
   "paper": "AE-Civil-WRD-GS-Paper-I-13-2025",
   "q_no": 65,
   "context": null,
-  "question": "Four different positions [(I), (II), (III)\nand (IV)] of the same dice are shown.\nThe six faces of which are numbered\nfrom 1 to 6. Select the number that\nwill be on the face opposite to the\none having the number '1'\n1\t3\t6\t5\n3\t4\t4\t3\n5\t2\t1\t2\n(I)\t(II)\t(III)\t(IV)",
+  "question": "Four different positions [(I), (II), (III) and (IV)] of the same dice are shown. The six faces of which are numbered from 1 to 6. Select the number that will be on the face opposite to the one having the number '1'\n1 3 6 5 3 4 4 3 5 2 1 2 (I) (II) (III) (IV)",
   "options": {
    "A": "5",
    "B": "6",
@@ -1965,7 +1953,7 @@
   "paper": "AE-Civil-WRD-GS-Paper-I-13-2025",
   "q_no": 66,
   "context": null,
-  "question": "If N>G>E and F=E>Q=R,\nthen which of the following options\nis not correct?",
+  "question": "If N>G>E and F=E>Q=R, then which of the following options is not correct?",
   "options": {
    "A": "G>Q",
    "B": "F<R",
@@ -1986,9 +1974,7 @@
   "flags": [
    "math"
   ],
-  "images": [
-   "images/APSC-AE-WRD-Civil-2025-AE-Civil-WRD-GS-Paper-I-13-2025/q066.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -1998,12 +1984,12 @@
   "paper": "AE-Civil-WRD-GS-Paper-I-13-2025",
   "q_no": 67,
   "context": null,
-  "question": "Statement :\nThere is very heavy traffic on the\nroad between 5 pm to 7 pm. We\nneed to have a flyover in this\narea\"—a planning engineer said in\na meeting.\nAssumptions :\n(I) Heavy traffic is sought to be\nmaintained.\n(II) Previous engineers did not\ndo much about heavy traffic.\n(III)A flyover is likely to solve the\nproblem of heavy traffic.\nWhich of the given assumptions\nis/are implicit in the statement?\nOnly (II)\n(Only (III)\nBoth (I) and (II)\noth (II) and (III)\nEAC/DWR/I/25/8/16-A",
+  "question": "Statement : There is very heavy traffic on the road between 5 pm to 7 pm. We need to have a flyover in this area\"—a planning engineer said in a meeting.\nAssumptions : (I) Heavy traffic is sought to be maintained.\n(II) Previous engineers did not do much about heavy traffic.\n(III)A flyover is likely to solve the problem of heavy traffic.\nWhich of the given assumptions is/are implicit in the statement?",
   "options": {
-   "A": "",
-   "B": "",
-   "C": "",
-   "D": ""
+   "A": "Only (II)",
+   "B": "Only (III)",
+   "C": "Both (I) and (II)",
+   "D": "oth (II) and (III)"
   },
   "answer": "B",
   "answer_text": null,
@@ -2016,13 +2002,8 @@
   "subject": "",
   "topic": "",
   "subtopic": "",
-  "flags": [
-   "options_incomplete",
-   "options_repeat"
-  ],
-  "images": [
-   "images/APSC-AE-WRD-Civil-2025-AE-Civil-WRD-GS-Paper-I-13-2025/q067.webp"
-  ],
+  "flags": [],
+  "images": [],
   "in_site": true
  },
  {
@@ -2032,12 +2013,12 @@
   "paper": "AE-Civil-WRD-GS-Paper-I-13-2025",
   "q_no": 68,
   "context": null,
-  "question": "Statement :\nShould school education be made\nfree in India?\nArguments :\n(I) Yes, this is the only way to\nimprove the level of literacy.\n(II) No, it would add to the\nalready heavy burden on the\nexchequer.\nChoose the correct answer using the\ncodes given below.",
+  "question": "Statement : Should school education be made free in India? Arguments : (I) Yes, this is the only way to improve the level of literacy. (II) No, it would add to the already heavy burden on the exchequer.\nChoose the correct answer using the\ncodes given below.",
   "options": {
    "A": "Only argument (I) is logical",
-   "B": "(Only argument (II) is logical",
+   "B": "Only argument (II) is logical",
    "C": "Both arguments (I) and (II) are logical",
-   "D": "Neither argument (I) nor argu- ment (II) is logical"
+   "D": "Neither argument (I) nor argument (II) is logical"
   },
   "answer": "B",
   "answer_text": null,
@@ -2061,13 +2042,8 @@
   "paper": "AE-Civil-WRD-GS-Paper-I-13-2025",
   "q_no": 69,
   "context": null,
-  "question": "If ab + bc + ca = 0, then what is the\nvalue of\n1\t1\t1\n+\t?\n$a^{bc $b^2}$ -ca -ab\n0 (v)\nB1\n3\na+b+c",
-  "options": {
-   "A": "",
-   "B": "",
-   "C": "",
-   "D": ""
-  },
+  "question": "If ab + bc + ca = 0, then what is the value of 1 1 1 + ? $a^{bc $b^2}$ -ca -ab 0 (v) B1 ) 3\n(D)a+b+c",
+  "options": {},
   "answer": "A",
   "answer_text": null,
   "answer_note": null,
@@ -2081,7 +2057,6 @@
   "subtopic": "",
   "flags": [
    "options_incomplete",
-   "options_repeat",
    "symbols",
    "math"
   ],
@@ -2097,10 +2072,10 @@
   "paper": "AE-Civil-WRD-GS-Paper-I-13-2025",
   "q_no": 70,
   "context": null,
-  "question": "At which sum, the simple interest at\nthe rate of 3 per annum will be\n210 in 2 -13 years?",
+  "question": "At which sum, the simple interest at the rate of 3 3 per annum will be",
   "options": {
-   "A": "1,580",
-   "B": "2,400",
+   "A": "210 in 2 -13 years?",
+   "B": "1,580 2,400",
    "C": "2,800",
    "D": "None of the above"
   },
@@ -2126,13 +2101,8 @@
   "paper": "AE-Civil-WRD-GS-Paper-I-13-2025",
   "q_no": 71,
   "context": null,
-  "question": "In a kilometre race, A beats B by\n100 m and B beats C by 150 m. In\nthe same race, by how many metres\ndoes A beat C?\n225 m\t235 m\n240 m 250 m",
-  "options": {
-   "A": "",
-   "B": "",
-   "C": "",
-   "D": ""
-  },
+  "question": "In a kilometre race, A beats B by 100 m and B beats C by 150 m. In the same race, by how many metres does A beat C?\n) 225 m (B) 235 m 240 m 250 m",
+  "options": {},
   "answer": "B",
   "answer_text": null,
   "answer_note": null,
@@ -2145,8 +2115,7 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete",
-   "options_repeat"
+   "options_incomplete"
   ],
   "images": [
    "images/APSC-AE-WRD-Civil-2025-AE-Civil-WRD-GS-Paper-I-13-2025/q071.webp"
@@ -2160,7 +2129,7 @@
   "paper": "AE-Civil-WRD-GS-Paper-I-13-2025",
   "q_no": 72,
   "context": null,
-  "question": "In a certain code language\nA%B means A is the brother of B\nA$B means A is the mother of B\nA#B means B is the daughter of A\nA*B means A is the sister of B\nWhich of the following expressions\nshows \"M is the niece of T\"?",
+  "question": "In a certain code language A%B means A is the brother of B A$B means A is the mother of B A#B means B is the daughter of A A*B means A is the sister of B\nWhich of the following expressions shows \"M is the niece of T\"?",
   "options": {
    "A": "T%R#M",
    "B": "M#R*T",
@@ -2181,9 +2150,7 @@
   "flags": [
    "symbols"
   ],
-  "images": [
-   "images/APSC-AE-WRD-Civil-2025-AE-Civil-WRD-GS-Paper-I-13-2025/q072.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -2193,7 +2160,7 @@
   "paper": "AE-Civil-WRD-GS-Paper-I-13-2025",
   "q_no": 73,
   "context": null,
-  "question": "Choose the number which is\ndifferent from the others in the\ngroup.",
+  "question": "Choose the number which is different from the others in the group.",
   "options": {
    "A": "499",
    "B": "137",
@@ -2222,12 +2189,12 @@
   "paper": "AE-Civil-WRD-GS-Paper-I-13-2025",
   "q_no": 74,
   "context": null,
-  "question": "In a certain code language, IVORY'\nis written as ZWSPJ'. How will\n'CREAM' be written in that code\nlanguage?",
+  "question": "In a certain code language, IVORY' is written as ZWSPJ'. How will 'CREAM' be written in that code language?",
   "options": {
    "A": "NFDQB",
    "B": "SNFDB",
    "C": "DSFCN",
-   "D": "BQDZL EAC/DWR/I/25/8/16-A 18"
+   "D": "BQDZL"
   },
   "answer": "B",
   "answer_text": null,
@@ -2251,11 +2218,11 @@
   "paper": "AE-Civil-WRD-GS-Paper-I-13-2025",
   "q_no": 75,
   "context": null,
-  "question": "A man starts walking from his home.\nHe walks 10 km towards north, then\nhe turns right and walks 6 km, then\nturns left and walks 8 km, then\nagain turns left and walks 6 km,\nfinally he turns right and walks\n5 km. How far is he now from his\nhome?",
+  "question": "A man starts walking from his home. He walks 10 km towards north, then he turns right and walks 6 km, then turns left and walks 8 km, then again turns left and walks 6 km, finally he turns right and walks 5 km. How far is he now from his home?",
   "options": {
    "A": "10 km towards east",
    "B": "6 km towards east",
-   "C": "2. 3 km towards north",
+   "C": "2.3 km towards north",
    "D": "13 km towards north"
   },
   "answer": "C",
@@ -2280,13 +2247,8 @@
   "paper": "AE-Civil-WRD-GS-Paper-I-13-2025",
   "q_no": 76,
   "context": null,
-  "question": "Eight friends are sitting around a\nsquare table, four at the corners and\nfour in the middle of the four sides\nfacing the centre. Ishun is an\nimmediate neighbour of Manmeet\nand Jyoti. Only three people sit\nbetween Harsh and Rekha. Nandan\nis sitting third to the right of Ishun,\nParesh is second to the left of\nManmeet. Only three people sit\nbetween Meena and Ishun. Manmeet\nis sitting to the immediate right to\nRekha. Who is sitting second to the\nright of Nandan?\nRekha\tMeena\nParesh Jyoti",
-  "options": {
-   "A": "",
-   "B": "",
-   "C": "",
-   "D": ""
-  },
+  "question": "Eight friends are sitting around a square table, four at the corners and four in the middle of the four sides facing the centre. Ishun is an immediate neighbour of Manmeet and Jyoti. Only three people sit between Harsh and Rekha. Nandan is sitting third to the right of Ishun, Paresh is second to the left of Manmeet. Only three people sit between Meena and Ishun. Manmeet is sitting to the immediate right to Rekha. Who is sitting second to the right of Nandan?\n(A) Rekha (B) Meena\n(C) Paresh Jyoti",
+  "options": {},
   "answer": "C",
   "answer_text": null,
   "answer_note": null,
@@ -2299,8 +2261,7 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete",
-   "options_repeat"
+   "options_incomplete"
   ],
   "images": [
    "images/APSC-AE-WRD-Civil-2025-AE-Civil-WRD-GS-Paper-I-13-2025/q076.webp"
@@ -2314,13 +2275,8 @@
   "paper": "AE-Civil-WRD-GS-Paper-I-13-2025",
   "q_no": 77,
   "context": null,
-  "question": "Two parallel chords of length 24 cm\nand 10 cm of a circle situated on the\nsame side of the centre are\nseparated by a distance of 7 cm.\nWhat is the diameter of the circle?\n13 cm\t16 cm\n26 cm ()8 cm",
-  "options": {
-   "A": "",
-   "B": "",
-   "C": "",
-   "D": ""
-  },
+  "question": "Two parallel chords of length 24 cm and 10 cm of a circle situated on the same side of the centre are separated by a distance of 7 cm. What is the diameter of the circle?\n(A) 13 cm (B) 16 cm 26 cm ()8 cm",
+  "options": {},
   "answer": "C",
   "answer_text": null,
   "answer_note": null,
@@ -2333,8 +2289,7 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete",
-   "options_repeat"
+   "options_incomplete"
   ],
   "images": [
    "images/APSC-AE-WRD-Civil-2025-AE-Civil-WRD-GS-Paper-I-13-2025/q077.webp"
@@ -2348,7 +2303,7 @@
   "paper": "AE-Civil-WRD-GS-Paper-I-13-2025",
   "q_no": 78,
   "context": null,
-  "question": "A boat takes 3 hours to go 24 km\ndownstream and 4 hours to cover\nthe same distance upstream. What\nis the speed of the boat in still\nwater?",
+  "question": "A boat takes 3 hours to go 24 km downstream and 4 hours to cover the same distance upstream. What is the speed of the boat in still water?",
   "options": {
    "A": "3 km/h",
    "B": "5 km/h",
@@ -2377,7 +2332,7 @@
   "paper": "AE-Civil-WRD-GS-Paper-I-13-2025",
   "q_no": 79,
   "context": null,
-  "question": "A man takes a loan of 25,220 from\na bank at monthly interest rate of\n5%. He agrees to repay the loan in\n3 equal monthly instalments starting\none month after receiving the loan.\nWhat is the amount of each EMI?",
+  "question": "A man takes a loan of 25,220 from a bank at monthly interest rate of 5%. He agrees to repay the loan in 3 equal monthly instalments starting one month after receiving the loan. What is the amount of each EMI?",
   "options": {
    "A": "9,249",
    "B": "9,258",
@@ -2406,18 +2361,18 @@
   "paper": "AE-Civil-WRD-GS-Paper-I-13-2025",
   "q_no": 80,
   "context": null,
-  "question": "How many triangles are there in the\nfollowing figure?\n22\n18\n21\nEAC/DWR/I/25/8/16-A\t19",
+  "question": "How many triangles are there in the following figure?\n(A) 22\n(B) 18\n(C) 21\n81. Considering the Assam Flood Hazard with List—II. List-I (On the basis of)\na. The methods and materials of construction\nb. Height of spur with respect to water level\nc. Action\nd. Special shapes 4. Submerged,\ncodes given below.\n(A) a b 2 3\n(B) a b 1 4\n(C) a b 1 2\n(D) a b 3 4 Atlas, spurs/groynes, protruding into river come under purview of anti-erosion works, match ListI List—II (Types of Spurs)\n1. T-headed, hockey type or Burma type and kinked type\n2. Attracting or repelling\n3. Permeable, impermeable and slotted\nnon-submerged and partially submerged (sloppy)\nChoose the correct answer from the",
   "options": {
-   "A": "",
-   "B": "",
-   "C": "",
-   "D": ""
+   "A": "c d 4 1",
+   "B": "c d 3 2",
+   "C": "c d 4 3",
+   "D": "c d 2 1"
   },
   "answer": "D",
   "answer_text": null,
   "answer_note": null,
   "answer_source": "official_provisional_key",
-  "has_visual": false,
+  "has_visual": true,
   "text_source": "ocr",
   "page": 19,
   "series": "A",
@@ -2425,9 +2380,8 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete",
-   "options_repeat",
-   "layout"
+   "layout",
+   "match_unverified"
   ],
   "images": [
    "images/APSC-AE-WRD-Civil-2025-AE-Civil-WRD-GS-Paper-I-13-2025/q080.webp"
@@ -2441,12 +2395,12 @@
   "paper": "AE-Civil-WRD-GS-Paper-I-13-2025",
   "q_no": 81,
   "context": null,
-  "question": "Considering the Assam Flood Hazard\nAtlas, spurs/groynes, protruding\ninto river come under purview of\nanti-erosion works, match ListI\nwith List—II.\nList-I\tList—II\n(On the basis of) (Types of Spurs)\na. The methods 1. T-headed,\nand materials\thockey type or\nof construction Burma type\nand kinked\ntype\nb. Height of spur 2. Attracting or\nwith respect to repelling\nwater level\nc. Action\t3. Permeable,\nimpermeable\nand slotted\nd. Special shapes 4. Submerged,\nnon-submerged\nand partially\nsubmerged\n(sloppy)\nChoose the correct answer from the\ncodes given below.",
+  "question": "Considering the Assam Flood Hazard\nAtlas, spurs/groynes, protruding\ninto river come under purview of\nanti-erosion works, match ListI\nwith List—II.\nList-I\tList—II\n(On the basis of) (Types of Spurs)\nList-I:\n  a. The methods and materials\n  b. Height of spur\n  c. Action\n  d. Special shapes\nList-II:\n  1. T-headed, hockey type or of construction Burma type and kinked type\n  2. Attracting or with respect to repelling water level\n  3. Permeable, impermeable and slotted\n  4. Submerged,\nnon-submerged\nand partially\nsubmerged\n(sloppy)\nChoose the correct answer from the\ncodes given below.",
   "options": {
-   "A": "a b c d 2 3 4 1",
-   "B": "a b c d 1 4 3 2",
-   "C": "a b c d 1 2 4 3",
-   "D": "a b c d 3 4 2 1"
+   "A": "a-2, b-3, c-4, d-1",
+   "B": "a-1, b-4, c-3, d-2",
+   "C": "a-1, b-2, c-4, d-3",
+   "D": "a-3, b-4, c-2, d-1"
   },
   "answer": "D",
   "answer_text": null,
@@ -2459,12 +2413,8 @@
   "subject": "",
   "topic": "",
   "subtopic": "",
-  "flags": [
-   "layout"
-  ],
-  "images": [
-   "images/APSC-AE-WRD-Civil-2025-AE-Civil-WRD-GS-Paper-I-13-2025/q081.webp"
-  ],
+  "flags": [],
+  "images": [],
   "in_site": true
  },
  {
@@ -2474,11 +2424,11 @@
   "paper": "AE-Civil-WRD-GS-Paper-I-13-2025",
   "q_no": 82,
   "context": null,
-  "question": "The Central Water Commission\n(CWC) has suggested which of the\nfollowing non-structural methods to\nmitigate the flood damages?\n(i) Floodplain zoning\n(ii) Flood forecasting and flood\nwarning\n(ii) Vetivers, new webs, geo-bags,\netc.\n(iv) Living with floods\nChoose the correct answer using the\ncodes given below.",
+  "question": "The Central Water Commission (CWC) has suggested which of the following non-structural methods to mitigate the flood damages?\n(i) Floodplain zoning\n(ii) Flood forecasting and flood warning\n(ii) Vetivers, new webs, geo-bags, etc.\n(iv) Living with floods\nChoose the correct answer using the\ncodes given below.",
   "options": {
-   "A": "(i), (ii) and (v) only",
+   "A": "i), (ii) and (v) only",
    "B": ",(ii) andiv only",
-   "C": "(ii) and iii) only",
+   "C": "ii) and iii) only",
    "D": ", ii) and(ii) only"
   },
   "answer": "D",
@@ -2503,12 +2453,12 @@
   "paper": "AE-Civil-WRD-GS-Paper-I-13-2025",
   "q_no": 83,
   "context": null,
-  "question": "Which of the following is/are\nincorrect considering the\ncircumstances of flash flooding?\n(i) Occurs in steep slopes and\nnarrow stream valleys\n(ii) The high-velocity flows and\nlonger warning time\n(ii) Where impervious surfaces,\ngutters and storm sewers speed\nrunoff\n(ivDam failure, the release of ice\njam flooding\nChoose the correct answer using the\ncodes given below.\n(i) and (ii) only\n(ii)only\n(ii and iv only\niv) only\nEAC/DWR/I/25/8/16-A",
+  "question": "Which of the following is/are incorrect considering the circumstances of flash flooding?\n(i) Occurs in steep slopes and narrow stream valleys\n(ii) The high-velocity flows and longer warning time\n(ii) Where impervious surfaces, gutters and storm sewers speed runoff (ivDam failure, the release of ice jam flooding\nChoose the correct answer using the\ncodes given below.",
   "options": {
-   "A": "",
-   "B": "",
-   "C": "",
-   "D": ""
+   "A": "i) and (ii) only",
+   "B": "ii)only",
+   "C": "ii and iv only",
+   "D": "iv) only"
   },
   "answer": "B",
   "answer_text": null,
@@ -2521,13 +2471,8 @@
   "subject": "",
   "topic": "",
   "subtopic": "",
-  "flags": [
-   "options_incomplete",
-   "options_repeat"
-  ],
-  "images": [
-   "images/APSC-AE-WRD-Civil-2025-AE-Civil-WRD-GS-Paper-I-13-2025/q083.webp"
-  ],
+  "flags": [],
+  "images": [],
   "in_site": true
  },
  {
@@ -2537,12 +2482,12 @@
   "paper": "AE-Civil-WRD-GS-Paper-I-13-2025",
   "q_no": 84,
   "context": null,
-  "question": "Flood is also triggered by hydrostatic\nforces. Strike out the correct options\nconsideringthe principle of\nhydrostatic forces.\n(i) The deeper the water, the more\nit weighs and the greater the\nhydrostatic pressure\n(ii) It exerts the same amount of\npressure sideways (lateral\npressure)as it does downwards\n(iii) As water gets deeper, it exerts\nmore lateral pressure than\nshallow water\n(iv) Cause damage due to floatation\nor buoyancy forces\nChoose the correct answer using the\ncodes given below.",
+  "question": "Flood is also triggered by hydrostatic forces. Strike out the correct options consideringthe principle of hydrostatic forces.\n(i) The deeper the water, the more it weighs and the greater the hydrostatic pressure\n(ii) It exerts the same amount of pressure sideways (lateral pressure)as it does downwards\n(iii) As water gets deeper, it exerts more lateral pressure than shallow water\n(iv) Cause damage due to floatation or buoyancy forces\nChoose the correct answer using the\ncodes given below.",
   "options": {
-   "A": "(ii) and ii) only",
-   "B": "((iiiandvonly",
-   "C": "(i)ii) and iii) only",
-   "D": "(i),(ii), (iii)and iv)"
+   "A": "ii) and ii) only",
+   "B": "(iiiandvonly",
+   "C": "i)ii) and iii) only",
+   "D": "i),(ii), (iii)and iv)"
   },
   "answer": "D",
   "answer_text": null,
@@ -2566,7 +2511,7 @@
   "paper": "AE-Civil-WRD-GS-Paper-I-13-2025",
   "q_no": 85,
   "context": null,
-  "question": "How many meaningful independent\nwords. can be made without\nchanging the order of the letters of\nthe word DETERMINATION' and by\nusing one letter only once?",
+  "question": "How many meaningful independent words . can be made without changing the order of the letters of the word DETERMINATION' and by using one letter only once?",
   "options": {
    "A": "One",
    "B": "Two",
@@ -2595,7 +2540,7 @@
   "paper": "AE-Civil-WRD-GS-Paper-I-13-2025",
   "q_no": 86,
   "context": null,
-  "question": "In a certain code language,\nTRIFLED' is written as 'YQNEQDI'\nand BRIEF' is written as 'GQNDK'.\nHow will 'FALTER' be written in that\nlanguage?",
+  "question": "In a certain code language, TRIFLED' is written as 'YQNEQDI' and BRIEF' is written as 'GQNDK'. How will 'FALTER' be written in that language?",
   "options": {
    "A": "KYPSJQ",
    "B": "KYQTHP",
@@ -2624,7 +2569,7 @@
   "paper": "AE-Civil-WRD-GS-Paper-I-13-2025",
   "q_no": 87,
   "context": null,
-  "question": "Heart is the daughter of lungs. Also\nshe has only one sibling, a brother\nnamed kidney. Stomach is the\nhusband of lungs. Eye and heart are\nmarried to one another. Pancreas is\nthe maternal uncle of kidney. How is\npancreas related to lungs?",
+  "question": "Heart is the daughter of lungs. Also she has only one sibling, a brother named kidney. Stomach is the husband of lungs. Eye and heart are married to one another. Pancreas is the maternal uncle of kidney. How is pancreas related to lungs?",
   "options": {
    "A": "Mother's brother",
    "B": "Wife's brother",
@@ -2653,12 +2598,12 @@
   "paper": "AE-Civil-WRD-GS-Paper-I-13-2025",
   "q_no": 88,
   "context": null,
-  "question": "By interchanging the given two\nsigns, which of the following\nequations will be correct?\n(×← +pue +←×) +pue ×",
+  "question": "By interchanging the given two signs, which of the following equations will be correct? (×← +pue +←×) +pue ×",
   "options": {
    "A": "7×8÷9+18-11=16",
    "B": "24-8-5×5+3=14",
    "C": "5×10-15+20÷25=8",
-   "D": "24×8+6÷3-18=22 EAC/DWR/I/25/8/16-A"
+   "D": "24×8+6÷3-18=22"
   },
   "answer": "D",
   "answer_text": null,
@@ -2675,9 +2620,7 @@
    "symbols",
    "math"
   ],
-  "images": [
-   "images/APSC-AE-WRD-Civil-2025-AE-Civil-WRD-GS-Paper-I-13-2025/q088.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -2687,12 +2630,12 @@
   "paper": "AE-Civil-WRD-GS-Paper-I-13-2025",
   "q_no": 89,
   "context": null,
-  "question": "Consider the following two events :\nEvent A :\nYamuna Dam project came to a\nhalt.\nEvent B :\nYamuna Dam project was crucial\nfor the city's development.\nChoose the correct answer from the\nfollowing.\nEvent A is the principal and\nimmediate cause and Event B is\nits effect\nEvent B is the principal and\nimmediate cause and Event A is\nits effect\nEvent A is the effect but Event\nB is not its immediate and\nprincipal cause\nEvents A and B are effects of\nindependent causes",
+  "question": "Consider the following two events : Event A : Yamuna Dam project came to a halt. Event B : Yamuna Dam project was crucial for the city's development.\nChoose the correct answer from the following.",
   "options": {
-   "A": "",
-   "B": "",
-   "C": "",
-   "D": ""
+   "A": "Event A is the principal and immediate cause and Event B is its effect",
+   "B": "Event B is the principal and immediate cause and Event A is its effect",
+   "C": "Event A is the effect but Event B is not its immediate and principal cause",
+   "D": "Events A and B are effects of independent causes"
   },
   "answer": "C",
   "answer_text": null,
@@ -2705,13 +2648,8 @@
   "subject": "",
   "topic": "",
   "subtopic": "",
-  "flags": [
-   "options_incomplete",
-   "options_repeat"
-  ],
-  "images": [
-   "images/APSC-AE-WRD-Civil-2025-AE-Civil-WRD-GS-Paper-I-13-2025/q089.webp"
-  ],
+  "flags": [],
+  "images": [],
   "in_site": true
  },
  {
@@ -2721,7 +2659,7 @@
   "paper": "AE-Civil-WRD-GS-Paper-I-13-2025",
   "q_no": 90,
   "context": null,
-  "question": "If HCF of p and q is x and q= xy,\nthen find the LCM of p and q.",
+  "question": "If HCF of p and q is x and q= xy, then find the LCM of p and q.",
   "options": {
    "A": "pq",
    "B": "qy",
@@ -2742,9 +2680,7 @@
   "flags": [
    "math"
   ],
-  "images": [
-   "images/APSC-AE-WRD-Civil-2025-AE-Civil-WRD-GS-Paper-I-13-2025/q090.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -2754,12 +2690,12 @@
   "paper": "AE-Civil-WRD-GS-Paper-I-13-2025",
   "q_no": 91,
   "context": null,
-  "question": "How many 4-digit even numbers can\nbe formed using the digits 0, 1, 2, 3,\n4, 5 and 6, if repetition of digits is\nnot allowed?\n420\t360\n840\tD480",
+  "question": "How many 4-digit even numbers can be formed using the digits 0, 1, 2, 3, 4, 5 and 6, if repetition of digits is not allowed?",
   "options": {
-   "A": "",
-   "B": "",
-   "C": "",
-   "D": ""
+   "A": "420",
+   "B": "360",
+   "C": "840",
+   "D": "D480"
   },
   "answer": "A",
   "answer_text": null,
@@ -2772,13 +2708,8 @@
   "subject": "",
   "topic": "",
   "subtopic": "",
-  "flags": [
-   "options_incomplete",
-   "options_repeat"
-  ],
-  "images": [
-   "images/APSC-AE-WRD-Civil-2025-AE-Civil-WRD-GS-Paper-I-13-2025/q091.webp"
-  ],
+  "flags": [],
+  "images": [],
   "in_site": true
  },
  {
@@ -2817,7 +2748,7 @@
   "paper": "AE-Civil-WRD-GS-Paper-I-13-2025",
   "q_no": 93,
   "context": null,
-  "question": "A and B walk clockwise around a\ncircular field, starting from a\ncommon point O. A takes 9 minutes\nto complete a round but restarts\nafter 1 minute. B takes 11 minutes\nto complete a round but restarts\nafter 3 minutes. How many minutes\nafter they began would they meet\nagain at point O?",
+  "question": "A and B walk clockwise around a circular field, starting from a common point O. A takes 9 minutes to complete a round but restarts after 1 minute. B takes 11 minutes to complete a round but restarts after 3 minutes. How many minutes after they began would they meet again at point O?",
   "options": {
    "A": "30 minutes",
    "B": "38 minutes",
@@ -2846,7 +2777,7 @@
   "paper": "AE-Civil-WRD-GS-Paper-I-13-2025",
   "q_no": 94,
   "context": null,
-  "question": "How many odd numbers between\n1000 and 10000 have distinct digits?",
+  "question": "How many odd numbers between 1000 and 10000 have distinct digits?",
   "options": {
    "A": "2160",
    "B": "2240",
@@ -2875,7 +2806,7 @@
   "paper": "AE-Civil-WRD-GS-Paper-I-13-2025",
   "q_no": 95,
   "context": null,
-  "question": "Two trains are running towards each\nother on parallel tracks. Train A is\n225m long and is running at\n54 km/hr and train B is 150 m long\nand is running at 36 km/hr. If they\nstart at a distance of 2 km from each\nother, how much time will it take for\nthe two trains to completely cross\neach other?",
+  "question": "Two trains are running towards each other on parallel tracks. Train A is 225m long and is running at 54 km/hr and train B is 150 m long and is running at 36 km/hr. If they start at a distance of 2 km from each other, how much time will it take for the two trains to completely cross each other?",
   "options": {
    "A": "80 seconds",
    "B": "25 seconds",
@@ -2904,12 +2835,12 @@
   "paper": "AE-Civil-WRD-GS-Paper-I-13-2025",
   "q_no": 96,
   "context": null,
-  "question": "Find the missing number from the\nfollowing :",
+  "question": "Find the missing number from the following : 1,4,12, 32,?",
   "options": {
-   "A": "1,4,12, 32,?",
-   "B": "84 80",
-   "C": "86 88",
-   "D": "EAC/DWR/I/25/8/16-A 22"
+   "A": "84",
+   "B": "80",
+   "C": "86",
+   "D": "88"
   },
   "answer": "D",
   "answer_text": null,
@@ -2933,12 +2864,12 @@
   "paper": "AE-Civil-WRD-GS-Paper-I-13-2025",
   "q_no": 97,
   "context": null,
-  "question": "A father says to his son, \"When you\nwere 4 years old, I was as old as you\nare now.\" If the father is currently\n38 years, what is the present age of\nhis son?",
+  "question": "A father says to his son, \"When you were 4 years old, I was as old as you are now.\" If the father is currently 38 years, what is the present age of his son?",
   "options": {
    "A": "20 years",
    "B": "25 years",
    "C": "23 years",
-   "D": "21 years"
+   "D": "D21 years"
   },
   "answer": "B",
   "answer_text": null,
@@ -2962,13 +2893,8 @@
   "paper": "AE-Civil-WRD-GS-Paper-I-13-2025",
   "q_no": 98,
   "context": null,
-  "question": "At what time between 3 o'clock and\n4 o'clock will the hands of the clock\nbe exactly opposite to each other (to\nthe nearest minute)?\n)3:36 3:40\n3:49 3:45",
-  "options": {
-   "A": "",
-   "B": "",
-   "C": "",
-   "D": ""
-  },
+  "question": "At what time between 3 o'clock and 4 o'clock will the hands of the clock be exactly opposite to each other (to the nearest minute)? )3:36 3:40 3:49 3:45",
+  "options": {},
   "answer": "C",
   "answer_text": null,
   "answer_note": null,
@@ -2981,8 +2907,7 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete",
-   "options_repeat"
+   "options_incomplete"
   ],
   "images": [
    "images/APSC-AE-WRD-Civil-2025-AE-Civil-WRD-GS-Paper-I-13-2025/q098.webp"
@@ -2996,7 +2921,7 @@
   "paper": "AE-Civil-WRD-GS-Paper-I-13-2025",
   "q_no": 99,
   "context": null,
-  "question": "The age of A, B and C together is\n65 years. B is 2/3 of A and C is\n9 years older than A. What is the\nratio of the respective age of C, A\nand B?",
+  "question": "The age of A, B and C together is 65 years. B is 2/3 of A and C is 9 years older than A. What is the ratio of the respective age of C, A and B?",
   "options": {
    "A": "30 :21:14",
    "B": "213014",
@@ -3043,8 +2968,14 @@
   "subject": "",
   "topic": "",
   "subtopic": "",
-  "flags": [],
-  "images": [],
+  "flags": [
+   "match_unverified"
+  ],
+  "images": [
+   "images/APSC-AE-WRD-Civil-2025-AE-Civil-WRD-GS-Paper-I-13-2025/q100.webp",
+   "images/APSC-AE-WRD-Civil-2025-AE-Civil-WRD-GS-Paper-I-13-2025/q100-1.webp",
+   "images/APSC-AE-WRD-Civil-2025-AE-Civil-WRD-GS-Paper-I-13-2025/q100-2.webp"
+  ],
   "in_site": true
  }
 ]

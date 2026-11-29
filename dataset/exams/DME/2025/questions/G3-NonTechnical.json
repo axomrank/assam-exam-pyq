@@ -17,7 +17,7 @@
   "answer_text": null,
   "answer_note": "The image gives (-3/4)(2/3-5/6)=(-3/4)(-1/6)=1/8; handwritten ticks are not an answer key.",
   "answer_source": "worked_solution",
-  "has_visual": true,
+  "has_visual": false,
   "text_source": "ocr",
   "page": 2,
   "series": null,
@@ -25,9 +25,36 @@
   "topic": "Number System",
   "subtopic": "Fractions",
   "flags": [],
-  "images": [
-   "images/DME-2025-G3-NonTechnical/q001.webp"
-  ],
+  "images": [],
+  "in_site": true
+ },
+ {
+  "id": "DME-2025-G3-NonTechnical-Q002",
+  "exam": "DME",
+  "cycle": "2025",
+  "paper": "G3-NonTechnical",
+  "q_no": 2,
+  "context": null,
+  "question": "If2ly5 is a multiple of 9, where y is a digit, what is the value of y?",
+  "options": {
+   "A": "1",
+   "B": "2",
+   "C": "3",
+   "D": "4"
+  },
+  "answer": null,
+  "answer_text": null,
+  "answer_note": null,
+  "answer_source": null,
+  "has_visual": false,
+  "text_source": "ocr",
+  "page": 2,
+  "series": null,
+  "subject": "",
+  "topic": "",
+  "subtopic": "",
+  "flags": [],
+  "images": [],
   "in_site": true
  },
  {
@@ -48,7 +75,7 @@
   "answer_text": null,
   "answer_note": "37+25=62, so A=7 and B=6; the printed option D is correct.",
   "answer_source": "worked_solution",
-  "has_visual": true,
+  "has_visual": false,
   "text_source": "ocr",
   "page": 2,
   "series": null,
@@ -56,8 +83,7 @@
   "topic": "Logical & Analytical",
   "subtopic": "Digit puzzles",
   "flags": [
-   "math",
-   "needs_review"
+   "math"
   ],
   "images": [
    "images/DME-2025-G3-NonTechnical/q003.webp"
@@ -71,31 +97,26 @@
   "paper": "G3-NonTechnical",
   "q_no": 5,
   "context": null,
-  "question": "If 12 sheets weigh 40 grams, how many sheets weigh 2 and 2/3 kilograms?",
+  "question": "If the weight of 12 sheets of thick paper is 40 grams, how many sheets of the same paper would weigh 2½/2 kilograms?",
   "options": {
-   "A": "700",
-   "B": "750",
-   "C": "800",
-   "D": "850"
+   "A": "700 750",
+   "B": "800 850",
+   "C": "/2-B",
+   "D": "Goe Play"
   },
   "answer": "C",
   "answer_text": null,
   "answer_note": "The printed mass is 2 and 2/3 kg, giving (8000/3) times 12/40=800 sheets.",
   "answer_source": "worked_solution",
-  "has_visual": true,
+  "has_visual": false,
   "text_source": "ocr",
   "page": 2,
   "series": null,
   "subject": "Mathematics",
   "topic": "Arithmetic",
   "subtopic": "Direct proportion",
-  "flags": [
-   "needs_review"
-  ],
-  "images": [
-   "images/DME-2025-G3-NonTechnical/q005.webp",
-   "images/DME-2025-G3-NonTechnical/q005-1.webp"
-  ],
+  "flags": [],
+  "images": [],
   "in_site": true
  },
  {
@@ -105,12 +126,12 @@
   "paper": "G3-NonTechnical",
   "q_no": 6,
   "context": null,
-  "question": "What are the roots of 2x² - 5x + 3 = 0?",
+  "question": "What are the roots of the equation $2x^{2}-5x+3=0?",
   "options": {
-   "A": "1 and 3/2",
-   "B": "-1 and 3/2",
-   "C": "1 and 3/4",
-   "D": "1 and -3/4"
+   "A": "1 and 312",
+   "B": "-1 and 312",
+   "C": "1 and 314",
+   "D": "1 and 3"
   },
   "answer": "A",
   "answer_text": null,
@@ -124,7 +145,9 @@
   "topic": "Algebra",
   "subtopic": "Quadratic equations",
   "flags": [
-   "math"
+   "symbols",
+   "math",
+   "low_confidence"
   ],
   "images": [
    "images/DME-2025-G3-NonTechnical/q006.webp"
@@ -138,7 +161,7 @@
   "paper": "G3-NonTechnical",
   "q_no": 7,
   "context": null,
-  "question": "Find the tenth term of the arithmetic progression 2, 7, 12, ... .",
+  "question": "The 10th term of the arithmetic progression 2, 7, 12, .. is",
   "options": {
    "A": "27",
    "B": "37",
@@ -149,19 +172,15 @@
   "answer_text": null,
   "answer_note": "The tenth term is 2+9 times 5=47.",
   "answer_source": "worked_solution",
-  "has_visual": true,
+  "has_visual": false,
   "text_source": "ocr",
   "page": 2,
   "series": null,
   "subject": "Mathematics",
   "topic": "Arithmetic",
   "subtopic": "Arithmetic progression",
-  "flags": [
-   "needs_review"
-  ],
-  "images": [
-   "images/DME-2025-G3-NonTechnical/q007.webp"
-  ],
+  "flags": [],
+  "images": [],
   "in_site": true
  },
  {
@@ -211,19 +230,15 @@
   "answer_text": null,
   "answer_note": "The image gives 1/(3^-2)=9.",
   "answer_source": "worked_solution",
-  "has_visual": true,
+  "has_visual": false,
   "text_source": "ocr",
   "page": 2,
   "series": null,
   "subject": "Mathematics",
   "topic": "Number System",
   "subtopic": "Indices",
-  "flags": [
-   "needs_review"
-  ],
-  "images": [
-   "images/DME-2025-G3-NonTechnical/q009.webp"
-  ],
+  "flags": [],
+  "images": [],
   "in_site": true
  },
  {
@@ -244,21 +259,15 @@
   "answer_text": null,
   "answer_note": "Height equals volume divided by base area: 275/25=11 cm.",
   "answer_source": "worked_solution",
-  "has_visual": true,
+  "has_visual": false,
   "text_source": "ocr",
   "page": 2,
   "series": null,
   "subject": "Mathematics",
   "topic": "Geometry & Mensuration",
   "subtopic": "Cuboids",
-  "flags": [
-   "needs_review"
-  ],
-  "images": [
-   "images/DME-2025-G3-NonTechnical/q010.webp",
-   "images/DME-2025-G3-NonTechnical/q010-1.webp",
-   "images/DME-2025-G3-NonTechnical/q010-2.webp"
-  ],
+  "flags": [],
+  "images": [],
   "in_site": true
  },
  {
@@ -268,30 +277,26 @@
   "paper": "G3-NonTechnical",
   "q_no": 11,
   "context": null,
-  "question": "What is a black hole in astronomy?",
+  "question": "What is a black hole' in astronomy?",
   "options": {
    "A": "A black object in our solar system",
    "B": "A cosmic body of extremely intense gravity from which nothing, not even light, can escape",
    "C": "A cosmic body with no gravitational pull",
-   "D": "A black planet"
+   "D": "black planet"
   },
   "answer": "B",
   "answer_text": null,
   "answer_note": "A black hole is a region whose gravity prevents light from escaping.",
   "answer_source": "worked_solution",
-  "has_visual": true,
+  "has_visual": false,
   "text_source": "ocr",
   "page": 4,
   "series": null,
   "subject": "Science",
   "topic": "Science & Technology",
   "subtopic": "Black holes",
-  "flags": [
-   "needs_review"
-  ],
-  "images": [
-   "images/DME-2025-G3-NonTechnical/q011.webp"
-  ],
+  "flags": [],
+  "images": [],
   "in_site": true
  },
  {
@@ -330,7 +335,7 @@
   "paper": "G3-NonTechnical",
   "q_no": 13,
   "context": null,
-  "question": "The Angami tribe is domicile of which\nIndian State?",
+  "question": "The Angami tribe is domicile of which Indian State?",
   "options": {
    "A": "Arunachal Pradesh",
    "B": "Tripura",
@@ -359,11 +364,11 @@
   "paper": "G3-NonTechnical",
   "q_no": 14,
   "context": null,
-  "question": "On the bank of which river, the Greek\nEmperor Alexander the Great fought with\nKing Porus?",
+  "question": "On the bank of which river, the Greek Emperor Alexander the Great fought with King Porus?",
   "options": {
    "A": "Jhelum",
    "B": "Chenab",
-   "C": "(9) Ravi",
+   "C": "9) Ravi",
    "D": "Beas"
   },
   "answer": "A",
@@ -399,20 +404,15 @@
   "answer_text": null,
   "answer_note": "Svapnavasavadattam is attributed to Bhasa rather than Kalidasa.",
   "answer_source": "worked_solution",
-  "has_visual": true,
+  "has_visual": false,
   "text_source": "ocr",
   "page": 4,
   "series": null,
   "subject": "Art & Culture",
   "topic": "Literature",
   "subtopic": "Sanskrit literature",
-  "flags": [
-   "needs_review"
-  ],
-  "images": [
-   "images/DME-2025-G3-NonTechnical/q015.webp",
-   "images/DME-2025-G3-NonTechnical/q015-1.webp"
-  ],
+  "flags": [],
+  "images": [],
   "in_site": true
  },
  {
@@ -520,19 +520,15 @@
   "answer_text": null,
   "answer_note": "Mahatma Gandhi led the Dandi March.",
   "answer_source": "worked_solution",
-  "has_visual": true,
+  "has_visual": false,
   "text_source": "ocr",
   "page": 4,
   "series": null,
   "subject": "History",
   "topic": "Modern India & Freedom Struggle",
   "subtopic": "Dandi March",
-  "flags": [
-   "needs_review"
-  ],
-  "images": [
-   "images/DME-2025-G3-NonTechnical/q019.webp"
-  ],
+  "flags": [],
+  "images": [],
   "in_site": true
  },
  {
@@ -553,20 +549,15 @@
   "answer_text": null,
   "answer_note": "Kuchipudi is associated with Andhra Pradesh.",
   "answer_source": "worked_solution",
-  "has_visual": true,
+  "has_visual": false,
   "text_source": "ocr",
   "page": 4,
   "series": null,
   "subject": "Art & Culture",
   "topic": "Indian Culture",
   "subtopic": "Classical and folk dances",
-  "flags": [
-   "needs_review"
-  ],
-  "images": [
-   "images/DME-2025-G3-NonTechnical/q020.webp",
-   "images/DME-2025-G3-NonTechnical/q020-1.webp"
-  ],
+  "flags": [],
+  "images": [],
   "in_site": true
  },
  {
@@ -576,9 +567,9 @@
   "paper": "G3-NonTechnical",
   "q_no": 21,
   "context": null,
-  "question": "Who is known as the Father of the Indian Constitution?",
+  "question": "Who among the following is known as the Father of the Indian Constitution?",
   "options": {
-   "A": "B. N. Rao",
+   "A": "B.N. Rao",
    "B": "Alladi Krishnaswami Ayyar",
    "C": "Dr. B. R. Ambedkar",
    "D": "Maulana Abul Kalam Azad"
@@ -587,19 +578,15 @@
   "answer_text": null,
   "answer_note": "B. R. Ambedkar chaired the Constitution's Drafting Committee.",
   "answer_source": "worked_solution",
-  "has_visual": true,
+  "has_visual": false,
   "text_source": "ocr",
   "page": 5,
   "series": null,
   "subject": "Polity",
   "topic": "Indian Constitution",
   "subtopic": "Constitution makers",
-  "flags": [
-   "needs_review"
-  ],
-  "images": [
-   "images/DME-2025-G3-NonTechnical/q021.webp"
-  ],
+  "flags": [],
+  "images": [],
   "in_site": true
  },
  {
@@ -609,7 +596,7 @@
   "paper": "G3-NonTechnical",
   "q_no": 22,
   "context": null,
-  "question": "The Chief Justice of a High Court is\nappointed by",
+  "question": "The Chief Justice of a High Court is appointed by",
   "options": {
    "A": "the President of India",
    "B": "the Chief Justice of the Supreme Court of India",
@@ -638,12 +625,12 @@
   "paper": "G3-NonTechnical",
   "q_no": 23,
   "context": null,
-  "question": "Which of the following is an indigenously\nbuilt light combat aircraft of India?",
+  "question": "Which of the following is an indigenously built light combat aircraft of India?",
   "options": {
    "A": "Akash",
    "B": "Gnat",
    "C": "Mirage",
-   "D": ")Tejas"
+   "D": "Tejas"
   },
   "answer": "D",
   "answer_text": null,
@@ -707,20 +694,15 @@
   "answer_text": null,
   "answer_note": "Sputnik I was the first artificial Earth satellite.",
   "answer_source": "worked_solution",
-  "has_visual": true,
+  "has_visual": false,
   "text_source": "ocr",
   "page": 5,
   "series": null,
   "subject": "Science",
   "topic": "Science & Technology",
   "subtopic": "Artificial satellites",
-  "flags": [
-   "needs_review"
-  ],
-  "images": [
-   "images/DME-2025-G3-NonTechnical/q025.webp",
-   "images/DME-2025-G3-NonTechnical/q025-1.webp"
-  ],
+  "flags": [],
+  "images": [],
   "in_site": true
  },
  {
@@ -730,7 +712,7 @@
   "paper": "G3-NonTechnical",
   "q_no": 26,
   "context": null,
-  "question": "Who was the first Indian woman to scale\nMount Everest?\nPremlata Agarwal",
+  "question": "Mount Everest? Premlata Agarwal",
   "options": {
    "A": "",
    "B": "Arunima Sinha",
@@ -741,7 +723,7 @@
   "answer_text": null,
   "answer_note": "Bachendri Pal was the first Indian woman to summit Everest.",
   "answer_source": "worked_solution",
-  "has_visual": true,
+  "has_visual": false,
   "text_source": "ocr",
   "page": 5,
   "series": null,
@@ -792,7 +774,7 @@
   "paper": "G3-NonTechnical",
   "q_no": 28,
   "context": null,
-  "question": "The French Open is played in which sport?",
+  "question": "The French Open is the tournament played for which of the following sports?",
   "options": {
    "A": "Volleyball",
    "B": "Hockey",
@@ -815,36 +797,61 @@
   "in_site": true
  },
  {
+  "id": "DME-2025-G3-NonTechnical-Q029",
+  "exam": "DME",
+  "cycle": "2025",
+  "paper": "G3-NonTechnical",
+  "q_no": 29,
+  "context": null,
+  "question": "What is the capital of Pakistan? () Rawalpindi Islamabad\n(C) Lahore () Karachi",
+  "options": {
+   "A": "What is the official currency of Japan?",
+   "B": "Won",
+   "C": "8 Yen",
+   "D": "Yuan Dollar"
+  },
+  "answer": null,
+  "answer_text": null,
+  "answer_note": null,
+  "answer_source": null,
+  "has_visual": false,
+  "text_source": "ocr",
+  "page": 5,
+  "series": null,
+  "subject": "",
+  "topic": "",
+  "subtopic": "",
+  "flags": [],
+  "images": [],
+  "in_site": true
+ },
+ {
   "id": "DME-2025-G3-NonTechnical-Q031",
   "exam": "DME",
   "cycle": "2025",
   "paper": "G3-NonTechnical",
   "q_no": 31,
   "context": null,
-  "question": "Conversion of sugar to alcohol by yeast is called what?",
+  "question": "The process of conversion of sugar to",
   "options": {
-   "A": "Biodegradation",
-   "B": "Decomposition",
-   "C": "Fermentation",
-   "D": "Phosphorylation"
+   "A": "called",
+   "B": "biodegradation decomposition",
+   "C": "fermentation",
+   "D": "phosphorylation"
   },
   "answer": "C",
   "answer_text": null,
   "answer_note": "Yeast converts sugar into alcohol through fermentation.",
   "answer_source": "worked_solution",
-  "has_visual": true,
+  "has_visual": false,
   "text_source": "ocr",
   "page": 6,
   "series": null,
   "subject": "Science",
   "topic": "Biology",
   "subtopic": "Fermentation",
-  "flags": [
-   "needs_review"
-  ],
-  "images": [
-   "images/DME-2025-G3-NonTechnical/q031.webp"
-  ],
+  "flags": [],
+  "images": [],
   "in_site": true
  },
  {
@@ -854,7 +861,7 @@
   "paper": "G3-NonTechnical",
   "q_no": 32,
   "context": null,
-  "question": "What does our body produce to fight the\ninvader when a disease-causing microbe\nenters our body?",
+  "question": "What does our body produce to fight the invader when a disease-causing microbe enters our body?",
   "options": {
    "A": "Antigen",
    "B": "y Antibody",
@@ -883,30 +890,26 @@
   "paper": "G3-NonTechnical",
   "q_no": 33,
   "context": null,
-  "question": "Microbial diseases that spread from an infected person to a healthy person through air, water, food or physical contact are called what?",
+  "question": "Microbial diseases that can spread from an infected person to a healthy person through air, water, food or physical contact are called",
   "options": {
-   "A": "Communicable diseases",
-   "B": "Non-communicable diseases",
-   "C": "Autoimmune diseases",
+   "A": "communicable diseases",
+   "B": "non-communicable diseases",
+   "C": "autoimmune diseases",
    "D": "None of the above"
   },
   "answer": "A",
   "answer_text": null,
   "answer_note": "Diseases transmitted between people are communicable diseases.",
   "answer_source": "worked_solution",
-  "has_visual": true,
+  "has_visual": false,
   "text_source": "ocr",
   "page": 6,
   "series": null,
   "subject": "Science",
   "topic": "Health & Medicine",
   "subtopic": "Communicable diseases",
-  "flags": [
-   "needs_review"
-  ],
-  "images": [
-   "images/DME-2025-G3-NonTechnical/q033.webp"
-  ],
+  "flags": [],
+  "images": [],
   "in_site": true
  },
  {
@@ -916,12 +919,12 @@
   "paper": "G3-NonTechnical",
   "q_no": 34,
   "context": null,
-  "question": "Which of the following materials is\nnon-biodegradable?",
+  "question": "Which of the following materials is non-biodegradable?",
   "options": {
    "A": "Paper",
    "B": "Cloth",
    "C": "Wood",
-   "D": ")Plastic bags"
+   "D": "Plastic bags"
   },
   "answer": "D",
   "answer_text": null,
@@ -945,31 +948,26 @@
   "paper": "G3-NonTechnical",
   "q_no": 35,
   "context": null,
-  "question": "The property of metals by which they can\nbe beaten into thin sheets is called",
+  "question": "The property of metals by which they can be beaten into thin sheets is called\n(A) malleability ductility",
   "options": {
-   "A": "malleability",
-   "B": "ductility",
-   "C": "conductivity",
-   "D": "elasticity /2-B GET IT ON Goe Play"
+   "A": "conductivity",
+   "B": "elasticity",
+   "C": "/2-B",
+   "D": "GoGoe Play"
   },
   "answer": "A",
   "answer_text": null,
   "answer_note": "Malleability is the ability to be beaten into thin sheets.",
   "answer_source": "worked_solution",
-  "has_visual": true,
+  "has_visual": false,
   "text_source": "ocr",
   "page": 6,
   "series": null,
   "subject": "Science",
   "topic": "Chemistry",
   "subtopic": "Properties of metals",
-  "flags": [
-   "needs_review"
-  ],
-  "images": [
-   "images/DME-2025-G3-NonTechnical/q035.webp",
-   "images/DME-2025-G3-NonTechnical/q035-1.webp"
-  ],
+  "flags": [],
+  "images": [],
   "in_site": true
  },
  {
@@ -979,12 +977,12 @@
   "paper": "G3-NonTechnical",
   "q_no": 36,
   "context": null,
-  "question": "The green coloured plastids present in\nleaves of plants is called",
+  "question": "The green coloured plastids present in leaves of plants is called",
   "options": {
    "A": "golgi body",
    "B": "chloroplast",
    "C": "chlorophyll",
-   "D": ")lysosome"
+   "D": "lysosome"
   },
   "answer": "B",
   "answer_text": null,
@@ -1008,7 +1006,7 @@
   "paper": "G3-NonTechnical",
   "q_no": 37,
   "context": null,
-  "question": "Fallopian tubes are the parts of which of\nthe following?",
+  "question": "Fallopian tubes are the parts of which of the following?",
   "options": {
    "A": "Flowers",
    "B": "Kidneys",
@@ -1037,10 +1035,10 @@
   "paper": "G3-NonTechnical",
   "q_no": 38,
   "context": null,
-  "question": "When two or more reactants react with\neach other to form a single product, it is\ncalled",
+  "question": "When two or more reactants react with each other to form a single product, it is called",
   "options": {
    "A": "oxidation reaction",
-   "B": "Breduction reaction",
+   "B": "reduction reaction",
    "C": "decomposition reaction",
    "D": "combination reaction"
   },
@@ -1095,31 +1093,26 @@
   "paper": "G3-NonTechnical",
   "q_no": 40,
   "context": null,
-  "question": "Waste products produced during metabolism and carried by blood are excreted through which organ?",
+  "question": "Waste products produced by our body during metabolism and carried by blood are excreted through",
   "options": {
-   "A": "The kidneys",
-   "B": "The spleen",
-   "C": "The gonads",
-   "D": "The stomach"
+   "A": "the kidneys",
+   "B": "the spleen",
+   "C": "the gonads",
+   "D": "the stomach"
   },
   "answer": "A",
   "answer_text": null,
   "answer_note": "The kidneys filter metabolic waste from blood for excretion.",
   "answer_source": "worked_solution",
-  "has_visual": true,
+  "has_visual": false,
   "text_source": "ocr",
   "page": 6,
   "series": null,
   "subject": "Science",
   "topic": "Biology",
   "subtopic": "Excretory system",
-  "flags": [
-   "needs_review"
-  ],
-  "images": [
-   "images/DME-2025-G3-NonTechnical/q040.webp",
-   "images/DME-2025-G3-NonTechnical/q040-1.webp"
-  ],
+  "flags": [],
+  "images": [],
   "in_site": true
  },
  {
@@ -1158,11 +1151,11 @@
   "paper": "G3-NonTechnical",
   "q_no": 42,
   "context": null,
-  "question": "Fill in the blank with correct pronoun :\n\"The presents are for you and",
+  "question": "Fill in the blank with correct pronoun : \"The presents are for you and 3",
   "options": {
    "A": "me",
-   "B": "(BI",
-   "C": "(CY she",
+   "B": "I",
+   "C": "Y she",
    "D": "they"
   },
   "answer": "A",
@@ -1198,19 +1191,15 @@
   "answer_text": null,
   "answer_note": "She sat by the fire is the appropriate construction.",
   "answer_source": "worked_solution",
-  "has_visual": true,
+  "has_visual": false,
   "text_source": "ocr",
   "page": 7,
   "series": null,
   "subject": "English",
   "topic": "Grammar",
   "subtopic": "Prepositions",
-  "flags": [
-   "needs_review"
-  ],
-  "images": [
-   "images/DME-2025-G3-NonTechnical/q043.webp"
-  ],
+  "flags": [],
+  "images": [],
   "in_site": true
  },
  {
@@ -1231,20 +1220,15 @@
   "answer_text": null,
   "answer_note": "A person who eats human flesh is a cannibal.",
   "answer_source": "worked_solution",
-  "has_visual": true,
+  "has_visual": false,
   "text_source": "ocr",
   "page": 7,
   "series": null,
   "subject": "English",
   "topic": "Vocabulary",
   "subtopic": "One-word substitution",
-  "flags": [
-   "needs_review"
-  ],
-  "images": [
-   "images/DME-2025-G3-NonTechnical/q044.webp",
-   "images/DME-2025-G3-NonTechnical/q044-1.webp"
-  ],
+  "flags": [],
+  "images": [],
   "in_site": true
  },
  {
@@ -1259,7 +1243,7 @@
    "A": "A hedge of flowers",
    "B": "A shoal of flowers",
    "C": "A bouquet of flowers",
-   "D": "()A pride of flowers"
+   "D": "A pride of flowers"
   },
   "answer": "C",
   "answer_text": null,
@@ -1346,7 +1330,7 @@
    "A": "Modernist",
    "B": "Most modern",
    "C": "Moderate",
-   "D": "None of the above"
+   "D": "Noneof theabove"
   },
   "answer": "B",
   "answer_text": null,
@@ -1374,7 +1358,7 @@
   "options": {
    "A": "Worse",
    "B": "Bad",
-   "C": "(9) Worst",
+   "C": "9) Worst",
    "D": "Poor"
   },
   "answer": "C",

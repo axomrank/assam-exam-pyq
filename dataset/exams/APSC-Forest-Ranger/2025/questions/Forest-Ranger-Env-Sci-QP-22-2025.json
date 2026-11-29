@@ -1,17 +1,75 @@
 [
  {
+  "id": "APSC-Forest-Ranger-2025-Forest-Ranger-Env-Sci-QP-22-2025-Q001",
+  "exam": "APSC-Forest-Ranger",
+  "cycle": "2025",
+  "paper": "Forest-Ranger-Env-Sci-QP-22-2025",
+  "q_no": 1,
+  "context": null,
+  "question": "Which term describes both an organism's physical space and its functional role within the community?",
+  "options": {
+   "A": "Home range",
+   "B": "Habitat",
+   "C": "Ecological niche",
+   "D": "Ecotone"
+  },
+  "answer": "C",
+  "answer_text": null,
+  "answer_note": null,
+  "answer_source": "official_provisional_key",
+  "has_visual": false,
+  "text_source": "ocr",
+  "page": 2,
+  "series": "A",
+  "subject": "",
+  "topic": "",
+  "subtopic": "",
+  "flags": [],
+  "images": [],
+  "in_site": true
+ },
+ {
+  "id": "APSC-Forest-Ranger-2025-Forest-Ranger-Env-Sci-QP-22-2025-Q002",
+  "exam": "APSC-Forest-Ranger",
+  "cycle": "2025",
+  "paper": "Forest-Ranger-Env-Sci-QP-22-2025",
+  "q_no": 2,
+  "context": null,
+  "question": "Eichhornia, widely used to treat eutrophic water, domestic sewage and industrial wastewater due to its extensive root system, strong reproductive capacity and excellent tolerance to polluted growth conditions and environment, is",
+  "options": {
+   "A": "saprotroph",
+   "B": "aquatic plant",
+   "C": "parasitic plant",
+   "D": "bacterium"
+  },
+  "answer": "B",
+  "answer_text": null,
+  "answer_note": null,
+  "answer_source": "official_provisional_key",
+  "has_visual": false,
+  "text_source": "ocr",
+  "page": 2,
+  "series": "A",
+  "subject": "",
+  "topic": "",
+  "subtopic": "",
+  "flags": [],
+  "images": [],
+  "in_site": true
+ },
+ {
   "id": "APSC-Forest-Ranger-2025-Forest-Ranger-Env-Sci-QP-22-2025-Q003",
   "exam": "APSC-Forest-Ranger",
   "cycle": "2025",
   "paper": "Forest-Ranger-Env-Sci-QP-22-2025",
   "q_no": 3,
   "context": null,
-  "question": "All questions carry equal marks.\nThe Answer-Sheet should be submitted to the Invigilator.\nDirections for giving the answers : Directions for answering questions have already been issued to the respective\ncandidates in the Instructions for marking in the OMR Answer-Sheet' along with the Admit Card and Specimen\nCopy of the OMR Answer-Sheet.\nExample :\nSuppose the following question is asked :\nThe capital of Bangladesh is",
+  "question": "High levels of microbial pollution and presence of significant organic matter in water indicate",
   "options": {
-   "A": "Chennai",
-   "B": "London",
-   "C": "Dhaka, i.e., Dhaka, then the same should be marked on the Answer-Sheet by blackening the relevant circle with a Black/Blue ballpoint pen only as below :",
-   "D": "Dhubri You will have four alternatives in the Answer-Sheet for your response corresponding to each question of the SEAL Test Booklet as below : In the above illustration, if your chosen response is alternative"
+   "A": "high Biochemical Oxygen Demand (BOD)",
+   "B": "low Biochemical Oxygen Demand (BOD)",
+   "C": "high Dissolved Oxygen (DO)",
+   "D": "low Dissolved Oxygen (DO)"
   },
   "answer": "A",
   "answer_text": null,
@@ -19,17 +77,13 @@
   "answer_source": "official_provisional_key",
   "has_visual": false,
   "text_source": "ocr",
-  "page": 1,
+  "page": 2,
   "series": "A",
   "subject": "",
   "topic": "",
   "subtopic": "",
-  "flags": [
-   "possibly_merged"
-  ],
-  "images": [
-   "images/APSC-Forest-Ranger-2025-Forest-Ranger-Env-Sci-QP-22-2025/q003.webp"
-  ],
+  "flags": [],
+  "images": [],
   "in_site": true
  },
  {
@@ -39,12 +93,12 @@
   "paper": "Forest-Ranger-Env-Sci-QP-22-2025",
   "q_no": 4,
   "context": null,
-  "question": "The example shown above is the only correct method of answering.",
+  "question": "Which of the following elements is considered a micronutrient for plants?",
   "options": {
-   "A": "",
-   "B": "",
-   "C": "",
-   "D": ""
+   "A": "Nitrogen",
+   "B": "Potassium",
+   "C": "Calcium",
+   "D": "Manganese"
   },
   "answer": "D",
   "answer_text": null,
@@ -52,18 +106,13 @@
   "answer_source": "official_provisional_key",
   "has_visual": false,
   "text_source": "ocr",
-  "page": 1,
+  "page": 2,
   "series": "A",
   "subject": "",
   "topic": "",
   "subtopic": "",
-  "flags": [
-   "options_incomplete",
-   "options_repeat"
-  ],
-  "images": [
-   "images/APSC-Forest-Ranger-2025-Forest-Ranger-Env-Sci-QP-22-2025/q004.webp"
-  ],
+  "flags": [],
+  "images": [],
   "in_site": true
  },
  {
@@ -73,12 +122,12 @@
   "paper": "Forest-Ranger-Env-Sci-QP-22-2025",
   "q_no": 5,
   "context": null,
-  "question": "Use of eraser, blade, chemical whitener fluid to rectify any response is prohibited.\nPlease ensure that the Test Booklet has the required number of pages (16) and 100 questions immediately after",
+  "question": "The process of removing pollutants through biological treatment can be done by",
   "options": {
-   "A": "",
-   "B": "",
-   "C": "",
-   "D": ""
+   "A": "lichens",
+   "B": "phytoplankton",
+   "C": "algae",
+   "D": "oth (Band (C)"
   },
   "answer": "D",
   "answer_text": null,
@@ -86,18 +135,13 @@
   "answer_source": "official_provisional_key",
   "has_visual": false,
   "text_source": "ocr",
-  "page": 1,
+  "page": 2,
   "series": "A",
   "subject": "",
   "topic": "",
   "subtopic": "",
-  "flags": [
-   "options_incomplete",
-   "options_repeat"
-  ],
-  "images": [
-   "images/APSC-Forest-Ranger-2025-Forest-Ranger-Env-Sci-QP-22-2025/q005.webp"
-  ],
+  "flags": [],
+  "images": [],
   "in_site": true
  },
  {
@@ -107,12 +151,12 @@
   "paper": "Forest-Ranger-Env-Sci-QP-22-2025",
   "q_no": 6,
   "context": null,
-  "question": "opening the Booklet. In case of any discrepancy, please report the same to the Invigilator.\nNo candidate shall be admitted to the Examination Hall/Room 20 minutes after the commencement of the",
+  "question": "Detritus food chain starts from",
   "options": {
-   "A": "",
-   "B": "",
-   "C": "",
-   "D": ""
+   "A": "green plants",
+   "B": "grass",
+   "C": "dead organic matter",
+   "D": "phytoplankton"
   },
   "answer": "C",
   "answer_text": null,
@@ -120,18 +164,13 @@
   "answer_source": "official_provisional_key",
   "has_visual": false,
   "text_source": "ocr",
-  "page": 1,
+  "page": 2,
   "series": "A",
   "subject": "",
   "topic": "",
   "subtopic": "",
-  "flags": [
-   "options_incomplete",
-   "options_repeat"
-  ],
-  "images": [
-   "images/APSC-Forest-Ranger-2025-Forest-Ranger-Env-Sci-QP-22-2025/q006.webp"
-  ],
+  "flags": [],
+  "images": [],
   "in_site": true
  },
  {
@@ -141,12 +180,12 @@
   "paper": "Forest-Ranger-Env-Sci-QP-22-2025",
   "q_no": 7,
   "context": null,
-  "question": "examination.\nNo candidate shall leave the Examination Hall/Room without prior permission of the Supervisor/ Invigilator. No\ncandidate shall be permitted to hand over his/her Answer-Sheet and leave the Examination Hall/Room before",
+  "question": "Pollination that occurs through wind is known as",
   "options": {
-   "A": "",
-   "B": "",
-   "C": "",
-   "D": ""
+   "A": "ornithophily",
+   "B": "anemophily",
+   "C": "entomophily",
+   "D": "geitonogamy"
   },
   "answer": "B",
   "answer_text": null,
@@ -154,18 +193,13 @@
   "answer_source": "official_provisional_key",
   "has_visual": false,
   "text_source": "ocr",
-  "page": 1,
+  "page": 2,
   "series": "A",
   "subject": "",
   "topic": "",
   "subtopic": "",
-  "flags": [
-   "options_incomplete",
-   "options_repeat"
-  ],
-  "images": [
-   "images/APSC-Forest-Ranger-2025-Forest-Ranger-Env-Sci-QP-22-2025/q007.webp"
-  ],
+  "flags": [],
+  "images": [],
   "in_site": true
  },
  {
@@ -175,12 +209,12 @@
   "paper": "Forest-Ranger-Env-Sci-QP-22-2025",
   "q_no": 8,
   "context": null,
-  "question": "expiry of the full time allotted for each paper.\nNo Mobile Phone, Electronic Communication Device, etc., are allowed to be carried inside the Examination\nHall/Room by the candidates. Any Mobile Phone, Electronic Communication Device, etc., found in possession",
+  "question": "DNA replication in prokaryotes and eukaryotes occurs in",
   "options": {
-   "A": "",
-   "B": "",
-   "C": "",
-   "D": ""
+   "A": "ribosomes and chromosomes",
+   "B": "nucleus and cytoplasm",
+   "C": "nucleoid and cytoplasm",
+   "D": "cytoplasm and nucleus"
   },
   "answer": "D",
   "answer_text": null,
@@ -188,18 +222,13 @@
   "answer_source": "official_provisional_key",
   "has_visual": false,
   "text_source": "ocr",
-  "page": 1,
+  "page": 3,
   "series": "A",
   "subject": "",
   "topic": "",
   "subtopic": "",
-  "flags": [
-   "options_incomplete",
-   "options_repeat"
-  ],
-  "images": [
-   "images/APSC-Forest-Ranger-2025-Forest-Ranger-Env-Sci-QP-22-2025/q008.webp"
-  ],
+  "flags": [],
+  "images": [],
   "in_site": true
  },
  {
@@ -209,12 +238,12 @@
   "paper": "Forest-Ranger-Env-Sci-QP-22-2025",
   "q_no": 9,
   "context": null,
-  "question": "of the candidate inside the Examination Hall/Room, even if on off mode, shall be liable for confiscation.\nNo candidate shall have in his/her possession inside the Examination Hall/Room any book, notebook or loose\nany other candidate, or permit his/her own paper to be copied, or give, or attempt to give, or obtain, or attempt",
+  "question": "A measure of the variety and abundance of species within a single, specific ecological unit or local site, like a pond or a patch of forest, is known as",
   "options": {
-   "A": "",
-   "B": "",
-   "C": "",
-   "D": ""
+   "A": "genetic diversity",
+   "B": "species diversity",
+   "C": "alpha diversity",
+   "D": "beta diversity"
   },
   "answer": "C",
   "answer_text": null,
@@ -222,18 +251,13 @@
   "answer_source": "official_provisional_key",
   "has_visual": false,
   "text_source": "ocr",
-  "page": 1,
+  "page": 3,
   "series": "A",
   "subject": "",
   "topic": "",
   "subtopic": "",
-  "flags": [
-   "options_incomplete",
-   "options_repeat"
-  ],
-  "images": [
-   "images/APSC-Forest-Ranger-2025-Forest-Ranger-Env-Sci-QP-22-2025/q009.webp"
-  ],
+  "flags": [],
+  "images": [],
   "in_site": true
  },
  {
@@ -243,7 +267,7 @@
   "paper": "Forest-Ranger-Env-Sci-QP-22-2025",
   "q_no": 10,
   "context": null,
-  "question": "Why is ice (solid water) less dense\nthan liquid water and floats?",
+  "question": "Why is ice (solid water) less dense than liquid water and floats?",
   "options": {
    "A": "Due to the weakening of hydrogen bonds between water molecules",
    "B": "Due to the formation of crystalline hydrogen bond structure",
@@ -272,12 +296,12 @@
   "paper": "Forest-Ranger-Env-Sci-QP-22-2025",
   "q_no": 11,
   "context": null,
-  "question": "to obtain irregular assistance of any kind.",
+  "question": "The concentration (in ppm) of nitrogen present in the atmosphere is",
   "options": {
-   "A": "",
-   "B": "",
-   "C": "",
-   "D": ""
+   "A": "780840",
+   "B": "390420",
+   "C": "78084",
+   "D": "900000"
   },
   "answer": "A",
   "answer_text": null,
@@ -285,18 +309,13 @@
   "answer_source": "official_provisional_key",
   "has_visual": false,
   "text_source": "ocr",
-  "page": 1,
+  "page": 3,
   "series": "A",
   "subject": "",
   "topic": "",
   "subtopic": "",
-  "flags": [
-   "options_incomplete",
-   "options_repeat"
-  ],
-  "images": [
-   "images/APSC-Forest-Ranger-2025-Forest-Ranger-Env-Sci-QP-22-2025/q011.webp"
-  ],
+  "flags": [],
+  "images": [],
   "in_site": true
  },
  {
@@ -306,12 +325,12 @@
   "paper": "Forest-Ranger-Env-Sci-QP-22-2025",
   "q_no": 12,
   "context": null,
-  "question": "This Test Booklet can be carried with you after answering the questions in the prescribed Answer-Sheet.\nNoncompliance with any of the above instructions will render a candidate liable to penalty as may be",
+  "question": "With the help of _, SO2 can be removed from industrial exhaust.",
   "options": {
-   "A": "",
-   "B": "",
-   "C": "",
-   "D": ""
+   "A": "electrostatic precipitators",
+   "B": "solvents",
+   "C": "scrubber",
+   "D": "None of the above"
   },
   "answer": "C",
   "answer_text": null,
@@ -319,18 +338,13 @@
   "answer_source": "official_provisional_key",
   "has_visual": false,
   "text_source": "ocr",
-  "page": 1,
+  "page": 3,
   "series": "A",
   "subject": "",
   "topic": "",
   "subtopic": "",
-  "flags": [
-   "options_incomplete",
-   "options_repeat"
-  ],
-  "images": [
-   "images/APSC-Forest-Ranger-2025-Forest-Ranger-Env-Sci-QP-22-2025/q012.webp"
-  ],
+  "flags": [],
+  "images": [],
   "in_site": true
  },
  {
@@ -340,12 +354,12 @@
   "paper": "Forest-Ranger-Env-Sci-QP-22-2025",
   "q_no": 13,
   "context": null,
-  "question": "deemed fit.\nNo rough work is to be done on the OMR Answer-Sheet. You can do the rough work on the space provided in the\nTest Booklet.\nN.B. : There will be negative marking @ O·25 per 1 (one) mark against each wrong answer.\n/54\t[ No. of Questions : 100\n1. Which term describes both an\norganism's physical space and its\nfunctional role within the\ncommunity?\n(?) Home range\nHabitat\n(C) Ecological niche\nEcotone\n2. Eichhornia, widely used to treat\neutrophic water, domestic sewage\nand industrial wastewater due to its\nextensive root system, strong\nreproductive capacity and excellent\ntolerance to polluted growth\nconditions and environment, is\nsaprotroph\naquatic plant\nparasitic plant\nbacterium\n3. High levels of microbial pollution and\npresence of significant organic\nmatter in water indicate\n(A) high Biochemical Oxygen\nDemand (BOD)\nlow Biochemical Oxygen\nDemand (BOD)\n(C) high Dissolved Oxygen (DO)\n(D) low Dissolved Oxygen (DO)\nRF/ENVENG-26/54-A\t2\n4. Which of the following elements is\nconsidered a micronutrient for\nplants?\nNitrogen\nPotassium\nCalcium\n(?) Manganese\n5. The process of removing pollutants\nthrough biological treatment can be\ndone by\nlichens\n(phytoplankton\nalgae\n(B) oth (Band (C)\n6. Detritus food chain starts from\n(?) green plants\n(grass\n(?) dead organic matter\nphytoplankton\n7. Pollination that occurs through wind\nis known as\nornithophily\nanemophily\nentomophily\ngeitonogamy\n8. DNA replication in prokaryotes and\neukaryotes occurs in\n(A) ribosomes and chromosomes\n()nucleus and cytoplasm\n(?) nucleoid and cytoplasm\n(D) cytoplasm and nucleus\n9. A measure of the variety and\nabundance of species within a\nsingle, specific ecological unit or\nlocal site, like a pond or a patch of\nforest, is known as\n(A) genetic diversity\n(?) species diversity\nalpha diversity\n(D) beta diversity\n10. Why is ice (solid water) less dense\nthan liquid water and floats?",
+  "question": "Particulate matter has been found to cause harm to human health with respect to their size and the size that causes greatest harm to human health measures",
   "options": {
-   "A": "Due to the weakening of hydrogen bonds between water molecules electrostatic precipitators (solvents",
-   "B": "Due to the formation of crystalline hydrogen bond structure scrubber",
-   "C": "Due to the formation of the open oxygen-bonded structure",
-   "D": "Due to thermal expansion and the breaking of hydrogen bond's balance RF/ENVENG-26/54-A 11. The concentration (in ppm) of nitrogen present in the atmosphere is 780840 390420 78084 900000 12. With the help of _, SO2 can be removed from industrial exhaust. None of the above"
+   "A": "more than 3·5 micrometer",
+   "B": "more than 2.5 micrometer",
+   "C": "2.5 micrometer or less in diameter",
+   "D": "less than 3.5 micrometer"
   },
   "answer": "C",
   "answer_text": null,
@@ -353,21 +367,13 @@
   "answer_source": "official_provisional_key",
   "has_visual": false,
   "text_source": "ocr",
-  "page": 1,
+  "page": 3,
   "series": "A",
   "subject": "",
   "topic": "",
   "subtopic": "",
-  "flags": [
-   "possibly_merged"
-  ],
-  "images": [
-   "images/APSC-Forest-Ranger-2025-Forest-Ranger-Env-Sci-QP-22-2025/q013.webp",
-   "images/APSC-Forest-Ranger-2025-Forest-Ranger-Env-Sci-QP-22-2025/q013-1.webp",
-   "images/APSC-Forest-Ranger-2025-Forest-Ranger-Env-Sci-QP-22-2025/q013-2.webp",
-   "images/APSC-Forest-Ranger-2025-Forest-Ranger-Env-Sci-QP-22-2025/q013-3.webp",
-   "images/APSC-Forest-Ranger-2025-Forest-Ranger-Env-Sci-QP-22-2025/q013-4.webp"
-  ],
+  "flags": [],
+  "images": [],
   "in_site": true
  },
  {
@@ -377,12 +383,12 @@
   "paper": "Forest-Ranger-Env-Sci-QP-22-2025",
   "q_no": 14,
   "context": null,
-  "question": "is a catalyst that is fitted into\nfilters in order to reduce emission of\npoisonous gases.\n)Selenium\nRhodium\nMagnesium\nManganese",
+  "question": "is a catalyst that is fitted into filters in order to reduce emission of poisonous gases.",
   "options": {
-   "A": "",
-   "B": "",
-   "C": "",
-   "D": ""
+   "A": "Selenium",
+   "B": "Rhodium",
+   "C": "Magnesium",
+   "D": "Manganese"
   },
   "answer": "B",
   "answer_text": null,
@@ -395,13 +401,8 @@
   "subject": "",
   "topic": "",
   "subtopic": "",
-  "flags": [
-   "options_incomplete",
-   "options_repeat"
-  ],
-  "images": [
-   "images/APSC-Forest-Ranger-2025-Forest-Ranger-Env-Sci-QP-22-2025/q014.webp"
-  ],
+  "flags": [],
+  "images": [],
   "in_site": true
  },
  {
@@ -411,7 +412,7 @@
   "paper": "Forest-Ranger-Env-Sci-QP-22-2025",
   "q_no": 15,
   "context": null,
-  "question": "Atmospheric air temperature\ndecreases with increasing altitude\nbecause",
+  "question": "Atmospheric air temperature decreases with increasing altitude because",
   "options": {
    "A": "air density increases with altitude",
    "B": "air pressure decreases with altitude",
@@ -440,12 +441,12 @@
   "paper": "Forest-Ranger-Env-Sci-QP-22-2025",
   "q_no": 16,
   "context": null,
-  "question": "According to international conven-\ntion, the line that marks the\noutermost boundary of the earth's\natmosphere is\nSpace line\nBoundary line\nKármán line\nstronaut line",
+  "question": "According to international convention, the line that marks the outermost boundary of the earth's atmosphere is",
   "options": {
-   "A": "",
-   "B": "",
-   "C": "",
-   "D": ""
+   "A": "Space line",
+   "B": "Boundary line",
+   "C": "Kármán line",
+   "D": "stronaut line"
   },
   "answer": "C",
   "answer_text": null,
@@ -458,14 +459,8 @@
   "subject": "",
   "topic": "",
   "subtopic": "",
-  "flags": [
-   "options_incomplete",
-   "options_repeat",
-   "symbols"
-  ],
-  "images": [
-   "images/APSC-Forest-Ranger-2025-Forest-Ranger-Env-Sci-QP-22-2025/q016.webp"
-  ],
+  "flags": [],
+  "images": [],
   "in_site": true
  },
  {
@@ -475,12 +470,12 @@
   "paper": "Forest-Ranger-Env-Sci-QP-22-2025",
   "q_no": 17,
   "context": null,
-  "question": "A glacier is considered in balance'\nwhen the amount of snow that falls\nand accumulates at its surface (the\naccumulation zone) is equal to\n(A) the amount of ice lost through\ncalving and melting\n(B) the amount of ice lost through\nevaporation\n(?) Both",
+  "question": "A glacier is considered in balance' when the amount of snow that falls and accumulates at its surface (the accumulation zone) is equal to",
   "options": {
-   "A": "and",
-   "B": "",
-   "C": "",
-   "D": "None of the above 4"
+   "A": "the amount of ice lost through calving and melting",
+   "B": "the amount of ice lost through evaporation",
+   "C": "Both (A) and (B)",
+   "D": "None of the above"
   },
   "answer": "C",
   "answer_text": null,
@@ -493,13 +488,8 @@
   "subject": "",
   "topic": "",
   "subtopic": "",
-  "flags": [
-   "options_incomplete",
-   "options_repeat"
-  ],
-  "images": [
-   "images/APSC-Forest-Ranger-2025-Forest-Ranger-Env-Sci-QP-22-2025/q017.webp"
-  ],
+  "flags": [],
+  "images": [],
   "in_site": true
  },
  {
@@ -509,7 +499,7 @@
   "paper": "Forest-Ranger-Env-Sci-QP-22-2025",
   "q_no": 18,
   "context": null,
-  "question": "An equatorial west to east remote\nsensing satellite orbiting the earth\nat an altitude of 36000 km is called",
+  "question": "An equatorial west to east remote sensing satellite orbiting the earth at an altitude of 36000 km is called",
   "options": {
    "A": "Sun-synchronous satellite",
    "B": "Geostationary satellite",
@@ -538,7 +528,7 @@
   "paper": "Forest-Ranger-Env-Sci-QP-22-2025",
   "q_no": 19,
   "context": null,
-  "question": "The Montreal Protocol was made\neffective from",
+  "question": "The Montreal Protocol was made effective from",
   "options": {
    "A": "1976",
    "B": "1986",
@@ -567,7 +557,7 @@
   "paper": "Forest-Ranger-Env-Sci-QP-22-2025",
   "q_no": 20,
   "context": null,
-  "question": "During the process of heat transfer\nin solids, liquids and gases, hotter\nand energetic molecules collide with\ncooler and less energetic molecules,\ntransferring thermal energy\nthrough a chain reaction. This\ndirect contact and energy transfer\nbetween particles without the\nmovement of the medium itself is",
+  "question": "During the process of heat transfer in solids, liquids and gases, hotter and energetic molecules collide with cooler and less energetic molecules, transferring thermal energy through a chain reaction. This direct contact and energy transfer between particles without the movement of the medium itself is",
   "options": {
    "A": "conduction",
    "B": "convection",
@@ -596,7 +586,7 @@
   "paper": "Forest-Ranger-Env-Sci-QP-22-2025",
   "q_no": 21,
   "context": null,
-  "question": "According to the National Forest\nPolicy of India, 1988, of land\narea should be under forest and\ntrees.",
+  "question": "According to the National Forest Policy of India, 1988, of land area should be under forest and trees.",
   "options": {
    "A": "35%",
    "B": "45%",
@@ -625,7 +615,7 @@
   "paper": "Forest-Ranger-Env-Sci-QP-22-2025",
   "q_no": 22,
   "context": null,
-  "question": "Which landform does wind erosion\ncreate?",
+  "question": "Which landform does wind erosion create?",
   "options": {
    "A": "Mushroom rock",
    "B": "Erratics",
@@ -654,7 +644,7 @@
   "paper": "Forest-Ranger-Env-Sci-QP-22-2025",
   "q_no": 23,
   "context": null,
-  "question": "Which of the following technologies\ninvolves heating waste in the\nabsence of oxygen?",
+  "question": "Which of the following technologies involves heating waste in the absence of oxygen?",
   "options": {
    "A": "Incineration",
    "B": "Pyrolysis",
@@ -683,12 +673,12 @@
   "paper": "Forest-Ranger-Env-Sci-QP-22-2025",
   "q_no": 24,
   "context": null,
-  "question": "is an example of a depositional\nlandform.\nGorge\nDelta\nCliff\nCanyon",
+  "question": "is an example of a depositional landform.",
   "options": {
-   "A": "",
-   "B": "",
-   "C": "",
-   "D": ""
+   "A": "Gorge",
+   "B": "Delta",
+   "C": "Cliff",
+   "D": "Canyon"
   },
   "answer": "B",
   "answer_text": null,
@@ -701,13 +691,8 @@
   "subject": "",
   "topic": "",
   "subtopic": "",
-  "flags": [
-   "options_incomplete",
-   "options_repeat"
-  ],
-  "images": [
-   "images/APSC-Forest-Ranger-2025-Forest-Ranger-Env-Sci-QP-22-2025/q024.webp"
-  ],
+  "flags": [],
+  "images": [],
   "in_site": true
  },
  {
@@ -717,12 +702,12 @@
   "paper": "Forest-Ranger-Env-Sci-QP-22-2025",
   "q_no": 25,
   "context": null,
-  "question": "A brownish-gray haze caused by the\naction of solar ultraviolet radiation\non atmosphere polluted with\nhydrocarbons s and oxides of\nnitrogen is\nwater vapor\nsmog\nphotochemical smog\nll of the above",
+  "question": "A brownish-gray haze caused by the action of solar ultraviolet radiation on atmosphere polluted with hydrocarbons s and oxides of nitrogen is",
   "options": {
-   "A": "",
-   "B": "",
-   "C": "",
-   "D": ""
+   "A": "water vapor",
+   "B": "smog",
+   "C": "photochemical smog",
+   "D": "ll of the above"
   },
   "answer": "C",
   "answer_text": null,
@@ -735,13 +720,8 @@
   "subject": "",
   "topic": "",
   "subtopic": "",
-  "flags": [
-   "options_incomplete",
-   "options_repeat"
-  ],
-  "images": [
-   "images/APSC-Forest-Ranger-2025-Forest-Ranger-Env-Sci-QP-22-2025/q025.webp"
-  ],
+  "flags": [],
+  "images": [],
   "in_site": true
  },
  {
@@ -780,12 +760,12 @@
   "paper": "Forest-Ranger-Env-Sci-QP-22-2025",
   "q_no": 27,
   "context": null,
-  "question": "The thickness of crust on the ocean\nfloor is about\n5 km-10 km\n(B15 km-20 km\n25 km-30 km\n(35 km-40 km",
+  "question": "The thickness of crust on the ocean floor is about",
   "options": {
-   "A": "",
-   "B": "",
-   "C": "",
-   "D": ""
+   "A": "5 km-10 km",
+   "B": "15 km-20 km",
+   "C": "25 km-30 km",
+   "D": "35 km-40 km"
   },
   "answer": "A",
   "answer_text": null,
@@ -798,13 +778,8 @@
   "subject": "",
   "topic": "",
   "subtopic": "",
-  "flags": [
-   "options_incomplete",
-   "options_repeat"
-  ],
-  "images": [
-   "images/APSC-Forest-Ranger-2025-Forest-Ranger-Env-Sci-QP-22-2025/q027.webp"
-  ],
+  "flags": [],
+  "images": [],
   "in_site": true
  },
  {
@@ -843,7 +818,7 @@
   "paper": "Forest-Ranger-Env-Sci-QP-22-2025",
   "q_no": 29,
   "context": null,
-  "question": "Available resources that are not\nbeing tapped fully for now are called",
+  "question": "Available resources that are not being tapped fully for now are called",
   "options": {
    "A": "actual resources",
    "B": "man-made resources",
@@ -872,7 +847,7 @@
   "paper": "Forest-Ranger-Env-Sci-QP-22-2025",
   "q_no": 30,
   "context": null,
-  "question": "The ratio of mass of water vapor to\nmass of air indicates",
+  "question": "The ratio of mass of water vapor to mass of air indicates",
   "options": {
    "A": "absolute humidity",
    "B": "specific humidity",
@@ -901,12 +876,12 @@
   "paper": "Forest-Ranger-Env-Sci-QP-22-2025",
   "q_no": 31,
   "context": null,
-  "question": "Organisms with a wide tolerance of\nenvironmental factors exhibit\n)narrow distribution, low\npopulation\nwide distribution, high\npopulation\nnarrow distribution, high\npopulation\nwide distribution, low\npopulation",
+  "question": "Organisms with a wide tolerance of environmental factors exhibit",
   "options": {
-   "A": "",
-   "B": "",
-   "C": "",
-   "D": ""
+   "A": "narrow distribution, low population",
+   "B": "wide distribution, high population",
+   "C": "narrow distribution, high population",
+   "D": "wide distribution, low population"
   },
   "answer": "B",
   "answer_text": null,
@@ -919,13 +894,8 @@
   "subject": "",
   "topic": "",
   "subtopic": "",
-  "flags": [
-   "options_incomplete",
-   "options_repeat"
-  ],
-  "images": [
-   "images/APSC-Forest-Ranger-2025-Forest-Ranger-Env-Sci-QP-22-2025/q031.webp"
-  ],
+  "flags": [],
+  "images": [],
   "in_site": true
  },
  {
@@ -935,12 +905,12 @@
   "paper": "Forest-Ranger-Env-Sci-QP-22-2025",
   "q_no": 32,
   "context": null,
-  "question": "The unit for the coefficient of\npermeability is expressed as\nmetre per second (m/s)\ncentimetre per second (cm/s)\nmetre per day (m/day)\nll of the above",
+  "question": "The unit for the coefficient of permeability is expressed as",
   "options": {
-   "A": "",
-   "B": "",
-   "C": "",
-   "D": ""
+   "A": "metre per second (m/s)",
+   "B": "centimetre per second (cm/s)",
+   "C": "metre per day (m/day)",
+   "D": "ll of the above"
   },
   "answer": "D",
   "answer_text": null,
@@ -953,13 +923,8 @@
   "subject": "",
   "topic": "",
   "subtopic": "",
-  "flags": [
-   "options_incomplete",
-   "options_repeat"
-  ],
-  "images": [
-   "images/APSC-Forest-Ranger-2025-Forest-Ranger-Env-Sci-QP-22-2025/q032.webp"
-  ],
+  "flags": [],
+  "images": [],
   "in_site": true
  },
  {
@@ -969,12 +934,12 @@
   "paper": "Forest-Ranger-Env-Sci-QP-22-2025",
   "q_no": 33,
   "context": null,
-  "question": "The Carboniferous period is defined\nas a geologic period characterized\nby\nsignificant recovery\ndevelopment of extensive\nforests\nemergence of reptiles and\nflying organisms\nll of the above",
+  "question": "The Carboniferous period is defined as a geologic period characterized by",
   "options": {
-   "A": "",
-   "B": "",
-   "C": "",
-   "D": ""
+   "A": "significant recovery",
+   "B": "development of extensive forests",
+   "C": "emergence of reptiles and flying organisms",
+   "D": "ll of the above"
   },
   "answer": "D",
   "answer_text": null,
@@ -987,13 +952,8 @@
   "subject": "",
   "topic": "",
   "subtopic": "",
-  "flags": [
-   "options_incomplete",
-   "options_repeat"
-  ],
-  "images": [
-   "images/APSC-Forest-Ranger-2025-Forest-Ranger-Env-Sci-QP-22-2025/q033.webp"
-  ],
+  "flags": [],
+  "images": [],
   "in_site": true
  },
  {
@@ -1003,12 +963,12 @@
   "paper": "Forest-Ranger-Env-Sci-QP-22-2025",
   "q_no": 34,
   "context": null,
-  "question": "The law of flow of water through the\nsoil was first studied and\nformulated by\n)Vasily Dokuchaev\nHenry Darcy\nRattan Lal\n(Vera Baltz",
+  "question": "The law of flow of water through the soil was first studied and formulated by",
   "options": {
-   "A": "",
-   "B": "",
-   "C": "",
-   "D": ""
+   "A": "Vasily Dokuchaev",
+   "B": "Henry Darcy",
+   "C": "Rattan Lal",
+   "D": "Vera Baltz"
   },
   "answer": "B",
   "answer_text": null,
@@ -1021,13 +981,8 @@
   "subject": "",
   "topic": "",
   "subtopic": "",
-  "flags": [
-   "options_incomplete",
-   "options_repeat"
-  ],
-  "images": [
-   "images/APSC-Forest-Ranger-2025-Forest-Ranger-Env-Sci-QP-22-2025/q034.webp"
-  ],
+  "flags": [],
+  "images": [],
   "in_site": true
  },
  {
@@ -1037,7 +992,7 @@
   "paper": "Forest-Ranger-Env-Sci-QP-22-2025",
   "q_no": 35,
   "context": null,
-  "question": "is the central chemical element\nin the chlorophyll molecule.",
+  "question": "is the central chemical element in the chlorophyll molecule.",
   "options": {
    "A": "Magnesium",
    "B": "Potassium",
@@ -1066,7 +1021,7 @@
   "paper": "Forest-Ranger-Env-Sci-QP-22-2025",
   "q_no": 36,
   "context": null,
-  "question": "Which of the following popularizes\nthe concept of 'sustainable\ndevelopment?",
+  "question": "Which of the following popularizes the concept of 'sustainable development?",
   "options": {
    "A": "The Rio Declaration",
    "B": "The Kyoto Protocol",
@@ -1095,12 +1050,12 @@
   "paper": "Forest-Ranger-Env-Sci-QP-22-2025",
   "q_no": 37,
   "context": null,
-  "question": "Choose the correct statement about\nCITES (1973).\n11 (∀) regulates trade in\nendangered species of wild\nfauna and flora.\nIt protects the wildlife\ncorridors.\n(C)It monitors the behavior of wild\nanimals.\nIt controls the population size\nof wild animals.",
+  "question": "Choose the correct statement about CITES (1973).",
   "options": {
-   "A": "",
-   "B": "",
-   "C": "",
-   "D": ""
+   "A": "11 (∀) regulates trade in endangered species of wild fauna and flora.",
+   "B": "It protects the wildlife corridors.",
+   "C": "It monitors the behavior of wild animals.",
+   "D": "It controls the population size of wild animals."
   },
   "answer": "A",
   "answer_text": null,
@@ -1114,13 +1069,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete",
-   "options_repeat",
    "symbols"
   ],
-  "images": [
-   "images/APSC-Forest-Ranger-2025-Forest-Ranger-Env-Sci-QP-22-2025/q037.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -1130,48 +1081,14 @@
   "paper": "Forest-Ranger-Env-Sci-QP-22-2025",
   "q_no": 38,
   "context": null,
-  "question": "Which among the following is a\nsuitable soil type for growing almost\nall kinds of crops?\nBlack soil\nMountain soil\nAlluvial soil\nLateritic soil",
+  "question": "Which among the following is a suitable soil type for growing almost all kinds of crops?",
   "options": {
-   "A": "",
-   "B": "",
-   "C": "",
-   "D": ""
+   "A": "Black soil",
+   "B": "Mountain soil",
+   "C": "Alluvial soil",
+   "D": "Lateritic soil"
   },
   "answer": "C",
-  "answer_text": null,
-  "answer_note": null,
-  "answer_source": "official_provisional_key",
-  "has_visual": false,
-  "text_source": "ocr",
-  "page": 7,
-  "series": "A",
-  "subject": "",
-  "topic": "",
-  "subtopic": "",
-  "flags": [
-   "options_incomplete",
-   "options_repeat"
-  ],
-  "images": [
-   "images/APSC-Forest-Ranger-2025-Forest-Ranger-Env-Sci-QP-22-2025/q038.webp"
-  ],
-  "in_site": true
- },
- {
-  "id": "APSC-Forest-Ranger-2025-Forest-Ranger-Env-Sci-QP-22-2025-Q039",
-  "exam": "APSC-Forest-Ranger",
-  "cycle": "2025",
-  "paper": "Forest-Ranger-Env-Sci-QP-22-2025",
-  "q_no": 39,
-  "context": null,
-  "question": "Which technique is commonly used\nto assess land cover and land use?",
-  "options": {
-   "A": "Remote sensing and GIS",
-   "B": "Field sampling",
-   "C": "Interviews with local communities",
-   "D": "Map analysis"
-  },
-  "answer": "A",
   "answer_text": null,
   "answer_note": null,
   "answer_source": "official_provisional_key",
@@ -1187,13 +1104,44 @@
   "in_site": true
  },
  {
+  "id": "APSC-Forest-Ranger-2025-Forest-Ranger-Env-Sci-QP-22-2025-Q039",
+  "exam": "APSC-Forest-Ranger",
+  "cycle": "2025",
+  "paper": "Forest-Ranger-Env-Sci-QP-22-2025",
+  "q_no": 39,
+  "context": null,
+  "question": "Which technique is commonly used to assess land cover and land use?",
+  "options": {
+   "A": "Remote sensing and GIS",
+   "B": "Field sampling",
+   "C": "Interviews with local communities",
+   "D": "Map analysis"
+  },
+  "answer": "A",
+  "answer_text": null,
+  "answer_note": null,
+  "answer_source": "official_provisional_key",
+  "has_visual": true,
+  "text_source": "ocr",
+  "page": 7,
+  "series": "A",
+  "subject": "",
+  "topic": "",
+  "subtopic": "",
+  "flags": [],
+  "images": [
+   "images/APSC-Forest-Ranger-2025-Forest-Ranger-Env-Sci-QP-22-2025/q039.webp"
+  ],
+  "in_site": true
+ },
+ {
   "id": "APSC-Forest-Ranger-2025-Forest-Ranger-Env-Sci-QP-22-2025-Q040",
   "exam": "APSC-Forest-Ranger",
   "cycle": "2025",
   "paper": "Forest-Ranger-Env-Sci-QP-22-2025",
   "q_no": 40,
   "context": null,
-  "question": "The gas having the highest\ncontribution to the greenhouse\neffect is",
+  "question": "The gas having the highest contribution to the greenhouse effect is",
   "options": {
    "A": "carbon dioxide (CO2)",
    "B": "methane (CH4)",
@@ -1222,7 +1170,7 @@
   "paper": "Forest-Ranger-Env-Sci-QP-22-2025",
   "q_no": 41,
   "context": null,
-  "question": "In Atomic Absorption Spectroscopy\n(AAS), atoms absorb radiation when\nthey are in",
+  "question": "In Atomic Absorption Spectroscopy (AAS), atoms absorb radiation when they are in",
   "options": {
    "A": "excited state",
    "B": "ionized state",
@@ -1251,7 +1199,7 @@
   "paper": "Forest-Ranger-Env-Sci-QP-22-2025",
   "q_no": 42,
   "context": null,
-  "question": "Which gas among the following was\nleaked during the Bhopal Gas\nTragedy in 1984?",
+  "question": "Which gas among the following was leaked during the Bhopal Gas Tragedy in 1984?",
   "options": {
    "A": "Methyl isocyanide",
    "B": "Methyl isocyanate",
@@ -1280,7 +1228,7 @@
   "paper": "Forest-Ranger-Env-Sci-QP-22-2025",
   "q_no": 43,
   "context": null,
-  "question": "Which of the following is the correct\nsequence of IUCN threat categories\n(from highest risk to lowest)?",
+  "question": "Which of the following is the correct sequence of IUCN threat categories (from highest risk to lowest)?",
   "options": {
    "A": "Endangered → Vulnerable → Critically endangered",
    "B": "Critically endangered → Endangered → Vulnerable",
@@ -1309,7 +1257,7 @@
   "paper": "Forest-Ranger-Env-Sci-QP-22-2025",
   "q_no": 44,
   "context": null,
-  "question": "The main reason for lower\ntemperatures at higher altitudes is",
+  "question": "The main reason for lower temperatures at higher altitudes is",
   "options": {
    "A": "greater distance from the sun",
    "B": "reduced absorption of heat due to thinner air",
@@ -1338,7 +1286,7 @@
   "paper": "Forest-Ranger-Env-Sci-QP-22-2025",
   "q_no": 45,
   "context": null,
-  "question": "When were the Sustainable\nDevelopment Goals (SDGs)\nadopted, and which year is set as\nthe target for achieving these goals?",
+  "question": "When were the Sustainable Development Goals (SDGs) adopted, and which year is set as the target for achieving these goals?",
   "options": {
    "A": "2000 and 2025",
    "B": "2020 and 2050",
@@ -1367,7 +1315,7 @@
   "paper": "Forest-Ranger-Env-Sci-QP-22-2025",
   "q_no": 46,
   "context": null,
-  "question": "The substance derived from the\nprimary pollutants in chemical\nreactions is called",
+  "question": "The substance derived from the primary pollutants in chemical reactions is called",
   "options": {
    "A": "contaminant",
    "B": "secondary pollutant",
@@ -1396,7 +1344,7 @@
   "paper": "Forest-Ranger-Env-Sci-QP-22-2025",
   "q_no": 47,
   "context": null,
-  "question": "The heavy metal primarily associated\nwith Itai-itai disease is",
+  "question": "The heavy metal primarily associated with Itai-itai disease is",
   "options": {
    "A": "cadmium",
    "B": "lead",
@@ -1425,12 +1373,12 @@
   "paper": "Forest-Ranger-Env-Sci-QP-22-2025",
   "q_no": 48,
   "context": null,
-  "question": "Footprint most commonly used to\nevaluate an individual's contribution\nto climate change is\nwater footprint\n(carbon footprint\nland footprint\nbiodiversity footprint",
+  "question": "Footprint most commonly used to evaluate an individual's contribution to climate change is",
   "options": {
-   "A": "",
-   "B": "",
-   "C": "",
-   "D": ""
+   "A": "water footprint",
+   "B": "arbon footprint",
+   "C": "land footprint",
+   "D": "biodiversity footprint"
   },
   "answer": "B",
   "answer_text": null,
@@ -1443,13 +1391,8 @@
   "subject": "",
   "topic": "",
   "subtopic": "",
-  "flags": [
-   "options_incomplete",
-   "options_repeat"
-  ],
-  "images": [
-   "images/APSC-Forest-Ranger-2025-Forest-Ranger-Env-Sci-QP-22-2025/q048.webp"
-  ],
+  "flags": [],
+  "images": [],
   "in_site": true
  },
  {
@@ -1459,12 +1402,12 @@
   "paper": "Forest-Ranger-Env-Sci-QP-22-2025",
   "q_no": 49,
   "context": null,
-  "question": "The main pollutant responsible for\nacid rain is",
+  "question": "The main pollutant responsible for acid rain is",
   "options": {
    "A": "carbon dioxide (CO2)",
    "B": "sulphur dioxide (SO2)",
    "C": "methane (CH4)",
-   "D": "(nitrous oxide (N2O)"
+   "D": "nitrous oxide (N2O)"
   },
   "answer": "B",
   "answer_text": null,
@@ -1517,7 +1460,7 @@
   "paper": "Forest-Ranger-Env-Sci-QP-22-2025",
   "q_no": 51,
   "context": null,
-  "question": "When the Environmental Lapse Rate\n(ELR) is greater than the Adiabatic\nLapse Rate (ALR), then which of the\nfollowing occurs?",
+  "question": "When the Environmental Lapse Rate (ELR) is greater than the Adiabatic Lapse Rate (ALR), then which of the following occurs?",
   "options": {
    "A": "Unstable atmosphere",
    "B": "Stable atmosphere",
@@ -1546,7 +1489,7 @@
   "paper": "Forest-Ranger-Env-Sci-QP-22-2025",
   "q_no": 52,
   "context": null,
-  "question": "The first zone of purification in a\nsand bed is",
+  "question": "The first zone of purification in a sand bed is",
   "options": {
    "A": "heterotrophic zone",
    "B": "Schmutzdecke zone",
@@ -1575,12 +1518,12 @@
   "paper": "Forest-Ranger-Env-Sci-QP-22-2025",
   "q_no": 53,
   "context": null,
-  "question": "The country with highest bio-\ncapacity reserve in 2024 is\nVA∩ (∀\nBrazil\nChina\nIndia",
+  "question": "The country with highest bio-capacity reserve in 2024 is",
   "options": {
-   "A": "",
-   "B": "",
-   "C": "",
-   "D": ""
+   "A": "VA∩ (∀",
+   "B": "Brazil",
+   "C": "China",
+   "D": "India"
   },
   "answer": "B",
   "answer_text": null,
@@ -1594,9 +1537,8 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete",
-   "options_repeat",
-   "symbols"
+   "symbols",
+   "low_confidence"
   ],
   "images": [
    "images/APSC-Forest-Ranger-2025-Forest-Ranger-Env-Sci-QP-22-2025/q053.webp"
@@ -1610,10 +1552,10 @@
   "paper": "Forest-Ranger-Env-Sci-QP-22-2025",
   "q_no": 54,
   "context": null,
-  "question": "According to the National Oceanic\nand Atmospheric Administration\n(NOAA), the. range of total\nhuman-caused global surface\ntemperature increase from\n1850-1900 to 20102019 is",
+  "question": "According to the National Oceanic and Atmospheric Administration (NOAA), the. range of total human-caused global surface temperature increase from 1850-1900 to 20102019 is",
   "options": {
-   "A": "0. 8 °C to 1·3 °C",
-   "B": "0. 5 °C to 1·0 C",
+   "A": "0.8 °C to 1·3 °C",
+   "B": "0.5 °C to 1·0 C",
    "C": "1·2 °C to 1·5 C",
    "D": "None of the above"
   },
@@ -1668,7 +1610,7 @@
   "paper": "Forest-Ranger-Env-Sci-QP-22-2025",
   "q_no": 56,
   "context": null,
-  "question": "The Hargila Army in Assam is\nassociated with conservation of",
+  "question": "The Hargila Army in Assam is associated with conservation of",
   "options": {
    "A": "Greater Adjutant Stork",
    "B": "Lesser Adjutant Stork",
@@ -1697,7 +1639,7 @@
   "paper": "Forest-Ranger-Env-Sci-QP-22-2025",
   "q_no": 57,
   "context": null,
-  "question": "Which of the following is true about\nlatitude and temperature?",
+  "question": "Which of the following is true about latitude and temperature?",
   "options": {
    "A": "Temperature increases with increasing latitude",
    "B": "Temperature decreases with increasing latitude",
@@ -1726,7 +1668,7 @@
   "paper": "Forest-Ranger-Env-Sci-QP-22-2025",
   "q_no": 58,
   "context": null,
-  "question": "The concept of Environmental\nImpact Assessment (EIA) in India\nwas formally introduced through",
+  "question": "The concept of Environmental Impact Assessment (EIA) in India was formally introduced through",
   "options": {
    "A": "the Environment (Protection) Act, 1986",
    "B": "the National Green Tribunal Act, 2010",
@@ -1755,7 +1697,7 @@
   "paper": "Forest-Ranger-Env-Sci-QP-22-2025",
   "q_no": 59,
   "context": null,
-  "question": "The Ramsar Convention (1971) is\nrelated to the conservation of",
+  "question": "The Ramsar Convention (1971) is related to the conservation of",
   "options": {
    "A": "deserts",
    "B": "forests",
@@ -1784,7 +1726,7 @@
   "paper": "Forest-Ranger-Env-Sci-QP-22-2025",
   "q_no": 60,
   "context": null,
-  "question": "Epiphytes, including orchids,\nacquire water from",
+  "question": "Epiphytes, including orchids, acquire water from",
   "options": {
    "A": "drizzle",
    "B": "soil moisture",
@@ -1813,12 +1755,12 @@
   "paper": "Forest-Ranger-Env-Sci-QP-22-2025",
   "q_no": 61,
   "context": null,
-  "question": "Fecal snow' is the characteristic of\nSo Paulo\nMexico City\nKarachi\nRio de Janeiro",
+  "question": "Fecal snow' is the characteristic of",
   "options": {
-   "A": "",
-   "B": "",
-   "C": "",
-   "D": ""
+   "A": "So Paulo",
+   "B": "Mexico City",
+   "C": "Karachi",
+   "D": "Rio de Janeiro"
   },
   "answer": "B",
   "answer_text": null,
@@ -1831,13 +1773,8 @@
   "subject": "",
   "topic": "",
   "subtopic": "",
-  "flags": [
-   "options_incomplete",
-   "options_repeat"
-  ],
-  "images": [
-   "images/APSC-Forest-Ranger-2025-Forest-Ranger-Env-Sci-QP-22-2025/q061.webp"
-  ],
+  "flags": [],
+  "images": [],
   "in_site": true
  },
  {
@@ -1847,12 +1784,12 @@
   "paper": "Forest-Ranger-Env-Sci-QP-22-2025",
   "q_no": 62,
   "context": null,
-  "question": "The Cartagena Protocol deals with\nbiosafety\n()institutional participation\nbenefit sharing\ncarbon pool",
+  "question": "The Cartagena Protocol deals with",
   "options": {
-   "A": "",
-   "B": "",
-   "C": "",
-   "D": ""
+   "A": "biosafety",
+   "B": "institutional participation",
+   "C": "benefit sharing",
+   "D": "carbon pool"
   },
   "answer": "A",
   "answer_text": null,
@@ -1865,13 +1802,8 @@
   "subject": "",
   "topic": "",
   "subtopic": "",
-  "flags": [
-   "options_incomplete",
-   "options_repeat"
-  ],
-  "images": [
-   "images/APSC-Forest-Ranger-2025-Forest-Ranger-Env-Sci-QP-22-2025/q062.webp"
-  ],
+  "flags": [],
+  "images": [],
   "in_site": true
  },
  {
@@ -1881,7 +1813,7 @@
   "paper": "Forest-Ranger-Env-Sci-QP-22-2025",
   "q_no": 63,
   "context": null,
-  "question": "The Hailey National Park established\nin India in 1936 is now known as",
+  "question": "The Hailey National Park established in India in 1936 is now known as",
   "options": {
    "A": "Dudhwa National Park",
    "B": "Rajaji National Park",
@@ -1910,12 +1842,12 @@
   "paper": "Forest-Ranger-Env-Sci-QP-22-2025",
   "q_no": 64,
   "context": null,
-  "question": "Group of essential non-metallic\nminerals includes\ncoal, silica, clay\niron, copper, aluminum, zinc\n)granite, limestone, marble\n(gold, platinum, silver",
+  "question": "Group of essential non-metallic minerals includes",
   "options": {
-   "A": "",
-   "B": "",
-   "C": "",
-   "D": ""
+   "A": "coal, silica, clay",
+   "B": "iron, copper, aluminum, zinc",
+   "C": "granite, limestone, marble",
+   "D": "gold, platinum, silver"
   },
   "answer": "A",
   "answer_text": null,
@@ -1928,13 +1860,8 @@
   "subject": "",
   "topic": "",
   "subtopic": "",
-  "flags": [
-   "options_incomplete",
-   "options_repeat"
-  ],
-  "images": [
-   "images/APSC-Forest-Ranger-2025-Forest-Ranger-Env-Sci-QP-22-2025/q064.webp"
-  ],
+  "flags": [],
+  "images": [],
   "in_site": true
  },
  {
@@ -1944,7 +1871,7 @@
   "paper": "Forest-Ranger-Env-Sci-QP-22-2025",
   "q_no": 65,
   "context": null,
-  "question": "The atmospheric pressure at sea\nlevel is",
+  "question": "The atmospheric pressure at sea level is",
   "options": {
    "A": "101·325 kPa",
    "B": "14·696 psi",
@@ -1973,12 +1900,12 @@
   "paper": "Forest-Ranger-Env-Sci-QP-22-2025",
   "q_no": 66,
   "context": null,
-  "question": "The average salinity of earth's oceans\nis about ___ of salt per kilogram of\nseawater.\n34. 7 grams\n(55 grams\n75. 6 grams\n95 grams",
+  "question": "The average salinity of earth's oceans is about ___ of salt per kilogram of seawater.",
   "options": {
-   "A": "",
-   "B": "",
-   "C": "",
-   "D": ""
+   "A": "34.7 grams",
+   "B": "55 grams",
+   "C": "75.6 grams",
+   "D": "95 grams"
   },
   "answer": "A",
   "answer_text": null,
@@ -1991,13 +1918,8 @@
   "subject": "",
   "topic": "",
   "subtopic": "",
-  "flags": [
-   "options_incomplete",
-   "options_repeat"
-  ],
-  "images": [
-   "images/APSC-Forest-Ranger-2025-Forest-Ranger-Env-Sci-QP-22-2025/q066.webp"
-  ],
+  "flags": [],
+  "images": [],
   "in_site": true
  },
  {
@@ -2007,12 +1929,12 @@
   "paper": "Forest-Ranger-Env-Sci-QP-22-2025",
   "q_no": 67,
   "context": null,
-  "question": "In thermodynamics, heat flows into a\nsystem is taken to be and\nheat flows out of the system is\ntaken as\npositive, positive\nnegative, negative\nnegative, positive\npositive, negative",
+  "question": "In thermodynamics, heat flows into a system is taken to be and heat flows out of the system is taken as",
   "options": {
-   "A": "",
-   "B": "",
-   "C": "",
-   "D": ""
+   "A": "positive, positive",
+   "B": "negative, negative",
+   "C": "negative, positive",
+   "D": "positive, negative"
   },
   "answer": "D",
   "answer_text": null,
@@ -2025,13 +1947,8 @@
   "subject": "",
   "topic": "",
   "subtopic": "",
-  "flags": [
-   "options_incomplete",
-   "options_repeat"
-  ],
-  "images": [
-   "images/APSC-Forest-Ranger-2025-Forest-Ranger-Env-Sci-QP-22-2025/q067.webp"
-  ],
+  "flags": [],
+  "images": [],
   "in_site": true
  },
  {
@@ -2041,12 +1958,12 @@
   "paper": "Forest-Ranger-Env-Sci-QP-22-2025",
   "q_no": 68,
   "context": null,
-  "question": "A farmer who uses excessive amount\nof pesticides observed a decline in\nthe bird population in his fields.\nThis decline is likely due to\nbiodilution\n(biomagnification\nbioseston\nbiodegradation",
+  "question": "A farmer who uses excessive amount of pesticides observed a decline in the bird population in his fields. This decline is likely due to",
   "options": {
-   "A": "",
-   "B": "",
-   "C": "",
-   "D": ""
+   "A": "biodilution",
+   "B": "iomagnification",
+   "C": "bioseston",
+   "D": "biodegradation"
   },
   "answer": "B",
   "answer_text": null,
@@ -2059,13 +1976,8 @@
   "subject": "",
   "topic": "",
   "subtopic": "",
-  "flags": [
-   "options_incomplete",
-   "options_repeat"
-  ],
-  "images": [
-   "images/APSC-Forest-Ranger-2025-Forest-Ranger-Env-Sci-QP-22-2025/q068.webp"
-  ],
+  "flags": [],
+  "images": [],
   "in_site": true
  },
  {
@@ -2075,7 +1987,7 @@
   "paper": "Forest-Ranger-Env-Sci-QP-22-2025",
   "q_no": 69,
   "context": null,
-  "question": "The global impact of utilizing\nchlorofluorocarbons (CFCs) in\nrefrigerators and air conditioners is",
+  "question": "The global impact of utilizing chlorofluorocarbons (CFCs) in refrigerators and air conditioners is",
   "options": {
    "A": "more rainfall",
    "B": "ozone layer depletion",
@@ -2104,7 +2016,7 @@
   "paper": "Forest-Ranger-Env-Sci-QP-22-2025",
   "q_no": 70,
   "context": null,
-  "question": "The major pollutant in vehicle\nexhaust is",
+  "question": "The major pollutant in vehicle exhaust is",
   "options": {
    "A": "ozone",
    "B": "carbon monoxide",
@@ -2162,12 +2074,12 @@
   "paper": "Forest-Ranger-Env-Sci-QP-22-2025",
   "q_no": 72,
   "context": null,
-  "question": "Zoonotic diseases are those that\naffect only humans\nspread only through water\n(are caused by air pollutants\nspread from animals to\nhumans",
+  "question": "Zoonotic diseases are those that",
   "options": {
-   "A": "",
-   "B": "",
-   "C": "",
-   "D": ""
+   "A": "affect only humans",
+   "B": "spread only through water",
+   "C": "re caused by air pollutants",
+   "D": "spread from animals to humans"
   },
   "answer": "D",
   "answer_text": null,
@@ -2180,13 +2092,8 @@
   "subject": "",
   "topic": "",
   "subtopic": "",
-  "flags": [
-   "options_incomplete",
-   "options_repeat"
-  ],
-  "images": [
-   "images/APSC-Forest-Ranger-2025-Forest-Ranger-Env-Sci-QP-22-2025/q072.webp"
-  ],
+  "flags": [],
+  "images": [],
   "in_site": true
  },
  {
@@ -2196,7 +2103,7 @@
   "paper": "Forest-Ranger-Env-Sci-QP-22-2025",
   "q_no": 73,
   "context": null,
-  "question": "The 'State of the World's Forests' and\nthe 'State of Food Security and\nNutrition in the World' Reports are\npublished by",
+  "question": "The 'State of the World's Forests' and the 'State of Food Security and Nutrition in the World' Reports are published by",
   "options": {
    "A": "WHO",
    "B": "UNEP",
@@ -2225,7 +2132,7 @@
   "paper": "Forest-Ranger-Env-Sci-QP-22-2025",
   "q_no": 74,
   "context": null,
-  "question": "Wangari Maathai, who won the Nobel\nPeace Prize in 2004, is renowned for",
+  "question": "Wangari Maathai, who won the Nobel Peace Prize in 2004, is renowned for",
   "options": {
    "A": "the Anti-nuclear Campaign.",
    "B": "the Appiko Movement",
@@ -2254,7 +2161,7 @@
   "paper": "Forest-Ranger-Env-Sci-QP-22-2025",
   "q_no": 75,
   "context": null,
-  "question": "Rachel Carson, the author of Silent\nSpring (1962), highlighted the\ndetrimental effects of",
+  "question": "Rachel Carson, the author of Silent Spring (1962), highlighted the detrimental effects of",
   "options": {
    "A": "plastic pollution in oceans",
    "B": "deforestation of tropical forest",
@@ -2283,12 +2190,12 @@
   "paper": "Forest-Ranger-Env-Sci-QP-22-2025",
   "q_no": 76,
   "context": null,
-  "question": "monitors and gives global\nalerts on disease outbreaks linked\nwith climate change.\nIUCN\nWHO\nUNEP\nIPCC",
+  "question": "monitors and gives global alerts on disease outbreaks linked with climate change.",
   "options": {
-   "A": "",
-   "B": "",
-   "C": "",
-   "D": ""
+   "A": "IUCN",
+   "B": "WHO",
+   "C": "UNEP",
+   "D": "IPCC"
   },
   "answer": "B",
   "answer_text": null,
@@ -2301,13 +2208,8 @@
   "subject": "",
   "topic": "",
   "subtopic": "",
-  "flags": [
-   "options_incomplete",
-   "options_repeat"
-  ],
-  "images": [
-   "images/APSC-Forest-Ranger-2025-Forest-Ranger-Env-Sci-QP-22-2025/q076.webp"
-  ],
+  "flags": [],
+  "images": [],
   "in_site": true
  },
  {
@@ -2346,12 +2248,12 @@
   "paper": "Forest-Ranger-Env-Sci-QP-22-2025",
   "q_no": 78,
   "context": null,
-  "question": "Focal point within the earth where\nan earthquake originates is known\nas\nepicenter\nfault line\nhypocenter\nfocal depth",
+  "question": "Focal point within the earth where an earthquake originates is known as",
   "options": {
-   "A": "",
-   "B": "",
-   "C": "",
-   "D": ""
+   "A": "epicenter",
+   "B": "fault line",
+   "C": "hypocenter",
+   "D": "focal depth"
   },
   "answer": "C",
   "answer_text": null,
@@ -2364,13 +2266,8 @@
   "subject": "",
   "topic": "",
   "subtopic": "",
-  "flags": [
-   "options_incomplete",
-   "options_repeat"
-  ],
-  "images": [
-   "images/APSC-Forest-Ranger-2025-Forest-Ranger-Env-Sci-QP-22-2025/q078.webp"
-  ],
+  "flags": [],
+  "images": [],
   "in_site": true
  },
  {
@@ -2380,12 +2277,12 @@
   "paper": "Forest-Ranger-Env-Sci-QP-22-2025",
   "q_no": 79,
   "context": null,
-  "question": "Environmental impacts associated\nwith the construction of high-rise\ndams include\nflooding along downstream\ndeforestation and loss of\nbiodiversity\nloss of livelihood and\ndisplacement of human\nsettlement\nll of the above",
+  "question": "Environmental impacts associated with the construction of high-rise dams include",
   "options": {
-   "A": "",
-   "B": "",
-   "C": "",
-   "D": ""
+   "A": "flooding along downstream",
+   "B": "deforestation and loss of biodiversity",
+   "C": "loss of livelihood and displacement of human settlement",
+   "D": "ll of the above"
   },
   "answer": "D",
   "answer_text": null,
@@ -2398,13 +2295,8 @@
   "subject": "",
   "topic": "",
   "subtopic": "",
-  "flags": [
-   "options_incomplete",
-   "options_repeat"
-  ],
-  "images": [
-   "images/APSC-Forest-Ranger-2025-Forest-Ranger-Env-Sci-QP-22-2025/q079.webp"
-  ],
+  "flags": [],
+  "images": [],
   "in_site": true
  },
  {
@@ -2414,7 +2306,7 @@
   "paper": "Forest-Ranger-Env-Sci-QP-22-2025",
   "q_no": 80,
   "context": null,
-  "question": "A cool breeze after a hot day brings\nall of us considerable relief. This\nbreeze is actually the moving air.\nThe basic process that causes this\nmovement of air is",
+  "question": "A cool breeze after a hot day brings all of us considerable relief. This breeze is actually the moving air. The basic process that causes this movement of air is",
   "options": {
    "A": "elevation difference between the two regions",
    "B": "moving leaves of the plants",
@@ -2443,12 +2335,12 @@
   "paper": "Forest-Ranger-Env-Sci-QP-22-2025",
   "q_no": 81,
   "context": null,
-  "question": "is often cited as an umbrella\nspecies in India.\nHouse sparrow\n(Tiger\nPeacock\nCobra",
+  "question": "is often cited as an umbrella species in India.",
   "options": {
-   "A": "",
-   "B": "",
-   "C": "",
-   "D": ""
+   "A": "House sparrow",
+   "B": "Tiger",
+   "C": "Peacock",
+   "D": "Cobra"
   },
   "answer": "B",
   "answer_text": null,
@@ -2461,13 +2353,8 @@
   "subject": "",
   "topic": "",
   "subtopic": "",
-  "flags": [
-   "options_incomplete",
-   "options_repeat"
-  ],
-  "images": [
-   "images/APSC-Forest-Ranger-2025-Forest-Ranger-Env-Sci-QP-22-2025/q081.webp"
-  ],
+  "flags": [],
+  "images": [],
   "in_site": true
  },
  {
@@ -2477,7 +2364,7 @@
   "paper": "Forest-Ranger-Env-Sci-QP-22-2025",
   "q_no": 82,
   "context": null,
-  "question": "Which of the following is not a step\nin the EIA process?",
+  "question": "Which of the following is not a step in the EIA process?",
   "options": {
    "A": "Mitigation",
    "B": "Adaptation",
@@ -2506,12 +2393,12 @@
   "paper": "Forest-Ranger-Env-Sci-QP-22-2025",
   "q_no": 83,
   "context": null,
-  "question": "The air pollutant most harmful for\nlichens is\nSO2\n(B)CO2\n)NO2\nperoxyacetyl nitrate (PAN)",
+  "question": "The air pollutant most harmful for lichens is",
   "options": {
-   "A": "",
-   "B": "",
-   "C": "",
-   "D": ""
+   "A": "SO2",
+   "B": "CO2",
+   "C": "NO2",
+   "D": "peroxyacetyl nitrate (PAN)"
   },
   "answer": "A",
   "answer_text": null,
@@ -2524,13 +2411,8 @@
   "subject": "",
   "topic": "",
   "subtopic": "",
-  "flags": [
-   "options_incomplete",
-   "options_repeat"
-  ],
-  "images": [
-   "images/APSC-Forest-Ranger-2025-Forest-Ranger-Env-Sci-QP-22-2025/q083.webp"
-  ],
+  "flags": [],
+  "images": [],
   "in_site": true
  },
  {
@@ -2540,7 +2422,7 @@
   "paper": "Forest-Ranger-Env-Sci-QP-22-2025",
   "q_no": 84,
   "context": null,
-  "question": "The '10% law' of energy transfer\nbetween trophic levels in an\necosystem was proposed by",
+  "question": "The '10% law' of energy transfer between trophic levels in an ecosystem was proposed by",
   "options": {
    "A": "Charles Elton",
    "B": "Raymond Lindeman",
@@ -2569,7 +2451,7 @@
   "paper": "Forest-Ranger-Env-Sci-QP-22-2025",
   "q_no": 85,
   "context": null,
-  "question": "The Normalized Differential\nVegetation Index (NDVI) or the\nEnhanced Vegetation Index (EVI)\nare derived from remote sensing\ndata and are correlated with",
+  "question": "The Normalized Differential Vegetation Index (NDVI) or the Enhanced Vegetation Index (EVI) are derived from remote sensing data and are correlated with",
   "options": {
    "A": "biomass and productivity",
    "B": "respiration and photosynthesis",
@@ -2598,12 +2480,12 @@
   "paper": "Forest-Ranger-Env-Sci-QP-22-2025",
   "q_no": 86,
   "context": null,
-  "question": "A method that employs the analysis\nof DNA sequences from a specific\ngenomic region unique to each\nspecies is known as\n)FTR barcoding\nmetabarcoding\nDNA barcoding\n()fusion barcoding",
+  "question": "A method that employs the analysis of DNA sequences from a specific genomic region unique to each species is known as",
   "options": {
-   "A": "",
-   "B": "",
-   "C": "",
-   "D": ""
+   "A": "FTR barcoding",
+   "B": "metabarcoding",
+   "C": "DNA barcoding",
+   "D": "fusion barcoding"
   },
   "answer": "C",
   "answer_text": null,
@@ -2616,13 +2498,8 @@
   "subject": "",
   "topic": "",
   "subtopic": "",
-  "flags": [
-   "options_incomplete",
-   "options_repeat"
-  ],
-  "images": [
-   "images/APSC-Forest-Ranger-2025-Forest-Ranger-Env-Sci-QP-22-2025/q086.webp"
-  ],
+  "flags": [],
+  "images": [],
   "in_site": true
  },
  {
@@ -2632,7 +2509,7 @@
   "paper": "Forest-Ranger-Env-Sci-QP-22-2025",
   "q_no": 87,
   "context": null,
-  "question": "Which among the following is the\ndeadliest tsunami in history?",
+  "question": "Which among the following is the deadliest tsunami in history?",
   "options": {
    "A": "Atlantic Ocean earthquake in Portugal, Lisbon",
    "B": "Indian Ocean earthquake in Indonesian Islands of Sumatra",
@@ -2661,12 +2538,12 @@
   "paper": "Forest-Ranger-Env-Sci-QP-22-2025",
   "q_no": 88,
   "context": null,
-  "question": "is regarded as the father of\nGreen Revolution in India.\n(A)Sunderlal Bahuguna\n(Medha Patkar\nM. C. Mehta\nM. S. Swaminathan",
+  "question": "is regarded as the father of Green Revolution in India.",
   "options": {
-   "A": "",
-   "B": "",
-   "C": "",
-   "D": ""
+   "A": "Sunderlal Bahuguna",
+   "B": "Medha Patkar",
+   "C": "M. C. Mehta",
+   "D": "M. S. Swaminathan"
   },
   "answer": "D",
   "answer_text": null,
@@ -2679,13 +2556,8 @@
   "subject": "",
   "topic": "",
   "subtopic": "",
-  "flags": [
-   "options_incomplete",
-   "options_repeat"
-  ],
-  "images": [
-   "images/APSC-Forest-Ranger-2025-Forest-Ranger-Env-Sci-QP-22-2025/q088.webp"
-  ],
+  "flags": [],
+  "images": [],
   "in_site": true
  },
  {
@@ -2695,12 +2567,12 @@
   "paper": "Forest-Ranger-Env-Sci-QP-22-2025",
   "q_no": 89,
   "context": null,
-  "question": "Which plant is semi-autotrophic and\nsemi-heterotrophic in nature?\nAsplenium\nUtricularia\nAdiantum\nMarchantia",
+  "question": "Which plant is semi-autotrophic and semi-heterotrophic in nature?",
   "options": {
-   "A": "",
-   "B": "",
-   "C": "",
-   "D": ""
+   "A": "Asplenium",
+   "B": "Utricularia",
+   "C": "Adiantum",
+   "D": "Marchantia"
   },
   "answer": "B",
   "answer_text": null,
@@ -2713,13 +2585,8 @@
   "subject": "",
   "topic": "",
   "subtopic": "",
-  "flags": [
-   "options_incomplete",
-   "options_repeat"
-  ],
-  "images": [
-   "images/APSC-Forest-Ranger-2025-Forest-Ranger-Env-Sci-QP-22-2025/q089.webp"
-  ],
+  "flags": [],
+  "images": [],
   "in_site": true
  },
  {
@@ -2729,7 +2596,7 @@
   "paper": "Forest-Ranger-Env-Sci-QP-22-2025",
   "q_no": 90,
   "context": null,
-  "question": "are good indicators of air\npollution.",
+  "question": "are good indicators of air pollution.",
   "options": {
    "A": "Fungi",
    "B": "Mosses",
@@ -2758,7 +2625,7 @@
   "paper": "Forest-Ranger-Env-Sci-QP-22-2025",
   "q_no": 91,
   "context": null,
-  "question": "The climatic conditions that are most\nconducive for the formation of\ncalcite and/or halite in a soil are",
+  "question": "The climatic conditions that are most conducive for the formation of calcite and/or halite in a soil are",
   "options": {
    "A": "high precipitation-low temperature",
    "B": "high precipitation-high temperature",
@@ -2787,12 +2654,12 @@
   "paper": "Forest-Ranger-Env-Sci-QP-22-2025",
   "q_no": 92,
   "context": null,
-  "question": "The Red Data Book' contains data of\n(all plant species\n()all animal species\nthreatened species\neconomically important species",
+  "question": "The Red Data Book' contains data of",
   "options": {
-   "A": "",
-   "B": "",
-   "C": "",
-   "D": ""
+   "A": "ll plant species",
+   "B": "all animal species",
+   "C": "threatened species",
+   "D": "economically important species"
   },
   "answer": "C",
   "answer_text": null,
@@ -2805,13 +2672,8 @@
   "subject": "",
   "topic": "",
   "subtopic": "",
-  "flags": [
-   "options_incomplete",
-   "options_repeat"
-  ],
-  "images": [
-   "images/APSC-Forest-Ranger-2025-Forest-Ranger-Env-Sci-QP-22-2025/q092.webp"
-  ],
+  "flags": [],
+  "images": [],
   "in_site": true
  },
  {
@@ -2821,7 +2683,7 @@
   "paper": "Forest-Ranger-Env-Sci-QP-22-2025",
   "q_no": 93,
   "context": null,
-  "question": "Which factor explains that in general\ntemperate and polar regions have\nless biodiversity than tropical\nregions?",
+  "question": "Which factor explains that in general temperate and polar regions have less biodiversity than tropical regions?",
   "options": {
    "A": "The polar regions were populated earliest in the history of earth",
    "B": "The tropical regions contain more microecosystems",
@@ -2855,7 +2717,7 @@
    "A": "3rd January",
    "B": "16th September",
    "C": "10th November",
-   "D": "D26th March"
+   "D": "26th March"
   },
   "answer": "B",
   "answer_text": null,
@@ -2879,12 +2741,12 @@
   "paper": "Forest-Ranger-Env-Sci-QP-22-2025",
   "q_no": 95,
   "context": null,
-  "question": "In the 2025 SDG Index released by\nthe United Nations Development\nProgramme (UNDP), among 167\ncountries, India is placed at\nposition.\n105th\n95th\n87th\n99th",
+  "question": "In the 2025 SDG Index released by the United Nations Development Programme (UNDP), among 167 countries, India is placed at position.",
   "options": {
-   "A": "",
-   "B": "",
-   "C": "",
-   "D": ""
+   "A": "105th",
+   "B": "95th",
+   "C": "87th",
+   "D": "99th"
   },
   "answer": "D",
   "answer_text": null,
@@ -2897,13 +2759,8 @@
   "subject": "",
   "topic": "",
   "subtopic": "",
-  "flags": [
-   "options_incomplete",
-   "options_repeat"
-  ],
-  "images": [
-   "images/APSC-Forest-Ranger-2025-Forest-Ranger-Env-Sci-QP-22-2025/q095.webp"
-  ],
+  "flags": [],
+  "images": [],
   "in_site": true
  },
  {
@@ -2913,12 +2770,12 @@
   "paper": "Forest-Ranger-Env-Sci-QP-22-2025",
   "q_no": 96,
   "context": null,
-  "question": "Ethanol is an alcohol used as a\nblending agent with gasoline to\nincrease octane and cut down\ncarbon monoxide emissions\nnitrogen oxide emissions\nBoth\tand\nNone of the above",
+  "question": "Ethanol is an alcohol used as a blending agent with gasoline to increase octane and cut down",
   "options": {
-   "A": "",
-   "B": "",
-   "C": "",
-   "D": ""
+   "A": "carbon monoxide emissions",
+   "B": "nitrogen oxide emissions",
+   "C": "Both (A) and (B)",
+   "D": "None of the above"
   },
   "answer": "C",
   "answer_text": null,
@@ -2931,13 +2788,8 @@
   "subject": "",
   "topic": "",
   "subtopic": "",
-  "flags": [
-   "options_incomplete",
-   "options_repeat"
-  ],
-  "images": [
-   "images/APSC-Forest-Ranger-2025-Forest-Ranger-Env-Sci-QP-22-2025/q096.webp"
-  ],
+  "flags": [],
+  "images": [],
   "in_site": true
  },
  {
@@ -2947,12 +2799,12 @@
   "paper": "Forest-Ranger-Env-Sci-QP-22-2025",
   "q_no": 97,
   "context": null,
-  "question": "is known as a beta-hydroxy\nacid (BHA).\nOxyacid\nCarbonic acid\nSalicylic acid\narboxylic acid",
+  "question": "is known as a beta-hydroxy acid (BHA).",
   "options": {
-   "A": "",
-   "B": "",
-   "C": "",
-   "D": ""
+   "A": "Oxyacid",
+   "B": "Carbonic acid",
+   "C": "Salicylic acid",
+   "D": "arboxylic acid"
   },
   "answer": "C",
   "answer_text": null,
@@ -2965,13 +2817,8 @@
   "subject": "",
   "topic": "",
   "subtopic": "",
-  "flags": [
-   "options_incomplete",
-   "options_repeat"
-  ],
-  "images": [
-   "images/APSC-Forest-Ranger-2025-Forest-Ranger-Env-Sci-QP-22-2025/q097.webp"
-  ],
+  "flags": [],
+  "images": [],
   "in_site": true
  },
  {
@@ -2981,7 +2828,7 @@
   "paper": "Forest-Ranger-Env-Sci-QP-22-2025",
   "q_no": 98,
   "context": null,
-  "question": "'Ecological footprint' in human\necology refers to",
+  "question": "'Ecological footprint' in human ecology refers to",
   "options": {
    "A": "physical space that humans occupy",
    "B": "the impacts of human activities and lifestyle on earth's ecosystems",
@@ -3010,12 +2857,12 @@
   "paper": "Forest-Ranger-Env-Sci-QP-22-2025",
   "q_no": 99,
   "context": null,
-  "question": "Under the EIA Notification, 2006,\nprojects are categorized into\nCategory A and Category B\nprimarily on the basis of\n)financial investment and\ninvolvement of skilled\nmanpower\nrichness of biodiversity and its\npossible levels of threats\nproject size, capacity and\nenvironmental sensitivity of\nlocation\n()international environmental\ntreaties",
+  "question": "Under the EIA Notification, 2006, projects are categorized into Category A and Category B primarily on the basis of",
   "options": {
-   "A": "",
-   "B": "",
-   "C": "",
-   "D": ""
+   "A": "financial investment and involvement of skilled manpower",
+   "B": "richness of biodiversity and its possible levels of threats",
+   "C": "project size, capacity and environmental sensitivity of location",
+   "D": "international environmental treaties"
   },
   "answer": "C",
   "answer_text": null,
@@ -3028,13 +2875,8 @@
   "subject": "",
   "topic": "",
   "subtopic": "",
-  "flags": [
-   "options_incomplete",
-   "options_repeat"
-  ],
-  "images": [
-   "images/APSC-Forest-Ranger-2025-Forest-Ranger-Env-Sci-QP-22-2025/q099.webp"
-  ],
+  "flags": [],
+  "images": [],
   "in_site": true
  },
  {
@@ -3044,13 +2886,8 @@
   "paper": "Forest-Ranger-Env-Sci-QP-22-2025",
   "q_no": 100,
   "context": null,
-  "question": "The difference in vegetation on\nnorth-and south-facing slopes in\nthe Northern Hemisphere is mainly\ndue to the variation in\n)soil type\nslope steepness\n()the amount of sunlight received\n(annual rainfall pattern\nSEAL\nRF/ENVENG-26/54-A\t16\t26T-2795×4",
-  "options": {
-   "A": "",
-   "B": "",
-   "C": "",
-   "D": ""
-  },
+  "question": "The difference in vegetation on north-and south-facing slopes in the Northern Hemisphere is mainly due to the variation in\n)soil type\n(B) slope steepness ()the amount of sunlight received\n(annual rainfall pattern\nRF/ENVENG-26/54-A 16 26T-2795×4",
+  "options": {},
   "answer": "C",
   "answer_text": null,
   "answer_note": null,
@@ -3063,8 +2900,7 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete",
-   "options_repeat"
+   "options_incomplete"
   ],
   "images": [
    "images/APSC-Forest-Ranger-2025-Forest-Ranger-Env-Sci-QP-22-2025/q100.webp",

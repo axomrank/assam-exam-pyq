@@ -1,17 +1,74 @@
 [
  {
-  "id": "APSC-Inspector-of-Legal-Metrology-2025-GStu-10-2025-Q004",
+  "id": "APSC-Inspector-of-Legal-Metrology-2025-GStu-10-2025-Q001",
   "exam": "APSC-Inspector-of-Legal-Metrology",
   "cycle": "2025",
   "paper": "GStu-10-2025",
-  "q_no": 4,
+  "q_no": 1,
   "context": null,
-  "question": "The example shown above is the only correct method of answering.",
+  "question": "Consider the recent discussions surrounding the implementation of the Uniform Civil Code (UCC) in India. Which of the following statements about the UCC is/are correct?\n1. Article 44 of the Constitution of India mandates the State to endeavor to secure for the citizens a UCC throughout the territory of India.\n2. The Supreme Court has in various judgements, urged the Government to implement a UCC.\n3. Currently Personal laws in India are uniformly applicable to all religious communities.\nSelect the answer from the codes given below.",
   "options": {
-   "A": "",
-   "B": "",
-   "C": "",
-   "D": ""
+   "A": "1 only",
+   "B": "1 and 2 only",
+   "C": "2 and 3 only",
+   "D": "1, 2 and 3"
+  },
+  "answer": "B",
+  "answer_text": null,
+  "answer_note": null,
+  "answer_source": "official_provisional_key",
+  "has_visual": false,
+  "text_source": "ocr",
+  "page": 2,
+  "series": "A",
+  "subject": "",
+  "topic": "",
+  "subtopic": "",
+  "flags": [],
+  "images": [],
+  "in_site": true
+ },
+ {
+  "id": "APSC-Inspector-of-Legal-Metrology-2025-GStu-10-2025-Q002",
+  "exam": "APSC-Inspector-of-Legal-Metrology",
+  "cycle": "2025",
+  "paper": "GStu-10-2025",
+  "q_no": 2,
+  "context": null,
+  "question": "India recently hosted the G20 Summit under the theme Vasudhaiva Kutumbakam' (One Earth, One Family, One Future).\nWhich of the following initiatives or aspects aligns most with India's approach to multilateralism as demonstrated during its G20 Presidency? Prioritizing bilateral trade agreements over broader global economic cooperation\n(B) Advocating for the concerns and aspirations of the Global South\n(C) Emphasizing a unipolar world order led by major economic powers\n(D) Focusing solely on short-term economic gains for developed nations",
+  "options": {},
+  "answer": "B",
+  "answer_text": null,
+  "answer_note": null,
+  "answer_source": "official_provisional_key",
+  "has_visual": false,
+  "text_source": "ocr",
+  "page": 2,
+  "series": "A",
+  "subject": "",
+  "topic": "",
+  "subtopic": "",
+  "flags": [
+   "options_incomplete"
+  ],
+  "images": [
+   "images/APSC-Inspector-of-Legal-Metrology-2025-GStu-10-2025/q002.webp"
+  ],
+  "in_site": true
+ },
+ {
+  "id": "APSC-Inspector-of-Legal-Metrology-2025-GStu-10-2025-Q003",
+  "exam": "APSC-Inspector-of-Legal-Metrology",
+  "cycle": "2025",
+  "paper": "GStu-10-2025",
+  "q_no": 3,
+  "context": null,
+  "question": "After the 22nd April (2025) Pahalgam terrorist attack, India announced a slew of diplomatic actions against Pakistan. Which one of the following actions is not included in the list?",
+  "options": {
+   "A": "Closure of Attari Border",
+   "B": "Cancellation of Visas",
+   "C": "Suspension of Simla Agreement",
+   "D": "Suspension of the IWT"
   },
   "answer": "C",
   "answer_text": null,
@@ -19,18 +76,42 @@
   "answer_source": "official_provisional_key",
   "has_visual": false,
   "text_source": "ocr",
-  "page": 1,
+  "page": 2,
   "series": "A",
   "subject": "",
   "topic": "",
   "subtopic": "",
-  "flags": [
-   "options_incomplete",
-   "options_repeat"
-  ],
-  "images": [
-   "images/APSC-Inspector-of-Legal-Metrology-2025-GStu-10-2025/q004.webp"
-  ],
+  "flags": [],
+  "images": [],
+  "in_site": true
+ },
+ {
+  "id": "APSC-Inspector-of-Legal-Metrology-2025-GStu-10-2025-Q004",
+  "exam": "APSC-Inspector-of-Legal-Metrology",
+  "cycle": "2025",
+  "paper": "GStu-10-2025",
+  "q_no": 4,
+  "context": null,
+  "question": "With reference to the ongoing conflict in Ukraine, consider the following statements :\n1. The Dnipro River has been a significant geographical feature in the conflict, with Russian forces making attempts to cross it.\n2. Discussions aimed at resolving the conflict have focused on nuclear safety, global food security, and humanitarian issues.\n3. Several countries have actively mediated comprehensive peace agreement, leading to a significant de-escalation of hostilities.\nWhich of the statements given above is/are correct?",
+  "options": {
+   "A": "1 only",
+   "B": "2 only",
+   "C": "1 and 2 only",
+   "D": "1, 2 and 3"
+  },
+  "answer": "C",
+  "answer_text": null,
+  "answer_note": null,
+  "answer_source": "official_provisional_key",
+  "has_visual": false,
+  "text_source": "ocr",
+  "page": 2,
+  "series": "A",
+  "subject": "",
+  "topic": "",
+  "subtopic": "",
+  "flags": [],
+  "images": [],
   "in_site": true
  },
  {
@@ -40,12 +121,12 @@
   "paper": "GStu-10-2025",
   "q_no": 5,
   "context": null,
-  "question": "Use of eraser, blade, chemical whitener fluid to rectify any response is prohibited.\nPlease ensure that the Test Booklet has the required number of pages (23) and 100 questions immediately after",
+  "question": "The Indus Waters Treaty (IWT) was signed between India and Pakistan.\nSelect the date and year of signing the Treaty.",
   "options": {
-   "A": "",
-   "B": "",
-   "C": "",
-   "D": ""
+   "A": "26th January, 1950",
+   "B": "19th September, 1960",
+   "C": "27th May, 1962",
+   "D": "31st December, 1971"
   },
   "answer": "B",
   "answer_text": null,
@@ -53,18 +134,13 @@
   "answer_source": "official_provisional_key",
   "has_visual": false,
   "text_source": "ocr",
-  "page": 1,
+  "page": 3,
   "series": "A",
   "subject": "",
   "topic": "",
   "subtopic": "",
-  "flags": [
-   "options_incomplete",
-   "options_repeat"
-  ],
-  "images": [
-   "images/APSC-Inspector-of-Legal-Metrology-2025-GStu-10-2025/q005.webp"
-  ],
+  "flags": [],
+  "images": [],
   "in_site": true
  },
  {
@@ -74,12 +150,12 @@
   "paper": "GStu-10-2025",
   "q_no": 6,
   "context": null,
-  "question": "opening the Booklet. In case of any discrepancy, please report the same to the Invigilator.\nNo candidate shall be admitted to the Examination Hall/Room 20 minutes after the commencement of the",
+  "question": "K9 Rolo fell to a simultaneous sting-assault by 200 honeybees to attain martyrhood in the biggest-ever anti- Naxal operation in May 2025. Who was K9 Rolo?",
   "options": {
-   "A": "",
-   "B": "",
-   "C": "",
-   "D": ""
+   "A": "A four-legged CRPF Soldier",
+   "B": "A CRPF Soldier",
+   "C": "A Chhattisgarh Police Constable",
+   "D": "An Indian Army Jawan"
   },
   "answer": "A",
   "answer_text": null,
@@ -87,18 +163,13 @@
   "answer_source": "official_provisional_key",
   "has_visual": false,
   "text_source": "ocr",
-  "page": 1,
+  "page": 3,
   "series": "A",
   "subject": "",
   "topic": "",
   "subtopic": "",
-  "flags": [
-   "options_incomplete",
-   "options_repeat"
-  ],
-  "images": [
-   "images/APSC-Inspector-of-Legal-Metrology-2025-GStu-10-2025/q006.webp"
-  ],
+  "flags": [],
+  "images": [],
   "in_site": true
  },
  {
@@ -108,12 +179,12 @@
   "paper": "GStu-10-2025",
   "q_no": 7,
   "context": null,
-  "question": "examination.\nNo candidate shall leave the Examination Hall/Room without prior permission of the Supervisor/Invigilator. No\ncandidate shall be permitted to hand over his/her Answer-Sheet and leave the Examination Hall/Room before",
+  "question": "India has been emphasizing its 'Neighbourhood First Policy'. Which of the following best reflects the core tenets of this policy?",
   "options": {
-   "A": "",
-   "B": "",
-   "C": "",
-   "D": ""
+   "A": "Prioritizing economic engagement with distant global powers over immediate neighbours",
+   "B": "Focusing on enhancing connectivity, security, and cultural ties with immediate neighbouring countries",
+   "C": "Asserting regional dominance through military build-up in border areas",
+   "D": "Limiting diplomatic engagement to only those neighbours sharing land borders with India"
   },
   "answer": "B",
   "answer_text": null,
@@ -121,18 +192,13 @@
   "answer_source": "official_provisional_key",
   "has_visual": false,
   "text_source": "ocr",
-  "page": 1,
+  "page": 3,
   "series": "A",
   "subject": "",
   "topic": "",
   "subtopic": "",
-  "flags": [
-   "options_incomplete",
-   "options_repeat"
-  ],
-  "images": [
-   "images/APSC-Inspector-of-Legal-Metrology-2025-GStu-10-2025/q007.webp"
-  ],
+  "flags": [],
+  "images": [],
   "in_site": true
  },
  {
@@ -142,12 +208,12 @@
   "paper": "GStu-10-2025",
   "q_no": 8,
   "context": null,
-  "question": "expiry of the full time allotted for each paper.\nNo Mobile Phone, Electronic Communication Device, etc., are allowed to be carried inside the Examination\nHall/Room by the candidates. Any Mobile Phone, Electronic Communication Device, etc., found in possession\nof the candidate inside the Examination Hall/Room, even if on off mode, shall be liable for confiscation.\n. No candidate shall have in his/her possession inside the Examination Hall/Room any book, notebook or loose",
+  "question": "The term 'Green Fertilizer' has recently been in news for winning the Food Planet Prize, 2025. Which of the following best describes the significance of this innovation?",
   "options": {
-   "A": "",
-   "B": "",
-   "C": "",
-   "D": ""
+   "A": "It promotes the use of genetically modified crops to enhance fertilizer absorption",
+   "B": "It involves the production of fertilizers through processes that significantly reduce greenhouse gas emissions",
+   "C": "It focuses on developing organic fertilizers using traditional agricultural methods",
+   "D": "It is a type of a biofertilizer that relies solely on microbial action for nutrient synthesis"
   },
   "answer": "B",
   "answer_text": null,
@@ -155,18 +221,42 @@
   "answer_source": "official_provisional_key",
   "has_visual": false,
   "text_source": "ocr",
-  "page": 1,
+  "page": 3,
   "series": "A",
   "subject": "",
   "topic": "",
   "subtopic": "",
-  "flags": [
-   "options_incomplete",
-   "options_repeat"
-  ],
-  "images": [
-   "images/APSC-Inspector-of-Legal-Metrology-2025-GStu-10-2025/q008.webp"
-  ],
+  "flags": [],
+  "images": [],
+  "in_site": true
+ },
+ {
+  "id": "APSC-Inspector-of-Legal-Metrology-2025-GStu-10-2025-Q009",
+  "exam": "APSC-Inspector-of-Legal-Metrology",
+  "cycle": "2025",
+  "paper": "GStu-10-2025",
+  "q_no": 9,
+  "context": null,
+  "question": "The term 'Aralkum Desert' was recently in news in the context of environmental concerns. What is the primary reason for the formation of the Aralkum Desert?",
+  "options": {
+   "A": "Desertification due to extensive deforestation in the sur-rounding areas",
+   "B": "The drying up of the Aral Sea, primarily due to diversion of its feeder rivers for irrigation",
+   "C": "Increased seismic activity leading to land subsidence and aridification",
+   "D": "Long-term climate. change causing persistent drought conditions"
+  },
+  "answer": "B",
+  "answer_text": null,
+  "answer_note": null,
+  "answer_source": "official_provisional_key",
+  "has_visual": false,
+  "text_source": "ocr",
+  "page": 3,
+  "series": "A",
+  "subject": "",
+  "topic": "",
+  "subtopic": "",
+  "flags": [],
+  "images": [],
   "in_site": true
  },
  {
@@ -176,12 +266,12 @@
   "paper": "GStu-10-2025",
   "q_no": 10,
   "context": null,
-  "question": "paper, except his/her Admission Certificate and other connected papers permitted by the Commission.\nComplete silence must be observed in the Examination Hall/Room. No candidate shall copy from the paper of\nany other candidate, or permit his/her own paper to be copied, or give, or attempt to give, or obtain, or attempt",
+  "question": "The 'Global Gender Gap Report', often seen in news, is published by\nwhich of the following organizations?",
   "options": {
-   "A": "",
-   "B": "",
-   "C": "",
-   "D": ""
+   "A": "United Nations Development Programme (UNDP)",
+   "B": "World Economic Forum (WEF)",
+   "C": "International Monetary Fund (IMF)",
+   "D": "World Bank"
   },
   "answer": "B",
   "answer_text": null,
@@ -189,18 +279,13 @@
   "answer_source": "official_provisional_key",
   "has_visual": false,
   "text_source": "ocr",
-  "page": 1,
+  "page": 3,
   "series": "A",
   "subject": "",
   "topic": "",
   "subtopic": "",
-  "flags": [
-   "options_incomplete",
-   "options_repeat"
-  ],
-  "images": [
-   "images/APSC-Inspector-of-Legal-Metrology-2025-GStu-10-2025/q010.webp"
-  ],
+  "flags": [],
+  "images": [],
   "in_site": true
  },
  {
@@ -210,12 +295,12 @@
   "paper": "GStu-10-2025",
   "q_no": 11,
   "context": null,
-  "question": "to obtain irregular assistance of any kind.",
+  "question": "The President of USA, Donald Trump announced in May 2025 his 'little problem' with 'friend' Tim Cook's plan to make iPhones in India (We're not interested in you building in India). What may be the probable result if iPhone manufacturing is shifted to America?",
   "options": {
-   "A": "",
-   "B": "",
-   "C": "",
-   "D": ""
+   "A": "The cost of the iPhones might go up",
+   "B": "The cost of the iPhones might go down",
+   "C": "The quality of the iPhones might deteriorate",
+   "D": "None of the above"
   },
   "answer": "A",
   "answer_text": null,
@@ -223,18 +308,13 @@
   "answer_source": "official_provisional_key",
   "has_visual": false,
   "text_source": "ocr",
-  "page": 1,
+  "page": 4,
   "series": "A",
   "subject": "",
   "topic": "",
   "subtopic": "",
-  "flags": [
-   "options_incomplete",
-   "options_repeat"
-  ],
-  "images": [
-   "images/APSC-Inspector-of-Legal-Metrology-2025-GStu-10-2025/q011.webp"
-  ],
+  "flags": [],
+  "images": [],
   "in_site": true
  },
  {
@@ -244,27 +324,21 @@
   "paper": "GStu-10-2025",
   "q_no": 12,
   "context": null,
-  "question": "This Test Booklet can be carried with you after answering the questions in the prescribed Answer-Sheet.\nNoncompliance with any of the above instructions will render a candidate liable to penalty as may be",
-  "options": {
-   "A": "",
-   "B": "",
-   "C": "",
-   "D": ""
-  },
+  "question": "The 'Nomadic Elephant' is a joint military exercise conducted between India and which other country?\n(A) Sri Lanka (B) Bangladesh ) Mongolia (D) Indonesia",
+  "options": {},
   "answer": "C",
   "answer_text": null,
   "answer_note": null,
   "answer_source": "official_provisional_key",
   "has_visual": false,
   "text_source": "ocr",
-  "page": 1,
+  "page": 4,
   "series": "A",
   "subject": "",
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete",
-   "options_repeat"
+   "options_incomplete"
   ],
   "images": [
    "images/APSC-Inspector-of-Legal-Metrology-2025-GStu-10-2025/q012.webp"
@@ -278,12 +352,12 @@
   "paper": "GStu-10-2025",
   "q_no": 13,
   "context": null,
-  "question": "deemed fit.\nNo rough work is to be done on the OMR Answer-Sheet. You can do the rough work on the space provided in the\nTest Booklet.\nN.B. : There will be negative marking @ O·25 per 1 (one) mark against each wrong answer.\n/14-A\t[ No. of Questions : 100 (?)\n1. Consider the recent discussions\nsurrounding the implementation of\nthe Uniform Civil Code (UCC) in\nIndia. Which of the following\nstatements about the UCC is/are\ncorrect?\n1. Article 44 of the Constitution of\nIndia mandates the State to\nendeavor to secure for the\ncitizens a UCC throughout the\nterritory of India.\n2. The Supreme Court has in\nvarious judgements, urged the\nGovernment to implement a\nUCC.\n3. Currently Personal laws in\nIndia are uniformly applicable\nto all religious communities.\nSelect the answer from the codes\ngiven below.\n(A) 1 only\n(1 and 2 only\n(C) 2 and 3 only\n(D) 1, 2 and 3\n2. India recently hosted the G20\nSummit under the theme\nVasudhaiva Kutumbakam' (One\nEarth, One Family, One Future).\nWhich of the following initiatives or\naspects aligns most with India's\napproach to multilateralism as\ndemonstrated during its G20\nPresidency?\nPrioritizing bilateral trade\nagreements over broader global\neconomic cooperation\n(B) Advocating for the concerns\nand aspirations of the Global\nSouth\n(C) Emphasizing a unipolar world\norder led by major economic\npowers\n(D) Focusing solely on short-term\neconomic gains for developed\nnations\nLMI/FPCA/I/25/8/14-A\t2\n3. After the 22nd April (2025)\nPahalgam terrorist attack, India\nannounced a slew of diplomatic\nactions against Pakistan.\nWhich one of the following actions is\nnot included in the list?\n(?) Closure of Attari Border\n(B) Cancellation of Visas\n()Suspension of Simla Agreement\n(D) Suspension of the IWT\n4. With reference to the ongoing\nconflict in Ukraine, consider the\nfollowing statements :\n1. The Dnipro River has been a\nsignificant geographical feature\nin the conflict, with Russian\nforces making attempts to cross\nit.\n2. Discussions aimed at resolving\nthe conflict have focused on\nnuclear safety, global food\nsecurity, and humanitarian\nissues.\n3. Several countries have actively\nmediated comprehensive\npeace agreement, leading to a\nsignificant de-escalation of\nhostilities.\nWhich of the statements given above\nis/are correct?\n(A) 1 only\n2 only\n1 and 2 only\n(1, 2 and 3\n5. The Indus Waters Treaty (IWT) was\nsigned between India and Pakistan.\nSelect the date and year of signing\nthe Treaty.\n(A) 26th January, 1950\n(B) 19th September, 1960\n(C) 27th May, 1962\n(D) 31st December, 1971\n6. K9 Rolo fell to a simultaneous sting-\nassault by 200 honeybees to attain\nmartyrhood in the biggest-ever anti-\nNaxal operation in May 2025.\nWho was K9 Rolo?\n(AA four-legged CRPF Soldier\n(B) A CRPF Soldier\n(C) A Chhattisgarh Police Constable\n(D) An Indian Army Jawan\n7. India has been emphasizing its\n'Neighbourhood First Policy'. Which\nof the following best reflects the core\ntenets of this policy?\n(A) Prioritizing economic engage-\nment with distant global powers\nover immediate neighbours\nFocusing on enhancing\nconnectivity, security, and\ncultural ties with immediate\nneighbouring countries\n(C) Asserting regional dominance\nthrough military build-up in\nborder areas\n(D) Limiting diplomatic engagement\nto only those neighbours\nsharing land borders with India\nLMI/FPCA/I/25/8/14-A\n8. The term 'Green Fertilizer' has\nrecently been in news for winning\nthe Food Planet Prize, 2025. Which\nof the following best describes the\nsignificance of this innovation?\n(A) It promotes the use of\ngenetically modified crops to\nenhance fertilizer absorption\n(?) It involves the production of\nfertilizers through processes\nthat significantly reduce\ngreenhouse gas emissions\n(C) It focuses on developing organic\nfertilizers using traditional\nagricultural methods\n(D) It is a type of a biofertilizer that\nrelies solely on microbial action\nfor nutrient synthesis\n9. The term 'Aralkum Desert' was\nrecently in news in the context of\nenvironmental concerns. What is the\nprimary reason for the formation of\nthe Aralkum Desert?\n(A) Desertification due to extensive\ndeforestation in the sur-\nrounding areas\n(B) The drying up of the Aral Sea,\nprimarily due to diversion of its\nfeeder rivers for irrigation\n(C) Increased seismic activity\nleading to land subsidence and\naridification\n(D) Long-term climate. change\ncausing persistent drought\nconditions\n10. The 'Global Gender Gap Report',\noften seen in news, is published by\nwhich of the following organizations?\n(A) United Nations Development\nProgramme (UNDP)\n(B) World Economic Forum (WEF)\n(C) International Monetary Fund\n(IMF)\n(D) World Bank\n11. The President of USA, Donald Trump\nannounced in May 2025 his 'little\nproblem' with 'friend' Tim Cook's\nplan to make iPhones in India (We're\nnot interested in you building in\nIndia).\nWhat may be the probable result if\niPhone manufacturing is shifted to\nAmerica?\n(A) The cost of the iPhones might\ngo up\n(B) The cost of the iPhones might\ngo down\n(C) The quality of the iPhones\nmight deteriorate\n(D) None of the above\n12. The 'Nomadic Elephant' is a joint\nmilitary exercise conducted between\nIndia and which other country?",
+  "question": "Consider the recent decision by the World Health Organization (WHO) to add 'Noma' toits official list of Neglected Tropical Diseases (NTDs).\nWhich of the following statements about Noma is/are correct?\n1. It is a severe gangrenous disease of the mouth and face primarily affecting children in poor communities.\n2. It is highly contagious and spreads rapidly through airborne particles.\n3. Lack of awareness and malnutrition are significant risk factors for the disease.\nSelect the correct answer from the\ncodes given below.",
   "options": {
-   "A": "Sri Lanka",
-   "B": "Bangladesh",
-   "C": "Mongolia",
-   "D": "Indonesia"
+   "A": "1 only",
+   "B": "1 and 2 only",
+   "C": "1 and 3 only",
+   "D": "1, 2 and 3"
   },
   "answer": "C",
   "answer_text": null,
@@ -291,22 +365,13 @@
   "answer_source": "official_provisional_key",
   "has_visual": false,
   "text_source": "ocr",
-  "page": 1,
+  "page": 4,
   "series": "A",
   "subject": "",
   "topic": "",
   "subtopic": "",
-  "flags": [
-   "possibly_merged"
-  ],
-  "images": [
-   "images/APSC-Inspector-of-Legal-Metrology-2025-GStu-10-2025/q013.webp",
-   "images/APSC-Inspector-of-Legal-Metrology-2025-GStu-10-2025/q013-1.webp",
-   "images/APSC-Inspector-of-Legal-Metrology-2025-GStu-10-2025/q013-2.webp",
-   "images/APSC-Inspector-of-Legal-Metrology-2025-GStu-10-2025/q013-3.webp",
-   "images/APSC-Inspector-of-Legal-Metrology-2025-GStu-10-2025/q013-4.webp",
-   "images/APSC-Inspector-of-Legal-Metrology-2025-GStu-10-2025/q013-5.webp"
-  ],
+  "flags": [],
+  "images": [],
   "in_site": true
  },
  {
@@ -316,12 +381,12 @@
   "paper": "GStu-10-2025",
   "q_no": 14,
   "context": null,
-  "question": "Type 5 diabetes was recently\nofficially recognized. Which of the\nfollowing is a key distinguishing\nfactor of Type 5 diabetes?",
+  "question": "Type 5 diabetes was recently officially recognized. Which of the following is a key distinguishing factor of Type 5 diabetes?",
   "options": {
    "A": "It is directly linked to obesity and sedentary lifestyles",
    "B": "It is primarily associated with malnutrition",
    "C": "It affects only individuals above the age of 60",
-   "D": "It is caused by an autoimmune reaction destroying insulin- producing cells"
+   "D": "It is caused by an autoimmune reaction destroying insulin-producing cells"
   },
   "answer": "B",
   "answer_text": null,
@@ -345,7 +410,7 @@
   "paper": "GStu-10-2025",
   "q_no": 15,
   "context": null,
-  "question": "Which of the following was cited as\nthe primary reason for the Air India\nFlight AI 171 crash that occurred on\nJune 12, 2025, shortly after takeoff\nfrom Ahmedabad?",
+  "question": "Which of the following was cited as the primary reason for the Air India Flight AI 171 crash that occurred on June 12, 2025, shortly after takeoff from Ahmedabad?",
   "options": {
    "A": "Engine malfunction due to poor maintenance protocols",
    "B": "Human error involving accidental shutdown of both engines",
@@ -374,7 +439,7 @@
   "paper": "GStu-10-2025",
   "q_no": 16,
   "context": null,
-  "question": "The 'PM Surya Ghar Muft Bijli\nYojana' was recently launched by the\nIndian Government. What is the\nprimary objective of this scheme?",
+  "question": "The 'PM Surya Ghar Muft Bijli Yojana' was recently launched by the Indian Government. What is the primary objective of this scheme?",
   "options": {
    "A": "To provide free electricity to all rural households through centralized power grids",
    "B": "To achieve 300 units of free electricity per month for 1 crore households through rooftop solarization",
@@ -403,7 +468,7 @@
   "paper": "GStu-10-2025",
   "q_no": 17,
   "context": null,
-  "question": "Which of the following statements\nbest describes the Aqua Tech Park\nrecently launched in Assam?",
+  "question": "Which of the following statements best describes the Aqua Tech Park recently launched in Assam?",
   "options": {
    "A": "A water adventure park was opened in Tezpur for tourism promotion.",
    "B": "A flood warning centre was inaugurated in Silchar for disaster management.",
@@ -432,12 +497,12 @@
   "paper": "GStu-10-2025",
   "q_no": 18,
   "context": null,
-  "question": "The concept of Digital Public\nInfrastructure (DPI)' has gained\nsignificant traction globally, with\nIndia often cited as a leading\nexample. Which of the following is/\nare key characteristic(s) of DPI?\n1. Interoperable systems that\nallow seamless exchange of\ndata and services\n2. Government-owned\tand\noperated platforms with limited\nprivate sector involvement\n3. Open standards and protocols\nthat foster innovation and\ninclusion\nSelect the correct answer from the\ncodes given below.\n1 only\n(B1 and 2 only\n1 and 3 only\n1, 2 and 3\nLMI/FPCA/I/25/8/14-A\t5",
+  "question": "The concept of Digital Public Infrastructure (DPI)' has gained significant traction globally, with India often cited as a leading example. Which of the following is/ are key characteristic(s) of DPI?\n1. Interoperable systems that allow seamless exchange of data and services\n2. Government-owned and operated platforms with limited private sector involvement\n3. Open standards and protocols that foster innovation and inclusion\nSelect the correct answer from the\ncodes given below.",
   "options": {
-   "A": "",
-   "B": "",
-   "C": "",
-   "D": ""
+   "A": "1 only",
+   "B": "1 and 2 only",
+   "C": "1 and 3 only",
+   "D": "1, 2 and 3"
   },
   "answer": "C",
   "answer_text": null,
@@ -450,13 +515,8 @@
   "subject": "",
   "topic": "",
   "subtopic": "",
-  "flags": [
-   "options_incomplete",
-   "options_repeat"
-  ],
-  "images": [
-   "images/APSC-Inspector-of-Legal-Metrology-2025-GStu-10-2025/q018.webp"
-  ],
+  "flags": [],
+  "images": [],
   "in_site": true
  },
  {
@@ -466,12 +526,12 @@
   "paper": "GStu-10-2025",
   "q_no": 19,
   "context": null,
-  "question": "The recent discussions regarding the\nexpansion of the China-Pakistan\nEconomic Corridor (CPEC) to\nAfghanistan have raised geopolitical\nconcerns. Which of the following is\nthe most likely implication of this\nexpansion?",
+  "question": "The recent discussions regarding the expansion of the China-Pakistan Economic Corridor (CPEC) to Afghanistan have raised geopolitical concerns. Which of the following is the most likely implication of this expansion?",
   "options": {
    "A": "Increased regional stability due to enhanced economic integration",
    "B": "Further cementing China's strategic influence in Central and South Asia",
    "C": "Reduced reliance of Afghanistan on aid from Western countries",
-   "D": "A significant decrease in cross- border terrorism in the region"
+   "D": "A significant decrease in cross-border terrorism in the region"
   },
   "answer": "B",
   "answer_text": null,
@@ -495,7 +555,7 @@
   "paper": "GStu-10-2025",
   "q_no": 20,
   "context": null,
-  "question": "India has emerged as a significant\nplayer in climate diplomacy,\nchampioning initiatives like the\nInternational Solar Alliance (ISA)\nand the Coalition for Disaster\nResilient Infrastructure (CDRI).\nWhat do these initiatives primarily\nreflect about India's approach to\nglobal environmental governance?",
+  "question": "India has emerged as a significant player in climate diplomacy, championing initiatives like the International Solar Alliance (ISA) and the Coalition for Disaster Resilient Infrastructure (CDRI). What do these initiatives primarily reflect about India's approach to global environmental governance?",
   "options": {
    "A": "A focus on unilateral actions to address climate change",
    "B": "A strong emphasis on South- South cooperation and equitable climate action",
@@ -524,12 +584,12 @@
   "paper": "GStu-10-2025",
   "q_no": 21,
   "context": null,
-  "question": "Consider the following events of\nAssam history :\n(i) Latakata Ran\n(ii) Patharughatar Ran\niiAlaboi Ran\nivPhulaguri Dhewa\nRearrange the events in\nchronological order and select the\ncorrect order using the codes given\nbelow.",
+  "question": "Consider the following events of Assam history :\n(i) Latakata Ran\n(ii) Patharughatar Ran iiAlaboi Ran ivPhulaguri Dhewa Rearrange the events in chronological order and select the correct order using the codes given below.",
   "options": {
-   "A": "(i)(ii)ii),iv)",
-   "B": "(ii), (iv),(i) (ii)",
-   "C": "(iv),(i) (ii), (ii)",
-   "D": "(iii), (i), (iv),(ii)"
+   "A": "i)(ii)ii),iv)",
+   "B": "ii), (iv),(i) (ii)",
+   "C": "iv),(i) (ii), (ii)",
+   "D": "iii), (i), (iv),(ii)"
   },
   "answer": "D",
   "answer_text": null,
@@ -553,12 +613,12 @@
   "paper": "GStu-10-2025",
   "q_no": 22,
   "context": null,
-  "question": "Match the historical monument and\ntemples in List—I with the rulers in\nList—II during whose time these\nwere constructed :\nList—I.\tList—II\na. Stone Bridge 1. Pramatta\nover Namdang\tSingha\nb. Sukreswar 2. Gadadhar\nTemple at\tSingha\nGuwahati\nc. Umananda 3. Rudra Singha\nTemple\nd. Ugratara\t4. Siva Singha\nTemple\nSelect the correct answer using the\ncodes given below.",
+  "question": "Match the historical monument and temples in List—I with the rulers in List—II during whose time these were constructed :\nList-I.:\n  a. Stone Bridge over Namdang\n  b. Sukreswar Temple at Guwahati\n  c. Umananda Temple\n  d. Ugratara Temple\nList-II:\n  1. Pramatta Singha\n  2. Gadadhar Singha\n  3.Rudra Singha\n  4. Siva Singha\nSelect the correct answer using the codes given below.",
   "options": {
-   "A": "a b c d 4 2 3 1",
-   "B": "a b c d 3 1 2 4",
-   "C": "a b c d 2 4 1 3",
-   "D": "a b c d 1 4 2 3 LMI/FPCA/I/25/8/14-A 6"
+   "A": "a-4, b-2, c-3, d-1",
+   "B": "a-3, b-1, c-2, d-4",
+   "C": "a-2, b-4, c-1, d-3",
+   "D": "a-1, b-4, c-2, d-3"
   },
   "answer": "B",
   "answer_text": null,
@@ -571,6 +631,7 @@
   "subject": "",
   "topic": "",
   "subtopic": "",
+  "match": true,
   "flags": [],
   "images": [],
   "in_site": true
@@ -582,11 +643,11 @@
   "paper": "GStu-10-2025",
   "q_no": 23,
   "context": null,
-  "question": "The Treaty of Yandaboo (1826) is a\nlandmark event in the history of\nAssam. What was its most\nsignificant outcome?",
+  "question": "The Treaty of Yandaboo (1826) is a landmark event in the history of Assam. What was its most significant outcome?",
   "options": {
    "A": "It established the Ahom Kingdom as a protectorate of the British",
    "B": "It officially ended the First Anglo-Burmese War and ceded Assam to the British East India Company",
-   "C": "It granted complete indepen- dence to the Ahom kingdom from both Burmese and British influence",
+   "C": "It granted complete indepen-dence to the Ahom kingdom from both Burmese and British influence",
    "D": "It led to the division of Assam into several smaller Princely States"
   },
   "answer": "B",
@@ -611,12 +672,12 @@
   "paper": "GStu-10-2025",
   "q_no": 24,
   "context": null,
-  "question": "Consider the following :\n(i) A hero of Assam's history who\nwas born in 1622 and died in\n1672.\n(ii) He fought and won the Battle of\n1671.\n(iii) He was buried in Hollongapar.\n(iv) He breathed his last at Kaliabor.\nIdentify him.",
+  "question": "Consider the following :\n(i) A hero of Assam's history who was born in 1622 and died in 1672.\n(ii) He fought and won the Battle of 1671.",
   "options": {
-   "A": "Laluksola Borphukan",
-   "B": "adan Borphukan",
-   "C": "Lachit Borphukan",
-   "D": "Atan Burhagohain"
+   "A": "iii) He was buried in Hollongapar.",
+   "B": "iv) He breathed his last at Kaliabor. Identify him.",
+   "C": "Laluksola Borphukan",
+   "D": "adan Borphukan Lachit Borphukan DAtan Burhagohain"
   },
   "answer": null,
   "answer_text": null,
@@ -640,7 +701,7 @@
   "paper": "GStu-10-2025",
   "q_no": 25,
   "context": null,
-  "question": "Whereas Sukapha was the founder\nKing of Ahom dynasty, who was the\nlast king of the same dynasty?",
+  "question": "Whereas Sukapha was the founder King of Ahom dynasty, who was the last king of the same dynasty?",
   "options": {
    "A": "Gaurinath Singha",
    "B": "Purandar Singha",
@@ -669,11 +730,11 @@
   "paper": "GStu-10-2025",
   "q_no": 26,
   "context": null,
-  "question": "Which of the following statements\nmost accurately describes the nature\nof administration under the Ahom\nkingdom?",
+  "question": "Which of the following statements most accurately describes the nature of administration under the Ahom kingdom?",
   "options": {
    "A": "It was highly centralized, autocratic system with minimal local autonomy.",
    "B": "It was feudal system where land was primarily controlled by powerful landlords and nobles.",
-   "C": "It was decentralized system with strong village-level self- governance and a well-defined Paik system.",
+   "C": "It was decentralized system with strong village-level self-governance and a well-defined Paik system.",
    "D": "It was a democratic system with elected representatives governing different regions."
   },
   "answer": "C",
@@ -698,12 +759,12 @@
   "paper": "GStu-10-2025",
   "q_no": 27,
   "context": null,
-  "question": "The construction of the 'Rang Ghar'\nand 'Kareng Ghar' reflects which\naspect of Ahom architectural and\nsocietal values?\nTheir focus on military\nfortifications and defense\nTheir emphasis on religious\nstructures and temples\nTheir love for sports,\nentertainment and grand royal\nresidences\nTheir adoption of European\narchitectural styles",
+  "question": "The construction of the 'Rang Ghar' and 'Kareng Ghar' reflects which aspect of Ahom architectural and societal values?",
   "options": {
-   "A": "",
-   "B": "",
-   "C": "",
-   "D": ""
+   "A": "Their focus on military fortifications and defense",
+   "B": "Their emphasis on religious structures and temples",
+   "C": "Their love for sports, entertainment and grand royal residences",
+   "D": "Their adoption of European architectural styles"
   },
   "answer": "C",
   "answer_text": null,
@@ -716,13 +777,8 @@
   "subject": "",
   "topic": "",
   "subtopic": "",
-  "flags": [
-   "options_incomplete",
-   "options_repeat"
-  ],
-  "images": [
-   "images/APSC-Inspector-of-Legal-Metrology-2025-GStu-10-2025/q027.webp"
-  ],
+  "flags": [],
+  "images": [],
   "in_site": true
  },
  {
@@ -732,12 +788,12 @@
   "paper": "GStu-10-2025",
   "q_no": 28,
   "context": null,
-  "question": "The British Colonial Government\nhanged which one of the following\npersons with Maniram Dewan in\n1858?\nPiyali Phukan\nPiyali Barua\nGomdhar Konwar\nBahadur Gaonburha\nLMI/FPCA/I/25/8/14-A\t7",
+  "question": "The British Colonial Government hanged which one of the following persons with Maniram Dewan in 1858?",
   "options": {
-   "A": "",
-   "B": "",
-   "C": "",
-   "D": ""
+   "A": "Piyali Phukan",
+   "B": "Piyali Barua",
+   "C": "Gomdhar Konwar",
+   "D": "Bahadur Gaonburha"
   },
   "answer": "B",
   "answer_text": null,
@@ -750,13 +806,8 @@
   "subject": "",
   "topic": "",
   "subtopic": "",
-  "flags": [
-   "options_incomplete",
-   "options_repeat"
-  ],
-  "images": [
-   "images/APSC-Inspector-of-Legal-Metrology-2025-GStu-10-2025/q028.webp"
-  ],
+  "flags": [],
+  "images": [],
   "in_site": true
  },
  {
@@ -766,7 +817,7 @@
   "paper": "GStu-10-2025",
   "q_no": 29,
   "context": null,
-  "question": "The correct sequence from East to\nWest of the following mountain\npasses is",
+  "question": "The correct sequence from East to West of the following mountain passes is",
   "options": {
    "A": "Nathu La-Mana Pass-—Zoji La-Shipki La",
    "B": "Nathu La—Shipki La-Zoji La— Mana Pass",
@@ -795,7 +846,7 @@
   "paper": "GStu-10-2025",
   "q_no": 30,
   "context": null,
-  "question": "The Peninsular Plateau of India is\ncomposed of",
+  "question": "The Peninsular Plateau of India is composed of",
   "options": {
    "A": "sedimentary rocks",
    "B": "metamorphic rocks",
@@ -824,7 +875,7 @@
   "paper": "GStu-10-2025",
   "q_no": 31,
   "context": null,
-  "question": "The Bhakra Nangal Project is a joint\nventure among",
+  "question": "The Bhakra Nangal Project is a joint venture among",
   "options": {
    "A": "Punjab, Haryana and Rajasthan",
    "B": "Himachal Pradesh, Punjab and Haryana",
@@ -853,7 +904,7 @@
   "paper": "GStu-10-2025",
   "q_no": 32,
   "context": null,
-  "question": "Thermal inversion in urban areas is\ndangerous because it",
+  "question": "Thermal inversion in urban areas is dangerous because it",
   "options": {
    "A": "increases rainfall",
    "B": "traps pollutants near the surface",
@@ -882,7 +933,7 @@
   "paper": "GStu-10-2025",
   "q_no": 33,
   "context": null,
-  "question": "The approximate distance covered by\nthe Brahmaputra River from East to\nWest of Assam is",
+  "question": "The approximate distance covered by the Brahmaputra River from East to West of Assam is",
   "options": {
    "A": "450 km",
    "B": "500 km",
@@ -911,13 +962,8 @@
   "paper": "GStu-10-2025",
   "q_no": 34,
   "context": null,
-  "question": "Which river in India crosses the\nTropic of Cancer twice?\nSabarmati (BMahi\nGodavari(D)Krishna",
-  "options": {
-   "A": "",
-   "B": "",
-   "C": "",
-   "D": ""
-  },
+  "question": "Which river in India crosses the Tropic of Cancer twice? Sabarmati (BMahi Godavari(D)Krishna",
+  "options": {},
   "answer": "B",
   "answer_text": null,
   "answer_note": null,
@@ -930,8 +976,7 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete",
-   "options_repeat"
+   "options_incomplete"
   ],
   "images": [
    "images/APSC-Inspector-of-Legal-Metrology-2025-GStu-10-2025/q034.webp"
@@ -945,7 +990,7 @@
   "paper": "GStu-10-2025",
   "q_no": 35,
   "context": null,
-  "question": "Which glacier holds the distinction\nof being the longest in the Indian\nHimalayan region?",
+  "question": "Which glacier holds the distinction of being the longest in the Indian Himalayan region?",
   "options": {
    "A": "Bara Shigri Glacier",
    "B": "Gangotri Glacier",
@@ -974,12 +1019,12 @@
   "paper": "GStu-10-2025",
   "q_no": 36,
   "context": null,
-  "question": "Assam's total geographical area\naccounts for what percentage of total\ngeographical area of India?\n2%\t2·4%\n3%\t(D3·4%",
+  "question": "Assam's total geographical area accounts for what percentage of total geographical area of India?",
   "options": {
-   "A": "",
-   "B": "",
-   "C": "",
-   "D": ""
+   "A": "2%",
+   "B": "2·4%",
+   "C": "3%",
+   "D": "3·4%"
   },
   "answer": "B",
   "answer_text": null,
@@ -992,13 +1037,8 @@
   "subject": "",
   "topic": "",
   "subtopic": "",
-  "flags": [
-   "options_incomplete",
-   "options_repeat"
-  ],
-  "images": [
-   "images/APSC-Inspector-of-Legal-Metrology-2025-GStu-10-2025/q036.webp"
-  ],
+  "flags": [],
+  "images": [],
   "in_site": true
  },
  {
@@ -1008,7 +1048,7 @@
   "paper": "GStu-10-2025",
   "q_no": 37,
   "context": null,
-  "question": "Which of the following physical\nfeatures is most prominent in the\ngeography of Assam?",
+  "question": "Which of the following physical features is most prominent in the geography of Assam?",
   "options": {
    "A": "Thar Desert",
    "B": "Coastal plains",
@@ -1037,12 +1077,12 @@
   "paper": "GStu-10-2025",
   "q_no": 38,
   "context": null,
-  "question": "The highest peak in Assam is located\nin the Dima Hasao district and is\nknown for its scenic beauty and\necological importance.\nWhich of the following peaks is being\nreferred to?\nBlue Mountain\nSaramati Peak\nHempeupet Peak\n(DTumjang Peak\nLMI/FPCA/I/25/8/14-A\t8",
+  "question": "The highest peak in Assam is located in the Dima Hasao district and is known for its scenic beauty and ecological importance.\nWhich of the following peaks is being referred to?",
   "options": {
-   "A": "",
-   "B": "",
-   "C": "",
-   "D": ""
+   "A": "Blue Mountain",
+   "B": "Saramati Peak",
+   "C": "Hempeupet Peak",
+   "D": "Tumjang Peak"
   },
   "answer": "D",
   "answer_text": null,
@@ -1055,13 +1095,8 @@
   "subject": "",
   "topic": "",
   "subtopic": "",
-  "flags": [
-   "options_incomplete",
-   "options_repeat"
-  ],
-  "images": [
-   "images/APSC-Inspector-of-Legal-Metrology-2025-GStu-10-2025/q038.webp"
-  ],
+  "flags": [],
+  "images": [],
   "in_site": true
  },
  {
@@ -1071,7 +1106,7 @@
   "paper": "GStu-10-2025",
   "q_no": 39,
   "context": null,
-  "question": "Consider the following statements\nabout the Fundamental Duties\nenshrined in the Indian Constitution :\n1. They were added to the\nConstitution by the 42nd\nAmendment Act.\n2. They are enforceable by law\nthrough ordinary legislation.\n3. They are applicable only to\ncitizens of India, not to\nforeigners.\n4. They are non-justiciable in\nnature.\nWhich of the statements given above\nare correct?",
+  "question": "Consider the following statements about the Fundamental Duties enshrined in the Indian Constitution :\n1. They were added to the Constitution by the 42nd Amendment Act.\n2. They are enforceable by law through ordinary legislation.\n3. They are applicable only to citizens of India, not to foreigners.\n4. They are non-justiciable in nature.\nWhich of the statements given above are correct?",
   "options": {
    "A": "1, 2 and 3 only",
    "B": "1, 3 and 4 only",
@@ -1100,7 +1135,7 @@
   "paper": "GStu-10-2025",
   "q_no": 40,
   "context": null,
-  "question": "The Preamble of the Indian\nConstitution starts as follows :\n\"We, the people of India, having\nsolemnly resolved to constitute India\ninto a sovereign, socialist, secular\ndemocratic republic....\"\nWhich terms here are added through\nthe 42nd constitutional amendment\nin 1976?",
+  "question": "The Preamble of the Indian Constitution starts as follows : \"We, the people of India, having solemnly resolved to constitute India into a sovereign, socialist, secular democratic republic ... .\" Which terms here are added through the 42nd constitutional amendment in 1976?",
   "options": {
    "A": "'Sovereign' and 'Socialist'",
    "B": "'Socialist' and 'Secular'",
@@ -1129,7 +1164,7 @@
   "paper": "GStu-10-2025",
   "q_no": 41,
   "context": null,
-  "question": "Non-alignment was a key principle of\nIndia's foreign policy during the Cold\nWar. Which of the following best\nreflects the core objective of non-\nalignment for India?",
+  "question": "Non-alignment was a key principle of India's foreign policy during the Cold War. Which of the following best reflects the core objective of non-alignment for India?",
   "options": {
    "A": "To completely isolate itself from all international power blocs",
    "B": "To align with both the US and Soviet blocs simultaneously to maximize benefits",
@@ -1158,12 +1193,12 @@
   "paper": "GStu-10-2025",
   "q_no": 42,
   "context": null,
-  "question": "Which of the following de-\nabbreviations does correctly\nrepresent NITI (of the name NITI\nAayog)?",
+  "question": "Which of the following de-abbreviations does correctly represent NITI (of the name NITI Aayog)?",
   "options": {
-   "A": "National Institute of Trans- forming India",
-   "B": "National Institution of Trans- formation of India",
-   "C": "National Institution for Trans- forming India",
-   "D": "National Information Technology of India LMI/FPCA/I/25/8/14-A 9"
+   "A": "National Institute of Trans-forming India",
+   "B": "National Institution of Trans-formation of India",
+   "C": "National Institution for Trans-forming India",
+   "D": "National Information Technology of India"
   },
   "answer": "C",
   "answer_text": null,
@@ -1187,7 +1222,7 @@
   "paper": "GStu-10-2025",
   "q_no": 43,
   "context": null,
-  "question": "Which of the following best describes\nthe concept of 'majoritarianism' in\nPolitical Science?",
+  "question": "Which of the following best describes the concept of 'majoritarianism' in Political Science?",
   "options": {
    "A": "A system where all decisions must be unanimous among all citizens",
    "B": "A political philosophy where the majority's desires are prioritized, often at the expense of majority rights",
@@ -1216,11 +1251,11 @@
   "paper": "GStu-10-2025",
   "q_no": 44,
   "context": null,
-  "question": "The Indian Constitution provides for\na single integrated judicial system.\nWhich of the following best describes\nthe implications of this feature for\nthe federal structure of India?",
+  "question": "The Indian Constitution provides for a single integrated judicial system.\nWhich of the following best describes the implications of this feature for the federal structure of India?",
   "options": {
    "A": "It weakens the autonomy of State Governments by centralizing judicial power",
-   "B": "B)It ensures uniformity of law and justice across the country, transcending State boundaries",
-   "C": "It allows for the appointment of judges by the Central Govern- ment, irrespective of State recommendations",
+   "B": "It ensures uniformity of law and justice across the country, transcending State boundaries",
+   "C": "It allows for the appointment of judges by the Central Government, irrespective of State recommendations",
    "D": "It implies that State High Courts are subordinate to the Supreme Court in all matters including administrative ones"
   },
   "answer": "B",
@@ -1245,12 +1280,12 @@
   "paper": "GStu-10-2025",
   "q_no": 45,
   "context": null,
-  "question": "The G20 is a prominent forum for\ninternational economic cooperation.\nWhich of the following statements\naccurately describes its primary\nfunction?\nIt is a legally binding\ninternational organization with\nits own executive body.\n(It primarily focuses on military\noccupation and regional\nsecurity issues.\n)It serves as a forum for finance\nministers and central bank\ngovernors from major\neconomies to discuss global\neconomic and financial issues.\nIt aims to replace the United\nNations as the primary global\ndecision-making body.\n4. The World Trade Organization (WTO)\naims to promote free trade. Which of\nthe following is a key principle of the\nWTO that seeks to prevent discrimi-\nnation among trading partners?\nReciprocity : requiring all\nmembers to grant identical\nconcessions to each other\n(Preferential Treatment: allowing\ndeveloped countries to impose\nhigher tariffs on developing\ncountries\n)Most-Favored-Nation (MFN)\nTreatment : requiring members\nto treat all trading partners\nequally in trade policies\nBilateral Agreements : encoura-\nging trade agreements between\nonly two countries at a time\nLMI/FPCA/I/25/8/14-A\t10",
+  "question": "The G20 is a prominent forum for international economic cooperation.\nWhich of the following statements accurately describes its primary function?\n(A) It is a legally binding international organization with its own executive body.\n(It primarily focuses on military occupation and regional security issues.\n)It serves as a forum for finance ministers and central bank governors from major economies to discuss global economic and financial issues.\n(D) It aims to replace the United Nations as the primary global decision-making body.\n4.The World Trade Organization (WTO) aims to promote free trade. Which of the following is a key principle of the WTO that seeks to prevent discrimi-nation among trading partners?",
   "options": {
-   "A": "",
-   "B": "",
-   "C": "",
-   "D": ""
+   "A": "Reciprocity : requiring all members to grant identical concessions to each other",
+   "B": "Preferential Treatment: allowing developed countries to impose higher tariffs on developing countries",
+   "C": "Most-Favored-Nation (MFN) Treatment : requiring members to treat all trading partners equally in trade policies",
+   "D": "Bilateral Agreements : encoura-ging trade agreements between only two countries at a time"
   },
   "answer": "C",
   "answer_text": null,
@@ -1263,13 +1298,8 @@
   "subject": "",
   "topic": "",
   "subtopic": "",
-  "flags": [
-   "options_incomplete",
-   "options_repeat"
-  ],
-  "images": [
-   "images/APSC-Inspector-of-Legal-Metrology-2025-GStu-10-2025/q045.webp"
-  ],
+  "flags": [],
+  "images": [],
   "in_site": true
  },
  {
@@ -1279,10 +1309,10 @@
   "paper": "GStu-10-2025",
   "q_no": 47,
   "context": null,
-  "question": "Which of the following statements\naccurately describes the Nari Shakti\nVandan Adhiniyam (2023) in India?",
+  "question": "Which of the following statements accurately describes the Nari Shakti Vandan Adhiniyam (2023) in India?",
   "options": {
    "A": "It reserves 50% of seats in the Rajya Sabha exclusively for women.",
-   "B": "It mandates 33% reservation for women in the Lok Sabha, State Assembly for 15 years post- delimitation.",
+   "B": "It mandates 33% reservation for women in the Lok Sabha, State Assembly for 15 years post-delimitation.",
    "C": "It enforces reservation only for women belonging to Scheduled Castes (SC) and Scheduled Tribes (ST).",
    "D": "It provides voluntary seat quotas within political parties rather than constitutional change."
   },
@@ -1308,7 +1338,7 @@
   "paper": "GStu-10-2025",
   "q_no": 48,
   "context": null,
-  "question": "Recently the President of India\nexercised her powers to send a\n'reference' to the Supreme Court of\nIndia asking 14 questions on the\nextent of legal powers of the\nGovernors and the President. The\nPresident exercised the powers\nunder which Article of the\nConstitution?",
+  "question": "Recently the President of India exercised her powers to send a 'reference' to the Supreme Court of India asking 14 questions on the extent of legal powers of the Governors and the President. The President exercised the powers under which Article of the Constitution?",
   "options": {
    "A": "Article 140",
    "B": "Article 141",
@@ -1337,7 +1367,7 @@
   "paper": "GStu-10-2025",
   "q_no": 49,
   "context": null,
-  "question": "Consider the following statements\nregarding the agricultural sector in\nAssam :\n1. The share of agriculture in\nAssam's GSDP has been\nconsistently decreasing, aligning\nwith the national trend.\n2. Recurrent floods significantly\nimpact agricultural productivity\nin the Brahmaputra Valley,\nleading to lower-than-national\naverage yields for staple crops\nlike rice.\n3. Assam has a high potential for\norganic farming due to relatively\nlow chemical input usage, but\nfaces challenges in certification\nand market linkages.\nWhich of the statements given above\nare correct?",
+  "question": "Consider the following statements regarding the agricultural sector in Assam :\n1. The share of agriculture in Assam's GSDP has been consistently decreasing, aligning with the national trend.\n2. Recurrent floods significantly impact agricultural productivity in the Brahmaputra Valley, leading to lower-than-national average yields for staple crops like rice.\n3. Assam has a high potential for organic farming due to relatively low chemical input usage, but faces challenges in certification and market linkages.\nWhich of the statements given above are correct?",
   "options": {
    "A": "1 and 2 only",
    "B": "2 and 3 only",
@@ -1366,12 +1396,12 @@
   "paper": "GStu-10-2025",
   "q_no": 50,
   "context": null,
-  "question": "Match the following abbreviations in\nList—I with their explanatory notes\nin List-II :\nList—I\tList—II\na. IGST 1. A tax levied on intra-State\nsupplies of both goods and\nservices by the Central\nGovernment and collected\nby it for its coffers\nb. UTST 2. A tax levied on intra-State\nsupplies of both goods and\nservices by the particular\nState Government where\nthe sold is consumed\nLMI/FPCA/I/25/8/14-A\nList-I\tList-II\nc. SGST 3. A tax levied on all inter-\nState supplies of goods\nand/or services across two\nor more States/UTs\nd. CGST 4. A tax levied on the intra-\nUnion Territory supply of\ngoods/services, which do\nnot have their own\nlegislature\nSelect the correct answer using the\ncodes given below.",
+  "question": "Match the following abbreviations in List—I with their explanatory notes in List-II : List—I List—II\na. IGST 1. A tax levied on intra-State supplies of both goods and services by the Central Government and collected by it for its coffers\nb. UTST 2. A tax levied on intra-State supplies of both goods and services by the particular State Government where the sold is consumed List-I List-II\nc. SGST 3. A tax levied on all inter- State supplies of goods and/or services across two or more States/UTs\nd. CGST 4. A tax levied on the intra- Union Territory supply of goods/services, which do not have their own legislature\nSelect the correct answer using the\ncodes given below.\n(A) a b c d 2 3 4 1\n(Ba b c d 4 2 1 3\n) a b c d 3 4 2 1\n(D)a b c d 1 2 3 4\n51. The highest proportion of the total water used in the country is in which one of the following sectors?\n(A) Domestic sector",
   "options": {
-   "A": "a b c d 2 3 4 1",
-   "B": "a b c d 4 2 1 3",
-   "C": "a b c d 3 4 2 1",
-   "D": "a b c d 1 2 3 4"
+   "A": "Agriculture sector",
+   "B": "Industrial sector",
+   "C": "Business sector",
+   "D": "11 [ P.T.O."
   },
   "answer": "C",
   "answer_text": null,
@@ -1385,11 +1415,10 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "layout"
+   "match_unverified"
   ],
   "images": [
-   "images/APSC-Inspector-of-Legal-Metrology-2025-GStu-10-2025/q050.webp",
-   "images/APSC-Inspector-of-Legal-Metrology-2025-GStu-10-2025/q050-1.webp"
+   "images/APSC-Inspector-of-Legal-Metrology-2025-GStu-10-2025/q050.webp"
   ],
   "in_site": true
  },
@@ -1429,7 +1458,7 @@
   "paper": "GStu-10-2025",
   "q_no": 52,
   "context": null,
-  "question": "Consider the following statements\nregarding India's macroeconomic\nsituation:\n1. Despite global inflationary\npressures, India has\nconsistently maintained its\nretail inflation below the RBI's\ntarget band of 4% ± 2%.\n2. India's fiscal deficit has shown\na continuous declining trend as\na percentage of GDP in the last\nthree financial years.\n3. Foreign Exchange Reserves in\nIndia have been consistently\nrising, primarily due to\nincreased Foreign Direct\nInvestment (FDI) inflows.\nWhich of the statements given above\nis/are correct?",
+  "question": "Consider the following statements regarding India's macroeconomic situation:\n1. Despite global inflationary pressures, India has consistently maintained its retail inflation below the RBI's target band of 4% ± 2%.\n2. India's fiscal deficit has shown a continuous declining trend as a percentage of GDP in the last three financial years.\n3. Foreign Exchange Reserves in India have been consistently rising, primarily due to increased Foreign Direct Investment (FDI) inflows.\nWhich of the statements given above is/are correct?",
   "options": {
    "A": "1 and 2",
    "B": "2 only",
@@ -1458,12 +1487,12 @@
   "paper": "GStu-10-2025",
   "q_no": 53,
   "context": null,
-  "question": "In the context of India's external\nsector, which of the following\nscenarios would most likely lead to\nan appreciation of the Indian Rupee\n(INR) against the US Dollar (USD)?\n1. A significant increase in crude\noil prices globally\n2. A substantial rise in Foreign\nPortfolio Investment (FPI) into\nIndian equity markets\n3. An increase in remittances from\nNon-Resident Indians (NRIs)\n4. The Reserve Bank of India\nselling US Dollars in the\nForeign Exchange market\nLMI/FPCA/I/25/8/14-A\t12\nSelect the correct answer from the\ncodes given below.",
+  "question": "In the context of India's external sector, which of the following scenarios would most likely lead to an appreciation of the Indian Rupee (INR) against the US Dollar (USD)?\n1. A significant increase in crude oil prices globally\n2. A substantial rise in Foreign Portfolio Investment (FPI) into Indian equity markets\n3. An increase in remittances from Non-Resident Indians (NRIs)\n4. The Reserve Bank of India selling US Dollars in the Foreign Exchange market\nSelect the correct answer from the\ncodes given below.\n(A) 1 and 2\n(2 and 3 only\n)1, 3 and 4\n2, 3 and 4\n54. Which of the following are the most prominent challenges impacting the long-term sustainability and growth of the Assam tea industry?\n1. Increasing competition from other tea-producing regions globally\n2. Impact of climate change leading to erratic weather patterns affecting tea production\n3. Labour issues including rising wages and concerns over working conditions\n4. Limited scope for value addition and diversification beyond bulk tea production\nSelect the correct answer from the\ncodes given below.",
   "options": {
-   "A": "1 and 2",
+   "A": "1 and 2 only",
    "B": "2 and 3 only",
-   "C": "1, 3 and 4",
-   "D": "2, 3 and 4"
+   "C": "1, 2 and 3 only",
+   "D": "1, 2, 3 and 4"
   },
   "answer": "B",
   "answer_text": null,
@@ -1476,8 +1505,12 @@
   "subject": "",
   "topic": "",
   "subtopic": "",
-  "flags": [],
-  "images": [],
+  "flags": [
+   "match_unverified"
+  ],
+  "images": [
+   "images/APSC-Inspector-of-Legal-Metrology-2025-GStu-10-2025/q053.webp"
+  ],
   "in_site": true
  },
  {
@@ -1516,12 +1549,12 @@
   "paper": "GStu-10-2025",
   "q_no": 55,
   "context": null,
-  "question": "NITI Aayog CEO B.V.R. Subrah-\nmanyam said, \"We are the fourth\nlargest economy. We are a\neconomy as I speak\".\nWhich of the following data be\nmentioned in his statement?",
+  "question": "NITI Aayog CEO B.V.R. Subrah-manyam said, \"We are the fourth largest economy. We are a economy as I speak\".\nWhich of the following data be mentioned in his statement?",
   "options": {
    "A": "$ 2 trillion",
    "B": "$ 3 trillion",
    "C": "$ 4 trillion",
-   "D": "D$ 5 trillion"
+   "D": "$ 5 trillion"
   },
   "answer": "C",
   "answer_text": null,
@@ -1537,9 +1570,7 @@
   "flags": [
    "symbols"
   ],
-  "images": [
-   "images/APSC-Inspector-of-Legal-Metrology-2025-GStu-10-2025/q055.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -1549,12 +1580,12 @@
   "paper": "GStu-10-2025",
   "q_no": 56,
   "context": null,
-  "question": "Assam is a significant contributor to\nIndia's crude oil and natural gas\nproduction. Which of the following\nstatements are correct regarding the\npetroleum industry in Assam?\nAssam has four major refineries\nlocated at Guwahati, Digboi,\nNumaligarh and Bongaigaon.\n2. Oil India Limited (OIL) is a\nmajor PSU Navratna company\nwith significant operational\npresence in Assam.\n3. The Numaligarh Refinery\nLimited (NRL) is often referred\nto as the 'Assam Accord\nRefinery'.\nSelect the answer from the codes\ngiven below.",
+  "question": "Assam is a significant contributor to India's crude oil and natural gas production. Which of the following statements are correct regarding the petroleum industry in Assam? Assam has four major refineries located at Guwahati, Digboi, Numaligarh and Bongaigaon.\n2. Oil India Limited (OIL) is a major PSU Navratna company with significant operational presence in Assam.\n3. The Numaligarh Refinery Limited (NRL) is often referred to as the 'Assam Accord Refinery'.\nSelect the answer from the codes given below.",
   "options": {
    "A": "1 and 2 only",
    "B": "2 and 3 only",
    "C": "1 and 3 only",
-   "D": "1, 2 and 3 LMI/FPCA/I/25/8/14-A 13"
+   "D": "1, 2 and 3"
   },
   "answer": "D",
   "answer_text": null,
@@ -1578,10 +1609,10 @@
   "paper": "GStu-10-2025",
   "q_no": 57,
   "context": null,
-  "question": "'Bon Mitra Abhiyan' and 'Gaja Mitra\nScheme' are recent initiatives by the\nAssam Government. What is the\nprimary economic objective behind\nthese programmes?",
+  "question": "'Bon Mitra Abhiyan' and 'Gaja Mitra Scheme' are recent initiatives by the Assam Government. What is the primary economic objective behind these programmes?",
   "options": {
    "A": "To promote ecotourism and generate revenue from wildlife sanctuaries",
-   "B": "To address human-animal conflict, particularly human- elephant conflict, which impacts agriculture and rural livelihoods",
+   "B": "To address human-animal conflict, particularly human-elephant conflict, which impacts agriculture and rural livelihoods",
    "C": "To incentivize afforestation drives to combat climate change and enhance forest cover for timber production",
    "D": "To establish new wildlife corridors for better conservation and research purposes"
   },
@@ -1607,11 +1638,11 @@
   "paper": "GStu-10-2025",
   "q_no": 58,
   "context": null,
-  "question": "With reference to the Production\nLinked Incentive (PLI) Scheme in\nIndia, consider the following state-\nments :\n1. The PLI Scheme aims to boost\ndomestic manufacturing and\nmake India a global manufac-\nturing hub by offering\nincentives on incremental sales.\n2. It primarily targets large-scale\nindustries and does not extend\nto Micro, Small and Medium\nEnterprises (MSMEs).\n3. The Scheme has been\nsuccessful in attracting\nsignificant foreign investment\nin key sectors like electronics\nand pharmaceuticals.\nWhich of the statements given above\nare correct?",
+  "question": "With reference to the Production Linked Incentive (PLI) Scheme in India, consider the following statements :\n1. The PLI Scheme aims to boost domestic manufacturing and make India a global manufac-turing hub by offering incentives on incremental sales.\n2. It primarily targets large-scale industries and does not extend to Micro, Small and Medium Enterprises (MSMEs).\n3. The Scheme has been successful in attracting significant foreign investment in key sectors like electronics and pharmaceuticals.",
   "options": {
-   "A": "1 and 2 only",
-   "B": "1 and 3 only",
-   "C": "2 and 3 only",
+   "A": "Which of the statements given above are correct?",
+   "B": "1 and 2 only",
+   "C": "1 and 3 only 2 and 3 only",
    "D": "1, 2 and 3"
   },
   "answer": "B",
@@ -1636,12 +1667,12 @@
   "paper": "GStu-10-2025",
   "q_no": 59,
   "context": null,
-  "question": "Which three countries are hosting\njointly the next 2026 FIFA World\nCup?\nUnited States of America,\nMexico and Canada\n(BJapan, South Korea and Taiwan\nUnited Arab Emirates, Saudi\nArabia and Oman\nelgium, Luxembourg and\nGermany",
+  "question": "Which three countries are hosting jointly the next 2026 FIFA World Cup?",
   "options": {
-   "A": "",
-   "B": "",
-   "C": "",
-   "D": ""
+   "A": "United States of America, Mexico and Canada",
+   "B": "Japan, South Korea and Taiwan",
+   "C": "United Arab Emirates, Saudi Arabia and Oman",
+   "D": "elgium, Luxembourg and Germany"
   },
   "answer": "A",
   "answer_text": null,
@@ -1654,13 +1685,8 @@
   "subject": "",
   "topic": "",
   "subtopic": "",
-  "flags": [
-   "options_incomplete",
-   "options_repeat"
-  ],
-  "images": [
-   "images/APSC-Inspector-of-Legal-Metrology-2025-GStu-10-2025/q059.webp"
-  ],
+  "flags": [],
+  "images": [],
   "in_site": true
  },
  {
@@ -1670,12 +1696,12 @@
   "paper": "GStu-10-2025",
   "q_no": 60,
   "context": null,
-  "question": "Match the positions of various sports\nbodies in List—I with the\nincumbents in List-II :\nList-I\tList-II\na. President, Indian 1. Dr. Himanta\nOlympic Association Biswa Sarma\nb. Secretary, BCCI 2. Hemanta\nKumar Kalita\nc. SecretaryGeneral, 3. P. T. Usha\nBoxing Federation\nof India\nd. President, Badmin- 4. Devajit Saikia\nton Association of\nIndia\nSelect the correct answer using the\ncodes given below.",
+  "question": "Match the positions of various sports bodies in List—I with the incumbents in List-II :\nList-I:\n  a. President, Indian Olympic Association\n  b. Secretary, BCCI\n  c. SecretaryGeneral, Boxing Federation of India\n  d. President, Badmin- 4. Devajit Saikia ton Association of India\nList-II:\n  1. Dr. Himanta Biswa Sarma\n  2. Hemanta Kumar Kalita\n  3. P. T. Usha\nSelect the correct answer using the codes given below.",
   "options": {
-   "A": "a b c d 1 2 4 3",
-   "B": "a b c d 3 4 2 1",
-   "C": "a b c d 2 3 4 1",
-   "D": "a b c d 4 2 1 3 LMI/FPCA/I/25/8/14-A"
+   "A": "a-1, b-2, c-4, d-3",
+   "B": "a-3, b-4, c-2, d-1",
+   "C": "a-2, b-3, c-4, d-1",
+   "D": "a-4, b-2, c-1, d-3"
   },
   "answer": "B",
   "answer_text": null,
@@ -1688,8 +1714,9 @@
   "subject": "",
   "topic": "",
   "subtopic": "",
+  "match": true,
   "flags": [
-   "layout"
+   "match_unverified"
   ],
   "images": [
    "images/APSC-Inspector-of-Legal-Metrology-2025-GStu-10-2025/q060.webp"
@@ -1703,11 +1730,11 @@
   "paper": "GStu-10-2025",
   "q_no": 61,
   "context": null,
-  "question": "After whose name the iconic\nSarusajai Sports Complex in\nGuwahati will now be known?",
+  "question": "After whose name the iconic Sarusajai Sports Complex in Guwahati will now be known?",
   "options": {
    "A": "Arjun Lovlina Borgohain",
    "B": "rjun Hima Das",
-   "C": "Arjun Bhogeswar Baruah",
+   "C": "CArjun Bhogeswar Baruah",
    "D": "Arjun Monalisa Baruah Mehta"
   },
   "answer": "C",
@@ -1732,7 +1759,7 @@
   "paper": "GStu-10-2025",
   "q_no": 62,
   "context": null,
-  "question": "The annual 'Moh Juj' (Buffalo fight)\nis a traditional event in Assam,\nparticularly associated with Magh\nBihu. Despite itscultural\nsignificance, it was faced conside-\nrable scrutiny and legal challenges.\nWhich of the following statements\nbest explains the core ethical\ndilemma surrounding 'Moh Juj' and\nsimilar traditional animal sports in\nAssam?",
+  "question": "The annual 'Moh Juj' (Buffalo fight) is a traditional event in Assam, particularly associated with Magh Bihu. Despite itscultural significance, it was faced conside-rable scrutiny and legal challenges.\nWhich of the following statements best explains the core ethical dilemma surrounding 'Moh Juj' and similar traditional animal sports in Assam?",
   "options": {
    "A": "The economic benefits derived from these events outweigh the concerns about animal welfare.",
    "B": "The preservation of cultural heritage should always take precedence over rights.",
@@ -1761,12 +1788,12 @@
   "paper": "GStu-10-2025",
   "q_no": 63,
   "context": null,
-  "question": "Which of the following best\nrepresents a major challenge\nassociated with India's current\neconomic growth trajectory?",
+  "question": "Which of the following best represents a major challenge associated with India's current economic growth trajectory?",
   "options": {
    "A": "Rapid decline in service sector contribution",
    "B": "Increasing dependency on oil imports",
    "C": "Equitable distribution of growth benefits across regions and populations",
-   "D": "Shrinking size of the working- age population"
+   "D": "Shrinking size of the working-age population"
   },
   "answer": "C",
   "answer_text": null,
@@ -1790,12 +1817,12 @@
   "paper": "GStu-10-2025",
   "q_no": 64,
   "context": null,
-  "question": "Sattriya is one of India's classical\ndance forms originating from Assam.\nWhat distinguishes Sattriya from\nother Indian classical dance forms in\nterms of its historical context and\npurpose?\nSattriya focuses on the\nexposition of Vaishnava\nphilosophy through dance and\nis traditionally performed in\nmonasteries (Sattras)\n(Sattriya primarily serves as\na form of martial art\ndemonstration, showcasing\ntraditional Assamese combat\ntechniques\nIt is exclusively performed by\nwomen during harvest festivals\nto invoke prosperity and fertility\nIt is a contemporary dance form\nthat emerged in the 20th\ncentury, blending various folk\ntraditions of Assam\nLMI/FPCA/I/25/8/14-A",
+  "question": "Sattriya is one of India's classical dance forms originating from Assam. What distinguishes Sattriya from other Indian classical dance forms in terms of its historical context and purpose?",
   "options": {
-   "A": "",
-   "B": "",
-   "C": "",
-   "D": ""
+   "A": "Sattriya focuses on the exposition of Vaishnava philosophy through dance and is traditionally performed in monasteries (Sattras)",
+   "B": "Sattriya primarily serves as a form of martial art demonstration, showcasing traditional Assamese combat techniques",
+   "C": "It is exclusively performed by women during harvest festivals to invoke prosperity and fertility",
+   "D": "It is a contemporary dance form that emerged in the 20th century, blending various folk traditions of Assam"
   },
   "answer": "A",
   "answer_text": null,
@@ -1808,13 +1835,8 @@
   "subject": "",
   "topic": "",
   "subtopic": "",
-  "flags": [
-   "options_incomplete",
-   "options_repeat"
-  ],
-  "images": [
-   "images/APSC-Inspector-of-Legal-Metrology-2025-GStu-10-2025/q064.webp"
-  ],
+  "flags": [],
+  "images": [],
   "in_site": true
  },
  {
@@ -1824,12 +1846,12 @@
   "paper": "GStu-10-2025",
   "q_no": 65,
   "context": null,
-  "question": "Match the players from List-I with\nthe games in List-II :\nList-I\tList-—II\na. Dr. Talimeren Ao 1. Lawn Ball\nb. Rajesh Borah 2. Badminton\nc. Dipankar\t3. Football\nBhattacharya\nd. Nayanmoni\t4. Cricket\nSaikia\nSelect the correct answer using the\ncodes given below.",
+  "question": "Match the players from List-I with the games in List-II :\nList-I:\n  a. Dr. Talimeren Ao 1. Lawn Ball\n  b. Rajesh Borah\n  c. Dipankar Bhattacharya\n  d. Nayanmoni Saikia\nList-—II:\n  2. Badminton\n  3. Football\n  4. Cricket\nSelect the correct answer using the codes given below.",
   "options": {
-   "A": "a b c d 2 3 4 1",
-   "B": "a b c d 3 1 2 4",
-   "C": "a b c d 3 4 2 1",
-   "D": "a b c d 4 2 1 3"
+   "A": "a-2, b-3, c-4, d-1",
+   "B": "a-3, b-1, c-2, d-4",
+   "C": "a-3, b-4, c-2, d-1",
+   "D": "a-4, b-2, c-1, d-3"
   },
   "answer": "C",
   "answer_text": null,
@@ -1842,8 +1864,9 @@
   "subject": "",
   "topic": "",
   "subtopic": "",
+  "match": true,
   "flags": [
-   "layout"
+   "match_unverified"
   ],
   "images": [
    "images/APSC-Inspector-of-Legal-Metrology-2025-GStu-10-2025/q065.webp"
@@ -1857,7 +1880,7 @@
   "paper": "GStu-10-2025",
   "q_no": 66,
   "context": null,
-  "question": "In the 2025 Indian Premier League\n(IPL) season, who finished as the\nleading run-scorer (Orange Cap) and\nthe leading wicket-taker (Purple\nCap), respectively?",
+  "question": "In the 2025 Indian Premier League (IPL) season, who finished as the leading run-scorer (Orange Cap) and the leading wicket-taker (Purple Cap), respectively?",
   "options": {
    "A": "Suryakumar Yadav (MI) and Noor Ahmad (CSK)",
    "B": "Sai Sudharsan (GT) and Prasidh Krishna (GT)",
@@ -1886,7 +1909,7 @@
   "paper": "GStu-10-2025",
   "q_no": 67,
   "context": null,
-  "question": "Which edition of the National Games\nof India was hosted by Assam and in\nwhich year?",
+  "question": "Which edition of the National Games of India was hosted by Assam and in which year?",
   "options": {
    "A": "30th National Games, 2002",
    "B": "33rd National Games, 2007",
@@ -1915,7 +1938,7 @@
   "paper": "GStu-10-2025",
   "q_no": 68,
   "context": null,
-  "question": "Jibanar Batat was a famous\nAssamese novel written by Binanda\nChandra Baruah with his one of the\nfamous pen names. His famous\nnovel is Seuji Pator Kahini which was\nalso written with another pen name.\nSelect the correct pen names from\nthe following.",
+  "question": "Jibanar Batat was a famous Assamese novel written by Binanda Chandra Baruah with his one of the famous pen names. His famous novel is Seuji Pator Kahini which was also written with another pen name.\nSelect the correct pen names from the following.",
   "options": {
    "A": "Rashna Baruah and Madhavi Baruah",
    "B": "Bina Baruah and Dhwani Kanta",
@@ -1944,12 +1967,12 @@
   "paper": "GStu-10-2025",
   "q_no": 69,
   "context": null,
-  "question": "A significant incident in Srimanta\nSankaradeva's life isdescribed\nas Manikanchan Sanjog by\nLakshminath Bezbarua, the eminent\nlitterateur of Assam.\nWhich incident he referred to?",
+  "question": "A significant incident in Srimanta Sankaradeva's life isdescribed as Manikanchan Sanjog by Lakshminath Bezbarua, the eminent litterateur of Assam.\nWhich incident he referred to?",
   "options": {
    "A": "Sankaradeva's meeting with Guru Mahendra Kandali",
    "B": "Sankaradeva's meeting with Damodardeva",
    "C": "Sankaradeva's meeting with Madhavadeva",
-   "D": "Sankaradeva's meeting with King Naranarayana LMI/FPCA/I/25/8/14-A 16"
+   "D": "Sankaradeva's meeting with King Naranarayana"
   },
   "answer": "C",
   "answer_text": null,
@@ -1973,7 +1996,7 @@
   "paper": "GStu-10-2025",
   "q_no": 70,
   "context": null,
-  "question": "Which of the following statements\nregarding the Kamakhya Temple is\nincorrect?",
+  "question": "Which of the following statements regarding the Kamakhya Temple is incorrect?",
   "options": {
    "A": "It is one of the biggest Shakti shrines in the country.",
    "B": "It was reconstructed in 1565 by Chilarai.",
@@ -2002,7 +2025,7 @@
   "paper": "GStu-10-2025",
   "q_no": 71,
   "context": null,
-  "question": "'Chhatra Divas' is observed on 31st\nMarch. This day is dedicated to the\nbirth anniversary of a student leader\nof Assam. In whose memory the\nChhatra Divas is observed?",
+  "question": "'Chhatra Divas' is observed on 31st March. This day is dedicated to the birth anniversary of a student leader of Assam. In whose memory the Chhatra Divas is observed?",
   "options": {
    "A": "Bhrigu Kumar Phukan",
    "B": "Khargeswar Talukdar",
@@ -2031,7 +2054,7 @@
   "paper": "GStu-10-2025",
   "q_no": 72,
   "context": null,
-  "question": "Consider the following dance forms\nof a particular community of Assam :\n(i) Bahua Nach\n(ii) Hagra Nach\n(iii) Haidang Nach\n(iv Kula Burhi Nach\nSelect the name of the community to\nwhich the above dances belong.",
+  "question": "Consider the following dance forms of a particular community of Assam :\n(i) Bahua Nach\n(ii) Hagra Nach\n(iii) Haidang Nach (iv Kula Burhi Nach\nSelect the name of the community to which the above dances belong.",
   "options": {
    "A": "Mising",
    "B": "Dimasa",
@@ -2060,12 +2083,12 @@
   "paper": "GStu-10-2025",
   "q_no": 73,
   "context": null,
-  "question": "Chameli Memsaab is a 1975 Indian\nAssamese romantic drama film. A\nlove story set in a tea estate in\nAssam, between a British tea estate\nowner and local tea garden worker.\nThe film was based on a famous\nstory by Nirod Choudhury, which\nwas starred by",
+  "question": "Chameli Memsaab is a 1975 Indian Assamese romantic drama film. A love story set in a tea estate in Assam, between a British tea estate owner and local tea garden worker. The film was based on a famous story by Nirod Choudhury, which was starred by\n(a) George Baker and Binita Borgohain as leads\n(b) George Baker and Bina Borgohain as leads\n(c) Tom George and Binita Borgohain as leads\n(d) George Baker and Mohini Borgohain as leads and directed by Nirod Choudhury\n(ii) Bhupen Hazarika\n(ii) Jahnu Baruah vAbdul Majid\nSelect the correct answer from the\ncodes given below.",
   "options": {
-   "A": "George Baker and Binita Borgohain as leads",
-   "B": "George Baker and Bina Borgohain as leads",
-   "C": "Tom George and Binita Borgohain as leads",
-   "D": "George Baker and Mohini Borgohain as leads and directed by Nirod Choudhury (ii) Bhupen Hazarika (ii) Jahnu Baruah vAbdul Majid Select the correct answer from the codes given below. ((a) and (iv) ((a and (ii) and (iv) None of the above"
+   "A": "(a) and (iv)",
+   "B": "(a and (ii)",
+   "C": "and (iv)",
+   "D": "None of the above"
   },
   "answer": "A",
   "answer_text": null,
@@ -2078,12 +2101,8 @@
   "subject": "",
   "topic": "",
   "subtopic": "",
-  "flags": [
-   "possibly_merged"
-  ],
-  "images": [
-   "images/APSC-Inspector-of-Legal-Metrology-2025-GStu-10-2025/q073.webp"
-  ],
+  "flags": [],
+  "images": [],
   "in_site": true
  },
  {
@@ -2093,7 +2112,7 @@
   "paper": "GStu-10-2025",
   "q_no": 74,
   "context": null,
-  "question": "Consider the following women\nwriters' name and select the correct\nstatement from the answer option\ngiven :\na. Nalini Bala Devi\nb. Nirmal Prabha Bordoloi\nC. Mamoni Raisom Goswami\nd. Nirupama Borgohain\nLMI/FPCA/I/25/8/14-A\t17",
+  "question": "Consider the following women writers' name and select the correct statement from the answer option given :\na. Nalini Bala Devi\nb. Nirmal Prabha Bordoloi\nC. Mamoni Raisom Goswami\nd. Nirupama Borgohain",
   "options": {
    "A": "Except one, all are recipients of Sahitya Akademi Award.",
    "B": "All of them were university professors by profession.",
@@ -2111,8 +2130,12 @@
   "subject": "",
   "topic": "",
   "subtopic": "",
-  "flags": [],
-  "images": [],
+  "flags": [
+   "match_unverified"
+  ],
+  "images": [
+   "images/APSC-Inspector-of-Legal-Metrology-2025-GStu-10-2025/q074.webp"
+  ],
   "in_site": true
  },
  {
@@ -2122,7 +2145,7 @@
   "paper": "GStu-10-2025",
   "q_no": 75,
   "context": null,
-  "question": "Bhabha Atomic Research Centre was\nearlier known as",
+  "question": "Bhabha Atomic Research Centre was earlier known as",
   "options": {
    "A": "tomic Energy Centre",
    "B": "Atomic Research Institute",
@@ -2151,7 +2174,7 @@
   "paper": "GStu-10-2025",
   "q_no": 76,
   "context": null,
-  "question": "The Montreal Protocol (1987) focused\non reducing",
+  "question": "The Montreal Protocol (1987) focused on reducing",
   "options": {
    "A": "greenhouse gas emissions",
    "B": "acid rain",
@@ -2180,7 +2203,7 @@
   "paper": "GStu-10-2025",
   "q_no": 77,
   "context": null,
-  "question": "South-West monsoon wind, the\nprimary source of rainfall in India\nincluding Assam originates over",
+  "question": "South-West monsoon wind, the primary source of rainfall in India including Assam originates over",
   "options": {
    "A": "the Bay of Bengal",
    "B": "the Arabian Sea",
@@ -2209,7 +2232,7 @@
   "paper": "GStu-10-2025",
   "q_no": 78,
   "context": null,
-  "question": "The 'Tragedy of the Commons' refers\nto",
+  "question": "The 'Tragedy of the Commons' refers to",
   "options": {
    "A": "species extinction",
    "B": "overuse of shared resources",
@@ -2238,12 +2261,12 @@
   "paper": "GStu-10-2025",
   "q_no": 79,
   "context": null,
-  "question": "Which of the following represents the\ncorrect order of the waste\nmanagement hierarchy, from most\nto least preferred?\nRecycle, Reduce, Reuse, Disposal,\nRecover\nDisposal,Recycle, Reuse,\nRecover, Reduce\nReuse, Recycle, Reduce, Disposal,\nRecover\n(DReduce, Reuse, Recycle, Recover,\nDisposal\nLMI/FPCA/I/25/8/14-A\t18",
+  "question": "Which of the following represents the correct order of the waste management hierarchy, from most to least preferred?",
   "options": {
-   "A": "",
-   "B": "",
-   "C": "",
-   "D": ""
+   "A": "Recycle, Reduce, Reuse, Disposal, Recover",
+   "B": "Disposal,Recycle, Reuse, Recover, Reduce",
+   "C": "Reuse, Recycle, Reduce, Disposal, Recover",
+   "D": "Reduce, Reuse, Recycle, Recover, Disposal"
   },
   "answer": "D",
   "answer_text": null,
@@ -2256,13 +2279,8 @@
   "subject": "",
   "topic": "",
   "subtopic": "",
-  "flags": [
-   "options_incomplete",
-   "options_repeat"
-  ],
-  "images": [
-   "images/APSC-Inspector-of-Legal-Metrology-2025-GStu-10-2025/q079.webp"
-  ],
+  "flags": [],
+  "images": [],
   "in_site": true
  },
  {
@@ -2272,7 +2290,7 @@
   "paper": "GStu-10-2025",
   "q_no": 80,
   "context": null,
-  "question": "Consider the following forest types\nvis-à-vis Assam:\n(i) Tropical rainforest\n(ii) Deciduous forest\n(iii) Riverine grassland\n(iv Numerous wetland\nSelect the correct answer.",
+  "question": "Consider the following forest types vis-à-vis Assam:\n(i) Tropical rainforest\n(ii) Deciduous forest\n(iii) Riverine grassland (iv Numerous wetland\nSelect the correct answer.",
   "options": {
    "A": "Assam is not known for tropical rainforest",
    "B": "Riverine grassland is absent in Assam",
@@ -2290,9 +2308,7 @@
   "subject": "",
   "topic": "",
   "subtopic": "",
-  "flags": [
-   "symbols"
-  ],
+  "flags": [],
   "images": [],
   "in_site": true
  },
@@ -2303,7 +2319,7 @@
   "paper": "GStu-10-2025",
   "q_no": 81,
   "context": null,
-  "question": "Which organism is most commonly\nused as a bioindicator of air\npollution?",
+  "question": "Which organism is most commonly used as a bioindicator of air pollution?",
   "options": {
    "A": "Earthworm",
    "B": "Lichen",
@@ -2332,7 +2348,7 @@
   "paper": "GStu-10-2025",
   "q_no": 82,
   "context": null,
-  "question": "'Planetary boundaries' concept\nincludes",
+  "question": "'Planetary boundaries' concept includes",
   "options": {
    "A": "nine limits for human impact on the Earth",
    "B": "UN sustainable development goals",
@@ -2361,7 +2377,7 @@
   "paper": "GStu-10-2025",
   "q_no": 83,
   "context": null,
-  "question": "Which of the following correctly\nmatches the inventor with invention?",
+  "question": "Which of the following correctly matches the inventor with invention?",
   "options": {
    "A": "Alexander Graham Bell-Light Bulb",
    "B": "Thomas Edison—Telephone",
@@ -2390,12 +2406,12 @@
   "paper": "GStu-10-2025",
   "q_no": 84,
   "context": null,
-  "question": "Assertion :\nSound cannot travel through a\nvacuum.\nReason (R) :\nSound is a mechanical wave and\nneeds a medium to travel.\n()Both and (R) are true and (R)\nis the correct explanation of\nBoth and (R) are true, but (R)\nis not the correct explanation\nof\nis true but (R) is false\nis false but (R) is true",
+  "question": "Assertion (A) : Sound cannot travel through a vacuum.",
   "options": {
-   "A": "",
-   "B": "",
-   "C": "",
-   "D": ""
+   "A": "Reason (R) : Sound is a mechanical wave and needs a medium to travel.",
+   "B": "Both (A) and (R) are true and (R) is the correct explanation of (A) Both (A) and (R) are true, but (R) is not the correct explanation of (A)",
+   "C": "is true but (R) is false",
+   "D": "is false but (R) is true"
   },
   "answer": "A",
   "answer_text": null,
@@ -2408,13 +2424,8 @@
   "subject": "",
   "topic": "",
   "subtopic": "",
-  "flags": [
-   "options_incomplete",
-   "options_repeat"
-  ],
-  "images": [
-   "images/APSC-Inspector-of-Legal-Metrology-2025-GStu-10-2025/q084.webp"
-  ],
+  "flags": [],
+  "images": [],
   "in_site": true
  },
  {
@@ -2424,7 +2435,7 @@
   "paper": "GStu-10-2025",
   "q_no": 85,
   "context": null,
-  "question": "Which one of the following vitamins\nis water-soluble and easily lost\nduring cooking?",
+  "question": "Which one of the following vitamins is water-soluble and easily lost during cooking?",
   "options": {
    "A": "Vitamin A",
    "B": "Vitamin C",
@@ -2453,12 +2464,12 @@
   "paper": "GStu-10-2025",
   "q_no": 86,
   "context": null,
-  "question": "In computers, what does 'BIOS'\nstand for?",
+  "question": "In computers, what does 'BIOS' stand for?",
   "options": {
    "A": "Basic Integrated Operating Setup",
    "B": "Binary Input Output System",
    "C": "Basic Input Output System",
-   "D": "Boot Instruction Operating Software LMI/FPCA/I/25/8/14-A"
+   "D": "Boot Instruction Operating Software"
   },
   "answer": "C",
   "answer_text": null,
@@ -2482,7 +2493,7 @@
   "paper": "GStu-10-2025",
   "q_no": 87,
   "context": null,
-  "question": "Which of the following statements\nbest describes the El Nino event and\nits associated impacts?",
+  "question": "Which of the following statements best describes the El Nino event and its associated impacts?",
   "options": {
    "A": "El Nino refers to the abnormal cooling of Pacific Ocean waters, leading to stronger monsoon in South Asia.",
    "B": "I3 Nino is caused underwater volcanic eruptions in the Pacific.",
@@ -2511,7 +2522,7 @@
   "paper": "GStu-10-2025",
   "q_no": 88,
   "context": null,
-  "question": "Which of the following materials\nis most commonly used in the\nmanufacturing of solar panels?",
+  "question": "Which of the following materials is most commonly used in the manufacturing of solar panels?",
   "options": {
    "A": "Copper",
    "B": "Silicon",
@@ -2522,7 +2533,7 @@
   "answer_text": null,
   "answer_note": null,
   "answer_source": "official_provisional_key",
-  "has_visual": false,
+  "has_visual": true,
   "text_source": "ocr",
   "page": 19,
   "series": "A",
@@ -2530,7 +2541,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [],
-  "images": [],
+  "images": [
+   "images/APSC-Inspector-of-Legal-Metrology-2025-GStu-10-2025/q088.webp"
+  ],
   "in_site": true
  },
  {
@@ -2540,7 +2553,7 @@
   "paper": "GStu-10-2025",
   "q_no": 89,
   "context": null,
-  "question": "Which of the following devices does\nnot use electromagnetic waves for its\noperation?",
+  "question": "Which of the following devices does not use electromagnetic waves for its operation?",
   "options": {
    "A": "Microwave oven",
    "B": "Television remote control",
@@ -2569,13 +2582,8 @@
   "paper": "GStu-10-2025",
   "q_no": 90,
   "context": null,
-  "question": "Which of the following is not an\nexample of an operating system?\nWindows(BLinux\nOracle Android",
-  "options": {
-   "A": "",
-   "B": "",
-   "C": "",
-   "D": ""
-  },
+  "question": "Which of the following is not an example of an operating system? Windows(BLinux Oracle Android",
+  "options": {},
   "answer": "C",
   "answer_text": null,
   "answer_note": null,
@@ -2588,8 +2596,7 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete",
-   "options_repeat"
+   "options_incomplete"
   ],
   "images": [
    "images/APSC-Inspector-of-Legal-Metrology-2025-GStu-10-2025/q090.webp"
@@ -2603,12 +2610,12 @@
   "paper": "GStu-10-2025",
   "q_no": 91,
   "context": null,
-  "question": "Match the idioms in ListI with their\ncorrect meaning given in List-—II:\nList—I\tList-II\na. To feather one's 1. To avoid\nown nest\nb. To fight shy of 2. To fight\ndesperately\nc. To fight with 3. To collect money\none's backs to often dishonestly\nthe wall\nd. Flogging the 4. Try to revive\ndead horse\tinterest in a\nsubject which\nis out of date\nSelect the correct answer using the\ncodes given below.",
+  "question": "Match the idioms in ListI with their correct meaning given in List-—II:\nList-I:\n  a. To feather one's 1. To avoid own nest\n  b. To fight shy of 2. To fight\n  c. To fight with one's backs to the wall\n  d. Flogging the dead horse\nList-II:\n  desperately\n  3. To collect money often dishonestly\n  4.Try to revive interest in a subject which is out of date\nSelect the correct answer using the codes given below.",
   "options": {
-   "A": "a b c d 2 1 4 3",
-   "B": "a b c d 1 2 3 4",
-   "C": "a b c d 4 3 1 2",
-   "D": "a b c d 3 1 2 4"
+   "A": "a-2, b-1, c-4, d-3",
+   "B": "a-1, b-2, c-3, d-4",
+   "C": "a-4, b-3, c-1, d-2",
+   "D": "a-3, b-1, c-2, d-4"
   },
   "answer": "D",
   "answer_text": null,
@@ -2621,8 +2628,9 @@
   "subject": "",
   "topic": "",
   "subtopic": "",
+  "match": true,
   "flags": [
-   "layout"
+   "match_unverified"
   ],
   "images": [
    "images/APSC-Inspector-of-Legal-Metrology-2025-GStu-10-2025/q091.webp"
@@ -2636,12 +2644,12 @@
   "paper": "GStu-10-2025",
   "q_no": 92,
   "context": null,
-  "question": "In the sentence \"Despite the heavy\nrain, they decided to go for a hike\",\nwhat is the function of the phrase\n'Despite the heavy rain'?\nIt is a noun phrase acting as\nthe subject\nIt is an adverbial phrase of\nconcession\nIt is an adjectival phrase\nmodifying 'hike'\nIt is a prepositional phrase\nindicating time",
+  "question": "In the sentence \"Despite the heavy rain, they decided to go for a hike\", what is the function of the phrase 'Despite the heavy rain'?",
   "options": {
-   "A": "",
-   "B": "",
-   "C": "",
-   "D": ""
+   "A": "It is a noun phrase acting as the subject",
+   "B": "It is an adverbial phrase of concession",
+   "C": "It is an adjectival phrase modifying 'hike'",
+   "D": "It is a prepositional phrase indicating time"
   },
   "answer": "B",
   "answer_text": null,
@@ -2654,13 +2662,8 @@
   "subject": "",
   "topic": "",
   "subtopic": "",
-  "flags": [
-   "options_incomplete",
-   "options_repeat"
-  ],
-  "images": [
-   "images/APSC-Inspector-of-Legal-Metrology-2025-GStu-10-2025/q092.webp"
-  ],
+  "flags": [],
+  "images": [],
   "in_site": true
  },
  {
@@ -2670,13 +2673,8 @@
   "paper": "GStu-10-2025",
   "q_no": 93,
   "context": null,
-  "question": "Choose the pair of words in which\nthe words bear the same\nrelationship to each other as the\nwords of the pair Sheep : Mutton.\nDuck : Roast\nHen : Poultry\nDeer : Venison\nLamb : Veal\nLMI/FPCA/I/25/8/14-A\t20",
-  "options": {
-   "A": "",
-   "B": "",
-   "C": "",
-   "D": ""
-  },
+  "question": "Choose the pair of words in which the words bear the same relationship to each other as the words of the pair Sheep : Mutton. Duck : Roast Hen : Poultry Deer : Venison Lamb : Veal",
+  "options": {},
   "answer": "C",
   "answer_text": null,
   "answer_note": null,
@@ -2689,8 +2687,7 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete",
-   "options_repeat"
+   "options_incomplete"
   ],
   "images": [
    "images/APSC-Inspector-of-Legal-Metrology-2025-GStu-10-2025/q093.webp"
@@ -2704,7 +2701,7 @@
   "paper": "GStu-10-2025",
   "q_no": 94,
   "context": null,
-  "question": "Consider the following sentences :\na. I have a strong headache.\nb. There is no place in the bench.\nc. He has five brothers-in-law.\nd. Credit it in my name.\nComment whether the above\nsentences are correct (C) or\nincorrect (IC) using the codes given\nbelow.",
+  "question": "Consider the following sentences :\na. I have a strong headache.\nb. There is no place in the bench.\nc. He has five brothers-in-law.\nd. Credit it in my name. Comment whether the above sentences are correct (C) or incorrect (IC) using the codes given below.",
   "options": {
    "A": "a-C, bC, c-C, d-C",
    "B": "a-IC, b—C, c-IC, d—C",
@@ -2722,8 +2719,12 @@
   "subject": "",
   "topic": "",
   "subtopic": "",
-  "flags": [],
-  "images": [],
+  "flags": [
+   "match_unverified"
+  ],
+  "images": [
+   "images/APSC-Inspector-of-Legal-Metrology-2025-GStu-10-2025/q094.webp"
+  ],
   "in_site": true
  },
  {
@@ -2733,7 +2734,7 @@
   "paper": "GStu-10-2025",
   "q_no": 95,
   "context": null,
-  "question": "Which of the following sentences\ncorrectly uses a semicolon?",
+  "question": "Which of the following sentences correctly uses a semicolon?",
   "options": {
    "A": "I love to read; especially fantasy novels.",
    "B": "The e weather was terrible; therefore, we stayed indoors.",
@@ -2751,8 +2752,12 @@
   "subject": "",
   "topic": "",
   "subtopic": "",
-  "flags": [],
-  "images": [],
+  "flags": [
+   "match_unverified"
+  ],
+  "images": [
+   "images/APSC-Inspector-of-Legal-Metrology-2025-GStu-10-2025/q095.webp"
+  ],
   "in_site": true
  },
  {
@@ -2762,7 +2767,7 @@
   "paper": "GStu-10-2025",
   "q_no": 96,
   "context": null,
-  "question": "Consider the following sentence :\n\"He succeeded unexpectedly.\"\nTransform the above sentence into a\ncomplex sentence.",
+  "question": "Consider the following sentence : \"He succeeded unexpectedly.\" Transform the above sentence into a complex sentence.",
   "options": {
    "A": "He succeeded contrary to expectation.",
    "B": "He succeeded unexpectedly.",
@@ -2791,7 +2796,7 @@
   "paper": "GStu-10-2025",
   "q_no": 97,
   "context": null,
-  "question": "In the sentence, \"The old,\ndilapidated house, which had been\nabandoned for years, finally\ncollapsed\", what type of clause is\n'which had been abandoned for\nyears'?",
+  "question": "In the sentence, \"The old, dilapidated house, which had been abandoned for years, finally collapsed\", what type of clause is 'which had been abandoned for years'?",
   "options": {
    "A": "Independent clause",
    "B": "Adverbial clause",
@@ -2820,18 +2825,18 @@
   "paper": "GStu-10-2025",
   "q_no": 98,
   "context": null,
-  "question": "Consider the use of the words\nhumour and show in the following\nsentences :\n(i) The story was full of humour.\n(ii) When a person is ill, he may\nhave to be humoured.\n(iii) I was present at the flower\nshow.\n(iv) He showed me a picture of the\nboy.\nIdentify to which parts of speech the\nunderlined words belong using the\ncodes mentioned below.",
+  "question": "Consider the use of the words humour and show in the following sentences :\n(i) The story was full of humour.\n(ii) When a person is ill, he may have to be humoured.\n(iii) I was present at the flower show.\n(iv) He showed me a picture of the boy. Identify to which parts of speech the underlined words belong using the\ncodes mentioned below.",
   "options": {
    "A": "(i)—Noun, (ii)—Verb, (iii)—Noun, (iv)—Verb",
-   "B": "(B(i)—Verb, (ii)—Verb, (ii)—Verb, (iv)—Noun",
-   "C": "(C(i)—Adjective, (ii)—Adverb, (iii)—Adjective, (iv)—Verb",
-   "D": "(i)—Adverb, (ii)—Verb, (iii)—Adjective, (iv)—Noun LMI/FPCA/I/25/8/14-A 21"
+   "B": "(i)—Verb, (ii)—Verb, (ii)—Verb, (iv)—Noun",
+   "C": "(i)—Adjective, (ii)—Adverb, (iii)—Adjective, (iv)—Verb",
+   "D": "(i)—Adverb, (ii)—Verb, (iii)—Adjective, (iv)—Noun"
   },
   "answer": "A",
   "answer_text": null,
   "answer_note": null,
   "answer_source": "official_provisional_key",
-  "has_visual": false,
+  "has_visual": true,
   "text_source": "ocr",
   "page": 21,
   "series": "A",
@@ -2839,7 +2844,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [],
-  "images": [],
+  "images": [
+   "images/APSC-Inspector-of-Legal-Metrology-2025-GStu-10-2025/q098.webp"
+  ],
   "in_site": true
  },
  {
@@ -2849,7 +2856,7 @@
   "paper": "GStu-10-2025",
   "q_no": 99,
   "context": null,
-  "question": "Select the correct passive form of the\ngiven sentence :\nThe artist played the violin.",
+  "question": "Select the correct passive form of the given sentence : The artist played the violin.",
   "options": {
    "A": "The violin is being played by the artist.",
    "B": "The violin will be played by the artist.",
@@ -2878,12 +2885,12 @@
   "paper": "GStu-10-2025",
   "q_no": 100,
   "context": null,
-  "question": "Consider the following sentences :\n\"The Prime Minister made proposals.\nSome opposed the proposals. The\nmajority supported them. The\nproposals were carried.\"\nCombine the sentences into one\nsimple sentence.",
+  "question": "Consider the following sentences : \"The Prime Minister made proposals. Some opposed the proposals. The majority supported them. The proposals were carried.\" Combine the sentences into one simple sentence.",
   "options": {
    "A": "The Prime Minister's proposals, opposed by some and supported by the majority, were carried.",
-   "B": "The Prime Minister's proposals which were opposed by some but supported by the majority, were carried.",
-   "C": "Though the Prime Minister's proposals were opposed by some, they were carried as the majority supported them.",
-   "D": "Opposing by some and supporting by the majority, the Prime Minister's proposals were carried. LMI/FPCA/I/25/8/14-A 22 * LMI/FPCA/I/25/8/14-A 23 26T-1950×4"
+   "B": "The Prime Minister's proposals which were opposed by some but supported by the majority, were carried. ) Though the Prime Minister's proposals were opposed by some, they were carried as the majority supported them.",
+   "C": "Opposing by some and supporting by the majority, the Prime Minister's proposals were carried. *",
+   "D": "LMI/FPCA/I/25/8/14-A 23 26T-1950×4"
   },
   "answer": "A",
   "answer_text": null,
@@ -2896,8 +2903,14 @@
   "subject": "",
   "topic": "",
   "subtopic": "",
-  "flags": [],
-  "images": [],
+  "flags": [
+   "possibly_merged",
+   "match_unverified"
+  ],
+  "images": [
+   "images/APSC-Inspector-of-Legal-Metrology-2025-GStu-10-2025/q100.webp",
+   "images/APSC-Inspector-of-Legal-Metrology-2025-GStu-10-2025/q100-1.webp"
+  ],
   "in_site": true
  }
 ]

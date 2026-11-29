@@ -1,17 +1,104 @@
 [
  {
+  "id": "APSC-Forensic-Scientific-Officer-2023-Bio-GS-JSO-26-2023-Q001",
+  "exam": "APSC-Forensic-Scientific-Officer",
+  "cycle": "2023",
+  "paper": "Bio-GS-JSO-26-2023",
+  "q_no": 1,
+  "context": null,
+  "question": "The inner membrane of a mitochondrion has infoldings called that increase its surface area for ATP production.",
+  "options": {
+   "A": "cristae",
+   "B": "endoplasmic reticulum",
+   "C": "ribosomes",
+   "D": "Golgi apparatus"
+  },
+  "answer": "A",
+  "answer_text": null,
+  "answer_note": null,
+  "answer_source": "official_provisional_key",
+  "has_visual": false,
+  "text_source": "ocr",
+  "page": 2,
+  "series": "A",
+  "subject": "",
+  "topic": "",
+  "subtopic": "",
+  "flags": [],
+  "images": [],
+  "in_site": true
+ },
+ {
+  "id": "APSC-Forensic-Scientific-Officer-2023-Bio-GS-JSO-26-2023-Q002",
+  "exam": "APSC-Forensic-Scientific-Officer",
+  "cycle": "2023",
+  "paper": "Bio-GS-JSO-26-2023",
+  "q_no": 2,
+  "context": null,
+  "question": "The acrosome of the sperm is formed from the",
+  "options": {
+   "A": "endoplasmic reticulum",
+   "B": "Golgi apparatus",
+   "C": "lysosome",
+   "D": "peroxisomes"
+  },
+  "answer": "B",
+  "answer_text": null,
+  "answer_note": null,
+  "answer_source": "official_provisional_key",
+  "has_visual": false,
+  "text_source": "ocr",
+  "page": 2,
+  "series": "A",
+  "subject": "",
+  "topic": "",
+  "subtopic": "",
+  "flags": [],
+  "images": [],
+  "in_site": true
+ },
+ {
+  "id": "APSC-Forensic-Scientific-Officer-2023-Bio-GS-JSO-26-2023-Q003",
+  "exam": "APSC-Forensic-Scientific-Officer",
+  "cycle": "2023",
+  "paper": "Bio-GS-JSO-26-2023",
+  "q_no": 3,
+  "context": null,
+  "question": "In dark-field microscopy, light is scattered by the specimen, resulting in",
+  "options": {
+   "A": "a bright background with dark objects",
+   "B": "a dark background with bright objects",
+   "C": "colored images of the specimen",
+   "D": "increased magnification compared to bright-field"
+  },
+  "answer": "B",
+  "answer_text": null,
+  "answer_note": null,
+  "answer_source": "official_provisional_key",
+  "has_visual": false,
+  "text_source": "ocr",
+  "page": 2,
+  "series": "A",
+  "subject": "",
+  "topic": "",
+  "subtopic": "",
+  "flags": [],
+  "images": [],
+  "in_site": true
+ },
+ {
   "id": "APSC-Forensic-Scientific-Officer-2023-Bio-GS-JSO-26-2023-Q004",
   "exam": "APSC-Forensic-Scientific-Officer",
   "cycle": "2023",
   "paper": "Bio-GS-JSO-26-2023",
   "q_no": 4,
   "context": null,
-  "question": "Hybridoma technology involves the\nfusion of",
+  "question": "Hybridoma technology involves the fusion of",
   "options": {
-   "A": "T lymphocytes and B lympho- cytes",
+   "A": "T lymphocytes and B lympho-cytes",
    "B": "macrophages and dendritic cells",
    "C": "plasma cells and red blood cells",
-   "D": "neutrophils and eosinophils JSOMFL/BIOL/24/61-A 2"
+   "D": "neutrophils and eosinophils"
   },
   "answer": "A",
   "answer_text": null,
@@ -35,12 +122,12 @@
   "paper": "Bio-GS-JSO-26-2023",
   "q_no": 5,
   "context": null,
-  "question": "Please ensure that the Test Booklet has the required number of pages (16) and 100 questions immediately after\nopening the Booklet. In case of any discrepancy, please report the same to the Invigilator.",
+  "question": "In forensic science, SEM can be used to analyze",
   "options": {
-   "A": "",
-   "B": "",
-   "C": "",
-   "D": ""
+   "A": "blood spatter patterns",
+   "B": "bullet striations and markings on firearms",
+   "C": "DNA evidence",
+   "D": "toxicology samples"
   },
   "answer": "B",
   "answer_text": null,
@@ -48,18 +135,13 @@
   "answer_source": "official_provisional_key",
   "has_visual": false,
   "text_source": "ocr",
-  "page": 1,
+  "page": 2,
   "series": "A",
   "subject": "",
   "topic": "",
   "subtopic": "",
-  "flags": [
-   "options_incomplete",
-   "options_repeat"
-  ],
-  "images": [
-   "images/APSC-Forensic-Scientific-Officer-2023-Bio-GS-JSO-26-2023/q005.webp"
-  ],
+  "flags": [],
+  "images": [],
   "in_site": true
  },
  {
@@ -69,7 +151,7 @@
   "paper": "Bio-GS-JSO-26-2023",
   "q_no": 6,
   "context": null,
-  "question": "Which checkpoint in the cell cycle\nensures DNA replication is\ncompleted before mitosis begins?",
+  "question": "Which checkpoint in the cell cycle ensures DNA replication is completed before mitosis begins?",
   "options": {
    "A": "G1 checkpoint",
    "B": "G2 checkpoint",
@@ -98,12 +180,12 @@
   "paper": "Bio-GS-JSO-26-2023",
   "q_no": 7,
   "context": null,
-  "question": "No candidate shall leave the Examination Hall/Room without prior permission of the Supervisor/Invigilator. No\ncandidate shall be permitted to hand over his/her Answer-Sheet and leave the Examination Hall/Room before\nexpiry of the full time allotted for each paper.",
+  "question": "The Kastle-Meyer test is a presumptive test for blood that detects the presence of",
   "options": {
-   "A": "",
-   "B": "",
-   "C": "",
-   "D": ""
+   "A": "hemoglobin",
+   "B": "ABO blood group antigens",
+   "C": "Rh factor",
+   "D": "DDNA"
   },
   "answer": "A",
   "answer_text": null,
@@ -111,18 +193,13 @@
   "answer_source": "official_provisional_key",
   "has_visual": false,
   "text_source": "ocr",
-  "page": 1,
+  "page": 2,
   "series": "A",
   "subject": "",
   "topic": "",
   "subtopic": "",
-  "flags": [
-   "options_incomplete",
-   "options_repeat"
-  ],
-  "images": [
-   "images/APSC-Forensic-Scientific-Officer-2023-Bio-GS-JSO-26-2023/q007.webp"
-  ],
+  "flags": [],
+  "images": [],
   "in_site": true
  },
  {
@@ -132,12 +209,12 @@
   "paper": "Bio-GS-JSO-26-2023",
   "q_no": 8,
   "context": null,
-  "question": "No Mobile Phone, Electronic Communication Device, etc., are allowed to be carried inside the Examination\nHall/Room by the candidates. Any Mobile Phone, Electronic Communication Device, etc., found in possession\nof the candidate inside the Examination Hall/Room, even if on off mode, shall be liable for confiscation.",
+  "question": "Antibodies belong to the class of molecules called",
   "options": {
-   "A": "",
-   "B": "",
-   "C": "",
-   "D": ""
+   "A": "carbohydrates",
+   "B": "lipids",
+   "C": "proteins",
+   "D": "nucleic acids"
   },
   "answer": "C",
   "answer_text": null,
@@ -145,18 +222,13 @@
   "answer_source": "official_provisional_key",
   "has_visual": false,
   "text_source": "ocr",
-  "page": 1,
+  "page": 2,
   "series": "A",
   "subject": "",
   "topic": "",
   "subtopic": "",
-  "flags": [
-   "options_incomplete",
-   "options_repeat"
-  ],
-  "images": [
-   "images/APSC-Forensic-Scientific-Officer-2023-Bio-GS-JSO-26-2023/q008.webp"
-  ],
+  "flags": [],
+  "images": [],
   "in_site": true
  },
  {
@@ -166,12 +238,12 @@
   "paper": "Bio-GS-JSO-26-2023",
   "q_no": 9,
   "context": null,
-  "question": "No candidate shall have in his/her possession inside the Examination Hall/Room any book, notebook or loose\npaper, except his/her Admission Certificate and other connected papers permitted by the Commission.",
+  "question": "Which enzyme is a common marker for the presence of semen in forensic examinations?",
   "options": {
-   "A": "",
-   "B": "",
-   "C": "",
-   "D": ""
+   "A": "Lipase",
+   "B": "Amylase",
+   "C": "Acid phosphatase (AP)",
+   "D": "Lactate dehydrogenase (LDH)"
   },
   "answer": "C",
   "answer_text": null,
@@ -179,18 +251,13 @@
   "answer_source": "official_provisional_key",
   "has_visual": false,
   "text_source": "ocr",
-  "page": 1,
+  "page": 3,
   "series": "A",
   "subject": "",
   "topic": "",
   "subtopic": "",
-  "flags": [
-   "options_incomplete",
-   "options_repeat"
-  ],
-  "images": [
-   "images/APSC-Forensic-Scientific-Officer-2023-Bio-GS-JSO-26-2023/q009.webp"
-  ],
+  "flags": [],
+  "images": [],
   "in_site": true
  },
  {
@@ -200,12 +267,12 @@
   "paper": "Bio-GS-JSO-26-2023",
   "q_no": 10,
   "context": null,
-  "question": "Complete silence must be observed in the Examination Hall/Room. No candidate shall copy from the paper of\nany other candidate, or permit his/her own paper to be copied, or give, or attempt to give, or obtain, or attempt\nto obtain irregular assistance of any kind.",
+  "question": "The Bombay blood group is also known as",
   "options": {
-   "A": "",
-   "B": "",
-   "C": "",
-   "D": ""
+   "A": "hh phenotype",
+   "B": "universal recipient",
+   "C": "B positive",
+   "D": "AB positive"
   },
   "answer": "A",
   "answer_text": null,
@@ -213,18 +280,13 @@
   "answer_source": "official_provisional_key",
   "has_visual": false,
   "text_source": "ocr",
-  "page": 1,
+  "page": 3,
   "series": "A",
   "subject": "",
   "topic": "",
   "subtopic": "",
-  "flags": [
-   "options_incomplete",
-   "options_repeat"
-  ],
-  "images": [
-   "images/APSC-Forensic-Scientific-Officer-2023-Bio-GS-JSO-26-2023/q010.webp"
-  ],
+  "flags": [],
+  "images": [],
   "in_site": true
  },
  {
@@ -234,12 +296,12 @@
   "paper": "Bio-GS-JSO-26-2023",
   "q_no": 11,
   "context": null,
-  "question": "This Test Booklet can be carried with you after answering the questions in the prescribed Answer-Sheet.",
+  "question": "The term forensic' is derived from which language?",
   "options": {
-   "A": "",
-   "B": "",
-   "C": "",
-   "D": ""
+   "A": "English",
+   "B": "Greek",
+   "C": "Latin",
+   "D": "French"
   },
   "answer": "B",
   "answer_text": null,
@@ -247,18 +309,13 @@
   "answer_source": "official_provisional_key",
   "has_visual": false,
   "text_source": "ocr",
-  "page": 1,
+  "page": 3,
   "series": "A",
   "subject": "",
   "topic": "",
   "subtopic": "",
-  "flags": [
-   "options_incomplete",
-   "options_repeat"
-  ],
-  "images": [
-   "images/APSC-Forensic-Scientific-Officer-2023-Bio-GS-JSO-26-2023/q011.webp"
-  ],
+  "flags": [],
+  "images": [],
   "in_site": true
  },
  {
@@ -268,12 +325,12 @@
   "paper": "Bio-GS-JSO-26-2023",
   "q_no": 12,
   "context": null,
-  "question": "Noncompliance with any of the above instructions will render a candidate liable to penalty as may be deemed\nfit.",
+  "question": "What type of biological evidence is analyzed in forensic palynology?",
   "options": {
-   "A": "",
-   "B": "",
-   "C": "",
-   "D": ""
+   "A": "Hair",
+   "B": "Pollen and spores",
+   "C": "Blood",
+   "D": "Bone fragments"
   },
   "answer": "B",
   "answer_text": null,
@@ -281,18 +338,13 @@
   "answer_source": "official_provisional_key",
   "has_visual": false,
   "text_source": "ocr",
-  "page": 1,
+  "page": 3,
   "series": "A",
   "subject": "",
   "topic": "",
   "subtopic": "",
-  "flags": [
-   "options_incomplete",
-   "options_repeat"
-  ],
-  "images": [
-   "images/APSC-Forensic-Scientific-Officer-2023-Bio-GS-JSO-26-2023/q012.webp"
-  ],
+  "flags": [],
+  "images": [],
   "in_site": true
  },
  {
@@ -302,12 +354,12 @@
   "paper": "Bio-GS-JSO-26-2023",
   "q_no": 13,
   "context": null,
-  "question": "No rough work is to be done on the OMR Answer-Sheet. You can do the rough work on the space provided in the\nTest Booklet.\nN.B. : There will be negative marking @ O·25 per 1 (one) mark against each wrong answer.\n/61-A\t[ No. of Questions : 100]\n1. The inner membrane of a\nmitochondrion has infoldings called\nthat increase its surface area\nfor ATP production.\n(A) cristae\n(B) endoplasmic reticulum\nribosomes\n(D) Golgi apparatus\n2. The acrosome of the sperm is formed\nfrom the\n(A) endoplasmic reticulum\n(Golgi apparatus\n)lysosome\n(D) peroxisomes\n3. In dark-field microscopy, light is\nscattered by the specimen, resulting\nin\n(A) a bright background with dark\nobjects\n(B) a dark background with bright\nobjects\n(C) colored images of the specimen\nincreased\tmagnification\ncompared to bright-field\n4. Hybridoma technology involves the\nfusion of\n(A) T lymphocytes and B lympho-\ncytes\n(B) macrophages and dendritic\ncells\n(C) plasma cells and red blood cells\n(D) neutrophils and eosinophils\nJSOMFL/BIOL/24/61-A\t2\n5. In forensic science, SEM can be used\nto analyze\n(A) blood spatter patterns\n(B) bullet striations and markings\non firearms\nDNA evidence\n(D) toxicology samples\n6. Which checkpoint in the cell cycle\nensures DNA replication is\ncompleted before mitosis begins?",
+  "question": "Which body fluid is the primary source of alpha-amylase enzyme?",
   "options": {
-   "A": "G1 checkpoint hemoglobin carbohydrates lipids proteins hh phenotype English Greek Latin French 12. What type of biological evidence is analyzed in forensic palynology? Hair",
-   "B": "G2 checkpoint ABO blood group antigens Rh factor DDNA 8. Antibodies belong to the class of molecules called universal recipient Pollen and spores Blood",
-   "C": "M checkpoint Acid phosphatase (AP) B positive (DAB positive 11. The term forensic' is derived from which language? Bone fragments",
-   "D": "There are no checkpoints 7. The Kastle-Meyer test is a presumptive test for blood that detects the presence of nucleic acids 9. Which enzyme is a common marker for the presence of semen in forensic examinations? Lipase Amylase Lactate dehydrogenase (LDH) 10. The Bombay blood group is also known as"
+   "A": "Saliva",
+   "B": "Blood",
+   "C": "Semen",
+   "D": "Urine"
   },
   "answer": "A",
   "answer_text": null,
@@ -315,20 +367,13 @@
   "answer_source": "official_provisional_key",
   "has_visual": false,
   "text_source": "ocr",
-  "page": 1,
+  "page": 3,
   "series": "A",
   "subject": "",
   "topic": "",
   "subtopic": "",
-  "flags": [
-   "possibly_merged"
-  ],
-  "images": [
-   "images/APSC-Forensic-Scientific-Officer-2023-Bio-GS-JSO-26-2023/q013.webp",
-   "images/APSC-Forensic-Scientific-Officer-2023-Bio-GS-JSO-26-2023/q013-1.webp",
-   "images/APSC-Forensic-Scientific-Officer-2023-Bio-GS-JSO-26-2023/q013-2.webp",
-   "images/APSC-Forensic-Scientific-Officer-2023-Bio-GS-JSO-26-2023/q013-3.webp"
-  ],
+  "flags": [],
+  "images": [],
   "in_site": true
  },
  {
@@ -338,7 +383,7 @@
   "paper": "Bio-GS-JSO-26-2023",
   "q_no": 14,
   "context": null,
-  "question": "Which feature of hair can be used to\ndifferentiate between human and\nanimal hair in some cases?",
+  "question": "Which feature of hair can be used to differentiate between human and animal hair in some cases?",
   "options": {
    "A": "Colour",
    "B": "Length",
@@ -367,7 +412,7 @@
   "paper": "Bio-GS-JSO-26-2023",
   "q_no": 15,
   "context": null,
-  "question": "The rings observed in the cross-\nsection of a tree trunk represent",
+  "question": "The rings observed in the cross-section of a tree trunk represent",
   "options": {
    "A": "annual growth cycles",
    "B": "seasonal changes",
@@ -396,10 +441,10 @@
   "paper": "Bio-GS-JSO-26-2023",
   "q_no": 16,
   "context": null,
-  "question": "The principle behind sterilization in\nan autoclave involves",
+  "question": "The principle behind sterilization in an autoclave involves",
   "options": {
    "A": "chemical denaturation of proteins",
-   "B": "desiccation (drying) of micro- organisms",
+   "B": "desiccation (drying) of micro-organisms",
    "C": "coagulation of proteins by high temperature steam",
    "D": "disruption of cell walls by pressure"
   },
@@ -425,10 +470,10 @@
   "paper": "Bio-GS-JSO-26-2023",
   "q_no": 17,
   "context": null,
-  "question": "Identifying diatoms from forensic\nsamples requires",
+  "question": "Identifying diatoms from forensic samples requires",
   "options": {
    "A": "simple chemical tests",
-   "B": "advanced DNA profiling techniques",
+   "B": "dvanced DNA profiling techniques",
    "C": "microscopic examination",
    "D": "differential bloodstain analysis"
   },
@@ -454,7 +499,7 @@
   "paper": "Bio-GS-JSO-26-2023",
   "q_no": 18,
   "context": null,
-  "question": "The study of insects and other\narthropods associated with a dead\nbody to determine elapsed time since\ndeath is called",
+  "question": "The study of insects and other arthropods associated with a dead body to determine elapsed time since death is called",
   "options": {
    "A": "forensic pathology",
    "B": "forensic odontology",
@@ -483,7 +528,7 @@
   "paper": "Bio-GS-JSO-26-2023",
   "q_no": 19,
   "context": null,
-  "question": "A body buried deep underground will\nlikely experience",
+  "question": "A body buried deep underground will likely experience",
   "options": {
    "A": "a rapid succession of insect colonization",
    "B": "a slower and delayed insect succession",
@@ -512,7 +557,7 @@
   "paper": "Bio-GS-JSO-26-2023",
   "q_no": 20,
   "context": null,
-  "question": "DNA analysis of body fluids is\nprimarily used for",
+  "question": "DNA analysis of body fluids is primarily used for",
   "options": {
    "A": "identifying the blood type",
    "B": "individual identification",
@@ -546,7 +591,7 @@
    "A": "a primary culture of cells directly isolated from an organism",
    "B": "a population of cells derived from a primary culture that can be propagated indefinitely under controlled conditions",
    "C": "a specialized type of cell found in specific tissues",
-   "D": "a group of viruses infecting a particular cell type JSOMFL/BIOL/24/61-A 4"
+   "D": "a group of viruses infecting a particular cell type"
   },
   "answer": "B",
   "answer_text": null,
@@ -570,7 +615,7 @@
   "paper": "Bio-GS-JSO-26-2023",
   "q_no": 22,
   "context": null,
-  "question": "The title of first transgenic insect' is\nattributed to which insect species?\n(A) Honeybee (Apis mellifera)\n(B) Housefly (Musca domestica)\n(C) Diamondback moth (Plutella\nxylostella)\n(Fruit fly (Drosophila\nmelanogaster)\n2. Ti plasmid stands for",
+  "question": "The title of first transgenic insect' is attributed to which insect species?\n(A) Honeybee (Apis mellifera)\n(B) Housefly (Musca domestica)\n(C) Diamondback moth (Plutella xylostella)\n(Fruit fly (Drosophila melanogaster)\n2. Ti plasmid stands for",
   "options": {
    "A": "tissue-infecting plasmid",
    "B": "tumor-inducing plasmid",
@@ -599,12 +644,12 @@
   "paper": "Bio-GS-JSO-26-2023",
   "q_no": 24,
   "context": null,
-  "question": "Southern blotting is a technique\nused to detect specific\nproteins\ncarbohydrates\nDNA sequences\nlipids",
+  "question": "Southern blotting is a technique used to detect specific",
   "options": {
-   "A": "",
-   "B": "",
-   "C": "",
-   "D": ""
+   "A": "proteins",
+   "B": "carbohydrates",
+   "C": "DNA sequences",
+   "D": "lipids"
   },
   "answer": "C",
   "answer_text": null,
@@ -617,13 +662,8 @@
   "subject": "",
   "topic": "",
   "subtopic": "",
-  "flags": [
-   "options_incomplete",
-   "options_repeat"
-  ],
-  "images": [
-   "images/APSC-Forensic-Scientific-Officer-2023-Bio-GS-JSO-26-2023/q024.webp"
-  ],
+  "flags": [],
+  "images": [],
   "in_site": true
  },
  {
@@ -633,7 +673,7 @@
   "paper": "Bio-GS-JSO-26-2023",
   "q_no": 25,
   "context": null,
-  "question": "The technique used to create Dolly\nSheep (First transgenic mammal) is\ncalled",
+  "question": "The technique used to create Dolly Sheep (First transgenic mammal) is called",
   "options": {
    "A": "parthenogenesis",
    "B": "nuclear transfer",
@@ -662,7 +702,7 @@
   "paper": "Bio-GS-JSO-26-2023",
   "q_no": 26,
   "context": null,
-  "question": "Stem cells are characterized by their\nability to",
+  "question": "Stem cells are characterized by their ability to",
   "options": {
    "A": "perform specialized functions",
    "B": "self-renew and differentiate into other cell types",
@@ -691,7 +731,7 @@
   "paper": "Bio-GS-JSO-26-2023",
   "q_no": 27,
   "context": null,
-  "question": "Which is the correct order from\nstrongest to weakest bond?",
+  "question": "Which is the correct order from strongest to weakest bond?",
   "options": {
    "A": "Ionic bond > covalent bond > hydrogen bond > van der Waals interaction",
    "B": "Ionic bond > hydrogen bond > covalent bond > van der Waals interaction",
@@ -720,7 +760,7 @@
   "paper": "Bio-GS-JSO-26-2023",
   "q_no": 28,
   "context": null,
-  "question": "T-DNA, also known as the transfer\nDNA, is a crucial component of",
+  "question": "T-DNA, also known as the transfer DNA, is a crucial component of",
   "options": {
    "A": "replication in bacterial cells",
    "B": "viral genomes",
@@ -749,12 +789,12 @@
   "paper": "Bio-GS-JSO-26-2023",
   "q_no": 29,
   "context": null,
-  "question": "Bt corn (maize) is often genetically\nmodified to express proteins that are\ntoxic to",
+  "question": "Bt corn (maize) is often genetically modified to express proteins that are toxic to",
   "options": {
    "A": "fungi",
    "B": "herbicides",
    "C": "viruses",
-   "D": "caterpillar larvae JSOMFL/BIOL/24/61-A"
+   "D": "caterpillar larvae"
   },
   "answer": "D",
   "answer_text": null,
@@ -807,11 +847,11 @@
   "paper": "Bio-GS-JSO-26-2023",
   "q_no": 31,
   "context": null,
-  "question": "The nitrogenous bases in DNA are\ndivided into two categories-purines\nand pyrimidines. Examples of\npurines include\n(A) adenine (A) and thymine (T)\n(?) adenine",
+  "question": "The nitrogenous bases in DNA are divided into two categories-purines and pyrimidines. Examples of purines include",
   "options": {
-   "A": "and guanine (G)",
-   "B": "cytosine",
-   "C": "and uracil (U)",
+   "A": "adenine (A) and thymine (T)",
+   "B": "adenine (A) and guanine (G)",
+   "C": "cytosine (C) and uracil (U)",
    "D": "guanine (G) and thymine (T)"
   },
   "answer": "B",
@@ -836,7 +876,7 @@
   "paper": "Bio-GS-JSO-26-2023",
   "q_no": 32,
   "context": null,
-  "question": "Towards which electrode is DNA\nmigrated in gel electrophoresis?",
+  "question": "Towards which electrode is DNA migrated in gel electrophoresis?",
   "options": {
    "A": "Cathode electrode",
    "B": "Anode electrode",
@@ -865,7 +905,7 @@
   "paper": "Bio-GS-JSO-26-2023",
   "q_no": 33,
   "context": null,
-  "question": "Who is widely recognized as the\nfather of DNA profiling?",
+  "question": "Who is widely recognized as the father of DNA profiling?",
   "options": {
    "A": "H. J. Khorana",
    "B": "Alec Jeffreys",
@@ -898,8 +938,8 @@
   "options": {
    "A": "Indian Union and Committee of Nature",
    "B": "International Union for Conservation of Nature and Natural Resources",
-   "C": "International United Conven- tion on Nature",
-   "D": "International Union for Conserving Natural Environ- ment"
+   "C": "International United Convention on Nature",
+   "D": "International Union for Conserving Natural Environment"
   },
   "answer": "B",
   "answer_text": null,
@@ -923,12 +963,12 @@
   "paper": "Bio-GS-JSO-26-2023",
   "q_no": 35,
   "context": null,
-  "question": "A cesium chloride will separate DNA\nbased on\n(absorption\nresorption\ndensity\nadhesion",
+  "question": "A cesium chloride will separate DNA based on",
   "options": {
-   "A": "",
-   "B": "",
-   "C": "",
-   "D": ""
+   "A": "bsorption",
+   "B": "resorption",
+   "C": "density",
+   "D": "adhesion"
   },
   "answer": "C",
   "answer_text": null,
@@ -941,13 +981,8 @@
   "subject": "",
   "topic": "",
   "subtopic": "",
-  "flags": [
-   "options_incomplete",
-   "options_repeat"
-  ],
-  "images": [
-   "images/APSC-Forensic-Scientific-Officer-2023-Bio-GS-JSO-26-2023/q035.webp"
-  ],
+  "flags": [],
+  "images": [],
   "in_site": true
  },
  {
@@ -957,7 +992,7 @@
   "paper": "Bio-GS-JSO-26-2023",
   "q_no": 36,
   "context": null,
-  "question": "By which technique can the\nmonozygotic twins be individualized?",
+  "question": "By which technique can the monozygotic twins be individualized?",
   "options": {
    "A": "DNA fingerprinting (autosomal)",
    "B": "Mitochondrial DNA analysis",
@@ -986,12 +1021,12 @@
   "paper": "Bio-GS-JSO-26-2023",
   "q_no": 37,
   "context": null,
-  "question": "The Wildlife (Protection) Act was\nenacted in India in which year?",
+  "question": "The Wildlife (Protection) Act was enacted in India in which year?",
   "options": {
    "A": "1952",
    "B": "1962",
    "C": "1972",
-   "D": "1980 JSOMFL/BIOL/24/61-A 6"
+   "D": "1980"
   },
   "answer": "C",
   "answer_text": null,
@@ -1015,7 +1050,7 @@
   "paper": "Bio-GS-JSO-26-2023",
   "q_no": 38,
   "context": null,
-  "question": "PCR (Polymerase Chain Reaction) is\na technique used to",
+  "question": "PCR (Polymerase Chain Reaction) is a technique used to",
   "options": {
    "A": "cut DNA at specific locations",
    "B": "amplify specific DNA sequences",
@@ -1044,12 +1079,12 @@
   "paper": "Bio-GS-JSO-26-2023",
   "q_no": 39,
   "context": null,
-  "question": "Confirmation of menstrual blood-\nstain is done by which method?",
+  "question": "Confirmation of menstrual blood-stain is done by which method?",
   "options": {
    "A": "Isoenzyme marker",
-   "B": "DNA hybridigetion",
+   "B": "NA hybridigetion",
    "C": "Restriction enzyme",
-   "D": "(Fibrin Degradation Product (FDP)"
+   "D": "Fibrin Degradation Product (FDP)"
   },
   "answer": "D",
   "answer_text": null,
@@ -1073,7 +1108,7 @@
   "paper": "Bio-GS-JSO-26-2023",
   "q_no": 40,
   "context": null,
-  "question": "Short Tandem Repeat (STR) analysis\nis a commonly used technique for",
+  "question": "Short Tandem Repeat (STR) analysis is a commonly used technique for",
   "options": {
    "A": "sequencing entire genomes",
    "B": "identifying individual based on specific DNA markers",
@@ -1102,7 +1137,7 @@
   "paper": "Bio-GS-JSO-26-2023",
   "q_no": 41,
   "context": null,
-  "question": "Which of the following methods\nuses dideoxynucleotide triphosphates\n(ddNTPs) to terminate DNA strand\nelongation?",
+  "question": "Which of the following methods uses dideoxynucleotide triphosphates (ddNTPs) to terminate DNA strand elongation?",
   "options": {
    "A": "Maxam-Gilbert sequencing",
    "B": "Sanger sequencing",
@@ -1131,7 +1166,7 @@
   "paper": "Bio-GS-JSO-26-2023",
   "q_no": 42,
   "context": null,
-  "question": "Genetic genealogy is most helpful for\ntracing ancestry on which side of the\nfamily?",
+  "question": "Genetic genealogy is most helpful for tracing ancestry on which side of the family?",
   "options": {
    "A": "Maternal only",
    "B": "Paternal only",
@@ -1189,13 +1224,8 @@
   "paper": "Bio-GS-JSO-26-2023",
   "q_no": 44,
   "context": null,
-  "question": "How many numbers of chromosome\npairs are present in man?\n46",
-  "options": {
-   "A": "",
-   "B": "",
-   "C": "",
-   "D": ""
-  },
+  "question": "How many numbers of chromosome pairs are present in man?\n(A) 46",
+  "options": {},
   "answer": "B",
   "answer_text": null,
   "answer_note": null,
@@ -1208,8 +1238,7 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete",
-   "options_repeat"
+   "options_incomplete"
   ],
   "images": [
    "images/APSC-Forensic-Scientific-Officer-2023-Bio-GS-JSO-26-2023/q044.webp"
@@ -1223,7 +1252,7 @@
   "paper": "Bio-GS-JSO-26-2023",
   "q_no": 45,
   "context": null,
-  "question": "Which of the following is not a\ncommon source of biological evidence\nfor DNA isolation in forensics?",
+  "question": "Which of the following is not a common source of biological evidence for DNA isolation in forensics?",
   "options": {
    "A": "White blood cells",
    "B": "Semen",
@@ -1252,12 +1281,12 @@
   "paper": "Bio-GS-JSO-26-2023",
   "q_no": 46,
   "context": null,
-  "question": "What is the main slogan of the\nNational IPR Policy?\n(A\"Digital India\"\n(\"Make in India\"\n\"Creative India; Innovative\nIndia\"\n\"Skill India\nJSOMFL/BIOL/24/61-A",
+  "question": "What is the main slogan of the National IPR Policy?",
   "options": {
-   "A": "",
-   "B": "",
-   "C": "",
-   "D": ""
+   "A": "\"Digital India\"",
+   "B": "\"Make in India\"",
+   "C": "\"Creative India; Innovative India\"",
+   "D": "\"Skill India"
   },
   "answer": "C",
   "answer_text": null,
@@ -1270,13 +1299,8 @@
   "subject": "",
   "topic": "",
   "subtopic": "",
-  "flags": [
-   "options_incomplete",
-   "options_repeat"
-  ],
-  "images": [
-   "images/APSC-Forensic-Scientific-Officer-2023-Bio-GS-JSO-26-2023/q046.webp"
-  ],
+  "flags": [],
+  "images": [],
   "in_site": true
  },
  {
@@ -1286,7 +1310,7 @@
   "paper": "Bio-GS-JSO-26-2023",
   "q_no": 47,
   "context": null,
-  "question": "What was the primary purpose of\nthe DNA Bill in India?",
+  "question": "What was the primary purpose of the DNA Bill in India?",
   "options": {
    "A": "To regulate genetic modification of crops",
    "B": "To establish a DNA data bank for identification purposes",
@@ -1315,7 +1339,7 @@
   "paper": "Bio-GS-JSO-26-2023",
   "q_no": 48,
   "context": null,
-  "question": "DNA profiling pattern can be found\nidentical in",
+  "question": "DNA profiling pattern can be found identical in",
   "options": {
    "A": "father and child",
    "B": "fraternal twins",
@@ -1344,7 +1368,7 @@
   "paper": "Bio-GS-JSO-26-2023",
   "q_no": 49,
   "context": null,
-  "question": "For the examination of vomit, which\nmaterials are to be taken into\naccount?",
+  "question": "For the examination of vomit, which materials are to be taken into account?",
   "options": {
    "A": "Presence of mucus",
    "B": "Free HCl",
@@ -1402,7 +1426,7 @@
   "paper": "Bio-GS-JSO-26-2023",
   "q_no": 51,
   "context": null,
-  "question": "Who wrote the National Anthem of\nAssam?",
+  "question": "Who wrote the National Anthem of Assam?",
   "options": {
    "A": "Lakshminath Bezbarua",
    "B": "Birendranath Dutta",
@@ -1431,7 +1455,7 @@
   "paper": "Bio-GS-JSO-26-2023",
   "q_no": 52,
   "context": null,
-  "question": "Which of the following is known as\nState fruit of Assam?",
+  "question": "Which of the following is known as State fruit of Assam?",
   "options": {
    "A": "Bhut Jolokia",
    "B": "Kaji Nemu",
@@ -1460,12 +1484,12 @@
   "paper": "Bio-GS-JSO-26-2023",
   "q_no": 53,
   "context": null,
-  "question": "Who received Player of the\nTournament' in ICC World Cup\n2023?",
+  "question": "Who received Player of the Tournament' in ICC World Cup 2023?",
   "options": {
    "A": "Mohammed Shami",
    "B": "Riyan Parag",
    "C": "Virat Kohli",
-   "D": "DM. S. Dhoni JSOMFL/BIOL/24/61-A 8"
+   "D": "M. S. Dhoni"
   },
   "answer": "C",
   "answer_text": null,
@@ -1489,7 +1513,7 @@
   "paper": "Bio-GS-JSO-26-2023",
   "q_no": 54,
   "context": null,
-  "question": "Moro Eta Sapon Ase is the\nautobiography by",
+  "question": "Moro Eta Sapon Ase is the autobiography by",
   "options": {
    "A": "Rubul Mout",
    "B": "Anuradha Sharma Pujari",
@@ -1547,7 +1571,7 @@
   "paper": "Bio-GS-JSO-26-2023",
   "q_no": 56,
   "context": null,
-  "question": "The vaccine against which of the\nfollowing diseases can be taken\norally?",
+  "question": "The vaccine against which of the following diseases can be taken orally?",
   "options": {
    "A": "Covid-19",
    "B": "Poliomyelitis",
@@ -1576,7 +1600,7 @@
   "paper": "Bio-GS-JSO-26-2023",
   "q_no": 57,
   "context": null,
-  "question": "Who is known as the Hargila\nBaideu' of Assam?",
+  "question": "Who is known as the Hargila Baideu' of Assam?",
   "options": {
    "A": "Purnima Devi Barman",
    "B": "Pratibha Barua",
@@ -1605,7 +1629,7 @@
   "paper": "Bio-GS-JSO-26-2023",
   "q_no": 58,
   "context": null,
-  "question": "Which of the following movies\nreceived National Film Award for\nfeature film in Assamese in 2023?",
+  "question": "Which of the following movies received National Film Award for feature film in Assamese in 2023?",
   "options": {
    "A": "Anur",
    "B": "Boomba Ride",
@@ -1634,7 +1658,7 @@
   "paper": "Bio-GS-JSO-26-2023",
   "q_no": 59,
   "context": null,
-  "question": "Which place in India is called\n'Manchester of East?",
+  "question": "Which place in India is called 'Manchester of East?",
   "options": {
    "A": "Shillong",
    "B": "Sivasagar",
@@ -1663,12 +1687,12 @@
   "paper": "Bio-GS-JSO-26-2023",
   "q_no": 60,
   "context": null,
-  "question": "On which date, India's\nChandrayaan-3 landed on the moon?",
+  "question": "On which date, India's Chandrayaan-3 landed on the moon?",
   "options": {
    "A": "1st August, 2023",
    "B": "23rd August, 2023",
    "C": "15th August, 2023",
-   "D": "D28th August, 2023 JSOMFL/BIOL/24/61-A"
+   "D": "28th August, 2023"
   },
   "answer": "B",
   "answer_text": null,
@@ -1692,7 +1716,7 @@
   "paper": "Bio-GS-JSO-26-2023",
   "q_no": 61,
   "context": null,
-  "question": "Who is known as the Millet Man of\nIndia?",
+  "question": "Who is known as the Millet Man of India?",
   "options": {
    "A": "Khader Vali",
    "B": "Upendra Rabha",
@@ -1750,7 +1774,7 @@
   "paper": "Bio-GS-JSO-26-2023",
   "q_no": 63,
   "context": null,
-  "question": "The first modern Olympic was held\nin",
+  "question": "The first modern Olympic was held in",
   "options": {
    "A": "Italy",
    "B": "London",
@@ -1779,7 +1803,7 @@
   "paper": "Bio-GS-JSO-26-2023",
   "q_no": 64,
   "context": null,
-  "question": "Which of the following is known as\n'Peacock Island' of Assam?",
+  "question": "Which of the following is known as 'Peacock Island' of Assam?",
   "options": {
    "A": "Majuli",
    "B": "Umananda",
@@ -1837,7 +1861,7 @@
   "paper": "Bio-GS-JSO-26-2023",
   "q_no": 66,
   "context": null,
-  "question": "Assam Startup—The Nest is situated\nin",
+  "question": "Assam Startup—The Nest is situated in",
   "options": {
    "A": "Ambari, Guwahati",
    "B": "Dispur, Guwahati",
@@ -1866,12 +1890,12 @@
   "paper": "Bio-GS-JSO-26-2023",
   "q_no": 67,
   "context": null,
-  "question": "From Ahom regime, The Battle of\nSaraigat' was led by",
+  "question": "From Ahom regime, The Battle of Saraigat' was led by",
   "options": {
    "A": "Lachit Borphukan",
    "B": "Rudra Singha",
    "C": "Chaolung Sukapha",
-   "D": "Biswa Singha JSOMFL/BIOL/24/61-A 10"
+   "D": "Biswa Singha"
   },
   "answer": "A",
   "answer_text": null,
@@ -1895,7 +1919,7 @@
   "paper": "Bio-GS-JSO-26-2023",
   "q_no": 68,
   "context": null,
-  "question": "Which of the following is known as\nthe heritage land of golden threads?",
+  "question": "Which of the following is known as the heritage land of golden threads?",
   "options": {
    "A": "Assam",
    "B": "Karnataka",
@@ -1924,12 +1948,12 @@
   "paper": "Bio-GS-JSO-26-2023",
   "q_no": 69,
   "context": null,
-  "question": "The holy songs written by\nMahapurush Srimanta Sankardev\nare known as\nHoli Geet\nBargeet\nLokageet\nBhaona",
+  "question": "The holy songs written by Mahapurush Srimanta Sankardev are known as",
   "options": {
-   "A": "",
-   "B": "",
-   "C": "",
-   "D": ""
+   "A": "Holi Geet",
+   "B": "Bargeet",
+   "C": "Lokageet",
+   "D": "Bhaona"
   },
   "answer": "B",
   "answer_text": null,
@@ -1942,13 +1966,8 @@
   "subject": "",
   "topic": "",
   "subtopic": "",
-  "flags": [
-   "options_incomplete",
-   "options_repeat"
-  ],
-  "images": [
-   "images/APSC-Forensic-Scientific-Officer-2023-Bio-GS-JSO-26-2023/q069.webp"
-  ],
+  "flags": [],
+  "images": [],
   "in_site": true
  },
  {
@@ -1958,7 +1977,7 @@
   "paper": "Bio-GS-JSO-26-2023",
   "q_no": 70,
   "context": null,
-  "question": "The first Covid-19 vaccine developed\nby India is known as",
+  "question": "The first Covid-19 vaccine developed by India is known as",
   "options": {
    "A": "Covaxin",
    "B": "Covishield",
@@ -1987,7 +2006,7 @@
   "paper": "Bio-GS-JSO-26-2023",
   "q_no": 71,
   "context": null,
-  "question": "Which is the smallest taxon among\ntaxonomic categories?",
+  "question": "Which is the smallest taxon among taxonomic categories?",
   "options": {
    "A": "Genus",
    "B": "Species",
@@ -2016,7 +2035,7 @@
   "paper": "Bio-GS-JSO-26-2023",
   "q_no": 72,
   "context": null,
-  "question": "Metamerism is the characteristic\nfeature of",
+  "question": "Metamerism is the characteristic feature of",
   "options": {
    "A": "arthropods",
    "B": "molluscs",
@@ -2045,7 +2064,7 @@
   "paper": "Bio-GS-JSO-26-2023",
   "q_no": 73,
   "context": null,
-  "question": "If a fruit is formed without\nfertilization of the ovary, it is called",
+  "question": "If a fruit is formed without fertilization of the ovary, it is called",
   "options": {
    "A": "parthenocarpic fruit",
    "B": "monocot",
@@ -2079,7 +2098,7 @@
    "A": "guard cells",
    "B": "trichomes",
    "C": "phloem",
-   "D": "companion cell JSOMFL/BIOL/24/61-A"
+   "D": "companion cell"
   },
   "answer": "A",
   "answer_text": null,
@@ -2103,7 +2122,7 @@
   "paper": "Bio-GS-JSO-26-2023",
   "q_no": 75,
   "context": null,
-  "question": "Direction of movement of materials\nin the phloem is",
+  "question": "Direction of movement of materials in the phloem is",
   "options": {
    "A": "upward",
    "B": "downward",
@@ -2132,12 +2151,12 @@
   "paper": "Bio-GS-JSO-26-2023",
   "q_no": 76,
   "context": null,
-  "question": "Which of the following hormones is\nessential for fruit ripening?\nEthylene\nbscisic acid\nGibberellins\nAuxin",
+  "question": "Which of the following hormones is essential for fruit ripening?",
   "options": {
-   "A": "",
-   "B": "",
-   "C": "",
-   "D": ""
+   "A": "Ethylene",
+   "B": "bscisic acid",
+   "C": "Gibberellins",
+   "D": "Auxin"
   },
   "answer": "A",
   "answer_text": null,
@@ -2150,13 +2169,8 @@
   "subject": "",
   "topic": "",
   "subtopic": "",
-  "flags": [
-   "options_incomplete",
-   "options_repeat"
-  ],
-  "images": [
-   "images/APSC-Forensic-Scientific-Officer-2023-Bio-GS-JSO-26-2023/q076.webp"
-  ],
+  "flags": [],
+  "images": [],
   "in_site": true
  },
  {
@@ -2166,7 +2180,7 @@
   "paper": "Bio-GS-JSO-26-2023",
   "q_no": 77,
   "context": null,
-  "question": "The function of restriction\nendonuclease is",
+  "question": "The function of restriction endonuclease is",
   "options": {
    "A": "to cut DNA at specific sites",
    "B": "to identify mutation",
@@ -2195,7 +2209,7 @@
   "paper": "Bio-GS-JSO-26-2023",
   "q_no": 78,
   "context": null,
-  "question": "In which phase of the cell cycle, DNA\nsynthesis occurs?",
+  "question": "In which phase of the cell cycle, DNA synthesis occurs?",
   "options": {
    "A": "S phase",
    "B": "G1 phase",
@@ -2224,7 +2238,7 @@
   "paper": "Bio-GS-JSO-26-2023",
   "q_no": 79,
   "context": null,
-  "question": "What is the infective stage of malaria\nparasite?",
+  "question": "What is the infective stage of malaria parasite?",
   "options": {
    "A": "Sporozoite",
    "B": "Gametocytes",
@@ -2253,7 +2267,7 @@
   "paper": "Bio-GS-JSO-26-2023",
   "q_no": 80,
   "context": null,
-  "question": "Diabetes mellitus is related to which\nof the following hormones?",
+  "question": "Diabetes mellitus is related to which of the following hormones?",
   "options": {
    "A": "Glucagon",
    "B": "Insulin",
@@ -2282,14 +2296,47 @@
   "paper": "Bio-GS-JSO-26-2023",
   "q_no": 81,
   "context": null,
-  "question": "Drugs that prevent an enzyme's\nbinding site from a substrate are\nknown as",
+  "question": "Drugs that prevent an enzyme's binding site from a substrate are known as",
   "options": {
    "A": "messengers",
    "B": "poisons",
    "C": "inhibitors",
-   "D": "receptors JSOMFL/BIOL/24/61-A 12"
+   "D": "receptors"
   },
   "answer": "C",
+  "answer_text": null,
+  "answer_note": null,
+  "answer_source": "official_provisional_key",
+  "has_visual": false,
+  "text_source": "ocr",
+  "page": 12,
+  "series": "A",
+  "subject": "",
+  "topic": "",
+  "subtopic": "",
+  "flags": [
+   "match_unverified"
+  ],
+  "images": [
+   "images/APSC-Forensic-Scientific-Officer-2023-Bio-GS-JSO-26-2023/q081.webp"
+  ],
+  "in_site": true
+ },
+ {
+  "id": "APSC-Forensic-Scientific-Officer-2023-Bio-GS-JSO-26-2023-Q082",
+  "exam": "APSC-Forensic-Scientific-Officer",
+  "cycle": "2023",
+  "paper": "Bio-GS-JSO-26-2023",
+  "q_no": 82,
+  "context": null,
+  "question": "A disaccharide is formed when two monosaccharides are bonded together by a bond",
+  "options": {
+   "A": "glycosidic",
+   "B": "peptide",
+   "C": "ionic",
+   "D": "phosphodiester"
+  },
+  "answer": "A",
   "answer_text": null,
   "answer_note": null,
   "answer_source": "official_provisional_key",
@@ -2305,49 +2352,15 @@
   "in_site": true
  },
  {
-  "id": "APSC-Forensic-Scientific-Officer-2023-Bio-GS-JSO-26-2023-Q082",
-  "exam": "APSC-Forensic-Scientific-Officer",
-  "cycle": "2023",
-  "paper": "Bio-GS-JSO-26-2023",
-  "q_no": 82,
-  "context": null,
-  "question": "A disaccharide is formed when two\nmonosaccharides are bonded\ntogether by a bond\n)glycosidic\npeptide\nionic\nphosphodiester",
-  "options": {
-   "A": "",
-   "B": "",
-   "C": "",
-   "D": ""
-  },
-  "answer": "A",
-  "answer_text": null,
-  "answer_note": null,
-  "answer_source": "official_provisional_key",
-  "has_visual": false,
-  "text_source": "ocr",
-  "page": 12,
-  "series": "A",
-  "subject": "",
-  "topic": "",
-  "subtopic": "",
-  "flags": [
-   "options_incomplete",
-   "options_repeat"
-  ],
-  "images": [
-   "images/APSC-Forensic-Scientific-Officer-2023-Bio-GS-JSO-26-2023/q082.webp"
-  ],
-  "in_site": true
- },
- {
   "id": "APSC-Forensic-Scientific-Officer-2023-Bio-GS-JSO-26-2023-Q083",
   "exam": "APSC-Forensic-Scientific-Officer",
   "cycle": "2023",
   "paper": "Bio-GS-JSO-26-2023",
   "q_no": 83,
   "context": null,
-  "question": "What is an example of camphor in\nN2 gas?",
+  "question": "What is an example of camphor in N2 gas?",
   "options": {
-   "A": "Solid in gas solution",
+   "A": "Solid in gas solution 5",
    "B": "Gas in gas solution",
    "C": "Solid in liquid solution",
    "D": "Liquid in gas solution"
@@ -2374,7 +2387,7 @@
   "paper": "Bio-GS-JSO-26-2023",
   "q_no": 84,
   "context": null,
-  "question": "A cathode and an anode are the\nmost common components of an\nelectro-chemical cell. Which of the\nfollowing claims about the cathode is\ncorrect?",
+  "question": "A cathode and an anode are the most common components of an electro-chemical cell. Which of the following claims about the cathode is correct?",
   "options": {
    "A": "Oxidation occurs at cathode",
    "B": "Electrons move into cathode",
@@ -2403,7 +2416,7 @@
   "paper": "Bio-GS-JSO-26-2023",
   "q_no": 85,
   "context": null,
-  "question": "What is created by the reaction of\nnatural gas and steam in the Haber-\nBosch process?",
+  "question": "What is created by the reaction of natural gas and steam in the Haber- Bosch process?",
   "options": {
    "A": "Ammonia",
    "B": "Nitrogen",
@@ -2432,12 +2445,12 @@
   "paper": "Bio-GS-JSO-26-2023",
   "q_no": 86,
   "context": null,
-  "question": "Which of the following light\nphenomena confirms the transverse\nnature of light?\nReflection of light\niffraction of light\nDispersion of light\nPolarization of light",
+  "question": "Which of the following light phenomena confirms the transverse nature of light?",
   "options": {
-   "A": "",
-   "B": "",
-   "C": "",
-   "D": ""
+   "A": "Reflection of light",
+   "B": "iffraction of light",
+   "C": "Dispersion of light",
+   "D": "Polarization of light"
   },
   "answer": "D",
   "answer_text": null,
@@ -2450,13 +2463,8 @@
   "subject": "",
   "topic": "",
   "subtopic": "",
-  "flags": [
-   "options_incomplete",
-   "options_repeat"
-  ],
-  "images": [
-   "images/APSC-Forensic-Scientific-Officer-2023-Bio-GS-JSO-26-2023/q086.webp"
-  ],
+  "flags": [],
+  "images": [],
   "in_site": true
  },
  {
@@ -2466,12 +2474,12 @@
   "paper": "Bio-GS-JSO-26-2023",
   "q_no": 87,
   "context": null,
-  "question": "Which of the following lights deviates\nthe most when it passes through a\nprism?\nRed light\nViolet light\nPink light\nWhite light\nJSOMFL/BIOL/24/61-A",
+  "question": "Which of the following lights deviates the most when it passes through a prism?",
   "options": {
-   "A": "",
-   "B": "",
-   "C": "",
-   "D": ""
+   "A": "Red light",
+   "B": "Violet light",
+   "C": "Pink light",
+   "D": "White light"
   },
   "answer": "B",
   "answer_text": null,
@@ -2484,13 +2492,8 @@
   "subject": "",
   "topic": "",
   "subtopic": "",
-  "flags": [
-   "options_incomplete",
-   "options_repeat"
-  ],
-  "images": [
-   "images/APSC-Forensic-Scientific-Officer-2023-Bio-GS-JSO-26-2023/q087.webp"
-  ],
+  "flags": [],
+  "images": [],
   "in_site": true
  },
  {
@@ -2500,10 +2503,10 @@
   "paper": "Bio-GS-JSO-26-2023",
   "q_no": 88,
   "context": null,
-  "question": "The light energy emitted by a star is\ndue to",
+  "question": "The light energy emitted by a star is due to",
   "options": {
    "A": "joining of nuclei",
-   "B": "burning of nuclei",
+   "B": "urning of nuclei",
    "C": "breaking of nuclei",
    "D": "reflection of solar light"
   },
@@ -2529,7 +2532,7 @@
   "paper": "Bio-GS-JSO-26-2023",
   "q_no": 89,
   "context": null,
-  "question": "What bonds are present in a\nsemiconductor?",
+  "question": "What bonds are present in a semiconductor?",
   "options": {
    "A": "Monovalent",
    "B": "Bivalent",
@@ -2587,7 +2590,7 @@
   "paper": "Bio-GS-JSO-26-2023",
   "q_no": 91,
   "context": null,
-  "question": "Put the verb into the correct form :\nWe\t(have) a party next\nSaturday. Would you like to come?",
+  "question": "Put the verb into the correct form : We (have) a party next Saturday. Would you like to come?",
   "options": {
    "A": "have",
    "B": "will have",
@@ -2616,12 +2619,12 @@
   "paper": "Bio-GS-JSO-26-2023",
   "q_no": 92,
   "context": null,
-  "question": "Arrange the words in the correct\norder to form a meaningful\nsentence :\nThe sudden spell\nP. of showers washed out\nQ. the suspended particles from\nR. the air, a rare phenomenon in\nDelhi",
+  "question": "Arrange the words in the correct order to form a meaningful sentence :\nThe sudden spell\nP. of showers washed out\nQ. the suspended particles from\nR. the air, a rare phenomenon in Delhi",
   "options": {
    "A": "PQR",
    "B": "RPQ",
    "C": "QPR",
-   "D": "RQP JSOMFL/BIOL/24/61-A 14"
+   "D": "RQP"
   },
   "answer": "A",
   "answer_text": null,
@@ -2645,12 +2648,12 @@
   "paper": "Bio-GS-JSO-26-2023",
   "q_no": 93,
   "context": null,
-  "question": "Pick the correct option :\nThe report concludes sadly that\nstudents have _knowledge\nof nuclear physics.\n)very few, some\n(all, complete\nno, more\nless, any",
+  "question": "Pick the correct option : The report concludes sadly that students have _knowledge of nuclear physics.",
   "options": {
-   "A": "",
-   "B": "",
-   "C": "",
-   "D": ""
+   "A": "very few, some",
+   "B": "ll, complete",
+   "C": "no, more",
+   "D": "less, any"
   },
   "answer": "A",
   "answer_text": null,
@@ -2663,13 +2666,8 @@
   "subject": "",
   "topic": "",
   "subtopic": "",
-  "flags": [
-   "options_incomplete",
-   "options_repeat"
-  ],
-  "images": [
-   "images/APSC-Forensic-Scientific-Officer-2023-Bio-GS-JSO-26-2023/q093.webp"
-  ],
+  "flags": [],
+  "images": [],
   "in_site": true
  },
  {
@@ -2679,7 +2677,7 @@
   "paper": "Bio-GS-JSO-26-2023",
   "q_no": 94,
   "context": null,
-  "question": "Pick the correct option :\nIf I get the required assistance, I\npass the exam in the first\nattempt.",
+  "question": "Pick the correct option : If I get the required assistance, I pass the exam in the first attempt.",
   "options": {
    "A": "shall",
    "B": "must",
@@ -2708,7 +2706,7 @@
   "paper": "Bio-GS-JSO-26-2023",
   "q_no": 95,
   "context": null,
-  "question": "Pick the correct option :\nI'd love to stay",
+  "question": "Pick the correct option : I'd love to stay",
   "options": {
    "A": "yet I have to catch my bus",
    "B": "since I have to catch my bus",
@@ -2737,7 +2735,7 @@
   "paper": "Bio-GS-JSO-26-2023",
   "q_no": 96,
   "context": null,
-  "question": "Identify the type of the following\nsentence :\nJames and Eva rode their bicycles\nafter they ate lunch.",
+  "question": "Identify the type of the following sentence :\nJames and Eva rode their bicycles after they ate lunch.",
   "options": {
    "A": "Simple",
    "B": "Compound",
@@ -2766,7 +2764,7 @@
   "paper": "Bio-GS-JSO-26-2023",
   "q_no": 97,
   "context": null,
-  "question": "Which word means the same as\nphilanthropy?",
+  "question": "Which word means the same as philanthropy?",
   "options": {
    "A": "Selfishness",
    "B": "Fascination",
@@ -2795,12 +2793,12 @@
   "paper": "Bio-GS-JSO-26-2023",
   "q_no": 98,
   "context": null,
-  "question": "Which word is the opposite of\nbrittle?\nFlexible\nDelicate\nBreakable\nThin\nJSOMFL/BIOL/24/61-A",
+  "question": "Which word is the opposite of brittle?",
   "options": {
-   "A": "",
-   "B": "",
-   "C": "",
-   "D": ""
+   "A": "Flexible",
+   "B": "Delicate",
+   "C": "Breakable",
+   "D": "Thin"
   },
   "answer": "A",
   "answer_text": null,
@@ -2813,13 +2811,8 @@
   "subject": "",
   "topic": "",
   "subtopic": "",
-  "flags": [
-   "options_incomplete",
-   "options_repeat"
-  ],
-  "images": [
-   "images/APSC-Forensic-Scientific-Officer-2023-Bio-GS-JSO-26-2023/q098.webp"
-  ],
+  "flags": [],
+  "images": [],
   "in_site": true
  },
  {
@@ -2829,12 +2822,12 @@
   "paper": "Bio-GS-JSO-26-2023",
   "q_no": 99,
   "context": null,
-  "question": "In the following sentence, replace\nthe italicized words or phrase with a\nmore descriptive word that means\nthe same thing.\nHelicopters are specially designed to\nfloat in the air over an area.\n)Hydroplane\nRevert\n)Transition\nDHover",
+  "question": "In the following sentence, replace the italicized words or phrase with a more descriptive word that means the same thing.\nHelicopters are specially designed to float in the air over an area.",
   "options": {
-   "A": "",
-   "B": "",
-   "C": "",
-   "D": ""
+   "A": "Hydroplane",
+   "B": "Revert",
+   "C": "Transition",
+   "D": "DHover"
   },
   "answer": "D",
   "answer_text": null,
@@ -2847,13 +2840,8 @@
   "subject": "",
   "topic": "",
   "subtopic": "",
-  "flags": [
-   "options_incomplete",
-   "options_repeat"
-  ],
-  "images": [
-   "images/APSC-Forensic-Scientific-Officer-2023-Bio-GS-JSO-26-2023/q099.webp"
-  ],
+  "flags": [],
+  "images": [],
   "in_site": true
  },
  {
@@ -2881,8 +2869,13 @@
   "subject": "",
   "topic": "",
   "subtopic": "",
-  "flags": [],
-  "images": [],
+  "flags": [
+   "match_unverified"
+  ],
+  "images": [
+   "images/APSC-Forensic-Scientific-Officer-2023-Bio-GS-JSO-26-2023/q100.webp",
+   "images/APSC-Forensic-Scientific-Officer-2023-Bio-GS-JSO-26-2023/q100-1.webp"
+  ],
   "in_site": true
  }
 ]

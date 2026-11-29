@@ -6,7 +6,7 @@
   "paper": "GS-MVI-08-2024",
   "q_no": 1,
   "context": null,
-  "question": "Consider the following statements :\nI. The Assam-Arakan Basin\nsituated in the northeastern\npart of India is categorized as\nCategory-I Basin.\nII. From a tectonic point of view,\nthe Assam-Arakan Basin is\nclassified as Foreland Basin.\nHow many statement/statements\ngiven above is/are correct?",
+  "question": "Consider the following statements : I. The Assam-Arakan Basin situated in the northeastern part of India is categorized as Category-I Basin. II. From a tectonic point of view, the Assam-Arakan Basin is classified as Foreland Basin. How many statement/statements given above is/are correct?",
   "options": {
    "A": "Only I",
    "B": "Only II",
@@ -35,7 +35,7 @@
   "paper": "GS-MVI-08-2024",
   "q_no": 2,
   "context": null,
-  "question": "Consider the following items :\nI. Asharikandi's terracotta\nII. Gongar Dunjia\nIII. Gongona\nIV. Gamsa\nHow many of the above has/have\nrecently received the Geographical\nIndicator (GI) tag in Assam?",
+  "question": "Consider the following items : I. Asharikandi's terracotta II. Gongar Dunjia III. Gongona IV. Gamsa How many of the above has/have recently received the Geographical Indicator (GI) tag in Assam?",
   "options": {
    "A": "Only I",
    "B": "Only II",
@@ -58,13 +58,42 @@
   "in_site": true
  },
  {
+  "id": "APSC-Motor-Vehicle-Inspector-2024-GS-MVI-08-2024-Q003",
+  "exam": "APSC-Motor-Vehicle-Inspector",
+  "cycle": "2024",
+  "paper": "GS-MVI-08-2024",
+  "q_no": 3,
+  "context": null,
+  "question": "In regard to the Raimona National Park, consider the following statements : I. It is located in Assam's Kokrajhar district under the Bodoland Territorial Region (BTR) only. II. It shares contiguous forest patches of Phibsoo Wildlife Sanctuary and Jigme Singye Wangchuck National Park in Bhutan. III. It consists of the northern part of the notified Ripu Reserve Forest, which forms the westernmost buffer to the Manas Tiger Reserve. IV. It is limited by the Saralbhanga, Pekna and the Sankosh waterways. How many of the above statements are correct?",
+  "options": {
+   "A": "Only I and II",
+   "B": "Only II, III and IV",
+   "C": "All of the above",
+   "D": "None of the above"
+  },
+  "answer": "C",
+  "answer_text": null,
+  "answer_note": null,
+  "answer_source": "official_provisional_key",
+  "has_visual": false,
+  "text_source": "ocr",
+  "page": 2,
+  "series": "A",
+  "subject": "",
+  "topic": "",
+  "subtopic": "",
+  "flags": [],
+  "images": [],
+  "in_site": true
+ },
+ {
   "id": "APSC-Motor-Vehicle-Inspector-2024-GS-MVI-08-2024-Q004",
   "exam": "APSC-Motor-Vehicle-Inspector",
   "cycle": "2024",
   "paper": "GS-MVI-08-2024",
   "q_no": 4,
   "context": null,
-  "question": "India has signed bilateral agree-\nments with South America's 'Lithium\nTriangle Countries' (LTC) to driving\nthe energy transition for sustainable\nfuture, ensuring a resilient and\ndiversified supply chain for critical\nand strategic minerals essential for\nvarious industries.\nWhich three countries constitute the\nLTC?",
+  "question": "India has signed bilateral agreements with South America's 'Lithium Triangle Countries' (LTC) to driving the energy transition for sustainable future, ensuring a resilient and diversified supply chain for critical and strategic minerals essential for various industries. Which three countries constitute the LTC?",
   "options": {
    "A": "Argentina, Haiti, Panama",
    "B": "Argentina, Chile, Bolivia",
@@ -93,7 +122,7 @@
   "paper": "GS-MVI-08-2024",
   "q_no": 5,
   "context": null,
-  "question": "In regard to the Quit India\nMovement, consider the following\nstatements :\nI. It was launched in response to\nthe proposal of the Cabinet\nMission.\nII. The Congress accepted the idea\nof struggle for the first time in\nthe working committee meeting\nheld in Wardha.\nHow many statement/statements\ngiven above is/are correct?",
+  "question": "In regard to the Quit India Movement, consider the following statements : I. It was launched in response to the proposal of the Cabinet Mission. II. The Congress accepted the idea of struggle for the first time in the working committee meeting held in Wardha. How many statement/statements given above is/are correct?",
   "options": {
    "A": "Only I",
    "B": "Only II",
@@ -122,7 +151,7 @@
   "paper": "GS-MVI-08-2024",
   "q_no": 6,
   "context": null,
-  "question": "Who among the following was the\nfirst Editor of the nationalist news-\npaper, Hindoo Patriot?",
+  "question": "Who among the following was the first Editor of the nationalist news-paper, Hindoo Patriot?",
   "options": {
    "A": "Subhash Chandra Bose",
    "B": "Girish Chandra Ghosh",
@@ -151,12 +180,12 @@
   "paper": "GS-MVI-08-2024",
   "q_no": 7,
   "context": null,
-  "question": "examination.\nNo candidate shall leave the Examination Hall/Room without prior permission of the Supervisor/Invigilator. No\ncandidate shall be permitted to hand over his/her Answer-Sheet and leave the Examination Hall/Room before",
+  "question": "Who was the Governor-General of India, when the practice of Sati was abolished in 1829?",
   "options": {
-   "A": "",
-   "B": "",
-   "C": "",
-   "D": ""
+   "A": "William Wilberforce Bird",
+   "B": "William Bentinck",
+   "C": "Warren Hastings",
+   "D": "Henry Hardinge"
   },
   "answer": "B",
   "answer_text": null,
@@ -164,18 +193,13 @@
   "answer_source": "official_provisional_key",
   "has_visual": false,
   "text_source": "ocr",
-  "page": 1,
+  "page": 3,
   "series": "A",
   "subject": "",
   "topic": "",
   "subtopic": "",
-  "flags": [
-   "options_incomplete",
-   "options_repeat"
-  ],
-  "images": [
-   "images/APSC-Motor-Vehicle-Inspector-2024-GS-MVI-08-2024/q007.webp"
-  ],
+  "flags": [],
+  "images": [],
   "in_site": true
  },
  {
@@ -185,7 +209,7 @@
   "paper": "GS-MVI-08-2024",
   "q_no": 8,
   "context": null,
-  "question": "Who among the following ancient\nkings took the title, Maharaja-\nAdhiraja (great king of kings)?",
+  "question": "Who among the following ancient kings took the title, Maharaja- Adhiraja (great king of kings)?",
   "options": {
    "A": "Samudragupta",
    "B": "Rudrasena II",
@@ -214,12 +238,12 @@
   "paper": "GS-MVI-08-2024",
   "q_no": 9,
   "context": null,
-  "question": "of the candidate inside the Examination Hall/Room, even if on off mode, shall be liable for confiscation.\nNo candidate shall have in his/her possession inside the Examination Hall/Room any book, notebook or loose",
+  "question": "Consider the following statements : I. Hymns were memorized meticulously and transmitted orally over many centuries before being written. II. Rig-Vedic hymns can be ascertained by their reference to various rivers. How many statement/statements given above is/are correct?",
   "options": {
-   "A": "",
-   "B": "",
-   "C": "",
-   "D": ""
+   "A": "Only I",
+   "B": "Only II",
+   "C": "Both I and II",
+   "D": "Neither I nor II"
   },
   "answer": "C",
   "answer_text": null,
@@ -227,18 +251,13 @@
   "answer_source": "official_provisional_key",
   "has_visual": false,
   "text_source": "ocr",
-  "page": 1,
+  "page": 3,
   "series": "A",
   "subject": "",
   "topic": "",
   "subtopic": "",
-  "flags": [
-   "options_incomplete",
-   "options_repeat"
-  ],
-  "images": [
-   "images/APSC-Motor-Vehicle-Inspector-2024-GS-MVI-08-2024/q009.webp"
-  ],
+  "flags": [],
+  "images": [],
   "in_site": true
  },
  {
@@ -248,12 +267,12 @@
   "paper": "GS-MVI-08-2024",
   "q_no": 10,
   "context": null,
-  "question": "paper, except his/her Admission Certificate and other connected papers permitted by the Commission.\nComplete silence miust be observed in the Examination Hall/Room. No candidate shall copy from the paper of",
+  "question": "Consider the following statements : I. The first stage in the growth of Brahminical influence amongst the Ahoms began during the reign of Suhungmung.\nII. Sudangphaa is known as Bamunia Raja (Brahmin Prince).\nHow many statement/statements given above is/are correct?",
   "options": {
-   "A": "",
-   "B": "",
-   "C": "",
-   "D": ""
+   "A": "Only I",
+   "B": "Only II",
+   "C": "Both I and II",
+   "D": "Neither I nor II"
   },
   "answer": "B",
   "answer_text": null,
@@ -261,18 +280,13 @@
   "answer_source": "official_provisional_key",
   "has_visual": false,
   "text_source": "ocr",
-  "page": 1,
+  "page": 3,
   "series": "A",
   "subject": "",
   "topic": "",
   "subtopic": "",
-  "flags": [
-   "options_incomplete",
-   "options_repeat"
-  ],
-  "images": [
-   "images/APSC-Motor-Vehicle-Inspector-2024-GS-MVI-08-2024/q010.webp"
-  ],
+  "flags": [],
+  "images": [],
   "in_site": true
  },
  {
@@ -282,12 +296,12 @@
   "paper": "GS-MVI-08-2024",
   "q_no": 11,
   "context": null,
-  "question": "to obtain irregular assistance of any kind.",
+  "question": "The Treaty of Yandabo had mentions of Ak-ka-bat and W-thali-li. These two words were meant for",
   "options": {
-   "A": "",
-   "B": "",
-   "C": "",
-   "D": ""
+   "A": "Cachar and Jayantia",
+   "B": "Jayantia and Manipur",
+   "C": "Assam and Bengal",
+   "D": "Burmese and British"
   },
   "answer": "A",
   "answer_text": null,
@@ -295,18 +309,13 @@
   "answer_source": "official_provisional_key",
   "has_visual": false,
   "text_source": "ocr",
-  "page": 1,
+  "page": 3,
   "series": "A",
   "subject": "",
   "topic": "",
   "subtopic": "",
-  "flags": [
-   "options_incomplete",
-   "options_repeat"
-  ],
-  "images": [
-   "images/APSC-Motor-Vehicle-Inspector-2024-GS-MVI-08-2024/q011.webp"
-  ],
+  "flags": [],
+  "images": [],
   "in_site": true
  },
  {
@@ -316,7 +325,7 @@
   "paper": "GS-MVI-08-2024",
   "q_no": 12,
   "context": null,
-  "question": "Who among the following was not a\nmember of Swaraj Party in Assam?",
+  "question": "Who among the following was not a member of Swaraj Party in Assam?",
   "options": {
    "A": "Tarun Ram Phukan",
    "B": "Nabin Chandra Bardoloi",
@@ -345,12 +354,12 @@
   "paper": "GS-MVI-08-2024",
   "q_no": 13,
   "context": null,
-  "question": "fit.\nNo rough work is to be done on the OMR Answer-Sheet. You can do the rough work on the space provided in the\nTest Booklet.\nN.B. : There will be negative marking @ O·25 per 1 (one) mark against each wrong answer.\n/3-A\t[ No. of Questions : 100]\n1. Consider the following statements :\nI. The Assam-Arakan Basin\nsituated in the northeastern\npart of India is categorized as\nCategory-I Basin.\nII. From a tectonic point of view,\nthe Assam-Arakan Basin is\nclassified as Foreland Basin.\nHow many statement/statements\ngiven above is/are correct?\n(A) Only I\n(B) Only II\n(C) Both I and II\n(D) Neither I nor II\n2. Consider the following items :\nI. Asharikandi's terracotta\nII. Gongar Dunjia\nIII. Gongona\nIV. Gamsa\nHow many of the above has/have\nrecently received the Geographical\nIndicator (GI) tag in Assam?\n(A) Only I\n(B) Only II\n(C) Only III and IV\n(D) All of the above\n3. In regard to the Raimona National\nPark, consider the following\nstatements :\nI. It is located in Assam's Kokrajhar\ndistrict under the Bodoland\nTerritorial Region (BTR) only.\nII. It shares contiguous forest\npatches of Phibsoo Wildlife\nSanctuary and Jigme Singye\nWangchuck National Park in\nBhutan.\nIII. It consists of the northern part\nof the notified Ripu Reserve\nForest, which forms the\nwesternmost buffer to the\nManas Tiger Reserve.\nVI/TRNS/GS/I/24/3-A\nIV. It is limited by the Saralbhanga,\nPekna and the Sankosh\nwaterways.\nHow many of the above statements\nare correct?\n(A) Only I and II\n(B) Only II, III and IV\n(C) All of the above\n(D) None of the above\n4. India has signed bilateral agree-\nments with South America's 'Lithium\nTriangle Countries' (LTC) to driving\nthe energy transition for sustainable\nfuture, ensuring a resilient and\ndiversified supply chain for critical\nand strategic minerals essential for\nvarious industries.\nWhich three countries constitute the\nLTC?\n(A) Argentina, Haiti, Panama\n(B) Argentina, Chile, Bolivia\n(C) Argentina, Peru, Colombia\n(D) Argentina, Cuba, Colombia\n5. In regard to the Quit India\nMovement, consider the following\nstatements :\nI. It was launched in response to\nthe proposal of the Cabinet\nMission.\nII. The Congress accepted the idea\nof struggle for the first time in\nthe working committee meeting\nheld in Wardha.\nHow many statement/statements\ngiven above is/are correct?\n(A) Only I\n(B) Only II\n(C) Both I and II\n(D) Neither I nor II\n6. Who among the following was the\nfirst Editor of the nationalist news-\npaper, Hindoo Patriot?\n(A) Subhash Chandra Bose\n(B) Girish Chandra Ghosh\n(C) Harish Chandra Mukherjee\n(D)Vinayak (D)Vinayak Damodar Savarkar\n7. Who was the Governor-General of\nIndia, when the practice of Sati was\nabolished in 1829?\n(A) William Wilberforce Bird\n(B) William Bentinck\n(C) Warren Hastings\n(Henry Hardinge\n8. Who among the following ancient\nkings took the title, Maharaja-\nAdhiraja (great king of kings)?\n(A) Samudragupta\n(B) Rudrasena II\n(C) Chandragupta I\n(D) Chandragupta II\n9. Consider the following statements :\nI. Hymns were memorized\nmeticulously and transmitted\norally over many centuries\nbefore being written.\nII. Rig-Vedic hymns can be\nascertained by their reference\nto various rivers.\nHow many statement/statements\ngiven above is/are correct?\n(?) Only I\n(B) Only II\n(C) Both I and II\n(Neither I nor II\nVI/TRNS/GS/I/24/3-A\t3\n10. Consider the following statements :\nI. The first stage in the growth of\nBrahminical influence amongst\nthe Ahoms began during the\nreign of Suhungmung.\nII. Sudangphaa is known as\nBamunia Raja (Brahmin\nPrince).\nHow many statement/statements\ngiven above is/are correct?\n(?) Only I\n(B) Only II\n(C) Both I and II\n(D) Neither I nor II\n11. The Treaty of Yandabo had mentions\nof Ak-ka-bat and W-thali-li. These\ntwo words were meant for\n(A) Cachar and Jayantia\n()Jayantia and Manipur\n(C) Assam and Bengal\n(D) Burmese and British\n12. Who among the following was not a\nmember of Swaraj Party in Assam?",
+  "question": "Consider the following statements : I. The AEGCL is responsible for looking after the generation of power by implementing hydro projects as well as gas power projects to meet the energy demands in the State. II. The APGCL is responsible for efficiently transporting electrical power from electrical power bulk heads to the distribution company networks in the State. III. The APDCL is to undertake distribution, trading and supply of electricity in the State in accordance with the provisions of applicable law and all activities ancillary to it. How many statement/statements given above is/are correct?",
   "options": {
-   "A": "Tarun Ram Phukan",
-   "B": "Nabin Chandra Bardoloi",
-   "C": "Rohini Kumar Chaudhuri",
-   "D": "Brojendra Narayan Choudhury"
+   "A": "Only I",
+   "B": "Only II",
+   "C": "Only III",
+   "D": "All of the above"
   },
   "answer": "C",
   "answer_text": null,
@@ -358,21 +367,13 @@
   "answer_source": "official_provisional_key",
   "has_visual": false,
   "text_source": "ocr",
-  "page": 1,
+  "page": 4,
   "series": "A",
   "subject": "",
   "topic": "",
   "subtopic": "",
-  "flags": [
-   "possibly_merged"
-  ],
-  "images": [
-   "images/APSC-Motor-Vehicle-Inspector-2024-GS-MVI-08-2024/q013.webp",
-   "images/APSC-Motor-Vehicle-Inspector-2024-GS-MVI-08-2024/q013-1.webp",
-   "images/APSC-Motor-Vehicle-Inspector-2024-GS-MVI-08-2024/q013-2.webp",
-   "images/APSC-Motor-Vehicle-Inspector-2024-GS-MVI-08-2024/q013-3.webp",
-   "images/APSC-Motor-Vehicle-Inspector-2024-GS-MVI-08-2024/q013-4.webp"
-  ],
+  "flags": [],
+  "images": [],
   "in_site": true
  },
  {
@@ -382,12 +383,12 @@
   "paper": "GS-MVI-08-2024",
   "q_no": 14,
   "context": null,
-  "question": "In regard to the Assam model of\nMission Amrit Sarovar, consider the\nfollowing statements :\nI. It aims to complete 100 Amrit\nSarovars in every district of\nAssam.\nII. It aims to generate assets\nthrough pisciculture, horti-\nculture and plantation.\nIII. It is on convergence mode with\nthe Fishery Department and\nRural Development Depart-\nment, Assam.\nHow many statements given above\nare correct?",
+  "question": "In regard to the Assam model of Mission Amrit Sarovar, consider the following statements : I. It aims to complete 100 Amrit Sarovars in every district of Assam. II. It aims to generate assets through pisciculture, horti-culture and plantation. III. It is on convergence mode with the Fishery Department and Rural Development Department, Assam. How many statements given above are correct?",
   "options": {
    "A": "Only I and II",
    "B": "Only II and III",
    "C": "All of the above",
-   "D": "None of the above VI/TRNS/GS/I/24/3-A 4"
+   "D": "None of the above"
   },
   "answer": "B",
   "answer_text": null,
@@ -411,11 +412,11 @@
   "paper": "GS-MVI-08-2024",
   "q_no": 15,
   "context": null,
-  "question": "The Ministry of Food Processing\nIndustries (MoFPI) has approved the\nOne District One Product (ODOP) for\n713 districts of 35 States and UTs\nunder the PMFME scheme. In this\nregard, consider the following pairs :\nDistrict\tSpecialized Product\nI. Lakhimpur\tMustard products\nII. Sonitpur\tJackfruit\nIII. Kokrajhar\tGroundnut\nIV. Dhubri\tChili\nHow many pairs given above are\ncorrectly matched?",
+  "question": "The Ministry of Food Processing Industries (MoFPI) has approved the One District One Product (ODOP) for 713 districts of 35 States and UTs under the PMFME scheme. In this regard, consider the following pairs :\nDistrict Specialized Product\nI. Lakhimpur Mustard products\nII. Sonitpur Jackfruit",
   "options": {
-   "A": "Only I and II",
-   "B": "Only II and IV",
-   "C": "All of the above",
+   "A": "III. Kokrajhar Groundnut",
+   "B": "IV. Dhubri Chili How many pairs given above are correctly matched?",
+   "C": "Only I and II Only II and IV All of the above",
    "D": "None of the above"
   },
   "answer": "B",
@@ -440,7 +441,7 @@
   "paper": "GS-MVI-08-2024",
   "q_no": 16,
   "context": null,
-  "question": "In regard to the Monetary Policy\nCommittee (MPC), consider the\nfollowing statements :\nI. It is constituted under the\nMinistry of Finance, GoI.\nII. The Union Finance Minister\nis the Chairman\tthe\nCommittee.\nHow many statement/statements\ngiven above is/are correct?",
+  "question": "In regard to the Monetary Policy Committee (MPC), consider the following statements : I. It is constituted under the Ministry of Finance, GoI.\nII. The Union Finance Minister is the Chairman the Committee.\nHow many statement/statements given above is/are correct?",
   "options": {
    "A": "Only I",
    "B": "Only II",
@@ -469,10 +470,10 @@
   "paper": "GS-MVI-08-2024",
   "q_no": 17,
   "context": null,
-  "question": "Consider the following pairs :\nBook\tAuthor\nThe Assamese : Audrey Cantlie\nA Portrait of a\nCommunity\nII. The Assamese : Sangeeta Barooah\nReligion, Caste Pisharoty\nand Sect in an\nIndian Village\nIII. The History of P. C. Choudhury\nCivilization of the\nPeople of Assam\nIV. The Quest for\tArupjyoti Saikia\nModern Assam :\nA History\n1942-2000\nHow many of the above pairs are\ncorrect?",
+  "question": "Consider the following pairs : Book Author The Assamese : Audrey Cantlie A Portrait of a Community II. The Assamese : Sangeeta Barooah Religion, Caste Pisharoty and Sect in an Indian Village III. The History of P. C. Choudhury Civilization of the People of Assam IV. The Quest for Arupjyoti Saikia Modern Assam :",
   "options": {
-   "A": "Only I and II",
-   "B": "Only III and IV",
+   "A": "History 1942-2000 How many of the above pairs are correct?",
+   "B": "Only I and II Only III and IV",
    "C": "All of the above",
    "D": "None of the above"
   },
@@ -498,12 +499,12 @@
   "paper": "GS-MVI-08-2024",
   "q_no": 18,
   "context": null,
-  "question": "Who among the following sprinters\nhas recently made a national record\nof being the fastest athlete in India?\nHima Das\nutee Chand\nAmlan Borgohain\nManikanta Hoblidhar",
+  "question": "Who among the following sprinters has recently made a national record of being the fastest athlete in India?",
   "options": {
-   "A": "",
-   "B": "",
-   "C": "",
-   "D": ""
+   "A": "Hima Das",
+   "B": "utee Chand",
+   "C": "Amlan Borgohain",
+   "D": "Manikanta Hoblidhar"
   },
   "answer": "C",
   "answer_text": null,
@@ -516,13 +517,8 @@
   "subject": "",
   "topic": "",
   "subtopic": "",
-  "flags": [
-   "options_incomplete",
-   "options_repeat"
-  ],
-  "images": [
-   "images/APSC-Motor-Vehicle-Inspector-2024-GS-MVI-08-2024/q018.webp"
-  ],
+  "flags": [],
+  "images": [],
   "in_site": true
  },
  {
@@ -532,12 +528,12 @@
   "paper": "GS-MVI-08-2024",
   "q_no": 19,
   "context": null,
-  "question": "Which one of the following plays is\nnot written by Arun Sarma?",
+  "question": "Which one of the following plays is not written by Arun Sarma?",
   "options": {
    "A": "Aahar",
    "B": "Purush",
    "C": "Baowna",
-   "D": "Sri Nibaran Bhattacharyya VI/TRNS/GS/I/24/3-A 5"
+   "D": "Sri Nibaran Bhattacharyya"
   },
   "answer": "C",
   "answer_text": null,
@@ -561,7 +557,7 @@
   "paper": "GS-MVI-08-2024",
   "q_no": 20,
   "context": null,
-  "question": "Sarbeswar Basumatary has bagged\nthe Padma Shri Award in 2024. He\nwas conferred the prestigious civilian\naward for emerging as a model for all\nin",
+  "question": "Sarbeswar Basumatary has bagged the Padma Shri Award in 2024. He was conferred the prestigious civilian award for emerging as a model for all in",
   "options": {
    "A": "subsistence farming",
    "B": "extensive farming",
@@ -590,7 +586,7 @@
   "paper": "GS-MVI-08-2024",
   "q_no": 21,
   "context": null,
-  "question": "Consider the following statements :\nI. The Assam Gaurav is the\nhighest civilian award conferred\nby the Assam Government.\nII. The Assam Government has\nconferred the Assam Gaurav\nAward to former Chief Justice\nof India, Ranjan Gogoi in 2024.\nHow many statement/statements\ngiven above is/are correct?",
+  "question": "Consider the following statements : I. The Assam Gaurav is the highest civilian award conferred by the Assam Government.\nII. The Assam Government has conferred the Assam Gaurav Award to former Chief Justice of India, Ranjan Gogoi in 2024.\nHow many statement/statements given above is/are correct?",
   "options": {
    "A": "Only I",
    "B": "Only II",
@@ -619,7 +615,7 @@
   "paper": "GS-MVI-08-2024",
   "q_no": 22,
   "context": null,
-  "question": "Recently a new species called Striped\nCaecilian (Ichthyophis spp.) has been\nfound in Kaziranga National Park. It\nis a kind of",
+  "question": "Recently a new species called Striped Caecilian (Ichthyophis spp.) has been found in Kaziranga National Park. It is a kind of",
   "options": {
    "A": "amphibian",
    "B": "tortoise",
@@ -648,7 +644,7 @@
   "paper": "GS-MVI-08-2024",
   "q_no": 23,
   "context": null,
-  "question": "The Northeast Frontier Railway\n(NFR) has recently earmarked funds\nto construct canopy bridges using\nappropriate and high grade fastening\nmaterials and techniques to facilitate\nmovements of arboreal species\nacross the Hollongapar Gibbon\nSanctuary. The canopy bridges are\ndesigned by the",
+  "question": "The Northeast Frontier Railway (NFR) has recently earmarked funds to construct canopy bridges using appropriate and high grade fastening materials and techniques to facilitate movements of arboreal species across the Hollongapar Gibbon Sanctuary. The canopy bridges are designed by the",
   "options": {
    "A": "Northeast Frontier Railway (NFR)",
    "B": "Wildlife Institute of India",
@@ -677,7 +673,7 @@
   "paper": "GS-MVI-08-2024",
   "q_no": 24,
   "context": null,
-  "question": "Recently, the Government of Assam\nhas undertaken a pilot project to\nprotect which one of the following\nwith the use of genetic engineering?",
+  "question": "Recently, the Government of Assam has undertaken a pilot project to protect which one of the following with the use of genetic engineering?",
   "options": {
    "A": "Lotus",
    "B": "Hooded orchid",
@@ -706,12 +702,12 @@
   "paper": "GS-MVI-08-2024",
   "q_no": 25,
   "context": null,
-  "question": "In regard to Son Beel, consider the\nfollowing statements :\nI. Son Beel is the second largest\nwetland in Asia.\nII. It has its origin in Manipur and\ndrains into Bangladesh.\nIII. It is a Ramsar site of wetlands\nof international importance.\nHow many statements given above\nare true?",
+  "question": "In regard to Son Beel, consider the following statements : I. Son Beel is the second largest wetland in Asia. II. It has its origin in Manipur and drains into Bangladesh. III. It is a Ramsar site of wetlands of international importance. How many statements given above are true?",
   "options": {
    "A": "Only I and II",
    "B": "Only II and III",
    "C": "All of the above",
-   "D": "None of the above VI/TRNS/GS/I/24/3-A 6"
+   "D": "None of the above"
   },
   "answer": "A",
   "answer_text": null,
@@ -735,7 +731,7 @@
   "paper": "GS-MVI-08-2024",
   "q_no": 26,
   "context": null,
-  "question": "In regard to the India-Myanmar-\nThailand (IMT Highway) or the Asian\nTrilateral Highway Project, consider\nthe following statements :\nI. It connects Moreh in Manipur\nwith Mae Sot in Thailand.\nII. Bangladesh is a signatory to the\nIMT Highway Project.\nIII. The ASEAN Connectivity Master\nPlan 2025 includes the IMT\nHighway Project.\nWhich statement given above is\ncorrect?",
+  "question": "In regard to the India-Myanmar- Thailand (IMT Highway) or the Asian Trilateral Highway Project, consider the following statements : I. It connects Moreh in Manipur with Mae Sot in Thailand. II. Bangladesh is a signatory to the IMT Highway Project. III. The ASEAN Connectivity Master Plan 2025 includes the IMT Highway Project. Which statement given above is correct?",
   "options": {
    "A": "Only I",
    "B": "Only II",
@@ -764,7 +760,7 @@
   "paper": "GS-MVI-08-2024",
   "q_no": 27,
   "context": null,
-  "question": "The Brahmaputra River (Sadiya to\nDhubri) has been declared as the",
+  "question": "The Brahmaputra River (Sadiya to Dhubri) has been declared as the",
   "options": {
    "A": "First National Waterway of India",
    "B": "Second National Waterway of India",
@@ -793,7 +789,7 @@
   "paper": "GS-MVI-08-2024",
   "q_no": 28,
   "context": null,
-  "question": "The Maa Kamakhya Access\nCorridor.(Maa Kamakhya Divyalok\nPariyojana has been sanctioned\nunder the",
+  "question": "The Maa Kamakhya Access Corridor .(Maa Kamakhya Divyalok Pariyojana has been sanctioned under the",
   "options": {
    "A": "Department of Tourism, Government of Assam",
    "B": "Ministry of Road Transport and Highways of India",
@@ -822,7 +818,7 @@
   "paper": "GS-MVI-08-2024",
   "q_no": 29,
   "context": null,
-  "question": "In regard to the Krishi Udan\nScheme 2. 0, consider the following\nstatements :\nI. It emphasized on the export of\nperishable food products from\nNortheastern States, hilly areas\nand tribal regions.\nII. Guwahati to Hong Kong is one\nof the international routes for\ntransporting mandarin oranges\nfrom Northeastern region.\nHow many statement/statements\ngiven above is/are correct?",
+  "question": "In regard to the Krishi Udan Scheme 2.0, consider the following statements : I. It emphasized on the export of perishable food products from Northeastern States, hilly areas and tribal regions. II. Guwahati to Hong Kong is one of the international routes for transporting mandarin oranges from Northeastern region. How many statement/statements given above is/are correct?",
   "options": {
    "A": "Only I",
    "B": "Only II",
@@ -851,7 +847,7 @@
   "paper": "GS-MVI-08-2024",
   "q_no": 30,
   "context": null,
-  "question": "In regard to the e-NAM (National\nAgriculture Market), consider the\nfollowing statements :\nI. It is a national level platform to\nbring competence in overall\nmandi operations.\nII. It is a pan India platform to\nbring efficiency in overall mandi\noperations.\nIII. It is managed by the Ministry of\nCommerce and Industry, GoI.\nHow many statement/statements\ngiven above is/are correct?",
+  "question": "In regard to the e-NAM (National Agriculture Market), consider the following statements : I. It is a national level platform to bring competence in overall mandi operations. II. It is a pan India platform to bring efficiency in overall mandi operations. III. It is managed by the Ministry of Commerce and Industry, GoI. How many statement/statements given above is/are correct?",
   "options": {
    "A": "Only I",
    "B": "Only II",
@@ -880,12 +876,12 @@
   "paper": "GS-MVI-08-2024",
   "q_no": 31,
   "context": null,
-  "question": "Which one of the following modern\naircrafts is based in Tezpur, Chabua\nand Jorhat Air bases?",
+  "question": "Which one of the following modern aircrafts is based in Tezpur, Chabua and Jorhat Air bases?",
   "options": {
    "A": "Rafale",
    "B": "Sukhoi-30 MKI",
    "C": "J-20 Stealth Fighters",
-   "D": "None of the above VI/TRNS/GS/I/24/3-A 7"
+   "D": "None of the above"
   },
   "answer": "B",
   "answer_text": null,
@@ -909,12 +905,12 @@
   "paper": "GS-MVI-08-2024",
   "q_no": 32,
   "context": null,
-  "question": "In regard to the Drishti-10 Starliner,\nconsider the following statements :\nI. It symbolizes the Indian Air\nForce's vision to be an\n'Atmanirbhar' force.\nII. It is the first indigenously\nmanufactured Unmanned Aerial\nVehicle (UAV)\nIII. It is developed by the Defence\nResearch and Development\nOrganization (DRDO).\nHow many statement/statements\ngiven above is/are true?\nOnly I\nOnly II\nOnly III\nll of the above",
+  "question": "In regard to the Drishti-10 Starliner, consider the following statements : I. It symbolizes the Indian Air Force's vision to be an 'Atmanirbhar' force. II. It is the first indigenously manufactured Unmanned Aerial Vehicle (UAV) III. It is developed by the Defence Research and Development Organization (DRDO). How many statement/statements given above is/are true?",
   "options": {
-   "A": "",
-   "B": "",
-   "C": "",
-   "D": ""
+   "A": "Only I",
+   "B": "Only II",
+   "C": "Only III",
+   "D": "ll of the above"
   },
   "answer": "B",
   "answer_text": null,
@@ -927,13 +923,8 @@
   "subject": "",
   "topic": "",
   "subtopic": "",
-  "flags": [
-   "options_incomplete",
-   "options_repeat"
-  ],
-  "images": [
-   "images/APSC-Motor-Vehicle-Inspector-2024-GS-MVI-08-2024/q032.webp"
-  ],
+  "flags": [],
+  "images": [],
   "in_site": true
  },
  {
@@ -972,7 +963,7 @@
   "paper": "GS-MVI-08-2024",
   "q_no": 34,
   "context": null,
-  "question": "In regard to PRATUSH telescope,\nconsider the following statements :\nI. It is developed by the Indian\nSpace Research Organization\n(ISRO).\nII. It is designed to uncover the\ncosmic dawn of the universe\nanswering when the first stars\nformed.\nHow many statement/statements\ngiven above is/are true?",
+  "question": "In regard to PRATUSH telescope, consider the following statements : I. It is developed by the Indian Space Research Organization (ISRO). II. It is designed to uncover the cosmic dawn of the universe answering when the first stars formed. How many statement/statements given above is/are true?",
   "options": {
    "A": "Only I",
    "B": "Only II",
@@ -1001,7 +992,7 @@
   "paper": "GS-MVI-08-2024",
   "q_no": 35,
   "context": null,
-  "question": "The annual 'Exercise Poorvi Akash'\nis conducted by",
+  "question": "The annual 'Exercise Poorvi Akash' is conducted by",
   "options": {
    "A": "Eastern Air Command",
    "B": "Northeastern Air Command",
@@ -1030,7 +1021,7 @@
   "paper": "GS-MVI-08-2024",
   "q_no": 36,
   "context": null,
-  "question": "The government has recently\nlaunched the Mission LiFE. The\nMission LiFE stands for",
+  "question": "The government has recently launched the Mission LiFE. The Mission LiFE stands for",
   "options": {
    "A": "Mission Lifestyle for Environment",
    "B": "Mission Lifestyle for Eco- Tourism",
@@ -1059,7 +1050,7 @@
   "paper": "GS-MVI-08-2024",
   "q_no": 37,
   "context": null,
-  "question": "Which of the following Ministries/\nDepartments has launched the\ncentrally sponsored scheme\n'Operation Greens'?",
+  "question": "Which of the following Ministries/ Departments has launched the centrally sponsored scheme 'Operation Greens'?",
   "options": {
    "A": "Ministry of Environment and Forest",
    "B": "Department of Forest and Wildlife",
@@ -1088,12 +1079,12 @@
   "paper": "GS-MVI-08-2024",
   "q_no": 38,
   "context": null,
-  "question": "The National Centre for Good\nGovernance (NCGG) has been\ncollaborating with Bangladesh,\nGambia and the Republic of\nTanzania. The NCGG functions as an\nautonomous institution under the",
+  "question": "The National Centre for Good Governance (NCGG) has been collaborating with Bangladesh, Gambia and the Republic of Tanzania. The NCGG functions as an autonomous institution under the",
   "options": {
    "A": "Ministry of Personnel, Public Grievances and Pensions",
    "B": "Ministry JO Public Administration",
    "C": "Ministry of Foreign Affairs",
-   "D": "Ministry of Home Affairs VI/TRNS/GS/I/24/3-A"
+   "D": "Ministry of Home Affairs"
   },
   "answer": "A",
   "answer_text": null,
@@ -1117,7 +1108,7 @@
   "paper": "GS-MVI-08-2024",
   "q_no": 39,
   "context": null,
-  "question": "The debate on granting Special\nCategory Status (SCS) to States is in\nthe news. In this regard, consider\nthe following statements :\nI. The Fourth Finance\nCommission in 1969 for the\nfirst time recommended the\nintroduction of SCS.\nII. The SCS States enjoy a\nsignificant concession on\nexcise, customs duties, income\ntax and corporate tax.\nHow many statement/statements\ngiven above is/are correct?",
+  "question": "The debate on granting Special Category Status (SCS) to States is in the news. In this regard, consider the following statements : I. The Fourth Finance Commission in 1969 for the first time recommended the introduction of SCS. II. The SCS States enjoy a significant concession on excise, customs duties, income tax and corporate tax. How many statement/statements given above is/are correct?",
   "options": {
    "A": "Only I",
    "B": "Only II",
@@ -1146,9 +1137,9 @@
   "paper": "GS-MVI-08-2024",
   "q_no": 40,
   "context": null,
-  "question": "A 'Lame-Duck' in the Indian\nParliament is the one, who",
+  "question": "A 'Lame-Duck' in the Indian Parliament is the one, who",
   "options": {
-   "A": "gets expelled from his/her political party due to anti- defection laws",
+   "A": "gets expelled from his/her political party due to anti-defection laws",
    "B": "never asks a question throughout the parliamentary session",
    "C": "gets expelled from the parliamentary proceedings",
    "D": "fails to get re-elected to the new Lok Sabha"
@@ -1175,12 +1166,12 @@
   "paper": "GS-MVI-08-2024",
   "q_no": 41,
   "context": null,
-  "question": "Who among the following\nConstituent Assembly members\ndubbed the Drafting Committee' as\n'Drifting Committee?",
+  "question": "Who among the following Constituent Assembly members dubbed the Drafting Committee' as 'Drifting Committee?",
   "options": {
    "A": "Alladi Krishnaswami Ayyangar",
    "B": "N. Gopalaswami Ayyangar",
    "C": "Nazeeruddin Ahmed",
-   "D": "DD. P. Khaitan"
+   "D": "D. P. Khaitan"
   },
   "answer": "C",
   "answer_text": null,
@@ -1204,12 +1195,12 @@
   "paper": "GS-MVI-08-2024",
   "q_no": 42,
   "context": null,
-  "question": "Which of the following is not a\nconstitutional body?\nNITI Aayog\nElection Commission of India\nGoods and Services Tax Council\nMetropolitan Planning\nCommittee",
+  "question": "Which of the following is not a constitutional body?",
   "options": {
-   "A": "",
-   "B": "",
-   "C": "",
-   "D": ""
+   "A": "NITI Aayog",
+   "B": "Election Commission of India",
+   "C": "Goods and Services Tax Council",
+   "D": "Metropolitan Planning Committee"
   },
   "answer": "A",
   "answer_text": null,
@@ -1222,13 +1213,8 @@
   "subject": "",
   "topic": "",
   "subtopic": "",
-  "flags": [
-   "options_incomplete",
-   "options_repeat"
-  ],
-  "images": [
-   "images/APSC-Motor-Vehicle-Inspector-2024-GS-MVI-08-2024/q042.webp"
-  ],
+  "flags": [],
+  "images": [],
   "in_site": true
  },
  {
@@ -1238,12 +1224,12 @@
   "paper": "GS-MVI-08-2024",
   "q_no": 43,
   "context": null,
-  "question": "Pick the correct option to complete\nthe list given below :\nUbuntu, Solus, Lubuntu, Manjaro,...",
+  "question": "Pick the correct option to complete the list given below :",
   "options": {
-   "A": "Solaris",
-   "B": "Fedora",
-   "C": "Ruby",
-   "D": "Delphi"
+   "A": "Ubuntu, Solus, Lubuntu, Manjaro, ...",
+   "B": "Solaris",
+   "C": "Fedora",
+   "D": "Ruby Delphi"
   },
   "answer": "B",
   "answer_text": null,
@@ -1267,7 +1253,7 @@
   "paper": "GS-MVI-08-2024",
   "q_no": 44,
   "context": null,
-  "question": "Pick the correct option to fill up the\nblank in the following sentence :\nIf Konark Sun Temple is to Eastern\nGanga Dynasty, then Arulmigu\nMeenakshi Sundareswarar Temple is\nto",
+  "question": "Pick the correct option to fill up the blank in the following sentence : If Konark Sun Temple is to Eastern Ganga Dynasty, then Arulmigu Meenakshi Sundareswarar Temple is to",
   "options": {
    "A": "Pala dynasty",
    "B": "Chola dynasty",
@@ -1296,7 +1282,7 @@
   "paper": "GS-MVI-08-2024",
   "q_no": 45,
   "context": null,
-  "question": "Pick the next number in the list from\nthe given options :\n3,5,9, 17,",
+  "question": "Pick the next number in the list from the given options : 3,5,9, 17,",
   "options": {
    "A": "30",
    "B": "31",
@@ -1325,12 +1311,12 @@
   "paper": "GS-MVI-08-2024",
   "q_no": 46,
   "context": null,
-  "question": "Pick the correct option to complete\nthe list given below :",
+  "question": "Pick the correct option to complete the list given below : AN, CP, ER, GT,",
   "options": {
-   "A": "N, CP, ER, GT,",
-   "B": "IV HU",
-   "C": "JW MZ",
-   "D": "VI/TRNS/GS/I/24/3-A 9"
+   "A": "IV",
+   "B": "HU",
+   "C": "JW",
+   "D": "MZ"
   },
   "answer": "A",
   "answer_text": null,
@@ -1383,7 +1369,7 @@
   "paper": "GS-MVI-08-2024",
   "q_no": 48,
   "context": null,
-  "question": "In the following question, there is a\nstatement followed by two\nconclusions. Choose the correct\noption regarding the conclusions :\nStatement :\nAll physicists are good in\nmathematics. Radhika is good in\nmathematics.\nConclusions :\n(i)Radhika is a physicist.\n(ii) She is interested in physics.",
+  "question": "In the following question, there is a statement followed by two conclusions. Choose the correct option regarding the conclusions : Statement : All physicists are good in mathematics. Radhika is good in mathematics. Conclusions :\n(i)Radhika is a physicist.\n(ii) She is interested in physics.",
   "options": {
    "A": "Only the Conclusion (i) follows",
    "B": "Only the Conclusion (ii) follows",
@@ -1412,12 +1398,12 @@
   "paper": "GS-MVI-08-2024",
   "q_no": 49,
   "context": null,
-  "question": "The daily sale and profit statement\nin respect of a shop owner for five\nconsecutive days has been displayed\nin the table below. Study the table\nand pick up the right option for the\ngiven question :\nDate Daily Sale Daily Profit Made\n(in INR)\t(in INR)\n22/6 4,000\t3,000\n23/6 5,000\t2,500\n24/6 3,000\t1,500\n25/6 6,000\t3,000\n26/6 6,000\t3,500\nWhich one was the most profitable\nday for the shop owner?\n22/6\t24/6\n25/6\t)26/6",
+  "question": "The daily sale and profit statement in respect of a shop owner for five consecutive days has been displayed in the table below. Study the table and pick up the right option for the given question : Date Daily Sale Daily Profit Made (in INR) (in INR) 22/6 4,000 3,000 23/6 5,000 2,500 24/6 3,000 1,500 25/6 6,000 3,000 26/6 6,000 3,500",
   "options": {
-   "A": "",
-   "B": "",
-   "C": "",
-   "D": ""
+   "A": "Which one was the most profitable",
+   "B": "day for the shop owner?",
+   "C": "22/6 24/6",
+   "D": "25/6 )26/6"
   },
   "answer": "A",
   "answer_text": null,
@@ -1431,13 +1417,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete",
-   "options_repeat",
-   "layout"
+   "math"
   ],
-  "images": [
-   "images/APSC-Motor-Vehicle-Inspector-2024-GS-MVI-08-2024/q049.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -1447,7 +1429,7 @@
   "paper": "GS-MVI-08-2024",
   "q_no": 50,
   "context": null,
-  "question": "If the word BEAR is coded as 26,\nthen what should be the code for\nDEAR?",
+  "question": "If the word BEAR is coded as 26, then what should be the code for DEAR?",
   "options": {
    "A": "25",
    "B": "28",
@@ -1476,12 +1458,12 @@
   "paper": "GS-MVI-08-2024",
   "q_no": 51,
   "context": null,
-  "question": "A car is moving from a location A to\nthe location B, which are separated\nby a distance of 100 km. The car\ntravels the first 20 km at an average\nspeed of 20 km/hour, next 60 km at\nan average speed of 30 km/hour and\nthe last 20 km at an average speed\nof 40 km/hour. The average speed of\nthe car for the entire stretch of the\njourney up to first decimal place is\n26·2 km/hour\n28. 6 km/hour\n30·0 km/hour\n31·3 km/hour",
+  "question": "A car is moving from a location A to the location B, which are separated by a distance of 100 km. The car travels the first 20 km at an average speed of 20 km/hour, next 60 km at an average speed of 30 km/hour and the last 20 km at an average speed of 40 km/hour. The average speed of the car for the entire stretch of the journey up to first decimal place is",
   "options": {
-   "A": "",
-   "B": "",
-   "C": "",
-   "D": ""
+   "A": "26·2 km/hour",
+   "B": "28.6 km/hour",
+   "C": "30·0 km/hour",
+   "D": "31·3 km/hour"
   },
   "answer": "B",
   "answer_text": null,
@@ -1494,13 +1476,8 @@
   "subject": "",
   "topic": "",
   "subtopic": "",
-  "flags": [
-   "options_incomplete",
-   "options_repeat"
-  ],
-  "images": [
-   "images/APSC-Motor-Vehicle-Inspector-2024-GS-MVI-08-2024/q051.webp"
-  ],
+  "flags": [],
+  "images": [],
   "in_site": true
  },
  {
@@ -1510,7 +1487,7 @@
   "paper": "GS-MVI-08-2024",
   "q_no": 52,
   "context": null,
-  "question": "From the given options, select the\nword pair in which two words are\nrelated in the same way as the two\nwords in the given word pair :\nVirus : Covid 19",
+  "question": "From the given options, select the word pair in which two words are related in the same way as the two words in the given word pair : Virus : Covid 19",
   "options": {
    "A": "Bacteria : Measles",
    "B": "Fungus : Candidiasis",
@@ -1539,12 +1516,12 @@
   "paper": "GS-MVI-08-2024",
   "q_no": 53,
   "context": null,
-  "question": "Ram and Shyam are two siblings.\nMeera is Shyam's daughter. Meera's\npaternal grandmother is Narmada\nand Prakash is Narmada's youngest\nson. How is Meera related to\nPrakash?",
+  "question": "Ram and Shyam are two siblings. Meera is Shyam's daughter. Meera's paternal grandmother is Narmada and Prakash is Narmada's youngest son. How is Meera related to Prakash?",
   "options": {
    "A": "No relation",
    "B": "Sister",
-   "C": "Sister-in-law",
-   "D": "Niece VI/TRNS/GS/I/24/3-A Directions (For Q. Nos. 54 to 56) : Fill in the blanks with appropriate preposition."
+   "C": "Sister-in-law Niece",
+   "D": "Directions (For Q. Nos. 54 to 56) : Fill in the blanks with appropriate preposition."
   },
   "answer": "D",
   "answer_text": null,
@@ -1568,12 +1545,12 @@
   "paper": "GS-MVI-08-2024",
   "q_no": 54,
   "context": null,
-  "question": "I have a meeting _ _ 10 a.m.\non\tat\nin\tfor",
+  "question": "I have a meeting _ _ 10 a.m.",
   "options": {
-   "A": "",
-   "B": "",
-   "C": "",
-   "D": ""
+   "A": "on",
+   "B": "at",
+   "C": "in",
+   "D": "for"
   },
   "answer": "B",
   "answer_text": null,
@@ -1586,13 +1563,8 @@
   "subject": "",
   "topic": "",
   "subtopic": "",
-  "flags": [
-   "options_incomplete",
-   "options_repeat"
-  ],
-  "images": [
-   "images/APSC-Motor-Vehicle-Inspector-2024-GS-MVI-08-2024/q054.webp"
-  ],
+  "flags": [],
+  "images": [],
   "in_site": true
  },
  {
@@ -1602,13 +1574,8 @@
   "paper": "GS-MVI-08-2024",
   "q_no": 55,
   "context": null,
-  "question": "His professional ability proves that\nhe is cut for this job.\nout\tup\ndown\toff",
-  "options": {
-   "A": "",
-   "B": "",
-   "C": "",
-   "D": ""
-  },
+  "question": "His professional ability proves that he is cut for this job.\n(A) out up ) down off",
+  "options": {},
   "answer": "A",
   "answer_text": null,
   "answer_note": null,
@@ -1621,8 +1588,7 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete",
-   "options_repeat"
+   "options_incomplete"
   ],
   "images": [
    "images/APSC-Motor-Vehicle-Inspector-2024-GS-MVI-08-2024/q055.webp"
@@ -1636,13 +1602,8 @@
   "paper": "GS-MVI-08-2024",
   "q_no": 56,
   "context": null,
-  "question": "Now government servants have the\nday\tevery Saturday.\nout\t(of\noff\tsince\nDirections (For Q. Nos. 57 and 58) : Fill in\nthe blanks with appropriate words.",
-  "options": {
-   "A": "",
-   "B": "",
-   "C": "",
-   "D": ""
-  },
+  "question": "Now government servants have the day every Saturday.\n(A) out : (of ) off (D) since\nDirections (For Q. Nos. 57 and 58) : Fill in the blanks with appropriate words.",
+  "options": {},
   "answer": "C",
   "answer_text": null,
   "answer_note": null,
@@ -1655,8 +1616,7 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete",
-   "options_repeat"
+   "options_incomplete"
   ],
   "images": [
    "images/APSC-Motor-Vehicle-Inspector-2024-GS-MVI-08-2024/q056.webp"
@@ -1670,13 +1630,8 @@
   "paper": "GS-MVI-08-2024",
   "q_no": 57,
   "context": null,
-  "question": "One worry all the time. It leads\nto serious health problems.\nshould\tcouldn't\nmay not should not",
-  "options": {
-   "A": "",
-   "B": "",
-   "C": "",
-   "D": ""
-  },
+  "question": "One worry all the time. It leads to serious health problems.\n(A) should : couldn't ) may not should not",
+  "options": {},
   "answer": "D",
   "answer_text": null,
   "answer_note": null,
@@ -1689,8 +1644,7 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete",
-   "options_repeat"
+   "options_incomplete"
   ],
   "images": [
    "images/APSC-Motor-Vehicle-Inspector-2024-GS-MVI-08-2024/q057.webp"
@@ -1704,13 +1658,8 @@
   "paper": "GS-MVI-08-2024",
   "q_no": 58,
   "context": null,
-  "question": "You\tto finish this on time\nbecause you have no choice.\nmay have\tcould have\nhave\tneedn't\nDirections (For Q. Nos. 59 and 60) : Fill in\nthe blanks with appropriate question tag.",
-  "options": {
-   "A": "",
-   "B": "",
-   "C": "",
-   "D": ""
-  },
+  "question": "You to finish this on time because you have no choice.\n(A) may have (B) could have have (D) needn't\nDirections (For Q. Nos. 59 and 60) : Fill in the blanks with appropriate question tag.",
+  "options": {},
   "answer": "C",
   "answer_text": null,
   "answer_note": null,
@@ -1723,8 +1672,7 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete",
-   "options_repeat"
+   "options_incomplete"
   ],
   "images": [
    "images/APSC-Motor-Vehicle-Inspector-2024-GS-MVI-08-2024/q058.webp"
@@ -1738,13 +1686,8 @@
   "paper": "GS-MVI-08-2024",
   "q_no": 59,
   "context": null,
-  "question": "You are free,\nisn't it? are you?\naren't you? does he?",
-  "options": {
-   "A": "",
-   "B": "",
-   "C": "",
-   "D": ""
-  },
+  "question": "You are free,\n(A) isn't it? are you?\n(C) aren't you? (D) does he?",
+  "options": {},
   "answer": "C",
   "answer_text": null,
   "answer_note": null,
@@ -1757,8 +1700,7 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete",
-   "options_repeat"
+   "options_incomplete"
   ],
   "images": [
    "images/APSC-Motor-Vehicle-Inspector-2024-GS-MVI-08-2024/q059.webp"
@@ -1772,12 +1714,12 @@
   "paper": "GS-MVI-08-2024",
   "q_no": 60,
   "context": null,
-  "question": "You are not busy,.",
+  "question": "You are not busy,.\n(A) are you? (B) isn't it? () does he? (D) aren't you?",
   "options": {
-   "A": "are you?",
-   "B": "isn't it?",
-   "C": "does he? Directions (For of the sentences voice. Select same sentence",
-   "D": "aren't you? Q. Nos. 61 and 62) : Each below is in active/passive the one which expresses the in passive/active voice."
+   "A": "Directions (For Q. Nos. 61 and 62) : Each",
+   "B": "of the sentences below is in active/passive",
+   "C": "voice. Select the one which expresses the",
+   "D": "same sentence in passive/active voice."
   },
   "answer": "A",
   "answer_text": null,
@@ -1801,7 +1743,7 @@
   "paper": "GS-MVI-08-2024",
   "q_no": 61,
   "context": null,
-  "question": "We must endure what we cannot\ncure.",
+  "question": "We must endure what we cannot cure.",
   "options": {
    "A": "What we cure must be endured.",
    "B": "What cannot be cured must be endured.",
@@ -1830,12 +1772,12 @@
   "paper": "GS-MVI-08-2024",
   "q_no": 62,
   "context": null,
-  "question": "Gandhiji started the Quit India\nMovement in 1942.",
+  "question": "Gandhiji started the Quit India Movement in 1942.",
   "options": {
-   "A": "The Quit India Movement was started by Gandhiji in 1942.",
-   "B": "The Quit India Movement has been started by Gandhiji in 1942.",
-   "C": "The Quit India Movement had been started by Gandhiji in 1942.",
-   "D": "The Quit India Movement started by Gandhiji in 1942. Directions (For Q. Nos. 63 and 64) : In the following sentences, choose the word opposite in meaning to the underlined word."
+   "A": "The Quit India Movement was started by Gandhiji in 1942. (The Quit India Movement has been started by Gandhiji in 1942.",
+   "B": "The Quit India Movement had been started by Gandhiji in 1942.",
+   "C": "The Quit India Movement started by Gandhiji in 1942.",
+   "D": "Directions (For Q. Nos. 63 and 64) : In the following sentences, choose the word opposite in meaning to the underlined word."
   },
   "answer": "A",
   "answer_text": null,
@@ -1859,13 +1801,8 @@
   "paper": "GS-MVI-08-2024",
   "q_no": 63,
   "context": null,
-  "question": "At his success in the examination,\nhe felt elated.\nexultant\tdejected\nresting\tjubilant",
-  "options": {
-   "A": "",
-   "B": "",
-   "C": "",
-   "D": ""
-  },
+  "question": "At his success in the examination, he felt elated.\n(A) exultant (B) dejected\n(C) resting jubilant",
+  "options": {},
   "answer": "B",
   "answer_text": null,
   "answer_note": null,
@@ -1878,8 +1815,7 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete",
-   "options_repeat"
+   "options_incomplete"
   ],
   "images": [
    "images/APSC-Motor-Vehicle-Inspector-2024-GS-MVI-08-2024/q063.webp"
@@ -1893,12 +1829,12 @@
   "paper": "GS-MVI-08-2024",
   "q_no": 64,
   "context": null,
-  "question": "There are no permanent adversaries\nin politics.",
+  "question": "There are no permanent adversaries in politics.",
   "options": {
    "A": "associates",
    "B": "allies",
-   "C": "collaborators",
-   "D": "partners VI/TRNS/GS/I/24/3-A 11 Directions (For Q. Nos. 65 and 66) : Fill in the blanks with the most suitable alternative given below."
+   "C": "collaborators (D) partners",
+   "D": "Directions (For Q. Nos. 65 and 66) : Fill in the blanks with the most suitable alternative given below."
   },
   "answer": "B",
   "answer_text": null,
@@ -1922,12 +1858,12 @@
   "paper": "GS-MVI-08-2024",
   "q_no": 65,
   "context": null,
-  "question": "The volcanic\twas the cause of\ngreat devastation.\noutburst\teruption\nerosion\tmovement",
+  "question": "The volcanic was the cause of great devastation.",
   "options": {
-   "A": "",
-   "B": "",
-   "C": "",
-   "D": ""
+   "A": "outburst",
+   "B": "eruption",
+   "C": "erosion",
+   "D": "movement"
   },
   "answer": "B",
   "answer_text": null,
@@ -1940,13 +1876,8 @@
   "subject": "",
   "topic": "",
   "subtopic": "",
-  "flags": [
-   "options_incomplete",
-   "options_repeat"
-  ],
-  "images": [
-   "images/APSC-Motor-Vehicle-Inspector-2024-GS-MVI-08-2024/q065.webp"
-  ],
+  "flags": [],
+  "images": [],
   "in_site": true
  },
  {
@@ -1956,12 +1887,12 @@
   "paper": "GS-MVI-08-2024",
   "q_no": 66,
   "context": null,
-  "question": "Since one cannot read every book,\none should be content with making a\nselection.",
+  "question": "Since one cannot read every book, one should be content with making a\nselection.\n(A) normal (B) standard\n(C) moderate judicious",
   "options": {
-   "A": "normal",
-   "B": "standard",
-   "C": "moderate judicious",
-   "D": "Directions (For Q. Nos. 67 and 68) : Choose the alternative which best expresses the meaning of the idiom/phrase of the underlined words."
+   "A": "Directions (For Q. Nos. 67 and 68) : Choose",
+   "B": "the alternative which best expresses the",
+   "C": "meaning of the idiom/phrase of the",
+   "D": "underlined words."
   },
   "answer": "D",
   "answer_text": null,
@@ -2043,7 +1974,7 @@
   "paper": "GS-MVI-08-2024",
   "q_no": 69,
   "context": null,
-  "question": "Who was the first Assamese\nrecipient of Sahitya Akademi Award?",
+  "question": "Who was the first Assamese recipient of Sahitya Akademi Award?",
   "options": {
    "A": "Dimbeswar Neog",
    "B": "Jatindra Nath Duwara",
@@ -2072,7 +2003,7 @@
   "paper": "GS-MVI-08-2024",
   "q_no": 70,
   "context": null,
-  "question": "Who among the following artists has\nbeen selected as Fellow of Sangeet\nNatak Akademi?",
+  "question": "Who among the following artists has been selected as Fellow of Sangeet Natak Akademi?",
   "options": {
    "A": "Sharodi Saikia",
    "B": "Gobinda Saikia",
@@ -2101,12 +2032,12 @@
   "paper": "GS-MVI-08-2024",
   "q_no": 71,
   "context": null,
-  "question": "The Assamese book of fiction,\nAshanta Electron was authored by\nParag Chaliha\nSaurabh Kumar Chaliha\nBhabendra Nath Saikia\n(D)Lakshmi Nandan Bora",
+  "question": "The Assamese book of fiction, Ashanta Electron was authored by",
   "options": {
-   "A": "",
-   "B": "",
-   "C": "",
-   "D": ""
+   "A": "Parag Chaliha",
+   "B": "Saurabh Kumar Chaliha",
+   "C": "Bhabendra Nath Saikia",
+   "D": "Lakshmi Nandan Bora"
   },
   "answer": "B",
   "answer_text": null,
@@ -2119,13 +2050,8 @@
   "subject": "",
   "topic": "",
   "subtopic": "",
-  "flags": [
-   "options_incomplete",
-   "options_repeat"
-  ],
-  "images": [
-   "images/APSC-Motor-Vehicle-Inspector-2024-GS-MVI-08-2024/q071.webp"
-  ],
+  "flags": [],
+  "images": [],
   "in_site": true
  },
  {
@@ -2135,7 +2061,7 @@
   "paper": "GS-MVI-08-2024",
   "q_no": 72,
   "context": null,
-  "question": "A former parliamentarian from\nAssam authored the book, The Red\nRiver and the Blue Hills. Who was\nthe parliamentarian?",
+  "question": "A former parliamentarian from Assam authored the book, The Red River and the Blue Hills. Who was the parliamentarian?",
   "options": {
    "A": "Hem Barua",
    "B": "Dinesh Chandra Goswami",
@@ -2164,12 +2090,12 @@
   "paper": "GS-MVI-08-2024",
   "q_no": 73,
   "context": null,
-  "question": "The agricultural festival, Mopin\nFestival of Arunachal Pradesh is\ncelebrated by which of the following\ntribes?",
+  "question": "The agricultural festival, Mopin Festival of Arunachal Pradesh is celebrated by which of the following tribes?",
   "options": {
    "A": "Galo",
    "B": "Nyishi",
    "C": "Adi",
-   "D": "Nocte VI/TRNS/GS/I/24/3-A 12"
+   "D": "Nocte"
   },
   "answer": "A",
   "answer_text": null,
@@ -2193,12 +2119,12 @@
   "paper": "GS-MVI-08-2024",
   "q_no": 74,
   "context": null,
-  "question": "One of the seven days in Rongali\nBihu is observed as\nMukoli Bihu\nChotal Bihu\nBhakat Bihu\nGosai Bihu",
+  "question": "One of the seven days in Rongali Bihu is observed as",
   "options": {
-   "A": "",
-   "B": "",
-   "C": "",
-   "D": ""
+   "A": "Mukoli Bihu",
+   "B": "Chotal Bihu",
+   "C": "Bhakat Bihu",
+   "D": "Gosai Bihu"
   },
   "answer": "D",
   "answer_text": null,
@@ -2211,13 +2137,8 @@
   "subject": "",
   "topic": "",
   "subtopic": "",
-  "flags": [
-   "options_incomplete",
-   "options_repeat"
-  ],
-  "images": [
-   "images/APSC-Motor-Vehicle-Inspector-2024-GS-MVI-08-2024/q074.webp"
-  ],
+  "flags": [],
+  "images": [],
   "in_site": true
  },
  {
@@ -2227,7 +2148,7 @@
   "paper": "GS-MVI-08-2024",
   "q_no": 75,
   "context": null,
-  "question": "Which Ahom king invited Bihu\ndancers to perform in the field of\nRanghar in Sivsagar?",
+  "question": "Which Ahom king invited Bihu dancers to perform in the field of Ranghar in Sivsagar?",
   "options": {
    "A": "Rudra Singha",
    "B": "Suhungmung",
@@ -2256,7 +2177,7 @@
   "paper": "GS-MVI-08-2024",
   "q_no": 76,
   "context": null,
-  "question": "UNESCO has recognized which of\nthe following as an intangible\ncultural heritage of the world?",
+  "question": "UNESCO has recognized which of the following as an intangible cultural heritage of the world?",
   "options": {
    "A": "Nongkrem dance of Meghalaya",
    "B": "Sankirtana of Manipur",
@@ -2285,7 +2206,7 @@
   "paper": "GS-MVI-08-2024",
   "q_no": 77,
   "context": null,
-  "question": "Who was the first Secretary of the\nAssam Sahitya Sabha?",
+  "question": "Who was the first Secretary of the Assam Sahitya Sabha?",
   "options": {
    "A": "Benudhar Rajkhowa",
    "B": "Sarat Chandra Goswami",
@@ -2314,7 +2235,7 @@
   "paper": "GS-MVI-08-2024",
   "q_no": 78,
   "context": null,
-  "question": "The first Assamese sonnet,\nPriyotomar Sithi was written by",
+  "question": "The first Assamese sonnet, Priyotomar Sithi was written by",
   "options": {
    "A": "Hemchandra Goswami",
    "B": "Hemchandra Barua",
@@ -2343,7 +2264,7 @@
   "paper": "GS-MVI-08-2024",
   "q_no": 79,
   "context": null,
-  "question": "The logo of the Assam Sahitya Sabha\nwas designed by",
+  "question": "The logo of the Assam Sahitya Sabha was designed by",
   "options": {
    "A": "Sobha Brahma",
    "B": "Jugal Das",
@@ -2372,7 +2293,7 @@
   "paper": "GS-MVI-08-2024",
   "q_no": 80,
   "context": null,
-  "question": "Assamese, Its Formation and\nDevelopment is a doctoral\ndissertation written by",
+  "question": "Assamese, Its Formation and Development is a doctoral dissertation written by",
   "options": {
    "A": "Dr. Birinchi Kumar Barua",
    "B": "Dr. Surya Kumar Bhuyan",
@@ -2401,7 +2322,7 @@
   "paper": "GS-MVI-08-2024",
   "q_no": 81,
   "context": null,
-  "question": "Dr. Bhupen Hazarika had completed\nhis PhD. in Mass Communication\nfrom Columbia University. What was\nhis topic?",
+  "question": "Dr. Bhupen Hazarika had completed his PhD. in Mass Communication from Columbia University. What was his topic?",
   "options": {
    "A": "Mass Communication and Education",
    "B": "Music and Education in India",
@@ -2430,12 +2351,12 @@
   "paper": "GS-MVI-08-2024",
   "q_no": 82,
   "context": null,
-  "question": "Who was the first Justice of the\nSupreme Court from Assam?",
+  "question": "Who was the first Justice of the Supreme Court from Assam?",
   "options": {
    "A": "Justice Ranjan Gogoi",
    "B": "Justice S. N. Phukan",
    "C": "Justice Dambarudhar Pathak",
-   "D": "Justice Parbati Kumar Goswami VI/TRNS/GS/I/24/3-A 13"
+   "D": "Justice Parbati Kumar Goswami"
   },
   "answer": "D",
   "answer_text": null,
@@ -2459,12 +2380,12 @@
   "paper": "GS-MVI-08-2024",
   "q_no": 83,
   "context": null,
-  "question": "Match the Book with its Author from\nthe table below :\nAuthors\tBooks\na. Atul Chandra 1. Kathanibari\nHazarika\tGhat\nb. H. K. Barpujari 2. Monchalekha\nc. Mahim Bora\t3. The Compre-\nhensive History\nof Assam\nd. Arupa Patangia 4. Mariam Astin\nKalita\tAthaba Hira\nBarua\nSelect the correct answer using the\ncodes given below.",
+  "question": "Match the Book with its Author from the table below : Authors Books\nList-I:\n  a. Atul Chandra Hazarika\n  b. H. K. Barpujari\n  c. Mahim Bora\n  d. Arupa Patangia Kalita\nList-II:\n  1. Kathanibari Ghat\n  2. Monchalekha\n  3. The Compre-hensive History of Assam\n  4. Mariam Astin Athaba Hira Barua\nSelect the correct answer using the codes given below.",
   "options": {
-   "A": "a b c d 2 3 1 4",
-   "B": "a b c d 1 4 2 3",
-   "C": "a b c d 4 3 2 1",
-   "D": "a b c d 3 2 4 1"
+   "A": "a-2, b-3, c-1, d-4",
+   "B": "a-1, b-4, c-2, d-3",
+   "C": "a-4, b-3, c-2, d-1",
+   "D": "a-3, b-2, c-4, d-1"
   },
   "answer": "A",
   "answer_text": null,
@@ -2477,12 +2398,9 @@
   "subject": "",
   "topic": "",
   "subtopic": "",
-  "flags": [
-   "layout"
-  ],
-  "images": [
-   "images/APSC-Motor-Vehicle-Inspector-2024-GS-MVI-08-2024/q083.webp"
-  ],
+  "match": true,
+  "flags": [],
+  "images": [],
   "in_site": true
  },
  {
@@ -2492,7 +2410,7 @@
   "paper": "GS-MVI-08-2024",
   "q_no": 84,
   "context": null,
-  "question": "In an examination, 80% of the\nstudents passed in Mathematics and\n70% passed in English, while 10%\nstudents failed in both the subjects.\nIf 360 students passed in both the\nsubjects, find the total number of\nstudents who appeared in the\nexamination.",
+  "question": "In an examination, 80% of the students passed in Mathematics and 70% passed in English, while 10% students failed in both the subjects. If 360 students passed in both the subjects, find the total number of students who appeared in the examination.",
   "options": {
    "A": "400",
    "B": "600",
@@ -2521,7 +2439,7 @@
   "paper": "GS-MVI-08-2024",
   "q_no": 85,
   "context": null,
-  "question": "Mohan ranks twenty-first in a class\nof 65 students. What would be his\n(Mohan's) rank if the lowest\ncandidate is assigned rank 1?",
+  "question": "Mohan ranks twenty-first in a class of 65 students. What would be his (Mohan's) rank if the lowest candidate is assigned rank 1?",
   "options": {
    "A": "44th",
    "B": "45th",
@@ -2550,12 +2468,12 @@
   "paper": "GS-MVI-08-2024",
   "q_no": 86,
   "context": null,
-  "question": "Which of the following was the\nreason for calling off the Non-\nCooperation Movement by Gandhiji?\nPressure from the British\nGovernment\n(B)Second Round Table Conference\nGandhiji's arrest\nChauri Chaura incident",
+  "question": "Which of the following was the\nreason for calling off the Non- Cooperation Movement by Gandhiji?",
   "options": {
-   "A": "",
-   "B": "",
-   "C": "",
-   "D": ""
+   "A": "Pressure from the British Government",
+   "B": "Second Round Table Conference",
+   "C": "Gandhiji's arrest",
+   "D": "Chauri Chaura incident"
   },
   "answer": "D",
   "answer_text": null,
@@ -2568,13 +2486,8 @@
   "subject": "",
   "topic": "",
   "subtopic": "",
-  "flags": [
-   "options_incomplete",
-   "options_repeat"
-  ],
-  "images": [
-   "images/APSC-Motor-Vehicle-Inspector-2024-GS-MVI-08-2024/q086.webp"
-  ],
+  "flags": [],
+  "images": [],
   "in_site": true
  },
  {
@@ -2584,7 +2497,7 @@
   "paper": "GS-MVI-08-2024",
   "q_no": 87,
   "context": null,
-  "question": "What is the other name of the Sir\nGarfield Sobers Trophy?",
+  "question": "What is the other name of the Sir Garfield Sobers Trophy?",
   "options": {
    "A": "ICC Cricketer of the Year Award",
    "B": "ICC Test Captain of the Year",
@@ -2613,12 +2526,12 @@
   "paper": "GS-MVI-08-2024",
   "q_no": 88,
   "context": null,
-  "question": "Which of the following is caused by\nlow power factor in the circuit?\nI. Heat damage to insulation\nII. Increased equipment size\nIII. Reduced amount of useful\npower\nIV. Voltage fluctuation\nSelect the correct answer using the\ncodes given below.\nOnly I, II and III\n(Only II and III\nOnly I and III\nll of the above\nVI/TRNS/GS/I/24/3-A",
+  "question": "Which of the following is caused by low power factor in the circuit?\nI. Heat damage to insulation\nII. Increased equipment size\nIII. Reduced amount of useful power\nIV. Voltage fluctuation\nSelect the correct answer using the\ncodes given below.",
   "options": {
-   "A": "",
-   "B": "",
-   "C": "",
-   "D": ""
+   "A": "Only I, II and III",
+   "B": "Only II and III",
+   "C": "Only I and III",
+   "D": "ll of the above"
   },
   "answer": "B",
   "answer_text": null,
@@ -2631,13 +2544,8 @@
   "subject": "",
   "topic": "",
   "subtopic": "",
-  "flags": [
-   "options_incomplete",
-   "options_repeat"
-  ],
-  "images": [
-   "images/APSC-Motor-Vehicle-Inspector-2024-GS-MVI-08-2024/q088.webp"
-  ],
+  "flags": [],
+  "images": [],
   "in_site": true
  },
  {
@@ -2647,7 +2555,7 @@
   "paper": "GS-MVI-08-2024",
   "q_no": 89,
   "context": null,
-  "question": "In 2019, which popular singer\nwas awarded the Bharat Ratna\nAward?",
+  "question": "In 2019, which popular singer was awarded the Bharat Ratna Award?",
   "options": {
    "A": "Lata Mangeshkar",
    "B": "Asha Bhosle",
@@ -2676,12 +2584,12 @@
   "paper": "GS-MVI-08-2024",
   "q_no": 90,
   "context": null,
-  "question": "What is the reason behind the bats\nflying in the dark?\nThey produce high-pitched\nsounds called ultrasonics\nThe light startles them\nThey have a perfect vision in\nthe dark\nNone of the above",
+  "question": "What is the reason behind the bats flying in the dark?",
   "options": {
-   "A": "",
-   "B": "",
-   "C": "",
-   "D": ""
+   "A": "They produce high-pitched sounds called ultrasonics",
+   "B": "The light startles them",
+   "C": "They have a perfect vision in the dark",
+   "D": "None of the above"
   },
   "answer": "A",
   "answer_text": null,
@@ -2694,13 +2602,8 @@
   "subject": "",
   "topic": "",
   "subtopic": "",
-  "flags": [
-   "options_incomplete",
-   "options_repeat"
-  ],
-  "images": [
-   "images/APSC-Motor-Vehicle-Inspector-2024-GS-MVI-08-2024/q090.webp"
-  ],
+  "flags": [],
+  "images": [],
   "in_site": true
  },
  {
@@ -2710,7 +2613,7 @@
   "paper": "GS-MVI-08-2024",
   "q_no": 91,
   "context": null,
-  "question": "Under Section 173 of the Motor\nVehicles Act, a person aggrieved by\nan award of the Tribunal can prefer\nan appeal to",
+  "question": "Under Section 173 of the Motor Vehicles Act, a person aggrieved by an award of the Tribunal can prefer an appeal to",
   "options": {
    "A": "the Supreme Court",
    "B": "the High Court",
@@ -2739,7 +2642,7 @@
   "paper": "GS-MVI-08-2024",
   "q_no": 92,
   "context": null,
-  "question": "What is the meaning of this traffic\nsymbol?",
+  "question": "What is the meaning of this traffic symbol?",
   "options": {
    "A": "Round way",
    "B": "The path ahead is winding",
@@ -2768,12 +2671,12 @@
   "paper": "GS-MVI-08-2024",
   "q_no": 93,
   "context": null,
-  "question": "What does this traffic signal mean?\nStay on the left\n(B)No further lanes; go back\nThe right side is a steep slope\nStay on the right",
+  "question": "What does this traffic signal mean?",
   "options": {
-   "A": "",
-   "B": "",
-   "C": "",
-   "D": ""
+   "A": "Stay on the left",
+   "B": "No further lanes; go back",
+   "C": "The right side is a steep slope",
+   "D": "Stay on the right"
   },
   "answer": "D",
   "answer_text": null,
@@ -2786,13 +2689,8 @@
   "subject": "",
   "topic": "",
   "subtopic": "",
-  "flags": [
-   "options_incomplete",
-   "options_repeat"
-  ],
-  "images": [
-   "images/APSC-Motor-Vehicle-Inspector-2024-GS-MVI-08-2024/q093.webp"
-  ],
+  "flags": [],
+  "images": [],
   "in_site": true
  },
  {
@@ -2802,7 +2700,7 @@
   "paper": "GS-MVI-08-2024",
   "q_no": 94,
   "context": null,
-  "question": "Christiano Ronaldo, a prolific scorer\nin football has recently confirmed\nEuro 2024 as his last European\nChampionship, has won how many\nBallon d'Or Awards?",
+  "question": "Christiano Ronaldo, a prolific scorer in football has recently confirmed Euro 2024 as his last European Championship, has won how many Ballon d'Or Awards?",
   "options": {
    "A": "",
    "B": "5",
@@ -2835,12 +2733,12 @@
   "paper": "GS-MVI-08-2024",
   "q_no": 95,
   "context": null,
-  "question": "Deepika Kumari is related to which\nof the following sports?",
+  "question": "Deepika Kumari is related to which of the following sports?\n(A) Football Cricket Archery Weightlifting Directions (For Q. Nos. 96 to 98) : In the following questions some of the sentences have errors and some are correct. Find out",
   "options": {
-   "A": "Football Cricket",
-   "B": "Archery Weightlifting",
-   "C": "VI/TRNS/GS/I/24/3-A 15 Directions (For Q. Nos. 96 to 98) : In the following questions some of the sentences have errors and some are correct. Find out which part of a sentence has an error, the number of that part is your answer. If a sentence is free from errors, then your answer is",
-   "D": ", i.e., No error."
+   "A": "which part of a sentence has an error, the",
+   "B": "number of that part is your answer. If a",
+   "C": "sentence is free from errors, then your",
+   "D": "answer is (D), i.e., No error."
   },
   "answer": "C",
   "answer_text": null,
@@ -2853,13 +2751,8 @@
   "subject": "",
   "topic": "",
   "subtopic": "",
-  "flags": [
-   "possibly_merged"
-  ],
-  "images": [
-   "images/APSC-Motor-Vehicle-Inspector-2024-GS-MVI-08-2024/q095.webp",
-   "images/APSC-Motor-Vehicle-Inspector-2024-GS-MVI-08-2024/q095-1.webp"
-  ],
+  "flags": [],
+  "images": [],
   "in_site": true
  },
  {
@@ -2968,7 +2861,7 @@
   "paper": "GS-MVI-08-2024",
   "q_no": 99,
   "context": null,
-  "question": "The 2024 calendar is perfectly\nidentical match to a calendar of a\nparticular year. Choose the right\nyear.",
+  "question": "The 2024 calendar is perfectly identical match to a calendar of a particular year. Choose the right year.",
   "options": {
    "A": "1986",
    "B": "1996",
@@ -2997,12 +2890,12 @@
   "paper": "GS-MVI-08-2024",
   "q_no": 100,
   "context": null,
-  "question": "Which organism spreads Zika virus?",
+  "question": "Which organism spreads Zika virus?\n(A) Mosquito",
   "options": {
-   "A": "Mosquito",
-   "B": "Pig",
-   "C": "Cow",
-   "D": "Bacteria in the gut SEAL VI/TRNS/GS/I/24/3-A 16 T25-575×4"
+   "A": "Pig",
+   "B": "Cow",
+   "C": "Bacteria in the gut",
+   "D": "VI/TRNS/GS/I/24/3-A 16 T25-575×4"
   },
   "answer": "A",
   "answer_text": null,
@@ -3015,8 +2908,13 @@
   "subject": "",
   "topic": "",
   "subtopic": "",
-  "flags": [],
-  "images": [],
+  "flags": [
+   "match_unverified"
+  ],
+  "images": [
+   "images/APSC-Motor-Vehicle-Inspector-2024-GS-MVI-08-2024/q100.webp",
+   "images/APSC-Motor-Vehicle-Inspector-2024-GS-MVI-08-2024/q100-1.webp"
+  ],
   "in_site": true
  }
 ]

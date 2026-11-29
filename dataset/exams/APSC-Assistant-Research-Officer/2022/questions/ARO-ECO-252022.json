@@ -1,5 +1,63 @@
 [
  {
+  "id": "APSC-Assistant-Research-Officer-2022-ARO-ECO-252022-Q001",
+  "exam": "APSC-Assistant-Research-Officer",
+  "cycle": "2022",
+  "paper": "ARO-ECO-252022",
+  "q_no": 1,
+  "context": null,
+  "question": "What is the primary focus of Economics as a branch of study?",
+  "options": {
+   "A": "Analysing consumer behaviour and preferences",
+   "B": "Studying money and financial markets",
+   "C": "Exploring government policies and regulations",
+   "D": "Analysing the allocation of scarce resources to fulfil unlimited human wants"
+  },
+  "answer": "D",
+  "answer_text": null,
+  "answer_note": null,
+  "answer_source": "official_provisional_key",
+  "has_visual": false,
+  "text_source": "ocr",
+  "page": 2,
+  "series": "A",
+  "subject": "",
+  "topic": "",
+  "subtopic": "",
+  "flags": [],
+  "images": [],
+  "in_site": true
+ },
+ {
+  "id": "APSC-Assistant-Research-Officer-2022-ARO-ECO-252022-Q002",
+  "exam": "APSC-Assistant-Research-Officer",
+  "cycle": "2022",
+  "paper": "ARO-ECO-252022",
+  "q_no": 2,
+  "context": null,
+  "question": "Which of the following countries is not a member of the Bay of Bengal Initiative for Multi-Sectoral Technical and Economic Co-operation (BIMSTEC)?",
+  "options": {
+   "A": "Sri Lanka",
+   "B": "Myanmar",
+   "C": "Maldives",
+   "D": "Thailand"
+  },
+  "answer": "C",
+  "answer_text": null,
+  "answer_note": null,
+  "answer_source": "official_provisional_key",
+  "has_visual": false,
+  "text_source": "ocr",
+  "page": 2,
+  "series": "A",
+  "subject": "",
+  "topic": "",
+  "subtopic": "",
+  "flags": [],
+  "images": [],
+  "in_site": true
+ },
+ {
   "id": "APSC-Assistant-Research-Officer-2022-ARO-ECO-252022-Q003",
   "exam": "APSC-Assistant-Research-Officer",
   "cycle": "2022",
@@ -11,7 +69,7 @@
    "A": "an increase in government spending leading to increased private investment",
    "B": "an increase in government spending due to increased private spending",
    "C": "an increase in government spending leading to decreased private investment",
-   "D": "None of the above ECO/ARO/IV/24/30-A 2"
+   "D": "None of the above"
   },
   "answer": "C",
   "answer_text": null,
@@ -35,12 +93,12 @@
   "paper": "ARO-ECO-252022",
   "q_no": 4,
   "context": null,
-  "question": "The example shown above is the only correct method of answering.",
+  "question": "When a central bank increases the interest rate, it is likely to implement which type of monetary policy?",
   "options": {
-   "A": "",
-   "B": "",
-   "C": "",
-   "D": ""
+   "A": "Contractionary",
+   "B": "Expansionary",
+   "C": "Neutral",
+   "D": "Dovish"
   },
   "answer": "A",
   "answer_text": null,
@@ -48,18 +106,13 @@
   "answer_source": "official_provisional_key",
   "has_visual": false,
   "text_source": "ocr",
-  "page": 1,
+  "page": 2,
   "series": "A",
   "subject": "",
   "topic": "",
   "subtopic": "",
-  "flags": [
-   "options_incomplete",
-   "options_repeat"
-  ],
-  "images": [
-   "images/APSC-Assistant-Research-Officer-2022-ARO-ECO-252022/q004.webp"
-  ],
+  "flags": [],
+  "images": [],
   "in_site": true
  },
  {
@@ -69,12 +122,12 @@
   "paper": "ARO-ECO-252022",
   "q_no": 5,
   "context": null,
-  "question": "Use of eraser, blade, chemical whitener fluid to rectify any response is prohibited.\nPlease ensure that the Test Booklet has the required number of pages (20) and 100 questions immediately after",
+  "question": "The marginal rate of substitution between two perfect substitutes",
   "options": {
-   "A": "",
-   "B": "",
-   "C": "",
-   "D": ""
+   "A": "decreases",
+   "B": "increases",
+   "C": "remains constant",
+   "D": "All of the above"
   },
   "answer": "C",
   "answer_text": null,
@@ -82,18 +135,13 @@
   "answer_source": "official_provisional_key",
   "has_visual": false,
   "text_source": "ocr",
-  "page": 1,
+  "page": 2,
   "series": "A",
   "subject": "",
   "topic": "",
   "subtopic": "",
-  "flags": [
-   "options_incomplete",
-   "options_repeat"
-  ],
-  "images": [
-   "images/APSC-Assistant-Research-Officer-2022-ARO-ECO-252022/q005.webp"
-  ],
+  "flags": [],
+  "images": [],
   "in_site": true
  },
  {
@@ -103,7 +151,7 @@
   "paper": "ARO-ECO-252022",
   "q_no": 6,
   "context": null,
-  "question": "An autonomous increase in\ngovernment expenditure should\nresult in an increase in a country's\nreal GDP if and only if",
+  "question": "An autonomous increase in government expenditure should result in an increase in a country's real GDP if and only if",
   "options": {
    "A": "the country's balance of trade is negative",
    "B": "the country's economy is working under conditions of less than full employment",
@@ -132,12 +180,12 @@
   "paper": "ARO-ECO-252022",
   "q_no": 7,
   "context": null,
-  "question": "examination.\nNo candidate shall leave the Examination Hall/Room without prior permission of the Supervisor/Invigilator. No\ncandidate shall be permitted to hand over his/her Answer-Sheet and leave the Examination Hall/Room before",
+  "question": "The 'Atal Amrit Abhiyan Scheme' of the Government of Assam providing cashless treatment and coverage of critical care targets",
   "options": {
-   "A": "",
-   "B": "",
-   "C": "",
-   "D": ""
+   "A": "rural household of Assam",
+   "B": "senior citizens of Assam",
+   "C": "below poverty line population and low-income households",
+   "D": "urban poors of Assam"
   },
   "answer": "C",
   "answer_text": null,
@@ -145,18 +193,13 @@
   "answer_source": "official_provisional_key",
   "has_visual": false,
   "text_source": "ocr",
-  "page": 1,
+  "page": 3,
   "series": "A",
   "subject": "",
   "topic": "",
   "subtopic": "",
-  "flags": [
-   "options_incomplete",
-   "options_repeat"
-  ],
-  "images": [
-   "images/APSC-Assistant-Research-Officer-2022-ARO-ECO-252022/q007.webp"
-  ],
+  "flags": [],
+  "images": [],
   "in_site": true
  },
  {
@@ -166,12 +209,12 @@
   "paper": "ARO-ECO-252022",
   "q_no": 8,
   "context": null,
-  "question": "expiry of the full time allotted for each paper.\nNo Mobile Phone, Electronic Communication Device, etc., are allowed to be carried inside the Examination\nHall/Room by the candidates. Any Mobile Phone, Electronic Communication Device, etc., found in possession",
+  "question": "In game theory, what does the Nash equilibrium' represent?",
   "options": {
-   "A": "",
-   "B": "",
-   "C": "",
-   "D": ""
+   "A": "One player dominates the other",
+   "B": "Both players have same strategy",
+   "C": "Both players have optimal strategies given the other player's choices",
+   "D": "No player has optimal strategy"
   },
   "answer": "C",
   "answer_text": null,
@@ -179,18 +222,13 @@
   "answer_source": "official_provisional_key",
   "has_visual": false,
   "text_source": "ocr",
-  "page": 1,
+  "page": 3,
   "series": "A",
   "subject": "",
   "topic": "",
   "subtopic": "",
-  "flags": [
-   "options_incomplete",
-   "options_repeat"
-  ],
-  "images": [
-   "images/APSC-Assistant-Research-Officer-2022-ARO-ECO-252022/q008.webp"
-  ],
+  "flags": [],
+  "images": [],
   "in_site": true
  },
  {
@@ -200,12 +238,12 @@
   "paper": "ARO-ECO-252022",
   "q_no": 9,
   "context": null,
-  "question": "of the candidate inside the Examination Hall/Room, even if on off mode, shall be liable for confiscation.\nNo candidate shall have in his/her possession inside the Examination Hall/Room any book, notebook or loose",
+  "question": "If the income elasticity of demand for a good is greater than one, the good is considered to be",
   "options": {
-   "A": "",
-   "B": "",
-   "C": "",
-   "D": ""
+   "A": "a normal good",
+   "B": "necessary good",
+   "C": "an inferior good",
+   "D": "a luxury good"
   },
   "answer": "D",
   "answer_text": null,
@@ -213,18 +251,13 @@
   "answer_source": "official_provisional_key",
   "has_visual": false,
   "text_source": "ocr",
-  "page": 1,
+  "page": 3,
   "series": "A",
   "subject": "",
   "topic": "",
   "subtopic": "",
-  "flags": [
-   "options_incomplete",
-   "options_repeat"
-  ],
-  "images": [
-   "images/APSC-Assistant-Research-Officer-2022-ARO-ECO-252022/q009.webp"
-  ],
+  "flags": [],
+  "images": [],
   "in_site": true
  },
  {
@@ -234,12 +267,12 @@
   "paper": "ARO-ECO-252022",
   "q_no": 10,
   "context": null,
-  "question": "paper, except his/her Admission Certificate and other connected papers permitted by the Commission.\nComplete silence must be observed in the Examination Hall/Room. No candidate shall copy from the paper of\nany other candidate, or permit his/her own paper to be copied, or give, or attempt to give, or obtain, or attempt",
+  "question": "The Durbin-Watson statistic is used for testing",
   "options": {
-   "A": "",
-   "B": "",
-   "C": "",
-   "D": ""
+   "A": "autocorrelation",
+   "B": "heteroscedasticity",
+   "C": "multicollinearity",
+   "D": "endogeneity of the dependent variable"
   },
   "answer": "A",
   "answer_text": null,
@@ -247,18 +280,13 @@
   "answer_source": "official_provisional_key",
   "has_visual": false,
   "text_source": "ocr",
-  "page": 1,
+  "page": 3,
   "series": "A",
   "subject": "",
   "topic": "",
   "subtopic": "",
-  "flags": [
-   "options_incomplete",
-   "options_repeat"
-  ],
-  "images": [
-   "images/APSC-Assistant-Research-Officer-2022-ARO-ECO-252022/q010.webp"
-  ],
+  "flags": [],
+  "images": [],
   "in_site": true
  },
  {
@@ -268,12 +296,12 @@
   "paper": "ARO-ECO-252022",
   "q_no": 11,
   "context": null,
-  "question": "to obtain irregular assistance of any kind.",
+  "question": "Inventory is a __ concept whereas the change in inventory is a concept.",
   "options": {
-   "A": "",
-   "B": "",
-   "C": "",
-   "D": ""
+   "A": "Aflow, stock",
+   "B": "stock, stock",
+   "C": "flow, flow",
+   "D": "stock, flow"
   },
   "answer": "D",
   "answer_text": null,
@@ -281,18 +309,13 @@
   "answer_source": "official_provisional_key",
   "has_visual": false,
   "text_source": "ocr",
-  "page": 1,
+  "page": 3,
   "series": "A",
   "subject": "",
   "topic": "",
   "subtopic": "",
-  "flags": [
-   "options_incomplete",
-   "options_repeat"
-  ],
-  "images": [
-   "images/APSC-Assistant-Research-Officer-2022-ARO-ECO-252022/q011.webp"
-  ],
+  "flags": [],
+  "images": [],
   "in_site": true
  },
  {
@@ -302,12 +325,12 @@
   "paper": "ARO-ECO-252022",
   "q_no": 12,
   "context": null,
-  "question": "This Test Booklet can be carried with you after answering the questions in the prescribed Answer-Sheet.\nNoncompliance with any of the above instructions will render a candidate liable to penalty as may be deemed",
+  "question": "Identify the cash crop produced in Assam from the following.",
   "options": {
-   "A": "",
-   "B": "",
-   "C": "",
-   "D": ""
+   "A": "Rice",
+   "B": "Jute",
+   "C": "Wheat",
+   "D": "Potato"
   },
   "answer": "B",
   "answer_text": null,
@@ -315,18 +338,13 @@
   "answer_source": "official_provisional_key",
   "has_visual": false,
   "text_source": "ocr",
-  "page": 1,
+  "page": 3,
   "series": "A",
   "subject": "",
   "topic": "",
   "subtopic": "",
-  "flags": [
-   "options_incomplete",
-   "options_repeat"
-  ],
-  "images": [
-   "images/APSC-Assistant-Research-Officer-2022-ARO-ECO-252022/q012.webp"
-  ],
+  "flags": [],
+  "images": [],
   "in_site": true
  },
  {
@@ -336,12 +354,12 @@
   "paper": "ARO-ECO-252022",
   "q_no": 13,
   "context": null,
-  "question": "fit.\nNo rough work is to be done on the OMR Answer-Sheet. You can do the rough work on the space provided in the\nTest Booklet.\nN.B. : There will be negative marking @ O·25 per 1 (one) mark against each wrong answer.\n/30-A\t[ No. of Questions : 100]\n1. What is the primary focus of\nEconomics as a branch of study?\n(A) Analysing consumer behaviour\nand preferences\n(B) Studying money and financial\nmarkets\n(?) Exploring government policies\nand regulations\n(D) Analysing the allocation of\nscarce resources to fulfil\nunlimited human wants\n2. Which of the following countries is\nnot a member of the Bay of\nBengal Initiative for Multi-Sectoral\nTechnical and Economic Co-\noperation (BIMSTEC)?\n(A) Sri Lanka\nMyanmar\nMaldives\nThailand\n3. The 'crowding-out' effect refers to\n(A) an increase in government\nspending leading to increased\nprivate investment\n(B) an increase in government\nspending due to increased\nprivate spending\n(C) an increase in government\nspending leading to decreased\nprivate investment\n(D)None (D)None of the above\nECO/ARO/IV/24/30-A\t2\n4. When a central bank increases the\ninterest rate, it is likely to implement\nwhich type of monetary policy?\n(A) Contractionary\n(Expansionary\nNeutral\nDovish\n5. The marginal rate of substitution\nbetween two perfect substitutes\n(A) decreases\n(increases\n)remains constant\n(DAll of the above\n6. An autonomous increase in\ngovernment expenditure should\nresult in an increase in a country's\nreal GDP if and only if\n(A) the country's balance of trade is\nnegative\n(B) the country's economy is\nworking under conditions of\nless than full employment\n(C) the multiplier is at least 2\n(D) the private expenditure also\nincreases along with government\nexpenditure\n7. The 'Atal Amrit Abhiyan Scheme' of\nthe Government of Assam providing\ncashless treatment and coverage of\ncritical care targets\n(A) rural household of Assam\n(B) senior citizens of Assam\n(?) below poverty line population\nand low-income households\n(D) urban poors of Assam\n8. In game theory, what does the Nash\nequilibrium' represent?",
+  "question": "The balance of trade' of a country refers to the difference between",
   "options": {
-   "A": "One player dominates the other a normal good (a necessary good an inferior good autocorrelation",
-   "B": "Both players have same strategy heteroscedasticity multicollinearity",
-   "C": "Both players have optimal strategies given the other player's choices Wheat Potato",
-   "D": "No player has optimal strategy 9. If the income elasticity of demand for a good is greater than one, the good is considered to be a luxury good ECO/ARO/IV/24/30-A 10. The Durbin-Watson statistic is used for testing endogeneity of the dependent variable 11. Inventory is a __ concept whereas the change in inventory is a concept. Aflow, stock stock, stock flow, flow stock, flow 12. Identify the cash crop produced in Assam from the following. Rice Jute"
+   "A": "exports and imports of goods and services",
+   "B": "exports and imports of financial assets",
+   "C": "current account surplus and deficit",
+   "D": "capital and current account"
   },
   "answer": null,
   "answer_text": null,
@@ -349,21 +367,13 @@
   "answer_source": null,
   "has_visual": false,
   "text_source": "ocr",
-  "page": 1,
+  "page": 4,
   "series": "A",
   "subject": "",
   "topic": "",
   "subtopic": "",
-  "flags": [
-   "possibly_merged"
-  ],
-  "images": [
-   "images/APSC-Assistant-Research-Officer-2022-ARO-ECO-252022/q013.webp",
-   "images/APSC-Assistant-Research-Officer-2022-ARO-ECO-252022/q013-1.webp",
-   "images/APSC-Assistant-Research-Officer-2022-ARO-ECO-252022/q013-2.webp",
-   "images/APSC-Assistant-Research-Officer-2022-ARO-ECO-252022/q013-3.webp",
-   "images/APSC-Assistant-Research-Officer-2022-ARO-ECO-252022/q013-4.webp"
-  ],
+  "flags": [],
+  "images": [],
   "in_site": true
  },
  {
@@ -373,12 +383,12 @@
   "paper": "ARO-ECO-252022",
   "q_no": 14,
   "context": null,
-  "question": "According to Assam Budget 2023-\n2024, the Gross State Domestic\nProduct (GSDP) at current prices is\nprojected to grow over the year\n2022-2023 at a rate of\n%6 (∀)\n10%\n12%\n15%",
+  "question": "According to Assam Budget 2023- 2024, the Gross State Domestic Product (GSDP) at current prices is projected to grow over the year 2022-2023 at a rate of",
   "options": {
-   "A": "",
-   "B": "",
-   "C": "",
-   "D": ""
+   "A": "%6 (∀)",
+   "B": "10%",
+   "C": "12%",
+   "D": "15%"
   },
   "answer": "D",
   "answer_text": null,
@@ -392,13 +402,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete",
-   "options_repeat",
    "symbols"
   ],
-  "images": [
-   "images/APSC-Assistant-Research-Officer-2022-ARO-ECO-252022/q014.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -408,12 +414,12 @@
   "paper": "ARO-ECO-252022",
   "q_no": 15,
   "context": null,
-  "question": "The Make in India' initiative aims to\nboost employment by focusing on",
+  "question": "The Make in India' initiative aims to boost employment by focusing on",
   "options": {
    "A": "attracting foreign tourists",
    "B": "promoting agriculture",
    "C": "encouraging manufacturing and industrial growth",
-   "D": "expanding IT sector ECO/ARO/IV/24/30-A 4"
+   "D": "expanding IT sector"
   },
   "answer": "C",
   "answer_text": null,
@@ -466,7 +472,7 @@
   "paper": "ARO-ECO-252022",
   "q_no": 17,
   "context": null,
-  "question": "A fall in the price of one\ncomplementary good is likely to",
+  "question": "A fall in the price of one complementary good is likely to",
   "options": {
    "A": "reduce the demand for the other complement",
    "B": "increase the demand for the other complement",
@@ -495,7 +501,7 @@
   "paper": "ARO-ECO-252022",
   "q_no": 18,
   "context": null,
-  "question": "If a dataset has a highly skewed\ndistribution, which measure of\ncentral tendency is considered to be\nthe most appropriate to use?",
+  "question": "If a dataset has a highly skewed distribution, which measure of central tendency is considered to be the most appropriate to use?",
   "options": {
    "A": "Mean",
    "B": "Median",
@@ -524,7 +530,7 @@
   "paper": "ARO-ECO-252022",
   "q_no": 19,
   "context": null,
-  "question": "The slope of an isoquant is a\nmeasure of the",
+  "question": "The slope of an isoquant is a measure of the",
   "options": {
    "A": "marginal cost of production",
    "B": "marginal rate of technical substitution",
@@ -553,7 +559,7 @@
   "paper": "ARO-ECO-252022",
   "q_no": 20,
   "context": null,
-  "question": "Which among the following\nsituations will be profitable for a\nborrower?",
+  "question": "Which among the following situations will be profitable for a borrower?",
   "options": {
    "A": "The nominal rate of interest is 15% and inflation is 10%",
    "B": "The nominal rate of interest and inflation rate are same",
@@ -582,46 +588,12 @@
   "paper": "ARO-ECO-252022",
   "q_no": 21,
   "context": null,
-  "question": "Dumping means\n()tariff reduction\n(increasing tariff\nsale of good at lower prices\nlocally and at higher prices\nabroad\nsale of good at higher prices\nlocally and at lower prices\nabroad\nECO/ARO/IV/24/30-A",
+  "question": "Dumping means",
   "options": {
-   "A": "",
-   "B": "",
-   "C": "",
-   "D": ""
-  },
-  "answer": "D",
-  "answer_text": null,
-  "answer_note": null,
-  "answer_source": "official_provisional_key",
-  "has_visual": false,
-  "text_source": "ocr",
-  "page": 5,
-  "series": "A",
-  "subject": "",
-  "topic": "",
-  "subtopic": "",
-  "flags": [
-   "options_incomplete",
-   "options_repeat"
-  ],
-  "images": [
-   "images/APSC-Assistant-Research-Officer-2022-ARO-ECO-252022/q021.webp"
-  ],
-  "in_site": true
- },
- {
-  "id": "APSC-Assistant-Research-Officer-2022-ARO-ECO-252022-Q022",
-  "exam": "APSC-Assistant-Research-Officer",
-  "cycle": "2022",
-  "paper": "ARO-ECO-252022",
-  "q_no": 22,
-  "context": null,
-  "question": "Which of the following statements\nabout Gini coefficient is correct?",
-  "options": {
-   "A": "Gini coefficient is calculated using Lorenz curve.",
-   "B": "Gini coefficient can vary between 0 (perfect equality) to 1 (perfect inequality).",
-   "C": "Gini coefficient is a measure of inequality.",
-   "D": "All of the above"
+   "A": "tariff reduction",
+   "B": "increasing tariff",
+   "C": "sale of good at lower prices locally and at higher prices abroad",
+   "D": "sale of good at higher prices locally and at lower prices abroad"
   },
   "answer": "D",
   "answer_text": null,
@@ -636,6 +608,39 @@
   "subtopic": "",
   "flags": [],
   "images": [],
+  "in_site": true
+ },
+ {
+  "id": "APSC-Assistant-Research-Officer-2022-ARO-ECO-252022-Q022",
+  "exam": "APSC-Assistant-Research-Officer",
+  "cycle": "2022",
+  "paper": "ARO-ECO-252022",
+  "q_no": 22,
+  "context": null,
+  "question": "Which of the following statements about Gini coefficient is correct?\n(A) Gini coefficient is calculated using Lorenz curve.\n() Gini coefficient can vary between 0 (perfect equality) to 1 (perfect inequality).\n) Gini coefficient is a measure of inequality.\n(DAll of the above\n23. According to Coase theorem, externalities can be removed\n(A) by voluntary negotiations between parties\n(B) by imposing new taxes\n(C) by internalising externalities\n(D) by providing subsidies\n24. If nominal GDP for the current year is 1,500 crore and real GDP is 1,300 crore, what is the value of GDP deflator?",
+  "options": {
+   "A": "86·7",
+   "B": "110",
+   "C": "115",
+   "D": "5 [ P.T.O."
+  },
+  "answer": "D",
+  "answer_text": null,
+  "answer_note": null,
+  "answer_source": "official_provisional_key",
+  "has_visual": false,
+  "text_source": "ocr",
+  "page": 5,
+  "series": "A",
+  "subject": "",
+  "topic": "",
+  "subtopic": "",
+  "flags": [
+   "match_unverified"
+  ],
+  "images": [
+   "images/APSC-Assistant-Research-Officer-2022-ARO-ECO-252022/q022.webp"
+  ],
   "in_site": true
  },
  {
@@ -708,12 +713,12 @@
   "paper": "ARO-ECO-252022",
   "q_no": 25,
   "context": null,
-  "question": "The principal regulator of capital\nmarket in India is\nRBI\nSBI\n(C)Government of India\nSEBI",
+  "question": "The principal regulator of capital market in India is",
   "options": {
-   "A": "",
-   "B": "",
-   "C": "",
-   "D": ""
+   "A": "RBI",
+   "B": "SBI",
+   "C": "Government of India",
+   "D": "SEBI"
   },
   "answer": "D",
   "answer_text": null,
@@ -726,13 +731,8 @@
   "subject": "",
   "topic": "",
   "subtopic": "",
-  "flags": [
-   "options_incomplete",
-   "options_repeat"
-  ],
-  "images": [
-   "images/APSC-Assistant-Research-Officer-2022-ARO-ECO-252022/q025.webp"
-  ],
+  "flags": [],
+  "images": [],
   "in_site": true
  },
  {
@@ -742,12 +742,12 @@
   "paper": "ARO-ECO-252022",
   "q_no": 26,
   "context": null,
-  "question": "In the sampling without\nreplacement, a sample unit can be\nselected\nonly once\nmore than once\nC less than once\nNone of the above",
+  "question": "In the sampling without replacement, a sample unit can be\nselected",
   "options": {
-   "A": "",
-   "B": "",
-   "C": "",
-   "D": ""
+   "A": "only once",
+   "B": "more than once",
+   "C": "less than once",
+   "D": "None of the above"
   },
   "answer": "A",
   "answer_text": null,
@@ -760,13 +760,8 @@
   "subject": "",
   "topic": "",
   "subtopic": "",
-  "flags": [
-   "options_incomplete",
-   "options_repeat"
-  ],
-  "images": [
-   "images/APSC-Assistant-Research-Officer-2022-ARO-ECO-252022/q026.webp"
-  ],
+  "flags": [],
+  "images": [],
   "in_site": true
  },
  {
@@ -776,12 +771,12 @@
   "paper": "ARO-ECO-252022",
   "q_no": 27,
   "context": null,
-  "question": "In the consumption function\nC = 50 + 0 ·8Y, the value of\ninvestment multiplier will be",
+  "question": "In the consumption function C = 50 + 0 ·8Y, the value of investment multiplier will be",
   "options": {
    "A": "2",
    "B": "B10",
-   "C": "0. 5",
-   "D": "5 ECO/ARO/IV/24/30-A 6"
+   "C": "0.5",
+   "D": "5"
   },
   "answer": "D",
   "answer_text": null,
@@ -797,9 +792,7 @@
   "flags": [
    "math"
   ],
-  "images": [
-   "images/APSC-Assistant-Research-Officer-2022-ARO-ECO-252022/q027.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -809,11 +802,11 @@
   "paper": "ARO-ECO-252022",
   "q_no": 28,
   "context": null,
-  "question": "The formula to calculate the degree\nof monopoly power is\nP-MC",
+  "question": "The formula to calculate the degree of monopoly power is P-MC",
   "options": {
    "A": "MC MC-P",
-   "B": "MC P-MC",
-   "C": "P MC-P",
+   "B": "MC",
+   "C": "P-MC P MC-P",
    "D": "P"
   },
   "answer": "C",
@@ -838,7 +831,7 @@
   "paper": "ARO-ECO-252022",
   "q_no": 29,
   "context": null,
-  "question": "Which of the following is considered\nas savings of the private corporate\nsector?",
+  "question": "Which of the following is considered as savings of the private corporate sector?",
   "options": {
    "A": "Total profits",
    "B": "Undistributed profits",
@@ -867,7 +860,7 @@
   "paper": "ARO-ECO-252022",
   "q_no": 30,
   "context": null,
-  "question": "Which of the following rate\nstructures of taxation imposes a\ngreater burden on the poor?",
+  "question": "Which of the following rate structures of taxation imposes a greater burden on the poor?",
   "options": {
    "A": "Proportional tax",
    "B": "Progressive tax",
@@ -896,7 +889,7 @@
   "paper": "ARO-ECO-252022",
   "q_no": 31,
   "context": null,
-  "question": "What does an Engel curve\nrepresent?",
+  "question": "What does an Engel curve represent?",
   "options": {
    "A": "Relationship between price and income",
    "B": "Relationship between price and demand",
@@ -925,7 +918,7 @@
   "paper": "ARO-ECO-252022",
   "q_no": 32,
   "context": null,
-  "question": "Devaluation of a country's currency\nleads to",
+  "question": "Devaluation of a country's currency leads to",
   "options": {
    "A": "expensive imports and cheap exports",
    "B": "expensive exports and cheap imports",
@@ -954,12 +947,12 @@
   "paper": "ARO-ECO-252022",
   "q_no": 33,
   "context": null,
-  "question": "The term liquidity trap' refers to a\nsituation where",
+  "question": "The term liquidity trap' refers to a situation where",
   "options": {
    "A": "interest rates are very high",
    "B": "interest rates are very low",
    "C": "money supply is high",
-   "D": "money supply is low ECO/ARO/IV/24/30-A"
+   "D": "money supply is low"
   },
   "answer": "B",
   "answer_text": null,
@@ -983,7 +976,7 @@
   "paper": "ARO-ECO-252022",
   "q_no": 34,
   "context": null,
-  "question": "As per 2011 Census, which district\nhas shown the maximum density of\npopulation in Assam?",
+  "question": "As per 2011 Census, which district has shown the maximum density of population in Assam?",
   "options": {
    "A": "Kamrup Metropolitan",
    "B": "Dhubri",
@@ -1012,7 +1005,7 @@
   "paper": "ARO-ECO-252022",
   "q_no": 35,
   "context": null,
-  "question": "Which among the following is a\ncharacteristic of a free good?",
+  "question": "Which among the following is a characteristic of a free good?",
   "options": {
    "A": "Opportunity cost is zero",
    "B": "Opportunity cost is maximum",
@@ -1041,7 +1034,7 @@
   "paper": "ARO-ECO-252022",
   "q_no": 36,
   "context": null,
-  "question": "Which of the following must be true\nwhen marginal is negative?",
+  "question": "Which of the following must be true when marginal is negative?",
   "options": {
    "A": "Average is positive",
    "B": "Average is negative",
@@ -1070,7 +1063,7 @@
   "paper": "ARO-ECO-252022",
   "q_no": 37,
   "context": null,
-  "question": "Standard deviation of the sampling\ndistribution of a statistic is called",
+  "question": "Standard deviation of the sampling distribution of a statistic is called",
   "options": {
    "A": "standard error",
    "B": "sample standard deviation",
@@ -1099,12 +1092,12 @@
   "paper": "ARO-ECO-252022",
   "q_no": 38,
   "context": null,
-  "question": "Investment demand depends on\nrate of interest\nmarginal efficiency of capital\nBoth\tand\n(DNone of the above",
+  "question": "Investment demand depends on",
   "options": {
-   "A": "",
-   "B": "",
-   "C": "",
-   "D": ""
+   "A": "rate of interest",
+   "B": "marginal efficiency of capital",
+   "C": "Both (A) and (B)",
+   "D": "None of the above"
   },
   "answer": "C",
   "answer_text": null,
@@ -1117,13 +1110,8 @@
   "subject": "",
   "topic": "",
   "subtopic": "",
-  "flags": [
-   "options_incomplete",
-   "options_repeat"
-  ],
-  "images": [
-   "images/APSC-Assistant-Research-Officer-2022-ARO-ECO-252022/q038.webp"
-  ],
+  "flags": [],
+  "images": [],
   "in_site": true
  },
  {
@@ -1162,12 +1150,12 @@
   "paper": "ARO-ECO-252022",
   "q_no": 40,
   "context": null,
-  "question": "What is the income elasticity of\ndemand for inferior goods?",
+  "question": "What is the income elasticity of demand for inferior goods?",
   "options": {
    "A": "1",
    "B": "Greater than 1",
    "C": "0",
-   "D": "Less than 0 ECO/ARO/IV/24/30-A 8"
+   "D": "Less than 0"
   },
   "answer": "D",
   "answer_text": null,
@@ -1191,7 +1179,7 @@
   "paper": "ARO-ECO-252022",
   "q_no": 41,
   "context": null,
-  "question": "In India, which government agency\nis responsible for collecting and\npublishing unemployment data?",
+  "question": "In India, which government agency is responsible for collecting and publishing unemployment data?",
   "options": {
    "A": "Reserve Bank of India",
    "B": "Planning Commission of India",
@@ -1220,7 +1208,7 @@
   "paper": "ARO-ECO-252022",
   "q_no": 42,
   "context": null,
-  "question": "A lower capital-output ratio indicates\nthat",
+  "question": "A lower capital-output ratio indicates that",
   "options": {
    "A": "capital is being utilised efficiently",
    "B": "capital is being underutilised",
@@ -1249,7 +1237,7 @@
   "paper": "ARO-ECO-252022",
   "q_no": 43,
   "context": null,
-  "question": "Negative externalities can be\naddressed by",
+  "question": "Negative externalities can be addressed by",
   "options": {
    "A": "reducing taxes",
    "B": "providing subsidies",
@@ -1278,7 +1266,7 @@
   "paper": "ARO-ECO-252022",
   "q_no": 44,
   "context": null,
-  "question": "In India, small-scale industries are\ndefined based on",
+  "question": "In India, small-scale industries are defined based on",
   "options": {
    "A": "sales by the unit",
    "B": "investment",
@@ -1307,7 +1295,7 @@
   "paper": "ARO-ECO-252022",
   "q_no": 45,
   "context": null,
-  "question": "The way total output changes due to\nchange in all inputs in same\nproportion is known as the law of",
+  "question": "The way total output changes due to change in all inputs in same proportion is known as the law of",
   "options": {
    "A": "diminishing return",
    "B": "returns to a factor",
@@ -1336,12 +1324,12 @@
   "paper": "ARO-ECO-252022",
   "q_no": 46,
   "context": null,
-  "question": "Primary deficit is defined as the\ndifference between",
+  "question": "Primary deficit is defined as the difference between",
   "options": {
    "A": "fiscal deficit and interest payment",
    "B": "capital receipt and interest payment",
    "C": "total expenditure and revenue",
-   "D": "revenue receipt and revenue expenditure ECO/ARO/IV/24/30-A"
+   "D": "revenue receipt and revenue expenditure"
   },
   "answer": "A",
   "answer_text": null,
@@ -1365,12 +1353,12 @@
   "paper": "ARO-ECO-252022",
   "q_no": 47,
   "context": null,
-  "question": "Consider the following liquid\nassets :\nI. Demand deposits with the\nbanks\nII. Time deposits with the banks\nIII. Savings deposits with the banks\nIV. Currency\nThe correct sequence of these assets\nin decreasing order of liquidity is\nA)IV, II, III, I\nII, III, I, IV\nI, III, II, IV\nDIII, II, I, IV",
+  "question": "Consider the following liquid assets :\nI. Demand deposits with the banks\nII. Time deposits with the banks\nIII. Savings deposits with the banks\nIV. Currency\nThe correct sequence of these assets in decreasing order of liquidity is",
   "options": {
-   "A": "",
-   "B": "",
-   "C": "",
-   "D": ""
+   "A": "IV, II, III, I",
+   "B": "II, III, I, IV",
+   "C": "I, III, II, IV",
+   "D": "DIII, II, I, IV"
   },
   "answer": "B",
   "answer_text": null,
@@ -1383,13 +1371,8 @@
   "subject": "",
   "topic": "",
   "subtopic": "",
-  "flags": [
-   "options_incomplete",
-   "options_repeat"
-  ],
-  "images": [
-   "images/APSC-Assistant-Research-Officer-2022-ARO-ECO-252022/q047.webp"
-  ],
+  "flags": [],
+  "images": [],
   "in_site": true
  },
  {
@@ -1399,7 +1382,7 @@
   "paper": "ARO-ECO-252022",
   "q_no": 48,
   "context": null,
-  "question": "The price at which the government\npurchases pooj grains for\nmaintaining the Public Distribution\nSystem is known as",
+  "question": "The price at which the government purchases pooj grains for maintaining the Public Distribution System is known as",
   "options": {
    "A": "minimum support price",
    "B": "issue price",
@@ -1428,9 +1411,9 @@
   "paper": "ARO-ECO-252022",
   "q_no": 49,
   "context": null,
-  "question": "Muli, Dalu, Khang, Kaligoda and\nPecha are the names of which\nspecies found in Assam?",
+  "question": "Muli, Dalu, Khang, Kaligoda and Pecha are the names of which species found in Assam?",
   "options": {
-   "A": "Bamboo",
+   "A": "ABamboo",
    "B": "Pulses",
    "C": "Citrus fruits",
    "D": "Pineapples"
@@ -1486,12 +1469,12 @@
   "paper": "ARO-ECO-252022",
   "q_no": 51,
   "context": null,
-  "question": "An expenditure that has been made\nand cannot be recovered is called\nvariable cost\nsunk cost\nopportunity cost\nlong-run cost\nECO/ARO/IV/24/30-A\t10",
+  "question": "An expenditure that has been made and cannot be recovered is called",
   "options": {
-   "A": "",
-   "B": "",
-   "C": "",
-   "D": ""
+   "A": "variable cost",
+   "B": "sunk cost",
+   "C": "opportunity cost",
+   "D": "long-run cost"
   },
   "answer": "B",
   "answer_text": null,
@@ -1504,13 +1487,8 @@
   "subject": "",
   "topic": "",
   "subtopic": "",
-  "flags": [
-   "options_incomplete",
-   "options_repeat"
-  ],
-  "images": [
-   "images/APSC-Assistant-Research-Officer-2022-ARO-ECO-252022/q051.webp"
-  ],
+  "flags": [],
+  "images": [],
   "in_site": true
  },
  {
@@ -1520,7 +1498,7 @@
   "paper": "ARO-ECO-252022",
   "q_no": 52,
   "context": null,
-  "question": "Consider the following statements\nabout Net National Product (NNP) :\nI. NNP is the purest form of\nincome of a nation.\nII. By dividing NNP by total\npopulation, we get per capita\nincome.\nBased on the above statements,\nselect the correct option.",
+  "question": "Consider the following statements about Net National Product (NNP) : I. NNP is the purest form of income of a nation. II. By dividing NNP by total population, we get per capita income.\nBased on the above statements,\nselect the correct option.",
   "options": {
    "A": "I only",
    "B": "oth I and II",
@@ -1549,7 +1527,7 @@
   "paper": "ARO-ECO-252022",
   "q_no": 53,
   "context": null,
-  "question": "Match List—I with List—II and select\nthe correct answer using the codes\ngiven below the Lists :\nList—I\tList—ⅡI\na. Offer curve\t1. Public revenue\nb. Laffer curve 2. Sticky price\nc. Lorenz curve 3. Reciprocal demand\nd. Kinked demand 4. Inequalities\ncurve\nCodes :",
+  "question": "Match List—I with List—II and select the correct answer using the codes given below the Lists :\nList-I:\n  a. Offer curve\n  b. Laffer curve\n  c. Lorenz curve\n  d. Kinked demand 4. Inequalities curve\nList-II:\n  1. Public revenue\n  2. Sticky price\n  3. Reciprocal demand\nCodes :",
   "options": {
    "A": "a b c d 3 1 4 2",
    "B": "b c d 1 3 4 2",
@@ -1567,8 +1545,9 @@
   "subject": "",
   "topic": "",
   "subtopic": "",
+  "match": true,
   "flags": [
-   "symbols"
+   "match_unverified"
   ],
   "images": [
    "images/APSC-Assistant-Research-Officer-2022-ARO-ECO-252022/q053.webp"
@@ -1582,7 +1561,7 @@
   "paper": "ARO-ECO-252022",
   "q_no": 54,
   "context": null,
-  "question": "Which of the following States is the\nlargest producer of bamboo in India?",
+  "question": "Which of the following States is the largest producer of bamboo in India?",
   "options": {
    "A": "Jharkhand",
    "B": "Assam",
@@ -1611,7 +1590,7 @@
   "paper": "ARO-ECO-252022",
   "q_no": 55,
   "context": null,
-  "question": "The Tragedy of the Commons' refers\nto",
+  "question": "The Tragedy of the Commons' refers to",
   "options": {
    "A": "free rider problem",
    "B": "excessive taxation of common resources",
@@ -1645,7 +1624,7 @@
    "A": "high inflation and high economic growth",
    "B": "high inflation and low unemployment",
    "C": "low inflation and high economic growth",
-   "D": "high inflation and high unemployment ECO/ARO/IV/24/30-A"
+   "D": "high inflation and high unemployment"
   },
   "answer": "D",
   "answer_text": null,
@@ -1698,7 +1677,7 @@
   "paper": "ARO-ECO-252022",
   "q_no": 58,
   "context": null,
-  "question": "The relationship between AR, MR\nand elasticity of demand (e) is given\nby\nMR",
+  "question": "The relationship between AR, MR and elasticity of demand (e) is given by MR",
   "options": {
    "A": "e = AR-MR AR-MR",
    "B": "e = AR MR-AR",
@@ -1719,9 +1698,7 @@
   "flags": [
    "math"
   ],
-  "images": [
-   "images/APSC-Assistant-Research-Officer-2022-ARO-ECO-252022/q058.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -1760,7 +1737,7 @@
   "paper": "ARO-ECO-252022",
   "q_no": 60,
   "context": null,
-  "question": "Which of the following regions is\nknown as a rain shadow zone in\nAssam?",
+  "question": "Which of the following regions is known as a rain shadow zone in Assam?",
   "options": {
    "A": "Nagaon district in Central Assam and adjoining parts of Karbi-Anglong",
    "B": "Sonitpur district",
@@ -1771,7 +1748,7 @@
   "answer_text": null,
   "answer_note": null,
   "answer_source": "official_provisional_key",
-  "has_visual": false,
+  "has_visual": true,
   "text_source": "ocr",
   "page": 12,
   "series": "A",
@@ -1793,9 +1770,9 @@
   "paper": "ARO-ECO-252022",
   "q_no": 61,
   "context": null,
-  "question": "Suppose price of a product increases\nfrom 4 to 5 and the quantity\ndemanded falls from 50 to 40. What\nis price elasticity of demand?",
+  "question": "Suppose price of a product increases from 4 to 5 and the quantity demanded falls from 50 to 40. What is price elasticity of demand?",
   "options": {
-   "A": "0. 8",
+   "A": "0.8",
    "B": "B-0·8",
    "C": "1·2",
    "D": "-1·2"
@@ -1822,12 +1799,12 @@
   "paper": "ARO-ECO-252022",
   "q_no": 62,
   "context": null,
-  "question": "In the short run, which of the\nfollowing always gets smaller as\noutput increases?",
+  "question": "In the short run, which of the following always gets smaller as output increases?",
   "options": {
    "A": "Average fixed cost",
    "B": "Average variable cost",
    "C": "Short-run average cost",
-   "D": "Short-run marginal cost ECO/ARO/IV/24/30-A 12"
+   "D": "Short-run marginal cost"
   },
   "answer": "A",
   "answer_text": null,
@@ -1851,7 +1828,7 @@
   "paper": "ARO-ECO-252022",
   "q_no": 63,
   "context": null,
-  "question": "Which city hosted the first Youth 20\n(Y20) Inception Meeting 2023 under\nG20?",
+  "question": "Which city hosted the first Youth 20 (Y20) Inception Meeting 2023 under G20?",
   "options": {
    "A": "Kolkata",
    "B": "Guwahati",
@@ -1880,7 +1857,7 @@
   "paper": "ARO-ECO-252022",
   "q_no": 64,
   "context": null,
-  "question": "In the simple Keynesian model,\nconsumption is a function of",
+  "question": "In the simple Keynesian model, consumption is a function of",
   "options": {
    "A": "rate of interest",
    "B": "price level",
@@ -1909,12 +1886,12 @@
   "paper": "ARO-ECO-252022",
   "q_no": 65,
   "context": null,
-  "question": "Which is not added in the\ncalculation of national income in\nIndia?",
+  "question": "Which is not added in the calculation of national income in India?",
   "options": {
    "A": "The value of goods and services",
    "B": "Winning of a lottery",
    "C": "Services rendered by housewives",
-   "D": "Both(Band"
+   "D": "Both(Band (C)"
   },
   "answer": "D",
   "answer_text": null,
@@ -1938,12 +1915,12 @@
   "paper": "ARO-ECO-252022",
   "q_no": 66,
   "context": null,
-  "question": "If goods X and Y are substitutes,\nthen which of the following could be\nthe value of the cross-price elasticity\nof demand for good Y?",
+  "question": "If goods X and Y are substitutes, then which of the following could be the value of the cross-price elasticity of demand for good Y?",
   "options": {
    "A": "−1",
    "B": "-2",
-   "C": "Neither nor",
-   "D": "Both and"
+   "C": "Neither (A) nor (B)",
+   "D": "Both (A) and (B)"
   },
   "answer": "C",
   "answer_text": null,
@@ -1959,9 +1936,7 @@
   "flags": [
    "symbols"
   ],
-  "images": [
-   "images/APSC-Assistant-Research-Officer-2022-ARO-ECO-252022/q066.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -1971,7 +1946,7 @@
   "paper": "ARO-ECO-252022",
   "q_no": 67,
   "context": null,
-  "question": "The rate at which RBI lends\nmoney to the commercial banks\nis called",
+  "question": "The rate at which RBI lends money to the commercial banks is called",
   "options": {
    "A": "cash reserve ratio",
    "B": "rate of interest",
@@ -2000,12 +1975,12 @@
   "paper": "ARO-ECO-252022",
   "q_no": 68,
   "context": null,
-  "question": "Which of the following statements\nabout professional tax is correct?\nIt is a direct tax.\nIt is levied by the State\ngovernment.\nNone of\tor\nBoth (A)and\nECO/ARO/IV/24/30-A",
+  "question": "Which of the following statements about professional tax is correct?",
   "options": {
-   "A": "",
-   "B": "",
-   "C": "",
-   "D": ""
+   "A": "It is a direct tax.",
+   "B": "It is levied by the State government.",
+   "C": "None of (A) or (B)",
+   "D": "Both (A)and (B)"
   },
   "answer": "D",
   "answer_text": null,
@@ -2018,13 +1993,8 @@
   "subject": "",
   "topic": "",
   "subtopic": "",
-  "flags": [
-   "options_incomplete",
-   "options_repeat"
-  ],
-  "images": [
-   "images/APSC-Assistant-Research-Officer-2022-ARO-ECO-252022/q068.webp"
-  ],
+  "flags": [],
+  "images": [],
   "in_site": true
  },
  {
@@ -2034,7 +2004,7 @@
   "paper": "ARO-ECO-252022",
   "q_no": 69,
   "context": null,
-  "question": "The purchasing power parity theory\nis related to",
+  "question": "The purchasing power parity theory is related to",
   "options": {
    "A": "exchange rate",
    "B": "wage rate",
@@ -2063,7 +2033,7 @@
   "paper": "ARO-ECO-252022",
   "q_no": 70,
   "context": null,
-  "question": "Which of the following is not an anti-\ninflationary fiscal remedy?",
+  "question": "Which of the following is not an anti-inflationary fiscal remedy?",
   "options": {
    "A": "Reduction of effective demand",
    "B": "Surplus budget",
@@ -2092,12 +2062,12 @@
   "paper": "ARO-ECO-252022",
   "q_no": 71,
   "context": null,
-  "question": "Which one of the following receipts\nof public authority is not a capital\nreceipt?",
+  "question": "Which one of the following receipts of public authority is not a capital receipt?",
   "options": {
    "A": "Borrowings",
    "B": "Interest receipts",
    "C": "Recovery of loans",
-   "D": "Both and"
+   "D": "Both (A) and (C)"
   },
   "answer": "B",
   "answer_text": null,
@@ -2150,7 +2120,7 @@
   "paper": "ARO-ECO-252022",
   "q_no": 73,
   "context": null,
-  "question": "Consider the following statements\nabout determinant :\nI. The value of a determinant does\nnot change if the rows and\ncolumns are interchanged.\nII. If two rows (or columns) of a\ndeterminant are identical, the\nvalue of the determinant will be\nzero.\nChoose the correct answer.",
+  "question": "Consider the following statements about determinant :\nI. The value of a determinant does not change if the rows and columns are interchanged.\nII. If two rows (or columns) of a determinant are identical, the value of the determinant will be zero.\nChoose the correct answer.",
   "options": {
    "A": "Only statement I is correct",
    "B": "Only statement II is correct",
@@ -2184,7 +2154,7 @@
    "A": "simultaneous buying and selling of foreign currency in two markets",
    "B": "taking of a foreign exchange risk or an open position in the hope of making profit",
    "C": "an agreement to buy or sell the required foreign exchange at today's agreed rate",
-   "D": "None of the above ECO/ARO/IV/24/30-A 14"
+   "D": "None of the above"
   },
   "answer": "C",
   "answer_text": null,
@@ -2208,12 +2178,12 @@
   "paper": "ARO-ECO-252022",
   "q_no": 75,
   "context": null,
-  "question": "The short-run shutdown point of a\nperfectly competitive firm is\ndetermined when\nAPrice = AVC\nPrice < AVC\nPrice > AVC\nDPrice = AC",
+  "question": "The short-run shutdown point of a perfectly competitive firm is determined when",
   "options": {
-   "A": "",
-   "B": "",
-   "C": "",
-   "D": ""
+   "A": "APrice = AVC",
+   "B": "Price < AVC",
+   "C": "Price > AVC",
+   "D": "DPrice = AC"
   },
   "answer": "A",
   "answer_text": null,
@@ -2227,13 +2197,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete",
-   "options_repeat",
    "math"
   ],
-  "images": [
-   "images/APSC-Assistant-Research-Officer-2022-ARO-ECO-252022/q075.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -2243,7 +2209,7 @@
   "paper": "ARO-ECO-252022",
   "q_no": 76,
   "context": null,
-  "question": "Choose the wrong statement about\ntariff.",
+  "question": "Choose the wrong statement about tariff.",
   "options": {
    "A": "A tariff reduces the demand for imported goods by reducing imports.",
    "B": "The imposition of a tariff improves the terms of trade of the imposing country.",
@@ -2330,7 +2296,7 @@
   "paper": "ARO-ECO-252022",
   "q_no": 79,
   "context": null,
-  "question": "The slope of the short-run Phillips\ncurve is",
+  "question": "The slope of the short-run Phillips curve is",
   "options": {
    "A": "upward",
    "B": "horizontal",
@@ -2359,12 +2325,12 @@
   "paper": "ARO-ECO-252022",
   "q_no": 80,
   "context": null,
-  "question": "The empirical relationship between\nmean, median and mode is given by",
+  "question": "The empirical relationship between mean, median and mode is given by",
   "options": {
-   "A": "mean - mode = 3(mean - median)",
-   "B": "mean - median = 3(mean - mode)",
-   "C": "mean - mode = 3 (mean - median)",
-   "D": "mean - median = 3 (mean - mode) ECO/ARO/IV/24/30-A"
+   "A": "mean - mode = 3(mean -median)",
+   "B": "mean - median = 3(mean -mode)",
+   "C": "mean - mode = 3 (mean -median)",
+   "D": "mean - median = 3 (mean -mode)"
   },
   "answer": "A",
   "answer_text": null,
@@ -2380,9 +2346,7 @@
   "flags": [
    "math"
   ],
-  "images": [
-   "images/APSC-Assistant-Research-Officer-2022-ARO-ECO-252022/q080.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -2392,13 +2356,8 @@
   "paper": "ARO-ECO-252022",
   "q_no": 81,
   "context": null,
-  "question": "As per the Human Development\nReport 2021-2022, what is the HDI\nrank of India?\n131",
-  "options": {
-   "A": "",
-   "B": "",
-   "C": "",
-   "D": ""
-  },
+  "question": "As per the Human Development Report 2021-2022, what is the HDI rank of India?\n(A) 131",
+  "options": {},
   "answer": "B",
   "answer_text": null,
   "answer_note": null,
@@ -2411,8 +2370,7 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete",
-   "options_repeat"
+   "options_incomplete"
   ],
   "images": [
    "images/APSC-Assistant-Research-Officer-2022-ARO-ECO-252022/q081.webp"
@@ -2426,7 +2384,7 @@
   "paper": "ARO-ECO-252022",
   "q_no": 82,
   "context": null,
-  "question": "Fisher's quantity theory of money is\nexplained by the equation",
+  "question": "Fisher's quantity theory of money is explained by the equation",
   "options": {
    "A": "MP = PT",
    "B": "BMP = VT",
@@ -2447,9 +2405,7 @@
   "flags": [
    "math"
   ],
-  "images": [
-   "images/APSC-Assistant-Research-Officer-2022-ARO-ECO-252022/q082.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -2459,7 +2415,7 @@
   "paper": "ARO-ECO-252022",
   "q_no": 83,
   "context": null,
-  "question": "Which of the following is not an\nessential condition for perfect\ncompetition?",
+  "question": "Which of the following is not an essential condition for perfect competition?",
   "options": {
    "A": "Homogeneous product",
    "B": "Many sellers",
@@ -2488,7 +2444,7 @@
   "paper": "ARO-ECO-252022",
   "q_no": 84,
   "context": null,
-  "question": "In India, monetary policy is\nformulated by",
+  "question": "In India, monetary policy is formulated by",
   "options": {
    "A": "Planning Commission",
    "B": "RBI",
@@ -2517,7 +2473,7 @@
   "paper": "ARO-ECO-252022",
   "q_no": 85,
   "context": null,
-  "question": "Transfer of consumer surplus to\nmonopolist is called",
+  "question": "Transfer of consumer surplus to monopolist is called",
   "options": {
    "A": "consumer exploitation",
    "B": "consumer welfare",
@@ -2546,12 +2502,12 @@
   "paper": "ARO-ECO-252022",
   "q_no": 86,
   "context": null,
-  "question": "Choose the wrong statement about\ninflationary gap'.",
+  "question": "Choose the wrong statement about inflationary gap'.",
   "options": {
    "A": "Inflationary gap causes the price to rise.",
    "B": "Inflationary gap occurs when aggregate demand exceeds aggregate supply at full employment level of output.",
    "C": "Inflationary gap can be interpreted as excess of investment over desired saving.",
-   "D": "None of the above ECO/ARO/IV/24/30-A 16"
+   "D": "None of the above"
   },
   "answer": "D",
   "answer_text": null,
@@ -2575,7 +2531,7 @@
   "paper": "ARO-ECO-252022",
   "q_no": 87,
   "context": null,
-  "question": "Which of the following is not a\nfeature of budget line?",
+  "question": "Which of the following is not a feature of budget line?",
   "options": {
    "A": "On the budget line, total expenditure of the consumer is equal to the total income",
    "B": "The budget line is also known as a trade-off curve",
@@ -2604,7 +2560,7 @@
   "paper": "ARO-ECO-252022",
   "q_no": 88,
   "context": null,
-  "question": "What is the relationship between\nMarginal Revenue Product (MRP)\nand Value of Marginal Product (VMP)\nunder imperfect competition in the\nproduct market?",
+  "question": "What is the relationship between Marginal Revenue Product (MRP) and Value of Marginal Product (VMP) under imperfect competition in the product market?",
   "options": {
    "A": "MRP = VMP",
    "B": "MRP < VMP",
@@ -2625,9 +2581,7 @@
   "flags": [
    "math"
   ],
-  "images": [
-   "images/APSC-Assistant-Research-Officer-2022-ARO-ECO-252022/q088.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -2666,12 +2620,12 @@
   "paper": "ARO-ECO-252022",
   "q_no": 90,
   "context": null,
-  "question": "Law of diminishing returns to factors\nis relevant to\nlong period\nshort period\nBoth\tand\nNone of the above",
+  "question": "Law of diminishing returns to factors is relevant to",
   "options": {
-   "A": "",
-   "B": "",
-   "C": "",
-   "D": ""
+   "A": "long period",
+   "B": "short period",
+   "C": "Both (A) and (B)",
+   "D": "None of the above"
   },
   "answer": "B",
   "answer_text": null,
@@ -2684,13 +2638,8 @@
   "subject": "",
   "topic": "",
   "subtopic": "",
-  "flags": [
-   "options_incomplete",
-   "options_repeat"
-  ],
-  "images": [
-   "images/APSC-Assistant-Research-Officer-2022-ARO-ECO-252022/q090.webp"
-  ],
+  "flags": [],
+  "images": [],
   "in_site": true
  },
  {
@@ -2729,12 +2678,12 @@
   "paper": "ARO-ECO-252022",
   "q_no": 92,
   "context": null,
-  "question": "PM Mitra Park is related to which of\nthe following?",
+  "question": "PM Mitra Park is related to which of the following?",
   "options": {
    "A": "Skill development",
    "B": "Tourism",
    "C": "Solar energy",
-   "D": "Textiles ECO/ARO/IV/24/30-A"
+   "D": "Textiles"
   },
   "answer": "D",
   "answer_text": null,
@@ -2758,12 +2707,12 @@
   "paper": "ARO-ECO-252022",
   "q_no": 93,
   "context": null,
-  "question": "Priority sector lending in India\nconstitutes lending to\nmicro and small enterprises\nagriculture\nweaker sections\nll of the above",
+  "question": "Priority sector lending in India constitutes lending to",
   "options": {
-   "A": "",
-   "B": "",
-   "C": "",
-   "D": ""
+   "A": "micro and small enterprises",
+   "B": "agriculture",
+   "C": "weaker sections",
+   "D": "ll of the above"
   },
   "answer": "D",
   "answer_text": null,
@@ -2776,13 +2725,8 @@
   "subject": "",
   "topic": "",
   "subtopic": "",
-  "flags": [
-   "options_incomplete",
-   "options_repeat"
-  ],
-  "images": [
-   "images/APSC-Assistant-Research-Officer-2022-ARO-ECO-252022/q093.webp"
-  ],
+  "flags": [],
+  "images": [],
   "in_site": true
  },
  {
@@ -2792,7 +2736,7 @@
   "paper": "ARO-ECO-252022",
   "q_no": 94,
   "context": null,
-  "question": "The Gross Barter Terms of Trade\n(GBTT) is the ratio of",
+  "question": "The Gross Barter Terms of Trade (GBTT) is the ratio of",
   "options": {
    "A": "export prices to import prices",
    "B": "value of export to import",
@@ -2821,7 +2765,7 @@
   "paper": "ARO-ECO-252022",
   "q_no": 95,
   "context": null,
-  "question": "Which of the following statements is\nnot true about fiat money?",
+  "question": "Which of the following statements is not true about fiat money?",
   "options": {
    "A": "Fiat money is a type of convertible paper money.",
    "B": "Its intrinsic value is less than its face value.",
@@ -2850,9 +2794,9 @@
   "paper": "ARO-ECO-252022",
   "q_no": 96,
   "context": null,
-  "question": "A uniform die is thrown at random.\nWhat is the probability that the\nnumber on it is greater than 4?",
+  "question": "A uniform die is thrown at random. What is the probability that the number on it is greater than 4?",
   "options": {
-   "A": "",
+   "A": "6",
    "B": "$\\frac { 3 }$",
    "C": "",
    "D": "213"
@@ -2870,7 +2814,6 @@
   "subtopic": "",
   "flags": [
    "options_incomplete",
-   "options_repeat",
    "symbols"
   ],
   "images": [
@@ -2885,18 +2828,18 @@
   "paper": "ARO-ECO-252022",
   "q_no": 97,
   "context": null,
-  "question": "Consider the following statements :\nI. Frequency polygons of different\ndistributions can be drawn on\nthe same single graph.\nII. Frequency polygon cannot be\nconstructed for frequency\ndistributions with open-end\nclasses.\nChoose the correct option.",
+  "question": "Consider the following statements : I. Frequency polygons of different distributions can be drawn on the same single graph.\nII. Frequency polygon cannot be constructed for frequency distributions with open-end classes.\nChoose the correct option.",
   "options": {
    "A": "Only I is correct",
    "B": "Only II is correct",
    "C": "None of the statements is correct",
-   "D": "Both I and II are correct ECO/ARO/IV/24/30-A 18"
+   "D": "Both I and II are correct"
   },
   "answer": "D",
   "answer_text": null,
   "answer_note": null,
   "answer_source": "official_provisional_key",
-  "has_visual": false,
+  "has_visual": true,
   "text_source": "ocr",
   "page": 18,
   "series": "A",
@@ -2904,7 +2847,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [],
-  "images": [],
+  "images": [
+   "images/APSC-Assistant-Research-Officer-2022-ARO-ECO-252022/q097.webp"
+  ],
   "in_site": true
  },
  {
@@ -2914,7 +2859,7 @@
   "paper": "ARO-ECO-252022",
   "q_no": 98,
   "context": null,
-  "question": "Which one of the following is not a\nfeature of the Keynesian theory of\nemployment?",
+  "question": "Which one of the following is not a feature of the Keynesian theory of employment?",
   "options": {
    "A": "Government intervention in the economy has no role to play",
    "B": "It deals with all levels of employment including full employment and unemployment",
@@ -2943,7 +2888,7 @@
   "paper": "ARO-ECO-252022",
   "q_no": 99,
   "context": null,
-  "question": "Profitability of price discrimination\nby a monopolist depends on",
+  "question": "Profitability of price discrimination by a monopolist depends on",
   "options": {
    "A": "nature of the commodity",
    "B": "geographical distance between the two markets",
@@ -2972,13 +2917,8 @@
   "paper": "ARO-ECO-252022",
   "q_no": 100,
   "context": null,
-  "question": "The upper portion of the kinked\ndemand curve is relatively\n)more elastic\nmore inelastic\nless elastic\nless inelastic\nECO/ARO/IV/24/30-A\t19\nC\nSEAL\nECO/ARO/IV/24/30-A\t20\t24T—25×4",
-  "options": {
-   "A": "",
-   "B": "",
-   "C": "",
-   "D": ""
-  },
+  "question": "The upper portion of the kinked demand curve is relatively\n)more elastic\nmore inelastic\nless elastic\n(Dless inelastic\nECO/ARO/IV/24/30-A 19 [ P.T.O. C\nECO/ARO/IV/24/30-A 20 24T—25×4",
+  "options": {},
   "answer": "A",
   "answer_text": null,
   "answer_note": null,
@@ -2991,8 +2931,7 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete",
-   "options_repeat"
+   "options_incomplete"
   ],
   "images": [
    "images/APSC-Assistant-Research-Officer-2022-ARO-ECO-252022/q100.webp",

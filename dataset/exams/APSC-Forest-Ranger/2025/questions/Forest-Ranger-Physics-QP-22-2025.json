@@ -1,17 +1,50 @@
 [
  {
-  "id": "APSC-Forest-Ranger-2025-Forest-Ranger-Physics-QP-22-2025-Q004",
+  "id": "APSC-Forest-Ranger-2025-Forest-Ranger-Physics-QP-22-2025-Q001",
   "exam": "APSC-Forest-Ranger",
   "cycle": "2025",
   "paper": "Forest-Ranger-Physics-QP-22-2025",
-  "q_no": 4,
+  "q_no": 1,
   "context": null,
-  "question": "The example shown above is the only correct method of answering.",
+  "question": "A charge q is placed at the centre of the line joining two equal positive charges Q. The system of the three charges will be in equilibrium, if q is equal to",
   "options": {
-   "A": "",
+   "A": "Q",
    "B": "",
-   "C": "",
-   "D": ""
+   "C": "Q +",
+   "D": "+"
+  },
+  "answer": "B",
+  "answer_text": null,
+  "answer_note": null,
+  "answer_source": "official_provisional_key",
+  "has_visual": false,
+  "text_source": "ocr",
+  "page": 2,
+  "series": "A",
+  "subject": "",
+  "topic": "",
+  "subtopic": "",
+  "flags": [
+   "options_incomplete"
+  ],
+  "images": [
+   "images/APSC-Forest-Ranger-2025-Forest-Ranger-Physics-QP-22-2025/q001.webp"
+  ],
+  "in_site": true
+ },
+ {
+  "id": "APSC-Forest-Ranger-2025-Forest-Ranger-Physics-QP-22-2025-Q002",
+  "exam": "APSC-Forest-Ranger",
+  "cycle": "2025",
+  "paper": "Forest-Ranger-Physics-QP-22-2025",
+  "q_no": 2,
+  "context": null,
+  "question": "The unit of permittivity of free space ε0 is",
+  "options": {
+   "A": "CN-1m-1",
+   "B": "Nm^{2C-2",
+   "C": "C^{2N-1m-2",
+   "D": "^{2N-2}m-2"
   },
   "answer": "C",
   "answer_text": null,
@@ -19,18 +52,73 @@
   "answer_source": "official_provisional_key",
   "has_visual": false,
   "text_source": "ocr",
-  "page": 1,
+  "page": 2,
   "series": "A",
   "subject": "",
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete",
-   "options_repeat"
+   "symbols"
   ],
-  "images": [
-   "images/APSC-Forest-Ranger-2025-Forest-Ranger-Physics-QP-22-2025/q004.webp"
-  ],
+  "images": [],
+  "in_site": true
+ },
+ {
+  "id": "APSC-Forest-Ranger-2025-Forest-Ranger-Physics-QP-22-2025-Q003",
+  "exam": "APSC-Forest-Ranger",
+  "cycle": "2025",
+  "paper": "Forest-Ranger-Physics-QP-22-2025",
+  "q_no": 3,
+  "context": null,
+  "question": "A hollow insulated conducting sphere is given a positive charge of 10μC. What will be the electric field at the centre of the sphere, if its radius is 2 m?",
+  "options": {
+   "A": "Zero",
+   "B": "5μCm-2",
+   "C": "10 μCm-2",
+   "D": "32 μCm-2"
+  },
+  "answer": "A",
+  "answer_text": null,
+  "answer_note": null,
+  "answer_source": "official_provisional_key",
+  "has_visual": false,
+  "text_source": "ocr",
+  "page": 2,
+  "series": "A",
+  "subject": "",
+  "topic": "",
+  "subtopic": "",
+  "flags": [],
+  "images": [],
+  "in_site": true
+ },
+ {
+  "id": "APSC-Forest-Ranger-2025-Forest-Ranger-Physics-QP-22-2025-Q004",
+  "exam": "APSC-Forest-Ranger",
+  "cycle": "2025",
+  "paper": "Forest-Ranger-Physics-QP-22-2025",
+  "q_no": 4,
+  "context": null,
+  "question": "A point object is placed at the centre of a glass sphere of radius 6 cm and refractive index 1·5. The distance of the virtual image from the surface of the sphere is",
+  "options": {
+   "A": "2 cm",
+   "B": "4 cm",
+   "C": "6 cm",
+   "D": "12 cm"
+  },
+  "answer": "C",
+  "answer_text": null,
+  "answer_note": null,
+  "answer_source": "official_provisional_key",
+  "has_visual": false,
+  "text_source": "ocr",
+  "page": 2,
+  "series": "A",
+  "subject": "",
+  "topic": "",
+  "subtopic": "",
+  "flags": [],
+  "images": [],
   "in_site": true
  },
  {
@@ -40,12 +128,12 @@
   "paper": "Forest-Ranger-Physics-QP-22-2025",
   "q_no": 5,
   "context": null,
-  "question": "Use of eraser, blade, chemical whitener fluid to rectify any response is prohibited.\nPlease ensure that the Test Booklet has the required number of pages (16) and 100 questions immediately after",
+  "question": "An eye specialist prescribes spectacles having combination of convex lens of focal length 40 cm in contact with a concave lens of focal length 25 cm. The power of this lens combination in dioptre is",
   "options": {
-   "A": "",
-   "B": "",
-   "C": "",
-   "D": ""
+   "A": "+1.5",
+   "B": "-1.5",
+   "C": "+6.67",
+   "D": "-6.67"
   },
   "answer": "B",
   "answer_text": null,
@@ -53,18 +141,13 @@
   "answer_source": "official_provisional_key",
   "has_visual": false,
   "text_source": "ocr",
-  "page": 1,
+  "page": 2,
   "series": "A",
   "subject": "",
   "topic": "",
   "subtopic": "",
-  "flags": [
-   "options_incomplete",
-   "options_repeat"
-  ],
-  "images": [
-   "images/APSC-Forest-Ranger-2025-Forest-Ranger-Physics-QP-22-2025/q005.webp"
-  ],
+  "flags": [],
+  "images": [],
   "in_site": true
  },
  {
@@ -74,7 +157,7 @@
   "paper": "Forest-Ranger-Physics-QP-22-2025",
   "q_no": 6,
   "context": null,
-  "question": "Fraunhofer lines of the solar system\nis an example of",
+  "question": "Fraunhofer lines of the solar system is an example of",
   "options": {
    "A": "emission line spectrum",
    "B": "emission band spectrum",
@@ -103,12 +186,12 @@
   "paper": "Forest-Ranger-Physics-QP-22-2025",
   "q_no": 7,
   "context": null,
-  "question": "examination.\nNo candidate shall leave the Examination Hall/Room without prior permission of the Supervisor/ Invigilator. No\ncandidate shall be permitted to hand over his/her Answer-Sheet and leave the Examination Hall/Room before",
+  "question": "In a double-slit experiment, instead of taking slits of equal widths, one slit is made twice as wide as the other. Then, in the interference pattern",
   "options": {
-   "A": "",
-   "B": "",
-   "C": "",
-   "D": ""
+   "A": "the intensities of both the maxima and the minima increase",
+   "B": "the intensity of the maxima increases and the minima have zero intensity",
+   "C": "the intensity of the maxima decreases and that of the minima increases",
+   "D": "the intensity of the maxima decreases and the minima have zero intensity"
   },
   "answer": "A",
   "answer_text": null,
@@ -116,18 +199,13 @@
   "answer_source": "official_provisional_key",
   "has_visual": false,
   "text_source": "ocr",
-  "page": 1,
+  "page": 3,
   "series": "A",
   "subject": "",
   "topic": "",
   "subtopic": "",
-  "flags": [
-   "options_incomplete",
-   "options_repeat"
-  ],
-  "images": [
-   "images/APSC-Forest-Ranger-2025-Forest-Ranger-Physics-QP-22-2025/q007.webp"
-  ],
+  "flags": [],
+  "images": [],
   "in_site": true
  },
  {
@@ -137,12 +215,12 @@
   "paper": "Forest-Ranger-Physics-QP-22-2025",
   "q_no": 8,
   "context": null,
-  "question": "expiry of the full time allotted for each paper.\nNo Mobile Phone, Electronic Communication Device, etc., are allowed to be carried inside the Examination\nHall/Room by the candidates. Any Mobile Phone, Electronic Communication Device, etc., found in possession",
+  "question": "Colours appear on a thin soap film and soap bubbles due to the. phenomenon of",
   "options": {
-   "A": "",
-   "B": "",
-   "C": "",
-   "D": ""
+   "A": "interference",
+   "B": "scattering",
+   "C": "diffraction",
+   "D": "dispersion"
   },
   "answer": "A",
   "answer_text": null,
@@ -150,18 +228,13 @@
   "answer_source": "official_provisional_key",
   "has_visual": false,
   "text_source": "ocr",
-  "page": 1,
+  "page": 3,
   "series": "A",
   "subject": "",
   "topic": "",
   "subtopic": "",
-  "flags": [
-   "options_incomplete",
-   "options_repeat"
-  ],
-  "images": [
-   "images/APSC-Forest-Ranger-2025-Forest-Ranger-Physics-QP-22-2025/q008.webp"
-  ],
+  "flags": [],
+  "images": [],
   "in_site": true
  },
  {
@@ -171,12 +244,12 @@
   "paper": "Forest-Ranger-Physics-QP-22-2025",
   "q_no": 9,
   "context": null,
-  "question": "of the candidate inside the Examination Hall/Room, even if on off mode, shall be liable for confiscation.\nNo candidate shall have in his/her possession inside the Examination Hall/Room any book, notebook or loose",
+  "question": "Angular width θ of central maximum of a diffraction pattern of a single slit does not depend upon",
   "options": {
-   "A": "",
-   "B": "",
-   "C": "",
-   "D": ""
+   "A": "distance between slit and screen",
+   "B": "wavelength of the light used",
+   "C": "width of the slit",
+   "D": "frequency of the light used"
   },
   "answer": "A",
   "answer_text": null,
@@ -184,18 +257,13 @@
   "answer_source": "official_provisional_key",
   "has_visual": false,
   "text_source": "ocr",
-  "page": 1,
+  "page": 3,
   "series": "A",
   "subject": "",
   "topic": "",
   "subtopic": "",
-  "flags": [
-   "options_incomplete",
-   "options_repeat"
-  ],
-  "images": [
-   "images/APSC-Forest-Ranger-2025-Forest-Ranger-Physics-QP-22-2025/q009.webp"
-  ],
+  "flags": [],
+  "images": [],
   "in_site": true
  },
  {
@@ -205,27 +273,27 @@
   "paper": "Forest-Ranger-Physics-QP-22-2025",
   "q_no": 10,
   "context": null,
-  "question": "Complete silence must be observed in the Examination Hall/Room. No candidate shall copy from the paper of\nany other candidate, or permit his/her own paper to be copied, or give, or attempt to give, or obtain, or attempt",
+  "question": "The equivalent resistance between the points A and B of the network shown below R R R R R is\n(A) 1R (B2R 3R (D) 4R\n11. The dimension of electrical resistivity is\nA)[ML²2T-2A-1] [ML3T-3A-2] [ML3T-2A-1] [ML²2T-2A-2]\n12. A wire of resistance 10 Ω is elongated by 10%. The resistance of the elongated wire is\n(A) 10.1Ω (B11.1Ω ) 12.1Ω 13.1\n13. A magnetic dipole is said to be in stable equilibrium, if\n(A) magnetic moment is antiparallel to magnetic field",
   "options": {
-   "A": "",
-   "B": "",
-   "C": "",
-   "D": ""
+   "A": "magnetic moment is parallel to magnetic field",
+   "B": "magnetic moment is perpen-dicular to magnetic field",
+   "C": "magnetic moment is 45° with respect to magnetic field",
+   "D": "3 [ P.T.O."
   },
   "answer": "A",
   "answer_text": null,
   "answer_note": null,
   "answer_source": "official_provisional_key",
-  "has_visual": false,
+  "has_visual": true,
   "text_source": "ocr",
-  "page": 1,
+  "page": 3,
   "series": "A",
   "subject": "",
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete",
-   "options_repeat"
+   "layout",
+   "match_unverified"
   ],
   "images": [
    "images/APSC-Forest-Ranger-2025-Forest-Ranger-Physics-QP-22-2025/q010.webp"
@@ -267,89 +335,16 @@
   "in_site": true
  },
  {
-  "id": "APSC-Forest-Ranger-2025-Forest-Ranger-Physics-QP-22-2025-Q012",
-  "exam": "APSC-Forest-Ranger",
-  "cycle": "2025",
-  "paper": "Forest-Ranger-Physics-QP-22-2025",
-  "q_no": 12,
-  "context": null,
-  "question": "This Test Booklet can be carried with you after answering the questions in the prescribed Answer-Sheet.\nNoncompliance with any of the above instructions will render a candidate liable to penalty as may be",
-  "options": {
-   "A": "",
-   "B": "",
-   "C": "",
-   "D": ""
-  },
-  "answer": "C",
-  "answer_text": null,
-  "answer_note": null,
-  "answer_source": "official_provisional_key",
-  "has_visual": false,
-  "text_source": "ocr",
-  "page": 1,
-  "series": "A",
-  "subject": "",
-  "topic": "",
-  "subtopic": "",
-  "flags": [
-   "options_incomplete",
-   "options_repeat"
-  ],
-  "images": [
-   "images/APSC-Forest-Ranger-2025-Forest-Ranger-Physics-QP-22-2025/q012.webp"
-  ],
-  "in_site": true
- },
- {
-  "id": "APSC-Forest-Ranger-2025-Forest-Ranger-Physics-QP-22-2025-Q013",
-  "exam": "APSC-Forest-Ranger",
-  "cycle": "2025",
-  "paper": "Forest-Ranger-Physics-QP-22-2025",
-  "q_no": 13,
-  "context": null,
-  "question": "deemed fit.\nNo rough work is to be done on the OMR Answer-Sheet. You can do the rough work on the space provided in the\nTest Booklet.\nN.B. : There will be negative marking @ O·25 per 1 (one) mark against each wrong answer.\n/59\t[ No. of Questions : 100\n1. A charge q is placed at the centre of\nthe line joining two equal positive\ncharges Q. The system of the three\ncharges will be in equilibrium, if q\nis equal to\n(A) Q\n(B)\n(C) Q\n+\n(D) +\n2. The unit of permittivity of free\nspace ε0 is\n(A) CN-1m-1\n(Nm^{2C-2\nC^{2N-1m-2\n(C^{2N-2}m-2\n3. A hollow insulated conducting\nsphere is given a positive charge of\n10μC. What will be the electric field\nat the centre of the sphere, if its\nradius is 2 m?\n(?) Zero\n(5μCm-2\n(?) 10 μCm-2\n32 μCm-2\nRF/PHYCS-26/59-A\t2\n4. A point object is placed at the centre\nof a glass sphere of radius 6 cm and\nrefractive index 1·5. The distance of\nthe virtual image from the surface\nof the sphere is\n(A) 2 cm\n(B) 4 cm\n(?) 6 cm\n(?) 12 cm\n5. An eye specialist prescribes\nspectacles having combination of\nconvex lens of focal length 40 cm in\ncontact with a concave lens of focal\nlength 25 cm. The power of this lens\ncombination in dioptre is\n(A) +1.5\n(B)-1.5 (B)-1.5\n(?) +6.67\n(D)-6.67 (D)-6.67\n6. Fraunhofer lines of the solar system\nis an example of\n(A) emission line spectrum\n(B) emission band spectrum\n(C) continuous emission spectrum\n(D) line absorption spectrum\n7. In a double-slit experiment, instead\nof taking slits of equal widths, one\nslit is made twice as wide as the\nother. Then, in the interference\npattern",
-  "options": {
-   "A": "the intensities of both the maxima and the minima increase distance between slit and screen (wavelength of the light used width of the slit 1R (B2R 10. 1Ω (B11.1Ω",
-   "B": "the intensity of the maxima increases and the minima have zero intensity 3R 11. The dimension of electrical is A)[ML²2T-2A-1] [ML3T-3A-2] [ML3T-2A-1] [ML²2T-2A-2] 12. A wire of resistance by 10%. The resistance elongated wire is 12. 1Ω 13. 1",
-   "C": "the intensity of the maxima decreases and that of the minima increases",
-   "D": "the intensity of the maxima decreases and the minima have zero intensity 8. Colours appear on a thin soap film and soap bubbles due to the. phenomenon of ()interference scattering diffraction)dispersion 9. Angular width θ of central maximum of a diffraction pattern of a single slit does not depend upon frequency of the light used RF/PHYCS-26/59-A 10. The equivalent resistance between the points A and B of the network shown below R R R R R is 4R resistivity 10 Ω is elongated of the"
-  },
-  "answer": "B",
-  "answer_text": null,
-  "answer_note": null,
-  "answer_source": "official_provisional_key",
-  "has_visual": false,
-  "text_source": "ocr",
-  "page": 1,
-  "series": "A",
-  "subject": "",
-  "topic": "",
-  "subtopic": "",
-  "flags": [
-   "symbols",
-   "possibly_merged",
-   "layout"
-  ],
-  "images": [
-   "images/APSC-Forest-Ranger-2025-Forest-Ranger-Physics-QP-22-2025/q013.webp",
-   "images/APSC-Forest-Ranger-2025-Forest-Ranger-Physics-QP-22-2025/q013-1.webp",
-   "images/APSC-Forest-Ranger-2025-Forest-Ranger-Physics-QP-22-2025/q013-2.webp",
-   "images/APSC-Forest-Ranger-2025-Forest-Ranger-Physics-QP-22-2025/q013-3.webp",
-   "images/APSC-Forest-Ranger-2025-Forest-Ranger-Physics-QP-22-2025/q013-4.webp"
-  ],
-  "in_site": true
- },
- {
   "id": "APSC-Forest-Ranger-2025-Forest-Ranger-Physics-QP-22-2025-Q014",
   "exam": "APSC-Forest-Ranger",
   "cycle": "2025",
   "paper": "Forest-Ranger-Physics-QP-22-2025",
   "q_no": 14,
   "context": null,
-  "question": "An electron of charge e moves in\na circular orbit of radius r around\nthe nucleus at a frequency v. The\nmagnetic moment associated with\nthe orbital motion of the electron is",
+  "question": "An electron of charge e moves in a circular orbit of radius r around the nucleus at a frequency v. The magnetic moment associated with the orbital motion of the electron is",
   "options": {
    "A": "πver{2",
-   "B": "(πvr{2/e",
+   "B": "πvr{2/e",
    "C": "πve/r",
    "D": "πer{2/v"
   },
@@ -367,9 +362,7 @@
   "flags": [
    "symbols"
   ],
-  "images": [
-   "images/APSC-Forest-Ranger-2025-Forest-Ranger-Physics-QP-22-2025/q014.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -379,7 +372,7 @@
   "paper": "Forest-Ranger-Physics-QP-22-2025",
   "q_no": 15,
   "context": null,
-  "question": "Magnetic susceptibility of\ndiamagnetic substance",
+  "question": "Magnetic susceptibility of diamagnetic substance",
   "options": {
    "A": "decreases with temperature",
    "B": "is not affected by temperature",
@@ -408,12 +401,12 @@
   "paper": "Forest-Ranger-Physics-QP-22-2025",
   "q_no": 16,
   "context": null,
-  "question": "Above Curie's temperature, ferro-\nmagnetic substances become",
+  "question": "Above Curie's temperature, ferro-magnetic substances become",
   "options": {
    "A": "paramagnetic.",
    "B": "diamagnetic",
    "C": "superconductor",
-   "D": "anti-ferromagnetic"
+   "D": "nti-ferromagnetic"
   },
   "answer": "A",
   "answer_text": null,
@@ -437,12 +430,12 @@
   "paper": "Forest-Ranger-Physics-QP-22-2025",
   "q_no": 17,
   "context": null,
-  "question": "Two coils of self-inductance L1 and\nL2 are placed so close together that\neffective flux in one coil is\ncompletely linked with the other.\nIf M is the mutual inductance\nbetween them, M is proportional to\nL1L2\n(B)L1/L2\n(L1L2){2\n\\qrt2$",
+  "question": "Two coils of self-inductance L1 and L2 are placed so close together that effective flux in one coil is completely linked with the other. If M is the mutual inductance between them, M is proportional to",
   "options": {
-   "A": "",
-   "B": "",
-   "C": "",
-   "D": ""
+   "A": "L1L2",
+   "B": "L1/L2",
+   "C": "(L1L2){2",
+   "D": "\\qrt2$"
   },
   "answer": "D",
   "answer_text": null,
@@ -456,13 +449,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete",
-   "options_repeat",
    "symbols"
   ],
-  "images": [
-   "images/APSC-Forest-Ranger-2025-Forest-Ranger-Physics-QP-22-2025/q017.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -472,7 +461,7 @@
   "paper": "Forest-Ranger-Physics-QP-22-2025",
   "q_no": 18,
   "context": null,
-  "question": "When a p-n junction diode is forward\nbiased, then",
+  "question": "When a p-n junction diode is forward biased, then",
   "options": {
    "A": "the depletion region is reduced and barrier height is increased",
    "B": "the depletion region is widened and barrier height is reduced",
@@ -501,7 +490,7 @@
   "paper": "Forest-Ranger-Physics-QP-22-2025",
   "q_no": 19,
   "context": null,
-  "question": "In a common-base amplifier, the\nphase difference between the input\nsignal voltage and the output\nvoltage (across collector and base) is",
+  "question": "In a common-base amplifier, the phase difference between the input signal voltage and the output voltage (across collector and base) is",
   "options": {
    "A": "0",
    "B": "π/4",
@@ -530,12 +519,12 @@
   "paper": "Forest-Ranger-Physics-QP-22-2025",
   "q_no": 20,
   "context": null,
-  "question": "In a transistor amplifier, the two\na.c. current gains α and β are\ndefined as α =ΔIc/ΔIE and\nβ= ΔIc/ΔIB. The relation between\nα and β is\nA)β=(1+α)/α\nBβ=(1-α)/α\nC)β=α/(1-α)\n(β=α/(1+α)",
+  "question": "In a transistor amplifier, the two\na.c. current gains α and β are defined as α =ΔIc/ΔIE and β= ΔIc/ΔIB. The relation between α and β is",
   "options": {
-   "A": "",
-   "B": "",
-   "C": "",
-   "D": ""
+   "A": "β=(1+α)/α",
+   "B": "Bβ=(1-α)/α",
+   "C": "β=α/(1-α)",
+   "D": "β=α/(1+α)"
   },
   "answer": "C",
   "answer_text": null,
@@ -549,13 +538,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete",
-   "options_repeat",
    "math"
   ],
-  "images": [
-   "images/APSC-Forest-Ranger-2025-Forest-Ranger-Physics-QP-22-2025/q020.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -565,7 +550,7 @@
   "paper": "Forest-Ranger-Physics-QP-22-2025",
   "q_no": 21,
   "context": null,
-  "question": "The input impedance of an ideal\nOP-AMP is",
+  "question": "The input impedance of an ideal OP-AMP is",
   "options": {
    "A": "0",
    "B": "1",
@@ -586,9 +571,7 @@
   "flags": [
    "symbols"
   ],
-  "images": [
-   "images/APSC-Forest-Ranger-2025-Forest-Ranger-Physics-QP-22-2025/q021.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -598,12 +581,12 @@
   "paper": "Forest-Ranger-Physics-QP-22-2025",
   "q_no": 22,
   "context": null,
-  "question": "For the wave function V, the\nprobability current density in\nquantum mechanics is defined as\nih (4y*-4*4)",
+  "question": "For the wave function V, the probability current density in quantum mechanics is defined as",
   "options": {
-   "A": "j(rt)= 2m",
-   "B": "in",
-   "C": "(j(rt)=$ (4V4*-4*4) 2m ih",
-   "D": "j(r,t)= (hh+h) 2m in ()j(rt)= (shh-mm) 2m"
+   "A": "j(rt)= ih (4y*-4*4) 2m",
+   "B": "j(rt)=$ in (4V4*-4*4) 2m ih (hh+h)",
+   "C": "j(r,t)= 2m",
+   "D": "j(rt)= in (shh-mm) 2m"
   },
   "answer": "B",
   "answer_text": null,
@@ -618,7 +601,8 @@
   "subtopic": "",
   "flags": [
    "symbols",
-   "math"
+   "math",
+   "low_confidence"
   ],
   "images": [
    "images/APSC-Forest-Ranger-2025-Forest-Ranger-Physics-QP-22-2025/q022.webp"
@@ -632,7 +616,7 @@
   "paper": "Forest-Ranger-Physics-QP-22-2025",
   "q_no": 23,
   "context": null,
-  "question": "In quantum mechanics, the operator\nused to express Hamiltonian is\n$_^2}$ $^{2}+V(r)",
+  "question": "In quantum mechanics, the operator used to express Hamiltonian is $_^2}$ $^{2}+V(r)",
   "options": {
    "A": "H → − 2m $in^{}$ $^{2}+V(r",
    "B": "H → 2m $in^{2}$ $v^{2}+V(r)",
@@ -651,7 +635,8 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "symbols"
+   "symbols",
+   "low_confidence"
   ],
   "images": [
    "images/APSC-Forest-Ranger-2025-Forest-Ranger-Physics-QP-22-2025/q023.webp"
@@ -665,13 +650,8 @@
   "paper": "Forest-Ranger-Physics-QP-22-2025",
   "q_no": 24,
   "context": null,
-  "question": "If F is a constant vector and F is\nthe position vector, then (F) is\nequal to\n$((\nF}$\n(VF)\n()\\F}$",
-  "options": {
-   "A": "",
-   "B": "",
-   "C": "",
-   "D": ""
-  },
+  "question": "If F is a constant vector and F is the position vector, then (F) is equal to $((\n(B) F}$ () (VF) ()\\F}$",
+  "options": {},
   "answer": "B",
   "answer_text": null,
   "answer_note": null,
@@ -685,7 +665,6 @@
   "subtopic": "",
   "flags": [
    "options_incomplete",
-   "options_repeat",
    "symbols"
   ],
   "images": [
@@ -700,12 +679,12 @@
   "paper": "Forest-Ranger-Physics-QP-22-2025",
   "q_no": 25,
   "context": null,
-  "question": "A vector V is solenoidal, if\n0=A^{f(0)$\n($\\== 1$\n)$$v== 0$\n($$v = 1$",
+  "question": "A vector V is solenoidal, if 0=A^{f(0)$ ($\\== 1$ )$$v== 0$ ($$v = 1$\n26. The product PQ of two real symmetric matrices P and Q is\n(A) symmetric for all P and Q (never symmetric () symmetric if PQ = QP anti-symmetric for all Pand Q\n27. For a sample of No molecules of mean free path λ, the number of molecules which travel a distance x without making any collision is given by",
   "options": {
-   "A": "",
-   "B": "",
-   "C": "",
-   "D": ""
+   "A": "N=Noexp(-λ/x)",
+   "B": "N=Nexp(x/λ) N= Noexp(-x/λ)",
+   "C": "N= Nexp(-λx)",
+   "D": "5 [ P.T.O."
   },
   "answer": "B",
   "answer_text": null,
@@ -719,10 +698,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete",
-   "options_repeat",
    "symbols",
-   "math"
+   "math",
+   "match_unverified"
   ],
   "images": [
    "images/APSC-Forest-Ranger-2025-Forest-Ranger-Physics-QP-22-2025/q025.webp"
@@ -757,9 +735,7 @@
   "flags": [
    "math"
   ],
-  "images": [
-   "images/APSC-Forest-Ranger-2025-Forest-Ranger-Physics-QP-22-2025/q026.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -790,9 +766,7 @@
   "flags": [
    "math"
   ],
-  "images": [
-   "images/APSC-Forest-Ranger-2025-Forest-Ranger-Physics-QP-22-2025/q027.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -802,12 +776,12 @@
   "paper": "Forest-Ranger-Physics-QP-22-2025",
   "q_no": 28,
   "context": null,
-  "question": "At a temperature T, the Gibbs free\nenergy G of a system is related to\nenthalpy H and entropy S as\n)G=H+TS\nG=H-TS\nG=S-TH\nG=T-HS",
+  "question": "At a temperature T, the Gibbs free energy G of a system is related to enthalpy H and entropy S as",
   "options": {
-   "A": "",
-   "B": "",
-   "C": "",
-   "D": ""
+   "A": "G=H+TS",
+   "B": "G=H-TS",
+   "C": "G=S-TH",
+   "D": "G=T-HS"
   },
   "answer": "B",
   "answer_text": null,
@@ -821,13 +795,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete",
-   "options_repeat",
    "math"
   ],
-  "images": [
-   "images/APSC-Forest-Ranger-2025-Forest-Ranger-Physics-QP-22-2025/q028.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -837,7 +807,7 @@
   "paper": "Forest-Ranger-Physics-QP-22-2025",
   "q_no": 29,
   "context": null,
-  "question": "Which of the following is not a\nthermodynamic state function?",
+  "question": "Which of the following is not a thermodynamic state function?",
   "options": {
    "A": "Temperature",
    "B": "Entropy",
@@ -866,12 +836,12 @@
   "paper": "Forest-Ranger-Physics-QP-22-2025",
   "q_no": 30,
   "context": null,
-  "question": "A Carnot engine takes heat from a\nreservoir at 627 °C and rejects heat\nto a sink at 27 °C. The efficiency is\n(A) 3/5\n(?) 1/3\n(?) 2/3\n(?) 27/627\nRF/PHYCS-26/59-A\t6\n'31. The SI unit of latent heat is",
+  "question": "A Carnot engine takes heat from a reservoir at 627 °C and rejects heat to a sink at 27 °C. The efficiency is",
   "options": {
-   "A": "JkgK-1",
-   "B": "Jkg-{2 K-1",
-   "C": "Jkg-1K-2",
-   "D": "Jkg-1K-1"
+   "A": "3/5",
+   "B": "1/3",
+   "C": "2/3",
+   "D": "27/627"
   },
   "answer": "C",
   "answer_text": null,
@@ -885,11 +855,37 @@
   "topic": "",
   "subtopic": "",
   "flags": [
+   "math"
+  ],
+  "images": [],
+  "in_site": true
+ },
+ {
+  "id": "APSC-Forest-Ranger-2025-Forest-Ranger-Physics-QP-22-2025-Q031",
+  "exam": "APSC-Forest-Ranger",
+  "cycle": "2025",
+  "paper": "Forest-Ranger-Physics-QP-22-2025",
+  "q_no": 31,
+  "context": null,
+  "question": "The SI unit of latent heat is\n(A) JkgK-1\nJkg-{2 K-1",
+  "options": {},
+  "answer": "D",
+  "answer_text": null,
+  "answer_note": null,
+  "answer_source": "official_provisional_key",
+  "has_visual": false,
+  "text_source": "ocr",
+  "page": 6,
+  "series": "A",
+  "subject": "",
+  "topic": "",
+  "subtopic": "",
+  "flags": [
+   "options_incomplete",
    "symbols"
   ],
   "images": [
-   "images/APSC-Forest-Ranger-2025-Forest-Ranger-Physics-QP-22-2025/q030.webp",
-   "images/APSC-Forest-Ranger-2025-Forest-Ranger-Physics-QP-22-2025/q030-1.webp"
+   "images/APSC-Forest-Ranger-2025-Forest-Ranger-Physics-QP-22-2025/q031.webp"
   ],
   "in_site": true
  },
@@ -900,7 +896,7 @@
   "paper": "Forest-Ranger-Physics-QP-22-2025",
   "q_no": 32,
   "context": null,
-  "question": "The wavelength of radiation emitted\nby a blackbody depends upon",
+  "question": "The wavelength of radiation emitted by a blackbody depends upon",
   "options": {
    "A": "the nature of the surface",
    "B": "the area of the surface",
@@ -929,7 +925,7 @@
   "paper": "Forest-Ranger-Physics-QP-22-2025",
   "q_no": 33,
   "context": null,
-  "question": "The Joule-Thomson coefficient for\nideal gas is",
+  "question": "The Joule-Thomson coefficient for ideal gas is",
   "options": {
    "A": "1",
    "B": "0",
@@ -950,9 +946,7 @@
   "flags": [
    "symbols"
   ],
-  "images": [
-   "images/APSC-Forest-Ranger-2025-Forest-Ranger-Physics-QP-22-2025/q033.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -962,12 +956,12 @@
   "paper": "Forest-Ranger-Physics-QP-22-2025",
   "q_no": 34,
   "context": null,
-  "question": "Crystal system characterized by\na ≠ b ≠ c and α = β = γ = 90° is\northorhombic\n(hexagonal\ntetragonal\ncoordination number",
+  "question": "Crystal system characterized by a ≠ b ≠ c and α = β = γ = 90° is",
   "options": {
-   "A": "",
-   "B": "",
-   "C": "",
-   "D": ""
+   "A": "orthorhombic",
+   "B": "hexagonal",
+   "C": "tetragonal",
+   "D": "coordination number"
   },
   "answer": "A",
   "answer_text": null,
@@ -981,13 +975,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete",
-   "options_repeat",
    "math"
   ],
-  "images": [
-   "images/APSC-Forest-Ranger-2025-Forest-Ranger-Physics-QP-22-2025/q034.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -997,13 +987,8 @@
   "paper": "Forest-Ranger-Physics-QP-22-2025",
   "q_no": 35,
   "context": null,
-  "question": "p-type semiconductors are formed\nwhen silicon or germanium is\ndoped with elements of group\n13\nB14\n)12",
-  "options": {
-   "A": "",
-   "B": "",
-   "C": "",
-   "D": ""
-  },
+  "question": "p-type semiconductors are formed when silicon or germanium is doped with elements of group\n(A) 13 B14 )12",
+  "options": {},
   "answer": "A",
   "answer_text": null,
   "answer_note": null,
@@ -1016,8 +1001,7 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete",
-   "options_repeat"
+   "options_incomplete"
   ],
   "images": [
    "images/APSC-Forest-Ranger-2025-Forest-Ranger-Physics-QP-22-2025/q035.webp"
@@ -1031,7 +1015,7 @@
   "paper": "Forest-Ranger-Physics-QP-22-2025",
   "q_no": 36,
   "context": null,
-  "question": "According to Wiedemann-Franz law,\nthermal conductivity k and electrical\nconductivity σ of a metal is related\nas",
+  "question": "According to Wiedemann-Franz law, thermal conductivity k and electrical conductivity σ of a metal is related as",
   "options": {
    "A": "b ∞ T K",
    "B": "K ∞ T σ",
@@ -1052,9 +1036,7 @@
   "flags": [
    "symbols"
   ],
-  "images": [
-   "images/APSC-Forest-Ranger-2025-Forest-Ranger-Physics-QP-22-2025/q036.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -1064,7 +1046,7 @@
   "paper": "Forest-Ranger-Physics-QP-22-2025",
   "q_no": 37,
   "context": null,
-  "question": "The electron in a hydrogen atom\nmakes a transition from an excited\nstate to the ground state. Which of\nthe following statements is true?",
+  "question": "The electron in a hydrogen atom makes a transition from an excited state to the ground state. Which of the following statements is true?",
   "options": {
    "A": "Its kinetic energy increases and its potential and total energy decrease.",
    "B": "Its kinetic energy decreases, potential energy increases and its total energy remains the same.",
@@ -1093,12 +1075,12 @@
   "paper": "Forest-Ranger-Physics-QP-22-2025",
   "q_no": 38,
   "context": null,
-  "question": "Consider the spectral line resulting\nfrom the transition n = 2 → n = 1 in\nthe atoms and ions given below.\nThe shortest wavelength is produced\nby\nhydrogen atom\n(deuterium atom\nsingly ionized helium\ndoubly ionized helium",
+  "question": "Consider the spectral line resulting from the transition n = 2 → n = 1 in the atoms and ions given below. The shortest wavelength is produced by",
   "options": {
-   "A": "",
-   "B": "",
-   "C": "",
-   "D": ""
+   "A": "hydrogen atom",
+   "B": "euterium atom",
+   "C": "singly ionized helium",
+   "D": "doubly ionized helium"
   },
   "answer": "D",
   "answer_text": null,
@@ -1112,13 +1094,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete",
-   "options_repeat",
    "math"
   ],
-  "images": [
-   "images/APSC-Forest-Ranger-2025-Forest-Ranger-Physics-QP-22-2025/q038.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -1128,12 +1106,12 @@
   "paper": "Forest-Ranger-Physics-QP-22-2025",
   "q_no": 39,
   "context": null,
-  "question": "If λ1 and λ2 are the wavelengths of\nthe first members of the Lyman and\nPaschen series respectively, then\n$λ{1}$λ{ $",
+  "question": "If λ1 and λ2 are the wavelengths of the first members of the Lyman and Paschen series respectively, then $λ{1}$λ{ $\n(A) 1:3\n(1:30\n) 7:50\n7:108\n40. The valence electron in alkali metal is a/an\n) -electron",
   "options": {
-   "A": "1:3",
-   "B": "1:30",
-   "C": "7:50",
-   "D": "7:108"
+   "A": "p-electron",
+   "B": "s-electron",
+   "C": "d-electron",
+   "D": "7 [P.T.O."
   },
   "answer": "D",
   "answer_text": null,
@@ -1147,7 +1125,8 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "symbols"
+   "symbols",
+   "match_unverified"
   ],
   "images": [
    "images/APSC-Forest-Ranger-2025-Forest-Ranger-Physics-QP-22-2025/q039.webp"
@@ -1190,10 +1169,10 @@
   "paper": "Forest-Ranger-Physics-QP-22-2025",
   "q_no": 41,
   "context": null,
-  "question": "According to uncertainty principle\nfor an electron, time measurement\nwill become uncertain if the\nis measured with high certainty.",
+  "question": "According to uncertainty principle for an electron, time measurement will become uncertain if the is measured with high certainty.",
   "options": {
    "A": "energy",
-   "B": "B)momentum",
+   "B": "momentum",
    "C": "location",
    "D": "velocity"
   },
@@ -1219,7 +1198,7 @@
   "paper": "Forest-Ranger-Physics-QP-22-2025",
   "q_no": 42,
   "context": null,
-  "question": "A photocell is illuminated by a small\nbright source placed i m away.\nWhen the same source of light is\nplaced 0. 5 m away, the number of\nelectrons emitted by photocathode\nwould",
+  "question": "A photocell is illuminated by a small bright source placed i m away. When the same source of light is placed 0.5 m away, the number of electrons emitted by photocathode would",
   "options": {
    "A": "decrease by a factor of 4",
    "B": "increase by a factor of 4",
@@ -1248,7 +1227,7 @@
   "paper": "Forest-Ranger-Physics-QP-22-2025",
   "q_no": 43,
   "context": null,
-  "question": "Which of the following is not the\nproperty of cathode rays?",
+  "question": "Which of the following is not the property of cathode rays?",
   "options": {
    "A": "It produces heating effect",
    "B": "It does not deflect in electric field",
@@ -1277,7 +1256,7 @@
   "paper": "Forest-Ranger-Physics-QP-22-2025",
   "q_no": 44,
   "context": null,
-  "question": "Which one of the following properties\ndoes not support wave theory of\nlight?",
+  "question": "Which one of the following properties does not support wave theory of light?",
   "options": {
    "A": "Light obeys laws of reflection and refraction",
    "B": "Light waves get polarized",
@@ -1306,12 +1285,12 @@
   "paper": "Forest-Ranger-Physics-QP-22-2025",
   "q_no": 45,
   "context": null,
-  "question": "A beam of electron passes\nundeflected through mutually\nperpendicular electric and magnetic\nfields. If the electric field is switched\noff and the same magnetic field is\nmaintained, then the electrons move\nin a circular orbit\nalong a parabolic path\nalong a straight line\nin an elliptic orbit",
+  "question": "A beam of electron passes undeflected through mutually perpendicular electric and magnetic fields. If the electric field is switched off and the same magnetic field is maintained, then the electrons move",
   "options": {
-   "A": "",
-   "B": "",
-   "C": "",
-   "D": ""
+   "A": "in a circular orbit",
+   "B": "along a parabolic path",
+   "C": "along a straight line",
+   "D": "in an elliptic orbit"
   },
   "answer": "A",
   "answer_text": null,
@@ -1324,13 +1303,8 @@
   "subject": "",
   "topic": "",
   "subtopic": "",
-  "flags": [
-   "options_incomplete",
-   "options_repeat"
-  ],
-  "images": [
-   "images/APSC-Forest-Ranger-2025-Forest-Ranger-Physics-QP-22-2025/q045.webp"
-  ],
+  "flags": [],
+  "images": [],
   "in_site": true
  },
  {
@@ -1340,13 +1314,8 @@
   "paper": "Forest-Ranger-Physics-QP-22-2025",
   "q_no": 46,
   "context": null,
-  "question": "If radius of the 27 Al nucleus is\nestimated to be 3·6 fermi, then the\nradius of 125 Te nucleus is nearly\n6 fermi 8 fermi\n4 fermi\t5 fermi",
-  "options": {
-   "A": "",
-   "B": "",
-   "C": "",
-   "D": ""
-  },
+  "question": "If radius of the 27 Al nucleus is estimated to be 3·6 fermi, then the radius of 125 Te nucleus is nearly () 6 fermi 8 fermi ) 4 fermi () 5 fermi",
+  "options": {},
   "answer": "A",
   "answer_text": null,
   "answer_note": null,
@@ -1359,8 +1328,7 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete",
-   "options_repeat"
+   "options_incomplete"
   ],
   "images": [
    "images/APSC-Forest-Ranger-2025-Forest-Ranger-Physics-QP-22-2025/q046.webp"
@@ -1374,7 +1342,7 @@
   "paper": "Forest-Ranger-Physics-QP-22-2025",
   "q_no": 47,
   "context": null,
-  "question": "Which of the following processes\nrepresents a γ-decay?",
+  "question": "Which of the following processes represents a γ-decay?",
   "options": {
    "A": "A x+γ→z-1$ $_\\}+a+bb Z",
    "B": "A x+ n→ A-3 $x+c Z Z-2",
@@ -1393,7 +1361,8 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "symbols"
+   "symbols",
+   "low_confidence"
   ],
   "images": [
    "images/APSC-Forest-Ranger-2025-Forest-Ranger-Physics-QP-22-2025/q047.webp"
@@ -1407,7 +1376,7 @@
   "paper": "Forest-Ranger-Physics-QP-22-2025",
   "q_no": 48,
   "context": null,
-  "question": "The binding energy per nucleon is\nmaximum for",
+  "question": "The binding energy per nucleon is maximum for",
   "options": {
    "A": "4 4He",
    "B": "56 Fe",
@@ -1436,7 +1405,7 @@
   "paper": "Forest-Ranger-Physics-QP-22-2025",
   "q_no": 49,
   "context": null,
-  "question": "In Fermi-Dirac statistics, no two\nparticles can occupy the same\nquantum state. This is due to",
+  "question": "In Fermi-Dirac statistics, no two particles can occupy the same quantum state. This is due to",
   "options": {
    "A": "Bose-Einstein condensation",
    "B": "Maxwell-Boltzmann limit",
@@ -1465,7 +1434,7 @@
   "paper": "Forest-Ranger-Physics-QP-22-2025",
   "q_no": 50,
   "context": null,
-  "question": "A ball falls from rest from a height h\nonto a floor and rebounds to a\nheight h/4. The coefficient of\nrestitution between the ball and the\nfloor is",
+  "question": "A ball falls from rest from a height h onto a floor and rebounds to a height h/4. The coefficient of restitution between the ball and the floor is",
   "options": {
    "A": "1/2",
    "B": "1/4",
@@ -1486,9 +1455,7 @@
   "flags": [
    "symbols"
   ],
-  "images": [
-   "images/APSC-Forest-Ranger-2025-Forest-Ranger-Physics-QP-22-2025/q050.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -1498,12 +1465,12 @@
   "paper": "Forest-Ranger-Physics-QP-22-2025",
   "q_no": 51,
   "context": null,
-  "question": "The gradient of a scalar field $ is\na scalar field\na vector field\nalways zero\na tensor",
+  "question": "The gradient of a scalar field $ is",
   "options": {
-   "A": "",
-   "B": "",
-   "C": "",
-   "D": ""
+   "A": "a scalar field",
+   "B": "a vector field",
+   "C": "always zero",
+   "D": "a tensor"
   },
   "answer": "B",
   "answer_text": null,
@@ -1517,13 +1484,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete",
-   "options_repeat",
    "symbols"
   ],
-  "images": [
-   "images/APSC-Forest-Ranger-2025-Forest-Ranger-Physics-QP-22-2025/q051.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -1533,12 +1496,12 @@
   "paper": "Forest-Ranger-Physics-QP-22-2025",
   "q_no": 52,
   "context": null,
-  "question": "A planet is twice as far from the Sun\nas the Earth. Its orbital period will\nbe approximately\n√s8 $years\n(2 years\n1 year\nNone of the above",
+  "question": "A planet is twice as far from the Sun as the Earth. Its orbital period will be approximately",
   "options": {
-   "A": "",
-   "B": "",
-   "C": "",
-   "D": ""
+   "A": "√s8 $years",
+   "B": "2 years",
+   "C": "1 year",
+   "D": "None of the above"
   },
   "answer": "A",
   "answer_text": null,
@@ -1552,8 +1515,6 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete",
-   "options_repeat",
    "symbols",
    "math"
   ],
@@ -1569,7 +1530,7 @@
   "paper": "Forest-Ranger-Physics-QP-22-2025",
   "q_no": 53,
   "context": null,
-  "question": "The total energy in simple harmonic\nmotion is",
+  "question": "The total energy in simple harmonic motion is",
   "options": {
    "A": "constant and entirely kinetic",
    "B": "constant and equally divided between kinetic and potential at all times",
@@ -1598,7 +1559,7 @@
   "paper": "Forest-Ranger-Physics-QP-22-2025",
   "q_no": 54,
   "context": null,
-  "question": "The twisting of a wire through a\ngiven angle depends on",
+  "question": "The twisting of a wire through a given angle depends on",
   "options": {
    "A": "Young's modulus",
    "B": "shear modulus",
@@ -1627,10 +1588,10 @@
   "paper": "Forest-Ranger-Physics-QP-22-2025",
   "q_no": 55,
   "context": null,
-  "question": "The complementary function in a\nsecond-order ODE represents",
+  "question": "The complementary function in a second-order ODE represents",
   "options": {
    "A": "forced response of the system",
-   "B": "general solution of homo- geneous equation",
+   "B": "general solution of homo-geneous equation",
    "C": "arbitrary particular case",
    "D": "None of the above"
   },
@@ -1656,12 +1617,12 @@
   "paper": "Forest-Ranger-Physics-QP-22-2025",
   "q_no": 56,
   "context": null,
-  "question": "A long straight wire carries a current\nof 10 A. The magnetic field at a\ndistance 2 cm from it, is",
+  "question": "A long straight wire carries a current of 10 A. The magnetic field at a distance 2 cm from it, is",
   "options": {
    "A": "1.0×10-4T",
    "B": "2.0×10-4T",
-   "C": "5. 0×10-5 T",
-   "D": "3. 0×10-4T"
+   "C": "5.0×10-5 T",
+   "D": "3.0×10-4T"
   },
   "answer": "A",
   "answer_text": null,
@@ -1685,11 +1646,11 @@
   "paper": "Forest-Ranger-Physics-QP-22-2025",
   "q_no": 57,
   "context": null,
-  "question": "A solenoid has 1000 turns/m and\ncarries 2 A current. The magnetic\nfield inside is",
+  "question": "A solenoid has 1000 turns/m and carries 2 A current. The magnetic field inside is",
   "options": {
-   "A": "2. 51×10-2T",
+   "A": "2.51×10-2T",
    "B": "2.51×10-1T",
-   "C": "2. 5×10-4T",
+   "C": "2.5×10-4T",
    "D": "2.5×10-3T"
   },
   "answer": "D",
@@ -1714,13 +1675,8 @@
   "paper": "Forest-Ranger-Physics-QP-22-2025",
   "q_no": 58,
   "context": null,
-  "question": "In a series L-C-R circuit, L= 0·2 H,\nC = 50 μF. The resonant frequency is\n50 Hz 100 Hz\n200 Hz 400 Hz\n59: A 100 Ω resistor is connected to\nan AC voltage V(t) = 100sin(100πt).\nThe RMS current is\n1·0A\t1·414 A\n0·707 A 2. 0 A",
-  "options": {
-   "A": "",
-   "B": "",
-   "C": "",
-   "D": ""
-  },
+  "question": "In a series L-C-R circuit, L= 0·2 H, C = 50 μF. The resonant frequency is\n(A) 50 Hz 100 Hz 200 Hz 400 Hz",
+  "options": {},
   "answer": "A",
   "answer_text": null,
   "answer_note": null,
@@ -1734,11 +1690,39 @@
   "subtopic": "",
   "flags": [
    "options_incomplete",
-   "options_repeat",
    "math"
   ],
   "images": [
    "images/APSC-Forest-Ranger-2025-Forest-Ranger-Physics-QP-22-2025/q058.webp"
+  ],
+  "in_site": true
+ },
+ {
+  "id": "APSC-Forest-Ranger-2025-Forest-Ranger-Physics-QP-22-2025-Q059",
+  "exam": "APSC-Forest-Ranger",
+  "cycle": "2025",
+  "paper": "Forest-Ranger-Physics-QP-22-2025",
+  "q_no": 59,
+  "context": null,
+  "question": "A 100 Ω resistor is connected to an AC voltage V(t) = 100sin(100πt). The RMS current is\n(A) 1·0A 1·414 A 0·707 A 2.0 A",
+  "options": {},
+  "answer": "C",
+  "answer_text": null,
+  "answer_note": null,
+  "answer_source": "official_provisional_key",
+  "has_visual": false,
+  "text_source": "ocr",
+  "page": 10,
+  "series": "A",
+  "subject": "",
+  "topic": "",
+  "subtopic": "",
+  "flags": [
+   "options_incomplete",
+   "math"
+  ],
+  "images": [
+   "images/APSC-Forest-Ranger-2025-Forest-Ranger-Physics-QP-22-2025/q059.webp"
   ],
   "in_site": true
  },
@@ -1778,7 +1762,7 @@
   "paper": "Forest-Ranger-Physics-QP-22-2025",
   "q_no": 61,
   "context": null,
-  "question": "Thevenin's theorem allows replacing\na network by",
+  "question": "Thevenin's theorem allows replacing a network by",
   "options": {
    "A": "an ideal current source and a resistance in series",
    "B": "an ideal voltage source and a resistance in series",
@@ -1807,13 +1791,8 @@
   "paper": "Forest-Ranger-Physics-QP-22-2025",
   "q_no": 62,
   "context": null,
-  "question": "In Newton's rings experiment, the\ndiameter of the 5th dark ring is\n2 mm, and that of the 10th dark\nring is 4 mm. The wavelength used\nis 600 nm. The radius of curvature\nof the lens is\n1·0 m B12-5 m\n20. 0 m 15·0 m",
-  "options": {
-   "A": "",
-   "B": "",
-   "C": "",
-   "D": ""
-  },
+  "question": "In Newton's rings experiment, the diameter of the 5th dark ring is 2 mm, and that of the 10th dark ring is 4 mm. The wavelength used is 600 nm. The radius of curvature of the lens is\n(A) 1·0 m B12-5 m ) 20.0 m 15·0 m",
+  "options": {},
   "answer": "A",
   "answer_text": null,
   "answer_note": null,
@@ -1826,8 +1805,7 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete",
-   "options_repeat"
+   "options_incomplete"
   ],
   "images": [
    "images/APSC-Forest-Ranger-2025-Forest-Ranger-Physics-QP-22-2025/q062.webp"
@@ -1841,13 +1819,8 @@
   "paper": "Forest-Ranger-Physics-QP-22-2025",
   "q_no": 63,
   "context": null,
-  "question": "Light is incident at Brewster's angle\non glass (n= 1. 5). The angle of\nincidence is\n30°\t(B45°\n56. 3°\t53·1°",
-  "options": {
-   "A": "",
-   "B": "",
-   "C": "",
-   "D": ""
-  },
+  "question": "Light is incident at Brewster's angle on glass (n= 1.5). The angle of incidence is\n(A) 30° (B45° 56.3° 53·1°",
+  "options": {},
   "answer": "C",
   "answer_text": null,
   "answer_note": null,
@@ -1861,7 +1834,6 @@
   "subtopic": "",
   "flags": [
    "options_incomplete",
-   "options_repeat",
    "math"
   ],
   "images": [
@@ -1876,7 +1848,7 @@
   "paper": "Forest-Ranger-Physics-QP-22-2025",
   "q_no": 64,
   "context": null,
-  "question": "In a stretched string fixed at both\nends, only certain frequencies can\nexist because",
+  "question": "In a stretched string fixed at both ends, only certain frequencies can exist because",
   "options": {
    "A": "string has damping",
    "B": "wave velocity is constant",
@@ -1905,7 +1877,7 @@
   "paper": "Forest-Ranger-Physics-QP-22-2025",
   "q_no": 65,
   "context": null,
-  "question": "Which of the following laws\nintroduces the concept of\ndisplacement current?",
+  "question": "Which of the following laws introduces the concept of displacement current?",
   "options": {
    "A": "Gauss' law for electricity",
    "B": "Gauss' law for magnetism",
@@ -1934,12 +1906,12 @@
   "paper": "Forest-Ranger-Physics-QP-22-2025",
   "q_no": 66,
   "context": null,
-  "question": "What is the frequency of oscillation\nof a spring of force constant\nK = 50 N/m and a particle of mass\nM = 2 kg is attached to it?",
+  "question": "What is the frequency of oscillation of a spring of force constant K = 50 N/m and a particle of mass M = 2 kg is attached to it?",
   "options": {
    "A": "1·6 Hz",
    "B": "2.5 Hz",
    "C": "0·8 Hz",
-   "D": "3. 5 Hz"
+   "D": "3.5 Hz"
   },
   "answer": "C",
   "answer_text": null,
@@ -1955,9 +1927,7 @@
   "flags": [
    "math"
   ],
-  "images": [
-   "images/APSC-Forest-Ranger-2025-Forest-Ranger-Physics-QP-22-2025/q066.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -1967,12 +1937,12 @@
   "paper": "Forest-Ranger-Physics-QP-22-2025",
   "q_no": 67,
   "context": null,
-  "question": "A particle moves under central\npotential V(r) = -k /r with K = 4 Nm.\nIf m=2kg and r=1 m, then the\nradial force is\n-4N\n(B)-8N\n8N\n4N",
+  "question": "A particle moves under central potential V(r) = -k /r with K = 4 Nm. If m=2kg and r=1 m, then the radial force is",
   "options": {
-   "A": "",
-   "B": "",
-   "C": "",
-   "D": ""
+   "A": "-4N",
+   "B": "-8N",
+   "C": "8N",
+   "D": "4N"
   },
   "answer": "A",
   "answer_text": null,
@@ -1986,13 +1956,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete",
-   "options_repeat",
    "math"
   ],
-  "images": [
-   "images/APSC-Forest-Ranger-2025-Forest-Ranger-Physics-QP-22-2025/q067.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -2002,7 +1968,7 @@
   "paper": "Forest-Ranger-Physics-QP-22-2025",
   "q_no": 68,
   "context": null,
-  "question": "A particle has rest mass mo = 1 kg\nand moves at O·6c. Its relativistic\nmomentum is\n(?) 0·75 kg c\n(?) 1·25 kg c\n(?) 0·66 kg c\n(?) 1·5 kg c\nRF/PHYCS-26/59-A\n6. In the case of small oscillations about\nthe equilibrium position, the\npotential energy of the system can\nbe approximated as",
+  "question": "A particle has rest mass mo = 1 kg and moves at O·6c. Its relativistic momentum is () 0·75 kg c 1·25 kg c ) 0·66 kg c () 1·5 kg c\n6. In the case of small oscillations about the equilibrium position, the potential energy of the system can be approximated as",
   "options": {
    "A": "independent of displacement from equilibrium",
    "B": "linearly proportional to the displacement from equilibrium",
@@ -2023,10 +1989,7 @@
   "flags": [
    "math"
   ],
-  "images": [
-   "images/APSC-Forest-Ranger-2025-Forest-Ranger-Physics-QP-22-2025/q068.webp",
-   "images/APSC-Forest-Ranger-2025-Forest-Ranger-Physics-QP-22-2025/q068-1.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -2036,7 +1999,7 @@
   "paper": "Forest-Ranger-Physics-QP-22-2025",
   "q_no": 70,
   "context": null,
-  "question": "Which of the following is always\ncontinuous in quantum mechanics?",
+  "question": "Which of the following is always continuous in quantum mechanics?",
   "options": {
    "A": "Energy",
    "B": "Wave function",
@@ -2065,12 +2028,12 @@
   "paper": "Forest-Ranger-Physics-QP-22-2025",
   "q_no": 71,
   "context": null,
-  "question": "A full-wave bridge rectifier has peak\nvoltage Vm = 20 V. The RMS value\nof the output voltage is\n)12·73 V\n14·14V\n20 V\n18 V",
+  "question": "A full-wave bridge rectifier has peak voltage Vm = 20 V. The RMS value of the output voltage is",
   "options": {
-   "A": "",
-   "B": "",
-   "C": "",
-   "D": ""
+   "A": "12·73 V",
+   "B": "14·14V",
+   "C": "20 V",
+   "D": "18 V"
   },
   "answer": "B",
   "answer_text": null,
@@ -2084,13 +2047,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete",
-   "options_repeat",
    "math"
   ],
-  "images": [
-   "images/APSC-Forest-Ranger-2025-Forest-Ranger-Physics-QP-22-2025/q071.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -2100,7 +2059,7 @@
   "paper": "Forest-Ranger-Physics-QP-22-2025",
   "q_no": 72,
   "context": null,
-  "question": "An OP-AMP in inverting mode with\nRf = 100 kΩ and Rm = 10 kΩ has a\nclosed-loop gain of",
+  "question": "An OP-AMP in inverting mode with Rf = 100 kΩ and Rm = 10 kΩ has a closed-loop gain of",
   "options": {
    "A": "-5",
    "B": "B-15",
@@ -2121,9 +2080,7 @@
   "flags": [
    "math"
   ],
-  "images": [
-   "images/APSC-Forest-Ranger-2025-Forest-Ranger-Physics-QP-22-2025/q072.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -2133,12 +2090,12 @@
   "paper": "Forest-Ranger-Physics-QP-22-2025",
   "q_no": 73,
   "context": null,
-  "question": "Zener diodes regulate voltage\nbecause they operate in\nforward bias\nreverse breakdown region\navalanche region only\nshort circuit condition",
+  "question": "Zener diodes regulate voltage because they operate in",
   "options": {
-   "A": "",
-   "B": "",
-   "C": "",
-   "D": ""
+   "A": "forward bias",
+   "B": "reverse breakdown region",
+   "C": "avalanche region only",
+   "D": "short circuit condition"
   },
   "answer": "B",
   "answer_text": null,
@@ -2151,13 +2108,8 @@
   "subject": "",
   "topic": "",
   "subtopic": "",
-  "flags": [
-   "options_incomplete",
-   "options_repeat"
-  ],
-  "images": [
-   "images/APSC-Forest-Ranger-2025-Forest-Ranger-Physics-QP-22-2025/q073.webp"
-  ],
+  "flags": [],
+  "images": [],
   "in_site": true
  },
  {
@@ -2169,7 +2121,7 @@
   "context": null,
   "question": "A solar cell is essentially",
   "options": {
-   "A": "a P-N junction under illumina- tion",
+   "A": "a P-N junction under illumination",
    "B": "a photomultiplier tube",
    "C": "a Zener diode",
    "D": "an LED in reverse bias"
@@ -2225,7 +2177,7 @@
   "paper": "Forest-Ranger-Physics-QP-22-2025",
   "q_no": 76,
   "context": null,
-  "question": "The residue of\tatz=iis\n$z^2}$ +1",
+  "question": "The residue of 1 atz=iis $z^2}$ +1",
   "options": {
    "A": "i",
    "B": "/2",
@@ -2257,7 +2209,7 @@
   "paper": "Forest-Ranger-Physics-QP-22-2025",
   "q_no": 77,
   "context": null,
-  "question": "The Gaussian distribution with\nvariance σ2 =4 has standard\ndeviation",
+  "question": "The Gaussian distribution with variance σ2 =4 has standard deviation",
   "options": {
    "A": "4",
    "B": "2",
@@ -2279,9 +2231,7 @@
    "symbols",
    "math"
   ],
-  "images": [
-   "images/APSC-Forest-Ranger-2025-Forest-Ranger-Physics-QP-22-2025/q077.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -2291,7 +2241,7 @@
   "paper": "Forest-Ranger-Physics-QP-22-2025",
   "q_no": 78,
   "context": null,
-  "question": "The fundamental mode of vibration\nof a string has",
+  "question": "The fundamental mode of vibration of a string has",
   "options": {
    "A": "one node and one antinode",
    "B": "two nodes and one antinode",
@@ -2320,12 +2270,12 @@
   "paper": "Forest-Ranger-Physics-QP-22-2025",
   "q_no": 79,
   "context": null,
-  "question": "A crystal is irradiated with X-rays\nof wavelength λ = 1·54 A. The first-\norder diffraction peak (n=1) is\nobserved at a Bragg angle θ = 30°.\nWhat is the lattice spacing of the\ncrystal?",
+  "question": "A crystal is irradiated with X-rays of wavelength λ = 1·54 A. The first-order diffraction peak (n=1) is observed at a Bragg angle θ = 30°. What is the lattice spacing of the crystal?",
   "options": {
    "A": "1·54 A",
    "B": "2.00 A",
-   "C": "3. 08 A",
-   "D": "4. 00 A"
+   "C": "3.08 A",
+   "D": "4.00 A"
   },
   "answer": "A",
   "answer_text": null,
@@ -2341,9 +2291,7 @@
   "flags": [
    "math"
   ],
-  "images": [
-   "images/APSC-Forest-Ranger-2025-Forest-Ranger-Physics-QP-22-2025/q079.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -2353,7 +2301,7 @@
   "paper": "Forest-Ranger-Physics-QP-22-2025",
   "q_no": 80,
   "context": null,
-  "question": "The Stern-Gerlach experiment\nverified the existence of",
+  "question": "The Stern-Gerlach experiment verified the existence of",
   "options": {
    "A": "orbital angular momentum",
    "B": "electron spin",
@@ -2382,7 +2330,7 @@
   "paper": "Forest-Ranger-Physics-QP-22-2025",
   "q_no": 81,
   "context": null,
-  "question": "In Raman scattering, the anti-Stokes\nline is",
+  "question": "In Raman scattering, the anti-Stokes line is",
   "options": {
    "A": "higher in frequency than incident light",
    "B": "lower in frequency than incident light",
@@ -2411,12 +2359,12 @@
   "paper": "Forest-Ranger-Physics-QP-22-2025",
   "q_no": 82,
   "context": null,
-  "question": "In the Debye model, the specific heat\nat very low temperatures varies as\nT\t(BT^2\n)T3\t()T4",
+  "question": "In the Debye model, the specific heat at very low temperatures varies as",
   "options": {
-   "A": "",
-   "B": "",
-   "C": "",
-   "D": ""
+   "A": "T",
+   "B": "T^2",
+   "C": "T3",
+   "D": "T4"
   },
   "answer": "C",
   "answer_text": null,
@@ -2429,13 +2377,8 @@
   "subject": "",
   "topic": "",
   "subtopic": "",
-  "flags": [
-   "options_incomplete",
-   "options_repeat"
-  ],
-  "images": [
-   "images/APSC-Forest-Ranger-2025-Forest-Ranger-Physics-QP-22-2025/q082.webp"
-  ],
+  "flags": [],
+  "images": [],
   "in_site": true
  },
  {
@@ -2474,11 +2417,11 @@
   "paper": "Forest-Ranger-Physics-QP-22-2025",
   "q_no": 84,
   "context": null,
-  "question": "The primary reason for Dulong-Petit\nlaw failure at low temperatures is",
+  "question": "The primary reason for Dulong-Petit law failure at low temperatures is",
   "options": {
    "A": "lattice defects",
    "B": "anharmonic vibrations",
-   "C": "C)quantum nature of vibrations",
+   "C": "quantum nature of vibrations",
    "D": "magnetic ordering"
   },
   "answer": "C",
@@ -2532,13 +2475,8 @@
   "paper": "Forest-Ranger-Physics-QP-22-2025",
   "q_no": 86,
   "context": null,
-  "question": "For a diatomic ideal gas at room\ntemperature, the ratio Cp/Cy is\n1·.67\t1·40\n)1·33\t1·20",
-  "options": {
-   "A": "",
-   "B": "",
-   "C": "",
-   "D": ""
-  },
+  "question": "For a diatomic ideal gas at room temperature, the ratio Cp/Cy is\n(A) 1·.67 1·40 )1·33 1·20",
+  "options": {},
   "answer": "B",
   "answer_text": null,
   "answer_note": null,
@@ -2551,8 +2489,7 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete",
-   "options_repeat"
+   "options_incomplete"
   ],
   "images": [
    "images/APSC-Forest-Ranger-2025-Forest-Ranger-Physics-QP-22-2025/q086.webp"
@@ -2566,12 +2503,12 @@
   "paper": "Forest-Ranger-Physics-QP-22-2025",
   "q_no": 87,
   "context": null,
-  "question": "In Maxwell-Boltzmann distribution,\nthe most probable speed is",
+  "question": "In Maxwell-Boltzmann distribution, the most probable speed is",
   "options": {
    "A": "greater than RMS speed",
    "B": "less than RMS speed",
    "C": "equal to RMS speed",
-   "D": "always zero"
+   "D": "lways zero"
   },
   "answer": "B",
   "answer_text": null,
@@ -2595,7 +2532,7 @@
   "paper": "Forest-Ranger-Physics-QP-22-2025",
   "q_no": 88,
   "context": null,
-  "question": "In nuclear stability curve, stable\nnuclei have",
+  "question": "In nuclear stability curve, stable nuclei have",
   "options": {
    "A": "N/Z = 1 for all masses",
    "B": "N/Z increasing with mass number",
@@ -2616,9 +2553,7 @@
   "flags": [
    "math"
   ],
-  "images": [
-   "images/APSC-Forest-Ranger-2025-Forest-Ranger-Physics-QP-22-2025/q088.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -2628,7 +2563,7 @@
   "paper": "Forest-Ranger-Physics-QP-22-2025",
   "q_no": 89,
   "context": null,
-  "question": "Which decay changes the atomic\nnumber but not the mass number?",
+  "question": "Which decay changes the atomic number but not the mass number?",
   "options": {
    "A": "Gamma",
    "B": "Alpha",
@@ -2657,7 +2592,7 @@
   "paper": "Forest-Ranger-Physics-QP-22-2025",
   "q_no": 90,
   "context": null,
-  "question": "The main working principle of a\nGM counter is",
+  "question": "The main working principle of a GM counter is",
   "options": {
    "A": "ionization avalanche",
    "B": "scintillation light detection",
@@ -2686,7 +2621,7 @@
   "paper": "Forest-Ranger-Physics-QP-22-2025",
   "q_no": 91,
   "context": null,
-  "question": "The output of the Boolean\nexpression (A+B)·(A+C), when\nA=1B=0,C=1",
+  "question": "The output of the Boolean expression (A+B)·(A+C), when A=1B=0,C=1",
   "options": {
    "A": "is O",
    "B": "is undefined",
@@ -2707,9 +2642,7 @@
   "flags": [
    "math"
   ],
-  "images": [
-   "images/APSC-Forest-Ranger-2025-Forest-Ranger-Physics-QP-22-2025/q091.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -2719,7 +2652,7 @@
   "paper": "Forest-Ranger-Physics-QP-22-2025",
   "q_no": 92,
   "context": null,
-  "question": "How many possible outputs can an\nn-bit binary number represent?",
+  "question": "How many possible outputs can an n-bit binary number represent?",
   "options": {
    "A": "2n",
    "B": "2n-1",
@@ -2740,9 +2673,7 @@
   "flags": [
    "symbols"
   ],
-  "images": [
-   "images/APSC-Forest-Ranger-2025-Forest-Ranger-Physics-QP-22-2025/q092.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -2752,7 +2683,7 @@
   "paper": "Forest-Ranger-Physics-QP-22-2025",
   "q_no": 93,
   "context": null,
-  "question": "The cosmic microwave background\nis evidence for",
+  "question": "The cosmic microwave background is evidence for",
   "options": {
    "A": "steady-state universe",
    "B": "the Big Bang theory",
@@ -2781,7 +2712,7 @@
   "paper": "Forest-Ranger-Physics-QP-22-2025",
   "q_no": 94,
   "context": null,
-  "question": "The Chandrasekhar limit refers to\nthe maximum mass of",
+  "question": "The Chandrasekhar limit refers to the maximum mass of",
   "options": {
    "A": "neutron stars",
    "B": "white dwarfs",
@@ -2810,12 +2741,12 @@
   "paper": "Forest-Ranger-Physics-QP-22-2025",
   "q_no": 95,
   "context": null,
-  "question": "If A is an n × n matrix and det(A) = 0,\nthen\nA is invertible\nrank of A is n\nA has linearly independent rows\nA is singular",
+  "question": "If A is an n × n matrix and det(A) = 0, then",
   "options": {
-   "A": "",
-   "B": "",
-   "C": "",
-   "D": ""
+   "A": "is invertible",
+   "B": "rank of A is n",
+   "C": "A has linearly independent rows",
+   "D": "is singular"
   },
   "answer": "D",
   "answer_text": null,
@@ -2829,13 +2760,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete",
-   "options_repeat",
    "math"
   ],
-  "images": [
-   "images/APSC-Forest-Ranger-2025-Forest-Ranger-Physics-QP-22-2025/q095.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -2866,9 +2793,7 @@
   "flags": [
    "math"
   ],
-  "images": [
-   "images/APSC-Forest-Ranger-2025-Forest-Ranger-Physics-QP-22-2025/q096.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -2878,11 +2803,11 @@
   "paper": "Forest-Ranger-Physics-QP-22-2025",
   "q_no": 97,
   "context": null,
-  "question": "The Bohr magneton corresponds\nphysically to",
+  "question": "The Bohr magneton corresponds physically to",
   "options": {
    "A": "orbital magnetic moment of a proton",
    "B": "orbital magnetic moment of an electron",
-   "C": "Jo mon n ude neutron",
+   "C": "Jo mon n ude () neutron",
    "D": "total magnetic moment of nucleus"
   },
   "answer": "B",
@@ -2896,8 +2821,12 @@
   "subject": "",
   "topic": "",
   "subtopic": "",
-  "flags": [],
-  "images": [],
+  "flags": [
+   "low_confidence"
+  ],
+  "images": [
+   "images/APSC-Forest-Ranger-2025-Forest-Ranger-Physics-QP-22-2025/q097.webp"
+  ],
   "in_site": true
  },
  {
@@ -2907,7 +2836,7 @@
   "paper": "Forest-Ranger-Physics-QP-22-2025",
   "q_no": 98,
   "context": null,
-  "question": "Pure rotational spectra are observed\nin",
+  "question": "Pure rotational spectra are observed in",
   "options": {
    "A": "microwave region",
    "B": "infrared region",
@@ -2936,12 +2865,12 @@
   "paper": "Forest-Ranger-Physics-QP-22-2025",
   "q_no": 99,
   "context": null,
-  "question": "A metal rod consumes power P on\npassing current. If it is cut into\nhalves and joined in parallel, it will\nconsume power\nP\t(2P\n)4P\tP/4",
+  "question": "A metal rod consumes power P on passing current. If it is cut into halves and joined in parallel, it will consume power",
   "options": {
-   "A": "",
-   "B": "",
-   "C": "",
-   "D": ""
+   "A": "P",
+   "B": "2P",
+   "C": "4P",
+   "D": "P/4"
   },
   "answer": "C",
   "answer_text": null,
@@ -2954,13 +2883,8 @@
   "subject": "",
   "topic": "",
   "subtopic": "",
-  "flags": [
-   "options_incomplete",
-   "options_repeat"
-  ],
-  "images": [
-   "images/APSC-Forest-Ranger-2025-Forest-Ranger-Physics-QP-22-2025/q099.webp"
-  ],
+  "flags": [],
+  "images": [],
   "in_site": true
  },
  {
@@ -2970,13 +2894,8 @@
   "paper": "Forest-Ranger-Physics-QP-22-2025",
   "q_no": 100,
   "context": null,
-  "question": "If the de Broglie wavelengths of an\nelectron and a proton are equal, the\nratio of the kinetic energy of the\nelectron to that of the proton is\nclose to\n1:2\t1836:1\n1: 1836 2:1\nRF/PHYCS-26/59-A\t15\nSEAL\nRF/PHYCS-26/59-A\t16\t26T-340×4",
-  "options": {
-   "A": "",
-   "B": "",
-   "C": "",
-   "D": ""
-  },
+  "question": "If the de Broglie wavelengths of an electron and a proton are equal, the ratio of the kinetic energy of the electron to that of the proton is close to\n(A) 1:2 1836:1 ) 1: 1836 2:1\nRF/PHYCS-26/59-A 15 [P.T.O. RF/PHYCS-26/59-A 16 26T-340×4",
+  "options": {},
   "answer": "B",
   "answer_text": null,
   "answer_note": null,
@@ -2989,8 +2908,7 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete",
-   "options_repeat"
+   "options_incomplete"
   ],
   "images": [
    "images/APSC-Forest-Ranger-2025-Forest-Ranger-Physics-QP-22-2025/q100.webp",

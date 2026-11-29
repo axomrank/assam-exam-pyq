@@ -1,12 +1,99 @@
 [
  {
+  "id": "APSC-Forest-Ranger-2025-Forest-Ranger-Comp-App-Sci-QP-22-2025-Q001",
+  "exam": "APSC-Forest-Ranger",
+  "cycle": "2025",
+  "paper": "Forest-Ranger-Comp-App-Sci-QP-22-2025",
+  "q_no": 1,
+  "context": null,
+  "question": "The result of adding two binary numbers 1010 and 0101 is",
+  "options": {
+   "A": "1111",
+   "B": "0001",
+   "C": "1010",
+   "D": "00110"
+  },
+  "answer": "A",
+  "answer_text": null,
+  "answer_note": null,
+  "answer_source": "official_provisional_key",
+  "has_visual": false,
+  "text_source": "ocr",
+  "page": 2,
+  "series": "A",
+  "subject": "",
+  "topic": "",
+  "subtopic": "",
+  "flags": [],
+  "images": [],
+  "in_site": true
+ },
+ {
+  "id": "APSC-Forest-Ranger-2025-Forest-Ranger-Comp-App-Sci-QP-22-2025-Q002",
+  "exam": "APSC-Forest-Ranger",
+  "cycle": "2025",
+  "paper": "Forest-Ranger-Comp-App-Sci-QP-22-2025",
+  "q_no": 2,
+  "context": null,
+  "question": "The result of 2's complement of the binary number 11001 is",
+  "options": {
+   "A": "110011",
+   "B": "0011",
+   "C": "00111",
+   "D": "11111"
+  },
+  "answer": "C",
+  "answer_text": null,
+  "answer_note": null,
+  "answer_source": "official_provisional_key",
+  "has_visual": false,
+  "text_source": "ocr",
+  "page": 2,
+  "series": "A",
+  "subject": "",
+  "topic": "",
+  "subtopic": "",
+  "flags": [],
+  "images": [],
+  "in_site": true
+ },
+ {
+  "id": "APSC-Forest-Ranger-2025-Forest-Ranger-Comp-App-Sci-QP-22-2025-Q003",
+  "exam": "APSC-Forest-Ranger",
+  "cycle": "2025",
+  "paper": "Forest-Ranger-Comp-App-Sci-QP-22-2025",
+  "q_no": 3,
+  "context": null,
+  "question": "Select the correct answer for the following : We need floating-point arithmetic because\n(i) it can efficiently store decimals or very large/small numbers\n(ii) it provides higher precision\n(iii) it is used in scientific calcu-lations",
+  "options": {
+   "A": "(i)",
+   "B": "(i) and (ii)",
+   "C": "ii)",
+   "D": "i) (ii) and (ii)"
+  },
+  "answer": "D",
+  "answer_text": null,
+  "answer_note": null,
+  "answer_source": "official_provisional_key",
+  "has_visual": false,
+  "text_source": "ocr",
+  "page": 2,
+  "series": "A",
+  "subject": "",
+  "topic": "",
+  "subtopic": "",
+  "flags": [],
+  "images": [],
+  "in_site": true
+ },
+ {
   "id": "APSC-Forest-Ranger-2025-Forest-Ranger-Comp-App-Sci-QP-22-2025-Q004",
   "exam": "APSC-Forest-Ranger",
   "cycle": "2025",
   "paper": "Forest-Ranger-Comp-App-Sci-QP-22-2025",
   "q_no": 4,
   "context": null,
-  "question": "Which of the following correctly\nrepresents the memory hierarchy\nfrom the fastest to the slowest?",
+  "question": "Which of the following correctly represents the memory hierarchy from the fastest to the slowest?",
   "options": {
    "A": "Cache → Registers → RAM → HDD",
    "B": "Registers → Cache → RAM → HDD",
@@ -35,12 +122,12 @@
   "paper": "Forest-Ranger-Comp-App-Sci-QP-22-2025",
   "q_no": 5,
   "context": null,
-  "question": "Convert the hexadecimal number\nF3A7C2 into its binary equivalent.",
+  "question": "Convert the hexadecimal number F3A7C2 into its binary equivalent.",
   "options": {
-   "A": "1111 0011 1010 0111 1100",
-   "B": "1110 0011 1110 0101 1100",
-   "C": "1111 0100 1000 1000 1100",
-   "D": "1111 0011 1001 0110 1101"
+   "A": "1111 0011 1010 0111 1100 0010",
+   "B": "1110 0011 1110 0101 1100 0010",
+   "C": "1111 0100 1000 1000 1100 0010",
+   "D": "1111 0011 1001 0110 1101 0011"
   },
   "answer": "A",
   "answer_text": null,
@@ -64,12 +151,12 @@
   "paper": "Forest-Ranger-Comp-App-Sci-QP-22-2025",
   "q_no": 6,
   "context": null,
-  "question": "opening the Booklet. In case of any discrepancy, please report the same to the Invigilator.\nNo candidate shall be admitted to the Examination Hall/Room 20 minutes after the commencement of the",
+  "question": "Why is cache memory placed between CPU and RAM?",
   "options": {
-   "A": "",
-   "B": "",
-   "C": "",
-   "D": ""
+   "A": "To reduce power consumption",
+   "B": "To store permanent data",
+   "C": "To reduce the speed gap between CPU and RAM",
+   "D": "To replace RAM completely"
   },
   "answer": "C",
   "answer_text": null,
@@ -77,18 +164,13 @@
   "answer_source": "official_provisional_key",
   "has_visual": false,
   "text_source": "ocr",
-  "page": 1,
+  "page": 2,
   "series": "A",
   "subject": "",
   "topic": "",
   "subtopic": "",
-  "flags": [
-   "options_incomplete",
-   "options_repeat"
-  ],
-  "images": [
-   "images/APSC-Forest-Ranger-2025-Forest-Ranger-Comp-App-Sci-QP-22-2025/q006.webp"
-  ],
+  "flags": [],
+  "images": [],
   "in_site": true
  },
  {
@@ -98,12 +180,12 @@
   "paper": "Forest-Ranger-Comp-App-Sci-QP-22-2025",
   "q_no": 7,
   "context": null,
-  "question": "examination.\nNo candidate shall leave the Examination Hall/Room without prior permission of the Supervisor/Invigilator. No\ncandidate shall be permitted to hand over his/her Answer-Sheet and leave the Examination Hall/Room before",
+  "question": "Registers are faster than cache because",
   "options": {
-   "A": "",
-   "B": "",
-   "C": "",
-   "D": ""
+   "A": "registers are built into the CPU memory and accessed directly",
+   "B": "registers use optical storage",
+   "C": "registers are larger in size than cache",
+   "D": "registers use ROM"
   },
   "answer": "A",
   "answer_text": null,
@@ -111,18 +193,13 @@
   "answer_source": "official_provisional_key",
   "has_visual": false,
   "text_source": "ocr",
-  "page": 1,
+  "page": 2,
   "series": "A",
   "subject": "",
   "topic": "",
   "subtopic": "",
-  "flags": [
-   "options_incomplete",
-   "options_repeat"
-  ],
-  "images": [
-   "images/APSC-Forest-Ranger-2025-Forest-Ranger-Comp-App-Sci-QP-22-2025/q007.webp"
-  ],
+  "flags": [],
+  "images": [],
   "in_site": true
  },
  {
@@ -132,12 +209,12 @@
   "paper": "Forest-Ranger-Comp-App-Sci-QP-22-2025",
   "q_no": 8,
   "context": null,
-  "question": "expiry of the full time allotted for each paper.\nNo Mobile Phone, Electronic Communication Device, etc., are allowed to be carried inside the Examination Hall/\nRoom by the candidates. Any Mobile Phone, Electronic Communication Device, etc., found in possession of the",
+  "question": "Which storage unit has the highest latency among the following?",
   "options": {
-   "A": "",
-   "B": "",
-   "C": "",
-   "D": ""
+   "A": "Cache memory",
+   "B": "RAM",
+   "C": "Hard Disk Drive (HDD)",
+   "D": "SSD"
   },
   "answer": "C",
   "answer_text": null,
@@ -145,18 +222,13 @@
   "answer_source": "official_provisional_key",
   "has_visual": false,
   "text_source": "ocr",
-  "page": 1,
+  "page": 2,
   "series": "A",
   "subject": "",
   "topic": "",
   "subtopic": "",
-  "flags": [
-   "options_incomplete",
-   "options_repeat"
-  ],
-  "images": [
-   "images/APSC-Forest-Ranger-2025-Forest-Ranger-Comp-App-Sci-QP-22-2025/q008.webp"
-  ],
+  "flags": [],
+  "images": [],
   "in_site": true
  },
  {
@@ -166,12 +238,12 @@
   "paper": "Forest-Ranger-Comp-App-Sci-QP-22-2025",
   "q_no": 9,
   "context": null,
-  "question": "candidate inside the Examination Hall/Room, even if on off mode, shall be liable for confiscation.\nNo candidate shall have in his/her possession inside the Examination Hall/Room any book, notebook or loose",
+  "question": "Which number system is directly understood by the CPU?",
   "options": {
-   "A": "",
-   "B": "",
-   "C": "",
-   "D": ""
+   "A": "Binary",
+   "B": "Decimal",
+   "C": "Hexadecimal",
+   "D": "Octal"
   },
   "answer": "A",
   "answer_text": null,
@@ -179,18 +251,13 @@
   "answer_source": "official_provisional_key",
   "has_visual": false,
   "text_source": "ocr",
-  "page": 1,
+  "page": 3,
   "series": "A",
   "subject": "",
   "topic": "",
   "subtopic": "",
-  "flags": [
-   "options_incomplete",
-   "options_repeat"
-  ],
-  "images": [
-   "images/APSC-Forest-Ranger-2025-Forest-Ranger-Comp-App-Sci-QP-22-2025/q009.webp"
-  ],
+  "flags": [],
+  "images": [],
   "in_site": true
  },
  {
@@ -200,12 +267,12 @@
   "paper": "Forest-Ranger-Comp-App-Sci-QP-22-2025",
   "q_no": 10,
   "context": null,
-  "question": "paper, except his/her Admission Certificate and other connected papers permitted by the Commission.\nComplete silence must be observed in the Examination Hall/Room. No candidate shall copy from the paper of",
+  "question": "Which of the following I/O methods is the most CPU-efficient?",
   "options": {
-   "A": "",
-   "B": "",
-   "C": "",
-   "D": ""
+   "A": "Programmed I/O",
+   "B": "Interrupt-driven I/O",
+   "C": "Direct memory access (DMA)",
+   "D": "Memory-mapped I/O"
   },
   "answer": "C",
   "answer_text": null,
@@ -213,18 +280,13 @@
   "answer_source": "official_provisional_key",
   "has_visual": false,
   "text_source": "ocr",
-  "page": 1,
+  "page": 3,
   "series": "A",
   "subject": "",
   "topic": "",
   "subtopic": "",
-  "flags": [
-   "options_incomplete",
-   "options_repeat"
-  ],
-  "images": [
-   "images/APSC-Forest-Ranger-2025-Forest-Ranger-Comp-App-Sci-QP-22-2025/q010.webp"
-  ],
+  "flags": [],
+  "images": [],
   "in_site": true
  },
  {
@@ -234,12 +296,12 @@
   "paper": "Forest-Ranger-Comp-App-Sci-QP-22-2025",
   "q_no": 11,
   "context": null,
-  "question": "to obtain irregular assistance of any kind.",
+  "question": "Which system software is respon-sible for resource allocation and scheduling jobs in a computer?",
   "options": {
-   "A": "",
-   "B": "",
-   "C": "",
-   "D": ""
+   "A": "Compiler",
+   "B": "Operating system",
+   "C": "Utility software",
+   "D": "Assembler"
   },
   "answer": "B",
   "answer_text": null,
@@ -247,18 +309,13 @@
   "answer_source": "official_provisional_key",
   "has_visual": false,
   "text_source": "ocr",
-  "page": 1,
+  "page": 3,
   "series": "A",
   "subject": "",
   "topic": "",
   "subtopic": "",
-  "flags": [
-   "options_incomplete",
-   "options_repeat"
-  ],
-  "images": [
-   "images/APSC-Forest-Ranger-2025-Forest-Ranger-Comp-App-Sci-QP-22-2025/q011.webp"
-  ],
+  "flags": [],
+  "images": [],
   "in_site": true
  },
  {
@@ -268,12 +325,12 @@
   "paper": "Forest-Ranger-Comp-App-Sci-QP-22-2025",
   "q_no": 12,
   "context": null,
-  "question": "This Test Booklet can be carried with you after answering the questions in the prescribed Answer-Sheet.",
+  "question": "A computer's word length is 32 bits. How many bytes does one word contain?",
   "options": {
-   "A": "",
+   "A": "2",
    "B": "",
    "C": "",
-   "D": ""
+   "D": "3"
   },
   "answer": "B",
   "answer_text": null,
@@ -281,7 +338,7 @@
   "answer_source": "official_provisional_key",
   "has_visual": false,
   "text_source": "ocr",
-  "page": 1,
+  "page": 3,
   "series": "A",
   "subject": "",
   "topic": "",
@@ -302,7 +359,7 @@
   "paper": "Forest-Ranger-Comp-App-Sci-QP-22-2025",
   "q_no": 13,
   "context": null,
-  "question": "Which addressing mode is used in\nthe following instruction?\nMOV A, (B)",
+  "question": "Which addressing mode is used in the following instruction? MOV A, (B)",
   "options": {
    "A": "Direct addressing mode",
    "B": "Immediate addressing mode",
@@ -331,7 +388,7 @@
   "paper": "Forest-Ranger-Comp-App-Sci-QP-22-2025",
   "q_no": 14,
   "context": null,
-  "question": "Which of the following is not an\ninput device?",
+  "question": "Which of the following is not an input device?",
   "options": {
    "A": "OCR",
    "B": "Light pen",
@@ -360,9 +417,9 @@
   "paper": "Forest-Ranger-Comp-App-Sci-QP-22-2025",
   "q_no": 15,
   "context": null,
-  "question": "Which of the following logic gates is\ncalled a universal gate?",
+  "question": "Which of the following logic gates is called a universal gate?",
   "options": {
-   "A": "ND gate",
+   "A": "AND gate",
    "B": "OR gate",
    "C": "XOR gate",
    "D": "NAND gate"
@@ -389,11 +446,11 @@
   "paper": "Forest-Ranger-Comp-App-Sci-QP-22-2025",
   "q_no": 16,
   "context": null,
-  "question": "A processor takes 1 ns to access the\ncache, 20 ns to access main memory\n(RAM). The cache hit ratio is 95%.\nWhat is the effective memory access\ntime?",
+  "question": "A processor takes 1 ns to access the cache, 20 ns to access main memory (RAM). The cache hit ratio is 95%. What is the effective memory access time?",
   "options": {
    "A": "1·95 ns",
    "B": "2.0 ns",
-   "C": "2. 95 ns",
+   "C": "2.95 ns",
    "D": "20 ns"
   },
   "answer": "A",
@@ -418,13 +475,8 @@
   "paper": "Forest-Ranger-Comp-App-Sci-QP-22-2025",
   "q_no": 17,
   "context": null,
-  "question": "A 32-bit machine can address at\nmost how many memory locations?\n216\n)264\n28",
-  "options": {
-   "A": "",
-   "B": "",
-   "C": "",
-   "D": ""
-  },
+  "question": "A 32-bit machine can address at most how many memory locations?\n(A) 216\n)264\n(D) 28",
+  "options": {},
   "answer": "B",
   "answer_text": null,
   "answer_note": null,
@@ -437,8 +489,7 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete",
-   "options_repeat"
+   "options_incomplete"
   ],
   "images": [
    "images/APSC-Forest-Ranger-2025-Forest-Ranger-Comp-App-Sci-QP-22-2025/q017.webp"
@@ -452,7 +503,7 @@
   "paper": "Forest-Ranger-Comp-App-Sci-QP-22-2025",
   "q_no": 18,
   "context": null,
-  "question": "If a memory unit has 4k words and\neach word is 16 bits, what is the\ntotal memory capacity in KB?",
+  "question": "If a memory unit has 4k words and each word is 16 bits, what is the total memory capacity in KB?",
   "options": {
    "A": "4 KB",
    "B": "8 KB",
@@ -481,7 +532,7 @@
   "paper": "Forest-Ranger-Comp-App-Sci-QP-22-2025",
   "q_no": 19,
   "context": null,
-  "question": "In the context of cache memory,\nwhat does the term locality of\nreference' refer to?",
+  "question": "In the context of cache memory, what does the term locality of reference' refer to?",
   "options": {
    "A": "The time it takes for a data transfer to occur between memory and CPU",
    "B": "The process of moving data from main memory to cache memory",
@@ -510,7 +561,7 @@
   "paper": "Forest-Ranger-Comp-App-Sci-QP-22-2025",
   "q_no": 20,
   "context": null,
-  "question": "What happens when a CPU\nattempts to access a virtual memory\npage that is not currently in\nphysical memory?",
+  "question": "What happens when a CPU attempts to access a virtual memory page that is not currently in physical memory?",
   "options": {
    "A": "The program immediately crashes without an error",
    "B": "CPU automatically loads the page from cache memory",
@@ -539,7 +590,7 @@
   "paper": "Forest-Ranger-Comp-App-Sci-QP-22-2025",
   "q_no": 21,
   "context": null,
-  "question": "In an instruction, the operand's\nvalue is literally a part of the\ninstruction itself. This addressing\nmode is called",
+  "question": "In an instruction, the operand's value is literally a part of the instruction itself. This addressing mode is called",
   "options": {
    "A": "immediate addressing mode",
    "B": "register addressing mode",
@@ -568,12 +619,12 @@
   "paper": "Forest-Ranger-Comp-App-Sci-QP-22-2025",
   "q_no": 22,
   "context": null,
-  "question": "The 404 error is\na status code indicating a page\nis not found\ntype of backlink\na website error\nan optimization technique",
+  "question": "The 404 error is",
   "options": {
-   "A": "",
-   "B": "",
-   "C": "",
-   "D": ""
+   "A": "a status code indicating a page is not found",
+   "B": "type of backlink",
+   "C": "a website error",
+   "D": "an optimization technique"
   },
   "answer": "A",
   "answer_text": null,
@@ -586,13 +637,8 @@
   "subject": "",
   "topic": "",
   "subtopic": "",
-  "flags": [
-   "options_incomplete",
-   "options_repeat"
-  ],
-  "images": [
-   "images/APSC-Forest-Ranger-2025-Forest-Ranger-Comp-App-Sci-QP-22-2025/q022.webp"
-  ],
+  "flags": [],
+  "images": [],
   "in_site": true
  },
  {
@@ -602,7 +648,7 @@
   "paper": "Forest-Ranger-Comp-App-Sci-QP-22-2025",
   "q_no": 23,
   "context": null,
-  "question": "A VPN (Virtual Private Network) is a\ncommon example of a technology\nthat uses tunneling to",
+  "question": "A VPN (Virtual Private Network) is a common example of a technology that uses tunneling to",
   "options": {
    "A": "broadcast data to all devices on a local network",
    "B": "allow a device to connect to a Bluetooth network",
@@ -631,12 +677,12 @@
   "paper": "Forest-Ranger-Comp-App-Sci-QP-22-2025",
   "q_no": 24,
   "context": null,
-  "question": "A firewall that is implemented as a\nsoftware program on a single\ncomputer to protect it from network\nthreats is called\nhost-based firewall\nnetwork firewall\ncloud-based firewall\npacket filtering firewall",
+  "question": "A firewall that is implemented as a software program on a single computer to protect it from network threats is called",
   "options": {
-   "A": "",
-   "B": "",
-   "C": "",
-   "D": ""
+   "A": "host-based firewall",
+   "B": "network firewall",
+   "C": "cloud-based firewall",
+   "D": "packet filtering firewall"
   },
   "answer": "A",
   "answer_text": null,
@@ -649,13 +695,8 @@
   "subject": "",
   "topic": "",
   "subtopic": "",
-  "flags": [
-   "options_incomplete",
-   "options_repeat"
-  ],
-  "images": [
-   "images/APSC-Forest-Ranger-2025-Forest-Ranger-Comp-App-Sci-QP-22-2025/q024.webp"
-  ],
+  "flags": [],
+  "images": [],
   "in_site": true
  },
  {
@@ -694,7 +735,7 @@
   "paper": "Forest-Ranger-Comp-App-Sci-QP-22-2025",
   "q_no": 26,
   "context": null,
-  "question": "Which of the following is not an\ne-mail protocol?",
+  "question": "Which of the following is not an e-mail protocol?",
   "options": {
    "A": "SMTP",
    "B": "IMAP",
@@ -723,12 +764,12 @@
   "paper": "Forest-Ranger-Comp-App-Sci-QP-22-2025",
   "q_no": 27,
   "context": null,
-  "question": "Which protocol automatically\nassigns IP addresses to devices on a\nnetwork?",
+  "question": "Which protocol automatically assigns IP addresses to devices on a network?\n(A) DNS DHCP\n(C) SNMP ARP\n28. Which of the following ISO/OSI models ensures error detection and correction in data transmission? Physical layer Data link layer Transport layer Network layer\n29. Which access method is used by Ethernet(802.3)?\n(A) CSMA/CD",
   "options": {
-   "A": "DNS",
-   "B": "DHCP",
-   "C": "SNMP",
-   "D": "ARP"
+   "A": "ALOHA",
+   "B": "Token ring",
+   "C": "Slotted ALOHA",
+   "D": "5 [ P.T.O."
   },
   "answer": "B",
   "answer_text": null,
@@ -741,8 +782,12 @@
   "subject": "",
   "topic": "",
   "subtopic": "",
-  "flags": [],
-  "images": [],
+  "flags": [
+   "match_unverified"
+  ],
+  "images": [
+   "images/APSC-Forest-Ranger-2025-Forest-Ranger-Comp-App-Sci-QP-22-2025/q027.webp"
+  ],
   "in_site": true
  },
  {
@@ -810,7 +855,7 @@
   "paper": "Forest-Ranger-Comp-App-Sci-QP-22-2025",
   "q_no": 30,
   "context": null,
-  "question": "In classful addressing of IPv4, which\nclass supports about 16 million\nhosts per network?",
+  "question": "In classful addressing of IPv4, which class supports about 16 million hosts per network?",
   "options": {
    "A": "Class A",
    "B": "Class B",
@@ -839,7 +884,7 @@
   "paper": "Forest-Ranger-Comp-App-Sci-QP-22-2025",
   "q_no": 31,
   "context": null,
-  "question": "Which algorithm is used by routers\nto compute the shortest path in\nOSPF (Open Shortest Path First)?",
+  "question": "Which algorithm is used by routers to compute the shortest path in OSPF (Open Shortest Path First)?",
   "options": {
    "A": "Bellman-Ford algorithm",
    "B": "Floyd-Warshall algorithm",
@@ -868,13 +913,8 @@
   "paper": "Forest-Ranger-Comp-App-Sci-QP-22-2025",
   "q_no": 32,
   "context": null,
-  "question": "In a subnet mask 255. 255.255.192,\nhow many usable host addresses\nare available per subnet?\n62",
-  "options": {
-   "A": "",
-   "B": "",
-   "C": "",
-   "D": ""
-  },
+  "question": "In a subnet mask 255.255.255.192, how many usable host addresses are available per subnet?\n(A) 62",
+  "options": {},
   "answer": "A",
   "answer_text": null,
   "answer_note": null,
@@ -887,8 +927,7 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete",
-   "options_repeat"
+   "options_incomplete"
   ],
   "images": [
    "images/APSC-Forest-Ranger-2025-Forest-Ranger-Comp-App-Sci-QP-22-2025/q032.webp"
@@ -902,7 +941,7 @@
   "paper": "Forest-Ranger-Comp-App-Sci-QP-22-2025",
   "q_no": 33,
   "context": null,
-  "question": "If a channel has bandwidth of\n4 kHz and SNR of 30 dB, what is\nthe approx. maximum data rate\naccording to Shannon's theorem?",
+  "question": "If a channel has bandwidth of 4 kHz and SNR of 30 dB, what is the approx. maximum data rate according to Shannon's theorem?",
   "options": {
    "A": "40 kbps",
    "B": "20 kbps",
@@ -931,7 +970,7 @@
   "paper": "Forest-Ranger-Comp-App-Sci-QP-22-2025",
   "q_no": 34,
   "context": null,
-  "question": "Which secure protocol ensures an\nencrypted communication between\na client and a server on the\nInternet?",
+  "question": "Which secure protocol ensures an encrypted communication between a client and a server on the Internet?",
   "options": {
    "A": "FTP",
    "B": "HTTPS",
@@ -960,7 +999,7 @@
   "paper": "Forest-Ranger-Comp-App-Sci-QP-22-2025",
   "q_no": 35,
   "context": null,
-  "question": "An application requires a real-time\nvideo streaming with minimal delay,\neven if some packets are lost. Which\ntransport protocol is best suited?",
+  "question": "An application requires a real-time video streaming with minimal delay, even if some packets are lost. Which transport protocol is best suited?",
   "options": {
    "A": "TCP",
    "B": "UDP",
@@ -989,7 +1028,7 @@
   "paper": "Forest-Ranger-Comp-App-Sci-QP-22-2025",
   "q_no": 36,
   "context": null,
-  "question": "In CSMA/CD, what happens if two\nstations transmit simultaneously?",
+  "question": "In CSMA/CD, what happens if two stations transmit simultaneously?",
   "options": {
    "A": "One packet is delivered, other is lost",
    "B": "Both packets collide and are retransmitted",
@@ -1018,7 +1057,7 @@
   "paper": "Forest-Ranger-Comp-App-Sci-QP-22-2025",
   "q_no": 37,
   "context": null,
-  "question": "If a 7-bit data word is transmitted\nwith even parity and 1 single bit is\nflipped during transmission, what\nhappens?",
+  "question": "If a 7-bit data word is transmitted with even parity and 1 single bit is flipped during transmission, what happens?",
   "options": {
    "A": "Error is detected",
    "B": "Error is corrected",
@@ -1047,12 +1086,12 @@
   "paper": "Forest-Ranger-Comp-App-Sci-QP-22-2025",
   "q_no": 38,
   "context": null,
-  "question": "The time required to deliver a\npacket from source to destination is\ncalled",
+  "question": "The time required to deliver a packet from source to destination is called",
   "options": {
    "A": "transmission delay",
    "B": "propagation delay",
    "C": "latency",
-   "D": "bandwidth"
+   "D": "andwidth"
   },
   "answer": "C",
   "answer_text": null,
@@ -1076,7 +1115,7 @@
   "paper": "Forest-Ranger-Comp-App-Sci-QP-22-2025",
   "q_no": 39,
   "context": null,
-  "question": "Which of the following is a\nconnectionless service at the\ntransport layer?",
+  "question": "Which of the following is a connectionless service at the transport layer?",
   "options": {
    "A": "TCP",
    "B": "UDP",
@@ -1105,7 +1144,7 @@
   "paper": "Forest-Ranger-Comp-App-Sci-QP-22-2025",
   "q_no": 40,
   "context": null,
-  "question": "In a network of 10 computers,\nreplacing a hub with a switch will",
+  "question": "In a network of 10 computers, replacing a hub with a switch will",
   "options": {
    "A": "increase broadcast traffic",
    "B": "reduce collisions and improve performances",
@@ -1163,7 +1202,7 @@
   "paper": "Forest-Ranger-Comp-App-Sci-QP-22-2025",
   "q_no": 42,
   "context": null,
-  "question": "Heapsort uses which data\nstructure?",
+  "question": "Heapsort uses which data structure?",
   "options": {
    "A": "Stack",
    "B": "Queue",
@@ -1192,7 +1231,7 @@
   "paper": "Forest-Ranger-Comp-App-Sci-QP-22-2025",
   "q_no": 43,
   "context": null,
-  "question": "The average time complexity of\nquicksort algorithm is",
+  "question": "The average time complexity of quicksort algorithm is",
   "options": {
    "A": "O(n^{2)",
    "B": "O(nlogn)",
@@ -1213,9 +1252,7 @@
   "flags": [
    "symbols"
   ],
-  "images": [
-   "images/APSC-Forest-Ranger-2025-Forest-Ranger-Comp-App-Sci-QP-22-2025/q043.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -1225,7 +1262,7 @@
   "paper": "Forest-Ranger-Comp-App-Sci-QP-22-2025",
   "q_no": 44,
   "context": null,
-  "question": "The order of growth of\n$n^{2+100n+logn is",
+  "question": "The order of growth of $n^{2+100n+logn is",
   "options": {
    "A": "O(logn)",
    "B": "O(n)",
@@ -1244,7 +1281,8 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "symbols"
+   "symbols",
+   "low_confidence"
   ],
   "images": [
    "images/APSC-Forest-Ranger-2025-Forest-Ranger-Comp-App-Sci-QP-22-2025/q044.webp"
@@ -1258,28 +1296,25 @@
   "paper": "Forest-Ranger-Comp-App-Sci-QP-22-2025",
   "q_no": 45,
   "context": null,
-  "question": "Which of the following algorithms\nis used to find the shortest path\nbetween two vertices in a graph?\nBreadth-first search algorithm\nepth-first search algorithm\nDijkstra's shortest path algo-\nrithm\nellman-Ford algorithm",
+  "question": "Which of the following algorithms is used to find the shortest path between two vertices in a graph?",
   "options": {
-   "A": "",
-   "B": "",
-   "C": "",
-   "D": ""
+   "A": "Breadth-first search algorithm",
+   "B": "epth-first search algorithm",
+   "C": "Dijkstra's shortest path algo-rithm",
+   "D": "ellman-Ford algorithm"
   },
   "answer": "C",
   "answer_text": null,
   "answer_note": null,
   "answer_source": "official_provisional_key",
-  "has_visual": false,
+  "has_visual": true,
   "text_source": "ocr",
   "page": 7,
   "series": "A",
   "subject": "",
   "topic": "",
   "subtopic": "",
-  "flags": [
-   "options_incomplete",
-   "options_repeat"
-  ],
+  "flags": [],
   "images": [
    "images/APSC-Forest-Ranger-2025-Forest-Ranger-Comp-App-Sci-QP-22-2025/q045.webp"
   ],
@@ -1292,7 +1327,7 @@
   "paper": "Forest-Ranger-Comp-App-Sci-QP-22-2025",
   "q_no": 46,
   "context": null,
-  "question": "Kruskal's and Prim's algorithms are\nused to find",
+  "question": "Kruskal's and Prim's algorithms are used to find",
   "options": {
    "A": "the shortest path",
    "B": "minimum spanning tree",
@@ -1321,12 +1356,12 @@
   "paper": "Forest-Ranger-Comp-App-Sci-QP-22-2025",
   "q_no": 47,
   "context": null,
-  "question": "The equation T(n)=2T (n\n$\\fac{2 }$ +n can\nbe solved using\nsubstitution method\n(recursion tree method\nmaster theorem\nll of the above",
+  "question": "The equation T(n)=2T (n +n can $\\fac{2 }$ be solved using",
   "options": {
-   "A": "",
-   "B": "",
-   "C": "",
-   "D": ""
+   "A": "substitution method",
+   "B": "recursion tree method",
+   "C": "master theorem",
+   "D": "ll of the above"
   },
   "answer": "D",
   "answer_text": null,
@@ -1340,14 +1375,10 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete",
-   "options_repeat",
    "symbols",
    "math"
   ],
-  "images": [
-   "images/APSC-Forest-Ranger-2025-Forest-Ranger-Comp-App-Sci-QP-22-2025/q047.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -1386,12 +1417,12 @@
   "paper": "Forest-Ranger-Comp-App-Sci-QP-22-2025",
   "q_no": 49,
   "context": null,
-  "question": "In a binary search tree (BST), the\nleft child of a node contains\nsmaller values\nlarger values\nrandom values\nduplicate values only",
+  "question": "In a binary search tree (BST), the left child of a node contains",
   "options": {
-   "A": "",
-   "B": "",
-   "C": "",
-   "D": ""
+   "A": "smaller values",
+   "B": "larger values",
+   "C": "random values",
+   "D": "duplicate values only"
   },
   "answer": "A",
   "answer_text": null,
@@ -1404,13 +1435,8 @@
   "subject": "",
   "topic": "",
   "subtopic": "",
-  "flags": [
-   "options_incomplete",
-   "options_repeat"
-  ],
-  "images": [
-   "images/APSC-Forest-Ranger-2025-Forest-Ranger-Comp-App-Sci-QP-22-2025/q049.webp"
-  ],
+  "flags": [],
+  "images": [],
   "in_site": true
  },
  {
@@ -1420,12 +1446,12 @@
   "paper": "Forest-Ranger-Comp-App-Sci-QP-22-2025",
   "q_no": 50,
   "context": null,
-  "question": "What is the worst-case time\ncomplexity of linear search?\n()O (V)\nO(n logn)\nO(logn)\nO(n)",
+  "question": "What is the worst-case time complexity of linear search?",
   "options": {
-   "A": "",
-   "B": "",
-   "C": "",
-   "D": ""
+   "A": "O (V)",
+   "B": "O(n logn)",
+   "C": "O(logn)",
+   "D": "O(n)"
   },
   "answer": "D",
   "answer_text": null,
@@ -1438,13 +1464,8 @@
   "subject": "",
   "topic": "",
   "subtopic": "",
-  "flags": [
-   "options_incomplete",
-   "options_repeat"
-  ],
-  "images": [
-   "images/APSC-Forest-Ranger-2025-Forest-Ranger-Comp-App-Sci-QP-22-2025/q050.webp"
-  ],
+  "flags": [],
+  "images": [],
   "in_site": true
  },
  {
@@ -1454,7 +1475,7 @@
   "paper": "Forest-Ranger-Comp-App-Sci-QP-22-2025",
   "q_no": 51,
   "context": null,
-  "question": "Which of the following is not a valid\ntree traversal?",
+  "question": "Which of the following is not a valid tree traversal?",
   "options": {
    "A": "Preorder",
    "B": "Inorder",
@@ -1483,7 +1504,7 @@
   "paper": "Forest-Ranger-Comp-App-Sci-QP-22-2025",
   "q_no": 52,
   "context": null,
-  "question": "The number of edges in a tree with\nn nodes is",
+  "question": "The number of edges in a tree with n nodes is",
   "options": {
    "A": "n-1",
    "B": "n",
@@ -1541,7 +1562,7 @@
   "paper": "Forest-Ranger-Comp-App-Sci-QP-22-2025",
   "q_no": 54,
   "context": null,
-  "question": "Which of the following sorting\nalgorithms\tnot based on\ncomparison?",
+  "question": "Which of the following sorting algorithms not based on comparison?",
   "options": {
    "A": "Merge sort",
    "B": "Quicksort",
@@ -1570,18 +1591,18 @@
   "paper": "Forest-Ranger-Comp-App-Sci-QP-22-2025",
   "q_no": 55,
   "context": null,
-  "question": "An adjacency matrix for a graph\nwith n vertices uses",
+  "question": "An adjacency matrix for a graph with n vertices uses",
   "options": {
    "A": "O(n) memory",
    "B": "O(nlogn) memory",
    "C": "O(n²) $memory",
-   "D": "Lowaw (uNo"
+   "D": "Lowaw (uNo ()"
   },
   "answer": "C",
   "answer_text": null,
   "answer_note": null,
   "answer_source": "official_provisional_key",
-  "has_visual": false,
+  "has_visual": true,
   "text_source": "ocr",
   "page": 8,
   "series": "A",
@@ -1603,7 +1624,7 @@
   "paper": "Forest-Ranger-Comp-App-Sci-QP-22-2025",
   "q_no": 56,
   "context": null,
-  "question": "What is the time complexity of\nenquiring an element in a queue\nimplemented using linked list?",
+  "question": "What is the time complexity of enquiring an element in a queue implemented using linked list?",
   "options": {
    "A": "O(1)",
    "B": "O(logn)",
@@ -1632,7 +1653,7 @@
   "paper": "Forest-Ranger-Comp-App-Sci-QP-22-2025",
   "q_no": 57,
   "context": null,
-  "question": "Which data structure stores\nhierarchical data?",
+  "question": "Which data structure stores hierarchical data?",
   "options": {
    "A": "Queue",
    "B": "Tree",
@@ -1661,13 +1682,8 @@
   "paper": "Forest-Ranger-Comp-App-Sci-QP-22-2025",
   "q_no": 58,
   "context": null,
-  "question": "In a doubly linked list, each node\nstores\nonly data\ndata + next pointer\ndata + 2 pointers\n()data + child pointer",
-  "options": {
-   "A": "",
-   "B": "",
-   "C": "",
-   "D": ""
-  },
+  "question": "In a doubly linked list, each node stores only data data + next pointer data + 2 pointers ()data + child pointer",
+  "options": {},
   "answer": "C",
   "answer_text": null,
   "answer_note": null,
@@ -1680,8 +1696,7 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete",
-   "options_repeat"
+   "options_incomplete"
   ],
   "images": [
    "images/APSC-Forest-Ranger-2025-Forest-Ranger-Comp-App-Sci-QP-22-2025/q058.webp"
@@ -1695,7 +1710,7 @@
   "paper": "Forest-Ranger-Comp-App-Sci-QP-22-2025",
   "q_no": 59,
   "context": null,
-  "question": "A hash table of size 7 uses modulo\nhashing. Where will key 20 be\nplaced?",
+  "question": "A hash table of size 7 uses modulo hashing. Where will key 20 be placed?",
   "options": {
    "A": "Index 0",
    "B": "Index 1",
@@ -1724,7 +1739,7 @@
   "paper": "Forest-Ranger-Comp-App-Sci-QP-22-2025",
   "q_no": 60,
   "context": null,
-  "question": "Which of the following is not\nan application of a 'stack' data\nstructure?",
+  "question": "Which of the following is not an application of a 'stack' data structure?",
   "options": {
    "A": "Function call",
    "B": "String reversal",
@@ -1753,7 +1768,7 @@
   "paper": "Forest-Ranger-Comp-App-Sci-QP-22-2025",
   "q_no": 61,
   "context": null,
-  "question": "A complete binary tree with 15\nnodes has how many leaf nodes?",
+  "question": "A complete binary tree with 15 nodes has how many leaf nodes?",
   "options": {
    "A": "7",
    "B": "8",
@@ -1782,13 +1797,8 @@
   "paper": "Forest-Ranger-Comp-App-Sci-QP-22-2025",
   "q_no": 62,
   "context": null,
-  "question": "The result of evaluating the postfix\nexpression\n654*+93/-\nis\n10\n15",
-  "options": {
-   "A": "",
-   "B": "",
-   "C": "",
-   "D": ""
-  },
+  "question": "The result of evaluating the postfix expression 654*+93/-is\n(A) 10\nB) 15",
+  "options": {},
   "answer": "C",
   "answer_text": null,
   "answer_note": null,
@@ -1801,8 +1811,7 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete",
-   "options_repeat"
+   "options_incomplete"
   ],
   "images": [
    "images/APSC-Forest-Ranger-2025-Forest-Ranger-Comp-App-Sci-QP-22-2025/q062.webp"
@@ -1816,11 +1825,11 @@
   "paper": "Forest-Ranger-Comp-App-Sci-QP-22-2025",
   "q_no": 63,
   "context": null,
-  "question": "In SQL (Structured Query Language)\nin DBMS, what will the following\nquery return?\nSELECT DeptID, COUNT(*)\nFROM EMPLOYEE (table)\nWHERE Salary > 50,000\nGROUPBY DeptID\nHAVING COUNT(*) > 5;",
+  "question": "In SQL (Structured Query Language) in DBMS, what will the following query return?\nSELECT DeptID, COUNT(*) FROM EMPLOYEE (table) WHERE Salary > 50,000 GROUPBY DeptID HAVING COUNT(*) > 5;",
   "options": {
    "A": "Number of employees earning salary > 50,000",
    "B": "Departments where more than 5 employees earn > 50,000",
-   "C": "Maximum salary per depart- ment",
+   "C": "Maximum salary per department",
    "D": "Employees whose salary is < 50,000"
   },
   "answer": "B",
@@ -1845,12 +1854,12 @@
   "paper": "Forest-Ranger-Comp-App-Sci-QP-22-2025",
   "q_no": 64,
   "context": null,
-  "question": "Consider the table Account\nccNo, CustomerName, Balance).\nWhat will the following query\nreturn?\nQuery : SELECT CustomerName\nFROM Account\nWHERE Balance >=\n(SELECT Balance\nFROM Account);\nCustomer(s) with minimum\nbalance\nustomer(s) with maximum\nbalance\nAll customers sorted by balance\nAverage balance of customers",
+  "question": "Consider the table Account (AccNo, CustomerName, Balance). What will the following query return? Query : SELECT CustomerName FROM Account WHERE Balance >= (SELECT Balance FROM Account);",
   "options": {
-   "A": "",
-   "B": "",
-   "C": "",
-   "D": ""
+   "A": "Customer(s) with minimum balance",
+   "B": "ustomer(s) with maximum balance",
+   "C": "All customers sorted by balance",
+   "D": "Average balance of customers"
   },
   "answer": "B",
   "answer_text": null,
@@ -1864,14 +1873,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete",
-   "options_repeat",
-   "layout",
    "math"
   ],
-  "images": [
-   "images/APSC-Forest-Ranger-2025-Forest-Ranger-Comp-App-Sci-QP-22-2025/q064.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -1881,13 +1885,8 @@
   "paper": "Forest-Ranger-Comp-App-Sci-QP-22-2025",
   "q_no": 65,
   "context": null,
-  "question": "Which HTTP status code indicates\nthat the requested resource on the\nweb has been permanently moved to\na new URL?\n200\n(301",
-  "options": {
-   "A": "",
-   "B": "",
-   "C": "",
-   "D": ""
-  },
+  "question": "Which HTTP status code indicates that the requested resource on the web has been permanently moved to a new URL?\nA) 200",
+  "options": {},
   "answer": "B",
   "answer_text": null,
   "answer_note": null,
@@ -1900,8 +1899,7 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete",
-   "options_repeat"
+   "options_incomplete"
   ],
   "images": [
    "images/APSC-Forest-Ranger-2025-Forest-Ranger-Comp-App-Sci-QP-22-2025/q065.webp"
@@ -1915,11 +1913,11 @@
   "paper": "Forest-Ranger-Comp-App-Sci-QP-22-2025",
   "q_no": 66,
   "context": null,
-  "question": "Which of the following best\ndescribes AJAX (Asynchronous\nJavaScript and XML) in web tech-\nnology?",
+  "question": "Which of the following best describes AJAX (Asynchronous JavaScript and XML) in web tech-nology?",
   "options": {
    "A": "Technique for creating dynamic and responsive webpages using asynchronous data exchange",
    "B": "A database management system",
-   "C": "A server-side script",
+   "C": "server-side script",
    "D": "A mark-up language"
   },
   "answer": "A",
@@ -1944,7 +1942,7 @@
   "paper": "Forest-Ranger-Comp-App-Sci-QP-22-2025",
   "q_no": 67,
   "context": null,
-  "question": "In HTML5, which tag is most\nappropriate for defining navigation\nlinks?",
+  "question": "In HTML5, which tag is most appropriate for defining navigation links?",
   "options": {
    "A": "<div>",
    "B": "<nav>",
@@ -1975,7 +1973,7 @@
   "context": null,
   "question": "JavaScript is primarily used for",
   "options": {
-   "A": "bringing interactivity and dynamic behaviour to web- pages",
+   "A": "bringing interactivity and dynamic behaviour to web-pages",
    "B": "server-side scripting",
    "C": "database transactions",
    "D": "designing webpage structures"
@@ -2002,7 +2000,7 @@
   "paper": "Forest-Ranger-Comp-App-Sci-QP-22-2025",
   "q_no": 69,
   "context": null,
-  "question": "Which protocol does HTTPS use to\nsecure communication?",
+  "question": "Which protocol does HTTPS use to secure communication?",
   "options": {
    "A": "SMTP",
    "B": "HSS",
@@ -2031,7 +2029,7 @@
   "paper": "Forest-Ranger-Comp-App-Sci-QP-22-2025",
   "q_no": 70,
   "context": null,
-  "question": "Which of the following is not a valid\nHTTP method?",
+  "question": "Which of the following is not a valid HTTP method?",
   "options": {
    "A": "GET",
    "B": "POST",
@@ -2060,11 +2058,11 @@
   "paper": "Forest-Ranger-Comp-App-Sci-QP-22-2025",
   "q_no": 71,
   "context": null,
-  "question": "If a class has no constructor defined\nin C++/Java, what happens?",
+  "question": "If a class has no constructor defined in C++/Java, what happens?",
   "options": {
    "A": "An object cannot be created",
    "B": "Garbage values are assigned",
-   "C": "A default constructor is auto- matically provided by the compiler",
+   "C": "A default constructor is auto-matically provided by the compiler",
    "D": "Causes a compile time error"
   },
   "answer": "C",
@@ -2089,7 +2087,7 @@
   "paper": "Forest-Ranger-Comp-App-Sci-QP-22-2025",
   "q_no": 72,
   "context": null,
-  "question": "Which feature of OOP (Object-\nOriented Programing) allows the\nsame function name to be used for\ndifferent purposes?",
+  "question": "Which feature of OOP (Object- Oriented Programing) allows the same function name to be used for different purposes?",
   "options": {
    "A": "Polymorphism",
    "B": "Encapsulation",
@@ -2118,7 +2116,7 @@
   "paper": "Forest-Ranger-Comp-App-Sci-QP-22-2025",
   "q_no": 73,
   "context": null,
-  "question": "Which n concept allows code\nreusability in OOP?",
+  "question": "Which n concept allows code reusability in OOP?",
   "options": {
    "A": "Inheritance",
    "B": "Polymorphism",
@@ -2147,12 +2145,12 @@
   "paper": "Forest-Ranger-Comp-App-Sci-QP-22-2025",
   "q_no": 74,
   "context": null,
-  "question": "What is an object?\nA template\ndata type\nAn instance of a class\nfunction",
+  "question": "What is an object?",
   "options": {
-   "A": "",
-   "B": "",
-   "C": "",
-   "D": ""
+   "A": "A template",
+   "B": "data type",
+   "C": "An instance of a class",
+   "D": "function"
   },
   "answer": "C",
   "answer_text": null,
@@ -2165,13 +2163,8 @@
   "subject": "",
   "topic": "",
   "subtopic": "",
-  "flags": [
-   "options_incomplete",
-   "options_repeat"
-  ],
-  "images": [
-   "images/APSC-Forest-Ranger-2025-Forest-Ranger-Comp-App-Sci-QP-22-2025/q074.webp"
-  ],
+  "flags": [],
+  "images": [],
   "in_site": true
  },
  {
@@ -2181,11 +2174,11 @@
   "paper": "Forest-Ranger-Comp-App-Sci-QP-22-2025",
   "q_no": 75,
   "context": null,
-  "question": "Which OOP concept hides imple-\nmentation details and shows only\nfunctionality?\n(A) Encapsulation",
+  "question": "Which OOP concept hides imple-mentation details and shows only functionality?",
   "options": {
-   "A": "bstraction",
-   "B": "Polymorphism",
-   "C": "",
+   "A": "Encapsulation",
+   "B": "bstraction",
+   "C": "Polymorphism",
    "D": "Inheritance"
   },
   "answer": "B",
@@ -2199,12 +2192,8 @@
   "subject": "",
   "topic": "",
   "subtopic": "",
-  "flags": [
-   "options_incomplete"
-  ],
-  "images": [
-   "images/APSC-Forest-Ranger-2025-Forest-Ranger-Comp-App-Sci-QP-22-2025/q075.webp"
-  ],
+  "flags": [],
+  "images": [],
   "in_site": true
  },
  {
@@ -2214,7 +2203,7 @@
   "paper": "Forest-Ranger-Comp-App-Sci-QP-22-2025",
   "q_no": 76,
   "context": null,
-  "question": "Which relationship is represented\nby inheritance?",
+  "question": "Which relationship is represented by inheritance?",
   "options": {
    "A": "HAS-A",
    "B": "USES-A",
@@ -2243,12 +2232,12 @@
   "paper": "Forest-Ranger-Comp-App-Sci-QP-22-2025",
   "q_no": 77,
   "context": null,
-  "question": "Which of the following supports\nmultiple inheritance?",
+  "question": "Which of the following supports multiple inheritance?",
   "options": {
    "A": "C++",
    "B": "Java",
    "C": "Python",
-   "D": "oth and"
+   "D": "oth (A) and (C)"
   },
   "answer": "D",
   "answer_text": null,
@@ -2301,7 +2290,7 @@
   "paper": "Forest-Ranger-Comp-App-Sci-QP-22-2025",
   "q_no": 79,
   "context": null,
-  "question": "Which phase includes feasibility\nstudies?",
+  "question": "Which phase includes feasibility studies?",
   "options": {
    "A": "Design stage",
    "B": "Requirement analysis",
@@ -2330,7 +2319,7 @@
   "paper": "Forest-Ranger-Comp-App-Sci-QP-22-2025",
   "q_no": 80,
   "context": null,
-  "question": "Which document defines user\nrequirements?",
+  "question": "Which document defines user requirements?",
   "options": {
    "A": "SRS",
    "B": "DFD",
@@ -2341,7 +2330,7 @@
   "answer_text": null,
   "answer_note": null,
   "answer_source": "official_provisional_key",
-  "has_visual": false,
+  "has_visual": true,
   "text_source": "ocr",
   "page": 12,
   "series": "A",
@@ -2363,12 +2352,12 @@
   "paper": "Forest-Ranger-Comp-App-Sci-QP-22-2025",
   "q_no": 81,
   "context": null,
-  "question": "Which type of testing is done first?\nSystem testing\nUnit testing\nIntegration testing\ncceptance testing",
+  "question": "Which type of testing is done first?",
   "options": {
-   "A": "",
-   "B": "",
-   "C": "",
-   "D": ""
+   "A": "System testing",
+   "B": "Unit testing",
+   "C": "Integration testing",
+   "D": "cceptance testing"
   },
   "answer": "B",
   "answer_text": null,
@@ -2381,13 +2370,8 @@
   "subject": "",
   "topic": "",
   "subtopic": "",
-  "flags": [
-   "options_incomplete",
-   "options_repeat"
-  ],
-  "images": [
-   "images/APSC-Forest-Ranger-2025-Forest-Ranger-Comp-App-Sci-QP-22-2025/q081.webp"
-  ],
+  "flags": [],
+  "images": [],
   "in_site": true
  },
  {
@@ -2426,7 +2410,7 @@
   "paper": "Forest-Ranger-Comp-App-Sci-QP-22-2025",
   "q_no": 83,
   "context": null,
-  "question": "Which model is used for a large\ncomplex project?",
+  "question": "Which model is used for a large complex project?",
   "options": {
    "A": "Waterfall model",
    "B": "Spiral model",
@@ -2455,12 +2439,12 @@
   "paper": "Forest-Ranger-Comp-App-Sci-QP-22-2025",
   "q_no": 84,
   "context": null,
-  "question": "A type of malicious software that\ndisguises itself as legitimate\nsoftware to trick users into installing\nis known as\nworm\nTrojan horse\nspyware\n(spam",
+  "question": "A type of malicious software that disguises itself as legitimate software to trick users into installing is known as",
   "options": {
-   "A": "",
-   "B": "",
-   "C": "",
-   "D": ""
+   "A": "worm",
+   "B": "Trojan horse",
+   "C": "spyware",
+   "D": "spam"
   },
   "answer": "B",
   "answer_text": null,
@@ -2473,13 +2457,8 @@
   "subject": "",
   "topic": "",
   "subtopic": "",
-  "flags": [
-   "options_incomplete",
-   "options_repeat"
-  ],
-  "images": [
-   "images/APSC-Forest-Ranger-2025-Forest-Ranger-Comp-App-Sci-QP-22-2025/q084.webp"
-  ],
+  "flags": [],
+  "images": [],
   "in_site": true
  },
  {
@@ -2489,7 +2468,7 @@
   "paper": "Forest-Ranger-Comp-App-Sci-QP-22-2025",
   "q_no": 85,
   "context": null,
-  "question": "Which testing ensures s system\nmeets user needs?",
+  "question": "Which testing ensures s system meets user needs?",
   "options": {
    "A": "Unit testing",
    "B": "Integration testing",
@@ -2518,10 +2497,10 @@
   "paper": "Forest-Ranger-Comp-App-Sci-QP-22-2025",
   "q_no": 86,
   "context": null,
-  "question": "Find the output of the following\nC code :\n# include <stdio.h>\nint main()\n{\nint num [26], temp;\nnum[0] = 100;\nnum[25] = 200;\ntemp = num[25];\nnum [25] = num [0];\nnum [0] = temp;\nprintf (\"%d, %d\\n\", num[0],\nnum [25]);\nreturn 0\n~",
+  "question": "Find the output of the following C code :",
   "options": {
-   "A": "200,100",
-   "B": "0,25",
+   "A": "# include <stdio.h> int main() { int num [26], temp; num[0] = 100; num[25] = 200; temp = num[25]; num [25] = num [0]; num [0] = temp; printf (\"%d, %d\\n\", num[0], num [25]); return 0 ~",
+   "B": "200,100 0,25",
    "C": "100, 200",
    "D": "0,0"
   },
@@ -2538,6 +2517,7 @@
   "subtopic": "",
   "flags": [
    "symbols",
+   "possibly_merged",
    "math"
   ],
   "images": [
@@ -2552,12 +2532,12 @@
   "paper": "Forest-Ranger-Comp-App-Sci-QP-22-2025",
   "q_no": 87,
   "context": null,
-  "question": "Find the output of the following\nC code :\n# include <stdio.h>\nint main()\nint sub[50], i;\nfor(i= 0;i <=48;i++);\n-\nsub[i] = i;\nprintf(\"%d\\n\", sub[ij]);\nreturn 0\n~\n49\n(48",
+  "question": "Find the output of the following C code : # include <stdio.h>",
   "options": {
-   "A": "",
-   "B": "",
-   "C": "",
-   "D": ""
+   "A": "int main() int sub[50], i; for(i= 0;i <=48;i++); -sub[i] = i; printf(\"%d\\n\", sub[ij]);",
+   "B": "} return 0",
+   "C": "~",
+   "D": "49"
   },
   "answer": "A",
   "answer_text": null,
@@ -2571,14 +2551,10 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete",
-   "options_repeat",
    "symbols",
    "math"
   ],
-  "images": [
-   "images/APSC-Forest-Ranger-2025-Forest-Ranger-Comp-App-Sci-QP-22-2025/q087.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -2588,12 +2564,12 @@
   "paper": "Forest-Ranger-Comp-App-Sci-QP-22-2025",
   "q_no": 88,
   "context": null,
-  "question": "Find the output of the following\nC code :\nint i = 0;\nwhile (i < 3)\n{\nprintf(\"%d\", i);\ni++;\n~\n012\n(B0123\nInfinite loop",
+  "question": "Find the output of the following",
   "options": {
-   "A": "",
-   "B": "",
-   "C": "",
-   "D": ""
+   "A": "code : int i = 0; while (i < 3) { printf(\"%d\", i); i++; ~",
+   "B": "012",
+   "C": "0123",
+   "D": "Infinite loop"
   },
   "answer": "A",
   "answer_text": null,
@@ -2607,14 +2583,10 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete",
-   "options_repeat",
    "symbols",
    "math"
   ],
-  "images": [
-   "images/APSC-Forest-Ranger-2025-Forest-Ranger-Comp-App-Sci-QP-22-2025/q088.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -2624,12 +2596,12 @@
   "paper": "Forest-Ranger-Comp-App-Sci-QP-22-2025",
   "q_no": 89,
   "context": null,
-  "question": "Find the output of the following\nC code :\n# include <stdio.h>\nint main() {\nint a = 1, b = 2, c;\nq+++++=\nprintf(\"a = %d, b = %d, c = %d\\n\",\na, b, c);\nreturn 0\na=2,b=3$c=4\na=2b=2c=4\nC)a=1,b=2c=4\n(a=0,b=2c=3",
+  "question": "Find the output of the following C code : # include <stdio.h> int main() { int a = 1, b = 2, c; q+++++= printf(\"a = %d, b = %d, c = %d\\n\", a, b, c); return 0 }",
   "options": {
-   "A": "",
-   "B": "",
-   "C": "",
-   "D": ""
+   "A": "a=2,b=3$c=4",
+   "B": "a=2b=2c=4",
+   "C": "a=1,b=2c=4",
+   "D": "=0,b=2c=3"
   },
   "answer": "A",
   "answer_text": null,
@@ -2643,14 +2615,10 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete",
-   "options_repeat",
    "symbols",
    "math"
   ],
-  "images": [
-   "images/APSC-Forest-Ranger-2025-Forest-Ranger-Comp-App-Sci-QP-22-2025/q089.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -2660,13 +2628,8 @@
   "paper": "Forest-Ranger-Comp-App-Sci-QP-22-2025",
   "q_no": 90,
   "context": null,
-  "question": "How many 128×8 memory chips\nare needed to provide a memory\ncapacity of 4096 × 16?\n64\n32\n8",
-  "options": {
-   "A": "",
-   "B": "",
-   "C": "",
-   "D": ""
-  },
+  "question": "How many 128×8 memory chips are needed to provide a memory capacity of 4096 × 16?\n(A) 64\n) 32\n(D) 8",
+  "options": {},
   "answer": "A",
   "answer_text": null,
   "answer_note": null,
@@ -2679,8 +2642,7 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete",
-   "options_repeat"
+   "options_incomplete"
   ],
   "images": [
    "images/APSC-Forest-Ranger-2025-Forest-Ranger-Comp-App-Sci-QP-22-2025/q090.webp"
@@ -2694,12 +2656,12 @@
   "paper": "Forest-Ranger-Comp-App-Sci-QP-22-2025",
   "q_no": 91,
   "context": null,
-  "question": "Phishing is\nlegal hacking\n(online fraud\ndata encryption\nvirus removal",
+  "question": "Phishing is",
   "options": {
-   "A": "",
-   "B": "",
-   "C": "",
-   "D": ""
+   "A": "legal hacking",
+   "B": "online fraud",
+   "C": "data encryption",
+   "D": "virus removal"
   },
   "answer": "B",
   "answer_text": null,
@@ -2713,8 +2675,7 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete",
-   "options_repeat"
+   "question_short"
   ],
   "images": [
    "images/APSC-Forest-Ranger-2025-Forest-Ranger-Comp-App-Sci-QP-22-2025/q091.webp"
@@ -2728,7 +2689,7 @@
   "paper": "Forest-Ranger-Comp-App-Sci-QP-22-2025",
   "q_no": 92,
   "context": null,
-  "question": "Which one of the following is\nbiometric security?",
+  "question": "Which one of the following is biometric security?",
   "options": {
    "A": "Password",
    "B": "PIN",
@@ -2757,7 +2718,7 @@
   "paper": "Forest-Ranger-Comp-App-Sci-QP-22-2025",
   "q_no": 93,
   "context": null,
-  "question": "The main advantage of virtual\nmemory is",
+  "question": "The main advantage of virtual memory is",
   "options": {
    "A": "faster execution",
    "B": "larger main memory illusion",
@@ -2786,7 +2747,7 @@
   "paper": "Forest-Ranger-Comp-App-Sci-QP-22-2025",
   "q_no": 94,
   "context": null,
-  "question": "In Round-Robin scheduling\nalgorithm, performance heavily\ndepends on",
+  "question": "In Round-Robin scheduling algorithm, performance heavily depends on",
   "options": {
    "A": "CPU speed",
    "B": "time quantum",
@@ -2815,10 +2776,10 @@
   "paper": "Forest-Ranger-Comp-App-Sci-QP-22-2025",
   "q_no": 95,
   "context": null,
-  "question": "Which system call creates a new\nprocess in UNIX?",
+  "question": "Which system call creates a new process in UNIX?",
   "options": {
    "A": "exec()",
-   "B": "(fork()",
+   "B": "fork()",
    "C": "wait()",
    "D": "exit()"
   },
@@ -2873,7 +2834,7 @@
   "paper": "Forest-Ranger-Comp-App-Sci-QP-22-2025",
   "q_no": 97,
   "context": null,
-  "question": "In demand paging, a page is brought\ninto memory",
+  "question": "In demand paging, a page is brought into memory",
   "options": {
    "A": "while loading the program",
    "B": "only when required",
@@ -2902,7 +2863,7 @@
   "paper": "Forest-Ranger-Comp-App-Sci-QP-22-2025",
   "q_no": 98,
   "context": null,
-  "question": "Which transport protocol uses\n3-way handshaking before trans-\nferring data?",
+  "question": "Which transport protocol uses 3-way handshaking before trans-ferring data?",
   "options": {
    "A": "UDP",
    "B": "TCP",
@@ -2931,7 +2892,7 @@
   "paper": "Forest-Ranger-Comp-App-Sci-QP-22-2025",
   "q_no": 99,
   "context": null,
-  "question": "Which technique prevents collision\nin wireless networks?",
+  "question": "Which technique prevents collision in wireless networks?",
   "options": {
    "A": "CSMA/CD",
    "B": "Token ring",
@@ -2960,12 +2921,12 @@
   "paper": "Forest-Ranger-Comp-App-Sci-QP-22-2025",
   "q_no": 100,
   "context": null,
-  "question": "Default port number of HTTP\nprotocol is\n20\n(B21\nRF/COMAPCSC-26/69-A\t15\nSEAL\nRF/COMAPCSC-26/69-A\t16\t26T—290×4",
+  "question": "Default port number of HTTP protocol is",
   "options": {
-   "A": "",
-   "B": "",
-   "C": "",
-   "D": ""
+   "A": "20",
+   "B": "21",
+   "C": "RF/COMAPCSC-26/69-A 15 [ P.T.O.",
+   "D": "RF/COMAPCSC-26/69-A 16 26T—290×4"
   },
   "answer": "C",
   "answer_text": null,
@@ -2979,8 +2940,7 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete",
-   "options_repeat"
+   "match_unverified"
   ],
   "images": [
    "images/APSC-Forest-Ranger-2025-Forest-Ranger-Comp-App-Sci-QP-22-2025/q100.webp",

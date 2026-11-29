@@ -1,17 +1,17 @@
 [
  {
-  "id": "APSC-Forensic-Scientific-Officer-2023-Expl-GS-SO-26-2023-Q004",
+  "id": "APSC-Forensic-Scientific-Officer-2023-Expl-GS-SO-26-2023-Q001",
   "exam": "APSC-Forensic-Scientific-Officer",
   "cycle": "2023",
   "paper": "Expl-GS-SO-26-2023",
-  "q_no": 4,
+  "q_no": 1,
   "context": null,
-  "question": "Use of eraser, blade, chemical whitener fluid to rectify any response is prohibited.",
+  "question": "The primary effect created by explosion is",
   "options": {
-   "A": "",
-   "B": "",
-   "C": "",
-   "D": ""
+   "A": "blast pressure",
+   "B": "thermal",
+   "C": "fragmentation",
+   "D": "All of the above"
   },
   "answer": "D",
   "answer_text": null,
@@ -19,18 +19,100 @@
   "answer_source": "official_provisional_key",
   "has_visual": false,
   "text_source": "ocr",
-  "page": 1,
+  "page": 2,
   "series": "A",
   "subject": "",
   "topic": "",
   "subtopic": "",
-  "flags": [
-   "options_incomplete",
-   "options_repeat"
-  ],
-  "images": [
-   "images/APSC-Forensic-Scientific-Officer-2023-Expl-GS-SO-26-2023/q004.webp"
-  ],
+  "flags": [],
+  "images": [],
+  "in_site": true
+ },
+ {
+  "id": "APSC-Forensic-Scientific-Officer-2023-Expl-GS-SO-26-2023-Q002",
+  "exam": "APSC-Forensic-Scientific-Officer",
+  "cycle": "2023",
+  "paper": "Expl-GS-SO-26-2023",
+  "q_no": 2,
+  "context": null,
+  "question": "The higher shattering power of high explosives is called as",
+  "options": {
+   "A": "deflagration",
+   "B": "detonation",
+   "C": "brisance",
+   "D": "All of the above"
+  },
+  "answer": "C",
+  "answer_text": null,
+  "answer_note": null,
+  "answer_source": "official_provisional_key",
+  "has_visual": false,
+  "text_source": "ocr",
+  "page": 2,
+  "series": "A",
+  "subject": "",
+  "topic": "",
+  "subtopic": "",
+  "flags": [],
+  "images": [],
+  "in_site": true
+ },
+ {
+  "id": "APSC-Forensic-Scientific-Officer-2023-Expl-GS-SO-26-2023-Q003",
+  "exam": "APSC-Forensic-Scientific-Officer",
+  "cycle": "2023",
+  "paper": "Expl-GS-SO-26-2023",
+  "q_no": 3,
+  "context": null,
+  "question": "Carbon disulphide used for fire debris extraction is",
+  "options": {
+   "A": "polar",
+   "B": "non-polar",
+   "C": "neutral",
+   "D": "None of the above"
+  },
+  "answer": "B",
+  "answer_text": null,
+  "answer_note": null,
+  "answer_source": "official_provisional_key",
+  "has_visual": false,
+  "text_source": "ocr",
+  "page": 2,
+  "series": "A",
+  "subject": "",
+  "topic": "",
+  "subtopic": "",
+  "flags": [],
+  "images": [],
+  "in_site": true
+ },
+ {
+  "id": "APSC-Forensic-Scientific-Officer-2023-Expl-GS-SO-26-2023-Q004",
+  "exam": "APSC-Forensic-Scientific-Officer",
+  "cycle": "2023",
+  "paper": "Expl-GS-SO-26-2023",
+  "q_no": 4,
+  "context": null,
+  "question": "In explosive residue analysis by GC, the most widely and selectively used detector is",
+  "options": {
+   "A": "FID",
+   "B": "NPD",
+   "C": "ECD",
+   "D": "TEA"
+  },
+  "answer": "D",
+  "answer_text": null,
+  "answer_note": null,
+  "answer_source": "official_provisional_key",
+  "has_visual": false,
+  "text_source": "ocr",
+  "page": 2,
+  "series": "A",
+  "subject": "",
+  "topic": "",
+  "subtopic": "",
+  "flags": [],
+  "images": [],
   "in_site": true
  },
  {
@@ -40,12 +122,12 @@
   "paper": "Expl-GS-SO-26-2023",
   "q_no": 5,
   "context": null,
-  "question": "Please ensure that the Test Booklet has the required number of pages (24) and 100 questions immediately after\nopening the Booklet. In case of any discrepancy, please report the same to the Invigilator.",
+  "question": "The author of the book entitled Forensic Investigation of Explosions is",
   "options": {
-   "A": "",
-   "B": "",
-   "C": "",
-   "D": ""
+   "A": "A. S. Osborn",
+   "B": "Alexander Beveridge",
+   "C": "Ordway Hilton",
+   "D": "R. A. Huber"
   },
   "answer": "B",
   "answer_text": null,
@@ -53,18 +135,13 @@
   "answer_source": "official_provisional_key",
   "has_visual": false,
   "text_source": "ocr",
-  "page": 1,
+  "page": 2,
   "series": "A",
   "subject": "",
   "topic": "",
   "subtopic": "",
-  "flags": [
-   "options_incomplete",
-   "options_repeat"
-  ],
-  "images": [
-   "images/APSC-Forensic-Scientific-Officer-2023-Expl-GS-SO-26-2023/q005.webp"
-  ],
+  "flags": [],
+  "images": [],
   "in_site": true
  },
  {
@@ -74,12 +151,12 @@
   "paper": "Expl-GS-SO-26-2023",
   "q_no": 6,
   "context": null,
-  "question": "No candidate shall be admitted to the Examination Hall/Room 20 minutes after the commencement of the\nexamination.",
+  "question": "The instrument which can be used for the analysis of inorganic ions in explosive residue is",
   "options": {
-   "A": "",
-   "B": "",
-   "C": "",
-   "D": ""
+   "A": "capillary electrophoresis",
+   "B": "PAGE",
+   "C": "gel electrophoresis",
+   "D": "None of the above"
   },
   "answer": "A",
   "answer_text": null,
@@ -87,18 +164,13 @@
   "answer_source": "official_provisional_key",
   "has_visual": false,
   "text_source": "ocr",
-  "page": 1,
+  "page": 2,
   "series": "A",
   "subject": "",
   "topic": "",
   "subtopic": "",
-  "flags": [
-   "options_incomplete",
-   "options_repeat"
-  ],
-  "images": [
-   "images/APSC-Forensic-Scientific-Officer-2023-Expl-GS-SO-26-2023/q006.webp"
-  ],
+  "flags": [],
+  "images": [],
   "in_site": true
  },
  {
@@ -108,12 +180,12 @@
   "paper": "Expl-GS-SO-26-2023",
   "q_no": 7,
   "context": null,
-  "question": "No candidate shall leave the Examination Hall/Room without prior permission of the Supervisor/Invigilator. No\ncandidate shall be permitted to hand over his/her Answer-Sheet and leave the Examination Hall/Room before\nexpiry of the full time allotted for each paper.",
+  "question": "The fuel oxidant ratio that permits the steady propagation of flame is called as",
   "options": {
-   "A": "",
-   "B": "",
-   "C": "",
-   "D": ""
+   "A": "flammable range",
+   "B": "combustion range",
+   "C": "Both (A) and (B)",
+   "D": "None of the above"
   },
   "answer": "A",
   "answer_text": null,
@@ -121,18 +193,13 @@
   "answer_source": "official_provisional_key",
   "has_visual": false,
   "text_source": "ocr",
-  "page": 1,
+  "page": 2,
   "series": "A",
   "subject": "",
   "topic": "",
   "subtopic": "",
-  "flags": [
-   "options_incomplete",
-   "options_repeat"
-  ],
-  "images": [
-   "images/APSC-Forensic-Scientific-Officer-2023-Expl-GS-SO-26-2023/q007.webp"
-  ],
+  "flags": [],
+  "images": [],
   "in_site": true
  },
  {
@@ -142,12 +209,12 @@
   "paper": "Expl-GS-SO-26-2023",
   "q_no": 8,
   "context": null,
-  "question": "No Mobile Phone, Electronic Communication Device, etc., are allowed to be carried inside the Examination\nHall/Room by the candidates. Any Mobile Phone, Electronic Communication Device, etc., found in possession\nof the candidate inside the Examination Hall/Room, even if on off mode, shall be liable for confiscation.",
+  "question": "Nitroglycerin has oxygen balance.",
   "options": {
-   "A": "",
-   "B": "",
-   "C": "",
-   "D": ""
+   "A": "negative",
+   "B": "positive",
+   "C": "zero",
+   "D": "None of the above"
   },
   "answer": "B",
   "answer_text": null,
@@ -155,18 +222,13 @@
   "answer_source": "official_provisional_key",
   "has_visual": false,
   "text_source": "ocr",
-  "page": 1,
+  "page": 2,
   "series": "A",
   "subject": "",
   "topic": "",
   "subtopic": "",
-  "flags": [
-   "options_incomplete",
-   "options_repeat"
-  ],
-  "images": [
-   "images/APSC-Forensic-Scientific-Officer-2023-Expl-GS-SO-26-2023/q008.webp"
-  ],
+  "flags": [],
+  "images": [],
   "in_site": true
  },
  {
@@ -176,12 +238,12 @@
   "paper": "Expl-GS-SO-26-2023",
   "q_no": 9,
   "context": null,
-  "question": "No candidate shall have in his/her possession inside the Examination Hall/Room any book, notebook or loose\npaper, except his/her Admission Certificate and other connected papers permitted by the Commission.",
+  "question": "An example of nitramine explosives is",
   "options": {
-   "A": "",
-   "B": "",
-   "C": "",
-   "D": ""
+   "A": "RDX",
+   "B": "HMX",
+   "C": "Both (A) and (B)",
+   "D": "None of the above"
   },
   "answer": "C",
   "answer_text": null,
@@ -189,18 +251,13 @@
   "answer_source": "official_provisional_key",
   "has_visual": false,
   "text_source": "ocr",
-  "page": 1,
+  "page": 3,
   "series": "A",
   "subject": "",
   "topic": "",
   "subtopic": "",
-  "flags": [
-   "options_incomplete",
-   "options_repeat"
-  ],
-  "images": [
-   "images/APSC-Forensic-Scientific-Officer-2023-Expl-GS-SO-26-2023/q009.webp"
-  ],
+  "flags": [],
+  "images": [],
   "in_site": true
  },
  {
@@ -210,7 +267,7 @@
   "paper": "Expl-GS-SO-26-2023",
   "q_no": 10,
   "context": null,
-  "question": "The most common solvent system to\nseparate maximum explosives is",
+  "question": "The most common solvent system to separate maximum explosives is",
   "options": {
    "A": "toluene : ethyl acetate (9 : 1)",
    "B": "chloroform : methanol (1 : 1)",
@@ -239,12 +296,12 @@
   "paper": "Expl-GS-SO-26-2023",
   "q_no": 11,
   "context": null,
-  "question": "This Test Booklet can be carried with you after answering the questions in the prescribed Answer-Sheet.",
+  "question": "The burning rate of black powder is controlled by",
   "options": {
-   "A": "",
-   "B": "",
-   "C": "",
-   "D": ""
+   "A": "grain size",
+   "B": "onfiguration",
+   "C": "composition",
+   "D": "All of the above"
   },
   "answer": "D",
   "answer_text": null,
@@ -252,18 +309,13 @@
   "answer_source": "official_provisional_key",
   "has_visual": false,
   "text_source": "ocr",
-  "page": 1,
+  "page": 3,
   "series": "A",
   "subject": "",
   "topic": "",
   "subtopic": "",
-  "flags": [
-   "options_incomplete",
-   "options_repeat"
-  ],
-  "images": [
-   "images/APSC-Forensic-Scientific-Officer-2023-Expl-GS-SO-26-2023/q011.webp"
-  ],
+  "flags": [],
+  "images": [],
   "in_site": true
  },
  {
@@ -273,12 +325,12 @@
   "paper": "Expl-GS-SO-26-2023",
   "q_no": 12,
   "context": null,
-  "question": "Noncompliance with any of the above instructions will render a candidate liable to penalty as may be deemed\nfit.",
+  "question": "Pyrodex can be analyzed by technique.",
   "options": {
-   "A": "",
-   "B": "",
-   "C": "",
-   "D": ""
+   "A": "FTIR",
+   "B": "HPLC",
+   "C": "GC-MS",
+   "D": "None of the above"
   },
   "answer": "A",
   "answer_text": null,
@@ -286,18 +338,13 @@
   "answer_source": "official_provisional_key",
   "has_visual": false,
   "text_source": "ocr",
-  "page": 1,
+  "page": 3,
   "series": "A",
   "subject": "",
   "topic": "",
   "subtopic": "",
-  "flags": [
-   "options_incomplete",
-   "options_repeat"
-  ],
-  "images": [
-   "images/APSC-Forensic-Scientific-Officer-2023-Expl-GS-SO-26-2023/q012.webp"
-  ],
+  "flags": [],
+  "images": [],
   "in_site": true
  },
  {
@@ -307,12 +354,12 @@
   "paper": "Expl-GS-SO-26-2023",
   "q_no": 13,
   "context": null,
-  "question": "No rough work is to be done on the OMR Answer-Sheet. You can do the rough work on the space provided in the\nTest Booklet.\nN.B. : There will be negative marking @ O·25 per 1 (one) mark against each wrong answer.\n/54-A\t[ No. of Questions : 100]\n1. The primary effect created by\nexplosion is\n(A) blast pressure\n(thermal\n(C) fragmentation\n(D) All of the above\n2. The higher shattering power of high\nexplosives is called as\n(A) deflagration\n(?) detonation\n(?) brisance\n(D) All of the above\n3. Carbon disulphide used for fire\ndebris extraction is\npolar\n(non-polar\nneutral\n(D) None of the above\n4. In explosive residue analysis by GC,\nthe most widely and selectively used\ndetector is\n(A) FID\n(NPD\n)ECD\n()TEA\nSOFS/EXPL/24/54-A\t2\n5. The author of the book entitled\nForensic Investigation of Explosions is\n(A)A. (A)A. S. Osborn\n(B) Alexander Beveridge\nOrdway Hilton\n(R. A. Huber\n6. The instrument which can be used\nfor the analysis of inorganic ions in\nexplosive residue is\n(A) capillary electrophoresis\n(PAGE\n(C) gel electrophoresis\n(D) None of the above\n7. The fuel oxidant ratio that permits\nthe steady propagation of flame is\ncalled as\n(A) flammable range\n(B) combustion range\nBoth (A) and (B)\n(D) None of the above\n8. Nitroglycerin has\toxygen\nbalance.\nnegative\npositive\nzero\n(D) None of the above\n9. An example of nitramine explosives is\n(A) RDX\n(B)HMX (B)HMX\nBoth (A) and (B)\n(D) None of the above\n10. The most common solvent system to\nseparate maximum explosives is",
+  "question": "ASTM stands for",
   "options": {
-   "A": "toluene : ethyl acetate (9 : 1)",
-   "B": "chloroform : methanol (1 : 1)",
-   "C": "hexane : acetone (2 : 8) GC-MS",
-   "D": "acetonitrile (100%) 11. The burning rate of black powder is controlled by grain size (configuration composition All of the above 12. Pyrodex can be analyzed by technique. ()FTIR)HPLC None of the above SOFS/EXPL/24/54-A"
+   "A": "American Society for Testing and Materials",
+   "B": "Australian Society of Testing Material",
+   "C": "African Society of Testing Material",
+   "D": "American Society of Testing Management"
   },
   "answer": "A",
   "answer_text": null,
@@ -320,20 +367,13 @@
   "answer_source": "official_provisional_key",
   "has_visual": false,
   "text_source": "ocr",
-  "page": 1,
+  "page": 3,
   "series": "A",
   "subject": "",
   "topic": "",
   "subtopic": "",
-  "flags": [
-   "possibly_merged"
-  ],
-  "images": [
-   "images/APSC-Forensic-Scientific-Officer-2023-Expl-GS-SO-26-2023/q013.webp",
-   "images/APSC-Forensic-Scientific-Officer-2023-Expl-GS-SO-26-2023/q013-1.webp",
-   "images/APSC-Forensic-Scientific-Officer-2023-Expl-GS-SO-26-2023/q013-2.webp",
-   "images/APSC-Forensic-Scientific-Officer-2023-Expl-GS-SO-26-2023/q013-3.webp"
-  ],
+  "flags": [],
+  "images": [],
   "in_site": true
  },
  {
@@ -343,7 +383,7 @@
   "paper": "Expl-GS-SO-26-2023",
   "q_no": 14,
   "context": null,
-  "question": "Golden powder, a substitute of black\npowder, contains potassium nitrate\nand",
+  "question": "Golden powder, a substitute of black powder, contains potassium nitrate and",
   "options": {
    "A": "ascorbic acid",
    "B": "sulphuric acid",
@@ -372,7 +412,7 @@
   "paper": "Expl-GS-SO-26-2023",
   "q_no": 15,
   "context": null,
-  "question": "bags are used for packaging\ndetonators, electrical accessories.",
+  "question": "bags are used for packaging detonators, electrical accessories.",
   "options": {
    "A": "Polythene",
    "B": "Paper",
@@ -401,7 +441,7 @@
   "paper": "Expl-GS-SO-26-2023",
   "q_no": 16,
   "context": null,
-  "question": "Firing mechanism of improvized\nexplosive devices is",
+  "question": "Firing mechanism of improvized explosive devices is",
   "options": {
    "A": "barometric",
    "B": "acoustic",
@@ -488,12 +528,12 @@
   "paper": "Expl-GS-SO-26-2023",
   "q_no": 19,
   "context": null,
-  "question": "The lowest temperature at which a\nliquid vaporizes sufficiently to permit\ncombustion is known as its\n(flash point\n(ignition point\ndecomposition point\nfire point",
+  "question": "The lowest temperature at which a liquid vaporizes sufficiently to permit combustion is known as its",
   "options": {
-   "A": "",
-   "B": "",
-   "C": "",
-   "D": ""
+   "A": "flash point",
+   "B": "ignition point",
+   "C": "decomposition point",
+   "D": "fire point"
   },
   "answer": "A",
   "answer_text": null,
@@ -506,13 +546,8 @@
   "subject": "",
   "topic": "",
   "subtopic": "",
-  "flags": [
-   "options_incomplete",
-   "options_repeat"
-  ],
-  "images": [
-   "images/APSC-Forensic-Scientific-Officer-2023-Expl-GS-SO-26-2023/q019.webp"
-  ],
+  "flags": [],
+  "images": [],
   "in_site": true
  },
  {
@@ -522,7 +557,7 @@
   "paper": "Expl-GS-SO-26-2023",
   "q_no": 20,
   "context": null,
-  "question": "The eruption of Krakatoa Volcano\nin 1893 is an example of\nexplosion.",
+  "question": "The eruption of Krakatoa Volcano in 1893 is an example of explosion.",
   "options": {
    "A": "chemical",
    "B": "physical",
@@ -556,7 +591,7 @@
    "A": "ethylene glycol dinitrate",
    "B": "ethylene glucose dinitrate",
    "C": "ether dinitrate",
-   "D": "None of the above SOFS/EXPL/24/54-A 4"
+   "D": "None of the above"
   },
   "answer": "B",
   "answer_text": null,
@@ -584,7 +619,7 @@
   "paper": "Expl-GS-SO-26-2023",
   "q_no": 22,
   "context": null,
-  "question": "Which explosive is called as magic\nmarble of pardubice?",
+  "question": "Which explosive is called as magic marble of pardubice?",
   "options": {
    "A": "Semtex",
    "B": "RDX",
@@ -613,12 +648,12 @@
   "paper": "Expl-GS-SO-26-2023",
   "q_no": 23,
   "context": null,
-  "question": "The minimum temperature at which\t=\nvapor above a volatile combustible\nsubstance ignite in air when exposed\nto flame is termed as\nflash point\n(ignition point\nmelting point\ndecomposition point",
+  "question": "The minimum temperature at which = vapor above a volatile combustible substance ignite in air when exposed to flame is termed as",
   "options": {
-   "A": "",
-   "B": "",
-   "C": "",
-   "D": ""
+   "A": "flash point",
+   "B": "ignition point",
+   "C": "melting point",
+   "D": "decomposition point"
   },
   "answer": "A",
   "answer_text": null,
@@ -632,13 +667,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete",
-   "options_repeat",
    "math"
   ],
-  "images": [
-   "images/APSC-Forensic-Scientific-Officer-2023-Expl-GS-SO-26-2023/q023.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -648,7 +679,7 @@
   "paper": "Expl-GS-SO-26-2023",
   "q_no": 24,
   "context": null,
-  "question": "The velocity of the shockwave in\nsolid or liquid explosives is between\nms-1.",
+  "question": "The velocity of the shockwave in solid or liquid explosives is between ms-1.",
   "options": {
    "A": "1000-4000",
    "B": "5000-7000",
@@ -669,9 +700,7 @@
   "flags": [
    "math"
   ],
-  "images": [
-   "images/APSC-Forensic-Scientific-Officer-2023-Expl-GS-SO-26-2023/q024.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -681,12 +710,12 @@
   "paper": "Expl-GS-SO-26-2023",
   "q_no": 25,
   "context": null,
-  "question": "The example of commercial\nsecondary explosives is\nblasting dynamite\ngelatine dynamite (60%)\nguhr dynamite\nll of the above",
+  "question": "The example of commercial secondary explosives is",
   "options": {
-   "A": "",
-   "B": "",
-   "C": "",
-   "D": ""
+   "A": "blasting dynamite",
+   "B": "gelatine dynamite (60%)",
+   "C": "guhr dynamite",
+   "D": "ll of the above"
   },
   "answer": "D",
   "answer_text": null,
@@ -699,13 +728,8 @@
   "subject": "",
   "topic": "",
   "subtopic": "",
-  "flags": [
-   "options_incomplete",
-   "options_repeat"
-  ],
-  "images": [
-   "images/APSC-Forensic-Scientific-Officer-2023-Expl-GS-SO-26-2023/q025.webp"
-  ],
+  "flags": [],
+  "images": [],
   "in_site": true
  },
  {
@@ -715,7 +739,7 @@
   "paper": "Expl-GS-SO-26-2023",
   "q_no": 26,
   "context": null,
-  "question": "Primary explosives have high degree\nof sensitivity to initiation through",
+  "question": "Primary explosives have high degree of sensitivity to initiation through",
   "options": {
    "A": "shock and friction",
    "B": "heat and friction",
@@ -744,12 +768,12 @@
   "paper": "Expl-GS-SO-26-2023",
   "q_no": 27,
   "context": null,
-  "question": "In ANFO, AN is having\n94%\n54%\n84%\n34%",
+  "question": "In ANFO, AN is having",
   "options": {
-   "A": "",
-   "B": "",
-   "C": "",
-   "D": ""
+   "A": "94%",
+   "B": "54%",
+   "C": "84%",
+   "D": "34%"
   },
   "answer": "A",
   "answer_text": null,
@@ -762,13 +786,8 @@
   "subject": "",
   "topic": "",
   "subtopic": "",
-  "flags": [
-   "options_incomplete",
-   "options_repeat"
-  ],
-  "images": [
-   "images/APSC-Forensic-Scientific-Officer-2023-Expl-GS-SO-26-2023/q027.webp"
-  ],
+  "flags": [],
+  "images": [],
   "in_site": true
  },
  {
@@ -807,12 +826,12 @@
   "paper": "Expl-GS-SO-26-2023",
   "q_no": 29,
   "context": null,
-  "question": "The extraction method used for the\ndetection of fire debris is",
+  "question": "The extraction method used for the detection of fire debris is",
   "options": {
    "A": "liquid-liquid extraction",
    "B": "solid-phase extraction",
    "C": "solid-phase microextraction",
-   "D": "All of the above SOFS/EXPL/24/54-A"
+   "D": "All of the above"
   },
   "answer": "D",
   "answer_text": null,
@@ -836,7 +855,7 @@
   "paper": "Expl-GS-SO-26-2023",
   "q_no": 30,
   "context": null,
-  "question": "In the language of science, the\nparticular questions to be tested are\ncalled",
+  "question": "In the language of science, the particular questions to be tested are called",
   "options": {
    "A": "suspected questions",
    "B": "probable questions",
@@ -865,7 +884,7 @@
   "paper": "Expl-GS-SO-26-2023",
   "q_no": 31,
   "context": null,
-  "question": "Evidence tending to establish a\ncriminal defendant's innocence is\ncalled",
+  "question": "Evidence tending to establish a criminal defendant's innocence is called",
   "options": {
    "A": "exculpatory evidence",
    "B": "probative evidence",
@@ -894,12 +913,12 @@
   "paper": "Expl-GS-SO-26-2023",
   "q_no": 32,
   "context": null,
-  "question": "A sketch should have following\ninformation :\nDate, Time and Location\nCase identifier\nBoth\tand\nNone of the above",
+  "question": "A sketch should have following information :",
   "options": {
-   "A": "",
-   "B": "",
-   "C": "",
-   "D": ""
+   "A": "Date, Time and Location",
+   "B": "Case identifier",
+   "C": "Both (A) and (B)",
+   "D": "None of the above"
   },
   "answer": "B",
   "answer_text": null,
@@ -912,13 +931,8 @@
   "subject": "",
   "topic": "",
   "subtopic": "",
-  "flags": [
-   "options_incomplete",
-   "options_repeat"
-  ],
-  "images": [
-   "images/APSC-Forensic-Scientific-Officer-2023-Expl-GS-SO-26-2023/q032.webp"
-  ],
+  "flags": [],
+  "images": [],
   "in_site": true
  },
  {
@@ -928,10 +942,10 @@
   "paper": "Expl-GS-SO-26-2023",
   "q_no": 33,
   "context": null,
-  "question": "_ is a functional group that does\nnot itself absorb in the ultraviolet\nregion.",
+  "question": "_ is a functional group that does not itself absorb in the ultraviolet region.",
   "options": {
    "A": "Auxochrome",
-   "B": "Chromosome",
+   "B": "hromosome",
    "C": "Bathochrome",
    "D": "Hypochromia"
   },
@@ -986,12 +1000,12 @@
   "paper": "Expl-GS-SO-26-2023",
   "q_no": 35,
   "context": null,
-  "question": "lamp is the convenient source\nfor near IR region.\n)Tungsten\n(Hydrogen\nSodium\nAll of the above",
+  "question": "lamp is the convenient source for near IR region.",
   "options": {
-   "A": "",
-   "B": "",
-   "C": "",
-   "D": ""
+   "A": "Tungsten",
+   "B": "Hydrogen",
+   "C": "Sodium",
+   "D": "All of the above"
   },
   "answer": "A",
   "answer_text": null,
@@ -1004,13 +1018,8 @@
   "subject": "",
   "topic": "",
   "subtopic": "",
-  "flags": [
-   "options_incomplete",
-   "options_repeat"
-  ],
-  "images": [
-   "images/APSC-Forensic-Scientific-Officer-2023-Expl-GS-SO-26-2023/q035.webp"
-  ],
+  "flags": [],
+  "images": [],
   "in_site": true
  },
  {
@@ -1020,7 +1029,7 @@
   "paper": "Expl-GS-SO-26-2023",
   "q_no": 36,
   "context": null,
-  "question": "An elution with a single solvent\nor a solvent mixture of constant\ncomposition is termed as",
+  "question": "An elution with a single solvent or a solvent mixture of constant composition is termed as",
   "options": {
    "A": "gradient",
    "B": "isocratic",
@@ -1049,12 +1058,12 @@
   "paper": "Expl-GS-SO-26-2023",
   "q_no": 37,
   "context": null,
-  "question": "The\tfrom an eluate of GC\ncolumn has been widely used for the\nquantitative.\npeak area\npeak height\nBoth and\nNone of the above\nSOFS/EXPL/24/54-A\t6",
+  "question": "The from an eluate of GC column has been widely used for the quantitative.",
   "options": {
-   "A": "",
-   "B": "",
-   "C": "",
-   "D": ""
+   "A": "peak area",
+   "B": "peak height",
+   "C": "Both (A) and (B)",
+   "D": "None of the above"
   },
   "answer": "C",
   "answer_text": null,
@@ -1067,13 +1076,8 @@
   "subject": "",
   "topic": "",
   "subtopic": "",
-  "flags": [
-   "options_incomplete",
-   "options_repeat"
-  ],
-  "images": [
-   "images/APSC-Forensic-Scientific-Officer-2023-Expl-GS-SO-26-2023/q037.webp"
-  ],
+  "flags": [],
+  "images": [],
   "in_site": true
  },
  {
@@ -1083,7 +1087,7 @@
   "paper": "Expl-GS-SO-26-2023",
   "q_no": 38,
   "context": null,
-  "question": "The retention index was first\nproposed by\tfor identifying\nsolutes from the chromatogram.",
+  "question": "The retention index was first proposed by for identifying solutes from the chromatogram.",
   "options": {
    "A": "E. Kovats",
    "B": "Suzanne Bell",
@@ -1112,12 +1116,12 @@
   "paper": "Expl-GS-SO-26-2023",
   "q_no": 39,
   "context": null,
-  "question": "Fire can be\nnatural\naccidental\ndeliberate\n(DAll of the above",
+  "question": "Fire can be",
   "options": {
-   "A": "",
-   "B": "",
-   "C": "",
-   "D": ""
+   "A": "natural",
+   "B": "accidental",
+   "C": "deliberate",
+   "D": "All of the above"
   },
   "answer": "D",
   "answer_text": null,
@@ -1131,8 +1135,7 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete",
-   "options_repeat"
+   "question_short"
   ],
   "images": [
    "images/APSC-Forensic-Scientific-Officer-2023-Expl-GS-SO-26-2023/q039.webp"
@@ -1146,13 +1149,8 @@
   "paper": "Expl-GS-SO-26-2023",
   "q_no": 40,
   "context": null,
-  "question": "The melting point of copper is\ndegree Celsius.\n1083\n1288",
-  "options": {
-   "A": "",
-   "B": "",
-   "C": "",
-   "D": ""
-  },
+  "question": "The melting point of copper is degree Celsius.\n(A) 1083\n) 1288",
+  "options": {},
   "answer": "A",
   "answer_text": null,
   "answer_note": null,
@@ -1165,8 +1163,7 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete",
-   "options_repeat"
+   "options_incomplete"
   ],
   "images": [
    "images/APSC-Forensic-Scientific-Officer-2023-Expl-GS-SO-26-2023/q040.webp"
@@ -1180,12 +1177,12 @@
   "paper": "Expl-GS-SO-26-2023",
   "q_no": 41,
   "context": null,
-  "question": "is the measure of energy\nrequired to raise the temperature of\nan object one degree of a unit mass.\n(Potential\n(Heat capacity\nKinetic\nNone of the above",
+  "question": "is the measure of energy required to raise the temperature of an object one degree of a unit mass.",
   "options": {
-   "A": "",
-   "B": "",
-   "C": "",
-   "D": ""
+   "A": "Potential",
+   "B": "Heat capacity",
+   "C": "Kinetic",
+   "D": "None of the above"
   },
   "answer": "B",
   "answer_text": null,
@@ -1198,13 +1195,8 @@
   "subject": "",
   "topic": "",
   "subtopic": "",
-  "flags": [
-   "options_incomplete",
-   "options_repeat"
-  ],
-  "images": [
-   "images/APSC-Forensic-Scientific-Officer-2023-Expl-GS-SO-26-2023/q041.webp"
-  ],
+  "flags": [],
+  "images": [],
   "in_site": true
  },
  {
@@ -1214,12 +1206,12 @@
   "paper": "Expl-GS-SO-26-2023",
   "q_no": 42,
   "context": null,
-  "question": "FTIR can be used for __ analysis.\nqualitative\n(quantitative\nBoth and\nNone of the above",
+  "question": "FTIR can be used for __ analysis.",
   "options": {
-   "A": "",
-   "B": "",
-   "C": "",
-   "D": ""
+   "A": "qualitative",
+   "B": "quantitative",
+   "C": "Both (A) and (B)",
+   "D": "None of the above"
   },
   "answer": "C",
   "answer_text": null,
@@ -1232,13 +1224,8 @@
   "subject": "",
   "topic": "",
   "subtopic": "",
-  "flags": [
-   "options_incomplete",
-   "options_repeat"
-  ],
-  "images": [
-   "images/APSC-Forensic-Scientific-Officer-2023-Expl-GS-SO-26-2023/q042.webp"
-  ],
+  "flags": [],
+  "images": [],
   "in_site": true
  },
  {
@@ -1248,12 +1235,12 @@
   "paper": "Expl-GS-SO-26-2023",
   "q_no": 43,
   "context": null,
-  "question": "Plastic foams have low density and\nlow\n()viscosity\nthermal conductivity\nmass\ninertia",
+  "question": "Plastic foams have low density and low",
   "options": {
-   "A": "",
-   "B": "",
-   "C": "",
-   "D": ""
+   "A": "viscosity",
+   "B": "thermal conductivity",
+   "C": "mass",
+   "D": "inertia"
   },
   "answer": "B",
   "answer_text": null,
@@ -1266,13 +1253,8 @@
   "subject": "",
   "topic": "",
   "subtopic": "",
-  "flags": [
-   "options_incomplete",
-   "options_repeat"
-  ],
-  "images": [
-   "images/APSC-Forensic-Scientific-Officer-2023-Expl-GS-SO-26-2023/q043.webp"
-  ],
+  "flags": [],
+  "images": [],
   "in_site": true
  },
  {
@@ -1282,7 +1264,7 @@
   "paper": "Expl-GS-SO-26-2023",
   "q_no": 44,
   "context": null,
-  "question": "Direct contact is mandatory in which\nmode of heat transfer?",
+  "question": "Direct contact is mandatory in which mode of heat transfer?",
   "options": {
    "A": "Conduction",
    "B": "Convection",
@@ -1311,7 +1293,7 @@
   "paper": "Expl-GS-SO-26-2023",
   "q_no": 45,
   "context": null,
-  "question": "is the study of science,\nmethodology and practice of temper-\nature measurement.",
+  "question": "is the study of science, methodology and practice of temper-ature measurement.",
   "options": {
    "A": "Thermodynamics",
    "B": "Thanatology",
@@ -1340,12 +1322,12 @@
   "paper": "Expl-GS-SO-26-2023",
   "q_no": 46,
   "context": null,
-  "question": "When an irreversible change occurs\nin either a solid or a liquid, it is\nreferred to as",
+  "question": "When an irreversible change occurs in either a solid or a liquid, it is referred to as",
   "options": {
    "A": "disintegration",
    "B": "thermal decomposition",
    "C": "evaporation",
-   "D": "decomposition SOFS/EXPL/24/54-A"
+   "D": "decomposition"
   },
   "answer": "B",
   "answer_text": null,
@@ -1398,12 +1380,12 @@
   "paper": "Expl-GS-SO-26-2023",
   "q_no": 48,
   "context": null,
-  "question": "NFPA refers to\nNational Fire Protection\nAssociation\nNational Forensic Protection\nAssociation\nNational Forensic Prevention\nAssociation\n(D)National Fire Prevention Accred-\nitation",
+  "question": "NFPA refers to",
   "options": {
-   "A": "",
-   "B": "",
-   "C": "",
-   "D": ""
+   "A": "National Fire Protection Association",
+   "B": "National Forensic Protection Association",
+   "C": "National Forensic Prevention Association",
+   "D": "National Fire Prevention Accred-itation"
   },
   "answer": "A",
   "answer_text": null,
@@ -1416,13 +1398,8 @@
   "subject": "",
   "topic": "",
   "subtopic": "",
-  "flags": [
-   "options_incomplete",
-   "options_repeat"
-  ],
-  "images": [
-   "images/APSC-Forensic-Scientific-Officer-2023-Expl-GS-SO-26-2023/q048.webp"
-  ],
+  "flags": [],
+  "images": [],
   "in_site": true
  },
  {
@@ -1461,7 +1438,7 @@
   "paper": "Expl-GS-SO-26-2023",
   "q_no": 50,
   "context": null,
-  "question": "An example of improvized high\nexplosive is",
+  "question": "An example of improvized high explosive is",
   "options": {
    "A": "TATP",
    "B": "RDX",
@@ -1490,7 +1467,7 @@
   "paper": "Expl-GS-SO-26-2023",
   "q_no": 51,
   "context": null,
-  "question": "Consider the following statements\nand select the correct answer from\nthe codes given below :\nI. Punganur dwarf cattle\noriginated from the Thar Desert\nregion of Rajasthan.\nII. Punganur dwarf cattle\noriginated from the Chittoor\ndistrict of Andhra Pradesh.\nIII. Punganur breed's milk is\nknown for low-fat content.\nIV. Punganur breed's milk is\nknown for high-fat content.\nCodes :",
+  "question": "Consider the following statements and select the correct answer from the codes given below :\nI. Punganur dwarf cattle originated from the Thar Desert region of Rajasthan.\nII. Punganur dwarf cattle originated from the Chittoor district of Andhra Pradesh.\nIII. Punganur breed's milk is known for low-fat content.\nIV. Punganur breed's milk is known for high-fat content.\nCodes :",
   "options": {
    "A": "I only",
    "B": "II only",
@@ -1519,7 +1496,7 @@
   "paper": "Expl-GS-SO-26-2023",
   "q_no": 52,
   "context": null,
-  "question": "Consider the following statements\nand select the correct answer from\nthe codes given below :\nI. Under Article 352 of the\nConstitution of India, the Prime\nMinister of India can proclaim\nNational Emergency.\nSOFS/EXPL/24/54-A\t8\nII. Under Article 352 of the\nConstitution of India, the\nPresident of India can proclaim\nNational Emergency.\nIII. Under Article 352 of the\nConstitution of India, National\nEmergency can be proclaimed\nwhen the security of India or of\nany part of the territory thereof\nis threatened, whether by war\nor external aggression or armed\nrebellion.\nIV. Under Article 352 of the\nConstitution of India, National\nEmergency can be proclaimed\nwhen the security of India or of\nany part of the territory thereof\nis threatened, whether by war\nor external aggression or when\nthe financial stability of India or\nany part of the territory thereof\nis threatened.\nCodes :",
+  "question": "Consider the following statements and select the correct answer from the codes given below :\nI. Under Article 352 of the Constitution of India, the Prime Minister of India can proclaim National Emergency. II. Under Article 352 of the Constitution of India, the President of India can proclaim National Emergency.\nIII. Under Article 352 of the Constitution of India, National Emergency can be proclaimed when the security of India or of any part of the territory thereof is threatened, whether by war or external aggression or armed rebellion.\nIV. Under Article 352 of the Constitution of India, National Emergency can be proclaimed when the security of India or of any part of the territory thereof is threatened, whether by war or external aggression or when the financial stability of India or any part of the territory thereof is threatened.\nCodes :",
   "options": {
    "A": "III pue I (∀)",
    "B": "II and III",
@@ -1540,10 +1517,7 @@
   "flags": [
    "symbols"
   ],
-  "images": [
-   "images/APSC-Forensic-Scientific-Officer-2023-Expl-GS-SO-26-2023/q052.webp",
-   "images/APSC-Forensic-Scientific-Officer-2023-Expl-GS-SO-26-2023/q052-1.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -1553,7 +1527,7 @@
   "paper": "Expl-GS-SO-26-2023",
   "q_no": 53,
   "context": null,
-  "question": "Consider the following statements\nand select the correct answer from\nthe codes given below :\nI. The voting age of elections to\nthe Lok Sabha and to the\nBidhan Sabhas of the States has\nbeen 18 years since the date of\nadoption of the Constitution of\nIndia.\nII. The voting age of elections to\nthe Lok Sabha and to the\nBidhan Sabhas of the States was\n25 years when the Constitution\nof India was adopted.\nIII. The voting age of elections to\nthe Lok Sabha and to the\nBidhan Sabhas of the States\nwas reduced to 18 years from\n25 years by the Sixty-first\nAmendment of the Constitution\nof India.\nIV. The voting age of elections to\nthe Lok Sabha and to the\nBidhan Sabhas of the States\nwas reduced to 18 years from\n21 years by the Sixty-first\nAmendment of the Constitution\nof India.\nCodes :",
+  "question": "Consider the following statements and select the correct answer from the codes given below : I. The voting age of elections to the Lok Sabha and to the Bidhan Sabhas of the States has been 18 years since the date of adoption of the Constitution of India. II. The voting age of elections to the Lok Sabha and to the Bidhan Sabhas of the States was 25 years when the Constitution of India was adopted. III. The voting age of elections to the Lok Sabha and to the Bidhan Sabhas of the States was reduced to 18 years from 25 years by the Sixty-first Amendment of the Constitution of India. IV. The voting age of elections to the Lok Sabha and to the Bidhan Sabhas of the States was reduced to 18 years from 21 years by the Sixty-first Amendment of the Constitution of India.\nCodes :",
   "options": {
    "A": "I only",
    "B": "II and III",
@@ -1582,12 +1556,12 @@
   "paper": "Expl-GS-SO-26-2023",
   "q_no": 54,
   "context": null,
-  "question": "Consider the following statements\nand select the correct answer from\nthe codes given below :\nI. The Chakshu facility is recent\naddition in the National Health\nPortal of the Ministry of Health\nand Family Welfare, the Govern-\nment of India.\nSOFS/EXPL/24/54-A\nII. The Chakshu facility is recent\naddition in the Sanchar Saathi\nPortal of the Department\nof Telecommunication, the\nGovernment of India.\nIII. The Chakshu facility in the\nNational Health Portal deals\nwith eye donations.\nIV. The Chakshu facility on\nSanchar Saathi Portal facilitates\nreporting of suspected fraud\ncommunications.\nCodes :",
+  "question": "Consider the following statements and select the correct answer from the codes given below : I. The Chakshu facility is recent addition in the National Health Portal of the Ministry of Health and Family Welfare, the Government of India. II. The Chakshu facility is recent addition in the Sanchar Saathi Portal of the Department of Telecommunication, the Government of India. III. The Chakshu facility in the National Health Portal deals with eye donations. IV. The Chakshu facility on Sanchar Saathi Portal facilitates reporting of suspected fraud communications.\nCodes :\nA) I only I and III",
   "options": {
-   "A": "I only",
-   "B": "I and III",
-   "C": "II and IV",
-   "D": "II only"
+   "A": "II and IV II only 55. Consider the following statements and select the correct answer from the codes given below : I. The project iRASTE is an artificial intelligence powered project towards improving road safety. II. The project iRASTE is a collaborative initiative among the government, industry and the academia. III. The project iRASTE has been implemented in pilot basis in Nagpur and Telangana. IV. India was awarded the eminent GovTech Prize instituted by the Government of UAE at the World Government Summit in February, 2024 in the category 'AI-Powered Government Services' for its innovative iRASTE Project. Codes :",
+   "B": "All statements are correct I and II I and III",
+   "C": "I and IV",
+   "D": "9 [ P.T.O."
   },
   "answer": "C",
   "answer_text": null,
@@ -1600,8 +1574,13 @@
   "subject": "",
   "topic": "",
   "subtopic": "",
-  "flags": [],
-  "images": [],
+  "flags": [
+   "possibly_merged",
+   "match_unverified"
+  ],
+  "images": [
+   "images/APSC-Forensic-Scientific-Officer-2023-Expl-GS-SO-26-2023/q054.webp"
+  ],
   "in_site": true
  },
  {
@@ -1640,7 +1619,7 @@
   "paper": "Expl-GS-SO-26-2023",
   "q_no": 56,
   "context": null,
-  "question": "Consider the following statements\nand select the correct answer from\nthe codes given below :\nI. Mission Divyastra refers to the\nfirst flight test of indigenously\ndeveloped Agni—5 Missile\nwith Multiple Independently\nTargetable Re-Entry Vehicle\n(MIRV) technology.\nII. Mission Divyastra has been\nan initiative of the Defence\nResearch and Development\nOrganization (DRDO).\nIII. The Agni—5 Missile has a range\nup to 2500 km.\nIV. The Agni5 Missile has a range\nof more than 5000 km.\nCodes :",
+  "question": "Consider the following statements and select the correct answer from the codes given below :\nI. Mission Divyastra refers to the first flight test of indigenously developed Agni—5 Missile with Multiple Independently Targetable Re-Entry Vehicle (MIRV) technology.\nII. Mission Divyastra has been an initiative of the Defence Research and Development Organization (DRDO).\nIII. The Agni—5 Missile has a range up to 2500 km.\nIV. The Agni5 Missile has a range of more than 5000 km.\nCodes :",
   "options": {
    "A": "I only",
    "B": "I and II",
@@ -1669,7 +1648,7 @@
   "paper": "Expl-GS-SO-26-2023",
   "q_no": 57,
   "context": null,
-  "question": "Consider the following statements\nand select the correct answer from\nthe codes given below :\nI. The Kuroiler is a hybrid breed\nof chicken.\nII. The Kuroiler breed was\nintroduced in early 1990s.\nSOFS/EXPL/24/54-A\t10\nIII. The Kuroiler breed was\ndeveloped by the Keggfarms\nGroup in Gurgaon, Haryana.\nIV. The Kuroiler breed is a single-\npurposed breed producing eggs.\nCodes :",
+  "question": "Consider the following statements and select the correct answer from the codes given below :\nI. The Kuroiler is a hybrid breed of chicken.\nII. The Kuroiler breed was introduced in early 1990s. III. The Kuroiler breed was developed by the Keggfarms Group in Gurgaon, Haryana.\nIV. The Kuroiler breed is a single-purposed breed producing eggs.\nCodes :",
   "options": {
    "A": "All statements are correct",
    "B": "I and II",
@@ -1698,7 +1677,7 @@
   "paper": "Expl-GS-SO-26-2023",
   "q_no": 58,
   "context": null,
-  "question": "Consider the following statements\nand select the correct answer from\nthe codes given below :\nI. Vyommitra is a space-faring\nhumanoid robot developed by\nthe Indian Space Research\nOrganization (ISRO).\nII. Vyommitra is a male-looking\nhumanoid robot.\nIII. Vyommitra is a female-looking\nhumanoid robot.\nIV. Vyommitra was first unveiled in\nthe year, 2020.\nCodes :",
+  "question": "Consider the following statements and select the correct answer from the codes given below :\nI. Vyommitra is a space-faring humanoid robot developed by the Indian Space Research Organization (ISRO).\nII. Vyommitra is a male-looking humanoid robot.\nIII. Vyommitra is a female-looking humanoid robot.\nIV. Vyommitra was first unveiled in the year, 2020.\nCodes :",
   "options": {
    "A": "I and II",
    "B": "I and III",
@@ -1727,7 +1706,7 @@
   "paper": "Expl-GS-SO-26-2023",
   "q_no": 59,
   "context": null,
-  "question": "Consider the following statements\nand select the correct answer from\nthe codes given below :\nI. A 'Semiconductor Assembly and\nTest Facility' is coming up at\nJagiroad in Morigaon district in\nAssam.\nII. The 'Semiconductor Assembly\nand Test Facility' at Jagiroad\nhas an estimated project cost of\n27,000 crore.\nIII. The facility will produce chips\nfor e-vehicles, laptops and\nmobile phones.\nIV. The 'Semiconductor Assembly\nand Test Facility' at Jagiroad is\na joint venture of the Hitachi\nand the TATA Group.\nCodes :",
+  "question": "Consider the following statements and select the correct answer from the codes given below :\nI. A 'Semiconductor Assembly and Test Facility' is coming up at Jagiroad in Morigaon district in Assam.\nII. The 'Semiconductor Assembly and Test Facility' at Jagiroad has an estimated project cost of 27,000 crore.\nIII. The facility will produce chips for e-vehicles, laptops and mobile phones.\nIV. The 'Semiconductor Assembly and Test Facility' at Jagiroad is a joint venture of the Hitachi and the TATA Group.\nCodes :",
   "options": {
    "A": "All statements are correct",
    "B": "I, II and III",
@@ -1756,12 +1735,12 @@
   "paper": "Expl-GS-SO-26-2023",
   "q_no": 60,
   "context": null,
-  "question": "Consider the following statements\nand select the correct answer from\nthe codes given below :\nI. Manipuri dance is one of the\nprimary classical dance forms\nof India.\nII. Manipuri dance is anchored in\nthe Vaishnava faith of the\nMeiteis of Manipur.\nSOFS/EXPL/24/54-A\nIII. A Manipuri danseuse never\nestablishes eye contact with the\naudience.\nIV. The pung, a drum and a flute\nare the principal instruments\nused in Manipuri dance.\nCodes :",
+  "question": "Consider the following statements and select the correct answer from the codes given below :\nI. Manipuri dance is one of the primary classical dance forms of India.\nII. Manipuri dance is anchored in the Vaishnava faith of the Meiteis of Manipur. III. A Manipuri danseuse never establishes eye contact with the audience.\nIV. The pung, a drum and a flute are the principal instruments used in Manipuri dance.\nCodes :\n(A) All statements are correct\nI, II and III\n(C) I, II and IV\n(D I and II\n61. Consider the following statements and select the correct answer from the codes given below : I. The Simon Commission arrived in the undivided India in the year, 1927. II. The Simon Commission was a group of seven British MPs under the Chairmanship of Lord John Simon. III. The mandate of Simon Commission was to study constitutional reforms in India under the British rule. IV. Clement Attlee who would later become the Prime Minister of the United Kingdom was a member of the Commission.\nCodes :\n(A) I and II",
   "options": {
-   "A": "All statements are correct",
-   "B": "I, II and III",
-   "C": "I, II and IV",
-   "D": "I and II"
+   "A": "II and III",
+   "B": "III and IV",
+   "C": "All statements are true",
+   "D": "11 [ P.T.O."
   },
   "answer": "A",
   "answer_text": null,
@@ -1774,8 +1753,12 @@
   "subject": "",
   "topic": "",
   "subtopic": "",
-  "flags": [],
-  "images": [],
+  "flags": [
+   "match_unverified"
+  ],
+  "images": [
+   "images/APSC-Forensic-Scientific-Officer-2023-Expl-GS-SO-26-2023/q060.webp"
+  ],
   "in_site": true
  },
  {
@@ -1814,7 +1797,7 @@
   "paper": "Expl-GS-SO-26-2023",
   "q_no": 62,
   "context": null,
-  "question": "Consider the following statements\nand select the correct answer from\nthe codes given below :\nI. The Dandi March took place in\nMarch-April, 1930.\nII. The Dandi March was a\nnon-violent Civil Disobedience\nMovement led by Mahatma\nGandhi.\nIII. The Dandi March was started\nat Sabarmati Ashram and\nterminated at a coastal village\nDandi in Gujarat 390 km away.\nIV. The Dandi March was in protest\nagainst the 1882 Salt Act of the\nBritish India.\nCodes :",
+  "question": "Consider the following statements and select the correct answer from the codes given below :\nI. The Dandi March took place in March-April, 1930.\nII. The Dandi March was a non-violent Civil Disobedience Movement led by Mahatma Gandhi.\nIII. The Dandi March was started at Sabarmati Ashram and terminated at a coastal village Dandi in Gujarat 390 km away.\nIV. The Dandi March was in protest against the 1882 Salt Act of the British India.\nCodes :",
   "options": {
    "A": "All statements are correct",
    "B": "I and II",
@@ -1843,7 +1826,7 @@
   "paper": "Expl-GS-SO-26-2023",
   "q_no": 63,
   "context": null,
-  "question": "Consider the following statements\nand select the correct answer from\nthe codes given below :\nI. Sushruta Samhita is an ancient\ntext in Pali on medicine and\nsurgery.\nII. Sushruta Samhita is an ancient\ntext in Sanskrit on medicine\nand surgery.\nSOFS/EXPL/24/54-A\t12\nIII. Sushruta Samhita is an ancient\ntext in Prakrit on medicine and\nsurgery.\nIV. Sushruta Samhita is an ancient\ntext in Tamil on medicine and\nsurgery.\nCodes :",
+  "question": "Consider the following statements and select the correct answer from the codes given below :\nI. Sushruta Samhita is an ancient text in Pali on medicine and surgery.\nII. Sushruta Samhita is an ancient text in Sanskrit on medicine and surgery. III. Sushruta Samhita is an ancient text in Prakrit on medicine and surgery.\nIV. Sushruta Samhita is an ancient text in Tamil on medicine and surgery.\nCodes :",
   "options": {
    "A": "I only",
    "B": "II only",
@@ -1872,7 +1855,7 @@
   "paper": "Expl-GS-SO-26-2023",
   "q_no": 64,
   "context": null,
-  "question": "Consider the following statements\nand select the correct answer from\nthe codes given below :\nI. BhaskaraI was an Indian\nmathematician and astronomer,\nwho lived in the 7th century\nAD.\nII. Bhaskara II was an Indian\nmathematician and astronomer,\nwho lived in the 12th century\nAD.\nIII. Siddhanta Shiromani was\nwritten by Bhaskara I.\nIV. Siddhanta Shiromani was\nwritten by Bhaskara II.\nCodes :",
+  "question": "Consider the following statements and select the correct answer from the codes given below :\nI. BhaskaraI was an Indian mathematician and astronomer, who lived in the 7th century AD.\nII. Bhaskara II was an Indian mathematician and astronomer, who lived in the 12th century AD.\nIII. Siddhanta Shiromani was written by Bhaskara I.\nIV. Siddhanta Shiromani was written by Bhaskara II.\nCodes :",
   "options": {
    "A": "I and II",
    "B": "II and III",
@@ -1901,7 +1884,7 @@
   "paper": "Expl-GS-SO-26-2023",
   "q_no": 65,
   "context": null,
-  "question": "Consider the following statements\nand select the correct answer from\nthe codes given below :\nI. The State Bird of Assam is\nDeo Hah (white-winged wood\nduck).\nII. The State Tree of Assam is\nHollong.\nIII. The State Flower of Assam is\nPalash.\nIV. The State Bird of Assam is\nHill Myna.\nCodes :",
+  "question": "Consider the following statements and select the correct answer from the codes given below :\nI. The State Bird of Assam is Deo Hah (white-winged wood duck).\nII. The State Tree of Assam is Hollong.\nIII. The State Flower of Assam is Palash.\nIV. The State Bird of Assam is Hill Myna.\nCodes :",
   "options": {
    "A": "I only",
    "B": "I and II",
@@ -1930,7 +1913,7 @@
   "paper": "Expl-GS-SO-26-2023",
   "q_no": 66,
   "context": null,
-  "question": "Consider the following statements\nand select the correct answer from\nthe codes given below :\nA feral horse is a free roaming\nhorse which has descended\nfrom a domestical stock.\nII. The wild horses (janghali ghura)\nliving in the Dibru Saikhowa\nNational Park are feral horses.\nSOFS/EXPL/24/54-A\nIII. In the USA, feral horses are\ncalled mustang.\nIV. In Australia, feral horses are\ncalled brumby.\nCodes :",
+  "question": "Consider the following statements and select the correct answer from the codes given below : A feral horse is a free roaming horse which has descended from a domestical stock.\nII. The wild horses (janghali ghura) living in the Dibru Saikhowa National Park are feral horses. III. In the USA, feral horses are called mustang.\nIV. In Australia, feral horses are called brumby.\nCodes :",
   "options": {
    "A": "I and II",
    "B": "I, II and III",
@@ -1959,7 +1942,7 @@
   "paper": "Expl-GS-SO-26-2023",
   "q_no": 67,
   "context": null,
-  "question": "Consider the following statements\nand select the correct answer from\nthe codes given below :\nI. Nilgiri tahr is a species of\nmountain goat.\nI. Nilgiri tahr is a species of bird.\nIII. Nilgiri tahr is a species of\ncoffee.\nIV. Nilgiri tahr is a species of\nflower.\nCodes :",
+  "question": "Consider the following statements and select the correct answer from the codes given below :\nI. Nilgiri tahr is a species of mountain goat.\nI. Nilgiri tahr is a species of bird.\nIII. Nilgiri tahr is a species of coffee.\nIV. Nilgiri tahr is a species of flower.\nCodes :",
   "options": {
    "A": "I only",
    "B": "II only",
@@ -1988,11 +1971,11 @@
   "paper": "Expl-GS-SO-26-2023",
   "q_no": 68,
   "context": null,
-  "question": "Consider the following statements\nand select the correct answer from\nthe codes given below :\nLakshadweep is a tropical\narchipelago consisting of 16\nislands.\nII. Lakshadweep is a tropical\narchipelago consisting of 26\nislands.\nIII. Lakshadweep is a tropical\narchipelago consisting of 36\nislands.\nIV. The name Lakshadweep in\nMalayalam and Sanskrit means\n'a hundred thousand islands'.\nCodes :",
+  "question": "Consider the following statements and select the correct answer from the codes given below : Lakshadweep is a tropical archipelago consisting of 16 islands. II. Lakshadweep is a tropical archipelago consisting of 26 islands. III. Lakshadweep is a tropical archipelago consisting of 36 islands.",
   "options": {
-   "A": "I only",
-   "B": "I and IV",
-   "C": "II only",
+   "A": "IV. The name Lakshadweep in Malayalam and Sanskrit means 'a hundred thousand islands'.",
+   "B": "Codes :",
+   "C": "I only I and IV II only",
    "D": "III and IV"
   },
   "answer": "D",
@@ -2017,7 +2000,7 @@
   "paper": "Expl-GS-SO-26-2023",
   "q_no": 69,
   "context": null,
-  "question": "Consider the following statements\nand select the correct answer from\nthe codes given below :\nI. The Cheetah Reintroduction\nProject in India involved\ntranslocation of Cheetah from\nSouth Africa and Namibia to\nthe Jim Corbett National Park,\nUttarakhand.\nII. The Cheetah Reintroduction\nProject in India involved\ntranslocation of Cheetah from\nKenya to the Kuno National\nPark, Uttar Pradesh.\nIII. The Cheetah Reintroduction\nProject in India involved\ntranslocation of Cheetah from\nSouth Africa and Namibia to\nthe Kuno National Park,\nMadhya Pradesh.\nSOFS/EXPL/24/54-A\t14\nIV. The Cheetah Reintroduction\nProject in India involved\ntranslocation of Cheetah from\nKenya to the Kuno National\nPark, Madhya Pradesh.\nCodes :",
+  "question": "Consider the following statements and select the correct answer from the codes given below : I. The Cheetah Reintroduction Project in India involved translocation of Cheetah from South Africa and Namibia to the Jim Corbett National Park, Uttarakhand. II. The Cheetah Reintroduction Project in India involved translocation of Cheetah from Kenya to the Kuno National Park, Uttar Pradesh. III. The Cheetah Reintroduction Project in India involved translocation of Cheetah from South Africa and Namibia to the Kuno National Park, Madhya Pradesh. IV. The Cheetah Reintroduction Project in India involved translocation of Cheetah from Kenya to the Kuno National Park, Madhya Pradesh.\nCodes :",
   "options": {
    "A": "I only",
    "B": "II only",
@@ -2046,7 +2029,7 @@
   "paper": "Expl-GS-SO-26-2023",
   "q_no": 70,
   "context": null,
-  "question": "Consider the following statements\nand select the correct answer from\nthe codes given below :\nI. Rohtang Pass cuts through Pir\nPanjal Range of the Himalayas\nand connects the Kullu Valley\nwith the Lahaul and Spiti\nValleys of Himachal Pradesh.\nII. Nathula Pass cuts through Pir\nPanjal Range of the Himalayas\nand connects the Kullu Valley\nwith the Lahaul and Spiti\nValleys of Himachal Pradesh.\nIII. Khardung Pass cuts through\nPir Panjal Range of the\nHimalayas and connects the\nKullu Valley with the Lahaul\nand Spiti Valleys of Himachal\nPradesh.\nIV. Sela Pass is a mountain pass\nlocated in Arunachal Pradesh.\nCodes :",
+  "question": "Consider the following statements and select the correct answer from the codes given below : I. Rohtang Pass cuts through Pir Panjal Range of the Himalayas and connects the Kullu Valley with the Lahaul and Spiti Valleys of Himachal Pradesh.\nII. Nathula Pass cuts through Pir Panjal Range of the Himalayas and connects the Kullu Valley with the Lahaul and Spiti Valleys of Himachal Pradesh. III. Khardung Pass cuts through Pir Panjal Range of the Himalayas and connects the Kullu Valley with the Lahaul and Spiti Valleys of Himachal Pradesh.\nIV. Sela Pass is a mountain pass located in Arunachal Pradesh.\nCodes :",
   "options": {
    "A": "I and IV",
    "B": "II and IV",
@@ -2075,7 +2058,7 @@
   "paper": "Expl-GS-SO-26-2023",
   "q_no": 71,
   "context": null,
-  "question": "Consider the following statements\nand select the correct answer from\nthe codes given below :\nI. Hydrogen is a colourless gas.\nII. Hydrogen is an efficient and\nclimate-friendly energy carrier.\nIII. Green hydrogen is produced by\nthe process of electrolysis\nusing electricity obtained from\nrenewable sources.\nIV. Grey hydrogen is harmful for\nthe environment.\nCodes :",
+  "question": "Consider the following statements and select the correct answer from the codes given below :\nI. Hydrogen is a colourless gas.\nII. Hydrogen is an efficient and climate-friendly energy carrier.\nIII. Green hydrogen is produced by the process of electrolysis using electricity obtained from renewable sources.\nIV. Grey hydrogen is harmful for the environment.\nCodes :",
   "options": {
    "A": "I only",
    "B": "I and II",
@@ -2104,12 +2087,12 @@
   "paper": "Expl-GS-SO-26-2023",
   "q_no": 72,
   "context": null,
-  "question": "Consider the following statements\nand select the correct answer from\nthe codes given below :\nI. Botox is a brand of botulinum\ntoxin created by the company\nAllergen in 1991.\nII. Botulinum toxin is produced\nby bacterium Clostridium\nbotulinum.\nSOFS/EXPL/24/54-A\nIII. Botox is used to reduce the face\nwrinkles.\nIV. Botulism is caused by a toxin\ncalled botulinum toxin.\nCodes :",
+  "question": "Consider the following statements and select the correct answer from the codes given below :\nI. Botox is a brand of botulinum toxin created by the company Allergen in 1991.\nII. Botulinum toxin is produced by bacterium Clostridium botulinum. III. Botox is used to reduce the face wrinkles.\nIV. Botulism is caused by a toxin called botulinum toxin.\nCodes :\n(A) I only\nII only\nI and III\n(D) All statements are correct\n73. Consider the following statements and select the correct answer from the codes given below :\nI. Atmospheric rivers are narrow corridors of water vapour in the atmosphere.\nII. Atmospheric rivers are typically several kilometers long.\nIII. Atmospheric rivers are typically several thousand kilometers long.\nIV. Atmospheric rivers carry water vapour from the arctic to the tropics.\nCodes :\n(A) I and II",
   "options": {
-   "A": "I only",
-   "B": "II only",
-   "C": "I and III",
-   "D": "All statements are correct"
+   "A": "I and III",
+   "B": "I and IV",
+   "C": "I, II and IV",
+   "D": "15 [ P.T.O."
   },
   "answer": "D",
   "answer_text": null,
@@ -2122,8 +2105,12 @@
   "subject": "",
   "topic": "",
   "subtopic": "",
-  "flags": [],
-  "images": [],
+  "flags": [
+   "match_unverified"
+  ],
+  "images": [
+   "images/APSC-Forensic-Scientific-Officer-2023-Expl-GS-SO-26-2023/q072.webp"
+  ],
   "in_site": true
  },
  {
@@ -2162,7 +2149,7 @@
   "paper": "Expl-GS-SO-26-2023",
   "q_no": 74,
   "context": null,
-  "question": "Consider the following statements\nand select the correct answer from\nthe codes given below :\nGerman silver is an alloy that\ncontains at least 10% pure\nsilver.\nII. German silver is also known as\nthe sterling silver.\nIII. Sterling silver is an alloy of\n92. 5% pure silver and 7·5%\nof other metals, usually copper\nand zinc.\nIV. Sterling silver is an alloy of 50%\npure silver and 50% of other\nmetals, usually copper and zinc.\nCodes:",
+  "question": "Consider the following statements and select the correct answer from the codes given below : German silver is an alloy that contains at least 10% pure silver. II. German silver is also known as the sterling silver. III. Sterling silver is an alloy of 92.5% pure silver and 7·5% of other metals, usually copper and zinc. IV. Sterling silver is an alloy of 50% pure silver and 50% of other metals, usually copper and zinc.\nCodes:",
   "options": {
    "A": "I only",
    "B": "II only",
@@ -2191,13 +2178,8 @@
   "paper": "Expl-GS-SO-26-2023",
   "q_no": 75,
   "context": null,
-  "question": "Consider the following statements\nand select the correct answer from\nthe codes given below :\nThe full form of PFBR is\nprototype fast breeder reactor.\nII. The PFBR is a 500 MWe sodium\ncooled fast breeder reactor being\nconstructed near Kalpakkam in\nKerala.\nIII. The PFBR is a 500 MWe sodium\ncooled fast breeder reactor being\nconstructed near Kalpakkam in\nTamil Nadu.\nIV. A breeder reactor generates\nmore fissile material than it\nconsumes.\nCodes :\nⅡI pue I (∀)\n(I and III\nI, III and IV\nDI, II and IV\nSOFS/EXPL/24/54-A\t16",
-  "options": {
-   "A": "",
-   "B": "",
-   "C": "",
-   "D": ""
-  },
+  "question": "Consider the following statements and select the correct answer from the codes given below : The full form of PFBR is prototype fast breeder reactor. II. The PFBR is a 500 MWe sodium cooled fast breeder reactor being constructed near Kalpakkam in Kerala. III. The PFBR is a 500 MWe sodium cooled fast breeder reactor being constructed near Kalpakkam in Tamil Nadu. IV. A breeder reactor generates more fissile material than it consumes.\nCodes : ⅡI pue I (∀) (I and III ) I, III and IV DI, II and IV",
+  "options": {},
   "answer": "C",
   "answer_text": null,
   "answer_note": null,
@@ -2211,7 +2193,6 @@
   "subtopic": "",
   "flags": [
    "options_incomplete",
-   "options_repeat",
    "symbols"
   ],
   "images": [
@@ -2226,7 +2207,7 @@
   "paper": "Expl-GS-SO-26-2023",
   "q_no": 76,
   "context": null,
-  "question": "Consider the following statements\nand select the correct answer from\nthe codes given below :\nI. DDoS is a term related to the\nInternet.\nII. DDoS is a term related to the\nbanking service.\nIII. The full form of DDoS is\ndistributed denial-of-service.\nIV. DDoS is illegal in India.\nCodes :",
+  "question": "Consider the following statements and select the correct answer from the codes given below : I. DDoS is a term related to the Internet. II. DDoS is a term related to the banking service. III. The full form of DDoS is distributed denial-of-service. IV. DDoS is illegal in India.\nCodes :",
   "options": {
    "A": "I only",
    "B": "II only",
@@ -2255,7 +2236,7 @@
   "paper": "Expl-GS-SO-26-2023",
   "q_no": 77,
   "context": null,
-  "question": "Consider the following statements\nand select the correct answer from\nthe codes given below :\nI. In Internet terms, JPG and\nJPEG refer to two different file\nformats.\nII. In Internet terms, JPG and\nJPEG refer to the same file\nformat.\nIII. JPG and JPEG both stand for\nJoint Photographic Experts\nGroup.\nIV. JPG stands for Joint Portable\nGraphics.\nCodes :",
+  "question": "Consider the following statements and select the correct answer from the codes given below : I. In Internet terms, JPG and JPEG refer to two different file formats. II. In Internet terms, JPG and JPEG refer to the same file format. III. JPG and JPEG both stand for Joint Photographic Experts Group. IV. JPG stands for Joint Portable Graphics.\nCodes :",
   "options": {
    "A": "I only",
    "B": "I and III",
@@ -2266,7 +2247,7 @@
   "answer_text": null,
   "answer_note": null,
   "answer_source": "official_provisional_key",
-  "has_visual": false,
+  "has_visual": true,
   "text_source": "ocr",
   "page": 16,
   "series": "A",
@@ -2274,7 +2255,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [],
-  "images": [],
+  "images": [
+   "images/APSC-Forensic-Scientific-Officer-2023-Expl-GS-SO-26-2023/q077.webp"
+  ],
   "in_site": true
  },
  {
@@ -2284,7 +2267,7 @@
   "paper": "Expl-GS-SO-26-2023",
   "q_no": 78,
   "context": null,
-  "question": "Consider the following statements\nand select the correct answer from\nthe codes given below :\nPolyvinyl chloride (PVC) is not a\nplastic.\nII. Polyvinyl chloride (PVC) is a\nsynthetic polymer of plastic.\nIII. The largest producer of PVC in\nthe world is the Reliance\nIndustries Limited.\nIV. The largest producer of PVC in\nthe world is the Shintech Inc.\nCodes :",
+  "question": "Consider the following statements and select the correct answer from the codes given below : Polyvinyl chloride (PVC) is not a plastic.\nII. Polyvinyl chloride (PVC) is a synthetic polymer of plastic.\nIII. The largest producer of PVC in the world is the Reliance Industries Limited.\nIV. The largest producer of PVC in the world is the Shintech Inc.\nCodes :",
   "options": {
    "A": "I and III",
    "B": "II and IV",
@@ -2313,12 +2296,12 @@
   "paper": "Expl-GS-SO-26-2023",
   "q_no": 79,
   "context": null,
-  "question": "Consider the following statements\nand select the correct answer from\nthe codes given below :\nI. The maximum length of\ncontinuous silk thread\n(10 micrometres in diameter)\nthat can be drawn from a single\ncocoon is 3 to 9 metres.\nII. The maximum length of\ncontinuous silk thread\n(10 micrometres in diameter)\nthat can be drawn from a single\ncocoon is 30 to 90 metres.\nSOFS/EXPL/24/54-A\nIII. The maximum length of\ncontinuous silk thread\n(10 micrometres in diameter)\nthat can be drawn from a single\ncocoon is 300 to 900 metres.\nIV. The maximum length\ncontinuous silk thread\n(10 micrometres in diameter)\nthat can be drawn from a single\ncocoon is 3000 to 9000 metres.\nCodes :",
+  "question": "Consider the following statements and select the correct answer from the codes given below :\nI. The maximum length of continuous silk thread (10 micrometres in diameter) that can be drawn from a single cocoon is 3 to 9 metres.\nII. The maximum length of continuous silk thread (10 micrometres in diameter) that can be drawn from a single cocoon is 30 to 90 metres. III. The maximum length of continuous silk thread (10 micrometres in diameter) that can be drawn from a single cocoon is 300 to 900 metres.\nIV. The maximum length continuous silk thread (10 micrometres in diameter) that can be drawn from a single cocoon is 3000 to 9000 metres.\nCodes :\n(A) I only II only III only IV only\n80. Consider the following statements and select the correct answer from the codes given below : I. A choke coil is used in an AC electrical circuit to regulate the current. II. A choke coil is used in a DC electrical circuit to regulate the current. III. A choke coil works on the principle of electrostatic induction. IV. A choke coil works on the principle of electromagnetic induction.\nCodes :",
   "options": {
-   "A": "I only",
-   "B": "II only",
-   "C": "III only",
-   "D": "IV only"
+   "A": "I and IV",
+   "B": "II and III",
+   "C": "II and IV",
+   "D": "I only"
   },
   "answer": "C",
   "answer_text": null,
@@ -2331,8 +2314,12 @@
   "subject": "",
   "topic": "",
   "subtopic": "",
-  "flags": [],
-  "images": [],
+  "flags": [
+   "match_unverified"
+  ],
+  "images": [
+   "images/APSC-Forensic-Scientific-Officer-2023-Expl-GS-SO-26-2023/q079.webp"
+  ],
   "in_site": true
  },
  {
@@ -2371,12 +2358,12 @@
   "paper": "Expl-GS-SO-26-2023",
   "q_no": 81,
   "context": null,
-  "question": "Consider the following statements\nand select the correct answer from\nthe codes given below :\nI. The sparkling of diamonds is on\naccount of dispersion of light.\nII. The sparkling of diamonds is\non account of total internal\nreflection of light.\nIII. The sparkling of diamonds is on\naccount of interference of light.\nIV. The sparkling of diamonds is on\naccount of refraction of light.\nCodes :",
+  "question": "Consider the following statements and select the correct answer from the codes given below : I. The sparkling of diamonds is on account of dispersion of light. II. The sparkling of diamonds is on account of total internal reflection of light.",
   "options": {
-   "A": "I only",
-   "B": "II only",
-   "C": "III only",
-   "D": "IV only"
+   "A": "III. The sparkling of diamonds is on account of interference of light.",
+   "B": "IV. The sparkling of diamonds is on account of refraction of light.",
+   "C": "Codes :",
+   "D": "I only II only III only IV only"
   },
   "answer": "B",
   "answer_text": null,
@@ -2400,12 +2387,12 @@
   "paper": "Expl-GS-SO-26-2023",
   "q_no": 82,
   "context": null,
-  "question": "Consider the following statements\nand select the correct answer from\nthe codes given below :\nAurora borealis is also known\nas the northern lights.\nII. Aurora australis is also known\nas the southern lights.\nIII. Aurorae are predominantly\nvisible in high latitude regions\nof the earth.\nIV. Aurorae are spectacular light\ndisplay in the sky caused by the\ninteraction of high energetic\nsolar particles with the earth's\natmosphere.\nCodes :\nⅡI pue I (∀)\n(I, II and III\n(C)I, II and IV\nAll statements are correct\nSOFS/EXPL/24/54-A\t18",
+  "question": "Consider the following statements and select the correct answer from the codes given below : Aurora borealis is also known as the northern lights. II. Aurora australis is also known as the southern lights. III. Aurorae are predominantly visible in high latitude regions of the earth. IV. Aurorae are spectacular light display in the sky caused by the interaction of high energetic solar particles with the earth's atmosphere.",
   "options": {
-   "A": "",
-   "B": "",
-   "C": "",
-   "D": ""
+   "A": "Codes : ⅡI pue I (∀)",
+   "B": "I, II and III",
+   "C": "I, II and IV",
+   "D": "All statements are correct"
   },
   "answer": "D",
   "answer_text": null,
@@ -2419,13 +2406,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete",
-   "options_repeat",
    "symbols"
   ],
-  "images": [
-   "images/APSC-Forensic-Scientific-Officer-2023-Expl-GS-SO-26-2023/q082.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -2435,11 +2418,11 @@
   "paper": "Expl-GS-SO-26-2023",
   "q_no": 83,
   "context": null,
-  "question": "Consider the following statements\nand select the correct answer from\nthe codes given below :\nI. Juno is an European Space\nAgency probe orbiting round\nthe planet Mars.\nII. Juno is an European Space\nAgency probe orbiting round\nthe planet Venus.\nIII. Juno is a NASA probe orbiting\nround the planet Mars.\nIV. Juno is a NASA probe orbiting\nround the planet Jupiter.\nCodes :",
+  "question": "Consider the following statements and select the correct answer from the codes given below : I. Juno is an European Space Agency probe orbiting round the planet Mars. II. Juno is an European Space Agency probe orbiting round the planet Venus. III. Juno is a NASA probe orbiting round the planet Mars.",
   "options": {
-   "A": "I only",
-   "B": "II only",
-   "C": "III only",
+   "A": "IV. Juno is a NASA probe orbiting round the planet Jupiter.",
+   "B": "Codes :",
+   "C": "I only II only III only",
    "D": "IV only"
   },
   "answer": "D",
@@ -2464,7 +2447,7 @@
   "paper": "Expl-GS-SO-26-2023",
   "q_no": 84,
   "context": null,
-  "question": "Consider the following statements\nand select the correct answer from\nthe codes given below :\nBuckminsterfullerene is a\ncarbon allotrope consisting of\n60 carbon atoms.\nII. Buckminsterfullerene is a\ncarbon allotrope consisting of\n120 carbon atoms.\nIII. The carbon atoms in buckmin-\nsterfullerene are arranged in a\ngeometry resembling a football.\nIV. The carbon atoms in buckmin-\nsterfullerene are arranged in a\nsingle helix.\nCodes :",
+  "question": "Consider the following statements and select the correct answer from the codes given below : Buckminsterfullerene is a carbon allotrope consisting of 60 carbon atoms. II. Buckminsterfullerene is a carbon allotrope consisting of 120 carbon atoms. III. The carbon atoms in buckmin-sterfullerene are arranged in a geometry resembling a football. IV. The carbon atoms in buckmin-sterfullerene are arranged in a single helix.\nCodes :",
   "options": {
    "A": "I and III",
    "B": "I and IV",
@@ -2493,7 +2476,7 @@
   "paper": "Expl-GS-SO-26-2023",
   "q_no": 85,
   "context": null,
-  "question": "Consider the following statements\nand select the correct answer from\nthe codes given below :\nI. The main component of biogas\nis butane.\nII. The main component of biogas\nis methane.\nIII. The main component of biogas\nis propane.\nIV. None of the above statements is\ntrue.\nCodes :",
+  "question": "Consider the following statements and select the correct answer from the codes given below :\nI. The main component of biogas is butane.\nII. The main component of biogas is methane.\nIII. The main component of biogas is propane.\nIV. None of the above statements is true.\nCodes :",
   "options": {
    "A": "I only",
    "B": "II only",
@@ -2522,12 +2505,12 @@
   "paper": "Expl-GS-SO-26-2023",
   "q_no": 86,
   "context": null,
-  "question": "Consider the following statements\nand select the correct answer from\nthe codes given below :\nI. The main constituent hydro-\ncarbons in LPG (Liquefied\nPetroleum Gas) are butane and\npropane.\nII. LPG (Liquefied Petroleum Gas)\nis odourless, colourless and\nheavier than air.\nSOFS/EXPL/24/54-A\nIII. LPG (Liquefied Petroleum Gas)\nis pungent smelling, colourless\nand lighter than air.\nIV. Ethyl mercaptan is the odorant\nadded to LPG (Liquefied\nPetroleum Gas) so that a gas\nleak may be detected.\nCodes :",
+  "question": "Consider the following statements and select the correct answer from the codes given below :\nI. The main constituent hydro-carbons in LPG (Liquefied Petroleum Gas) are butane and propane.\nII. LPG (Liquefied Petroleum Gas) is odourless, colourless and heavier than air. III. LPG (Liquefied Petroleum Gas) is pungent smelling, colourless and lighter than air.\nIV. Ethyl mercaptan is the odorant added to LPG (Liquefied Petroleum Gas) so that a gas leak may be detected.\nCodes :\n(A) I and IV\nI, II and III\nI, II and IV\nI only\n87. Consider the following statements and select the correct answer from the codes given below :\nI. Sulphuric acid is known as the oil of vitriol.\nII. Aqueous ammonia is known as the oil of vitriol.\nIII. Sodium hydroxide is known as the oil of vitriol.\nIV. Oxalic acid is known as the oil of vitriol.\nCodes :\nI only",
   "options": {
-   "A": "I and IV",
-   "B": "I, II and III",
-   "C": "I, II and IV",
-   "D": "I only"
+   "A": "II only",
+   "B": "III only",
+   "C": "IV only",
+   "D": "19 [ P.T.O."
   },
   "answer": "C",
   "answer_text": null,
@@ -2540,8 +2523,12 @@
   "subject": "",
   "topic": "",
   "subtopic": "",
-  "flags": [],
-  "images": [],
+  "flags": [
+   "match_unverified"
+  ],
+  "images": [
+   "images/APSC-Forensic-Scientific-Officer-2023-Expl-GS-SO-26-2023/q086.webp"
+  ],
   "in_site": true
  },
  {
@@ -2580,7 +2567,7 @@
   "paper": "Expl-GS-SO-26-2023",
   "q_no": 88,
   "context": null,
-  "question": "Consider the following statements\nand select the correct answer from\nthe codes given below :\nI. EyeDetect is the brand name of\nnew lie detection technology.\nII. The technology of EyeDetect\nis based on an ocular-motor\ndeception test (ODT).\nIII. EyeDetect is the brand name\nof new cataract detection\ntechnology.\nIV. EyeDetect is the brand name of\nnew defects of vision correction\ntechnology.\nCodes :",
+  "question": "Consider the following statements and select the correct answer from the codes given below :\nI. EyeDetect is the brand name of new lie detection technology.\nII. The technology of EyeDetect is based on an ocular-motor deception test (ODT).\nIII. EyeDetect is the brand name of new cataract detection technology.\nIV. EyeDetect is the brand name of new defects of vision correction technology.\nCodes :",
   "options": {
    "A": "I only",
    "B": "I and II",
@@ -2609,7 +2596,7 @@
   "paper": "Expl-GS-SO-26-2023",
   "q_no": 89,
   "context": null,
-  "question": "Consider the following statements\nand select the correct answer from\nthe codes given below :\nI. A geostationary satellite orbit\nmust have an altitude of about\n36000 km from the surface of\nthe earth.\nII. A geostationary satellite orbit\nmust have an altitude of about\n3600 km from the surface of the\nearth.\nSOFS/EXPL/24/54-A\t20\nIII. A geostationary satellite orbit\nmust have an altitude of about\n360 km from the surface of the\nearth.\nIV. The time period of revolution of\na geostationary satellite in its\norbit is same as that of rotation\nof the earth about its axis.\nCodes :",
+  "question": "Consider the following statements and select the correct answer from the codes given below :\nI. A geostationary satellite orbit must have an altitude of about 36000 km from the surface of the earth.\nII. A geostationary satellite orbit must have an altitude of about 3600 km from the surface of the earth. III. A geostationary satellite orbit must have an altitude of about 360 km from the surface of the earth.\nIV. The time period of revolution of a geostationary satellite in its orbit is same as that of rotation of the earth about its axis.\nCodes :",
   "options": {
    "A": "I only",
    "B": "II only",
@@ -2638,7 +2625,7 @@
   "paper": "Expl-GS-SO-26-2023",
   "q_no": 90,
   "context": null,
-  "question": "Consider the following statements\nand select the correct answer from\nthe codes given below :\nI. The full form of MRI is Magnetic\nResonance Imaging.\nII. MRI is the medical application\nof Nuclear Magnetic Resonance\n(NMR).\nIII. MRI uses strong magnetic\nfields, magnetic field gradients\nand radio waves to produce\nimages of the organs in the\nbody.\nIV. MRI uses strong magnetic\nfields, magnetic field gradients\nand ionising radiations to\nproduce images of the organs in\nthe body.\nCodes :",
+  "question": "Consider the following statements and select the correct answer from the codes given below : I. The full form of MRI is Magnetic Resonance Imaging. II. MRI is the medical application of Nuclear Magnetic Resonance (NMR). III. MRI uses strong magnetic fields, magnetic field gradients and radio waves to produce images of the organs in the body. IV. MRI uses strong magnetic fields, magnetic field gradients and ionising radiations to produce images of the organs in the body.\nCodes :",
   "options": {
    "A": "I only",
    "B": "I and II",
@@ -2667,7 +2654,7 @@
   "paper": "Expl-GS-SO-26-2023",
   "q_no": 91,
   "context": null,
-  "question": "A person who believes in the power\nof fate is",
+  "question": "A person who believes in the power of fate is",
   "options": {
    "A": "pessimist",
    "B": "nihilist",
@@ -2696,13 +2683,8 @@
   "paper": "Expl-GS-SO-26-2023",
   "q_no": 92,
   "context": null,
-  "question": "A person who talks a lot is called\n3\tspeaker\norator\nlecturer\ngarrulous",
-  "options": {
-   "A": "",
-   "B": "",
-   "C": "",
-   "D": ""
-  },
+  "question": "A person who talks a lot is called 3 (A) speaker orator ) lecturer garrulous",
+  "options": {},
   "answer": "D",
   "answer_text": null,
   "answer_note": null,
@@ -2715,8 +2697,7 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete",
-   "options_repeat"
+   "options_incomplete"
   ],
   "images": [
    "images/APSC-Forensic-Scientific-Officer-2023-Expl-GS-SO-26-2023/q092.webp"
@@ -2730,7 +2711,7 @@
   "paper": "Expl-GS-SO-26-2023",
   "q_no": 93,
   "context": null,
-  "question": "Mohan lives by the river and he\nowns a boat, so he often\nfishing.",
+  "question": "Mohan lives by the river and he owns a boat, so he often fishing.",
   "options": {
    "A": "is going",
    "B": "go",
@@ -2759,12 +2740,12 @@
   "paper": "Expl-GS-SO-26-2023",
   "q_no": 94,
   "context": null,
-  "question": "She is expected to return\nGuwahati for Bihu 14th April.\nfrom, on\nto, at\nfrom, in\n(back, in",
+  "question": "She is expected to return Guwahati for Bihu 14th April.",
   "options": {
-   "A": "",
-   "B": "",
-   "C": "",
-   "D": ""
+   "A": "from, on",
+   "B": "to, at",
+   "C": "from, in",
+   "D": "ack, in"
   },
   "answer": "A",
   "answer_text": null,
@@ -2777,13 +2758,8 @@
   "subject": "",
   "topic": "",
   "subtopic": "",
-  "flags": [
-   "options_incomplete",
-   "options_repeat"
-  ],
-  "images": [
-   "images/APSC-Forensic-Scientific-Officer-2023-Expl-GS-SO-26-2023/q094.webp"
-  ],
+  "flags": [],
+  "images": [],
   "in_site": true
  },
  {
@@ -2793,12 +2769,12 @@
   "paper": "Expl-GS-SO-26-2023",
   "q_no": 95,
   "context": null,
-  "question": "This is strictly\tbut some\nchanges are going to happen in the\ndepartment in the near future.",
+  "question": "This is strictly but some changes are going to happen in the department in the near future.",
   "options": {
    "A": "off the rails",
    "B": "off the record",
    "C": "off the mark",
-   "D": "off the key SOFS/EXPL/24/54-A"
+   "D": "off the key"
   },
   "answer": "B",
   "answer_text": null,
@@ -2822,7 +2798,7 @@
   "paper": "Expl-GS-SO-26-2023",
   "q_no": 96,
   "context": null,
-  "question": "Rita\tfor reaching home after\nmidnight.",
+  "question": "Rita for reaching home after midnight.",
   "options": {
    "A": "faced the music",
    "B": "left the music",
@@ -2851,12 +2827,12 @@
   "paper": "Expl-GS-SO-26-2023",
   "q_no": 97,
   "context": null,
-  "question": "Select the wrongly spelt word.\nOmision\nommission\nPermission\n(Mansion",
+  "question": "Select the wrongly spelt word.",
   "options": {
-   "A": "",
-   "B": "",
-   "C": "",
-   "D": ""
+   "A": "Omision",
+   "B": "ommission",
+   "C": "Permission",
+   "D": "Mansion"
   },
   "answer": "A",
   "answer_text": null,
@@ -2869,13 +2845,8 @@
   "subject": "",
   "topic": "",
   "subtopic": "",
-  "flags": [
-   "options_incomplete",
-   "options_repeat"
-  ],
-  "images": [
-   "images/APSC-Forensic-Scientific-Officer-2023-Expl-GS-SO-26-2023/q097.webp"
-  ],
+  "flags": [],
+  "images": [],
   "in_site": true
  },
  {
@@ -2885,12 +2856,12 @@
   "paper": "Expl-GS-SO-26-2023",
   "q_no": 98,
   "context": null,
-  "question": "Select the correctly spelt word.\nInheirent\nInhearit\nInhaibit\nInhibit",
+  "question": "Select the correctly spelt word.",
   "options": {
-   "A": "",
-   "B": "",
-   "C": "",
-   "D": ""
+   "A": "Inheirent",
+   "B": "Inhearit",
+   "C": "Inhaibit",
+   "D": "Inhibit"
   },
   "answer": "D",
   "answer_text": null,
@@ -2903,13 +2874,8 @@
   "subject": "",
   "topic": "",
   "subtopic": "",
-  "flags": [
-   "options_incomplete",
-   "options_repeat"
-  ],
-  "images": [
-   "images/APSC-Forensic-Scientific-Officer-2023-Expl-GS-SO-26-2023/q098.webp"
-  ],
+  "flags": [],
+  "images": [],
   "in_site": true
  },
  {
@@ -2948,13 +2914,8 @@
   "paper": "Expl-GS-SO-26-2023",
   "q_no": 100,
   "context": null,
-  "question": "The synonym for 'indomitable' is\njustifiable\ninvincible\nincredible\naccessible\nSOFS/EXPL/24/54-A\t22\nSOFS/EXPL/24/54-A\t23\nSEAL\nSOFS/EXPL/24/54-A\t24\t24T-140×4",
-  "options": {
-   "A": "",
-   "B": "",
-   "C": "",
-   "D": ""
-  },
+  "question": "The synonym for 'indomitable' is justifiable\ninvincible\nincredible accessible\nSOFS/EXPL/24/54-A 23 [ P.T.O. SOFS/EXPL/24/54-A 24 24T-140×4",
+  "options": {},
   "answer": "B",
   "answer_text": null,
   "answer_note": null,
@@ -2967,14 +2928,12 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete",
-   "options_repeat"
+   "options_incomplete"
   ],
   "images": [
    "images/APSC-Forensic-Scientific-Officer-2023-Expl-GS-SO-26-2023/q100.webp",
    "images/APSC-Forensic-Scientific-Officer-2023-Expl-GS-SO-26-2023/q100-1.webp",
-   "images/APSC-Forensic-Scientific-Officer-2023-Expl-GS-SO-26-2023/q100-2.webp",
-   "images/APSC-Forensic-Scientific-Officer-2023-Expl-GS-SO-26-2023/q100-3.webp"
+   "images/APSC-Forensic-Scientific-Officer-2023-Expl-GS-SO-26-2023/q100-2.webp"
   ],
   "in_site": true
  }

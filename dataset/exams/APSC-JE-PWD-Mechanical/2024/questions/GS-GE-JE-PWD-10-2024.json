@@ -1,5 +1,33 @@
 [
  {
+  "id": "APSC-JE-PWD-Mechanical-2024-GS-GE-JE-PWD-10-2024-Q001",
+  "exam": "APSC-JE-PWD-Mechanical",
+  "cycle": "2024",
+  "paper": "GS-GE-JE-PWD-10-2024",
+  "q_no": 1,
+  "context": null,
+  "question": "Which of the following statements about the Aditya-Ll Mission is not true? I. Aditya Ll is India's first solar mission launched by ISRO. II. The spacecraft was placed in a halo orbit around the Sun- Earth L1 point. III. It takes 221 days to complete a revolution around Lagrangian L1 point. IV. The spacecraft has completed its first halo orbit on June 2, 2024.\nChoose the incorrect option from below.\n(A) I and III (II only II and IV III and IV",
+  "options": {},
+  "answer": "D",
+  "answer_text": null,
+  "answer_note": null,
+  "answer_source": "official_provisional_key",
+  "has_visual": false,
+  "text_source": "ocr",
+  "page": 2,
+  "series": "A",
+  "subject": "",
+  "topic": "",
+  "subtopic": "",
+  "flags": [
+   "options_incomplete"
+  ],
+  "images": [
+   "images/APSC-JE-PWD-Mechanical-2024-GS-GE-JE-PWD-10-2024/q001.webp"
+  ],
+  "in_site": true
+ },
+ {
   "id": "APSC-JE-PWD-Mechanical-2024-GS-GE-JE-PWD-10-2024-Q002",
   "exam": "APSC-JE-PWD-Mechanical",
   "cycle": "2024",
@@ -35,12 +63,12 @@
   "paper": "GS-GE-JE-PWD-10-2024",
   "q_no": 3,
   "context": null,
-  "question": "Identify the correct (O) or the\nincorrect (I) statements :\nI. The Goods and Services Tax\n(GST) was implemented in India\nin 2016.\nII. The Swachh Bharat Mission\naims to make India open\ndefecation free by 2025.\nIII. The National Education Policy,\n2020 introduced a 10+2\nstructure of school education.\nIV. The Jal Jeevan Mission aims to\nprovide piped water supply to\nall households in India by 2024.\nChoose the correct answer from the\noptions given below.",
+  "question": "Identify the correct (O) or the incorrect (I) statements : I. The Goods and Services Tax (GST) was implemented in India in 2016. II. The Swachh Bharat Mission aims to make India open defecation free by 2025. III. The National Education Policy, 2020 introduced a 10+2 structure of school education. IV. The Jal Jeevan Mission aims to provide piped water supply to all households in India by 2024.\nChoose the correct answer from the options given below.",
   "options": {
    "A": "I II III IV O I o I",
    "B": "I II III IV I I O I",
    "C": "I II III IV I I I O",
-   "D": "I II III IV O O O I JE/PWD/GS/II/24/24-A 2"
+   "D": "I II III IV O O O I"
   },
   "answer": "D",
   "answer_text": null,
@@ -64,12 +92,12 @@
   "paper": "GS-GE-JE-PWD-10-2024",
   "q_no": 4,
   "context": null,
-  "question": "Match the following key initiatives/\nschemes launched by the\nGovernment of India with their\nrespective objectives :\nSchemes Objective\na. SVAMITVA i. Free LPG connections\nto women belonging\nto the Below Poverty\nLine (BPL) house-\nholds\nb. Ujjwala ii. A special micro-credit\nYojana facility for providing\naffordable loans to\nstreet vendors\nc. SVANidhi iii. Record of Rights' to\nvillage household\nowners with the\nissuance of legal\nownership cards\nthrough precise\nmapping\nd. KUSUM iv. Ensuring energy\nsecurity for farmers\nand increasing the\nshare of installed\ncapacity of electric\npower from non-fossil\nfuel sources to 40%\nby 2030\nChoose the correct answer from the\noptions given below.",
+  "question": "Match the following key initiatives/ launched by the Government of India with their respective objectives : Objective SVAMITVA i. Free LPG connections to women belonging to the Below Poverty Line (BPL) house-holds ii. A special micro-credit facility for providing affordable loans to street vendors\nc. SVANidhi iii. Record of Rights' to village household owners with the issuance of legal ownership cards through precise mapping iv. Ensuring energy security for farmers and increasing the share of installed capacity of electric power from non-fossil fuel sources to 40% by 2030\nChoose the correct answer from the options given below.",
   "options": {
-   "A": "a b c d ii iv iii i",
-   "B": "a b c d iii i ii iv",
-   "C": "a b c d ii iii i iv",
-   "D": "a b c d ii iv i iii"
+   "A": "b-iv, c-iii, d-i",
+   "B": "b-i, c-ii, d-iv",
+   "C": "b-iii, c-i, d-iv",
+   "D": "b-iv, c-i, d-iii"
   },
   "answer": "A",
   "answer_text": null,
@@ -82,8 +110,12 @@
   "subject": "",
   "topic": "",
   "subtopic": "",
-  "flags": [],
-  "images": [],
+  "flags": [
+   "match_unverified"
+  ],
+  "images": [
+   "images/APSC-JE-PWD-Mechanical-2024-GS-GE-JE-PWD-10-2024/q004.webp"
+  ],
   "in_site": true
  },
  {
@@ -93,12 +125,12 @@
   "paper": "GS-GE-JE-PWD-10-2024",
   "q_no": 5,
   "context": null,
-  "question": "Use of eraser, blade, chemical whitener fluid to rectify any response is prohibited.\nPlease ensure that the Test Booklet has the required number of pages (16) and 100 questions immediately after",
+  "question": "Given below are two statements. One is labelled as Assertion (A) and the other is labelled as Reason (R) :\nAssertion (A) : The Indian men hockey team's final position was 7th at the 15th edition of the Men's FIH Hockey World Cup, 2023 held in India.",
   "options": {
-   "A": "",
-   "B": "",
-   "C": "",
-   "D": ""
+   "A": "Reason (R) : They defeated New Zealand in the crossover match. Choose the correct option.",
+   "B": "Both (A) and (R)are true",
+   "C": "is true but (R) is false",
+   "D": "is false but (R) is true Both A)andRare false"
   },
   "answer": "C",
   "answer_text": null,
@@ -106,14 +138,13 @@
   "answer_source": "official_provisional_key",
   "has_visual": false,
   "text_source": "ocr",
-  "page": 1,
+  "page": 3,
   "series": "A",
   "subject": "",
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete",
-   "options_repeat"
+   "match_unverified"
   ],
   "images": [
    "images/APSC-JE-PWD-Mechanical-2024-GS-GE-JE-PWD-10-2024/q005.webp"
@@ -127,48 +158,14 @@
   "paper": "GS-GE-JE-PWD-10-2024",
   "q_no": 6,
   "context": null,
-  "question": "opening the Booklet. In case of any discrepancy, please report the same to the Invigilator.\nNo candidate shall be admitted to the Examination Hall/Room 20 minutes after the commencement of the",
+  "question": "Identify the incorrect statement(s) about the Disaster Reporting and Information Management System (DRIMS) : It is an initiative by Assam State Disaster Management Authority thataims for accurate assessment and swift aid distribution post-disasters. II. It is developed with United Nations Development Programme (UNDP) and National Disaster Management Authority (NDMA). III. It tracks damages to crops, livestock, an infrastructure facilitating faster post-disaster restoration. IV. It is a digital platform revolu-tionizing disaster damage reporting in Assam.\nChoose the correct option from below.",
   "options": {
-   "A": "",
-   "B": "",
-   "C": "",
-   "D": ""
+   "A": "I only",
+   "B": "I and IV",
+   "C": "II only",
+   "D": "III and IV"
   },
   "answer": "B",
-  "answer_text": null,
-  "answer_note": null,
-  "answer_source": "official_provisional_key",
-  "has_visual": false,
-  "text_source": "ocr",
-  "page": 1,
-  "series": "A",
-  "subject": "",
-  "topic": "",
-  "subtopic": "",
-  "flags": [
-   "options_incomplete",
-   "options_repeat"
-  ],
-  "images": [
-   "images/APSC-JE-PWD-Mechanical-2024-GS-GE-JE-PWD-10-2024/q006.webp"
-  ],
-  "in_site": true
- },
- {
-  "id": "APSC-JE-PWD-Mechanical-2024-GS-GE-JE-PWD-10-2024-Q007",
-  "exam": "APSC-JE-PWD-Mechanical",
-  "cycle": "2024",
-  "paper": "GS-GE-JE-PWD-10-2024",
-  "q_no": 7,
-  "context": null,
-  "question": "Match the following recipients of\nAssam Gaurav Award, 2024 with\ntheir respective fields :\nName Field\na. Manendra Deka i. ASHA Worker\n(Social Service)\nb. Meenakshi ii. Art and Culture\nChetia (Singer)\nc. Pokhila Lekthepi iii. Craft and\nBamboo artist\n(Handicraft)\nd. Tenzing Bodosa iv. Environment\nand Forest\n(Elephant-\nfriendly Tea\nEstate Estab-\nlishment)\nChoose the correct answer from the\noptions given below.",
-  "options": {
-   "A": "a b c d iii i ii iv",
-   "B": "a b c d ii i iv iii",
-   "C": "a b c d ii iv iii i",
-   "D": "a b c d iv iii i ii"
-  },
-  "answer": "A",
   "answer_text": null,
   "answer_note": null,
   "answer_source": "official_provisional_key",
@@ -184,18 +181,51 @@
   "in_site": true
  },
  {
+  "id": "APSC-JE-PWD-Mechanical-2024-GS-GE-JE-PWD-10-2024-Q007",
+  "exam": "APSC-JE-PWD-Mechanical",
+  "cycle": "2024",
+  "paper": "GS-GE-JE-PWD-10-2024",
+  "q_no": 7,
+  "context": null,
+  "question": "Match the following recipients of Assam Gaurav Award, 2024 with their respective fields : Name Field\nList-I:\n  a. Manendra Deka\n  b. Meenakshi\n  c. Pokhila Lekthepi\n  d. Tenzing Bodosa\nList-II:\n  i. ASHA Worker (Social Service)\n  ii. Art and Culture Chetia (Singer)\n  iii. Craft and Bamboo artist (Handicraft)\n  iv. Environment and Forest (Elephant-friendly Tea Estate Estab-lishment)\nChoose the correct answer from the options given below.",
+  "options": {
+   "A": "a-iii, b-i, c-ii, d-iv",
+   "B": "a-ii, b-i, c-iv, d-iii",
+   "C": "a-ii, b-iv, c-iii, d-i",
+   "D": "a-iv, b-iii, c-i, d-ii"
+  },
+  "answer": "A",
+  "answer_text": null,
+  "answer_note": null,
+  "answer_source": "official_provisional_key",
+  "has_visual": false,
+  "text_source": "ocr",
+  "page": 3,
+  "series": "A",
+  "subject": "",
+  "topic": "",
+  "subtopic": "",
+  "flags": [
+   "match_unverified"
+  ],
+  "images": [
+   "images/APSC-JE-PWD-Mechanical-2024-GS-GE-JE-PWD-10-2024/q007.webp"
+  ],
+  "in_site": true
+ },
+ {
   "id": "APSC-JE-PWD-Mechanical-2024-GS-GE-JE-PWD-10-2024-Q008",
   "exam": "APSC-JE-PWD-Mechanical",
   "cycle": "2024",
   "paper": "GS-GE-JE-PWD-10-2024",
   "q_no": 8,
   "context": null,
-  "question": "expiry of the full time allotted for each paper.\nNo Mobile Phone, Electronic Communication Device, etc., are allowed to be carried inside the Examination\nHall/Room by the candidates. Any Mobile Phone, Electronic Communication Device, etc., found in possession",
+  "question": "The Government of Assam has initiated the Ten Cities Development Concept' (Doh Shaher, Ek Rupayan).\nWhich of the following cities are not part of this programme? I. Hailakandi II. Karimganj III. Biswanath Chariali IV. Nalbari\nChoose the correct answer from the options given below.",
   "options": {
-   "A": "",
-   "B": "",
-   "C": "",
-   "D": ""
+   "A": "I and IV",
+   "B": "II only",
+   "C": "II and III",
+   "D": "IV only"
   },
   "answer": "B",
   "answer_text": null,
@@ -203,18 +233,13 @@
   "answer_source": "official_provisional_key",
   "has_visual": false,
   "text_source": "ocr",
-  "page": 1,
+  "page": 3,
   "series": "A",
   "subject": "",
   "topic": "",
   "subtopic": "",
-  "flags": [
-   "options_incomplete",
-   "options_repeat"
-  ],
-  "images": [
-   "images/APSC-JE-PWD-Mechanical-2024-GS-GE-JE-PWD-10-2024/q008.webp"
-  ],
+  "flags": [],
+  "images": [],
   "in_site": true
  },
  {
@@ -224,12 +249,12 @@
   "paper": "GS-GE-JE-PWD-10-2024",
   "q_no": 9,
   "context": null,
-  "question": "of the candidate inside the Examination Hall/Room, even if on off mode, shall be liable for confiscation.\nNo candidate shall have in his/her possession inside the Examination Hall/Room any book, notebook or loose",
+  "question": "The Assam Government recently tabled the Assam Public Examination (Measures for Prevention of Unfair Means in Recruitment) Bill, 2024. Which of the following provisions is not in the Bill?",
   "options": {
-   "A": "",
-   "B": "",
-   "C": "",
-   "D": ""
+   "A": "A 10-year imprisonment",
+   "B": "A penalty of 5 lakhs",
+   "C": "Barring from any public examination for two years",
+   "D": "Recovery of any wrongful gains made by the convicted person"
   },
   "answer": "C",
   "answer_text": null,
@@ -237,18 +262,13 @@
   "answer_source": "official_provisional_key",
   "has_visual": false,
   "text_source": "ocr",
-  "page": 1,
+  "page": 4,
   "series": "A",
   "subject": "",
   "topic": "",
   "subtopic": "",
-  "flags": [
-   "options_incomplete",
-   "options_repeat"
-  ],
-  "images": [
-   "images/APSC-JE-PWD-Mechanical-2024-GS-GE-JE-PWD-10-2024/q009.webp"
-  ],
+  "flags": [],
+  "images": [],
   "in_site": true
  },
  {
@@ -258,12 +278,12 @@
   "paper": "GS-GE-JE-PWD-10-2024",
   "q_no": 10,
   "context": null,
-  "question": "paper, except his/her Admission Certificate and other connected papers permitted by the Commission.\nComplete silence must be observed in the Examination Hall/Room. No candidate shall copy from the paper of\nto obtain irregular assistance of any kind.",
+  "question": "The Mukhya Mantri Nijut Moina (MMNM) Scheme was launched in 2024. Which of the following is not a provision under the scheme? I. To provide financial assistance to all the girls taking admission in primary school II. Only girl students are eligible for the scheme III. Daughters of MPs and MLAs are not eligible to apply for the scheme IV. Candidates who are pursuing BEd are not eligible for the scheme\nChoose the correct answer from the options given below.",
   "options": {
-   "A": "",
-   "B": "",
-   "C": "",
-   "D": ""
+   "A": "I",
+   "B": "II only",
+   "C": "II and III",
+   "D": "IV"
   },
   "answer": "A",
   "answer_text": null,
@@ -271,18 +291,13 @@
   "answer_source": "official_provisional_key",
   "has_visual": false,
   "text_source": "ocr",
-  "page": 1,
+  "page": 4,
   "series": "A",
   "subject": "",
   "topic": "",
   "subtopic": "",
-  "flags": [
-   "options_incomplete",
-   "options_repeat"
-  ],
-  "images": [
-   "images/APSC-JE-PWD-Mechanical-2024-GS-GE-JE-PWD-10-2024/q010.webp"
-  ],
+  "flags": [],
+  "images": [],
   "in_site": true
  },
  {
@@ -292,12 +307,12 @@
   "paper": "GS-GE-JE-PWD-10-2024",
   "q_no": 11,
   "context": null,
-  "question": "This Test Booklet can be carried with you after answering the questions in the prescribed Answer-Sheet.",
+  "question": "Given below are two statements. One is labelled as Assertion (A) and the other is labelled as Reason (R) :\nAssertion (A) : India is the fifth largest country in the world by area.\nReason (R) : India covers a total area of 3287263 square kilometers.\nChoose the correct option.",
   "options": {
-   "A": "",
-   "B": "",
-   "C": "",
-   "D": ""
+   "A": "Both (A) and (R) are true, and explains (A) correctly",
+   "B": "Both (A) and R) are true, but (R) does not explain (A) correctly",
+   "C": "is. true but (R) is false",
+   "D": "is false but (R) is true"
   },
   "answer": "B",
   "answer_text": null,
@@ -305,18 +320,13 @@
   "answer_source": "official_provisional_key",
   "has_visual": false,
   "text_source": "ocr",
-  "page": 1,
+  "page": 4,
   "series": "A",
   "subject": "",
   "topic": "",
   "subtopic": "",
-  "flags": [
-   "options_incomplete",
-   "options_repeat"
-  ],
-  "images": [
-   "images/APSC-JE-PWD-Mechanical-2024-GS-GE-JE-PWD-10-2024/q011.webp"
-  ],
+  "flags": [],
+  "images": [],
   "in_site": true
  },
  {
@@ -326,12 +336,12 @@
   "paper": "GS-GE-JE-PWD-10-2024",
   "q_no": 12,
   "context": null,
-  "question": "Noncompliance with any of the above instructions will render a candidate liable to penalty as may be deemed",
+  "question": "Fill in the blank : The Tropic of Cancer does not pass through the State of of India.",
   "options": {
-   "A": "",
-   "B": "",
-   "C": "",
-   "D": ""
+   "A": "Rajasthan",
+   "B": "Tripura",
+   "C": "Bihar",
+   "D": "hhattisgarh"
   },
   "answer": "A",
   "answer_text": null,
@@ -339,18 +349,13 @@
   "answer_source": "official_provisional_key",
   "has_visual": false,
   "text_source": "ocr",
-  "page": 1,
+  "page": 4,
   "series": "A",
   "subject": "",
   "topic": "",
   "subtopic": "",
-  "flags": [
-   "options_incomplete",
-   "options_repeat"
-  ],
-  "images": [
-   "images/APSC-JE-PWD-Mechanical-2024-GS-GE-JE-PWD-10-2024/q012.webp"
-  ],
+  "flags": [],
+  "images": [],
   "in_site": true
  },
  {
@@ -360,12 +365,12 @@
   "paper": "GS-GE-JE-PWD-10-2024",
   "q_no": 13,
   "context": null,
-  "question": "fit.\nNo rough work is to be done on the OMR Answer-Sheet. You can do the rough work on the space provided in the\nTest Booklet.\nN.B. : There will be negative marking @ O·25 per 1 (one) mark against each wrong answer.\n/24-A\t[No. of Questions : 100]\n1. Which of the following statements\nabout the Aditya-Ll Mission is not\ntrue?\nI. Aditya Ll is India's first solar\nmission launched by ISRO.\nII. The spacecraft was placed in a\nhalo orbit around the Sun-\nEarth L1 point.\nIII. It takes 221 days to complete a\nrevolution around Lagrangian\nL1 point.\nIV. The spacecraft has completed its\nfirst halo orbit on June 2, 2024.\nChoose the incorrect option from\nbelow.\n(A) I and III (II only\nII and IV III and IV\n2. Operation Ganga is associated with\n(A) evacuation of Indian citizens\nfrom Ukraine\n(B) supply of safe drinking water to\nevery household\n(C) military operation against\nterrorists across Indo-Pak border\n(D) installation of major hydro dam\nprojects in Ganga basin\n3. Identify the correct (O) or the\nincorrect (I) statements :\nI. The Goods and Services Tax\n(GST) was implemented in India\nin 2016.\nII. The Swachh Bharat Mission\naims to make India open\ndefecation free by 2025.\nIII. The National Education Policy,\n2020 introduced a 10+2\nstructure of school education.\nIV. The Jal Jeevan Mission aims to\nprovide piped water supply to\nall households in India by 2024.\nChoose the correct answer from the\noptions given below.\n(A) I II III IV\nO I o I\n(B) I II III IV\nI I O I\n(C) I II III IV\nI I I O\n(D) I II III IV\nO O O I\nJE/PWD/GS/II/24/24-A\t2\n4. Match the following key initiatives/\nschemes launched by the\nGovernment of India with their\nrespective objectives :\nSchemes\tObjective\na. SVAMITVA i. Free LPG connections\nto women belonging\nto the Below Poverty\nLine (BPL) house-\nholds\nb. Ujjwala ii. A special micro-credit\nYojana facility for providing\naffordable loans to\nstreet vendors\nc. SVANidhi iii. Record of Rights' to\nvillage household\nowners with the\nissuance of legal\nownership cards\nthrough precise\nmapping\nd. KUSUM iv. Ensuring energy\nsecurity for farmers\nand increasing the\nshare of installed\ncapacity of electric\npower from non-fossil\nfuel sources to 40%\nby 2030\nChoose the correct answer from the\noptions given below.\n(A) a b c d\nii iv iii i\n(B) a b c d\niii i ii iv\n(C) a b c d\nii iii i iv\n(D) a b c d\nii iv i iii\n5. Given below are two statements. One\nis labelled as Assertion (A) and the\nother is labelled as Reason (R) :\nAssertion (A) :\nThe Indian men hockey team's\nfinal position was 7th at the 15th\nedition of the Men's FIH Hockey\nWorld Cup, 2023 held in India.\nReason (R) :\nThey defeated New Zealand in the\ncrossover match.\nChoose the correct option.\n(?) Both (A) and (R)are true\n(A) is true but (R) is false\n(A) is false but (R) is true\nBoth A)andRare false\n6. Identify the incorrect statement(s)\nabout the Disaster Reporting and\nInformation Management System\n(DRIMS) :\nIt is an initiative by Assam\nState Disaster Management\nAuthority thataims for\naccurate assessment and swift\naid distribution post-disasters.\nII. It is developed with\nUnited Nations Development\nProgramme (UNDP) and National\nDisaster Management Authority\n(NDMA).\nIII. It tracks damages to crops,\nlivestock, an infrastructure\nfacilitating faster post-disaster\nrestoration.\nIV. It is a digital platform revolu-\ntionizing disaster damage\nreporting in Assam.\nChoose the correct option from\nbelow.\n(A) I only\nI and IV\nII only\n(DIII and IV\nJE/PWD/GS/II/24/24-A\n7. Match the following recipients of\nAssam Gaurav Award, 2024 with\ntheir respective fields :\nName\tField\na. Manendra Deka i. ASHA Worker\n(Social Service)\nb. Meenakshi\tii. Art and Culture\nChetia\t(Singer)\nc. Pokhila Lekthepi iii. Craft and\nBamboo artist\n(Handicraft)\nd. Tenzing Bodosa iv. Environment\nand Forest\n(Elephant-\nfriendly Tea\nEstate Estab-\nlishment)\nChoose the correct answer from the\noptions given below.\n(A) a b c d\niii i ii iv\n(B) a b c d\nii i iv iii\n(C) a b c d\nii iv iii i\n(D) a b c d\niv iii i ii\n8. The Government of Assam has\ninitiated the Ten Cities Development\nConcept' (Doh Shaher, Ek Rupayan).\nWhich of the following cities are not\npart of this programme?\nI. Hailakandi\nII. Karimganj\nIII. Biswanath Chariali\nIV. Nalbari\nChoose the correct answer from the\noptions given below.\n(A) I and IV\n(II only\nII and III\nIV only\n9. The Assam Government recently\ntabled the Assam Public\nExamination (Measures for\nPrevention of Unfair Means in\nRecruitment) Bill, 2024. Which of\nthe following provisions is not in the\nBill?",
+  "question": "Match the following : River State\nList-I:\n  a. Brahmani\n  b. Alakananda\n  c. Vaigai\n  d. Ghaggar\nList-II:\n  i. Uttarakhand\n  ii. Odisha\n  iii. Himachal Pradesh\n  iv. Tamil Nadu\nChoose the correct answer from the options given below.",
   "options": {
-   "A": "A 10-year imprisonment I II only II and III (DIV JE/PWD/GS/II/24/24-A 4 11. Given below are two statements. One is labelled as Assertion and the other is labelled as Reason (R) : Assertion : India is the fifth largest country in the world by area. Reason (R) : India covers a total area of 3287263 square kilometers. Choose the correct option. Both and (R) are true, and explains correctly and R) are true, (R) does not explain correctly is false but (R) is true 12. Fill in the blank : The Tropic of Cancer does not pass through the State of of India. Rajasthan",
-   "B": "(BA penalty of 5 lakhs Both but is. true but (R) is false Tripura",
-   "C": "Barring from any public examination for two years Bihar hhattisgarh",
-   "D": "Recovery of any wrongful gains made by the convicted person 10. The Mukhya Mantri Nijut Moina (MMNM) Scheme was launched in 2024. Which of the following is not a provision under the scheme? I. To provide financial assistance to all the girls taking admission in primary school II. Only girl students are eligible for the scheme III. Daughters of MPs and MLAs are not eligible to apply for the scheme IV. Candidates who are pursuing BEd are not eligible for the scheme Choose the correct answer from the options given below."
+   "A": "a b c d ii i iv iii",
+   "B": "a b c d i iii ii iv",
+   "C": "a b c d iii ii i iv",
+   "D": "b c d i iv ii iii"
   },
   "answer": "D",
   "answer_text": null,
@@ -373,23 +378,13 @@
   "answer_source": "official_provisional_key",
   "has_visual": false,
   "text_source": "ocr",
-  "page": 1,
+  "page": 4,
   "series": "A",
   "subject": "",
   "topic": "",
   "subtopic": "",
-  "flags": [
-   "possibly_merged"
-  ],
-  "images": [
-   "images/APSC-JE-PWD-Mechanical-2024-GS-GE-JE-PWD-10-2024/q013.webp",
-   "images/APSC-JE-PWD-Mechanical-2024-GS-GE-JE-PWD-10-2024/q013-1.webp",
-   "images/APSC-JE-PWD-Mechanical-2024-GS-GE-JE-PWD-10-2024/q013-2.webp",
-   "images/APSC-JE-PWD-Mechanical-2024-GS-GE-JE-PWD-10-2024/q013-3.webp",
-   "images/APSC-JE-PWD-Mechanical-2024-GS-GE-JE-PWD-10-2024/q013-4.webp",
-   "images/APSC-JE-PWD-Mechanical-2024-GS-GE-JE-PWD-10-2024/q013-5.webp",
-   "images/APSC-JE-PWD-Mechanical-2024-GS-GE-JE-PWD-10-2024/q013-6.webp"
-  ],
+  "flags": [],
+  "images": [],
   "in_site": true
  },
  {
@@ -399,7 +394,7 @@
   "paper": "GS-GE-JE-PWD-10-2024",
   "q_no": 14,
   "context": null,
-  "question": "Identify the incorrect pair in the\nfollowing.",
+  "question": "Identify the incorrect pair in the following.",
   "options": {
    "A": "Jim Corbett National Park— Uttarakhand",
    "B": "Ranthambore National Park— Rajasthan",
@@ -428,7 +423,7 @@
   "paper": "GS-GE-JE-PWD-10-2024",
   "q_no": 15,
   "context": null,
-  "question": "In which year the Kaziranga National\nPark (KNP) was declared a UNESCO\nWorld Heritage Site?",
+  "question": "In which year the Kaziranga National Park (KNP) was declared a UNESCO World Heritage Site?",
   "options": {
    "A": "1980",
    "B": "1982",
@@ -457,7 +452,7 @@
   "paper": "GS-GE-JE-PWD-10-2024",
   "q_no": 16,
   "context": null,
-  "question": "Which is the largest district of\nAssam?",
+  "question": "Which is the largest district of Assam?",
   "options": {
    "A": "Karbi Anglong",
    "B": "Sonitpur",
@@ -486,7 +481,7 @@
   "paper": "GS-GE-JE-PWD-10-2024",
   "q_no": 17,
   "context": null,
-  "question": "Identify the district with lowest\npopulation in Assam as per 2011\nCensus.",
+  "question": "Identify the district with lowest population in Assam as per 2011 Census.",
   "options": {
    "A": "Dima Hasao",
    "B": "Biswanath Chariali",
@@ -515,12 +510,12 @@
   "paper": "GS-GE-JE-PWD-10-2024",
   "q_no": 18,
   "context": null,
-  "question": "Lovlina Borgohain booked her place\nin Tokyo Olympics, 2020 after\nreaching the top four at the Asian\nBoxing Olympic qualifiers held in",
+  "question": "Lovlina Borgohain booked her place in Tokyo Olympics, 2020 after reaching the top four at the Asian Boxing Olympic qualifiers held in",
   "options": {
    "A": "Amman, Jordan",
-   "B": "Hangzhou, China Dakar, Senegal",
-   "C": "DSantiago, Chile",
-   "D": "JE/PWD/GS/II/24/24-A"
+   "B": "Hangzhou, China",
+   "C": "Dakar, Senegal",
+   "D": "Santiago, Chile"
   },
   "answer": "B",
   "answer_text": null,
@@ -573,7 +568,7 @@
   "paper": "GS-GE-JE-PWD-10-2024",
   "q_no": 20,
   "context": null,
-  "question": "Who among the following Ahom\nKings was associated with\nGhilajharighat Treaty in 1663?",
+  "question": "Who among the following Ahom Kings was associated with Ghilajharighat Treaty in 1663?",
   "options": {
    "A": "Chakradhwaj Singha",
    "B": "Jayadhwaj Singha",
@@ -602,7 +597,7 @@
   "paper": "GS-GE-JE-PWD-10-2024",
   "q_no": 21,
   "context": null,
-  "question": "Who among the following was a\nmember of the Drafting Committee\nof the Indian Constitution?",
+  "question": "Who among the following was a member of the Drafting Committee of the Indian Constitution?",
   "options": {
    "A": "Bishnuram Medhi",
    "B": "Gopinath Bordoloi",
@@ -631,7 +626,7 @@
   "paper": "GS-GE-JE-PWD-10-2024",
   "q_no": 22,
   "context": null,
-  "question": "Identify the correct statement(s)\nregarding Phulaguri Dhawa, 1861 :\nI. A British officer, Major Henry\nHopkins was attacked and\nkilled.\nII. The Uprising was to protest\nBritish rule in India.\nIII. It was a protest against tax on\nbetel leaf and areca nut farming.\nIV. Lieutenant Herbert Sconce was\nthe Deputy Commissioner at\nthat time.\nChoose the correct answer from the\noptions given below.",
+  "question": "Identify the correct statement(s) regarding Phulaguri Dhawa, 1861 : I. A British officer, Major Henry Hopkins was attacked and killed. II. The Uprising was to protest British rule in India. III. It was a protest against tax on betel leaf and areca nut farming. IV. Lieutenant Herbert Sconce was the Deputy Commissioner at that time.\nChoose the correct answer from the options given below.",
   "options": {
    "A": "I only",
    "B": "I and IV only",
@@ -660,7 +655,7 @@
   "paper": "GS-GE-JE-PWD-10-2024",
   "q_no": 23,
   "context": null,
-  "question": "Kanaklata Barua became the first\nmartyr of which of the following\nNational Movements?",
+  "question": "Kanaklata Barua became the first martyr of which of the following National Movements?",
   "options": {
    "A": "Civil Disobedience Movement",
    "B": "Quit India Movement",
@@ -689,7 +684,7 @@
   "paper": "GS-GE-JE-PWD-10-2024",
   "q_no": 24,
   "context": null,
-  "question": "The post of Barphukan was retained\nfor the administration under David\nScott (182431) for",
+  "question": "The post of Barphukan was retained for the administration under David Scott (182431) for",
   "options": {
    "A": "political administration",
    "B": "civil administration",
@@ -718,46 +713,12 @@
   "paper": "GS-GE-JE-PWD-10-2024",
   "q_no": 25,
   "context": null,
-  "question": "Which of the following was also\nknown as Black Bill'?\n()Pitt's India Act, 1784\nRowlatt Act, 1919\nGovernment of India Act, 1912\n(Punjab Land Alienation\nAct, 1873",
+  "question": "Which of the following was also known as Black Bill'?",
   "options": {
-   "A": "",
-   "B": "",
-   "C": "",
-   "D": ""
-  },
-  "answer": "D",
-  "answer_text": null,
-  "answer_note": null,
-  "answer_source": "official_provisional_key",
-  "has_visual": false,
-  "text_source": "ocr",
-  "page": 6,
-  "series": "A",
-  "subject": "",
-  "topic": "",
-  "subtopic": "",
-  "flags": [
-   "options_incomplete",
-   "options_repeat"
-  ],
-  "images": [
-   "images/APSC-JE-PWD-Mechanical-2024-GS-GE-JE-PWD-10-2024/q025.webp"
-  ],
-  "in_site": true
- },
- {
-  "id": "APSC-JE-PWD-Mechanical-2024-GS-GE-JE-PWD-10-2024-Q026",
-  "exam": "APSC-JE-PWD-Mechanical",
-  "cycle": "2024",
-  "paper": "GS-GE-JE-PWD-10-2024",
-  "q_no": 26,
-  "context": null,
-  "question": "Match the following :\nCompanies\tHeadquarters\na. Portuguese\ti. Serampore\nb. Dutch\tii. Pulicat\nc.Danish\tiii. Surat\nd. English\tiv. Cochin\nChoose the correct answer from the\noptions given below.",
-  "options": {
-   "A": "a b c d iii iv i ii",
-   "B": "a b c d iv ii i iii",
-   "C": "a b c d i iv iii ii",
-   "D": "a b c d i iv ii iii JE/PWD/GS/II/24/24-A 6"
+   "A": "Pitt's India Act, 1784",
+   "B": "Rowlatt Act, 1919",
+   "C": "Government of India Act, 1912",
+   "D": "Punjab Land Alienation Act, 1873"
   },
   "answer": "D",
   "answer_text": null,
@@ -775,13 +736,46 @@
   "in_site": true
  },
  {
+  "id": "APSC-JE-PWD-Mechanical-2024-GS-GE-JE-PWD-10-2024-Q026",
+  "exam": "APSC-JE-PWD-Mechanical",
+  "cycle": "2024",
+  "paper": "GS-GE-JE-PWD-10-2024",
+  "q_no": 26,
+  "context": null,
+  "question": "Match the following : Companies Headquarters\nList-I:\n  a. Portuguese\n  b. Dutch :\n  c.Danish :\n  d. English :\nList-II:\n  i. Serampore\n  ii. Pulicat\n  iii. Surat\n  iv. Cochin\nChoose the correct answer from the options given below.",
+  "options": {
+   "A": "a-iii, b-iv, c-i, d-ii",
+   "B": "a-iv, b-ii, c-i, d-iii",
+   "C": "a-i, b-iv, c-iii, d-ii",
+   "D": "a-i, b-iv, c-ii, d-iii"
+  },
+  "answer": "D",
+  "answer_text": null,
+  "answer_note": null,
+  "answer_source": "official_provisional_key",
+  "has_visual": false,
+  "text_source": "ocr",
+  "page": 6,
+  "series": "A",
+  "subject": "",
+  "topic": "",
+  "subtopic": "",
+  "flags": [
+   "match_unverified"
+  ],
+  "images": [
+   "images/APSC-JE-PWD-Mechanical-2024-GS-GE-JE-PWD-10-2024/q026.webp"
+  ],
+  "in_site": true
+ },
+ {
   "id": "APSC-JE-PWD-Mechanical-2024-GS-GE-JE-PWD-10-2024-Q027",
   "exam": "APSC-JE-PWD-Mechanical",
   "cycle": "2024",
   "paper": "GS-GE-JE-PWD-10-2024",
   "q_no": 27,
   "context": null,
-  "question": "The fourth Buddhist Council under\nthe Presidentship of Vasumitra was\nheld at",
+  "question": "The fourth Buddhist Council under the Presidentship of Vasumitra was held at",
   "options": {
    "A": "Rajgir",
    "B": "Gaya",
@@ -810,7 +804,7 @@
   "paper": "GS-GE-JE-PWD-10-2024",
   "q_no": 28,
   "context": null,
-  "question": "The National Flag of India that was\nadopted on 22nd July, 1947 was\ndesigned in 1921 by",
+  "question": "The National Flag of India that was adopted on 22nd July, 1947 was designed in 1921 by",
   "options": {
    "A": "Sachindra Prasad Bose",
    "B": "Sukumar Mitra",
@@ -839,7 +833,7 @@
   "paper": "GS-GE-JE-PWD-10-2024",
   "q_no": 29,
   "context": null,
-  "question": "Who was the Governor-General of\nIndia during 1857 Mutiny?",
+  "question": "Who was the Governor-General of India during 1857 Mutiny?",
   "options": {
    "A": "Lord Elgin",
    "B": "Lord Dalhousie",
@@ -868,7 +862,7 @@
   "paper": "GS-GE-JE-PWD-10-2024",
   "q_no": 30,
   "context": null,
-  "question": "Arrange the following events in\nchronologically:\nI. Foundation of Indian National\nCongress\nII. Swadeshi Movement\nIII. Muslim League Founded\nIV. Champaran Satyagraha\nChoose the correct option from\nbelow.",
+  "question": "Arrange the following events in chronologically: I. Foundation of Indian National Congress II. Swadeshi Movement III. Muslim League Founded IV. Champaran Satyagraha\nChoose the correct option from below.",
   "options": {
    "A": "II-I-IV-III",
    "B": "I-III-IIIV",
@@ -897,7 +891,7 @@
   "paper": "GS-GE-JE-PWD-10-2024",
   "q_no": 31,
   "context": null,
-  "question": "Identify the correct statement(s) in\nthe following :\nI. Surat Split occurred in 1907.\nII. The Ghadar Party was founded\nin1916.\nIII. The demand for Purna Swaraj\nwas made in 1929.\nIV. The Home Rule Movement took\nplace between 1916 and 1918.\nChoose the correct option.",
+  "question": "Identify the correct statement(s) in the following : I. Surat Split occurred in 1907. II. The Ghadar Party was founded in1916. III. The demand for Purna Swaraj was made in 1929. IV. The Home Rule Movement took place between 1916 and 1918.\nChoose the correct option.",
   "options": {
    "A": "I only",
    "B": "I and IV",
@@ -926,7 +920,7 @@
   "paper": "GS-GE-JE-PWD-10-2024",
   "q_no": 32,
   "context": null,
-  "question": "What is the minimum age to be a\nmember of the Lok Sabha?",
+  "question": "What is the minimum age to be a member of the Lok Sabha?",
   "options": {
    "A": "18 years",
    "B": "21 years",
@@ -955,12 +949,12 @@
   "paper": "GS-GE-JE-PWD-10-2024",
   "q_no": 33,
   "context": null,
-  "question": "Given below are two statements. One\nis labelled as Assertion and the\nother is labelled as Reason (R) :\nAssertion :\nThe Anti-Defection Act was\nenacted to prevent political\ndefection.\nReason (R) :\nIt is aimed at encouraging an\nindependent candidate to join a\npolitical party after the election.\nChoose the correct option.\nBoth\tand (R) are correct,\nand (R) explains correctly\nBoth and (R) are correct, but\n(R) does not explain correctly\nis true but (R) is false\nis false but (R) is true\nJE/PWD/GS/II/24/24-A\t7",
+  "question": "Given below are two statements. One is labelled as Assertion (A) and the other is labelled as Reason (R) :\nAssertion (A) : The Anti-Defection Act was enacted to prevent political defection.\nReason (R) : It is aimed at encouraging an independent candidate to join a political party after the election.\nChoose the correct option.",
   "options": {
-   "A": "",
-   "B": "",
-   "C": "",
-   "D": ""
+   "A": "Both (A) and (R) are correct, and (R) explains (A) correctly",
+   "B": "Both (A) and (R) are correct, but (R) does not explain (A) correctly",
+   "C": "is true but (R) is false",
+   "D": "is false but (R) is true"
   },
   "answer": "A",
   "answer_text": null,
@@ -973,13 +967,8 @@
   "subject": "",
   "topic": "",
   "subtopic": "",
-  "flags": [
-   "options_incomplete",
-   "options_repeat"
-  ],
-  "images": [
-   "images/APSC-JE-PWD-Mechanical-2024-GS-GE-JE-PWD-10-2024/q033.webp"
-  ],
+  "flags": [],
+  "images": [],
   "in_site": true
  },
  {
@@ -989,7 +978,7 @@
   "paper": "GS-GE-JE-PWD-10-2024",
   "q_no": 34,
   "context": null,
-  "question": "Which of the following Articles of the\nIndian Constitution deals with the\norganization of Village Panchayats?",
+  "question": "Which of the following Articles of the Indian Constitution deals with the organization of Village Panchayats?",
   "options": {
    "A": "Article 35",
    "B": "Article 37",
@@ -1051,7 +1040,7 @@
   "paper": "GS-GE-JE-PWD-10-2024",
   "q_no": 36,
   "context": null,
-  "question": "Which of the following is authored\nby Mahim Bora?",
+  "question": "Which of the following is authored by Mahim Bora?",
   "options": {
    "A": "Nikhaboror Rang",
    "B": "Xarodi Xudhar",
@@ -1080,7 +1069,7 @@
   "paper": "GS-GE-JE-PWD-10-2024",
   "q_no": 37,
   "context": null,
-  "question": "Bharat Ratna Dr. Bhupen Hazarika\nobtained his PhD degree from",
+  "question": "Bharat Ratna Dr. Bhupen Hazarika obtained his PhD degree from",
   "options": {
    "A": "Columbia University, New York",
    "B": "Yale University, Connecticut",
@@ -1109,7 +1098,7 @@
   "paper": "GS-GE-JE-PWD-10-2024",
   "q_no": 38,
   "context": null,
-  "question": "The Government of Assam enacted\nthe Assam Fiscal Responsibility and\nBudget Management Act (AFRBM) in\nthe year",
+  "question": "The Government of Assam enacted the Assam Fiscal Responsibility and Budget Management Act (AFRBM) in the year",
   "options": {
    "A": "2003",
    "B": "2005",
@@ -1138,12 +1127,12 @@
   "paper": "GS-GE-JE-PWD-10-2024",
   "q_no": 39,
   "context": null,
-  "question": "In which year the Sangeet Natak\nAkademi recognized the Sattriya as\none of the classical dances of India?",
+  "question": "In which year the Sangeet Natak Akademi recognized the Sattriya as one of the classical dances of India?\n(A) 1995\n(B) 2000\n(C) 2005\n(D) 2014",
   "options": {
-   "A": "1995 Nocte",
-   "B": "2000 Sulung",
-   "C": "2005 Sherdukpen Tutsa",
-   "D": "2014 4. Which of the following tribes is known as the most orthodox vegetarian tribe of Arunachal Pradesh?"
+   "A": "4. Which of the following tribes is known as the most orthodox vegetarian tribe of Arunachal Pradesh?",
+   "B": "Nocte",
+   "C": "Sulung",
+   "D": "Sherdukpen Tutsa"
   },
   "answer": "D",
   "answer_text": null,
@@ -1167,13 +1156,8 @@
   "paper": "GS-GE-JE-PWD-10-2024",
   "q_no": 41,
   "context": null,
-  "question": "Select the appropriate word for\nthe blank space in the following\nsentence :\nLife is to death, pleasure is to\nChoose from the following options.\nsuffering\npoverty\npain\nanguish",
-  "options": {
-   "A": "",
-   "B": "",
-   "C": "",
-   "D": ""
-  },
+  "question": "Select the appropriate word for the blank space in the following sentence : Life is to death, pleasure is to\nChoose from the following options. suffering poverty pain\n(D) anguish",
+  "options": {},
   "answer": "B",
   "answer_text": null,
   "answer_note": null,
@@ -1186,8 +1170,7 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete",
-   "options_repeat"
+   "options_incomplete"
   ],
   "images": [
    "images/APSC-JE-PWD-Mechanical-2024-GS-GE-JE-PWD-10-2024/q041.webp"
@@ -1201,13 +1184,8 @@
   "paper": "GS-GE-JE-PWD-10-2024",
   "q_no": 42,
   "context": null,
-  "question": "Choose the appropriate synonym of\nthe word 'Remorse' from the options\ngiven below.\nRejoice\nJealous\nRepentance\nRelief\nJE/PWD/GS/II/24/24-A",
-  "options": {
-   "A": "",
-   "B": "",
-   "C": "",
-   "D": ""
-  },
+  "question": "Choose the appropriate synonym of the word 'Remorse' from the options given below. Rejoice\n(B) Jealous\n(C) Repentance\n(D) Relief",
+  "options": {},
   "answer": "A",
   "answer_text": null,
   "answer_note": null,
@@ -1220,8 +1198,7 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete",
-   "options_repeat"
+   "options_incomplete"
   ],
   "images": [
    "images/APSC-JE-PWD-Mechanical-2024-GS-GE-JE-PWD-10-2024/q042.webp"
@@ -1235,7 +1212,7 @@
   "paper": "GS-GE-JE-PWD-10-2024",
   "q_no": 43,
   "context": null,
-  "question": "Match the following :\nList—I\tList—II\na. Sheep\ti. Equine\nb. Blood\tii. Ovine\nc. Horse\tiii. Sanguine\nd. Money\tiv. Pecuniary\nChoose the correct answer from the\noptions given below.",
+  "question": "Match the following : List—I List—II\nList-I:\n  a. Sheep :\n  b. Blood :\n  c. Horse :\n  d. Money :\nList-II:\n  i. Equine\n  ii. Ovine\n  iii. Sanguine\n  iv. Pecuniary\nChoose the correct answer from the options given below.",
   "options": {
    "A": "b c d ii i iii iv",
    "B": "a b c d ii iii iv i",
@@ -1264,7 +1241,7 @@
   "paper": "GS-GE-JE-PWD-10-2024",
   "q_no": 44,
   "context": null,
-  "question": "Barak river originates from which of\nthe following peaks?",
+  "question": "Barak river originates from which of the following peaks?",
   "options": {
    "A": "Tenipu",
    "B": "Japvo",
@@ -1293,7 +1270,7 @@
   "paper": "GS-GE-JE-PWD-10-2024",
   "q_no": 45,
   "context": null,
-  "question": "Diya walked 20 m towards the\nSouth. Then she turned to her left\nand walked 10 m. She then turned\nto her left and walked 20 m. She\nfinally turned to her left and walked\n15 m. At what distance is she now\nfrom the starting point and in which\ndirection?",
+  "question": "Diya walked 20 m towards the South. Then she turned to her left and walked 10 m. She then turned to her left and walked 20 m. She finally turned to her left and walked 15 m. At what distance is she now from the starting point and in which direction?",
   "options": {
    "A": "15 m East",
    "B": "5 m West",
@@ -1322,7 +1299,7 @@
   "paper": "GS-GE-JE-PWD-10-2024",
   "q_no": 46,
   "context": null,
-  "question": "P, Q, R, S and T are sitting in a\nqueue. P is sitting next to Q, R is\nsitting next to S, S is not sitting next\nto T, who is sitting on the left end of\nthe bench. R is in the second\nposition from the right. P is to the\nright of Q and T. Counting from the\nleft, in which position is P sitting?",
+  "question": "P, Q, R, S and T are sitting in a queue. P is sitting next to Q, R is sitting next to S, S is not sitting next to T, who is sitting on the left end of the bench. R is in the second position from the right. P is to the right of Q and T. Counting from the left, in which position is P sitting?",
   "options": {
    "A": "",
    "B": "2",
@@ -1355,7 +1332,7 @@
   "paper": "GS-GE-JE-PWD-10-2024",
   "q_no": 47,
   "context": null,
-  "question": "Choose the odd word from the\nfollowing.",
+  "question": "Choose the odd word from the following.",
   "options": {
    "A": "Crawl",
    "B": "Walk",
@@ -1384,7 +1361,7 @@
   "paper": "GS-GE-JE-PWD-10-2024",
   "q_no": 48,
   "context": null,
-  "question": "Find the missing number in the\nfollowing series :\n9, 11, 14, 16, 19, 21, ?",
+  "question": "Find the missing number in the following series : 9, 11, 14, 16, 19, 21, ?",
   "options": {
    "A": "24",
    "B": "26",
@@ -1413,12 +1390,12 @@
   "paper": "GS-GE-JE-PWD-10-2024",
   "q_no": 49,
   "context": null,
-  "question": "In certain code language,\nCOMPUTER is written as\nRFUVQNPC. HoW will MEDICINE be\nwritten in that code language?",
+  "question": "In certain code language, COMPUTER is written as RFUVQNPC. HoW will MEDICINE be written in that code language?",
   "options": {
    "A": "MFEDJJOE",
    "B": "EOJDEJFM",
    "C": "MFEJJJOE",
-   "D": "EOJDJEFM JE/PWD/GS/II/24/24-A"
+   "D": "EOJDJEFM"
   },
   "answer": "B",
   "answer_text": null,
@@ -1442,7 +1419,7 @@
   "paper": "GS-GE-JE-PWD-10-2024",
   "q_no": 50,
   "context": null,
-  "question": "W is X's sister. Y is X's mother. Z is\nY's father. M is Z's mother. How is X\nrelated to Z?",
+  "question": "W is X's sister. Y is X's mother. Z is Y's father. M is Z's mother. How is X related to Z?",
   "options": {
    "A": "Grandfather",
    "B": "Grandmother",
@@ -1471,7 +1448,7 @@
   "paper": "GS-GE-JE-PWD-10-2024",
   "q_no": 51,
   "context": null,
-  "question": "If Sam is 2 years older than Gary\nwho is twice old as Sunny. If the\ntotal age of Sam, Gary and Sunny is\n27 years, how old is Gary?",
+  "question": "If Sam is 2 years older than Gary who is twice old as Sunny. If the total age of Sam, Gary and Sunny is 27 years, how old is Gary?",
   "options": {
    "A": "12 years",
    "B": "10 years",
@@ -1500,7 +1477,7 @@
   "paper": "GS-GE-JE-PWD-10-2024",
   "q_no": 52,
   "context": null,
-  "question": "Which of the following films has\nbeen selected as India's official entry\nfor Oscar, 2025?",
+  "question": "Which of the following films has been selected as India's official entry for Oscar, 2025?",
   "options": {
    "A": "Animal",
    "B": "Kalki 2898 AD",
@@ -1529,7 +1506,7 @@
   "paper": "GS-GE-JE-PWD-10-2024",
   "q_no": 53,
   "context": null,
-  "question": "What is RBI's targetted inflation\nrate?",
+  "question": "What is RBI's targetted inflation rate?",
   "options": {
    "A": "4%",
    "B": "4% ± 2%",
@@ -1558,7 +1535,7 @@
   "paper": "GS-GE-JE-PWD-10-2024",
   "q_no": 54,
   "context": null,
-  "question": "Who formulates the Monetary Policy\nof India?",
+  "question": "Who formulates the Monetary Policy of India?",
   "options": {
    "A": "The Governor of RBI",
    "B": "The Finance Minister, Government of India",
@@ -1587,7 +1564,7 @@
   "paper": "GS-GE-JE-PWD-10-2024",
   "q_no": 55,
   "context": null,
-  "question": "What was the contribution of GSDPof\nAssam to GDP of India at current\nprices for the financial year 2022-23?",
+  "question": "What was the contribution of GSDPof Assam to GDP of India at current prices for the financial year 2022-23?",
   "options": {
    "A": "1·6%",
    "B": "2·2%",
@@ -1645,7 +1622,7 @@
   "paper": "GS-GE-JE-PWD-10-2024",
   "q_no": 57,
   "context": null,
-  "question": "Who among the following was\ninducted into the Tennis Hall of\nFame in 2024?",
+  "question": "Who among the following was inducted into the Tennis Hall of Fame in 2024?",
   "options": {
    "A": "Leander Paes",
    "B": "Anand Amritraj",
@@ -1674,7 +1651,7 @@
   "paper": "GS-GE-JE-PWD-10-2024",
   "q_no": 58,
   "context": null,
-  "question": "Which of the following is the largest\ncommercial bank in India?",
+  "question": "Which of the following is the largest commercial bank in India?",
   "options": {
    "A": "SBI",
    "B": "HDFC Bank",
@@ -1708,7 +1685,7 @@
    "A": "Arunachal Pradesh",
    "B": "Manipur",
    "C": "Mizoram",
-   "D": "Nagaland JE/PWD/GS/II/24/24-A 10"
+   "D": "Nagaland"
   },
   "answer": "D",
   "answer_text": null,
@@ -1732,7 +1709,7 @@
   "paper": "GS-GE-JE-PWD-10-2024",
   "q_no": 60,
   "context": null,
-  "question": "Who among the following\npropounded the Dvaitadvaita\nphilosophy?",
+  "question": "Who among the following propounded the Dvaitadvaita philosophy?",
   "options": {
    "A": "Shankaracharya",
    "B": "Sankardeva",
@@ -1761,7 +1738,7 @@
   "paper": "GS-GE-JE-PWD-10-2024",
   "q_no": 61,
   "context": null,
-  "question": "Yamini Krishnamurthy was\nassociated with which of the\nfollowing dance forms?",
+  "question": "Yamini Krishnamurthy was associated with which of the following dance forms?",
   "options": {
    "A": "Kathakali",
    "B": "Bharatanatyam",
@@ -1790,7 +1767,7 @@
   "paper": "GS-GE-JE-PWD-10-2024",
   "q_no": 62,
   "context": null,
-  "question": "Which Indian language was the first\nlanguage to be declared a classical\nlanguage by the Government of India\nin2004?",
+  "question": "Which Indian language was the first language to be declared a classical language by the Government of India in2004?",
   "options": {
    "A": "Tamil",
    "B": "Sanskrit",
@@ -1819,7 +1796,7 @@
   "paper": "GS-GE-JE-PWD-10-2024",
   "q_no": 63,
   "context": null,
-  "question": "In which State is the Konark Sun\nTemple situated?",
+  "question": "In which State is the Konark Sun Temple situated?",
   "options": {
    "A": "Karnataka",
    "B": "Madhya Pradesh",
@@ -1848,7 +1825,7 @@
   "paper": "GS-GE-JE-PWD-10-2024",
   "q_no": 64,
   "context": null,
-  "question": "How many medals India won in the\nParis 2024 Olympics?",
+  "question": "How many medals India won in the Paris 2024 Olympics?",
   "options": {
    "A": "5",
    "B": "6",
@@ -1881,7 +1858,7 @@
   "paper": "GS-GE-JE-PWD-10-2024",
   "q_no": 65,
   "context": null,
-  "question": "NAMASTE Scheme is related to\nwhich of the following groups of\nworkers?\n(A)Agricultural (A)Agricultural workers\n(B) Health service workers\n(C) Hospitality sector workers\n(Sanitation workers\n6. Which of the following organizations\npublishes the World Development\nReport?",
+  "question": "NAMASTE Scheme is related to\nwhich of the following groups of workers?\n(A)Agricultural workers\n(B) Health service workers\n(C) Hospitality sector workers (Sanitation workers\n6. Which of the following organizations publishes the World Development Report?",
   "options": {
    "A": "International Monetary Fund",
    "B": "World Bank",
@@ -1899,8 +1876,12 @@
   "subject": "",
   "topic": "",
   "subtopic": "",
-  "flags": [],
-  "images": [],
+  "flags": [
+   "match_unverified"
+  ],
+  "images": [
+   "images/APSC-JE-PWD-Mechanical-2024-GS-GE-JE-PWD-10-2024/q065.webp"
+  ],
   "in_site": true
  },
  {
@@ -1910,7 +1891,7 @@
   "paper": "GS-GE-JE-PWD-10-2024",
   "q_no": 67,
   "context": null,
-  "question": "Which of the following will build\na State of the art greenfield\nsemiconductor assembly and test\nfacility in Jagiroad, Assam?",
+  "question": "Which of the following will build a State of the art greenfield semiconductor assembly and test facility in Jagiroad, Assam?",
   "options": {
    "A": "Tata Electronics Pvt. Ltd.",
    "B": "Tata Consultancy Services",
@@ -1939,7 +1920,7 @@
   "paper": "GS-GE-JE-PWD-10-2024",
   "q_no": 68,
   "context": null,
-  "question": "Which country will host the\ninaugural Kho Kho World Cup\nin 2025?",
+  "question": "Which country will host the inaugural Kho Kho World Cup in 2025?",
   "options": {
    "A": "Bangladesh",
    "B": "Nepal",
@@ -1968,12 +1949,12 @@
   "paper": "GS-GE-JE-PWD-10-2024",
   "q_no": 69,
   "context": null,
-  "question": "'Exercise Varuna' is the bilateral\nnaval exercise between which\ncountries?",
+  "question": "'Exercise Varuna' is the bilateral naval exercise between which countries?",
   "options": {
    "A": "Indonesia and Taiwan",
    "B": "India and Indonesia",
    "C": "India and France",
-   "D": "Sri Lanka and China JE/PWD/GS/II/24/24-A"
+   "D": "Sri Lanka and China"
   },
   "answer": "B",
   "answer_text": null,
@@ -1997,12 +1978,12 @@
   "paper": "GS-GE-JE-PWD-10-2024",
   "q_no": 70,
   "context": null,
-  "question": "In which of the following States\nMithun was sighted for the first time\nrecently?\nAssam\nManipur\nMizoram\nrunachal Pradesh",
+  "question": "In which of the following States Mithun was sighted for the first time recently?",
   "options": {
-   "A": "",
-   "B": "",
-   "C": "",
-   "D": ""
+   "A": "Assam",
+   "B": "Manipur",
+   "C": "Mizoram",
+   "D": "runachal Pradesh"
   },
   "answer": "D",
   "answer_text": null,
@@ -2015,13 +1996,8 @@
   "subject": "",
   "topic": "",
   "subtopic": "",
-  "flags": [
-   "options_incomplete",
-   "options_repeat"
-  ],
-  "images": [
-   "images/APSC-JE-PWD-Mechanical-2024-GS-GE-JE-PWD-10-2024/q070.webp"
-  ],
+  "flags": [],
+  "images": [],
   "in_site": true
  },
  {
@@ -2031,7 +2007,7 @@
   "paper": "GS-GE-JE-PWD-10-2024",
   "q_no": 71,
   "context": null,
-  "question": "How many gold medals were won by\nIndia in the Paris Paralympics,\n2024?",
+  "question": "How many gold medals were won by India in the Paris Paralympics, 2024?",
   "options": {
    "A": "4",
    "B": "5",
@@ -2060,7 +2036,7 @@
   "paper": "GS-GE-JE-PWD-10-2024",
   "q_no": 72,
   "context": null,
-  "question": "Fath-360 Missile has been developed\nby",
+  "question": "Fath-360 Missile has been developed by",
   "options": {
    "A": "Russia",
    "B": "Iran",
@@ -2089,7 +2065,7 @@
   "paper": "GS-GE-JE-PWD-10-2024",
   "q_no": 73,
   "context": null,
-  "question": "Who is the Chairman of the 16th\nFinance Commission of India?",
+  "question": "Who is the Chairman of the 16th Finance Commission of India?",
   "options": {
    "A": "K. N. Singh",
    "B": "Dr. Y. V. K. Reddy",
@@ -2118,7 +2094,7 @@
   "paper": "GS-GE-JE-PWD-10-2024",
   "q_no": 74,
   "context": null,
-  "question": "In which Indian State was the World's\nFirst Asian King Vulture Conservation\nCentre inaugurated?",
+  "question": "In which Indian State was the World's First Asian King Vulture Conservation Centre inaugurated?",
   "options": {
    "A": "Maharashtra",
    "B": "Rajasthan",
@@ -2147,7 +2123,7 @@
   "paper": "GS-GE-JE-PWD-10-2024",
   "q_no": 75,
   "context": null,
-  "question": "The focus of PM's Namo Drone Didi'\nScheme is on",
+  "question": "The focus of PM's Namo Drone Didi' Scheme is on",
   "options": {
    "A": "empowering women in the healthcare sector",
    "B": "training women in digital marketing",
@@ -2176,7 +2152,7 @@
   "paper": "GS-GE-JE-PWD-10-2024",
   "q_no": 76,
   "context": null,
-  "question": "Select the correct chronological\norder of creation of Assam,\nNagaland, Goa and Mizoram States.",
+  "question": "Select the correct chronological order of creation of Assam, Nagaland, Goa and Mizoram States.",
   "options": {
    "A": "Assam, Nagaland, Goa, Mizoram",
    "B": "Assam, Mizoram, Nagaland, Goa",
@@ -2205,7 +2181,7 @@
   "paper": "GS-GE-JE-PWD-10-2024",
   "q_no": 77,
   "context": null,
-  "question": "Which of the following cities of\nAssam was declared as the 'cleanest\ncity' with a population of more than\n1 lakh in the Swachh Survekshan\nAwards, 2023?",
+  "question": "Which of the following cities of Assam was declared as the 'cleanest city' with a population of more than 1 lakh in the Swachh Survekshan Awards, 2023?",
   "options": {
    "A": "Guwahati",
    "B": "Dibrugarh",
@@ -2234,12 +2210,12 @@
   "paper": "GS-GE-JE-PWD-10-2024",
   "q_no": 78,
   "context": null,
-  "question": "Identify the Assamese film winning\nthe Best Feature Film Award at the\nNational Film Awards, 2023.",
+  "question": "Identify the Assamese film winning the Best Feature Film Award at the National Film Awards, 2023.",
   "options": {
    "A": "Village Rockstars",
    "B": "Aamis",
    "C": "Kothanodi",
-   "D": "Anur JE/PWD/GS/II/24/24-A 12"
+   "D": "Anur"
   },
   "answer": "A",
   "answer_text": null,
@@ -2263,7 +2239,7 @@
   "paper": "GS-GE-JE-PWD-10-2024",
   "q_no": 79,
   "context": null,
-  "question": "A rare 'Himalayan Serow' has been\nspotted for the first time in which\nof the following National Parks of\nAssam?",
+  "question": "A rare 'Himalayan Serow' has been spotted for the first time in which of the following National Parks of Assam?",
   "options": {
    "A": "Kaziranga",
    "B": "Raimona",
@@ -2292,7 +2268,7 @@
   "paper": "GS-GE-JE-PWD-10-2024",
   "q_no": 80,
   "context": null,
-  "question": "Recently Assam was affected by\ncyclone 'Remal'. The name Remal\nhas been given by which country?",
+  "question": "Recently Assam was affected by cyclone 'Remal'. The name Remal has been given by which country?",
   "options": {
    "A": "Bangladesh",
    "B": "Oman",
@@ -2321,7 +2297,7 @@
   "paper": "GS-GE-JE-PWD-10-2024",
   "q_no": 81,
   "context": null,
-  "question": "On which river will you find the\nSalal project?",
+  "question": "On which river will you find the Salal project?",
   "options": {
    "A": "Chenab",
    "B": "Jhelum",
@@ -2350,7 +2326,7 @@
   "paper": "GS-GE-JE-PWD-10-2024",
   "q_no": 82,
   "context": null,
-  "question": "In which districts of Assam are\nthe major reserves of limestone\nlocated?",
+  "question": "In which districts of Assam are the major reserves of limestone located?",
   "options": {
    "A": "Nagaon and Morigaon",
    "B": "Dima Hasao and Karbi Anglong",
@@ -2379,7 +2355,7 @@
   "paper": "GS-GE-JE-PWD-10-2024",
   "q_no": 83,
   "context": null,
-  "question": "Which of the following forests has\nbeen single-handedly planted by\nJadav Payeng?",
+  "question": "Which of the following forests has been single-handedly planted by Jadav Payeng?",
   "options": {
    "A": "Bornadi Forest",
    "B": "Molai Forest",
@@ -2408,12 +2384,12 @@
   "paper": "GS-GE-JE-PWD-10-2024",
   "q_no": 84,
   "context": null,
-  "question": "The Government of Assam has\ndeclared May 13th as the 'Day\nAgainst Superstitious Beliefs' to\nhonour\nBirubala Rabha\njoy Kumar Dutta\nPushpalata Das\nmalprava Das",
+  "question": "The Government of Assam has declared May 13th as the 'Day Against Superstitious Beliefs' to honour",
   "options": {
-   "A": "",
-   "B": "",
-   "C": "",
-   "D": ""
+   "A": "Birubala Rabha",
+   "B": "joy Kumar Dutta",
+   "C": "Pushpalata Das",
+   "D": "malprava Das"
   },
   "answer": "A",
   "answer_text": null,
@@ -2426,13 +2402,8 @@
   "subject": "",
   "topic": "",
   "subtopic": "",
-  "flags": [
-   "options_incomplete",
-   "options_repeat"
-  ],
-  "images": [
-   "images/APSC-JE-PWD-Mechanical-2024-GS-GE-JE-PWD-10-2024/q084.webp"
-  ],
+  "flags": [],
+  "images": [],
   "in_site": true
  },
  {
@@ -2442,12 +2413,12 @@
   "paper": "GS-GE-JE-PWD-10-2024",
   "q_no": 85,
   "context": null,
-  "question": "The 'Abhiruchi Sports Day' is\ncelebrated on\n3rd September\n3rd July\n5th May\n7th September",
+  "question": "The 'Abhiruchi Sports Day' is celebrated on",
   "options": {
-   "A": "",
-   "B": "",
-   "C": "",
-   "D": ""
+   "A": "3rd September",
+   "B": "3rd July",
+   "C": "5th May",
+   "D": "7th September"
   },
   "answer": "A",
   "answer_text": null,
@@ -2460,13 +2431,8 @@
   "subject": "",
   "topic": "",
   "subtopic": "",
-  "flags": [
-   "options_incomplete",
-   "options_repeat"
-  ],
-  "images": [
-   "images/APSC-JE-PWD-Mechanical-2024-GS-GE-JE-PWD-10-2024/q085.webp"
-  ],
+  "flags": [],
+  "images": [],
   "in_site": true
  },
  {
@@ -2476,7 +2442,7 @@
   "paper": "GS-GE-JE-PWD-10-2024",
   "q_no": 86,
   "context": null,
-  "question": "Who is the first sportsperson from\nthe present State of Assam to\nparticipate in Olympic Games?",
+  "question": "Who is the first sportsperson from the present State of Assam to participate in Olympic Games?",
   "options": {
    "A": "Dipankar Bhattacharjee",
    "B": "Shiva Thapa",
@@ -2505,12 +2471,12 @@
   "paper": "GS-GE-JE-PWD-10-2024",
   "q_no": 87,
   "context": null,
-  "question": "Who authored Assamese, Its\nFormation and Development?",
+  "question": "Who authored Assamese, Its Formation and Development?",
   "options": {
    "A": "Dr. Birinchi Kumar Barua",
-   "B": "Dr. Surya Kumar Bhuyan Dr. Banikanta Kakati",
-   "C": "Satyanath Borah",
-   "D": "JE/PWD/GS/II/24/24-A 13"
+   "B": "Dr. Surya Kumar Bhuyan",
+   "C": "Dr. Banikanta Kakati",
+   "D": "Satyanath Borah"
   },
   "answer": "A",
   "answer_text": null,
@@ -2534,7 +2500,7 @@
   "paper": "GS-GE-JE-PWD-10-2024",
   "q_no": 88,
   "context": null,
-  "question": "Who is known as the Dhwani Kabi'\nof Assam?",
+  "question": "Who is known as the Dhwani Kabi' of Assam?",
   "options": {
    "A": "Prasannalal Choudhury",
    "B": "Binanda Chandra Barua",
@@ -2563,7 +2529,7 @@
   "paper": "GS-GE-JE-PWD-10-2024",
   "q_no": 89,
   "context": null,
-  "question": "Which was the first nationalized\nbank in India?",
+  "question": "Which was the first nationalized bank in India?",
   "options": {
    "A": "State Bank of India",
    "B": "Punjab National Bank",
@@ -2592,12 +2558,12 @@
   "paper": "GS-GE-JE-PWD-10-2024",
   "q_no": 90,
   "context": null,
-  "question": "Who estimated the national income\nof India for the first time?",
+  "question": "Who estimated the national income of India for the first time?",
   "options": {
    "A": "Dadabhai Naoroji",
    "B": "R. C. Dutt",
    "C": "V. K. R. V. Rao",
-   "D": "D. R. Gadgil"
+   "D": "R. Gadgil"
   },
   "answer": "B",
   "answer_text": null,
@@ -2621,12 +2587,12 @@
   "paper": "GS-GE-JE-PWD-10-2024",
   "q_no": 91,
   "context": null,
-  "question": "The NITI Aayog of India is\na constitutional body\na think tank of Reserve Bank of\nIndia\na statutory body\na non-statutory body",
+  "question": "The NITI Aayog of India is",
   "options": {
-   "A": "",
-   "B": "",
-   "C": "",
-   "D": ""
+   "A": "a constitutional body",
+   "B": "a think tank of Reserve Bank of India",
+   "C": "a statutory body",
+   "D": "a non-statutory body"
   },
   "answer": "B",
   "answer_text": null,
@@ -2639,13 +2605,8 @@
   "subject": "",
   "topic": "",
   "subtopic": "",
-  "flags": [
-   "options_incomplete",
-   "options_repeat"
-  ],
-  "images": [
-   "images/APSC-JE-PWD-Mechanical-2024-GS-GE-JE-PWD-10-2024/q091.webp"
-  ],
+  "flags": [],
+  "images": [],
   "in_site": true
  },
  {
@@ -2655,7 +2616,7 @@
   "paper": "GS-GE-JE-PWD-10-2024",
   "q_no": 92,
   "context": null,
-  "question": "Which district of Assam is known for\nthe 'terracotta industry'?",
+  "question": "Which district of Assam is known for the 'terracotta industry'?",
   "options": {
    "A": "Dhubri",
    "B": "Karimganj",
@@ -2684,7 +2645,7 @@
   "paper": "GS-GE-JE-PWD-10-2024",
   "q_no": 93,
   "context": null,
-  "question": "Which of the following schemes\nencourages the startup culture in\nAssam?",
+  "question": "Which of the following schemes encourages the startup culture in Assam?",
   "options": {
    "A": "Sarothi Scheme",
    "B": "Swavalamban Yojana",
@@ -2713,7 +2674,7 @@
   "paper": "GS-GE-JE-PWD-10-2024",
   "q_no": 94,
   "context": null,
-  "question": "Which district of Assam has been\nawarded as India's first carbon-\nneutral district?",
+  "question": "Which district of Assam has been awarded as India's first carbon-neutral district?",
   "options": {
    "A": "Dibrugarh",
    "B": "Golaghat",
@@ -2742,13 +2703,8 @@
   "paper": "GS-GE-JE-PWD-10-2024",
   "q_no": 95,
   "context": null,
-  "question": "The marked price of an article is\n500. It was sold at successive\ndiscounts of 20% and 10%. The\nselling price of the article is\n300\n356",
-  "options": {
-   "A": "",
-   "B": "",
-   "C": "",
-   "D": ""
-  },
+  "question": "The marked price of an article is 500. It was sold at successive discounts of 20% and 10%. The selling price of the article is ) 300\n(B) 356",
+  "options": {},
   "answer": "D",
   "answer_text": null,
   "answer_note": null,
@@ -2761,8 +2717,7 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete",
-   "options_repeat"
+   "options_incomplete"
   ],
   "images": [
    "images/APSC-JE-PWD-Mechanical-2024-GS-GE-JE-PWD-10-2024/q095.webp"
@@ -2776,12 +2731,12 @@
   "paper": "GS-GE-JE-PWD-10-2024",
   "q_no": 96,
   "context": null,
-  "question": "One-third\t1206 is what\npercentage of 134?",
+  "question": "One-third 1206 is what percentage of 134?",
   "options": {
    "A": "250%",
    "B": "150%",
    "C": "200%",
-   "D": "D300% JE/PWD/GS/II/24/24-A 14"
+   "D": "D300%"
   },
   "answer": "D",
   "answer_text": null,
@@ -2805,7 +2760,7 @@
   "paper": "GS-GE-JE-PWD-10-2024",
   "q_no": 97,
   "context": null,
-  "question": "The new findings on the virus\ncaused panic among the scientists\nand management\n(Fill up the blank using the\ncorrect option given below)",
+  "question": "The new findings on the virus caused panic among the scientists and management (Fill up the blank using the correct option given below)",
   "options": {
    "A": "like",
    "B": "likely",
@@ -2834,12 +2789,12 @@
   "paper": "GS-GE-JE-PWD-10-2024",
   "q_no": 98,
   "context": null,
-  "question": "Near the natural history museum,\nthere is a bridge the river Nile.\n(Fill up the blank using the\ncorrect preposition from the\noptions given below)\nabove\nover\noff\ntowards",
+  "question": "Near the natural history museum, there is a bridge the river Nile. (Fill up the blank using the correct preposition from the options given below)",
   "options": {
-   "A": "",
-   "B": "",
-   "C": "",
-   "D": ""
+   "A": "above",
+   "B": "over",
+   "C": "off",
+   "D": "towards"
   },
   "answer": "B",
   "answer_text": null,
@@ -2852,13 +2807,8 @@
   "subject": "",
   "topic": "",
   "subtopic": "",
-  "flags": [
-   "options_incomplete",
-   "options_repeat"
-  ],
-  "images": [
-   "images/APSC-JE-PWD-Mechanical-2024-GS-GE-JE-PWD-10-2024/q098.webp"
-  ],
+  "flags": [],
+  "images": [],
   "in_site": true
  },
  {
@@ -2868,7 +2818,7 @@
   "paper": "GS-GE-JE-PWD-10-2024",
   "q_no": 99,
   "context": null,
-  "question": "One who does not care for literature\nor art is called a",
+  "question": "One who does not care for literature or art is called a",
   "options": {
    "A": "philistine",
    "B": "dictator",
@@ -2897,12 +2847,12 @@
   "paper": "GS-GE-JE-PWD-10-2024",
   "q_no": 100,
   "context": null,
-  "question": "Which of the following is not one of\nthe pillars of the 'Amrit Kaal'?",
+  "question": "Which of the following is not one of the pillars of the 'Amrit Kaal'?\n(A) Our women power",
   "options": {
-   "A": "Our women power",
-   "B": "Our agricultural strength",
-   "C": "Our youth power",
-   "D": "Our nuclear power JE/PWD/GS/II/24/24-A 15 SEAL JE/PWD/GS/II/24/24-A 16 T25-725×4"
+   "A": "Our agricultural strength Our youth power",
+   "B": "Our nuclear power",
+   "C": "JE/PWD/GS/II/24/24-A 15 [ P.T.O.",
+   "D": "JE/PWD/GS/II/24/24-A 16 T25-725×4"
   },
   "answer": "B",
   "answer_text": null,
@@ -2915,8 +2865,14 @@
   "subject": "",
   "topic": "",
   "subtopic": "",
-  "flags": [],
-  "images": [],
+  "flags": [
+   "match_unverified"
+  ],
+  "images": [
+   "images/APSC-JE-PWD-Mechanical-2024-GS-GE-JE-PWD-10-2024/q100.webp",
+   "images/APSC-JE-PWD-Mechanical-2024-GS-GE-JE-PWD-10-2024/q100-1.webp",
+   "images/APSC-JE-PWD-Mechanical-2024-GS-GE-JE-PWD-10-2024/q100-2.webp"
+  ],
   "in_site": true
  }
 ]

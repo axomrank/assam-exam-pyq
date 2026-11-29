@@ -1,12 +1,45 @@
 [
  {
+  "id": "APSC-Soil-Conservation-Ranger-2025-Forestry-PYQ-Soil-Con-Rngr-Q001",
+  "exam": "APSC-Soil-Conservation-Ranger",
+  "cycle": "2025",
+  "paper": "Forestry-PYQ-Soil-Con-Rngr",
+  "q_no": 1,
+  "context": null,
+  "question": "The height of standard timber bole is defined as",
+  "options": {
+   "A": "the height of the bole from the ground level up to the point having average diameter over bark 20 cm",
+   "B": "the height of the bole from the ground level up to the point having average diameter over bark 50 cm",
+   "C": "the height of the bole from the ground level up to the point having average diameter over bark 10 cm",
+   "D": "the height of the bole from the ground level up to the point having average diameter over bark 100 cm"
+  },
+  "answer": "A",
+  "answer_text": null,
+  "answer_note": null,
+  "answer_source": "official_provisional_key",
+  "has_visual": false,
+  "text_source": "ocr",
+  "page": 2,
+  "series": "A",
+  "subject": "",
+  "topic": "",
+  "subtopic": "",
+  "flags": [
+   "match_unverified"
+  ],
+  "images": [
+   "images/APSC-Soil-Conservation-Ranger-2025-Forestry-PYQ-Soil-Con-Rngr/q001.webp"
+  ],
+  "in_site": true
+ },
+ {
   "id": "APSC-Soil-Conservation-Ranger-2025-Forestry-PYQ-Soil-Con-Rngr-Q002",
   "exam": "APSC-Soil-Conservation-Ranger",
   "cycle": "2025",
   "paper": "Forestry-PYQ-Soil-Con-Rngr",
   "q_no": 2,
   "context": null,
-  "question": "What is the scientific/botanical\nname of broom grass?",
+  "question": "What is the scientific/botanical name of broom grass?",
   "options": {
    "A": "Thysanolaena maxima",
    "B": "Cymbopogon flexuosus",
@@ -29,13 +62,42 @@
   "in_site": true
  },
  {
+  "id": "APSC-Soil-Conservation-Ranger-2025-Forestry-PYQ-Soil-Con-Rngr-Q003",
+  "exam": "APSC-Soil-Conservation-Ranger",
+  "cycle": "2025",
+  "paper": "Forestry-PYQ-Soil-Con-Rngr",
+  "q_no": 3,
+  "context": null,
+  "question": "Vivipary phenomenon is generally found in which group of plants?",
+  "options": {
+   "A": "Bamboos",
+   "B": "Palms",
+   "C": "Gymnosperms",
+   "D": "Mangroves"
+  },
+  "answer": "D",
+  "answer_text": null,
+  "answer_note": null,
+  "answer_source": "official_provisional_key",
+  "has_visual": false,
+  "text_source": "ocr",
+  "page": 2,
+  "series": "A",
+  "subject": "",
+  "topic": "",
+  "subtopic": "",
+  "flags": [],
+  "images": [],
+  "in_site": true
+ },
+ {
   "id": "APSC-Soil-Conservation-Ranger-2025-Forestry-PYQ-Soil-Con-Rngr-Q004",
   "exam": "APSC-Soil-Conservation-Ranger",
   "cycle": "2025",
   "paper": "Forestry-PYQ-Soil-Con-Rngr",
   "q_no": 4,
   "context": null,
-  "question": "The term 'invasive alien species' is\nused in",
+  "question": "The term 'invasive alien species' is used in",
   "options": {
    "A": "species of organisms reaching on the earth from other planets",
    "B": "species introduced into places outside of its natural range",
@@ -64,12 +126,12 @@
   "paper": "Forestry-PYQ-Soil-Con-Rngr",
   "q_no": 5,
   "context": null,
-  "question": "Use of eraser, blade, chemical whitener fluid to rectify any response is prohibited.\nPlease ensure that the Test Booklet has the required number of pages (16) and 100 questions immediately after\nopening the Booklet. In case of any discrepancy, please report the same to the Invigilator.\nexamination.",
+  "question": "Antheraea assamensis in Assam is associated or related with",
   "options": {
-   "A": "",
-   "B": "",
-   "C": "",
-   "D": ""
+   "A": "apiculture",
+   "B": "aquaculture in wetlands",
+   "C": "lac cultivation",
+   "D": "sericulture"
   },
   "answer": "D",
   "answer_text": null,
@@ -77,18 +139,42 @@
   "answer_source": "official_provisional_key",
   "has_visual": false,
   "text_source": "ocr",
-  "page": 1,
+  "page": 2,
   "series": "A",
   "subject": "",
   "topic": "",
   "subtopic": "",
-  "flags": [
-   "options_incomplete",
-   "options_repeat"
-  ],
-  "images": [
-   "images/APSC-Soil-Conservation-Ranger-2025-Forestry-PYQ-Soil-Con-Rngr/q005.webp"
-  ],
+  "flags": [],
+  "images": [],
+  "in_site": true
+ },
+ {
+  "id": "APSC-Soil-Conservation-Ranger-2025-Forestry-PYQ-Soil-Con-Rngr-Q006",
+  "exam": "APSC-Soil-Conservation-Ranger",
+  "cycle": "2025",
+  "paper": "Forestry-PYQ-Soil-Con-Rngr",
+  "q_no": 6,
+  "context": null,
+  "question": "Name the State fruit of Assam.",
+  "options": {
+   "A": "Aonla (Indian Gooseberry)",
+   "B": "Outenga (Elephant Apple)",
+   "C": "Kaji Nemu (Assam Lemon)",
+   "D": "Thekera (Masor Tenga)"
+  },
+  "answer": "C",
+  "answer_text": null,
+  "answer_note": null,
+  "answer_source": "official_provisional_key",
+  "has_visual": false,
+  "text_source": "ocr",
+  "page": 2,
+  "series": "A",
+  "subject": "",
+  "topic": "",
+  "subtopic": "",
+  "flags": [],
+  "images": [],
   "in_site": true
  },
  {
@@ -98,12 +184,12 @@
   "paper": "Forestry-PYQ-Soil-Con-Rngr",
   "q_no": 7,
   "context": null,
-  "question": "No candidate shall leave the Examination Hall/Room without prior permission of the Supervisor/Invigilator. No\ncandidate shall be permitted to hand over his/her Answer-Sheet and leave the Examination Hall/Room before",
+  "question": "Which of the following has been notified as a Biodiversity Heritage Site (BHS) in Assam?",
   "options": {
-   "A": "",
-   "B": "",
-   "C": "",
-   "D": ""
+   "A": "Kaziranga",
+   "B": "Majuli",
+   "C": "Haflong",
+   "D": "Manas"
   },
   "answer": "B",
   "answer_text": null,
@@ -111,18 +197,13 @@
   "answer_source": "official_provisional_key",
   "has_visual": false,
   "text_source": "ocr",
-  "page": 1,
+  "page": 2,
   "series": "A",
   "subject": "",
   "topic": "",
   "subtopic": "",
-  "flags": [
-   "options_incomplete",
-   "options_repeat"
-  ],
-  "images": [
-   "images/APSC-Soil-Conservation-Ranger-2025-Forestry-PYQ-Soil-Con-Rngr/q007.webp"
-  ],
+  "flags": [],
+  "images": [],
   "in_site": true
  },
  {
@@ -132,7 +213,7 @@
   "paper": "Forestry-PYQ-Soil-Con-Rngr",
   "q_no": 8,
   "context": null,
-  "question": "'Eco-sensitive zone' of a protected\narea means",
+  "question": "'Eco-sensitive zone' of a protected area means",
   "options": {
    "A": "the core area of a national park or sanctuary",
    "B": "the area having habitation or village within a sanctuary",
@@ -161,12 +242,12 @@
   "paper": "Forestry-PYQ-Soil-Con-Rngr",
   "q_no": 9,
   "context": null,
-  "question": "of the candidate inside the Examination Hall/Room, even if on off mode, shall be liable for confiscation.\nNo candidate shall have in his/her possession inside the Examination Hall/Room any book, notebook or loose",
+  "question": "'Eco-sensitive zone' of a protected area is declared or notified under",
   "options": {
-   "A": "",
-   "B": "",
-   "C": "",
-   "D": ""
+   "A": "the Wildlife (Protection) Act, 1972",
+   "B": "the Biological Diversity Act, 2002",
+   "C": "the Environment (Protection) Act, 1986",
+   "D": "the Wildlife Protection Rules"
   },
   "answer": "C",
   "answer_text": null,
@@ -174,18 +255,13 @@
   "answer_source": "official_provisional_key",
   "has_visual": false,
   "text_source": "ocr",
-  "page": 1,
+  "page": 3,
   "series": "A",
   "subject": "",
   "topic": "",
   "subtopic": "",
-  "flags": [
-   "options_incomplete",
-   "options_repeat"
-  ],
-  "images": [
-   "images/APSC-Soil-Conservation-Ranger-2025-Forestry-PYQ-Soil-Con-Rngr/q009.webp"
-  ],
+  "flags": [],
+  "images": [],
   "in_site": true
  },
  {
@@ -195,12 +271,12 @@
   "paper": "Forestry-PYQ-Soil-Con-Rngr",
   "q_no": 10,
   "context": null,
-  "question": "paper, except his/her Admission Certificate and other connected papers permitted by the Commission.\nComplete silence must be observed in the Examination Hall/Room. No candidate shall copy from the paper of",
+  "question": "Pressler's formula is used to find out",
   "options": {
-   "A": "",
-   "B": "",
-   "C": "",
-   "D": ""
+   "A": "increment percentage of crop",
+   "B": "canopy density of crop",
+   "C": "growing stock of crop",
+   "D": "ge of crop"
   },
   "answer": "A",
   "answer_text": null,
@@ -208,18 +284,13 @@
   "answer_source": "official_provisional_key",
   "has_visual": false,
   "text_source": "ocr",
-  "page": 1,
+  "page": 3,
   "series": "A",
   "subject": "",
   "topic": "",
   "subtopic": "",
-  "flags": [
-   "options_incomplete",
-   "options_repeat"
-  ],
-  "images": [
-   "images/APSC-Soil-Conservation-Ranger-2025-Forestry-PYQ-Soil-Con-Rngr/q010.webp"
-  ],
+  "flags": [],
+  "images": [],
   "in_site": true
  },
  {
@@ -229,12 +300,12 @@
   "paper": "Forestry-PYQ-Soil-Con-Rngr",
   "q_no": 11,
   "context": null,
-  "question": "to obtain irregular assistance of any kind.",
+  "question": "The type of rotation which coincides with the natural lease of life of trees in a given site is known as",
   "options": {
-   "A": "",
-   "B": "",
-   "C": "",
-   "D": ""
+   "A": "silvicultural rotation",
+   "B": "physical rotation",
+   "C": "technical rotation",
+   "D": "rotation of the highest income"
   },
   "answer": "B",
   "answer_text": null,
@@ -242,18 +313,13 @@
   "answer_source": "official_provisional_key",
   "has_visual": false,
   "text_source": "ocr",
-  "page": 1,
+  "page": 3,
   "series": "A",
   "subject": "",
   "topic": "",
   "subtopic": "",
-  "flags": [
-   "options_incomplete",
-   "options_repeat"
-  ],
-  "images": [
-   "images/APSC-Soil-Conservation-Ranger-2025-Forestry-PYQ-Soil-Con-Rngr/q011.webp"
-  ],
+  "flags": [],
+  "images": [],
   "in_site": true
  },
  {
@@ -263,7 +329,7 @@
   "paper": "Forestry-PYQ-Soil-Con-Rngr",
   "q_no": 12,
   "context": null,
-  "question": "Which of the following poses a major\nthreat to Sal (Shorea robusta) forests\nin India, causing large-scale tree\nmortality and also damages felled\nlogs by feeding on heartwood?",
+  "question": "Which of the following poses a major threat to Sal (Shorea robusta) forests in India, causing large-scale tree mortality and also damages felled logs by feeding on heartwood?",
   "options": {
    "A": "Fomes badius",
    "B": "Eutectona machaeralis",
@@ -281,8 +347,12 @@
   "subject": "",
   "topic": "",
   "subtopic": "",
-  "flags": [],
-  "images": [],
+  "flags": [
+   "match_unverified"
+  ],
+  "images": [
+   "images/APSC-Soil-Conservation-Ranger-2025-Forestry-PYQ-Soil-Con-Rngr/q012.webp"
+  ],
   "in_site": true
  },
  {
@@ -292,12 +362,12 @@
   "paper": "Forestry-PYQ-Soil-Con-Rngr",
   "q_no": 13,
   "context": null,
-  "question": "fit.\nNo rough work is to be done on the OMR Answer-Sheet. You can do the rough work on the space provided in the\nTest Booklet.\nN.B. : There will be negative marking @ O·25 per 1 (one) mark against each wrong answer.\n/84-A\t[ No. of Questions : 100]\n1. The height of standard timber bole is\ndefined as\n(A) the height of the bole from the\nground level up to the point\nhaving average diameter over\nbark 20 cm\n(B) the height of the bole from the\nground level up to the point\nhaving average diameter over\nbark 50 cm\n(?) the height of the bole from the\nground level up to the point\nhaving average diameter over\nbark 10 cm\n(D) the height of the bole from the\nground level up to the point\nhaving average diameter over\nbark 100 cm\n2. What is the scientific/botanical\nname of broom grass?\n(A) Thysanolaena maxima\n(B) Cymbopogon flexuosus\n(C) Chrysopogon zizanioides\n(D) None of the above\n3. Vivipary phenomenon is generally\nfound in which group of plants?\n(A) Bamboos\n(Palms\n)Gymnosperms\nMangroves\nFRESY/CSR/03/26/84-A\t2\n4. The term 'invasive alien species' is\nused in\n(A) species of organisms reaching\non the earth from other planets\n(B) species introduced into places\noutside of its natural range\n(C) species of plants and animals\nfound very deep in the sea\n(D) species of organisms which are\nproduced by hybridization\n5. Antheraea assamensis in Assam is\nassociated or related with\n(A) apiculture\n(B) aquaculture in wetlands\n(C) lac cultivation\n(D) sericulture\n6. Name the State fruit of Assam.\n(A) Aonla (Indian Gooseberry)\n(?) Outenga (Elephant Apple)\n(C) Kaji Nemu (Assam Lemon)\n(D) Thekera (Masor Tenga)\n7. Which of the following has been\nnotified as a Biodiversity Heritage\nSite (BHS) in Assam?\n(?) Kaziranga\nMajuli\nHaflong\n)Manas\n8. 'Eco-sensitive zone' of a protected\narea means\n(A) the core area of a national park\nor sanctuary\n(B) the area having habitation or\nvillage within a sanctuary\n(C) the notified fragile area around\nthe national park or sanctuary\n(D) the area within national park\nor sanctuary where tourism\nactivities are allowed\n9. 'Eco-sensitive zone' of a protected\narea is declared or notified under\n(?) the Wildlife (Protection) Act,\n1972\n(the Biological Diversity Act,\n2002\n(C) the Environment (Protection)\nAct, 1986\n(D) the Wildlife Protection Rules\n10. Pressler's formula is used to find out\n(A) increment percentage of crop\n(B) canopy density of crop\n(?) growing stock of crop\n(age of crop\n11. The type of rotation which coincides\nwith the natural lease of life of trees\nin a given site is known as\n(A) silvicultural rotation\n(physical rotation\ntechnical rotation\n(D) rotation of the highest income\nFRESY/CSR/03/26/84-A\n12. Which of the following poses a major\nthreat to Sal (Shorea robusta) forests\nin India, causing large-scale tree\nmortality and also damages felled\nlogs by feeding on heartwood?",
+  "question": "The scientific name of Krishnasura' plant is",
   "options": {
-   "A": "Fomes badius",
-   "B": "Eutectona machaeralis",
-   "C": "Cryptorhynchus lapathi",
-   "D": "Hoplocerambyx spinicornis"
+   "A": "Gmelina arborea",
+   "B": "Delonix regia",
+   "C": "Bauhinia variegata",
+   "D": "Cassia fistula"
   },
   "answer": "B",
   "answer_text": null,
@@ -305,21 +375,13 @@
   "answer_source": "official_provisional_key",
   "has_visual": false,
   "text_source": "ocr",
-  "page": 1,
+  "page": 3,
   "series": "A",
   "subject": "",
   "topic": "",
   "subtopic": "",
-  "flags": [
-   "possibly_merged"
-  ],
-  "images": [
-   "images/APSC-Soil-Conservation-Ranger-2025-Forestry-PYQ-Soil-Con-Rngr/q013.webp",
-   "images/APSC-Soil-Conservation-Ranger-2025-Forestry-PYQ-Soil-Con-Rngr/q013-1.webp",
-   "images/APSC-Soil-Conservation-Ranger-2025-Forestry-PYQ-Soil-Con-Rngr/q013-2.webp",
-   "images/APSC-Soil-Conservation-Ranger-2025-Forestry-PYQ-Soil-Con-Rngr/q013-3.webp",
-   "images/APSC-Soil-Conservation-Ranger-2025-Forestry-PYQ-Soil-Con-Rngr/q013-4.webp"
-  ],
+  "flags": [],
+  "images": [],
   "in_site": true
  },
  {
@@ -329,7 +391,7 @@
   "paper": "Forestry-PYQ-Soil-Con-Rngr",
   "q_no": 14,
   "context": null,
-  "question": "The tree species found in Assam\nwhich produces oleoresin when it is\nwounded and subsequently infected\nby a fungus is",
+  "question": "The tree species found in Assam which produces oleoresin when it is wounded and subsequently infected by a fungus is",
   "options": {
    "A": "Dracaena cambodiana",
    "B": "Shorea robusta",
@@ -358,7 +420,7 @@
   "paper": "Forestry-PYQ-Soil-Con-Rngr",
   "q_no": 15,
   "context": null,
-  "question": "The tree species that produces red\nresin commonly called 'dragon's\nblood', which is used in traditional\nmedicines, is",
+  "question": "The tree species that produces red resin commonly called 'dragon's blood', which is used in traditional medicines, is",
   "options": {
    "A": "Canarium strictum",
    "B": "Dipterocarpus retusus",
@@ -416,12 +478,12 @@
   "paper": "Forestry-PYQ-Soil-Con-Rngr",
   "q_no": 17,
   "context": null,
-  "question": "Kyoto Protocol is an international\ntreaty linked to the\n)International Union for\nConservation of Nature (IUCN)\n(Convention on International\nTrade in Endangered Species of\nWild Fauna and Flora (CITES)\nUnited Nations Framework\nConvention on Climate Change\n(UNFCCC)\nInternational Treaty on Plant\nGenetic Resources for Food and\nAgriculture (ITPGRFA)",
+  "question": "Kyoto Protocol is an international treaty linked to the",
   "options": {
-   "A": "",
-   "B": "",
-   "C": "",
-   "D": ""
+   "A": "International Union for Conservation of Nature (IUCN)",
+   "B": "onvention on International Trade in Endangered Species of Wild Fauna and Flora (CITES)",
+   "C": "United Nations Framework Convention on Climate Change (UNFCCC)",
+   "D": "International Treaty on Plant Genetic Resources for Food and Agriculture (ITPGRFA)"
   },
   "answer": "C",
   "answer_text": null,
@@ -434,13 +496,8 @@
   "subject": "",
   "topic": "",
   "subtopic": "",
-  "flags": [
-   "options_incomplete",
-   "options_repeat"
-  ],
-  "images": [
-   "images/APSC-Soil-Conservation-Ranger-2025-Forestry-PYQ-Soil-Con-Rngr/q017.webp"
-  ],
+  "flags": [],
+  "images": [],
   "in_site": true
  },
  {
@@ -479,12 +536,12 @@
   "paper": "Forestry-PYQ-Soil-Con-Rngr",
   "q_no": 19,
   "context": null,
-  "question": "Golden Mahseer, an endangered\nspecies found in Assam also, is the\nState fish of which State?\nAssam\nrunachal Pradesh\nTripura\nMeghalaya\nFRESY/CSR/03/26/84-A\t4",
+  "question": "Golden Mahseer, an endangered species found in Assam also, is the State fish of which State?",
   "options": {
-   "A": "",
-   "B": "",
-   "C": "",
-   "D": ""
+   "A": "Assam",
+   "B": "runachal Pradesh",
+   "C": "Tripura",
+   "D": "Meghalaya"
   },
   "answer": "B",
   "answer_text": null,
@@ -497,13 +554,8 @@
   "subject": "",
   "topic": "",
   "subtopic": "",
-  "flags": [
-   "options_incomplete",
-   "options_repeat"
-  ],
-  "images": [
-   "images/APSC-Soil-Conservation-Ranger-2025-Forestry-PYQ-Soil-Con-Rngr/q019.webp"
-  ],
+  "flags": [],
+  "images": [],
   "in_site": true
  },
  {
@@ -513,7 +565,7 @@
   "paper": "Forestry-PYQ-Soil-Con-Rngr",
   "q_no": 20,
   "context": null,
-  "question": "Ecological state of a species being\nunique to a specific geographic\nlocation is known as",
+  "question": "Ecological state of a species being unique to a specific geographic location is known as",
   "options": {
    "A": "endemism",
    "B": "provincialism",
@@ -542,7 +594,7 @@
   "paper": "Forestry-PYQ-Soil-Con-Rngr",
   "q_no": 21,
   "context": null,
-  "question": "Nepenthes Khasiana (Pitcher Plant)\nis listed under which Schedule of the\nWildlife (Protection) Act, 1972 as\namended in 2022?",
+  "question": "Nepenthes Khasiana (Pitcher Plant) is listed under which Schedule of the Wildlife (Protection) Act, 1972 as amended in 2022?",
   "options": {
    "A": "Schedule I",
    "B": "Schedule II",
@@ -573,8 +625,8 @@
   "context": null,
   "question": "Compensatory afforestation means",
   "options": {
-   "A": "afforestation carried out by private companies as part of their corporate social responsi- bility",
-   "B": "afforestation done in lieu of diversion of forestland for non- forestry purposes",
+   "A": "afforestation carried out by private companies as part of their corporate social responsi-bility",
+   "B": "afforestation done in lieu of diversion of forestland for non-forestry purposes",
    "C": "massive afforestation carried out during Van Mahotsav",
    "D": "afforestation under externally funded scheme or project"
   },
@@ -600,7 +652,7 @@
   "paper": "Forestry-PYQ-Soil-Con-Rngr",
   "q_no": 23,
   "context": null,
-  "question": "Tree calipers are used for measure-\nment of",
+  "question": "Tree calipers are used for measurement of",
   "options": {
    "A": "height of trees",
    "B": "diameter of trees",
@@ -629,7 +681,7 @@
   "paper": "Forestry-PYQ-Soil-Con-Rngr",
   "q_no": 24,
   "context": null,
-  "question": "On sloping ground, the breast height\non a tree is marked",
+  "question": "On sloping ground, the breast height on a tree is marked",
   "options": {
    "A": "on the uphill side",
    "B": "on the downhill side",
@@ -658,7 +710,7 @@
   "paper": "Forestry-PYQ-Soil-Con-Rngr",
   "q_no": 25,
   "context": null,
-  "question": "The general appearance of a forest\ncommunity is known as",
+  "question": "The general appearance of a forest community is known as",
   "options": {
    "A": "phenology",
    "B": "morphology",
@@ -687,12 +739,12 @@
   "paper": "Forestry-PYQ-Soil-Con-Rngr",
   "q_no": 26,
   "context": null,
-  "question": "The leaves obtained from Diospyros\nmelanoxylon are used for\nplate making\nbidi making\nthatching huts\nmaking umbrella",
+  "question": "The leaves obtained from Diospyros melanoxylon are used for",
   "options": {
-   "A": "",
-   "B": "",
-   "C": "",
-   "D": ""
+   "A": "plate making",
+   "B": "bidi making",
+   "C": "thatching huts",
+   "D": "making umbrella"
   },
   "answer": "B",
   "answer_text": null,
@@ -705,13 +757,8 @@
   "subject": "",
   "topic": "",
   "subtopic": "",
-  "flags": [
-   "options_incomplete",
-   "options_repeat"
-  ],
-  "images": [
-   "images/APSC-Soil-Conservation-Ranger-2025-Forestry-PYQ-Soil-Con-Rngr/q026.webp"
-  ],
+  "flags": [],
+  "images": [],
   "in_site": true
  },
  {
@@ -721,12 +768,12 @@
   "paper": "Forestry-PYQ-Soil-Con-Rngr",
   "q_no": 27,
   "context": null,
-  "question": "Diplazium esculentum (Dhekia),\nwhich is also consumed as Sabji,\nbelongs to which division of plant\nkingdom?",
+  "question": "Diplazium esculentum (Dhekia), which is also consumed as Sabji, belongs to which division of plant kingdom?",
   "options": {
    "A": "Bryophyte",
    "B": "Pteridophyte",
    "C": "Angiosperm",
-   "D": "Gymnosperm FRESY/CSR/03/26/84-A"
+   "D": "Gymnosperm"
   },
   "answer": "B",
   "answer_text": null,
@@ -750,12 +797,12 @@
   "paper": "Forestry-PYQ-Soil-Con-Rngr",
   "q_no": 28,
   "context": null,
-  "question": "Cleaning operation is one of the\ntending operations, which means",
+  "question": "Cleaning operation is one of the tending operations, which means\n(A) removal of inferior growth including favoured species during early stage of a crop\n(B) removal or cutting back of all weeds in the seedling stage of a plantation () felling made in an immature plantation to improve growth and form of the trees ()sweeping the floor of plantation to remove the leaf litters\n29. Stick thinning is a kind of () ordinary thinning ()mechanical thinning crown thinning () advance thinning\n30. A tree can be killed slowly by ) pruning lopping girdling coppicing",
   "options": {
-   "A": "removal of inferior growth including favoured species during early stage of a crop",
-   "B": "removal or cutting back of all weeds in the seedling stage of a plantation",
-   "C": "felling made in an immature plantation to improve growth and form of the trees",
-   "D": "sweeping the floor of plantation to remove the leaf litters"
+   "A": "31. As per India State of Forest Report, 2023, which species has the maximum contribution in total volume in Indian forest?",
+   "B": "Tectona grandis Shorea robusta",
+   "C": "Terminalia tomentosa Pinus roxburghii",
+   "D": "5 [P.T.O."
   },
   "answer": "A",
   "answer_text": null,
@@ -768,8 +815,12 @@
   "subject": "",
   "topic": "",
   "subtopic": "",
-  "flags": [],
-  "images": [],
+  "flags": [
+   "match_unverified"
+  ],
+  "images": [
+   "images/APSC-Soil-Conservation-Ranger-2025-Forestry-PYQ-Soil-Con-Rngr/q028.webp"
+  ],
   "in_site": true
  },
  {
@@ -897,7 +948,7 @@
   "context": null,
   "question": "Synecology means",
   "options": {
-   "A": "the study of interaction between two or more species or populations with their environ- ment",
+   "A": "the study of interaction between two or more species or populations with their environment",
    "B": "the study of relationship between a single species or individual organism and its environment",
    "C": "the study of diversity of species, their relative abundance, growth, form, etc., in an ecosystem",
    "D": "the progressive development of ecosystem towards stable community"
@@ -929,7 +980,7 @@
    "A": "the progressive development of ecosystem towards a climax stage",
    "B": "the disruptor or disorder, characterized by a loss of balance and stability within an ecosystem",
    "C": "the ability of an ecosystem to maintain its overall stability and complexity in balanced state",
-   "D": "the region of transition between two ecosystems or biomes FRESY/CSR/03/26/84-A 6"
+   "D": "the region of transition between two ecosystems or biomes"
   },
   "answer": "C",
   "answer_text": null,
@@ -942,8 +993,12 @@
   "subject": "",
   "topic": "",
   "subtopic": "",
-  "flags": [],
-  "images": [],
+  "flags": [
+   "match_unverified"
+  ],
+  "images": [
+   "images/APSC-Soil-Conservation-Ranger-2025-Forestry-PYQ-Soil-Con-Rngr/q034.webp"
+  ],
   "in_site": true
  },
  {
@@ -953,7 +1008,7 @@
   "paper": "Forestry-PYQ-Soil-Con-Rngr",
   "q_no": 35,
   "context": null,
-  "question": "Rhynchostylis retusa (Kopou Phool)\nbelongs to which family?",
+  "question": "Rhynchostylis retusa (Kopou Phool) belongs to which family?",
   "options": {
    "A": "Dipterocarpaceae",
    "B": "Poaceae",
@@ -1011,7 +1066,7 @@
   "paper": "Forestry-PYQ-Soil-Con-Rngr",
   "q_no": 37,
   "context": null,
-  "question": "Which tree species does not bear\nred-coloured flowers?",
+  "question": "Which tree species does not bear red-coloured flowers?",
   "options": {
    "A": "Bombax ceiba",
    "B": "Delonix regia",
@@ -1040,7 +1095,7 @@
   "paper": "Forestry-PYQ-Soil-Con-Rngr",
   "q_no": 38,
   "context": null,
-  "question": "The genus Ficus (commonly known\nas figs) belongs to the family",
+  "question": "The genus Ficus (commonly known as figs) belongs to the family",
   "options": {
    "A": "Moraceae",
    "B": "Myrtaceae",
@@ -1073,7 +1128,7 @@
   "options": {
    "A": "removal of oxygen and carbon from the atmosphere and storage in a long-term pool",
    "B": "addition of carbon dioxide by different agents to atmosphere",
-   "C": "removal of carbon from the atmosphere and involves short- term storage",
+   "C": "removal of carbon from the atmosphere and involves short-term storage",
    "D": "removal of carbon from the atmosphere and storage in a long-term pool"
   },
   "answer": "D",
@@ -1098,7 +1153,7 @@
   "paper": "Forestry-PYQ-Soil-Con-Rngr",
   "q_no": 40,
   "context": null,
-  "question": "The forest type which covers\nmaximum forest area in India is",
+  "question": "The forest type which covers maximum forest area in India is",
   "options": {
    "A": "tropical dry deciduous forest",
    "B": "tropical moist deciduous forest",
@@ -1127,12 +1182,12 @@
   "paper": "Forestry-PYQ-Soil-Con-Rngr",
   "q_no": 41,
   "context": null,
-  "question": "Which of the following focuses on\nbiosafety to the CBD agreement,\nwhich aims to ensure the safe\nhandling, transport and use of living\nmodified organisms (LMOs)?",
+  "question": "Which of the following focuses on biosafety to the CBD agreement, which aims to ensure the safe handling, transport and use of living modified organisms (LMOs)?",
   "options": {
    "A": "Kyoto Protocol",
    "B": "Nagoya Protocol",
    "C": "Cartagena Protocol",
-   "D": "Montreal Protocol FRESY/CSR/03/26/84-A"
+   "D": "Montreal Protocol"
   },
   "answer": "C",
   "answer_text": null,
@@ -1156,7 +1211,7 @@
   "paper": "Forestry-PYQ-Soil-Con-Rngr",
   "q_no": 42,
   "context": null,
-  "question": "The 'Rain Forest Research Institute,\nJorhat' is a research institute under",
+  "question": "The 'Rain Forest Research Institute, Jorhat' is a research institute under",
   "options": {
    "A": "Assam Agricultural University, Jorhat",
    "B": "Indian Council of Forestry Research and Education (ICFRE), Dehradun",
@@ -1185,9 +1240,9 @@
   "paper": "Forestry-PYQ-Soil-Con-Rngr",
   "q_no": 43,
   "context": null,
-  "question": "In 'Hoppus rule' or 'quarter girth\nformula', used for volume calculation\nof logs, the value of π (pi) is taken as",
+  "question": "In 'Hoppus rule' or 'quarter girth formula', used for volume calculation of logs, the value of π (pi) is taken as",
   "options": {
-   "A": "3. 00",
+   "A": "3.00",
    "B": "3·14",
    "C": "3·74",
    "D": "4.00"
@@ -1214,7 +1269,7 @@
   "paper": "Forestry-PYQ-Soil-Con-Rngr",
   "q_no": 44,
   "context": null,
-  "question": "Diclofenac drug is mainly\nresponsible for the decline of",
+  "question": "Diclofenac drug is mainly responsible for the decline of",
   "options": {
    "A": "pigmy hog population",
    "B": "vulture population",
@@ -1243,7 +1298,7 @@
   "paper": "Forestry-PYQ-Soil-Con-Rngr",
   "q_no": 45,
   "context": null,
-  "question": "Which of the following is a part of\none of the Biosphere Reserves in\nAssam?",
+  "question": "Which of the following is a part of one of the Biosphere Reserves in Assam?",
   "options": {
    "A": "Orang National Park",
    "B": "Dibru-Saikhowa National Park",
@@ -1301,7 +1356,7 @@
   "paper": "Forestry-PYQ-Soil-Con-Rngr",
   "q_no": 47,
   "context": null,
-  "question": "The scientific name of Hollock tree\nspecies is",
+  "question": "The scientific name of Hollock tree species is",
   "options": {
    "A": "Dipterocarpus turbinatus",
    "B": "Dipterocarpus macrocarpus",
@@ -1330,12 +1385,12 @@
   "paper": "Forestry-PYQ-Soil-Con-Rngr",
   "q_no": 48,
   "context": null,
-  "question": "Which of the following animals is not\nan indigenous species to North-East\nIndia?",
+  "question": "Which of the following animals is not an indigenous species to North-East India?",
   "options": {
    "A": "Sangai",
    "B": "Binturong",
    "C": "Golden Langur",
-   "D": "Hippopotamus FRESY/CSR/03/26/84-A 8"
+   "D": "Hippopotamus"
   },
   "answer": "D",
   "answer_text": null,
@@ -1417,7 +1472,7 @@
   "paper": "Forestry-PYQ-Soil-Con-Rngr",
   "q_no": 51,
   "context": null,
-  "question": "The rotation in which a species\nyields the maximum material of a\ndesired size for economic conversion\nor for special use is",
+  "question": "The rotation in which a species yields the maximum material of a desired size for economic conversion or for special use is",
   "options": {
    "A": "economic rotation",
    "B": "physical rotation",
@@ -1446,7 +1501,7 @@
   "paper": "Forestry-PYQ-Soil-Con-Rngr",
   "q_no": 52,
   "context": null,
-  "question": "Heliotropic type of branching should\nbe preferred for",
+  "question": "Heliotropic type of branching should be preferred for",
   "options": {
    "A": "Canal planting",
    "B": "roadside planting",
@@ -1475,7 +1530,7 @@
   "paper": "Forestry-PYQ-Soil-Con-Rngr",
   "q_no": 53,
   "context": null,
-  "question": "The basal area of tree, and diameter\nover bark at anywhere along the bole\nof the tree is measured by which of\nthe following?",
+  "question": "The basal area of tree, and diameter over bark at anywhere along the bole of the tree is measured by which of the following?",
   "options": {
    "A": "Relaskop",
    "B": "Haga altimeter",
@@ -1533,7 +1588,7 @@
   "paper": "Forestry-PYQ-Soil-Con-Rngr",
   "q_no": 55,
   "context": null,
-  "question": "A part of an annual ring formed later\nin the growing season with dense\nand dark coloured wood is known\nas",
+  "question": "A part of an annual ring formed later in the growing season with dense and dark coloured wood is known as",
   "options": {
    "A": "early wood",
    "B": "heartwood",
@@ -1567,7 +1622,7 @@
    "A": "natural defect",
    "B": "seasoning defect",
    "C": "fungal defect",
-   "D": "defect due to conversion FRESY/CSR/03/26/84-A"
+   "D": "defect due to conversion"
   },
   "answer": "B",
   "answer_text": null,
@@ -1591,7 +1646,7 @@
   "paper": "Forestry-PYQ-Soil-Con-Rngr",
   "q_no": 57,
   "context": null,
-  "question": "The rounded-shaped and heavily\nlignified tracheids are present in",
+  "question": "The rounded-shaped and heavily lignified tracheids are present in",
   "options": {
    "A": "compression wood",
    "B": "tension wood",
@@ -1620,7 +1675,7 @@
   "paper": "Forestry-PYQ-Soil-Con-Rngr",
   "q_no": 58,
   "context": null,
-  "question": "Which primary pine species is\ncommercially used for obtaining\nresin in India?",
+  "question": "Which primary pine species is commercially used for obtaining resin in India?",
   "options": {
    "A": "Pinus roxburghii",
    "B": "Pinus gerardiana",
@@ -1678,12 +1733,12 @@
   "paper": "Forestry-PYQ-Soil-Con-Rngr",
   "q_no": 60,
   "context": null,
-  "question": "Which of the following tree species is\nindigenous to India?",
+  "question": "Which of the following tree species is indigenous to India?",
   "options": {
    "A": "Tectona grandis",
    "B": "Hevea brasiliensis",
    "C": "Callistemon viminalis",
-   "D": "q"
+   "D": "q ()"
   },
   "answer": "A",
   "answer_text": null,
@@ -1707,7 +1762,7 @@
   "paper": "Forestry-PYQ-Soil-Con-Rngr",
   "q_no": 61,
   "context": null,
-  "question": "The cyathium inflorescence is a\ncharacteristic feature of the family",
+  "question": "The cyathium inflorescence is a characteristic feature of the family",
   "options": {
    "A": "Moraceae",
    "B": "Euphorbiaceae",
@@ -1736,7 +1791,7 @@
   "paper": "Forestry-PYQ-Soil-Con-Rngr",
   "q_no": 62,
   "context": null,
-  "question": "The Biosphere Reserve 'Cold Desert'\nis located in",
+  "question": "The Biosphere Reserve 'Cold Desert' is located in",
   "options": {
    "A": "Meghalaya",
    "B": "Uttarakhand",
@@ -1765,12 +1820,12 @@
   "paper": "Forestry-PYQ-Soil-Con-Rngr",
   "q_no": 63,
   "context": null,
-  "question": "The common name of Pinus\nwallichiana is\nChir Pine\nBlue Pine\nKhasi Pine\n()Chilgoza Pine",
+  "question": "The common name of Pinus wallichiana is",
   "options": {
-   "A": "",
-   "B": "",
-   "C": "",
-   "D": ""
+   "A": "Chir Pine",
+   "B": "Blue Pine",
+   "C": "Khasi Pine",
+   "D": "Chilgoza Pine"
   },
   "answer": "B",
   "answer_text": null,
@@ -1783,13 +1838,8 @@
   "subject": "",
   "topic": "",
   "subtopic": "",
-  "flags": [
-   "options_incomplete",
-   "options_repeat"
-  ],
-  "images": [
-   "images/APSC-Soil-Conservation-Ranger-2025-Forestry-PYQ-Soil-Con-Rngr/q063.webp"
-  ],
+  "flags": [],
+  "images": [],
   "in_site": true
  },
  {
@@ -1799,12 +1849,12 @@
   "paper": "Forestry-PYQ-Soil-Con-Rngr",
   "q_no": 64,
   "context": null,
-  "question": "The short and more or less\nisodiametric sclereids are",
+  "question": "The short and more or less isodiametric sclereids are",
   "options": {
    "A": "Macrosclereids",
    "B": "Brachysclereids",
    "C": "Asterosclereids",
-   "D": "Osteosclereids FRESY/CSR/03/26/84-A 10"
+   "D": "Osteosclereids"
   },
   "answer": "B",
   "answer_text": null,
@@ -1828,7 +1878,7 @@
   "paper": "Forestry-PYQ-Soil-Con-Rngr",
   "q_no": 65,
   "context": null,
-  "question": "The primary supporting tissue of\ngrowing organs and mature\nherbaceous organs is",
+  "question": "The primary supporting tissue of growing organs and mature herbaceous organs is",
   "options": {
    "A": "collenchyma",
    "B": "sclerenchyma",
@@ -1915,12 +1965,12 @@
   "paper": "Forestry-PYQ-Soil-Con-Rngr",
   "q_no": 68,
   "context": null,
-  "question": "The conduction of water in vessels is\nreduced by the formation of\ndentations\n()tyloses\npits\nspiral thickenings",
+  "question": "The conduction of water in vessels is reduced by the formation of",
   "options": {
-   "A": "",
-   "B": "",
-   "C": "",
-   "D": ""
+   "A": "dentations",
+   "B": "tyloses",
+   "C": "pits",
+   "D": "spiral thickenings"
   },
   "answer": "B",
   "answer_text": null,
@@ -1933,13 +1983,8 @@
   "subject": "",
   "topic": "",
   "subtopic": "",
-  "flags": [
-   "options_incomplete",
-   "options_repeat"
-  ],
-  "images": [
-   "images/APSC-Soil-Conservation-Ranger-2025-Forestry-PYQ-Soil-Con-Rngr/q068.webp"
-  ],
+  "flags": [],
+  "images": [],
   "in_site": true
  },
  {
@@ -1949,7 +1994,7 @@
   "paper": "Forestry-PYQ-Soil-Con-Rngr",
   "q_no": 69,
   "context": null,
-  "question": "The process of movement of animals\nin response to light stimulus is",
+  "question": "The process of movement of animals in response to light stimulus is",
   "options": {
    "A": "locomotion",
    "B": "phototropism",
@@ -1978,7 +2023,7 @@
   "paper": "Forestry-PYQ-Soil-Con-Rngr",
   "q_no": 70,
   "context": null,
-  "question": "The genetically superior tree after\nprogeny testing is referred to as",
+  "question": "The genetically superior tree after progeny testing is referred to as",
   "options": {
    "A": "candidate tree",
    "B": "check tree",
@@ -2036,12 +2081,12 @@
   "paper": "Forestry-PYQ-Soil-Con-Rngr",
   "q_no": 72,
   "context": null,
-  "question": "A soil structure in which aggregates\nare compact, more or less round in\nshape and 6-25 mm in diameter is\ncalled",
+  "question": "A soil structure in which aggregates are compact, more or less round in shape and 6-25 mm in diameter is called",
   "options": {
    "A": "cloddy",
-   "B": "blocky",
+   "B": "locky",
    "C": "crumby",
-   "D": "granular FRESY/CSR/03/26/84-A"
+   "D": "granular"
   },
   "answer": "B",
   "answer_text": null,
@@ -2065,7 +2110,7 @@
   "paper": "Forestry-PYQ-Soil-Con-Rngr",
   "q_no": 73,
   "context": null,
-  "question": "The humus which is not mixed with\nmineral soil and forms a separate\nlayer is",
+  "question": "The humus which is not mixed with mineral soil and forms a separate layer is",
   "options": {
    "A": "raw humus",
    "B": "mild humus",
@@ -2094,11 +2139,11 @@
   "paper": "Forestry-PYQ-Soil-Con-Rngr",
   "q_no": 74,
   "context": null,
-  "question": "The stamens that are arranged in\ntwo whorls with outer whorl opposite\nto sepals and inner whorl opposite to\npetals, are called",
+  "question": "The stamens that are arranged in two whorls with outer whorl opposite to sepals and inner whorl opposite to petals, are called",
   "options": {
    "A": "didynamous",
    "B": "diplostemonous",
-   "C": "C)obdiplostemonous",
+   "C": "obdiplostemonous",
    "D": "diandrous"
   },
   "answer": "B",
@@ -2152,7 +2197,7 @@
   "paper": "Forestry-PYQ-Soil-Con-Rngr",
   "q_no": 76,
   "context": null,
-  "question": "A book entitled Glimpses of Indian\nEthnobotany was written by",
+  "question": "A book entitled Glimpses of Indian Ethnobotany was written by",
   "options": {
    "A": "R. K. Yadav",
    "B": "S. K. Jain",
@@ -2181,7 +2226,7 @@
   "paper": "Forestry-PYQ-Soil-Con-Rngr",
   "q_no": 77,
   "context": null,
-  "question": "Which of the following most\nprominent plants is used for the\ntreatment of fractured bone?",
+  "question": "Which of the following most prominent plants is used for the treatment of fractured bone?",
   "options": {
    "A": "Eclipta alba",
    "B": "Digitalis purpurea",
@@ -2210,7 +2255,7 @@
   "paper": "Forestry-PYQ-Soil-Con-Rngr",
   "q_no": 78,
   "context": null,
-  "question": "Which one of the following is a\nstandard sport goods timber?",
+  "question": "Which one of the following is a standard sport goods timber?",
   "options": {
    "A": "Mulberry",
    "B": "Juniper",
@@ -2239,12 +2284,12 @@
   "paper": "Forestry-PYQ-Soil-Con-Rngr",
   "q_no": 79,
   "context": null,
-  "question": "The 'Royal Botanical Garden' is\nlocated in\nKolkata\nKew\nSydney\nOslo",
+  "question": "The 'Royal Botanical Garden' is located in",
   "options": {
-   "A": "",
-   "B": "",
-   "C": "",
-   "D": ""
+   "A": "Kolkata",
+   "B": "Kew",
+   "C": "Sydney",
+   "D": "Oslo"
   },
   "answer": "B",
   "answer_text": null,
@@ -2257,13 +2302,8 @@
   "subject": "",
   "topic": "",
   "subtopic": "",
-  "flags": [
-   "options_incomplete",
-   "options_repeat"
-  ],
-  "images": [
-   "images/APSC-Soil-Conservation-Ranger-2025-Forestry-PYQ-Soil-Con-Rngr/q079.webp"
-  ],
+  "flags": [],
+  "images": [],
   "in_site": true
  },
  {
@@ -2273,12 +2313,12 @@
   "paper": "Forestry-PYQ-Soil-Con-Rngr",
   "q_no": 80,
   "context": null,
-  "question": "The word 'mensuration' is derived\nfrom the word 'mensura' which is a\nLatin word\nGreek word\nDutch word\nGerman word\nFRESY/CSR/03/26/84-A\t12",
+  "question": "The word 'mensuration' is derived from the word 'mensura' which is a",
   "options": {
-   "A": "",
-   "B": "",
-   "C": "",
-   "D": ""
+   "A": "Latin word",
+   "B": "Greek word",
+   "C": "Dutch word",
+   "D": "German word"
   },
   "answer": "A",
   "answer_text": null,
@@ -2291,13 +2331,8 @@
   "subject": "",
   "topic": "",
   "subtopic": "",
-  "flags": [
-   "options_incomplete",
-   "options_repeat"
-  ],
-  "images": [
-   "images/APSC-Soil-Conservation-Ranger-2025-Forestry-PYQ-Soil-Con-Rngr/q080.webp"
-  ],
+  "flags": [],
+  "images": [],
   "in_site": true
  },
  {
@@ -2307,7 +2342,7 @@
   "paper": "Forestry-PYQ-Soil-Con-Rngr",
   "q_no": 81,
   "context": null,
-  "question": "A tree is counted as a single tree if\nthe tree forks",
+  "question": "A tree is counted as a single tree if the tree forks",
   "options": {
    "A": "below breast height",
    "B": "at breast height",
@@ -2336,7 +2371,7 @@
   "paper": "Forestry-PYQ-Soil-Con-Rngr",
   "q_no": 82,
   "context": null,
-  "question": "If the ratio between the diameter and\ngirth of a tree is 0·3182, then the\ntree will be",
+  "question": "If the ratio between the diameter and girth of a tree is 0·3182, then the tree will be",
   "options": {
    "A": "elliptical",
    "B": "circular",
@@ -2365,7 +2400,7 @@
   "paper": "Forestry-PYQ-Soil-Con-Rngr",
   "q_no": 83,
   "context": null,
-  "question": "The artificial form factor in forestry\nis also commonly known as",
+  "question": "The artificial form factor in forestry is also commonly known as",
   "options": {
    "A": "absolute form factor",
    "B": "normal form factor",
@@ -2394,12 +2429,12 @@
   "paper": "Forestry-PYQ-Soil-Con-Rngr",
   "q_no": 84,
   "context": null,
-  "question": "Form class volume tables are based\non\ntwo variables\n(three variables\none variable\n(DBH",
+  "question": "Form class volume tables are based on",
   "options": {
-   "A": "",
-   "B": "",
-   "C": "",
-   "D": ""
+   "A": "two variables",
+   "B": "three variables",
+   "C": "one variable",
+   "D": "BH"
   },
   "answer": "B",
   "answer_text": null,
@@ -2412,13 +2447,8 @@
   "subject": "",
   "topic": "",
   "subtopic": "",
-  "flags": [
-   "options_incomplete",
-   "options_repeat"
-  ],
-  "images": [
-   "images/APSC-Soil-Conservation-Ranger-2025-Forestry-PYQ-Soil-Con-Rngr/q084.webp"
-  ],
+  "flags": [],
+  "images": [],
   "in_site": true
  },
  {
@@ -2428,12 +2458,12 @@
   "paper": "Forestry-PYQ-Soil-Con-Rngr",
   "q_no": 85,
   "context": null,
-  "question": "Trench layering is also known as\ntip layering\n()mound layering\nground layering\netiolation layering",
+  "question": "Trench layering is also known as",
   "options": {
-   "A": "",
-   "B": "",
-   "C": "",
-   "D": ""
+   "A": "tip layering",
+   "B": "mound layering",
+   "C": "ground layering",
+   "D": "etiolation layering"
   },
   "answer": "D",
   "answer_text": null,
@@ -2446,13 +2476,8 @@
   "subject": "",
   "topic": "",
   "subtopic": "",
-  "flags": [
-   "options_incomplete",
-   "options_repeat"
-  ],
-  "images": [
-   "images/APSC-Soil-Conservation-Ranger-2025-Forestry-PYQ-Soil-Con-Rngr/q085.webp"
-  ],
+  "flags": [],
+  "images": [],
   "in_site": true
  },
  {
@@ -2491,10 +2516,10 @@
   "paper": "Forestry-PYQ-Soil-Con-Rngr",
   "q_no": 87,
   "context": null,
-  "question": "An ecological process whereby a\nplant establishes itself in a new area\nfrom germination to reproduction is",
+  "question": "An ecological process whereby a plant establishes itself in a new area from germination to reproduction is",
   "options": {
    "A": "aggregates",
-   "B": "competition",
+   "B": "ompetition",
    "C": "ecesis",
    "D": "grouping"
   },
@@ -2520,12 +2545,12 @@
   "paper": "Forestry-PYQ-Soil-Con-Rngr",
   "q_no": 88,
   "context": null,
-  "question": "The species which are considered\nmore important in determining the\npresence of many other species in an\necosystem are called",
+  "question": "The species which are considered more important in determining the presence of many other species in an ecosystem are called",
   "options": {
    "A": "keystone species",
    "B": "indicator species",
    "C": "foundation species",
-   "D": "umbrella species FRESY/CSR/03/26/84-A"
+   "D": "umbrella species"
   },
   "answer": "A",
   "answer_text": null,
@@ -2549,7 +2574,7 @@
   "paper": "Forestry-PYQ-Soil-Con-Rngr",
   "q_no": 89,
   "context": null,
-  "question": "The abnormal and irregular\nshrinkage in heartwood is called",
+  "question": "The abnormal and irregular shrinkage in heartwood is called",
   "options": {
    "A": "honeycombing",
    "B": "checks",
@@ -2578,7 +2603,7 @@
   "paper": "Forestry-PYQ-Soil-Con-Rngr",
   "q_no": 90,
   "context": null,
-  "question": "According to IUCN, if an animal\nfaces high risk of extinction with\nreduction in population size >50% in\nlast ten years or three generations\nwhichever is longer, then it will be\nconsidered as",
+  "question": "According to IUCN, if an animal faces high risk of extinction with reduction in population size >50% in last ten years or three generations whichever is longer, then it will be considered as",
   "options": {
    "A": "endangered",
    "B": "vulnerable",
@@ -2607,7 +2632,7 @@
   "paper": "Forestry-PYQ-Soil-Con-Rngr",
   "q_no": 91,
   "context": null,
-  "question": "The term 'tannin' was introduced by\nSeguin in the year",
+  "question": "The term 'tannin' was introduced by Seguin in the year",
   "options": {
    "A": "1976",
    "B": "1796",
@@ -2636,7 +2661,7 @@
   "paper": "Forestry-PYQ-Soil-Con-Rngr",
   "q_no": 92,
   "context": null,
-  "question": "Which of the following international\norganizations was set up in 1973 to\ncontrol illegal export of wildlife and\nits products?",
+  "question": "Which of the following international organizations was set up in 1973 to control illegal export of wildlife and its products?",
   "options": {
    "A": "IUCN",
    "B": "CITES",
@@ -2694,12 +2719,12 @@
   "paper": "Forestry-PYQ-Soil-Con-Rngr",
   "q_no": 94,
   "context": null,
-  "question": "The forest worked under which of\nthe following systems will be more or\nless similar to natural forest?\nSelection system\n()Clear felling system\nUniform shelterwood system\noppice system",
+  "question": "The forest worked under which of the following systems will be more or less similar to natural forest?",
   "options": {
-   "A": "",
-   "B": "",
-   "C": "",
-   "D": ""
+   "A": "Selection system",
+   "B": "Clear felling system",
+   "C": "Uniform shelterwood system",
+   "D": "oppice system"
   },
   "answer": "A",
   "answer_text": null,
@@ -2712,13 +2737,8 @@
   "subject": "",
   "topic": "",
   "subtopic": "",
-  "flags": [
-   "options_incomplete",
-   "options_repeat"
-  ],
-  "images": [
-   "images/APSC-Soil-Conservation-Ranger-2025-Forestry-PYQ-Soil-Con-Rngr/q094.webp"
-  ],
+  "flags": [],
+  "images": [],
   "in_site": true
  },
  {
@@ -2728,7 +2748,7 @@
   "paper": "Forestry-PYQ-Soil-Con-Rngr",
   "q_no": 95,
   "context": null,
-  "question": "Primarily, which part of the broom\ngrass is used for sweeping?",
+  "question": "Primarily, which part of the broom grass is used for sweeping?",
   "options": {
    "A": "Tender stem",
    "B": "Leaves",
@@ -2757,12 +2777,12 @@
   "paper": "Forestry-PYQ-Soil-Con-Rngr",
   "q_no": 96,
   "context": null,
-  "question": "The important tool in the form of a\nwritten document for management of\nforests in territorial divisions is\nknown as",
+  "question": "The important tool in the form of a written document for management of forests in territorial divisions is known as",
   "options": {
    "A": "management plan",
    "B": "working scheme",
    "C": "microplan",
-   "D": "working plan FRESY/CSR/03/26/84-A 14"
+   "D": "working plan"
   },
   "answer": "D",
   "answer_text": null,
@@ -2786,7 +2806,7 @@
   "paper": "Forestry-PYQ-Soil-Con-Rngr",
   "q_no": 97,
   "context": null,
-  "question": "A piece of plant tissue used to\ninitiate a culture is called",
+  "question": "A piece of plant tissue used to initiate a culture is called",
   "options": {
    "A": "tissue",
    "B": "explant",
@@ -2844,7 +2864,7 @@
   "paper": "Forestry-PYQ-Soil-Con-Rngr",
   "q_no": 99,
   "context": null,
-  "question": "Which of the following primate\nspecies is not found in Hollongapar\nGibbon Wildlife Sanctuary?",
+  "question": "Which of the following primate species is not found in Hollongapar Gibbon Wildlife Sanctuary?",
   "options": {
    "A": "Pig-tailed macaque",
    "B": "Golden langur",
@@ -2873,12 +2893,12 @@
   "paper": "Forestry-PYQ-Soil-Con-Rngr",
   "q_no": 100,
   "context": null,
-  "question": "The data used to represent the\nfeatures on ground by a grid of cells\n(pixels) in GIS, where each cell\ncontains a value is called",
+  "question": "The data used to represent the features on ground by a grid of cells (pixels) in GIS, where each cell contains a value is called\n(A) raster data\n(vector data",
   "options": {
-   "A": "raster data",
-   "B": "vector data",
-   "C": "attribute data",
-   "D": "None of the above FRESY/CSR/03/26/84-A 15 SEAL FRESY/CSR/03/26/84-A 16 26T-725×4"
+   "A": "attribute data",
+   "B": "None of the above",
+   "C": "FRESY/CSR/03/26/84-A 15 [ P.T.O.",
+   "D": "FRESY/CSR/03/26/84-A 16 26T-725×4"
   },
   "answer": "A",
   "answer_text": null,
@@ -2891,8 +2911,14 @@
   "subject": "",
   "topic": "",
   "subtopic": "",
-  "flags": [],
-  "images": [],
+  "flags": [
+   "match_unverified"
+  ],
+  "images": [
+   "images/APSC-Soil-Conservation-Ranger-2025-Forestry-PYQ-Soil-Con-Rngr/q100.webp",
+   "images/APSC-Soil-Conservation-Ranger-2025-Forestry-PYQ-Soil-Con-Rngr/q100-1.webp",
+   "images/APSC-Soil-Conservation-Ranger-2025-Forestry-PYQ-Soil-Con-Rngr/q100-2.webp"
+  ],
   "in_site": true
  }
 ]

@@ -1,17 +1,46 @@
 [
  {
-  "id": "APSC-Agricultural-Development-Officer-2025-Exam-Paper-ADO-GS-ADVT-09-25-Q004",
+  "id": "APSC-Agricultural-Development-Officer-2025-Exam-Paper-ADO-GS-ADVT-09-25-Q001",
   "exam": "APSC-Agricultural-Development-Officer",
   "cycle": "2025",
   "paper": "Exam-Paper-ADO-GS-ADVT-09-25",
-  "q_no": 4,
+  "q_no": 1,
   "context": null,
-  "question": "",
+  "question": "Consider the following statements :\n(i) The Preamble to the Indian Constitution is enforceable in a court of law.",
   "options": {
-   "A": "",
-   "B": "",
-   "C": "",
-   "D": ""
+   "A": "ii) The Preamble declares India to be a Sovereign, Socialist, Secular and Democratic Republic. Which of the statements given above is/are correct?",
+   "B": "Both (i) and (i)",
+   "C": "Only (i) Only (ii)",
+   "D": "Neither (i) nor (ii)"
+  },
+  "answer": "C",
+  "answer_text": null,
+  "answer_note": null,
+  "answer_source": "official_provisional_key",
+  "has_visual": false,
+  "text_source": "ocr",
+  "page": 2,
+  "series": "A",
+  "subject": "",
+  "topic": "",
+  "subtopic": "",
+  "flags": [],
+  "images": [],
+  "in_site": true
+ },
+ {
+  "id": "APSC-Agricultural-Development-Officer-2025-Exam-Paper-ADO-GS-ADVT-09-25-Q002",
+  "exam": "APSC-Agricultural-Development-Officer",
+  "cycle": "2025",
+  "paper": "Exam-Paper-ADO-GS-ADVT-09-25",
+  "q_no": 2,
+  "context": null,
+  "question": "Match the following Books in List—I with their Authors in List—II :\nList-I (Books):\n  a. Pharingbore Bator 1. Apurba Kumar Katha Jane\n  b. Bhool Satya\n  c. Iyat Ekhon Aranya Asil\n  d. Bengsata\nList-II (Authors):\n  Saikia\n  2. Manoj Kumar Goswami\n  3. Sameer Tanti\n  4. Anuradha Sharma Pujari\nSelect the correct answer using the codes given below.",
+  "options": {
+   "A": "a b c d 3 2 4 1",
+   "B": "a b c d 2 3 1 4",
+   "C": "a b c d 1 4 3 2",
+   "D": "b c d 4 1 2 3"
   },
   "answer": "A",
   "answer_text": null,
@@ -19,18 +48,81 @@
   "answer_source": "official_provisional_key",
   "has_visual": false,
   "text_source": "ocr",
-  "page": 1,
+  "page": 2,
+  "series": "A",
+  "subject": "",
+  "topic": "",
+  "subtopic": "",
+  "match": true,
+  "flags": [
+   "match_unverified"
+  ],
+  "images": [
+   "images/APSC-Agricultural-Development-Officer-2025-Exam-Paper-ADO-GS-ADVT-09-25/q002.webp"
+  ],
+  "in_site": true
+ },
+ {
+  "id": "APSC-Agricultural-Development-Officer-2025-Exam-Paper-ADO-GS-ADVT-09-25-Q003",
+  "exam": "APSC-Agricultural-Development-Officer",
+  "cycle": "2025",
+  "paper": "Exam-Paper-ADO-GS-ADVT-09-25",
+  "q_no": 3,
+  "context": null,
+  "question": "With reference to the Gupta period, consider the following statements :\n(i) The Gupta period is considered as the Golden Age of India.\n(ii) Kalidasa was a court poet of Samudragupta.\n(ii) The Iron Pillar at Mehrauli belongs to the Gupta era.\n(iv) Fa-Hien visited India during the reign of Chandragupta I.\nSelect the correct statements using the codes given below.",
+  "options": {
+   "A": "Only (i) and (ii)",
+   "B": "Only (ii), (ii) and (iv)",
+   "C": "Only (i), (ii) and (iv)",
+   "D": "Only (i) and (ii)"
+  },
+  "answer": "D",
+  "answer_text": null,
+  "answer_note": null,
+  "answer_source": "official_provisional_key",
+  "has_visual": false,
+  "text_source": "ocr",
+  "page": 2,
   "series": "A",
   "subject": "",
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete",
-   "options_repeat",
-   "question_short"
+   "options_repeat"
   ],
+  "images": [
+   "images/APSC-Agricultural-Development-Officer-2025-Exam-Paper-ADO-GS-ADVT-09-25/q003.webp"
+  ],
+  "in_site": true
+ },
+ {
+  "id": "APSC-Agricultural-Development-Officer-2025-Exam-Paper-ADO-GS-ADVT-09-25-Q004",
+  "exam": "APSC-Agricultural-Development-Officer",
+  "cycle": "2025",
+  "paper": "Exam-Paper-ADO-GS-ADVT-09-25",
+  "q_no": 4,
+  "context": null,
+  "question": "The Centre launched a coin of 75 to mark the occasion of the inauguration of the New Parliament House. What was the date?",
+  "options": {
+   "A": "May 28, 2023",
+   "B": "May 28, 2024",
+   "C": "June 30, 2023",
+   "D": "August 15, 2023"
+  },
+  "answer": "A",
+  "answer_text": null,
+  "answer_note": null,
+  "answer_source": "official_provisional_key",
+  "has_visual": false,
+  "text_source": "ocr",
+  "page": 2,
+  "series": "A",
+  "subject": "",
+  "topic": "",
+  "subtopic": "",
+  "flags": [],
   "images": [],
-  "in_site": false
+  "in_site": true
  },
  {
   "id": "APSC-Agricultural-Development-Officer-2025-Exam-Paper-ADO-GS-ADVT-09-25-Q005",
@@ -39,12 +131,12 @@
   "paper": "Exam-Paper-ADO-GS-ADVT-09-25",
   "q_no": 5,
   "context": null,
-  "question": "Use of eraser, blade, chemical whitener fluid to rectify any response is prohibited.\nPlease ensure that the Test Booklet has the required number of pages (24) and 100 questions immediately after",
+  "question": "India's first reading lounge was constructed at",
   "options": {
-   "A": "",
-   "B": "",
-   "C": "",
-   "D": ""
+   "A": "Gopinath Bardoloi International Airport",
+   "B": "New Delhi International Airport",
+   "C": "Bangalore International Airport",
+   "D": "Lal Bahadur Shastri Inter-national Airport, Varanasi"
   },
   "answer": "D",
   "answer_text": null,
@@ -52,18 +144,13 @@
   "answer_source": "official_provisional_key",
   "has_visual": false,
   "text_source": "ocr",
-  "page": 1,
+  "page": 3,
   "series": "A",
   "subject": "",
   "topic": "",
   "subtopic": "",
-  "flags": [
-   "options_incomplete",
-   "options_repeat"
-  ],
-  "images": [
-   "images/APSC-Agricultural-Development-Officer-2025-Exam-Paper-ADO-GS-ADVT-09-25/q005.webp"
-  ],
+  "flags": [],
+  "images": [],
   "in_site": true
  },
  {
@@ -73,12 +160,12 @@
   "paper": "Exam-Paper-ADO-GS-ADVT-09-25",
   "q_no": 6,
   "context": null,
-  "question": "opening the Booklet. In case of any discrepancy, please report the same to the Invigilator.\nNo candidate shall be admitted to the Examination Hall/Room 20 minutes after the commencement of the\nexamination.",
+  "question": "Which of the following State symbols is/are incorrectly matched?\n(i) Mizoram : State animal, Red Panda\n(ii) Arunachal : State flower, Pradesh Foxtail Orchid\n(iii) Karnataka : State tree, Sandalwood\n(iv) West Bengal : State bird, White-throated Kingfisher\nSelect the correct answer using the\ncodes given below.",
   "options": {
-   "A": "",
-   "B": "",
-   "C": "",
-   "D": ""
+   "A": "Only (i)",
+   "B": "Only (ii) and (iii)",
+   "C": "Only (i) and (iv)",
+   "D": "Only (i) and (ii)"
   },
   "answer": "A",
   "answer_text": null,
@@ -86,18 +173,13 @@
   "answer_source": "official_provisional_key",
   "has_visual": false,
   "text_source": "ocr",
-  "page": 1,
+  "page": 3,
   "series": "A",
   "subject": "",
   "topic": "",
   "subtopic": "",
-  "flags": [
-   "options_incomplete",
-   "options_repeat"
-  ],
-  "images": [
-   "images/APSC-Agricultural-Development-Officer-2025-Exam-Paper-ADO-GS-ADVT-09-25/q006.webp"
-  ],
+  "flags": [],
+  "images": [],
   "in_site": true
  },
  {
@@ -107,12 +189,12 @@
   "paper": "Exam-Paper-ADO-GS-ADVT-09-25",
   "q_no": 7,
   "context": null,
-  "question": "No candidate shall leave the Examination Hall/Room without prior permission of the Supervisor/Invigilator. No\ncandidate shall be permitted to hand over his/her Answer-Sheet and leave the Examination Hall/Room before",
+  "question": "Consider the following about the Mukhya Mantri Sva-Niyojan Yojana (MMSNY) launched in 2023 :\n(i) It provides 22 lakhs as one-time capital grant to support self-employment.\n(ii) Only urban unemployed youths are eligible under this scheme.\n(iii The applicant of this scheme must be from Assam and belong to the age group of 1845.\n(iv) The scheme is open only to women entrepreneurs.\nWhich of the above are correct?",
   "options": {
-   "A": "",
-   "B": "",
-   "C": "",
-   "D": ""
+   "A": "Only (i) and (ii)",
+   "B": "Only (i) and (iii)",
+   "C": "Only (ii) and (iv)",
+   "D": "Only (i), (iii) and (iv)"
   },
   "answer": "B",
   "answer_text": null,
@@ -120,18 +202,13 @@
   "answer_source": "official_provisional_key",
   "has_visual": false,
   "text_source": "ocr",
-  "page": 1,
+  "page": 3,
   "series": "A",
   "subject": "",
   "topic": "",
   "subtopic": "",
-  "flags": [
-   "options_incomplete",
-   "options_repeat"
-  ],
-  "images": [
-   "images/APSC-Agricultural-Development-Officer-2025-Exam-Paper-ADO-GS-ADVT-09-25/q007.webp"
-  ],
+  "flags": [],
+  "images": [],
   "in_site": true
  },
  {
@@ -141,12 +218,12 @@
   "paper": "Exam-Paper-ADO-GS-ADVT-09-25",
   "q_no": 8,
   "context": null,
-  "question": "expiry of the full time allotted for each paper.\nNo Mobile Phone, Electronic Communication Device, etc., are allowed to be carried inside the Examination\nHall/Room by the candidates. Any Mobile Phone, Electronic Communication Device, etc., found in possession\nof the candidate inside the Examination Hall/Room, even if on off mode, shall be liable for confiscation.",
+  "question": "The world's first Asian King Vulture Conservation and Breeding Centre is situated in",
   "options": {
-   "A": "",
-   "B": "",
-   "C": "",
-   "D": ""
+   "A": "Uttar Pradesh",
+   "B": "Bihar",
+   "C": "ssam",
+   "D": "Madhya Pradesh"
   },
   "answer": "A",
   "answer_text": null,
@@ -154,18 +231,13 @@
   "answer_source": "official_provisional_key",
   "has_visual": false,
   "text_source": "ocr",
-  "page": 1,
+  "page": 3,
   "series": "A",
   "subject": "",
   "topic": "",
   "subtopic": "",
-  "flags": [
-   "options_incomplete",
-   "options_repeat"
-  ],
-  "images": [
-   "images/APSC-Agricultural-Development-Officer-2025-Exam-Paper-ADO-GS-ADVT-09-25/q008.webp"
-  ],
+  "flags": [],
+  "images": [],
   "in_site": true
  },
  {
@@ -175,12 +247,12 @@
   "paper": "Exam-Paper-ADO-GS-ADVT-09-25",
   "q_no": 9,
   "context": null,
-  "question": "",
+  "question": "'Operation Kaveri' is related with",
   "options": {
-   "A": "",
-   "B": "",
-   "C": "",
-   "D": ""
+   "A": "sharing of water",
+   "B": "evacuation of victims from Sudan",
+   "C": "river water dispute",
+   "D": "irrigation facilities"
   },
   "answer": "B",
   "answer_text": null,
@@ -188,19 +260,13 @@
   "answer_source": "official_provisional_key",
   "has_visual": false,
   "text_source": "ocr",
-  "page": 1,
+  "page": 4,
   "series": "A",
   "subject": "",
   "topic": "",
   "subtopic": "",
-  "flags": [
-   "options_incomplete",
-   "options_repeat",
-   "question_short"
-  ],
-  "images": [
-   "images/APSC-Agricultural-Development-Officer-2025-Exam-Paper-ADO-GS-ADVT-09-25/q009.webp"
-  ],
+  "flags": [],
+  "images": [],
   "in_site": true
  },
  {
@@ -210,12 +276,12 @@
   "paper": "Exam-Paper-ADO-GS-ADVT-09-25",
   "q_no": 10,
   "context": null,
-  "question": "paper, except his/her Admission Certificate and other connected papers permitted by the Commission.\nComplete silence must be observed in the Examination Hall/Room. No candidate shall copy from the paper of\nany other candidate, or permit his/her own paper to be copied, or give, or attempt to give, or obtain, or attempt",
+  "question": "100 commemorative coin for the 100th episode of 'Mann Ki Baat' was minted on",
   "options": {
-   "A": "",
-   "B": "",
-   "C": "",
-   "D": ""
+   "A": "April 21, 2023",
+   "B": "pril 25, 2023",
+   "C": "July 30, 2023",
+   "D": "October 15, 2023"
   },
   "answer": "A",
   "answer_text": null,
@@ -223,18 +289,13 @@
   "answer_source": "official_provisional_key",
   "has_visual": false,
   "text_source": "ocr",
-  "page": 1,
+  "page": 4,
   "series": "A",
   "subject": "",
   "topic": "",
   "subtopic": "",
-  "flags": [
-   "options_incomplete",
-   "options_repeat"
-  ],
-  "images": [
-   "images/APSC-Agricultural-Development-Officer-2025-Exam-Paper-ADO-GS-ADVT-09-25/q010.webp"
-  ],
+  "flags": [],
+  "images": [],
   "in_site": true
  },
  {
@@ -244,12 +305,12 @@
   "paper": "Exam-Paper-ADO-GS-ADVT-09-25",
   "q_no": 11,
   "context": null,
-  "question": "to obtain irregular assistance of any kind.",
+  "question": "Match the following Ancient/ Archaeological Sites of India in\nList-I with the States where these are located in List—II : List-I (Ancient/Archaeological Sites of India):\n  a. Harappa\n  b. Lothal\n  c. Kalibangan\n  d. Hampi\nList-II (States):\n  1. Rajasthan\n  2. Karnataka\n  3. Punjab (Pakistan)\n  4. Gujarat\nSelect the correct answer using the codes given below.",
   "options": {
-   "A": "",
-   "B": "",
-   "C": "",
-   "D": ""
+   "A": "a-3, b-2, c-1, d-4",
+   "B": "a-3, b-2, c-4, d-1",
+   "C": "a-1, b-4, c-3, d-2",
+   "D": "a-3, b-4, c-1, d-2"
   },
   "answer": "D",
   "answer_text": null,
@@ -257,18 +318,14 @@
   "answer_source": "official_provisional_key",
   "has_visual": false,
   "text_source": "ocr",
-  "page": 1,
+  "page": 4,
   "series": "A",
   "subject": "",
   "topic": "",
   "subtopic": "",
-  "flags": [
-   "options_incomplete",
-   "options_repeat"
-  ],
-  "images": [
-   "images/APSC-Agricultural-Development-Officer-2025-Exam-Paper-ADO-GS-ADVT-09-25/q011.webp"
-  ],
+  "match": true,
+  "flags": [],
+  "images": [],
   "in_site": true
  },
  {
@@ -278,12 +335,12 @@
   "paper": "Exam-Paper-ADO-GS-ADVT-09-25",
   "q_no": 12,
   "context": null,
-  "question": "This Test Booklet can be carried with you after answering the questions in the prescribed Answer-Sheet.\nNoncompliance with any of the above instructions will render a candidate liable to penalty as may be deemed",
+  "question": "How many types of Emergencies have been visualized in the Constitution of India?",
   "options": {
-   "A": "",
-   "B": "",
-   "C": "",
-   "D": ""
+   "A": "Four",
+   "B": "Three",
+   "C": "One",
+   "D": "Two"
   },
   "answer": "B",
   "answer_text": null,
@@ -291,18 +348,13 @@
   "answer_source": "official_provisional_key",
   "has_visual": false,
   "text_source": "ocr",
-  "page": 1,
+  "page": 4,
   "series": "A",
   "subject": "",
   "topic": "",
   "subtopic": "",
-  "flags": [
-   "options_incomplete",
-   "options_repeat"
-  ],
-  "images": [
-   "images/APSC-Agricultural-Development-Officer-2025-Exam-Paper-ADO-GS-ADVT-09-25/q012.webp"
-  ],
+  "flags": [],
+  "images": [],
   "in_site": true
  },
  {
@@ -312,12 +364,12 @@
   "paper": "Exam-Paper-ADO-GS-ADVT-09-25",
   "q_no": 13,
   "context": null,
-  "question": "fit.\nNo rough work is to be done on the OMR Answer-Sheet. You can do the rough work on the space provided in the\nTest Booklet.\nN.B. : There will be negative marking @ O·25 per 1 (one) mark against each wrong answer.\n/11-A\t[ No. of Questions : 100]\n1. Consider the following statements :\n(i) The Preamble to the Indian\nConstitution is enforceable in a\ncourt of law.\n(ii) The Preamble declares India to\nbe a Sovereign, Socialist, Secular\nand Democratic Republic.\nWhich of the statements given above\nis/are correct?\nBoth (i) and (i)\n(Only (i)\nOnly (ii)\n(Neither (i) nor (ii)\n2. Match the following Books in List—I\nwith their Authors in List—II :\nList—I\tList-II\n(B) ooks)\t(Authors)\na. Pharingbore Bator 1. Apurba Kumar\nKatha Jane\tSaikia\nb. Bhool Satya\t2. Manoj Kumar\nGoswami\nc. Iyat Ekhon\t3. Sameer Tanti\nAranya Asil\nd. Bengsata\t4. Anuradha\nSharma Pujari\nSelect the correct answer using the\ncodes given below.\n(A) a b c d\n3 2 4 1\n(B) a b c d\n2 3 1 4\n(C) a b c d\n1 4 3 2\n(D)\tb c d\n4 1 2 3\nDAO/SG/I/25/7/11-A\n3. With reference to the Gupta period,\nconsider the following statements :\n(i) The Gupta period is considered\nas the Golden Age of India.\n(ii) Kalidasa was a court poet of\nSamudragupta.\n(ii) The Iron Pillar at Mehrauli\nbelongs to the Gupta era.\n(iv) Fa-Hien visited India during the\nreign of Chandragupta I.\nSelect the correct statements using\nthe codes given below.\n(A) Only (i) and (ii)\n(?) (Only (ii), (ii) and (iv)\n(?) Only (i), (ii) and (iv)\n(Only (i) and (ii)\n4. The Centre launched a coin of 75\nto mark the occasion of the\ninauguration of the New Parliament\nHouse. What was the date?\nMay 28, 2023\nMay 28, 2024\nJune 30, 2023\n(D) August 15, 2023\n5. India's first reading lounge was\nconstructed at\n(A) Gopinath Bardoloi International\nAirport\n(B) New Delhi International Airport\n(C) Bangalore International Airport\n(D) Lal Bahadur Shastri Inter-\nnational Airport, Varanasi\n6. Which of the following State symbols\nis/are incorrectly matched?\n(i) Mizoram : State animal,\nRed Panda\n(ii) Arunachal : State flower,\nPradesh\tFoxtail Orchid\n(iii) Karnataka : State tree,\nSandalwood\n(iv) West Bengal : State bird,\nWhite-throated\nKingfisher\nSelect the correct answer using the\ncodes given below.\n(A) Only (i)\nOnly (ii) and (iii)\nOnly (i) and (iv)\nOnly (i) and (ii)\nDAO/SG/I/25/7/11-A\t3\n7. Consider the following about the\nMukhya Mantri Sva-Niyojan Yojana\n(MMSNY) launched in 2023 :\n(i) It provides 22 lakhs as one-\ntime capital grant to support\nself-employment.\n(ii) Only urban unemployed youths\nare eligible under this scheme.\n(iii The applicant of this scheme\nmust be from Assam and\nbelong to the age group of\n1845.\n(iv) The scheme is open only to\nwomen entrepreneurs.\nWhich of the above are correct?\n(A) Only (i) and (ii)\n(Only (i) and (iii)\n)Only (ii) and (iv)\nOnly (i), (iii) and (iv)\n8. The world's first Asian King Vulture\nConservation and Breeding Centre is\nsituated in\n(A) Uttar Pradesh\n(B) Bihar\n(Assam\n(D) Madhya Pradesh\n9. 'Operation Kaveri' is related with\nsharing of water\n(evacuation of victims from\nSudan\nriver water dispute\n(irrigation facilities\n10. 100 commemorative coin for the\n100th episode of 'Mann Ki Baat' was\nminted on\nApril 21, 2023\n(A) pril 25, 2023\nJuly 30, 2023\n(DOctober 15, 2023\n(?) 11. Match the following Ancient/\nArchaeological Sites of India in\nList—I with the States where these\nare located in List—II :\nList—I\tList—II\n(A) ncient/Archaeological\t(States)\nSites of India)\n(?) a. Harappa\t1. Rajasthan\nb. Lothal\t2. Karnataka\nc. Kalibangan\t3. Punjab\n(Pakistan)\nd. Hampi\t4. Gujarat\nDAO/SG/I/25/7/11-A\nSelect the correct answer using the\ncodes given below.\n(A) a b c d\n3 2 1 4\n(B) a b c d\n3 2 4 1\n(C) a b c d\n1 4 3 2\n(D) a b c d\n3 4 1 2\n12. How many types of Emergencies\nhave been visualized in the\nConstitution of India?",
+  "question": "India successfully landed on Moon through",
   "options": {
-   "A": "Four",
-   "B": "Three",
-   "C": "One",
-   "D": "Two"
+   "A": "ChandrayaanI",
+   "B": "Chandrayaan-II",
+   "C": "ChandrayaanIII",
+   "D": "handrayaan-IV"
   },
   "answer": "C",
   "answer_text": null,
@@ -325,23 +377,13 @@
   "answer_source": "official_provisional_key",
   "has_visual": false,
   "text_source": "ocr",
-  "page": 1,
+  "page": 4,
   "series": "A",
   "subject": "",
   "topic": "",
   "subtopic": "",
-  "flags": [
-   "possibly_merged"
-  ],
-  "images": [
-   "images/APSC-Agricultural-Development-Officer-2025-Exam-Paper-ADO-GS-ADVT-09-25/q013.webp",
-   "images/APSC-Agricultural-Development-Officer-2025-Exam-Paper-ADO-GS-ADVT-09-25/q013-1.webp",
-   "images/APSC-Agricultural-Development-Officer-2025-Exam-Paper-ADO-GS-ADVT-09-25/q013-2.webp",
-   "images/APSC-Agricultural-Development-Officer-2025-Exam-Paper-ADO-GS-ADVT-09-25/q013-3.webp",
-   "images/APSC-Agricultural-Development-Officer-2025-Exam-Paper-ADO-GS-ADVT-09-25/q013-4.webp",
-   "images/APSC-Agricultural-Development-Officer-2025-Exam-Paper-ADO-GS-ADVT-09-25/q013-5.webp",
-   "images/APSC-Agricultural-Development-Officer-2025-Exam-Paper-ADO-GS-ADVT-09-25/q013-6.webp"
-  ],
+  "flags": [],
+  "images": [],
   "in_site": true
  },
  {
@@ -351,7 +393,7 @@
   "paper": "Exam-Paper-ADO-GS-ADVT-09-25",
   "q_no": 14,
   "context": null,
-  "question": "In which year did Rakesh Sharma\nbecome the first astronaut of India?",
+  "question": "In which year did Rakesh Sharma become the first astronaut of India?",
   "options": {
    "A": "1985",
    "B": "1986",
@@ -380,12 +422,12 @@
   "paper": "Exam-Paper-ADO-GS-ADVT-09-25",
   "q_no": 15,
   "context": null,
-  "question": "Consider the following statements :\n(i) As per Article 316, the\nPresident appoints the\nChairman and other members\nof a Public Service Commission\nin the case of the Union\nCommission or a Joint\nCommission while the Governor\nof the State appoints the\nChairman of a State\nCommission.\n(ii) As per Article 322, the expenses\nof the Union or State Public\nService Commission are\ncharged on the Consolidated\nFund.\nWhich of the statements given above\nis/are correct?",
+  "question": "Consider the following statements :\n(i) As per Article 316, the President appoints the Chairman and other members of a Public Service Commission in the case of the Union Commission or a Joint Commission while the Governor of the State appoints the Chairman of a State Commission.\n(ii) As per Article 322, the expenses of the Union or State Public Service Commission are charged on the Consolidated Fund.\nWhich of the statements given above is/are correct?",
   "options": {
    "A": "Only (i)",
-   "B": "(Only (ii)",
+   "B": "Only (ii)",
    "C": "Both (i) and (ii)",
-   "D": "None of the above DAO/SG/I/25/7/11-A 5"
+   "D": "None of the above"
   },
   "answer": "C",
   "answer_text": null,
@@ -409,10 +451,10 @@
   "paper": "Exam-Paper-ADO-GS-ADVT-09-25",
   "q_no": 16,
   "context": null,
-  "question": "Consider the following Councils :\n(i) Tripura Tribal Areas Auto-\nnomous District Council\n(ii) Garo Hills Autonomous District\nCouncil\n(ii) North Cachar Hills Autonomous\nCouncil\n(iv) Mising Autonomous Council\nWhich of the above are constituted\nunder the Sixth Schedule of the\nIndian Constitution?",
+  "question": "Consider the following Councils :\n(i) Tripura Tribal Areas Auto-nomous District Council\n(ii) Garo Hills Autonomous District Council\n(ii) North Cachar Hills Autonomous Council\n(iv) Mising Autonomous Council\nWhich of the above are constituted under the Sixth Schedule of the Indian Constitution?",
   "options": {
    "A": "Only (i), (ii) and (iii)",
-   "B": "(Only (ii), (ii) and (iv)",
+   "B": "Only (ii), (ii) and (iv)",
    "C": "Only (i) and (ii)",
    "D": "All of the above"
   },
@@ -438,12 +480,12 @@
   "paper": "Exam-Paper-ADO-GS-ADVT-09-25",
   "q_no": 17,
   "context": null,
-  "question": "Name the first Indian bowler in the\nworld cricket who got a hat-trick in\nthe very first over of a test innings.\nHarbhajan Singh\n(Irfan Pathan\nJavagal Srinath\nnil Kumble",
+  "question": "Name the first Indian bowler in the world cricket who got a hat-trick in the very first over of a test innings.",
   "options": {
-   "A": "",
-   "B": "",
-   "C": "",
-   "D": ""
+   "A": "Harbhajan Singh",
+   "B": "Irfan Pathan",
+   "C": "Javagal Srinath",
+   "D": "nil Kumble"
   },
   "answer": "B",
   "answer_text": null,
@@ -456,13 +498,8 @@
   "subject": "",
   "topic": "",
   "subtopic": "",
-  "flags": [
-   "options_incomplete",
-   "options_repeat"
-  ],
-  "images": [
-   "images/APSC-Agricultural-Development-Officer-2025-Exam-Paper-ADO-GS-ADVT-09-25/q017.webp"
-  ],
+  "flags": [],
+  "images": [],
   "in_site": true
  },
  {
@@ -472,7 +509,7 @@
   "paper": "Exam-Paper-ADO-GS-ADVT-09-25",
   "q_no": 18,
   "context": null,
-  "question": "Who is the first Indian cricketer to\nscore a triple century against\nPakistan in a test innings?",
+  "question": "Who is the first Indian cricketer to score a triple century against Pakistan in a test innings?",
   "options": {
    "A": "Sachin Tendulkar",
    "B": "Saurav Ganguli",
@@ -501,7 +538,7 @@
   "paper": "Exam-Paper-ADO-GS-ADVT-09-25",
   "q_no": 19,
   "context": null,
-  "question": "Which stadium is called the Mecca\nof Cricket?",
+  "question": "Which stadium is called the Mecca of Cricket?",
   "options": {
    "A": "Eden Gardens",
    "B": "Wankhede",
@@ -530,12 +567,12 @@
   "paper": "Exam-Paper-ADO-GS-ADVT-09-25",
   "q_no": 20,
   "context": null,
-  "question": "In which of the following years did\nIndia win the gold medal in hockey\nin the Olympics for the last time?",
+  "question": "In which of the following years did India win the gold medal in hockey in the Olympics for the last time?",
   "options": {
    "A": "1970",
    "B": "1974",
    "C": "1980",
-   "D": "1984 DAO/SG/I/25/7/11-A"
+   "D": "1984"
   },
   "answer": "C",
   "answer_text": null,
@@ -559,12 +596,12 @@
   "paper": "Exam-Paper-ADO-GS-ADVT-09-25",
   "q_no": 21,
   "context": null,
-  "question": "Match the following Books with their\nAuthors :\n(B) ooks)\t(Authors)\na. The Discovery of 1. Dadabhai\nIndia\tNaoroji\nb. My Experiments 2. Dr. Rajendra\nwith Truth\tPrasad\nc. Poverty and\t3. Mahatma\nun-British Rule in\tGandhi\nIndia\nd. India Divided\t4. Jawaharlal\nNehru\nSelect the correct answer using the\ncodes given below.",
+  "question": "Match the following Books with their Authors : (Books)\na. The Discovery of India\nb. My Experiments with Truth\nc. Poverty and un-British Rule in India\nd. India Divided\nSelect the correct answer using the\ncodes given below.",
   "options": {
-   "A": "a b c d 1 3 2 4",
-   "B": "a b c d 4 3 1 2",
-   "C": "a b c d 2 3 1 4",
-   "D": "a b c d 2 3 4 1"
+   "A": "a-1, b-3, c-2",
+   "B": "a-4, b-3, c-1",
+   "C": "a-2, b-3, c-1",
+   "D": "a-2, b-3, c-4"
   },
   "answer": "B",
   "answer_text": null,
@@ -577,8 +614,12 @@
   "subject": "",
   "topic": "",
   "subtopic": "",
-  "flags": [],
-  "images": [],
+  "flags": [
+   "match_unverified"
+  ],
+  "images": [
+   "images/APSC-Agricultural-Development-Officer-2025-Exam-Paper-ADO-GS-ADVT-09-25/q021.webp"
+  ],
   "in_site": true
  },
  {
@@ -588,12 +629,12 @@
   "paper": "Exam-Paper-ADO-GS-ADVT-09-25",
   "q_no": 22,
   "context": null,
-  "question": "'Mission Bhumiputra' of Assam is\nrelated with",
+  "question": "'Mission Bhumiputra' of Assam is related with\n(A) land documents\n(B) citizenship\n(C) poverty documents\n(D) digitalized caste certificate (Authors)",
   "options": {
-   "A": "land documents",
-   "B": "citizenship",
-   "C": "poverty documents",
-   "D": "digitalized caste certificate"
+   "A": "1. Dadabhai Naoroji",
+   "B": "2. Dr. Rajendra Prasad",
+   "C": "3. Mahatma Gandhi",
+   "D": "4. Jawaharlal Nehru d d d d"
   },
   "answer": "D",
   "answer_text": null,
@@ -617,12 +658,12 @@
   "paper": "Exam-Paper-ADO-GS-ADVT-09-25",
   "q_no": 23,
   "context": null,
-  "question": "Consider the following statements :\n(i) The SAKHI app is associated\nwith ISRO's Gaganyaan mission.\n(ii) The Vikram Sarabhai Space\nCentre (VSSC), the Indian\nSpace Research Organization\n(ISRO) facility at Thumba in\nThiruvananthapuram, has\ndeveloped the SAKHI app.\nWhich of the statements given above\nis/are correct?",
+  "question": "Consider the following statements :\n(i) The SAKHI app is associated with ISRO's Gaganyaan mission.\n(ii) The Vikram Sarabhai Space Centre (VSSC), the Indian Space Research Organization (ISRO) facility at Thumba in Thiruvananthapuram, has developed the SAKHI app.\nWhich of the statements given above is/are correct?",
   "options": {
    "A": "Only (i)",
    "B": "Only (ii)",
    "C": "Both (i) and (ii)",
-   "D": "(Neither (i) nor (ii)"
+   "D": "Neither (i) nor (ii)"
   },
   "answer": "C",
   "answer_text": null,
@@ -646,12 +687,12 @@
   "paper": "Exam-Paper-ADO-GS-ADVT-09-25",
   "q_no": 24,
   "context": null,
-  "question": "With reference to the Ahom dynasty,\nconsider the following statements :\n(i) The Ahoms came from present-\nday Myanmar.\n(ii) They ruled Assam for more\nthan 800 years.\n(iii The Ahom kingdom ended\nfollowing the Treaty of Yandabo.\nWhich of the statements given above\nare correct?",
+  "question": "With reference to the Ahom dynasty, consider the following statements :\n(i) The Ahoms came from present-day Myanmar.\n(ii) They ruled Assam for more than 800 years.\n(iii The Ahom kingdom ended following the Treaty of Yandabo.\nWhich of the statements given above are correct?",
   "options": {
    "A": "Only (i) and (ii)",
    "B": "Only (ii) and (iii)",
-   "C": "(i),(ii) and (iii)",
-   "D": "Only (i) and (iii) DAO/SG/I/25/7/11-A 7"
+   "C": "i),(ii) and (iii)",
+   "D": "Only (i) and (iii)"
   },
   "answer": "D",
   "answer_text": null,
@@ -704,12 +745,12 @@
   "paper": "Exam-Paper-ADO-GS-ADVT-09-25",
   "q_no": 26,
   "context": null,
-  "question": "Arrange the following in ascending\norder of their year of formation :\n(i) Arya Samaj\n(ii) Brahmo Samaj\n(iii) Prarthana Samaj\n(iv) Ramakrishna Mission\nSelect the correct answer using the\ncodes given below.",
+  "question": "Arrange the following in ascending order of their year of formation :\n(i) Arya Samaj\n(ii) Brahmo Samaj\n(iii) Prarthana Samaj\n(iv) Ramakrishna Mission\nSelect the correct answer using the\ncodes given below.",
   "options": {
-   "A": "(ii), (),(iii)iv)",
-   "B": "(ii),(iii),(i)v)",
-   "C": "(iii),(i), (i),v)",
-   "D": "(ii)iv)(ii)"
+   "A": "ii), (),(iii)iv)",
+   "B": "ii),(iii),(i)v)",
+   "C": "iii),(i), (i),v)",
+   "D": "ii)iv)(ii)"
   },
   "answer": "B",
   "answer_text": null,
@@ -733,7 +774,7 @@
   "paper": "Exam-Paper-ADO-GS-ADVT-09-25",
   "q_no": 27,
   "context": null,
-  "question": "Consider the following statements\nregarding the NITI Aayog :\n(i) It was established in the year\n2015 through a Cabinet\nSecretariat resolution.\n(ii) It has a Governing Council\ncomprising the Chief Ministers\nof all the States and Union\nTerritories with legislatures and\nLt. Governors of other Union\nTerritories.\n(iii) It is a constitutional body.\nWhich of the statements given above\nis/are correct?",
+  "question": "Consider the following statements regarding the NITI Aayog :\n(i) It was established in the year 2015 through a Cabinet Secretariat resolution.\n(ii) It has a Governing Council comprising the Chief Ministers of all the States and Union Territories with legislatures and Lt. Governors of other Union Territories.\n(iii) It is a constitutional body.\nWhich of the statements given above is/are correct?",
   "options": {
    "A": "Only (i) and (ii)",
    "B": "Only (ii) and (iii)",
@@ -762,7 +803,7 @@
   "paper": "Exam-Paper-ADO-GS-ADVT-09-25",
   "q_no": 28,
   "context": null,
-  "question": "Consider the following statements\nregarding India's Five-Year Plans :\n(i) The first Five-Year Plan\nemphasized industrial develop-\nment over agriculture.\n(ii) The second Five-Year Plan drew\ninspiration from the\nMahalanobis model.\n(ii The Green Revolution was\ninitiated during the fourth Five-\nYear Plan.\nDAO/SG/I/25/7/11-A\nWhich of the statements given above\nis/are correct?",
+  "question": "Consider the following statements regarding India's Five-Year Plans :\n(i) The first Five-Year Plan emphasized industrial development over agriculture.\n(ii) The second Five-Year Plan drew inspiration from the Mahalanobis model.\n(ii The Green Revolution was initiated during the fourth Five- Year Plan.\nWhich of the statements given above is/are correct?",
   "options": {
    "A": "Only (i) and (ii)",
    "B": "Only (ii) and (iii)",
@@ -791,7 +832,7 @@
   "paper": "Exam-Paper-ADO-GS-ADVT-09-25",
   "q_no": 29,
   "context": null,
-  "question": "Which of the following statements\nregarding adjournment motion in the\nParliament is/are correct?\n(i) The adjournment motion in the\nParliament requires the support\nof 50 members for its\nacceptance.\n(ii) It is permitted in both the Lok\nSabha and the Rajya Sabha.\n(ii) The debate on an adjournment\nmotion must last at least two\nhours and thirty minutes.\nSelect the correct answer using the\ncodes given below.",
+  "question": "Which of the following statements regarding adjournment motion in the Parliament is/are correct?\n(i) The adjournment motion in the Parliament requires the support of 50 members for its acceptance.\n(ii) It is permitted in both the Lok Sabha and the Rajya Sabha.\n(ii) The debate on an adjournment motion must last at least two hours and thirty minutes.\nSelect the correct answer using the\ncodes given below.",
   "options": {
    "A": "Only (i)",
    "B": "Only (i) and (ii)",
@@ -820,7 +861,7 @@
   "paper": "Exam-Paper-ADO-GS-ADVT-09-25",
   "q_no": 30,
   "context": null,
-  "question": "The first Five-Year Plan of India was\nintroduced in the year",
+  "question": "The first Five-Year Plan of India was introduced in the year",
   "options": {
    "A": "1951",
    "B": "1950",
@@ -878,10 +919,10 @@
   "paper": "Exam-Paper-ADO-GS-ADVT-09-25",
   "q_no": 32,
   "context": null,
-  "question": "The primary sector of Indian\neconomy is",
+  "question": "The primary sector of Indian economy is",
   "options": {
    "A": "industry",
-   "B": "agriculture",
+   "B": "griculture",
    "C": "tourism",
    "D": "horticulture"
   },
@@ -907,12 +948,12 @@
   "paper": "Exam-Paper-ADO-GS-ADVT-09-25",
   "q_no": 33,
   "context": null,
-  "question": "The largest public sector bank of\nIndia is",
+  "question": "The largest public sector bank of India is",
   "options": {
    "A": "Central Bank",
    "B": "State Bank of India",
    "C": "Punjab National Bank",
-   "D": "Indian Overseas Bank DAO/SG/I/25/7/11-A 9"
+   "D": "Indian Overseas Bank"
   },
   "answer": "B",
   "answer_text": null,
@@ -936,7 +977,7 @@
   "paper": "Exam-Paper-ADO-GS-ADVT-09-25",
   "q_no": 34,
   "context": null,
-  "question": "The central banking functions in\nIndia are performed by the",
+  "question": "The central banking functions in India are performed by the",
   "options": {
    "A": "Central Bank",
    "B": "State Bank of India",
@@ -965,12 +1006,12 @@
   "paper": "Exam-Paper-ADO-GS-ADVT-09-25",
   "q_no": 35,
   "context": null,
-  "question": "Which of the following statements\nregarding the Election Commission\nof India is/are correct?\n(i) The Election Commission of\nIndia is a permanent\nconstitutional body.\n(ii) The President appoints the\nChief Election Commissioner\nand other Election Commi-\nssioners.\n(iii) The Election Commissioners are\nappointed for a tenure of\n5 years or up to the age of\n60 years, whichever is earlier.\nSelect the correct answer using the\ncodes given below.",
+  "question": "Which of the following statements regarding the Election Commission of India is/are correct?\n(i) The Election Commission of India is a permanent constitutional body.\n(ii) The President appoints the Chief Election Commissioner and other Election Commi-ssioners.\n(iii) The Election Commissioners are appointed for a tenure of 5 years or up to the age of 60 years, whichever is earlier.\nSelect the correct answer using the\ncodes given below.",
   "options": {
    "A": "Only (ii)",
    "B": "Only (i) and (ii)",
    "C": "Only (ii) and (iii)",
-   "D": "(Only (i)"
+   "D": "Only (i)"
   },
   "answer": "B",
   "answer_text": null,
@@ -994,12 +1035,12 @@
   "paper": "Exam-Paper-ADO-GS-ADVT-09-25",
   "q_no": 36,
   "context": null,
-  "question": "Consider the following statements:\n(i) Ganges river dolphin is India's\nnational aquatic animal.\n(ii) In December 2024, the first\never tagging of Ganges river\ndolphin in India was conducted\nin Assam.\n(iii It is funded and implemented\nby the Ministry of Water\nResources, Government of\nIndia.\nSelect the correct statement(s) using\nthe codes given below.",
+  "question": "Consider the following statements:\n(i) Ganges river dolphin is India's national aquatic animal.\n(ii) In December 2024, the first ever tagging of Ganges river dolphin in India was conducted in Assam.\n(iii It is funded and implemented by the Ministry of Water Resources, Government of India.\nSelect the correct statement(s) using the codes given below.",
   "options": {
    "A": "Only (i) and (ii)",
-   "B": "(Only (ii) and (iii)",
+   "B": "Only (ii) and (iii)",
    "C": "Only (i) and (iii)",
-   "D": "(Only (ii)"
+   "D": "Only (ii)"
   },
   "answer": "A",
   "answer_text": null,
@@ -1023,12 +1064,12 @@
   "paper": "Exam-Paper-ADO-GS-ADVT-09-25",
   "q_no": 37,
   "context": null,
-  "question": "Which is the correct ascending order\nof population of the tribes of Assam\nas per 2011 Census?",
+  "question": "Which is the correct ascending order of population of the tribes of Assam as per 2011 Census?",
   "options": {
    "A": "Rabha, Bodo, Mising, Karbi, Sonowal Kachari",
    "B": "Karbi, Mising, Rabha, Sonowal Kachari, Bodo",
    "C": "Rabha, Karbi, Sonowal Kachari, Mising, Bodo",
-   "D": "Sonowal Kachari, Rabha, Karbi, Mising, Bodo DAO/SG/I/25/7/11-A"
+   "D": "Sonowal Kachari, Rabha, Karbi, Mising, Bodo"
   },
   "answer": "D",
   "answer_text": null,
@@ -1052,12 +1093,12 @@
   "paper": "Exam-Paper-ADO-GS-ADVT-09-25",
   "q_no": 38,
   "context": null,
-  "question": "Match the following Indian Science\nInstitutions in List—I with their year\nof establishment in List—II :\nList—I\tList—II\n(Institution)\t(Year of\nEstablishment)\na. ISRO\t1. 1942\nb. DRDO\t2. 1954\nc. CSIR\t3. 1958\nd. BARC\t4. 1969\nSelect the correct answer using the\ncodes given below.",
+  "question": "Match the following Indian Science Institutions in List—I with their year of establishment in List—II :\nList-I (Institution):\n  a. ISRO\n  b. DRDO\n  c. CSIR\n  d. BARC\nList-II (Year of Establishment):\n  1. 1942\n  2. 1954\n  3. 1958\n  4. 1969\nSelect the correct answer using the codes given below.",
   "options": {
-   "A": "a b c d 2 3 4 1",
-   "B": "a b c d 2 1 4 3",
-   "C": "a b c d 4 3 1 2",
-   "D": "a b c d 3 1 4 2"
+   "A": "a-2, b-3, c-4, d-1",
+   "B": "a-2, b-1, c-4, d-3",
+   "C": "a-4, b-3, c-1, d-2",
+   "D": "a-3, b-1, c-4, d-2"
   },
   "answer": "C",
   "answer_text": null,
@@ -1070,6 +1111,7 @@
   "subject": "",
   "topic": "",
   "subtopic": "",
+  "match": true,
   "flags": [],
   "images": [],
   "in_site": true
@@ -1081,7 +1123,7 @@
   "paper": "Exam-Paper-ADO-GS-ADVT-09-25",
   "q_no": 39,
   "context": null,
-  "question": "Who among the following was the\nfirst President of Asom Sahitya\nSabha?",
+  "question": "Who among the following was the first President of Asom Sahitya Sabha?",
   "options": {
    "A": "Padmanath Gohain Baruah",
    "B": "Laxminath Bezbaruah",
@@ -1115,7 +1157,7 @@
    "A": "1st July, 2017",
    "B": "5th July, 2017",
    "C": "30th June, 2018",
-   "D": "D15th August, 2018"
+   "D": "15th August, 2018"
   },
   "answer": "A",
   "answer_text": null,
@@ -1139,7 +1181,7 @@
   "paper": "Exam-Paper-ADO-GS-ADVT-09-25",
   "q_no": 41,
   "context": null,
-  "question": "Which one of the following is the\nlargest mutual fund organization in\nIndia?",
+  "question": "Which one of the following is the largest mutual fund organization in India?",
   "options": {
    "A": "SBI Mutual Fund",
    "B": "GIC Mutual Fund",
@@ -1168,12 +1210,12 @@
   "paper": "Exam-Paper-ADO-GS-ADVT-09-25",
   "q_no": 42,
   "context": null,
-  "question": "So far in India, how many Five-Year\nPlans have been completed?\n6. (∀)\n10\n11\n12\nDAO/SG/I/25/7/11-A\t11",
+  "question": "So far in India, how many Five-Year Plans have been completed?",
   "options": {
-   "A": "",
-   "B": "",
-   "C": "",
-   "D": ""
+   "A": "6. (∀)",
+   "B": "10",
+   "C": "11",
+   "D": "12"
   },
   "answer": "D",
   "answer_text": null,
@@ -1187,13 +1229,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete",
-   "options_repeat",
    "symbols"
   ],
-  "images": [
-   "images/APSC-Agricultural-Development-Officer-2025-Exam-Paper-ADO-GS-ADVT-09-25/q042.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -1203,12 +1241,12 @@
   "paper": "Exam-Paper-ADO-GS-ADVT-09-25",
   "q_no": 43,
   "context": null,
-  "question": "Match the following Schemes/Initia-\ntives of the Government of India in\nList—I with Associated Ministries in\nListII :\nList-I\tList—II\n(Schemes/\t(Associated Ministries)\nInitiatives)\na. NIPUN\t1. Ministry of Commerce\nBharat\tand Industry\nb. Ayushman 2. Ministry of Education\nBharat\nc. PM Gati 3. Ministry of Women &\nShakti\tChild Development\nd. Beti Bachao, 4. Ministry of Health &\nBeti Padhao Family Welfare\nSelect the correct answer using the\ncodes given below.",
+  "question": "Match the following Schemes/Initia-tives of the Government of India in\nList-I with Associated Ministries in ListII : List-I (Schemes/ Initiatives):\n  a. NIPUN Bharat\n  b. Ayushman Bharat\n  c. PM Gati Shakti\n  d. Beti Bachao, 4. Ministry of Health & Beti Padhao\nList-II (Associated Ministries):\n  1. Ministry of Commerce and Industry\n  2. Ministry of Education\n  3. Ministry of Women & Child Development Family Welfare\nSelect the correct answer using the codes given below.",
   "options": {
-   "A": "a b c d 2 4 1 3",
-   "B": "a b c d 2 4 3 1",
-   "C": "a b c d 1 3 4 2",
-   "D": "a b c d 4 3 2 1"
+   "A": "a-2, b-4, c-1, d-3",
+   "B": "a-2, b-4, c-3, d-1",
+   "C": "a-1, b-3, c-4, d-2",
+   "D": "a-4, b-3, c-2, d-1"
   },
   "answer": "A",
   "answer_text": null,
@@ -1221,8 +1259,9 @@
   "subject": "",
   "topic": "",
   "subtopic": "",
+  "match": true,
   "flags": [
-   "layout"
+   "match_unverified"
   ],
   "images": [
    "images/APSC-Agricultural-Development-Officer-2025-Exam-Paper-ADO-GS-ADVT-09-25/q043.webp"
@@ -1236,12 +1275,12 @@
   "paper": "Exam-Paper-ADO-GS-ADVT-09-25",
   "q_no": 44,
   "context": null,
-  "question": "The system of budgeting was\nintroduced in India during the\nviceroyalty of",
+  "question": "The system of budgeting was introduced in India during the viceroyalty of () Lord Canning",
   "options": {
-   "A": "Lord Canning",
-   "B": "Lord Dalhousie",
-   "C": "Lord Ripon",
-   "D": "Lord Elgin A-II"
+   "A": "Lord Dalhousie",
+   "B": "Lord Ripon",
+   "C": "Lord Elgin",
+   "D": "11 A-II [ P.T.O."
   },
   "answer": "A",
   "answer_text": null,
@@ -1254,8 +1293,12 @@
   "subject": "",
   "topic": "",
   "subtopic": "",
-  "flags": [],
-  "images": [],
+  "flags": [
+   "match_unverified"
+  ],
+  "images": [
+   "images/APSC-Agricultural-Development-Officer-2025-Exam-Paper-ADO-GS-ADVT-09-25/q044.webp"
+  ],
   "in_site": true
  },
  {
@@ -1265,7 +1308,7 @@
   "paper": "Exam-Paper-ADO-GS-ADVT-09-25",
   "q_no": 45,
   "context": null,
-  "question": "In India, Service Tax was first\nintroduced in the year",
+  "question": "In India, Service Tax was first introduced in the year",
   "options": {
    "A": "1998",
    "B": "1996",
@@ -1323,12 +1366,12 @@
   "paper": "Exam-Paper-ADO-GS-ADVT-09-25",
   "q_no": 47,
   "context": null,
-  "question": "Which of the following pollutants are\nresponsible for acid rain?\n(i) Sulphur dioxide (SO2)\n(ii) Nitrogen oxides (NOx)\n(iii) Carbon monoxide\n(iv Water vapor\nSelect the correct answer using the\ncodes given below.\nOnly (i) and (ii)\n(Only (i), (ii) and (iii)\n)Only (ii), (iii) and (iv)\nll of the above\nDAO/SG/I/25/7/11-A",
+  "question": "Which of the following pollutants are responsible for acid rain?\n(i) Sulphur dioxide (SO2)\n(ii) Nitrogen oxides (NOx)\n(iii) Carbon monoxide\n(iv Water vapor\nSelect the correct answer using the\ncodes given below.\n() Only (i) and (ii)\n( Only (i), (ii) and (iii)\n)Only (ii), (iii) and (iv)\n(All of the above\n48. Match the following Indian Universities in List-I with the States in List-II : List-I List—II (Indian University) (States)\na. Shaheed Mahendra 1. Maharashtra Karma Vishwa-vidyalaya\nb. National Sanskrit .Chhattisgarh University\nc. Mahatma Gandhi 3. Bihar Antarrashtriya Hindi Vishwa-vidyalaya\nd. Nalanda University 4. Andhra Pradesh\nSelect the correct answer using the\ncodes given below.",
   "options": {
-   "A": "",
-   "B": "",
-   "C": "",
-   "D": ""
+   "A": "a b c d 1 2 3 4",
+   "B": "a b c d 2 . 1 4 3",
+   "C": "b c d 3 4 1 2",
+   "D": "a b c d 2 4 1 3"
   },
   "answer": "A",
   "answer_text": null,
@@ -1342,8 +1385,7 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete",
-   "options_repeat"
+   "match_unverified"
   ],
   "images": [
    "images/APSC-Agricultural-Development-Officer-2025-Exam-Paper-ADO-GS-ADVT-09-25/q047.webp"
@@ -1375,12 +1417,8 @@
   "subject": "",
   "topic": "",
   "subtopic": "",
-  "flags": [
-   "layout"
-  ],
-  "images": [
-   "images/APSC-Agricultural-Development-Officer-2025-Exam-Paper-ADO-GS-ADVT-09-25/q048.webp"
-  ],
+  "flags": [],
+  "images": [],
   "in_site": true
  },
  {
@@ -1390,12 +1428,12 @@
   "paper": "Exam-Paper-ADO-GS-ADVT-09-25",
   "q_no": 49,
   "context": null,
-  "question": "Consider the following pairs of\nTradition and State :\n(Tradition)\t(State)\n(i) Chapchar Kut Festival 1: Mizoram\n(ii) Khongjom Parba Ballad : Manipur\n(iii) Thang-Ta Dance\tSikkim\nWhich of the pairs given above is/\nare correct?",
+  "question": "Consider the following pairs of Tradition and State : (Tradition) (State)",
   "options": {
-   "A": "Only (i)",
-   "B": "(Only (i) and (i)",
-   "C": "Only (iii)",
-   "D": "Only (ii) and (iii)"
+   "A": "i) Chapchar Kut Festival 1: Mizoram",
+   "B": "ii) Khongjom Parba Ballad : Manipur",
+   "C": "iii) Thang-Ta Dance Sikkim Which of the pairs given above is/ are correct?",
+   "D": "Only (i) (Only (i) and (i) () Only (iii) Only (ii) and (iii)"
   },
   "answer": "B",
   "answer_text": null,
@@ -1419,12 +1457,12 @@
   "paper": "Exam-Paper-ADO-GS-ADVT-09-25",
   "q_no": 50,
   "context": null,
-  "question": "Find the odd pair out :\nDheer Beel : Dhubri\ndistrict\nKhamrenga Beel : Kamrup\ndistrict\nTamranga Beel : Bongaigaon\ndistrict\nMer Beel\t: Jorhat\ndistrict\nDAO/SG/I/25/7/11-A",
+  "question": "Find the odd pair out :",
   "options": {
-   "A": "",
-   "B": "",
-   "C": "",
-   "D": ""
+   "A": "Dheer Beel : Dhubri district",
+   "B": "Khamrenga Beel : Kamrup district",
+   "C": "Tamranga Beel : Bongaigaon district",
+   "D": "Mer Beel : Jorhat district"
   },
   "answer": "D",
   "answer_text": null,
@@ -1437,13 +1475,8 @@
   "subject": "",
   "topic": "",
   "subtopic": "",
-  "flags": [
-   "options_incomplete",
-   "options_repeat"
-  ],
-  "images": [
-   "images/APSC-Agricultural-Development-Officer-2025-Exam-Paper-ADO-GS-ADVT-09-25/q050.webp"
-  ],
+  "flags": [],
+  "images": [],
   "in_site": true
  },
  {
@@ -1453,7 +1486,7 @@
   "paper": "Exam-Paper-ADO-GS-ADVT-09-25",
   "q_no": 51,
   "context": null,
-  "question": "Which of the following States ranks\nfirst in terms of the maximum\nnumber of agro-based industries?",
+  "question": "Which of the following States ranks first in terms of the maximum number of agro-based industries?",
   "options": {
    "A": "Gujarat",
    "B": "Punjab",
@@ -1482,7 +1515,7 @@
   "paper": "Exam-Paper-ADO-GS-ADVT-09-25",
   "q_no": 52,
   "context": null,
-  "question": "From which date did the\nConstitution of India come into\nforce?",
+  "question": "From which date did the Constitution of India come into force?",
   "options": {
    "A": "26th January, 1950",
    "B": "15th August, 1947",
@@ -1511,7 +1544,7 @@
   "paper": "Exam-Paper-ADO-GS-ADVT-09-25",
   "q_no": 53,
   "context": null,
-  "question": "The Constitution India was\nadopted by the",
+  "question": "The Constitution India was adopted by the",
   "options": {
    "A": "Governor-General",
    "B": "ritish Parliament",
@@ -1540,7 +1573,7 @@
   "paper": "Exam-Paper-ADO-GS-ADVT-09-25",
   "q_no": 54,
   "context": null,
-  "question": "Who is the Chairman of the Rajya\nSabha?",
+  "question": "Who is the Chairman of the Rajya Sabha?",
   "options": {
    "A": "The President",
    "B": "The Prime Minister",
@@ -1569,7 +1602,7 @@
   "paper": "Exam-Paper-ADO-GS-ADVT-09-25",
   "q_no": 55,
   "context": null,
-  "question": "Who appoints the Attorney General\nof India?",
+  "question": "Who appoints the Attorney General of India?",
   "options": {
    "A": "The Prime Minister",
    "B": "The Chief Justice of India",
@@ -1598,12 +1631,12 @@
   "paper": "Exam-Paper-ADO-GS-ADVT-09-25",
   "q_no": 56,
   "context": null,
-  "question": "Which of the following Organizations\nand their year of establishment\nis/are incorrectly matched?\n(Organization)\t(Year of\nEstablishment)\n(i) RBI\t1935\n(ii) SEBI\t1988\n(iii) NITI Aayog\t2015\nvTRAI\t1997\nSelect the correct answer using the\ncodes given below.",
+  "question": "Which of the following Organizations and their year of establishment is/are incorrectly matched? (Organization) (Year of Establishment)\n(i) RBI : 1935\n(ii) SEBI : 1988\n(iii) NITI Aayog 2015 vTRAI 1997\nSelect the correct answer using the\ncodes given below.",
   "options": {
    "A": "Only (iv)",
    "B": "Only (ii) and (iv)",
    "C": "Only (ii)",
-   "D": "All are correctly matched DAO/SG/I/25/7/11-A 14"
+   "D": "All are correctly matched"
   },
   "answer": "C",
   "answer_text": null,
@@ -1627,10 +1660,10 @@
   "paper": "Exam-Paper-ADO-GS-ADVT-09-25",
   "q_no": 57,
   "context": null,
-  "question": "Match the following International\nOrganizations with\ttheir\nHeadquarters :\n(Organization) (Headquarters)\n(i) UNESCO Paris\n(ii) WHO\tGeneva\n(iii) World Bank London\n(iv) IMF\tWashington, DC\nSelect the correct answer using the\ncodes given below.",
+  "question": "Match the following International Organizations with their Headquarters :\n(Organization) (Headquarters)\n(i) UNESCO Paris\n(ii) WHO : Geneva\n(iii) World Bank London\n(iv) IMF : Washington, DC\nSelect the correct answer using the\ncodes given below.",
   "options": {
    "A": "Only (i), (ii) and (iv)",
-   "B": "(Only (iii)",
+   "B": "Only (iii)",
    "C": "Only (i) and (ii)",
    "D": "All are correctly matched"
   },
@@ -1656,7 +1689,7 @@
   "paper": "Exam-Paper-ADO-GS-ADVT-09-25",
   "q_no": 58,
   "context": null,
-  "question": "Who appoints the Chief Justice of\nIndia?",
+  "question": "Who appoints the Chief Justice of India?",
   "options": {
    "A": "The President",
    "B": "The Prime Minister",
@@ -1685,7 +1718,7 @@
   "paper": "Exam-Paper-ADO-GS-ADVT-09-25",
   "q_no": 59,
   "context": null,
-  "question": "Which Article of the Constitution\nprovides free and compulsory\neducation for children up to the age\nof 14 years?",
+  "question": "Which Article of the Constitution provides free and compulsory education for children up to the age of 14 years?",
   "options": {
    "A": "Article 45",
    "B": "Article 19",
@@ -1714,7 +1747,7 @@
   "paper": "Exam-Paper-ADO-GS-ADVT-09-25",
   "q_no": 60,
   "context": null,
-  "question": "Under the Indian Constitution, the\nResiduary Power is vested with the",
+  "question": "Under the Indian Constitution, the Residuary Power is vested with the",
   "options": {
    "A": "President",
    "B": "Supreme Court",
@@ -1762,7 +1795,8 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "possibly_merged"
+   "possibly_merged",
+   "match_unverified"
   ],
   "images": [
    "images/APSC-Agricultural-Development-Officer-2025-Exam-Paper-ADO-GS-ADVT-09-25/q061.webp"
@@ -1776,10 +1810,10 @@
   "paper": "Exam-Paper-ADO-GS-ADVT-09-25",
   "q_no": 62,
   "context": null,
-  "question": "Which of the following are the north\nbank tributaries of the Brahmaputra\nRiver?\n(i) Dikhow\n(ii) Jiabharali\nii) Kopili\n(iv) Sankosh\nSelect the correct answer using the\ncodes given below.",
+  "question": "Which of the following are the north bank tributaries of the Brahmaputra River?\n(i) Dikhow\n(ii) Jiabharali\nii) Kopili\n(iv) Sankosh\nSelect the correct answer using the\ncodes given below.",
   "options": {
    "A": "Only (i), (ii) and (iv)",
-   "B": "(Only (ii), (ii) and (iv)",
+   "B": "Only (ii), (ii) and (iv)",
    "C": "Only (ii) and (iv)",
    "D": "All of the above"
   },
@@ -1834,7 +1868,7 @@
   "paper": "Exam-Paper-ADO-GS-ADVT-09-25",
   "q_no": 64,
   "context": null,
-  "question": "In which of the following are the\nDirective Principles of State Policy\ncontained?",
+  "question": "In which of the following are the Directive Principles of State Policy contained?",
   "options": {
    "A": "Schedule VII of the Constitution",
    "B": "Part IV of the Constitution",
@@ -1863,10 +1897,10 @@
   "paper": "Exam-Paper-ADO-GS-ADVT-09-25",
   "q_no": 65,
   "context": null,
-  "question": "Which one of the following pairs is\ncorrectly matched?\n(Geographical\t(Region)\nFeature)",
+  "question": "Which one of the following pairs is correctly matched? (Geographical (Region) Feature)",
   "options": {
    "A": "Abyssinian : Arabia Plateau",
-   "B": "Altas : North-Western Mountains Africa",
+   "B": "ltas : North-Western Mountains Africa",
    "C": "Guiana South-Western Highlands Africa",
    "D": "Okavango : Patagonia Basin"
   },
@@ -1892,7 +1926,7 @@
   "paper": "Exam-Paper-ADO-GS-ADVT-09-25",
   "q_no": 66,
   "context": null,
-  "question": "Who got the Bharat Ratna Award\nbefore becoming the President of\nIndia?",
+  "question": "Who got the Bharat Ratna Award before becoming the President of India?",
   "options": {
    "A": "Dr. Zakir Hussain",
    "B": "Giani Zail Singh",
@@ -1921,7 +1955,7 @@
   "paper": "Exam-Paper-ADO-GS-ADVT-09-25",
   "q_no": 67,
   "context": null,
-  "question": "Who is the final authority to make a\nproclamation of Emergency?",
+  "question": "Who is the final authority to make a proclamation of Emergency?",
   "options": {
    "A": "The Prime Minister",
    "B": "The President",
@@ -1950,12 +1984,12 @@
   "paper": "Exam-Paper-ADO-GS-ADVT-09-25",
   "q_no": 68,
   "context": null,
-  "question": "Who is the supreme commander of\nthe armed forces of India?",
+  "question": "Who is the supreme commander of the armed forces of India?",
   "options": {
    "A": "The President",
    "B": "The Prime Minister",
    "C": "The Defence Minister",
-   "D": "The Home Minister DAO/SG/I/25/7/11-A 16"
+   "D": "The Home Minister"
   },
   "answer": "A",
   "answer_text": null,
@@ -1979,10 +2013,10 @@
   "paper": "Exam-Paper-ADO-GS-ADVT-09-25",
   "q_no": 69,
   "context": null,
-  "question": "Consider the following statements\nregarding Numaligarh Refinery :\n(i) It is located in the Golaghat\ndistrict of Assam.\n(ii) It was set up as a part of the\nAssam Accord.\n(iii It has earned the status of\n'Mini Ratna' PSU.\n(iv) Bharat Petroleum Corporation\nLimited (BPCL) owns the\nhighest paid-up equity capital\nof Numaligarh Refinery.\nWhich of the statements given above\nare correct?",
+  "question": "Consider the following statements regarding Numaligarh Refinery :\n(i) It is located in the Golaghat district of Assam.\n(ii) It was set up as a part of the Assam Accord. (iii It has earned the status of 'Mini Ratna' PSU.",
   "options": {
-   "A": "Only (i), (ii) and (iii)",
-   "B": "Only (i) and (iii)",
+   "A": "iv) Bharat Petroleum Corporation Limited (BPCL) owns the highest paid-up equity capital of Numaligarh Refinery. Which of the statements given above are correct?",
+   "B": "Only (i), (ii) and (iii) Only (i) and (iii)",
    "C": "Only (i), (ii) and (iv)",
    "D": "All of the above"
   },
@@ -2008,11 +2042,11 @@
   "paper": "Exam-Paper-ADO-GS-ADVT-09-25",
   "q_no": 70,
   "context": null,
-  "question": "Which of the following statements\nare correct?\n(i) The prime meridian passes\nthrough Greenwich in the\nUnited Kingdom.\n(ii) The International Date Line\nroughly follows 180° longitudes\nbut zigzags to avoid land.\n(iii) The equator divides the Earth\ninto the Eastern and Western\nhemisphere.\nSelect the correct answer using the\ncodes given below.",
+  "question": "Which of the following statements are correct?\n(i) The prime meridian passes through Greenwich in the United Kingdom.\n(ii) The International Date Line roughly follows 180° longitudes but zigzags to avoid land.\n(iii) The equator divides the Earth into the Eastern and Western hemisphere.",
   "options": {
-   "A": "Only (i) and (ii)",
-   "B": "(Only (i) and (iii",
-   "C": "Only (ii) and (iii)",
+   "A": "Select the correct answer using the codes given below.",
+   "B": "Only (i) and (ii)",
+   "C": "Only (i) and (iii Only (ii) and (iii)",
    "D": "All of the above"
   },
   "answer": null,
@@ -2026,8 +2060,12 @@
   "subject": "",
   "topic": "",
   "subtopic": "",
-  "flags": [],
-  "images": [],
+  "flags": [
+   "match_unverified"
+  ],
+  "images": [
+   "images/APSC-Agricultural-Development-Officer-2025-Exam-Paper-ADO-GS-ADVT-09-25/q070.webp"
+  ],
   "in_site": true
  },
  {
@@ -2037,10 +2075,10 @@
   "paper": "Exam-Paper-ADO-GS-ADVT-09-25",
   "q_no": 71,
   "context": null,
-  "question": "Consider the following statements\nregarding the Assam Movement\n(19791985) :\n(i) It was led by the All Assam\nStudents' Union (AASU) and All\nAssam Gana Sangram Parishad\n(AAGSP).\n(ii) The Movement demanded the\ndetection and deportation of\nillegal immigrants.\n(iii) The Nellie Massacre marked one\nof the bloodiest phases of the\nMovement.\n(iv) The Assam Movement resulted\nin the signing of the Assam\nAccord in 1985.\nWhich of the statements given above\nare correct?",
+  "question": "Consider the following statements regarding the Assam Movement (19791985) :\n(i) It was led by the All Assam Students' Union (AASU) and All Assam Gana Sangram Parishad (AAGSP).\n(ii) The Movement demanded the detection and deportation of illegal immigrants.\n(iii) The Nellie Massacre marked one of the bloodiest phases of the Movement.\n(iv) The Assam Movement resulted in the signing of the Assam Accord in 1985.\nWhich of the statements given above are correct?",
   "options": {
    "A": "Only (i), (ii) and (iii)",
-   "B": "(Only (ii), (iii) and (iv)",
+   "B": "Only (ii), (iii) and (iv)",
    "C": "Only (i) and (iv)",
    "D": "All of the above"
   },
@@ -2066,12 +2104,12 @@
   "paper": "Exam-Paper-ADO-GS-ADVT-09-25",
   "q_no": 72,
   "context": null,
-  "question": "Who among the following was/were\nassociated with the introduction of\nRyotwari Settlement in India during\nthe British Rule?\n(A) (i) Lord Cornwallis\n(B) (ii) Alexander Reed\n(C) (iii) Thomas Munro\n(D) AO/SG/I/25/7/11-A\nSelect the correct answer using the\ncodes given below.",
+  "question": "Who among the following was/were associated with the introduction of Ryotwari Settlement in India during the British Rule?\n(i) Lord Cornwallis\n(ii) Alexander Reed\n(iii) Thomas Munro\nSelect the correct answer using the\ncodes given below.",
   "options": {
    "A": "Only (i)",
-   "B": "(Only (i) and (ii)",
+   "B": "Only (i) and (ii)",
    "C": "Only (ii) and (iii)",
-   "D": "(i), (ii) and (ii)"
+   "D": "i), (ii) and (ii)"
   },
   "answer": "C",
   "answer_text": null,
@@ -2095,12 +2133,12 @@
   "paper": "Exam-Paper-ADO-GS-ADVT-09-25",
   "q_no": 73,
   "context": null,
-  "question": "Which of the following correctly\nmatches the entry point with the\nrange of the Kaziranga National\nPark?\nKohora : Western Range\n(B)Bagori : Central Range\nAgoratoli : Eastern Range\nGhorakati : Northern Range",
+  "question": "Which of the following correctly matches the entry point with the range of the Kaziranga National Park?",
   "options": {
-   "A": "",
-   "B": "",
-   "C": "",
-   "D": ""
+   "A": "Kohora : Western Range",
+   "B": "Bagori : Central Range",
+   "C": "Agoratoli : Eastern Range",
+   "D": "Ghorakati : Northern Range"
   },
   "answer": "C",
   "answer_text": null,
@@ -2113,13 +2151,8 @@
   "subject": "",
   "topic": "",
   "subtopic": "",
-  "flags": [
-   "options_incomplete",
-   "options_repeat"
-  ],
-  "images": [
-   "images/APSC-Agricultural-Development-Officer-2025-Exam-Paper-ADO-GS-ADVT-09-25/q073.webp"
-  ],
+  "flags": [],
+  "images": [],
   "in_site": true
  },
  {
@@ -2129,10 +2162,10 @@
   "paper": "Exam-Paper-ADO-GS-ADVT-09-25",
   "q_no": 74,
   "context": null,
-  "question": "Consider the following songs sung by\nBhupen Hazarika :\n(i) 'Bishwa Bijoyi Naujawan'\n(ii) 'Axom Amar Rupahi'\n(iii) Manuhe Manuhor Babe'\n(iv 'Kaxote Kolosi Loi'\nWhich of the above songs were\nrecorded for the film Indramalati?",
+  "question": "Consider the following songs sung by Bhupen Hazarika :\n(i) 'Bishwa Bijoyi Naujawan'\n(ii) 'Axom Amar Rupahi'\n(iii) Manuhe Manuhor Babe'\n(iv 'Kaxote Kolosi Loi'\nWhich of the above songs were recorded for the film Indramalati?",
   "options": {
-   "A": "(Only (ii) and (iv)",
-   "B": "(Only (ii) and (ii",
+   "A": "Only (ii) and (iv)",
+   "B": "Only (ii) and (ii",
    "C": "Only (i) and (iv)",
    "D": "All of the above"
   },
@@ -2158,7 +2191,7 @@
   "paper": "Exam-Paper-ADO-GS-ADVT-09-25",
   "q_no": 75,
   "context": null,
-  "question": "How many seats are reserved for the\nmembers of the Scheduled Tribes in\nthe Lok Sabha?",
+  "question": "How many seats are reserved for the members of the Scheduled Tribes in the Lok Sabha?",
   "options": {
    "A": "35",
    "B": "47",
@@ -2187,7 +2220,7 @@
   "paper": "Exam-Paper-ADO-GS-ADVT-09-25",
   "q_no": 76,
   "context": null,
-  "question": "A small place in a desert where\nwater and plants are found is called",
+  "question": "A small place in a desert where water and plants are found is called",
   "options": {
    "A": "Playa",
    "B": "Delta",
@@ -2216,12 +2249,12 @@
   "paper": "Exam-Paper-ADO-GS-ADVT-09-25",
   "q_no": 77,
   "context": null,
-  "question": "The river which has its source s\noutside India is\nRavi\nBeas\nJhelum\nrahmaputra",
+  "question": "The river which has its s source outside India is",
   "options": {
-   "A": "",
-   "B": "",
-   "C": "",
-   "D": ""
+   "A": "Ravi",
+   "B": "Beas",
+   "C": "Jhelum",
+   "D": "rahmaputra"
   },
   "answer": "D",
   "answer_text": null,
@@ -2234,13 +2267,8 @@
   "subject": "",
   "topic": "",
   "subtopic": "",
-  "flags": [
-   "options_incomplete",
-   "options_repeat"
-  ],
-  "images": [
-   "images/APSC-Agricultural-Development-Officer-2025-Exam-Paper-ADO-GS-ADVT-09-25/q077.webp"
-  ],
+  "flags": [],
+  "images": [],
   "in_site": true
  },
  {
@@ -2250,12 +2278,12 @@
   "paper": "Exam-Paper-ADO-GS-ADVT-09-25",
   "q_no": 78,
   "context": null,
-  "question": "The largest orange exporting country\nin the world is",
+  "question": "The largest orange exporting country in the world is",
   "options": {
    "A": "Spain",
    "B": "USA",
    "C": "Australia",
-   "D": "South Africa DAO/SG/I/25/7/11-A 18"
+   "D": "South Africa"
   },
   "answer": "A",
   "answer_text": null,
@@ -2279,7 +2307,7 @@
   "paper": "Exam-Paper-ADO-GS-ADVT-09-25",
   "q_no": 79,
   "context": null,
-  "question": "The most densely populated island of\nthe world is",
+  "question": "The most densely populated island of the world is",
   "options": {
    "A": "Iceland",
    "B": "Puerto Rico",
@@ -2308,7 +2336,7 @@
   "paper": "Exam-Paper-ADO-GS-ADVT-09-25",
   "q_no": 80,
   "context": null,
-  "question": "How much time is taken by the\nsunlight to reach the Earth?",
+  "question": "How much time is taken by the sunlight to reach the Earth?",
   "options": {
    "A": "5 minutes",
    "B": "8 minutes",
@@ -2337,12 +2365,12 @@
   "paper": "Exam-Paper-ADO-GS-ADVT-09-25",
   "q_no": 81,
   "context": null,
-  "question": "Match the States of India in List—I\nwith their Year of formation in\nList—II :\nList—I\tList—II\n(States of India) (Year of Formation)\na. Uttar Pradesh\t1. 1948\nb. Rajasthan\t2. 1947\nc. Assam\t3. 1956\nd. Tripura\t4. 1950\nSelect the correct answer using the\ncodes given below.",
+  "question": "Match the States of India in List—I with their Year of formation in List—II : List—I List—II (States of India) (Year of Formation)\na. Uttar Pradesh 1. 1948\nb. Rajasthan : 2.1947\nc. Assam : 3.1956\nd. Tripura : 4.1950\nSelect the correct answer using the\ncodes given below.",
   "options": {
-   "A": "a b c d 1 2 3 4",
-   "B": "a b c d 2 1 4 3",
-   "C": "a b c d 3 2 4 1",
-   "D": "a b c d 4 1 2 3"
+   "A": "a-1, b-2, c-3, d-4",
+   "B": "a-2, b-1, c-4, d-3",
+   "C": "a-3, b-2, c-4, d-1",
+   "D": "a-4, b-1, c-2, d-3"
   },
   "answer": "B",
   "answer_text": null,
@@ -2355,8 +2383,12 @@
   "subject": "",
   "topic": "",
   "subtopic": "",
-  "flags": [],
-  "images": [],
+  "flags": [
+   "match_unverified"
+  ],
+  "images": [
+   "images/APSC-Agricultural-Development-Officer-2025-Exam-Paper-ADO-GS-ADVT-09-25/q081.webp"
+  ],
   "in_site": true
  },
  {
@@ -2366,12 +2398,12 @@
   "paper": "Exam-Paper-ADO-GS-ADVT-09-25",
   "q_no": 82,
   "context": null,
-  "question": "Which one of the following is not a\npart of the Directive Principles of the\nState Policy?\nRight to work\nRight to education\n)Right against exploitation\nRight to public assistance in\nthe case of unemployment",
+  "question": "Which one of the following is not a part of the Directive Principles of the State Policy?",
   "options": {
-   "A": "",
-   "B": "",
-   "C": "",
-   "D": ""
+   "A": "Right to work",
+   "B": "Right to education",
+   "C": "Right against exploitation",
+   "D": "Right to public assistance in the case of unemployment"
   },
   "answer": "C",
   "answer_text": null,
@@ -2384,13 +2416,8 @@
   "subject": "",
   "topic": "",
   "subtopic": "",
-  "flags": [
-   "options_incomplete",
-   "options_repeat"
-  ],
-  "images": [
-   "images/APSC-Agricultural-Development-Officer-2025-Exam-Paper-ADO-GS-ADVT-09-25/q082.webp"
-  ],
+  "flags": [],
+  "images": [],
   "in_site": true
  },
  {
@@ -2400,7 +2427,7 @@
   "paper": "Exam-Paper-ADO-GS-ADVT-09-25",
   "q_no": 83,
   "context": null,
-  "question": "How many districts of Assam share\nboundaries with international\nborders?",
+  "question": "How many districts of Assam share boundaries with international borders?",
   "options": {
    "A": "3",
    "B": "5",
@@ -2429,12 +2456,12 @@
   "paper": "Exam-Paper-ADO-GS-ADVT-09-25",
   "q_no": 84,
   "context": null,
-  "question": "Match the classification of towns in\nList—I with the example of towns in\nList-II :\nList-I\tList—II\n(C) lassification of towns) (Example of towns)\na. Religious town 1. Mundra\nb. Port town\t2. Sarnath\nc. Confluence town 3. Pachmarhi\nd. Health resort 4. Allahabad\n(Prayagraj)\n(?) DAO/SG/I/25/7/11-A\nSelect the correct answer using the\ncodes given below.",
+  "question": "Match the classification of towns in\nList-I with the example of towns in List-II : List-I (Classification of towns) (Example of towns):\n  a. Religious town\n  b. Port town\n  c. Confluence town\n  d. Health resort\nList-II:\n  1. Mundra\n  2. Sarnath\n  3. Pachmarhi\n  4. Allahabad (Prayagraj)\nSelect the correct answer using the codes given below.",
   "options": {
-   "A": "a b c d 1 3 2 4",
-   "B": "a b c d 3 2 4 1",
-   "C": "a b c d 4 1 3 2",
-   "D": "a b c d 2 1 4 3"
+   "A": "a-1, b-3, c-2, d-4",
+   "B": "a-3, b-2, c-4, d-1",
+   "C": "a-4, b-1, c-3, d-2",
+   "D": "a-2, b-1, c-4, d-3"
   },
   "answer": "D",
   "answer_text": null,
@@ -2447,13 +2474,9 @@
   "subject": "",
   "topic": "",
   "subtopic": "",
-  "flags": [
-   "layout"
-  ],
-  "images": [
-   "images/APSC-Agricultural-Development-Officer-2025-Exam-Paper-ADO-GS-ADVT-09-25/q084.webp",
-   "images/APSC-Agricultural-Development-Officer-2025-Exam-Paper-ADO-GS-ADVT-09-25/q084-1.webp"
-  ],
+  "match": true,
+  "flags": [],
+  "images": [],
   "in_site": true
  },
  {
@@ -2463,12 +2486,12 @@
   "paper": "Exam-Paper-ADO-GS-ADVT-09-25",
   "q_no": 85,
   "context": null,
-  "question": "Which of the following honors has\nnot been awarded to Sunita\nWilliams?\n(i) Defense Superior Service Medal\n(DSSM)\n(ii) Legion of Merit\n(iii) Bharat Ratna\n(iv) Navy Commendation Medal\nSelect the correct answer using the\ncodes given below.",
+  "question": "Which of the following honors has not been awarded to Sunita Williams?\n(i) Defense Superior Service Medal (DSSM)\n(ii) Legion of Merit\n(iii) Bharat Ratna\n(iv) Navy Commendation Medal\nSelect the correct answer using the\ncodes given below.",
   "options": {
    "A": "Only (i) and (iv)",
-   "B": "(Only (ii) and (iv)",
+   "B": "Only (ii) and (iv)",
    "C": "Only (i)",
-   "D": "(Only (iii)"
+   "D": "Only (iii)"
   },
   "answer": "D",
   "answer_text": null,
@@ -2521,12 +2544,12 @@
   "paper": "Exam-Paper-ADO-GS-ADVT-09-25",
   "q_no": 87,
   "context": null,
-  "question": "Which of the following medals/titles\nis not associated with Lovlina\nBorgohain?",
+  "question": "Which of the following medals/titles is not associated with Lovlina Borgohain?",
   "options": {
    "A": "Arjuna Award, 2020",
    "B": "Bronze Medal at AIBA Women's World Boxing Championships, 2018",
    "C": "Gold Medal at Strandja Cup, 2019",
-   "D": "Silver Medal at 29th Interna- tional Ulaanbaatar Cup, 2018"
+   "D": "Silver Medal at 29th Interna-tional Ulaanbaatar Cup, 2018"
   },
   "answer": "C",
   "answer_text": null,
@@ -2550,7 +2573,7 @@
   "paper": "Exam-Paper-ADO-GS-ADVT-09-25",
   "q_no": 88,
   "context": null,
-  "question": "Most of the early civilizations evolved\nin",
+  "question": "Most of the early civilizations evolved in",
   "options": {
    "A": "coastal regions",
    "B": "mountainous regions",
@@ -2579,12 +2602,12 @@
   "paper": "Exam-Paper-ADO-GS-ADVT-09-25",
   "q_no": 89,
   "context": null,
-  "question": "Arrange the following events in\nchronological order :\n(i) The Treaty of Yandabo\n(ii) The Battle of Saraighat\n(iii) The Moamoria Rebellion\n(iv) The Second Anglo-Burmese War\nChoose the correct chronological\norder.\n(ii),(iii, (i), (iv)\n(iii),(ii),(i),iv)\n(ii),(i)(iii),iv)\n(ii),(iii), (iv),(i)\nDAO/SG/I/25/7/11-A\t20",
+  "question": "Arrange the following events in chronological order :\n(i) The Treaty of Yandabo\n(ii) The Battle of Saraighat\n(iii) The Moamoria Rebellion\n(iv) The Second Anglo-Burmese War\nChoose the correct chronological order.",
   "options": {
-   "A": "",
-   "B": "",
-   "C": "",
-   "D": ""
+   "A": "ii),(iii, (i), (iv)",
+   "B": "iii),(ii),(i),iv)",
+   "C": "ii),(i)(iii),iv)",
+   "D": "ii),(iii), (iv),(i)"
   },
   "answer": "A",
   "answer_text": null,
@@ -2597,13 +2620,8 @@
   "subject": "",
   "topic": "",
   "subtopic": "",
-  "flags": [
-   "options_incomplete",
-   "options_repeat"
-  ],
-  "images": [
-   "images/APSC-Agricultural-Development-Officer-2025-Exam-Paper-ADO-GS-ADVT-09-25/q089.webp"
-  ],
+  "flags": [],
+  "images": [],
   "in_site": true
  },
  {
@@ -2613,7 +2631,7 @@
   "paper": "Exam-Paper-ADO-GS-ADVT-09-25",
   "q_no": 90,
   "context": null,
-  "question": "Settlements which grown along a\nroad, river or canal for a mile or\nmore are called",
+  "question": "Settlements which grown along a road, river or canal for a mile or more are called",
   "options": {
    "A": "rectangular settlements",
    "B": "linear settlements",
@@ -2642,12 +2660,12 @@
   "paper": "Exam-Paper-ADO-GS-ADVT-09-25",
   "q_no": 91,
   "context": null,
-  "question": "Consider the following statements\nabout India-Japan cultural ties :\n(i) Buddhism played a significant\nrole in shaping early cultural\nexchange between India and\nJapan.\n(ii) The first cultural agreement\nbetween India and Japan was\nsigned in 1972.\n(ii) The year 2017 was designated\nas the Year of Friendly\nExchanges' between the two\nnations.\nWhich of the statements given above\nis/are correct?",
+  "question": "Consider the following statements about India-Japan cultural ties :\n(i) Buddhism played a significant role in shaping early cultural exchange between India and Japan.\n(ii) The first cultural agreement between India and Japan was signed in 1972.\n(ii) The year 2017 was designated as the Year of Friendly Exchanges' between the two nations.\nWhich of the statements given above is/are correct?",
   "options": {
    "A": "Only (i)",
    "B": "Only (i) and (iii)",
    "C": "Only (ii) and (iii)",
-   "D": "(i),(ii) and (iii"
+   "D": "i),(ii) and (iii"
   },
   "answer": "B",
   "answer_text": null,
@@ -2671,7 +2689,7 @@
   "paper": "Exam-Paper-ADO-GS-ADVT-09-25",
   "q_no": 92,
   "context": null,
-  "question": "In which of the following States, the\nScheduled Tribes population found\nhighest as per the Census of 2011?",
+  "question": "In which of the following States, the Scheduled Tribes population found highest as per the Census of 2011?",
   "options": {
    "A": "Nagaland",
    "B": "Manipur",
@@ -2700,12 +2718,12 @@
   "paper": "Exam-Paper-ADO-GS-ADVT-09-25",
   "q_no": 93,
   "context": null,
-  "question": "Which of the following activities\nconstitutes real sector in the\neconomy?\n(i) Farmers harvesting their crops\n(ii) Textile mills converting raw\ncotton into fabrics\n(iii A commercial bank lending\nmoney to a trading company\n(iv) A corporate body issuing Rupee\nDenominated Bonds overseas\nSelect the correct answer using the\ncodes given below.",
+  "question": "Which of the following activities constitutes real sector in the economy?\n(i) Farmers harvesting their crops\n(ii) Textile mills converting raw cotton into fabrics\n(iii A commercial bank lending money to a trading company\n(iv) A corporate body issuing Rupee Denominated Bonds overseas\nSelect the correct answer using the\ncodes given below.",
   "options": {
    "A": "Only (i) and (ii)",
    "B": "Only (ii), (iii) and (iv)",
    "C": "Only (i), (iii) and (iv)",
-   "D": "Only (i),(ii) and (ii) DAO/SG/I/25/7/11-A"
+   "D": "Only (i),(ii) and (ii)"
   },
   "answer": "A",
   "answer_text": null,
@@ -2729,7 +2747,7 @@
   "paper": "Exam-Paper-ADO-GS-ADVT-09-25",
   "q_no": 94,
   "context": null,
-  "question": "Which one of the following linguistic\ngroups/people found highest in\nIndia?",
+  "question": "Which one of the following linguistic groups/people found highest in India?",
   "options": {
    "A": "The Dravidian",
    "B": "The Austric",
@@ -2758,10 +2776,10 @@
   "paper": "Exam-Paper-ADO-GS-ADVT-09-25",
   "q_no": 95,
   "context": null,
-  "question": "Consider the following statements\nabout the recent ethnic violence in\nManipur :\n(i) The violence primarily involved\nthe Meitei and the Kuki-Zo\ncommunities.\n(ii) The conflict steamed from a\nHigh Court order favoring the\nMeiteis.\n(iii) Armed groups such as Arambai\nTenggol and Meitei Leepun have\nbeen accused of committing\nrights abuses in Manipur.\nSelect the correct answer using the\ncodes given below.",
+  "question": "Consider the following statements about the recent ethnic violence in Manipur :\n(i) The violence primarily involved the Meitei and the Kuki-Zo communities.\n(ii) The conflict steamed from a High Court order favoring the Meiteis.\n(iii) Armed groups such as Arambai Tenggol and Meitei Leepun have been accused of committing rights abuses in Manipur.\nSelect the correct answer using the\ncodes given below.",
   "options": {
    "A": "Only (i) and (ii)",
-   "B": "(Only (ii) and (ii)",
+   "B": "Only (ii) and (ii)",
    "C": "Only (i)",
    "D": "All the statements are correct"
   },
@@ -2787,7 +2805,7 @@
   "paper": "Exam-Paper-ADO-GS-ADVT-09-25",
   "q_no": 96,
   "context": null,
-  "question": "The national motto of India\n'Satyameva Jayate', inscribed below\nthe Emblem of India, is taken from",
+  "question": "The national motto of India 'Satyameva Jayate', inscribed below the Emblem of India, is taken from",
   "options": {
    "A": "Katha Upanishad",
    "B": "Chandogya Upanishad",
@@ -2816,12 +2834,12 @@
   "paper": "Exam-Paper-ADO-GS-ADVT-09-25",
   "q_no": 97,
   "context": null,
-  "question": "India is one of the founding members\nof the International North-South\nTransport Corridor (INSTC), a\nmultimodal transportation corridor,\nwhich will connect\nIndia to Central Asia to Europe\nvia Iran\n(B)India to Central Asia via China\nIndia to South-East Asia\nthrough Bangladesh and\nMyanmar\nIndia\tEurope through\nAzerbaijan",
+  "question": "India is one of the founding members of the International North-South Transport Corridor (INSTC), a multimodal transportation corridor, which will connect",
   "options": {
-   "A": "",
-   "B": "",
-   "C": "",
-   "D": ""
+   "A": "India to Central Asia to Europe via Iran",
+   "B": "India to Central Asia via China",
+   "C": "India to South-East Asia through Bangladesh and Myanmar",
+   "D": "India Europe through Azerbaijan"
   },
   "answer": "A",
   "answer_text": null,
@@ -2834,13 +2852,8 @@
   "subject": "",
   "topic": "",
   "subtopic": "",
-  "flags": [
-   "options_incomplete",
-   "options_repeat"
-  ],
-  "images": [
-   "images/APSC-Agricultural-Development-Officer-2025-Exam-Paper-ADO-GS-ADVT-09-25/q097.webp"
-  ],
+  "flags": [],
+  "images": [],
   "in_site": true
  },
  {
@@ -2850,10 +2863,10 @@
   "paper": "Exam-Paper-ADO-GS-ADVT-09-25",
   "q_no": 98,
   "context": null,
-  "question": "With reference to the Tropic of\nCancer, which of the following\nstatements are correct?\n(i) It passes through 17 countries\nincluding India, Saudi Arabia\nand China.\n(ii) It is located at approximately\n23. 5° N latitude.\n(iii) It passes through 10 States in\nIndia.\n(iv) It crosses Mahi River twice in\nMadhya Pradesh and Gujarat.\nDAO/SG/I/25/7/11-A\t22\nSelect the correct answer using the\ncodes given below.",
+  "question": "With reference to the Tropic of Cancer, which of the following statements are correct?\n(i) It passes through 17 countries including India, Saudi Arabia and China.\n(ii) It is located at approximately 23.5° N latitude.\n(iii) It passes through 10 States in India.\n(iv) It crosses Mahi River twice in Madhya Pradesh and Gujarat.\nSelect the correct answer using the\ncodes given below.",
   "options": {
    "A": "Only (i) and (ii)",
-   "B": "(Only (ii) and (ii)",
+   "B": "Only (ii) and (ii)",
    "C": "Only (i), (i) and (iv)",
    "D": "Only (i),(ii) and (iii)"
   },
@@ -2879,7 +2892,7 @@
   "paper": "Exam-Paper-ADO-GS-ADVT-09-25",
   "q_no": 99,
   "context": null,
-  "question": "In which of the following phases of\n20th century, the population growth\nrate in India found almost stagnant?",
+  "question": "In which of the following phases of 20th century, the population growth rate in India found almost stagnant?",
   "options": {
    "A": "1901-1921",
    "B": "1921-1951",
@@ -2900,9 +2913,7 @@
   "flags": [
    "math"
   ],
-  "images": [
-   "images/APSC-Agricultural-Development-Officer-2025-Exam-Paper-ADO-GS-ADVT-09-25/q099.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -2912,12 +2923,12 @@
   "paper": "Exam-Paper-ADO-GS-ADVT-09-25",
   "q_no": 100,
   "context": null,
-  "question": "The PM-KUSUM scheme focuses on\npromoting solar energy\nadoption in agriculture\npromoting fossil fuel use in\nagriculture\npromoting green hydrogen\nproduction\npromoting rooftop solar\ninstallations\nDAO/SG/I/25/7/11-A\t23\nSEAL\nDAO/SG/I/25/7/11-A\t24\t26T-460×4",
+  "question": "The PM-KUSUM scheme focuses on",
   "options": {
-   "A": "",
-   "B": "",
-   "C": "",
-   "D": ""
+   "A": "promoting solar energy adoption in agriculture",
+   "B": "promoting fossil fuel use in agriculture ) promoting green hydrogen production promoting rooftop solar installations",
+   "C": "DAO/SG/I/25/7/11-A 23 [ P.T.O.",
+   "D": "DAO/SG/I/25/7/11-A 24 26T-460×4"
   },
   "answer": "A",
   "answer_text": null,
@@ -2931,8 +2942,7 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete",
-   "options_repeat"
+   "match_unverified"
   ],
   "images": [
    "images/APSC-Agricultural-Development-Officer-2025-Exam-Paper-ADO-GS-ADVT-09-25/q100.webp",

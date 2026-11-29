@@ -1,17 +1,104 @@
 [
  {
+  "id": "APSC-CDPO-2023-Nutrition-CDPO-33-2023-Q001",
+  "exam": "APSC-CDPO",
+  "cycle": "2023",
+  "paper": "Nutrition-CDPO-33-2023",
+  "q_no": 1,
+  "context": null,
+  "question": "Which are referred to as proximate principles of food?",
+  "options": {
+   "A": "Carbohydrates, proteins, lipids",
+   "B": "Carbohydrates, proteins, vitamins",
+   "C": "Vitamins, water, proteins",
+   "D": "Carbohydrates, minerals, vitamins"
+  },
+  "answer": "A",
+  "answer_text": null,
+  "answer_note": null,
+  "answer_source": "official_provisional_key",
+  "has_visual": false,
+  "text_source": "ocr",
+  "page": 2,
+  "series": "A",
+  "subject": "",
+  "topic": "",
+  "subtopic": "",
+  "flags": [],
+  "images": [],
+  "in_site": true
+ },
+ {
+  "id": "APSC-CDPO-2023-Nutrition-CDPO-33-2023-Q002",
+  "exam": "APSC-CDPO",
+  "cycle": "2023",
+  "paper": "Nutrition-CDPO-33-2023",
+  "q_no": 2,
+  "context": null,
+  "question": "Which one of the following is not a function of fats in the body?",
+  "options": {
+   "A": "Energy storage",
+   "B": "Component of cell and tissues",
+   "C": "\"(C) Synthesis of vitamin D",
+   "D": "Promotion of intestinal bacteria growth"
+  },
+  "answer": "D",
+  "answer_text": null,
+  "answer_note": null,
+  "answer_source": "official_provisional_key",
+  "has_visual": false,
+  "text_source": "ocr",
+  "page": 2,
+  "series": "A",
+  "subject": "",
+  "topic": "",
+  "subtopic": "",
+  "flags": [],
+  "images": [],
+  "in_site": true
+ },
+ {
+  "id": "APSC-CDPO-2023-Nutrition-CDPO-33-2023-Q003",
+  "exam": "APSC-CDPO",
+  "cycle": "2023",
+  "paper": "Nutrition-CDPO-33-2023",
+  "q_no": 3,
+  "context": null,
+  "question": "Carbohydrates also act as reserve fuel supply in the form of",
+  "options": {
+   "A": "glycogen",
+   "B": "starch",
+   "C": "glucose",
+   "D": "sucralose"
+  },
+  "answer": "A",
+  "answer_text": null,
+  "answer_note": null,
+  "answer_source": "official_provisional_key",
+  "has_visual": false,
+  "text_source": "ocr",
+  "page": 2,
+  "series": "A",
+  "subject": "",
+  "topic": "",
+  "subtopic": "",
+  "flags": [],
+  "images": [],
+  "in_site": true
+ },
+ {
   "id": "APSC-CDPO-2023-Nutrition-CDPO-33-2023-Q004",
   "exam": "APSC-CDPO",
   "cycle": "2023",
   "paper": "Nutrition-CDPO-33-2023",
   "q_no": 4,
   "context": null,
-  "question": "The example shown above is the only correct method of answering.",
+  "question": "What are the disaccharide sugars?",
   "options": {
-   "A": "",
-   "B": "",
-   "C": "",
-   "D": ""
+   "A": "Glucose, fructose, lactose",
+   "B": "Sucrose, lactose, maltose",
+   "C": "Dextrin, sucrose, lactose",
+   "D": "Maltose, lactose, starch"
   },
   "answer": "B",
   "answer_text": null,
@@ -19,18 +106,13 @@
   "answer_source": "official_provisional_key",
   "has_visual": false,
   "text_source": "ocr",
-  "page": 1,
+  "page": 2,
   "series": "A",
   "subject": "",
   "topic": "",
   "subtopic": "",
-  "flags": [
-   "options_incomplete",
-   "options_repeat"
-  ],
-  "images": [
-   "images/APSC-CDPO-2023-Nutrition-CDPO-33-2023/q004.webp"
-  ],
+  "flags": [],
+  "images": [],
   "in_site": true
  },
  {
@@ -40,12 +122,12 @@
   "paper": "Nutrition-CDPO-33-2023",
   "q_no": 5,
   "context": null,
-  "question": "Use of eraser, blade, chemical whitener fluid to rectify any response is prohibited.\nPlease ensure that the Test Booklet has the required number of pages (16) and 100 questions immediately after\nopening the Booklet. In case of any discrepancy, please report the same to the Invigilator.",
+  "question": "Proteins of high biological value are",
   "options": {
-   "A": "",
-   "B": "",
-   "C": "",
-   "D": ""
+   "A": "meat, fish, egg",
+   "B": "meat, cereal, fish",
+   "C": "fish, egg, pulses",
+   "D": "milk, fish, rajmah"
   },
   "answer": "A",
   "answer_text": null,
@@ -53,18 +135,13 @@
   "answer_source": "official_provisional_key",
   "has_visual": false,
   "text_source": "ocr",
-  "page": 1,
+  "page": 2,
   "series": "A",
   "subject": "",
   "topic": "",
   "subtopic": "",
-  "flags": [
-   "options_incomplete",
-   "options_repeat"
-  ],
-  "images": [
-   "images/APSC-CDPO-2023-Nutrition-CDPO-33-2023/q005.webp"
-  ],
+  "flags": [],
+  "images": [],
   "in_site": true
  },
  {
@@ -74,12 +151,12 @@
   "paper": "Nutrition-CDPO-33-2023",
   "q_no": 6,
   "context": null,
-  "question": "No candidate shall be admitted to the Examination Hall/Room 20 minutes after the commencement of the\nexamination.",
+  "question": "Select the essential fatty acids.",
   "options": {
-   "A": "",
-   "B": "",
-   "C": "",
-   "D": ""
+   "A": "Oleic acid, linoleic acid, linolenic acid",
+   "B": "Linoleic acid, linolenic acid, arachidonic acid",
+   "C": "Linoleic acid, linolenic acid, oleic acid",
+   "D": "Oleic acid, linolenic acid, arachidonic acid"
   },
   "answer": "B",
   "answer_text": null,
@@ -87,18 +164,13 @@
   "answer_source": "official_provisional_key",
   "has_visual": false,
   "text_source": "ocr",
-  "page": 1,
+  "page": 2,
   "series": "A",
   "subject": "",
   "topic": "",
   "subtopic": "",
-  "flags": [
-   "options_incomplete",
-   "options_repeat"
-  ],
-  "images": [
-   "images/APSC-CDPO-2023-Nutrition-CDPO-33-2023/q006.webp"
-  ],
+  "flags": [],
+  "images": [],
   "in_site": true
  },
  {
@@ -108,12 +180,12 @@
   "paper": "Nutrition-CDPO-33-2023",
   "q_no": 7,
   "context": null,
-  "question": "No candidate shall leave the Examination Hall/Room without prior permission of the Supervisor/Invigilator. No\ncandidate shall be permitted to hand over his/her Answer-Sheet and leave the Examination Hall/Room before\nexpiry of the full time allotted for each paper.",
+  "question": "1 gram of fat provides",
   "options": {
-   "A": "",
-   "B": "",
-   "C": "",
-   "D": ""
+   "A": "4 kcal",
+   "B": "7 kcal",
+   "C": "9 kcal",
+   "D": "12 kcal"
   },
   "answer": "C",
   "answer_text": null,
@@ -121,18 +193,13 @@
   "answer_source": "official_provisional_key",
   "has_visual": false,
   "text_source": "ocr",
-  "page": 1,
+  "page": 2,
   "series": "A",
   "subject": "",
   "topic": "",
   "subtopic": "",
-  "flags": [
-   "options_incomplete",
-   "options_repeat"
-  ],
-  "images": [
-   "images/APSC-CDPO-2023-Nutrition-CDPO-33-2023/q007.webp"
-  ],
+  "flags": [],
+  "images": [],
   "in_site": true
  },
  {
@@ -142,12 +209,12 @@
   "paper": "Nutrition-CDPO-33-2023",
   "q_no": 8,
   "context": null,
-  "question": "No Mobile Phone, Electronic Communication Device, etc., are allowed to be carried inside the Examination\nHall/Room by the candidates. Any Mobile Phone, Electronic Communication Device, etc., found in possession",
+  "question": "Surplus glucose in the body is stored in",
   "options": {
-   "A": "",
-   "B": "",
-   "C": "",
-   "D": ""
+   "A": "muscles",
+   "B": "liver",
+   "C": "brain",
+   "D": "kidneys"
   },
   "answer": "B",
   "answer_text": null,
@@ -155,18 +222,13 @@
   "answer_source": "official_provisional_key",
   "has_visual": false,
   "text_source": "ocr",
-  "page": 1,
+  "page": 2,
   "series": "A",
   "subject": "",
   "topic": "",
   "subtopic": "",
-  "flags": [
-   "options_incomplete",
-   "options_repeat"
-  ],
-  "images": [
-   "images/APSC-CDPO-2023-Nutrition-CDPO-33-2023/q008.webp"
-  ],
+  "flags": [],
+  "images": [],
   "in_site": true
  },
  {
@@ -176,12 +238,12 @@
   "paper": "Nutrition-CDPO-33-2023",
   "q_no": 9,
   "context": null,
-  "question": "of the candidate inside the Examination Hall/Room, even if on off mode, shall be liable for confiscation.\nNo candidate shall have in his/her possession inside the Examination Hall/Room any book, notebook or loose",
+  "question": "Vitamin C serves as",
   "options": {
-   "A": "",
-   "B": "",
-   "C": "",
-   "D": ""
+   "A": "coenzyme",
+   "B": "ntagonist",
+   "C": "antioxidant",
+   "D": "None of the above"
   },
   "answer": "C",
   "answer_text": null,
@@ -189,18 +251,13 @@
   "answer_source": "official_provisional_key",
   "has_visual": false,
   "text_source": "ocr",
-  "page": 1,
+  "page": 3,
   "series": "A",
   "subject": "",
   "topic": "",
   "subtopic": "",
-  "flags": [
-   "options_incomplete",
-   "options_repeat"
-  ],
-  "images": [
-   "images/APSC-CDPO-2023-Nutrition-CDPO-33-2023/q009.webp"
-  ],
+  "flags": [],
+  "images": [],
   "in_site": true
  },
  {
@@ -210,12 +267,12 @@
   "paper": "Nutrition-CDPO-33-2023",
   "q_no": 10,
   "context": null,
-  "question": "paper, except his/her Admission Certificate and other connected papers permitted by the Commission.\nComplete silence must be observed in the Examination Hall/Room. No candidate shall copy from the paper of\nany other candidate, or permit his/her own paper to be copied, or give, or attempt to give, or obtain, or attempt\nto obtain irregular assistance of any kind.",
+  "question": "Recommended dietary allowance of daily calories for a moderate female worker is",
   "options": {
-   "A": "",
-   "B": "",
-   "C": "",
-   "D": ""
+   "A": "1875 kcal",
+   "B": "2225 kcal",
+   "C": "2130 kcal",
+   "D": "2300 kcal"
   },
   "answer": "C",
   "answer_text": null,
@@ -223,18 +280,13 @@
   "answer_source": "official_provisional_key",
   "has_visual": false,
   "text_source": "ocr",
-  "page": 1,
+  "page": 3,
   "series": "A",
   "subject": "",
   "topic": "",
   "subtopic": "",
-  "flags": [
-   "options_incomplete",
-   "options_repeat"
-  ],
-  "images": [
-   "images/APSC-CDPO-2023-Nutrition-CDPO-33-2023/q010.webp"
-  ],
+  "flags": [],
+  "images": [],
   "in_site": true
  },
  {
@@ -244,12 +296,12 @@
   "paper": "Nutrition-CDPO-33-2023",
   "q_no": 11,
   "context": null,
-  "question": "",
+  "question": "Deficiency of niacin causes",
   "options": {
-   "A": "",
-   "B": "",
-   "C": "",
-   "D": ""
+   "A": "xerophthalmia",
+   "B": "pellagra",
+   "C": "beriberi",
+   "D": "osteomalacia"
   },
   "answer": "B",
   "answer_text": null,
@@ -257,18 +309,14 @@
   "answer_source": "official_provisional_key",
   "has_visual": false,
   "text_source": "ocr",
-  "page": 1,
+  "page": 3,
   "series": "A",
   "subject": "",
   "topic": "",
   "subtopic": "",
-  "flags": [
-   "options_incomplete",
-   "options_repeat",
-   "question_short"
-  ],
+  "flags": [],
   "images": [],
-  "in_site": false
+  "in_site": true
  },
  {
   "id": "APSC-CDPO-2023-Nutrition-CDPO-33-2023-Q012",
@@ -277,12 +325,12 @@
   "paper": "Nutrition-CDPO-33-2023",
   "q_no": 12,
   "context": null,
-  "question": "This Test Booklet can be carried with you after answering the questions in the prescribed Answer-Sheet.\nNoncompliance with any of the above instructions will render a candidate liable to penalty as may be deemed\nfit.",
+  "question": "Select the inorganic nutrients.",
   "options": {
-   "A": "",
-   "B": "",
-   "C": "",
-   "D": ""
+   "A": "Carbohydrates, proteins, fluorine",
+   "B": "Water, fluorine, iodine",
+   "C": "Silicon, vitamins, proteins",
+   "D": "Calcium, carbohydrates, water"
   },
   "answer": "B",
   "answer_text": null,
@@ -290,18 +338,13 @@
   "answer_source": "official_provisional_key",
   "has_visual": false,
   "text_source": "ocr",
-  "page": 1,
+  "page": 3,
   "series": "A",
   "subject": "",
   "topic": "",
   "subtopic": "",
-  "flags": [
-   "options_incomplete",
-   "options_repeat"
-  ],
-  "images": [
-   "images/APSC-CDPO-2023-Nutrition-CDPO-33-2023/q012.webp"
-  ],
+  "flags": [],
+  "images": [],
   "in_site": true
  },
  {
@@ -311,12 +354,12 @@
   "paper": "Nutrition-CDPO-33-2023",
   "q_no": 13,
   "context": null,
-  "question": "No rough work is to be done on the OMR Answer-Sheet. You can do the rough work on the space provided in the\nTest Booklet.\nN.B. : There will be negative marking @ O·25 per 1 (one) mark against each wrong answer.\n/16-A\t[ No. of Questions : 100 (?)\n1. Which are referred to as proximate\nprinciples of food?\n(A) Carbohydrates, proteins, lipids\n(B) Carbohydrates,\tproteins,\nvitamins\n(C) Vitamins, water, proteins\n(D) Carbohydrates,\tminerals,\nvitamins\n2. Which one of the following is not a\nfunction of fats in the body?\n(A) Energy storage\n(B) Component of cell and tissues\n\"(C) Synthesis of vitamin D\n(D) Promotion of intestinal bacteria\ngrowth\n3. Carbohydrates also act as reserve\nfuel supply in the form of\nA glycogen\nstarch\nglucose\n(D) sucralose\n4. What are the disaccharide sugars?",
+  "question": "Other names of dietary fibre are",
   "options": {
-   "A": "Glucose, fructose, lactose meat, fish, egg Oleic acid, linoleic acid, linolenic acid (Linoleic acid, linolenic acid, arachidonic acid 4 kcal 7 kcal muscles liver brain kidneys 9. Vitamin C serves as coenzyme (antagonist antioxidant xerophthalmia pellagra beriberi Carbohydrates, proteins, fluorine (Water, fluorine, iodine ()Silicon, vitamins, proteins",
-   "B": "Sucrose, lactose, maltose meat, cereal, fish fish, egg, pulses 9 kcal 12 kcal 8. Surplus glucose in the body is stored in",
-   "C": "Dextrin, sucrose, lactose Linoleic acid, linolenic acid, oleic acid",
-   "D": "Maltose, lactose, starch NUT/OPDC/24/16-A 2 5. Proteins of high biological value are milk, fish, rajmah 6. Select the essential fatty acids. Oleic acid, linolenic acid, arachidonic acid 7. 1 gram of fat provides None of the above 10. Recommended dietary allowance of daily calories for a moderate female worker is 1875 kcal 2225 kcal 2130 kcal 2300 kcal 11. Deficiency of niacin causes osteomalacia 12. Select the inorganic nutrients. Calcium, carbohydrates, water NUT/OPDC/24/16-A"
+   "A": "bulk, roughage, residues",
+   "B": "bulk, polysaccharides, residues",
+   "C": "roughage, monosaccharides, bulk",
+   "D": "residues, bulk, disaccharides"
   },
   "answer": "A",
   "answer_text": null,
@@ -324,20 +367,13 @@
   "answer_source": "official_provisional_key",
   "has_visual": false,
   "text_source": "ocr",
-  "page": 1,
+  "page": 3,
   "series": "A",
   "subject": "",
   "topic": "",
   "subtopic": "",
-  "flags": [
-   "possibly_merged"
-  ],
-  "images": [
-   "images/APSC-CDPO-2023-Nutrition-CDPO-33-2023/q013.webp",
-   "images/APSC-CDPO-2023-Nutrition-CDPO-33-2023/q013-1.webp",
-   "images/APSC-CDPO-2023-Nutrition-CDPO-33-2023/q013-2.webp",
-   "images/APSC-CDPO-2023-Nutrition-CDPO-33-2023/q013-3.webp"
-  ],
+  "flags": [],
+  "images": [],
   "in_site": true
  },
  {
@@ -347,7 +383,7 @@
   "paper": "Nutrition-CDPO-33-2023",
   "q_no": 14,
   "context": null,
-  "question": "Name the non-energy yielding\nnutrients.",
+  "question": "Name the non-energy yielding nutrients.",
   "options": {
    "A": "Carbohydrates, proteins, fats",
    "B": "Carbohydrates, fibres, fats",
@@ -376,7 +412,7 @@
   "paper": "Nutrition-CDPO-33-2023",
   "q_no": 15,
   "context": null,
-  "question": "Energy requirement for an Indian\nsedentary lactating woman who has\na 7-month old baby is",
+  "question": "Energy requirement for an Indian sedentary lactating woman who has a 7-month old baby is",
   "options": {
    "A": "2300 kcal",
    "B": "2420 kcal",
@@ -405,12 +441,12 @@
   "paper": "Nutrition-CDPO-33-2023",
   "q_no": 16,
   "context": null,
-  "question": "The non-active form of vitamin A in\nthe body is\nretinol\nretinal\nretinoic acid\n(Dβ-carotene",
+  "question": "The non-active form of vitamin A in the body is",
   "options": {
-   "A": "",
-   "B": "",
-   "C": "",
-   "D": ""
+   "A": "retinol",
+   "B": "retinal",
+   "C": "retinoic acid",
+   "D": "β-carotene"
   },
   "answer": "D",
   "answer_text": null,
@@ -423,13 +459,8 @@
   "subject": "",
   "topic": "",
   "subtopic": "",
-  "flags": [
-   "options_incomplete",
-   "options_repeat"
-  ],
-  "images": [
-   "images/APSC-CDPO-2023-Nutrition-CDPO-33-2023/q016.webp"
-  ],
+  "flags": [],
+  "images": [],
   "in_site": true
  },
  {
@@ -442,7 +473,7 @@
   "question": "Normal body mass index (BMI) is",
   "options": {
    "A": "17 to 24",
-   "B": "17. 5 to 25",
+   "B": "17.5 to 25",
    "C": "18 to 24",
    "D": "18·5 to 25"
   },
@@ -468,11 +499,11 @@
   "paper": "Nutrition-CDPO-33-2023",
   "q_no": 18,
   "context": null,
-  "question": "Which factors decrease BMR (Basal\nMetabolic Rate)?",
+  "question": "Which factors decrease BMR (Basal Metabolic Rate)?",
   "options": {
    "A": "Stress, growing age, sleep",
    "B": "Fever, starvation, sleep",
-   "C": "Starvation, sleep, hypothy- roidism",
+   "C": "Starvation, sleep, hypothy-roidism",
    "D": "Smoking, sleep, fever"
   },
   "answer": "C",
@@ -531,7 +562,7 @@
    "A": "Indian and Young Child Feeding",
    "B": "Infant and Youth Child Feeding",
    "C": "Infant and Young Child Feeding",
-   "D": "None of the above NUT/OPDC/24/16-A 4"
+   "D": "None of the above"
   },
   "answer": "C",
   "answer_text": null,
@@ -555,7 +586,7 @@
   "paper": "Nutrition-CDPO-33-2023",
   "q_no": 21,
   "context": null,
-  "question": "Daily dietary fibre recommendations\nfor an adult male is",
+  "question": "Daily dietary fibre recommendations for an adult male is",
   "options": {
    "A": "42 grams/day",
    "B": "48 grams/day",
@@ -584,13 +615,8 @@
   "paper": "Nutrition-CDPO-33-2023",
   "q_no": 22,
   "context": null,
-  "question": "100 ml of breast milk gives\nkilocalories.\n50\n55\n67",
-  "options": {
-   "A": "",
-   "B": "",
-   "C": "",
-   "D": ""
-  },
+  "question": "100 ml of breast milk gives kilocalories.\n(A) 50\n(B) 55 ) 67",
+  "options": {},
   "answer": "C",
   "answer_text": null,
   "answer_note": null,
@@ -603,8 +629,7 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete",
-   "options_repeat"
+   "options_incomplete"
   ],
   "images": [
    "images/APSC-CDPO-2023-Nutrition-CDPO-33-2023/q022.webp"
@@ -618,12 +643,12 @@
   "paper": "Nutrition-CDPO-33-2023",
   "q_no": 23,
   "context": null,
-  "question": "ELISA stands for\nEnzyme-life\tInduced\nAssessment\n(BEnzyme-linked Immunosorbent\nAssay\nEnergy-linked Immunity Assay\nNone of the above",
+  "question": "ELISA stands for",
   "options": {
-   "A": "",
-   "B": "",
-   "C": "",
-   "D": ""
+   "A": "Enzyme-life Induced Assessment",
+   "B": "Enzyme-linked Immunosorbent Assay",
+   "C": "Energy-linked Immunity Assay",
+   "D": "None of the above"
   },
   "answer": "B",
   "answer_text": null,
@@ -636,13 +661,8 @@
   "subject": "",
   "topic": "",
   "subtopic": "",
-  "flags": [
-   "options_incomplete",
-   "options_repeat"
-  ],
-  "images": [
-   "images/APSC-CDPO-2023-Nutrition-CDPO-33-2023/q023.webp"
-  ],
+  "flags": [],
+  "images": [],
   "in_site": true
  },
  {
@@ -652,7 +672,7 @@
   "paper": "Nutrition-CDPO-33-2023",
   "q_no": 24,
   "context": null,
-  "question": "Increased susceptibility to infection\nis a clinical impact of",
+  "question": "Increased susceptibility to infection is a clinical impact of",
   "options": {
    "A": "neurological effects",
    "B": "endocrine system",
@@ -681,7 +701,7 @@
   "paper": "Nutrition-CDPO-33-2023",
   "q_no": 25,
   "context": null,
-  "question": "The main purpose of the Anganwadi\ncenters under ICDS",
+  "question": "The main purpose of the Anganwadi centers under ICDS",
   "options": {
    "A": "to provide healthcare services",
    "B": "to offer vocational training",
@@ -710,7 +730,7 @@
   "paper": "Nutrition-CDPO-33-2023",
   "q_no": 26,
   "context": null,
-  "question": "Which of the following statements is\ntrue in the context of interventions\nbeing undertaken under 'Anaemia\nMukt Bharat' strategy?",
+  "question": "Which of the following statements is true in the context of interventions being undertaken under 'Anaemia Mukt Bharat' strategy?",
   "options": {
    "A": "It is a strategy with the target to reduce anaemia in women, children and adolescents in a life cycle approach.",
    "B": "It is a flagship national nutrition mission to improve nutrition among children and pregnant women.",
@@ -739,12 +759,12 @@
   "paper": "Nutrition-CDPO-33-2023",
   "q_no": 27,
   "context": null,
-  "question": "The method of preservation that\ndoes not involve lowering water\nactivity (aw) is",
+  "question": "The method of preservation that does not involve lowering water activity (aw) is",
   "options": {
    "A": "salt",
-   "B": "canning sugar",
-   "C": "freeze drying",
-   "D": "NUT/OPDC/24/16-A"
+   "B": "canning",
+   "C": "sugar",
+   "D": "freeze drying"
   },
   "answer": "D",
   "answer_text": null,
@@ -768,7 +788,7 @@
   "paper": "Nutrition-CDPO-33-2023",
   "q_no": 28,
   "context": null,
-  "question": "Sensory testing designed to\ndetermine whether detectable\ndifferences exists between samples is\ncalled",
+  "question": "Sensory testing designed to determine whether detectable differences exists between samples is called",
   "options": {
    "A": "discrimination testing",
    "B": "descriptive analysis",
@@ -797,7 +817,7 @@
   "paper": "Nutrition-CDPO-33-2023",
   "q_no": 29,
   "context": null,
-  "question": "High protein diet is not\nrecommended for",
+  "question": "High protein diet is not recommended for",
   "options": {
    "A": "burns",
    "B": "fever",
@@ -826,7 +846,7 @@
   "paper": "Nutrition-CDPO-33-2023",
   "q_no": 30,
   "context": null,
-  "question": "Ideal body weight (IBW) for an Indian\ninfant at 1 year is",
+  "question": "Ideal body weight (IBW) for an Indian infant at 1 year is",
   "options": {
    "A": "5 kg",
    "B": "6 kg",
@@ -884,7 +904,7 @@
   "paper": "Nutrition-CDPO-33-2023",
   "q_no": 32,
   "context": null,
-  "question": "The diet regimen given between soft\ndiet and full liquid diet is",
+  "question": "The diet regimen given between soft diet and full liquid diet is",
   "options": {
    "A": "clear liquid diet",
    "B": "semisolid diet",
@@ -971,12 +991,12 @@
   "paper": "Nutrition-CDPO-33-2023",
   "q_no": 35,
   "context": null,
-  "question": "Foods that are high in __ help to\nabsorb more iron.\nvitamin C\nvitamin E\nvitamin K\nvitamin A\nNUT/OPDC/24/16-A\t6",
+  "question": "Foods that are high in __ help to absorb more iron.",
   "options": {
-   "A": "",
-   "B": "",
-   "C": "",
-   "D": ""
+   "A": "vitamin C",
+   "B": "vitamin E",
+   "C": "vitamin K",
+   "D": "vitamin A"
   },
   "answer": "A",
   "answer_text": null,
@@ -989,13 +1009,8 @@
   "subject": "",
   "topic": "",
   "subtopic": "",
-  "flags": [
-   "options_incomplete",
-   "options_repeat"
-  ],
-  "images": [
-   "images/APSC-CDPO-2023-Nutrition-CDPO-33-2023/q035.webp"
-  ],
+  "flags": [],
+  "images": [],
   "in_site": true
  },
  {
@@ -1005,7 +1020,7 @@
   "paper": "Nutrition-CDPO-33-2023",
   "q_no": 36,
   "context": null,
-  "question": "Marasmus has which of the\nfollowing symptoms?",
+  "question": "Marasmus has which of the following symptoms?",
   "options": {
    "A": "Oedema, skin pigmentation, fatty liver",
    "B": "Oedema, muscle atrophy, moon face",
@@ -1034,12 +1049,12 @@
   "paper": "Nutrition-CDPO-33-2023",
   "q_no": 37,
   "context": null,
-  "question": "Assertion :\nConsuming excessive amounts\nof vitamin A can lead toxicity\nsymptoms.\nReason (R) :\nVitamin A is fat-soluble and\nexcess amounts are easily\nexcreted by the body, thus posing\nno risk of toxicity.\nIn the light of the above statements,\nchoose the most appropriate answer\nfrom the options given below.\n()Both and (R) are true and (R)\nis the correct explanation of\nBoth and (R) are true and (R)\nis not the correct explanation\nof\nis true but (R) is false\nis false but (R) is true",
+  "question": "Assertion (A) : Consuming excessive amounts of vitamin A can lead toxicity symptoms.\nReason (R) : Vitamin A is fat-soluble and excess amounts are easily excreted by the body, thus posing no risk of toxicity.\nIn the light of the above statements,\nchoose the most appropriate answer from the options given below.",
   "options": {
-   "A": "",
-   "B": "",
-   "C": "",
-   "D": ""
+   "A": "Both (A) and (R) are true and (R) is the correct explanation of (A)",
+   "B": "Both (A) and (R) are true and (R) is not the correct explanation of (A)",
+   "C": "(A) is true but (R) is false",
+   "D": "is false but (R) is true"
   },
   "answer": "C",
   "answer_text": null,
@@ -1052,13 +1067,8 @@
   "subject": "",
   "topic": "",
   "subtopic": "",
-  "flags": [
-   "options_incomplete",
-   "options_repeat"
-  ],
-  "images": [
-   "images/APSC-CDPO-2023-Nutrition-CDPO-33-2023/q037.webp"
-  ],
+  "flags": [],
+  "images": [],
   "in_site": true
  },
  {
@@ -1068,7 +1078,7 @@
   "paper": "Nutrition-CDPO-33-2023",
   "q_no": 38,
   "context": null,
-  "question": "The POSHAN scheme comes under\nwhich ministry of the following?",
+  "question": "The POSHAN scheme comes under which ministry of the following?",
   "options": {
    "A": "Ministry of Education",
    "B": "Ministry of Women and Child Development",
@@ -1097,12 +1107,12 @@
   "paper": "Nutrition-CDPO-33-2023",
   "q_no": 39,
   "context": null,
-  "question": "Saliva contains enzyme.\nlactase\nmaltase\nsucrase\n(amylase",
+  "question": "Saliva contains enzyme.",
   "options": {
-   "A": "",
-   "B": "",
-   "C": "",
-   "D": ""
+   "A": "lactase",
+   "B": "maltase",
+   "C": "sucrase",
+   "D": "mylase"
   },
   "answer": "D",
   "answer_text": null,
@@ -1115,13 +1125,8 @@
   "subject": "",
   "topic": "",
   "subtopic": "",
-  "flags": [
-   "options_incomplete",
-   "options_repeat"
-  ],
-  "images": [
-   "images/APSC-CDPO-2023-Nutrition-CDPO-33-2023/q039.webp"
-  ],
+  "flags": [],
+  "images": [],
   "in_site": true
  },
  {
@@ -1131,12 +1136,12 @@
   "paper": "Nutrition-CDPO-33-2023",
   "q_no": 40,
   "context": null,
-  "question": "Assertion :\nMedical professionals advocate for\ninitiating breastfeeding during the\nneonatal period as a means to\nfoster optimal infant health and\nwell-being.\nReason (R) :\nThe milk produced during the\ninitial few days of lactation is\ncalled 'colostrums' which contain\nseveral antibodies absolutely\nessential to develop resistance for\nthe newborn babies.\nIn the light of the above statements,\nchoose the most appropriate answer\nfrom the options given below.\n()Both and (R) are true and (R)\nis the correct explanation of\nBoth and (R) are true and (R)\nis not the correct explanation\nof\n((A) is true but (R) is false\nis false but (R) is true\nNUT/OPDC/24/16-A",
+  "question": "Assertion (A) : Medical professionals advocate for initiating breastfeeding during the neonatal period as a means to foster optimal infant health and well-being.\nReason (R) : The milk produced during the initial few days of lactation is called 'colostrums' which contain several antibodies absolutely essential to develop resistance for the newborn babies. In the light of the above statements,\nchoose the most appropriate answer from the options given below.",
   "options": {
-   "A": "",
-   "B": "",
-   "C": "",
-   "D": ""
+   "A": "Both (A) and (R) are true and (R) is the correct explanation of (A)",
+   "B": "Both (A) and (R) are true and (R) is not the correct explanation of (A)",
+   "C": "(A) is true but (R) is false",
+   "D": "is false but (R) is true"
   },
   "answer": "A",
   "answer_text": null,
@@ -1149,13 +1154,8 @@
   "subject": "",
   "topic": "",
   "subtopic": "",
-  "flags": [
-   "options_incomplete",
-   "options_repeat"
-  ],
-  "images": [
-   "images/APSC-CDPO-2023-Nutrition-CDPO-33-2023/q040.webp"
-  ],
+  "flags": [],
+  "images": [],
   "in_site": true
  },
  {
@@ -1168,9 +1168,9 @@
   "question": "ICDS was launched on",
   "options": {
    "A": "2nd October, 1983",
-   "B": "B2nd October, 1972",
+   "B": "2nd October, 1972",
    "C": "2nd October, 1975",
-   "D": "D6th October, 1975"
+   "D": "6th October, 1975"
   },
   "answer": "C",
   "answer_text": null,
@@ -1197,7 +1197,7 @@
   "question": "'ASHA' stands for",
   "options": {
    "A": "Accredited Social Health Advisor",
-   "B": "Accredited Social Health Activist",
+   "B": "ccredited Social Health Activist",
    "C": "Advanced Social Health Agent",
    "D": "Actual Social Health Advisor"
   },
@@ -1223,12 +1223,12 @@
   "paper": "Nutrition-CDPO-33-2023",
   "q_no": 43,
   "context": null,
-  "question": "Choose the sunshine vitamin.\nVitamin A\nVitamin D\nVitamin E\nDVitamin K",
+  "question": "Choose the sunshine vitamin.",
   "options": {
-   "A": "",
-   "B": "",
-   "C": "",
-   "D": ""
+   "A": "Vitamin A",
+   "B": "Vitamin D",
+   "C": "Vitamin E",
+   "D": "DVitamin K"
   },
   "answer": "B",
   "answer_text": null,
@@ -1241,13 +1241,8 @@
   "subject": "",
   "topic": "",
   "subtopic": "",
-  "flags": [
-   "options_incomplete",
-   "options_repeat"
-  ],
-  "images": [
-   "images/APSC-CDPO-2023-Nutrition-CDPO-33-2023/q043.webp"
-  ],
+  "flags": [],
+  "images": [],
   "in_site": true
  },
  {
@@ -1286,7 +1281,7 @@
   "paper": "Nutrition-CDPO-33-2023",
   "q_no": 45,
   "context": null,
-  "question": "The POSHAN Abhiyan was launched\non which of the following days?",
+  "question": "The POSHAN Abhiyan was launched on which of the following days?",
   "options": {
    "A": "Children's Day",
    "B": "Teachers' Day",
@@ -1344,7 +1339,7 @@
   "paper": "Nutrition-CDPO-33-2023",
   "q_no": 47,
   "context": null,
-  "question": "When was the Mid-day Meal\nProgramme started in India?",
+  "question": "When was the Mid-day Meal Programme started in India?",
   "options": {
    "A": "1920",
    "B": "1921",
@@ -1373,12 +1368,12 @@
   "paper": "Nutrition-CDPO-33-2023",
   "q_no": 48,
   "context": null,
-  "question": "When was the Preservation of Food\nAdulteration Act passed in India?",
+  "question": "When was the Preservation of Food Adulteration Act passed in India?",
   "options": {
    "A": "1952",
    "B": "1953",
    "C": "1954",
-   "D": "1955 NUT/OPDC/24/16-A 8"
+   "D": "1955"
   },
   "answer": "C",
   "answer_text": null,
@@ -1431,12 +1426,12 @@
   "paper": "Nutrition-CDPO-33-2023",
   "q_no": 50,
   "context": null,
-  "question": "Cretinism is caused by deficiency of\niron\niodine\nthiamine\nriboflavin",
+  "question": "Cretinism is caused by deficiency of",
   "options": {
-   "A": "",
-   "B": "",
-   "C": "",
-   "D": ""
+   "A": "iron",
+   "B": "iodine",
+   "C": "thiamine",
+   "D": "riboflavin"
   },
   "answer": "B",
   "answer_text": null,
@@ -1449,13 +1444,8 @@
   "subject": "",
   "topic": "",
   "subtopic": "",
-  "flags": [
-   "options_incomplete",
-   "options_repeat"
-  ],
-  "images": [
-   "images/APSC-CDPO-2023-Nutrition-CDPO-33-2023/q050.webp"
-  ],
+  "flags": [],
+  "images": [],
   "in_site": true
  },
  {
@@ -1494,7 +1484,7 @@
   "paper": "Nutrition-CDPO-33-2023",
   "q_no": 52,
   "context": null,
-  "question": "The Food Safety and Standard\nAuthority of India (FSSAI) was\nestablished on",
+  "question": "The Food Safety and Standard Authority of India (FSSAI) was established on",
   "options": {
    "A": "2002",
    "B": "2004",
@@ -1552,7 +1542,7 @@
   "paper": "Nutrition-CDPO-33-2023",
   "q_no": 54,
   "context": null,
-  "question": "The micro-organism in Brewer's\nyeast is known as",
+  "question": "The micro-organism in Brewer's yeast is known as",
   "options": {
    "A": "Salmonella",
    "B": "Saccharomyces cerevisiae",
@@ -1581,12 +1571,12 @@
   "paper": "Nutrition-CDPO-33-2023",
   "q_no": 55,
   "context": null,
-  "question": "Illnesses such as diarrhoea or\nvomiting cause the loss of sodium\nand water and increase the risk of\ndehydration\nanaemia\nfood poisoning\n()constipation",
+  "question": "Illnesses such as diarrhoea or vomiting cause the loss of sodium and water and increase the risk of",
   "options": {
-   "A": "",
-   "B": "",
-   "C": "",
-   "D": ""
+   "A": "dehydration",
+   "B": "anaemia",
+   "C": "food poisoning",
+   "D": "constipation"
   },
   "answer": "A",
   "answer_text": null,
@@ -1599,13 +1589,8 @@
   "subject": "",
   "topic": "",
   "subtopic": "",
-  "flags": [
-   "options_incomplete",
-   "options_repeat"
-  ],
-  "images": [
-   "images/APSC-CDPO-2023-Nutrition-CDPO-33-2023/q055.webp"
-  ],
+  "flags": [],
+  "images": [],
   "in_site": true
  },
  {
@@ -1615,12 +1600,12 @@
   "paper": "Nutrition-CDPO-33-2023",
   "q_no": 56,
   "context": null,
-  "question": "Sugar concentration of\tand\nabove is required to inhibit mold\ngrowth.",
+  "question": "Sugar concentration of and above is required to inhibit mold growth.",
   "options": {
    "A": "25%",
    "B": "40%",
-   "C": "50% 65%",
-   "D": "NUT/OPDC/24/16-A"
+   "C": "50%",
+   "D": "65%"
   },
   "answer": "D",
   "answer_text": null,
@@ -1644,12 +1629,12 @@
   "paper": "Nutrition-CDPO-33-2023",
   "q_no": 57,
   "context": null,
-  "question": "Ketone bodies are produced during\nlipid metabolism primarily in\nliver\nadipose tissue\nkidneys\npancreas",
+  "question": "Ketone bodies are produced during lipid metabolism primarily in",
   "options": {
-   "A": "",
-   "B": "",
-   "C": "",
-   "D": ""
+   "A": "liver",
+   "B": "adipose tissue",
+   "C": "kidneys",
+   "D": "pancreas"
   },
   "answer": "A",
   "answer_text": null,
@@ -1662,13 +1647,8 @@
   "subject": "",
   "topic": "",
   "subtopic": "",
-  "flags": [
-   "options_incomplete",
-   "options_repeat"
-  ],
-  "images": [
-   "images/APSC-CDPO-2023-Nutrition-CDPO-33-2023/q057.webp"
-  ],
+  "flags": [],
+  "images": [],
   "in_site": true
  },
  {
@@ -1678,7 +1658,7 @@
   "paper": "Nutrition-CDPO-33-2023",
   "q_no": 58,
   "context": null,
-  "question": "The term xerophthalmia' is derived\nfrom Greek word meaning",
+  "question": "The term xerophthalmia' is derived from Greek word meaning",
   "options": {
    "A": "dry eye",
    "B": "inflamed cornea",
@@ -1707,12 +1687,12 @@
   "paper": "Nutrition-CDPO-33-2023",
   "q_no": 59,
   "context": null,
-  "question": "Which laboratory parameter is\ntypically decreased in iron deficiency\nanaemia?",
+  "question": "Which laboratory parameter is typically decreased in iron deficiency anaemia?",
   "options": {
    "A": "Serum iron",
    "B": "Total iron-blinding capacity (TIBC)",
    "C": "Serum ferritin",
-   "D": "(Red blood cell (RBC) count"
+   "D": "Red blood cell (RBC) count"
   },
   "answer": "A",
   "answer_text": null,
@@ -1736,7 +1716,7 @@
   "paper": "Nutrition-CDPO-33-2023",
   "q_no": 60,
   "context": null,
-  "question": "Which of the following hormones is\nappetite suppressant?",
+  "question": "Which of the following hormones is appetite suppressant?",
   "options": {
    "A": "Leptin",
    "B": "Ghrelin",
@@ -1765,7 +1745,7 @@
   "paper": "Nutrition-CDPO-33-2023",
   "q_no": 61,
   "context": null,
-  "question": "Hairs are thin, rough and easily\npluckable due to the deficiency of",
+  "question": "Hairs are thin, rough and easily pluckable due to the deficiency of",
   "options": {
    "A": "zinc",
    "B": "zinc and thiamine",
@@ -1794,7 +1774,7 @@
   "paper": "Nutrition-CDPO-33-2023",
   "q_no": 62,
   "context": null,
-  "question": "The digestive juice that is almost\nneutral is",
+  "question": "The digestive juice that is almost neutral is",
   "options": {
    "A": "gastric juice",
    "B": "bile juice",
@@ -1823,7 +1803,7 @@
   "paper": "Nutrition-CDPO-33-2023",
   "q_no": 63,
   "context": null,
-  "question": "Which of the following electrolytes\nare present in body fluids?",
+  "question": "Which of the following electrolytes are present in body fluids?",
   "options": {
    "A": "Na, K, Ca, Ph and Pb",
    "B": "Na, K, Cd, Mn and Cl",
@@ -1852,12 +1832,12 @@
   "paper": "Nutrition-CDPO-33-2023",
   "q_no": 64,
   "context": null,
-  "question": "Fatty acids which contain no double\nbonds between carbon atoms are",
+  "question": "Fatty acids which contain no double bonds between carbon atoms are",
   "options": {
    "A": "saturated",
    "B": "monounsaturated",
    "C": "polyunsaturated",
-   "D": "triglycerides NUT/OPDC/24/16-A 10"
+   "D": "triglycerides"
   },
   "answer": "A",
   "answer_text": null,
@@ -1910,7 +1890,7 @@
   "paper": "Nutrition-CDPO-33-2023",
   "q_no": 66,
   "context": null,
-  "question": "Which of the following minerals\nenhances insulin activity?",
+  "question": "Which of the following minerals enhances insulin activity?",
   "options": {
    "A": "Chromium",
    "B": "Myoglobin",
@@ -1939,12 +1919,12 @@
   "paper": "Nutrition-CDPO-33-2023",
   "q_no": 67,
   "context": null,
-  "question": "The average number of years lived by\npeople in a given society is known as\nlongevity\nlife expectancy\nchronological age\nlife span",
+  "question": "The average number of years lived by people in a given society is known as",
   "options": {
-   "A": "",
-   "B": "",
-   "C": "",
-   "D": ""
+   "A": "longevity",
+   "B": "life expectancy",
+   "C": "chronological age",
+   "D": "life span"
   },
   "answer": "B",
   "answer_text": null,
@@ -1957,13 +1937,8 @@
   "subject": "",
   "topic": "",
   "subtopic": "",
-  "flags": [
-   "options_incomplete",
-   "options_repeat"
-  ],
-  "images": [
-   "images/APSC-CDPO-2023-Nutrition-CDPO-33-2023/q067.webp"
-  ],
+  "flags": [],
+  "images": [],
   "in_site": true
  },
  {
@@ -2002,7 +1977,7 @@
   "paper": "Nutrition-CDPO-33-2023",
   "q_no": 69,
   "context": null,
-  "question": "The primary objective of reproductive\nhealth education is",
+  "question": "The primary objective of reproductive health education is",
   "options": {
    "A": "providing accurate information about contraception and family planning",
    "B": "promoting unsafe sexual practices",
@@ -2031,12 +2006,12 @@
   "paper": "Nutrition-CDPO-33-2023",
   "q_no": 70,
   "context": null,
-  "question": "The weight range that typically\ndefines a low birth weight (LBW)\nbaby is",
+  "question": "The weight range that typically defines a low birth weight (LBW) baby is",
   "options": {
    "A": "less than 1·8 kilograms",
-   "B": "less than 2. 5 kilograms",
+   "B": "less than 2.5 kilograms",
    "C": "less than 3 kilograms.",
-   "D": "less than 2. 8 kilograms"
+   "D": "less than 2.8 kilograms"
   },
   "answer": "B",
   "answer_text": null,
@@ -2060,7 +2035,7 @@
   "paper": "Nutrition-CDPO-33-2023",
   "q_no": 71,
   "context": null,
-  "question": "What are the National Institutes\nworking towards food and nutrition?",
+  "question": "What are the National Institutes working towards food and nutrition?",
   "options": {
    "A": "WHO, CARE, NIPCD",
    "B": "WHO, FAO, CARE",
@@ -2089,12 +2064,12 @@
   "paper": "Nutrition-CDPO-33-2023",
   "q_no": 72,
   "context": null,
-  "question": "is the toxin found in cereals\nand pulses.",
+  "question": "is the toxin found in cereals and pulses.",
   "options": {
    "A": "Mercury",
    "B": "Mycotoxin",
    "C": "Arsenic toxin",
-   "D": "Lectin NUT/OPDC/24/16-A"
+   "D": "Lectin"
   },
   "answer": "D",
   "answer_text": null,
@@ -2147,10 +2122,10 @@
   "paper": "Nutrition-CDPO-33-2023",
   "q_no": 74,
   "context": null,
-  "question": "What is the principal cation of the\nextracellular fluid (mEq/L)?",
+  "question": "What is the principal cation of the extracellular fluid (mEq/L)?",
   "options": {
    "A": "Na+",
-   "B": "K+",
+   "B": "BK+",
    "C": "Ca++$",
    "D": "Mg++"
   },
@@ -2168,9 +2143,7 @@
   "flags": [
    "symbols"
   ],
-  "images": [
-   "images/APSC-CDPO-2023-Nutrition-CDPO-33-2023/q074.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -2180,7 +2153,7 @@
   "paper": "Nutrition-CDPO-33-2023",
   "q_no": 75,
   "context": null,
-  "question": "Nuts and grains produced in warm\nmoist climates are prone to be\naffected by\tcausing liver\nproblems and cancer in many\nanimals and human.",
+  "question": "Nuts and grains produced in warm moist climates are prone to be affected by causing liver problems and cancer in many animals and human.",
   "options": {
    "A": "ergot",
    "B": "arsenic",
@@ -2209,7 +2182,7 @@
   "paper": "Nutrition-CDPO-33-2023",
   "q_no": 76,
   "context": null,
-  "question": "Which of the following colouring\nadditives is added to food?",
+  "question": "Which of the following colouring additives is added to food?",
   "options": {
    "A": "Vitamin E",
    "B": "Sodium bicarbonate",
@@ -2238,12 +2211,12 @@
   "paper": "Nutrition-CDPO-33-2023",
   "q_no": 77,
   "context": null,
-  "question": "Name the traditional media of\ncommunication.\nRole play/Drama\nemonstration\nFolk music and dance\n)Lectures",
+  "question": "Name the traditional media of communication.",
   "options": {
-   "A": "",
-   "B": "",
-   "C": "",
-   "D": ""
+   "A": "Role play/Drama",
+   "B": "emonstration",
+   "C": "Folk music and dance",
+   "D": "Lectures"
   },
   "answer": "C",
   "answer_text": null,
@@ -2256,13 +2229,8 @@
   "subject": "",
   "topic": "",
   "subtopic": "",
-  "flags": [
-   "options_incomplete",
-   "options_repeat"
-  ],
-  "images": [
-   "images/APSC-CDPO-2023-Nutrition-CDPO-33-2023/q077.webp"
-  ],
+  "flags": [],
+  "images": [],
   "in_site": true
  },
  {
@@ -2272,7 +2240,7 @@
   "paper": "Nutrition-CDPO-33-2023",
   "q_no": 78,
   "context": null,
-  "question": "Excess of potassium in the blood is\nknown as",
+  "question": "Excess of potassium in the blood is known as",
   "options": {
    "A": "hypernatraemia",
    "B": "hypercalcemia",
@@ -2301,12 +2269,12 @@
   "paper": "Nutrition-CDPO-33-2023",
   "q_no": 79,
   "context": null,
-  "question": "Name a stabilizer added to food.\nNitrate\nPectin\nCaramel\nSaccharin",
+  "question": "Name a stabilizer added to food.",
   "options": {
-   "A": "",
-   "B": "",
-   "C": "",
-   "D": ""
+   "A": "Nitrate",
+   "B": "Pectin",
+   "C": "Caramel",
+   "D": "Saccharin"
   },
   "answer": "B",
   "answer_text": null,
@@ -2319,13 +2287,8 @@
   "subject": "",
   "topic": "",
   "subtopic": "",
-  "flags": [
-   "options_incomplete",
-   "options_repeat"
-  ],
-  "images": [
-   "images/APSC-CDPO-2023-Nutrition-CDPO-33-2023/q079.webp"
-  ],
+  "flags": [],
+  "images": [],
   "in_site": true
  },
  {
@@ -2335,12 +2298,12 @@
   "paper": "Nutrition-CDPO-33-2023",
   "q_no": 80,
   "context": null,
-  "question": "is a sulphur containing amino\nacid.",
+  "question": "is a sulphur containing amino acid.",
   "options": {
    "A": "Methionine",
    "B": "Threonine",
    "C": "Histidine",
-   "D": "Isoleucine NUT/OPDC/24/16-A 12"
+   "D": "Isoleucine"
   },
   "answer": "A",
   "answer_text": null,
@@ -2364,7 +2327,7 @@
   "paper": "Nutrition-CDPO-33-2023",
   "q_no": 81,
   "context": null,
-  "question": "What vitamin is absent in plant\nfoods?",
+  "question": "What vitamin is absent in plant foods?",
   "options": {
    "A": "Vitamin E",
    "B": "Vitamin K",
@@ -2393,7 +2356,7 @@
   "paper": "Nutrition-CDPO-33-2023",
   "q_no": 82,
   "context": null,
-  "question": "Anaemia caused by vitamin B12\ndeficiency is",
+  "question": "Anaemia caused by vitamin B12 deficiency is",
   "options": {
    "A": "hemolytic anaemia",
    "B": "sickle-cell anaemia",
@@ -2480,7 +2443,7 @@
   "paper": "Nutrition-CDPO-33-2023",
   "q_no": 85,
   "context": null,
-  "question": "Lathyrism is a disease seen in India\nand Spain where there is a high\nconsumption of the pulse",
+  "question": "Lathyrism is a disease seen in India and Spain where there is a high consumption of the pulse",
   "options": {
    "A": "red dal",
    "B": "black dal",
@@ -2509,7 +2472,7 @@
   "paper": "Nutrition-CDPO-33-2023",
   "q_no": 86,
   "context": null,
-  "question": "Formation of curd from milk is an\nexample of\tproduced from\nlactose.",
+  "question": "Formation of curd from milk is an example of produced from lactose.",
   "options": {
    "A": "lactic acid",
    "B": "benzoic acid",
@@ -2538,7 +2501,7 @@
   "paper": "Nutrition-CDPO-33-2023",
   "q_no": 87,
   "context": null,
-  "question": "The most common form of fat\ncirculating in the body is",
+  "question": "The most common form of fat circulating in the body is",
   "options": {
    "A": "saturated",
    "B": "unsaturated",
@@ -2572,7 +2535,7 @@
    "A": "Having access to a variety of foods at all times",
    "B": "Having enough food to meet dietary needs and preferences for an active and healthy life",
    "C": "Having access to gourmet cuisine",
-   "D": "Having access to fast food chains NUT/OPDC/24/16-A"
+   "D": "Having access to fast food chains"
   },
   "answer": "B",
   "answer_text": null,
@@ -2596,7 +2559,7 @@
   "paper": "Nutrition-CDPO-33-2023",
   "q_no": 89,
   "context": null,
-  "question": "Which layer of cereal is rich source\nofthiamine?",
+  "question": "Which layer of cereal is rich source ofthiamine?",
   "options": {
    "A": "Bran",
    "B": "Germ",
@@ -2625,7 +2588,7 @@
   "paper": "Nutrition-CDPO-33-2023",
   "q_no": 90,
   "context": null,
-  "question": "Which of the following is not a\ndimension of food security?",
+  "question": "Which of the following is not a dimension of food security?",
   "options": {
    "A": "Food availability",
    "B": "Food access",
@@ -2683,7 +2646,7 @@
   "paper": "Nutrition-CDPO-33-2023",
   "q_no": 92,
   "context": null,
-  "question": "The most suitable test for diagnosis\nof diabetes mellitus is",
+  "question": "The most suitable test for diagnosis of diabetes mellitus is",
   "options": {
    "A": "glucose tolerance test",
    "B": "fasting blood sugar",
@@ -2712,7 +2675,7 @@
   "paper": "Nutrition-CDPO-33-2023",
   "q_no": 93,
   "context": null,
-  "question": "To help prevent neural tube defects,\ngrain products are now fortified with",
+  "question": "To help prevent neural tube defects, grain products are now fortified with",
   "options": {
    "A": "protein",
    "B": "iron",
@@ -2770,7 +2733,7 @@
   "paper": "Nutrition-CDPO-33-2023",
   "q_no": 95,
   "context": null,
-  "question": "Proteins which are attached to non-\nprotein substances or prosthetic\ngroup are",
+  "question": "Proteins which are attached to non-protein substances or prosthetic group are",
   "options": {
    "A": "conjugated proteins",
    "B": "derived proteins",
@@ -2803,8 +2766,8 @@
   "options": {
    "A": "glucose + fructose",
    "B": "glucose + galactose",
-   "C": "soos + asons",
-   "D": "glucose + lactose NUT/OPDC/24/16-A 14"
+   "C": "soos + asons ()",
+   "D": "glucose + lactose"
   },
   "answer": "A",
   "answer_text": null,
@@ -2817,8 +2780,12 @@
   "subject": "",
   "topic": "",
   "subtopic": "",
-  "flags": [],
-  "images": [],
+  "flags": [
+   "low_confidence"
+  ],
+  "images": [
+   "images/APSC-CDPO-2023-Nutrition-CDPO-33-2023/q096.webp"
+  ],
   "in_site": true
  },
  {
@@ -2828,7 +2795,7 @@
   "paper": "Nutrition-CDPO-33-2023",
   "q_no": 97,
   "context": null,
-  "question": "Which of the following diseases is\ncharacterised as the 3D's (dermatitis,\ndiarrhoea and dementia)?",
+  "question": "Which of the following diseases is characterised as the 3D's (dermatitis, diarrhoea and dementia)?",
   "options": {
    "A": "Scurvy",
    "B": "Beriberi",
@@ -2857,7 +2824,7 @@
   "paper": "Nutrition-CDPO-33-2023",
   "q_no": 98,
   "context": null,
-  "question": "Select the spices rich in\nantioxidants.",
+  "question": "Select the spices rich in antioxidants.",
   "options": {
    "A": "Turmeric, cumin, onion",
    "B": "Turmeric, ginger, garlic",
@@ -2886,7 +2853,7 @@
   "paper": "Nutrition-CDPO-33-2023",
   "q_no": 99,
   "context": null,
-  "question": "100 ml of breast milk has\ncalcium.",
+  "question": "100 ml of breast milk has calcium.",
   "options": {
    "A": "20 mg",
    "B": "35 mg",
@@ -2934,7 +2901,8 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "math"
+   "math",
+   "match_unverified"
   ],
   "images": [
    "images/APSC-CDPO-2023-Nutrition-CDPO-33-2023/q100.webp",

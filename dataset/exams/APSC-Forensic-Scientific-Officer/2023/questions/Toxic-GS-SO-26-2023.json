@@ -29,18 +29,78 @@
   "in_site": true
  },
  {
+  "id": "APSC-Forensic-Scientific-Officer-2023-Toxic-GS-SO-26-2023-Q002",
+  "exam": "APSC-Forensic-Scientific-Officer",
+  "cycle": "2023",
+  "paper": "Toxic-GS-SO-26-2023",
+  "q_no": 2,
+  "context": null,
+  "question": "The type of hybridization in bonding of CCl4 molecule is",
+  "options": {
+   "A": "sp2",
+   "B": "Bsp{3",
+   "C": "sp4",
+   "D": "sd3d{}$"
+  },
+  "answer": "B",
+  "answer_text": null,
+  "answer_note": null,
+  "answer_source": "official_provisional_key",
+  "has_visual": false,
+  "text_source": "ocr",
+  "page": 2,
+  "series": "A",
+  "subject": "",
+  "topic": "",
+  "subtopic": "",
+  "flags": [
+   "symbols"
+  ],
+  "images": [],
+  "in_site": true
+ },
+ {
+  "id": "APSC-Forensic-Scientific-Officer-2023-Toxic-GS-SO-26-2023-Q003",
+  "exam": "APSC-Forensic-Scientific-Officer",
+  "cycle": "2023",
+  "paper": "Toxic-GS-SO-26-2023",
+  "q_no": 3,
+  "context": null,
+  "question": "Red color produced by fireworks is due to the presence of which ion?",
+  "options": {
+   "A": "Cu+",
+   "B": "K+",
+   "C": "Sr2+",
+   "D": "a2+"
+  },
+  "answer": "C",
+  "answer_text": null,
+  "answer_note": null,
+  "answer_source": "official_provisional_key",
+  "has_visual": false,
+  "text_source": "ocr",
+  "page": 2,
+  "series": "A",
+  "subject": "",
+  "topic": "",
+  "subtopic": "",
+  "flags": [],
+  "images": [],
+  "in_site": true
+ },
+ {
   "id": "APSC-Forensic-Scientific-Officer-2023-Toxic-GS-SO-26-2023-Q004",
   "exam": "APSC-Forensic-Scientific-Officer",
   "cycle": "2023",
   "paper": "Toxic-GS-SO-26-2023",
   "q_no": 4,
   "context": null,
-  "question": "How many lone pairs and bonding\npairs are present in H2O?",
+  "question": "How many lone pairs and bonding pairs are present in H2O?",
   "options": {
    "A": "2 lone pairs and 2 bonding pairs",
    "B": "2 lone pairs and 3 bonding pairs",
    "C": "3 lone pairs and 3 bonding pairs",
-   "D": "4 lone pairs and 4 bonding pairs SORFSL/TOX/24/58-A 2"
+   "D": "4 lone pairs and 4 bonding pairs"
   },
   "answer": "A",
   "answer_text": null,
@@ -64,7 +124,7 @@
   "paper": "Toxic-GS-SO-26-2023",
   "q_no": 5,
   "context": null,
-  "question": "Which one of the following orders of\nthe dipole moment of the molecules\nis correct?",
+  "question": "Which one of the following orders of the dipole moment of the molecules is correct?",
   "options": {
    "A": "CC14 > CHCl3 > CH2C12 > CH3Cl",
    "B": "CCl4 < CHCl3 < CH2Cl2 < CH3Cl",
@@ -93,12 +153,12 @@
   "paper": "Toxic-GS-SO-26-2023",
   "q_no": 6,
   "context": null,
-  "question": "No candidate shall be admitted to the Examination Hall/Room 20 minutes after the commencement of the\nexamination.",
+  "question": "Who provided first the scientific concept of acid and base?",
   "options": {
-   "A": "",
-   "B": "",
-   "C": "",
-   "D": ""
+   "A": "ASir Humphry Davy",
+   "B": "Svante Arrhenius",
+   "C": "Antoine Lavoisier",
+   "D": "Friedrich Wilhelm"
   },
   "answer": "B",
   "answer_text": null,
@@ -106,18 +166,13 @@
   "answer_source": "official_provisional_key",
   "has_visual": false,
   "text_source": "ocr",
-  "page": 1,
+  "page": 2,
   "series": "A",
   "subject": "",
   "topic": "",
   "subtopic": "",
-  "flags": [
-   "options_incomplete",
-   "options_repeat"
-  ],
-  "images": [
-   "images/APSC-Forensic-Scientific-Officer-2023-Toxic-GS-SO-26-2023/q006.webp"
-  ],
+  "flags": [],
+  "images": [],
   "in_site": true
  },
  {
@@ -127,12 +182,12 @@
   "paper": "Toxic-GS-SO-26-2023",
   "q_no": 7,
   "context": null,
-  "question": "No candidate shall leave the Examination Hall/Room without prior permission of the Supervisor/Invigilator. No\ncandidate shall be permitted to hand over his/her Answer-Sheet and leave the Examination Hall/Room before\nexpiry of the full time allotted for each paper.",
+  "question": "'Sedative salt of Homberg' was the name given to which of the following chemicals?",
   "options": {
-   "A": "",
-   "B": "",
-   "C": "",
-   "D": ""
+   "A": "Phosphoric acid",
+   "B": "Boric acid",
+   "C": "Sulphuric acid",
+   "D": "Nitric acid"
   },
   "answer": "B",
   "answer_text": null,
@@ -140,18 +195,13 @@
   "answer_source": "official_provisional_key",
   "has_visual": false,
   "text_source": "ocr",
-  "page": 1,
+  "page": 2,
   "series": "A",
   "subject": "",
   "topic": "",
   "subtopic": "",
-  "flags": [
-   "options_incomplete",
-   "options_repeat"
-  ],
-  "images": [
-   "images/APSC-Forensic-Scientific-Officer-2023-Toxic-GS-SO-26-2023/q007.webp"
-  ],
+  "flags": [],
+  "images": [],
   "in_site": true
  },
  {
@@ -161,12 +211,12 @@
   "paper": "Toxic-GS-SO-26-2023",
   "q_no": 8,
   "context": null,
-  "question": "No Mobile Phone, Electronic Communication Device, etc., are allowed to be carried inside the Examination\nHall/Room by the candidates. Any Mobile Phone, Electronic Communication Device, etc., found in possession\nof the candidate inside the Examination Hall/Room, even if on off mode, shall be liable for confiscation.",
+  "question": "The compound that contains both ionic and covalent bonds is",
   "options": {
-   "A": "",
-   "B": "",
-   "C": "",
-   "D": ""
+   "A": "KCl",
+   "B": "KCN",
+   "C": "CH2O",
+   "D": "H2SO4"
   },
   "answer": "B",
   "answer_text": null,
@@ -174,18 +224,13 @@
   "answer_source": "official_provisional_key",
   "has_visual": false,
   "text_source": "ocr",
-  "page": 1,
+  "page": 3,
   "series": "A",
   "subject": "",
   "topic": "",
   "subtopic": "",
-  "flags": [
-   "options_incomplete",
-   "options_repeat"
-  ],
-  "images": [
-   "images/APSC-Forensic-Scientific-Officer-2023-Toxic-GS-SO-26-2023/q008.webp"
-  ],
+  "flags": [],
+  "images": [],
   "in_site": true
  },
  {
@@ -195,7 +240,7 @@
   "paper": "Toxic-GS-SO-26-2023",
   "q_no": 9,
   "context": null,
-  "question": "What is the coordination number of\nCa2+ ion in the fluorite structure?",
+  "question": "What is the coordination number of Ca2+ ion in the fluorite structure?",
   "options": {
    "A": "8",
    "B": "6",
@@ -224,12 +269,12 @@
   "paper": "Toxic-GS-SO-26-2023",
   "q_no": 10,
   "context": null,
-  "question": "Complete silence must be observed in the Examination Hall/Room. No candidate shall copy from the paper of\nany other candidate, or permit his/her own paper to be copied, or give, or attempt to give, or obtain, or attempt\nto obtain irregular assistance of any kind.",
+  "question": "An addition of hydrogen chloride with propylene gives",
   "options": {
-   "A": "",
-   "B": "",
-   "C": "",
-   "D": ""
+   "A": "1-chloropropane",
+   "B": "propane",
+   "C": "2-chloropropane",
+   "D": "1,2-dichloropropane"
   },
   "answer": "C",
   "answer_text": null,
@@ -237,18 +282,13 @@
   "answer_source": "official_provisional_key",
   "has_visual": false,
   "text_source": "ocr",
-  "page": 1,
+  "page": 3,
   "series": "A",
   "subject": "",
   "topic": "",
   "subtopic": "",
-  "flags": [
-   "options_incomplete",
-   "options_repeat"
-  ],
-  "images": [
-   "images/APSC-Forensic-Scientific-Officer-2023-Toxic-GS-SO-26-2023/q010.webp"
-  ],
+  "flags": [],
+  "images": [],
   "in_site": true
  },
  {
@@ -258,12 +298,12 @@
   "paper": "Toxic-GS-SO-26-2023",
   "q_no": 11,
   "context": null,
-  "question": "This Test Booklet can be carried with you after answering the questions in the prescribed Answer-Sheet.",
+  "question": "In thin-layer chromatography, which of the following chemicals is used as stationary phase?",
   "options": {
-   "A": "",
-   "B": "",
-   "C": "",
-   "D": ""
+   "A": "Silica gel G",
+   "B": "Silicon",
+   "C": "Calcium oxide",
+   "D": "DBoron oxide"
   },
   "answer": "A",
   "answer_text": null,
@@ -271,18 +311,13 @@
   "answer_source": "official_provisional_key",
   "has_visual": false,
   "text_source": "ocr",
-  "page": 1,
+  "page": 3,
   "series": "A",
   "subject": "",
   "topic": "",
   "subtopic": "",
-  "flags": [
-   "options_incomplete",
-   "options_repeat"
-  ],
-  "images": [
-   "images/APSC-Forensic-Scientific-Officer-2023-Toxic-GS-SO-26-2023/q011.webp"
-  ],
+  "flags": [],
+  "images": [],
   "in_site": true
  },
  {
@@ -292,12 +327,12 @@
   "paper": "Toxic-GS-SO-26-2023",
   "q_no": 12,
   "context": null,
-  "question": "Noncompliance with any of the above instructions will render a candidate liable to penalty as may be deemed\nfit.",
+  "question": "Which of the following is not used as a carrier gas in gas chromatography?",
   "options": {
-   "A": "",
-   "B": "",
-   "C": "",
-   "D": ""
+   "A": "Helium",
+   "B": "Argon",
+   "C": "Nitrogen",
+   "D": "Neon"
   },
   "answer": "D",
   "answer_text": null,
@@ -305,18 +340,13 @@
   "answer_source": "official_provisional_key",
   "has_visual": false,
   "text_source": "ocr",
-  "page": 1,
+  "page": 3,
   "series": "A",
   "subject": "",
   "topic": "",
   "subtopic": "",
-  "flags": [
-   "options_incomplete",
-   "options_repeat"
-  ],
-  "images": [
-   "images/APSC-Forensic-Scientific-Officer-2023-Toxic-GS-SO-26-2023/q012.webp"
-  ],
+  "flags": [],
+  "images": [],
   "in_site": true
  },
  {
@@ -326,12 +356,12 @@
   "paper": "Toxic-GS-SO-26-2023",
   "q_no": 13,
   "context": null,
-  "question": "No rough work is to be done on the OMR Answer-Sheet. You can do the rough work on the space provided in the\nTest Booklet.\nN.B. : There will be negative marking @ O·25 per 1 (one) mark against each wrong answer.\n/58-A\t[ No. of Questions : 100]\n1. Lanthanides have a valency of\n(A) 3\n(B) 5\n(C) 7\n(D) 9\n2. The type of hybridization in bonding\nof CCl4 molecule is\n(A) sp2\nBsp{3\n(?) sp4\n(sd3d{}$\n3. Red color produced by fireworks is\ndue to the presence of which ion?\n(A) Cu+\n(BK+\n(?) Sr2+\n(B) a2+\n4. How many lone pairs and bonding\npairs are present in H2O?\n(A) 2 lone pairs and 2 bonding\npairs\n(B) 2 lone pairs and 3 bonding\npairs\n(C) 3 lone pairs and 3 bonding\npairs\n(D) 4 lone pairs and 4 bonding\npairs\nSORFSL/TOX/24/58-A\t2\n5. Which one of the following orders of\nthe dipole moment of the molecules\nis correct?\n(A) CC14 > CHCl3 > CH2C12 > CH3Cl\n(B) CCl4 < CHCl3 < CH2Cl2 < CH3Cl\n(C) CHCl3 > CH2Cl2 > CH3C1 > CC14\n(D) CHCl3 < CH2Cl2 < CH3C1 < CC14\ne\n6. Who provided first the scientific\nconcept of acid and base?\nASir Humphry Davy\n(B) Svante Arrhenius\n(C) Antoine Lavoisier\n(DFriedrich Wilhelm\n7. 'Sedative salt of Homberg' was the\nname given to which of the following\nchemicals?\n(A) Phosphoric acid\nBoric acid\n(?) Sulphuric acid\n(Nitric acid\n8. The compound that contains both\nionic and covalent bonds is\n(A) KCl\nKCN\nCH2O\n(DH2SO4\n9. What is the coordination number of\nCa2+ ion in the fluorite structure?\n(A) 8\n(B) 6\n(C) 4\n(D) 2\n10. An addition of hydrogen chloride\nwith propylene gives\n(A) 1-chloropropane\npropane\n(C) 2-chloropropane\n(D) 1,2-dichloropropane\n11. In thin-layer chromatography, which\nof the following chemicals is used as\nstationary phase?\n(?) Silica gel G\nSilicon\n(C) Calcium oxide\nDBoron oxide\nSORFSL/TOX/24/58-A\n12. Which of the following is not\nused as a carrier gas in gas\nchromatography?",
+  "question": "Which lamp is used in the UV spectrophotometer for UV radiation?",
   "options": {
-   "A": "Helium",
-   "B": "Argon",
-   "C": "Nitrogen",
-   "D": "Neon"
+   "A": "Deuterium",
+   "B": "Tungsten",
+   "C": "Hollow cathode lamp",
+   "D": "Nernst glower"
   },
   "answer": "A",
   "answer_text": null,
@@ -339,22 +369,13 @@
   "answer_source": "official_provisional_key",
   "has_visual": false,
   "text_source": "ocr",
-  "page": 1,
+  "page": 3,
   "series": "A",
   "subject": "",
   "topic": "",
   "subtopic": "",
-  "flags": [
-   "symbols",
-   "possibly_merged"
-  ],
-  "images": [
-   "images/APSC-Forensic-Scientific-Officer-2023-Toxic-GS-SO-26-2023/q013.webp",
-   "images/APSC-Forensic-Scientific-Officer-2023-Toxic-GS-SO-26-2023/q013-1.webp",
-   "images/APSC-Forensic-Scientific-Officer-2023-Toxic-GS-SO-26-2023/q013-2.webp",
-   "images/APSC-Forensic-Scientific-Officer-2023-Toxic-GS-SO-26-2023/q013-3.webp",
-   "images/APSC-Forensic-Scientific-Officer-2023-Toxic-GS-SO-26-2023/q013-4.webp"
-  ],
+  "flags": [],
+  "images": [],
   "in_site": true
  },
  {
@@ -364,7 +385,7 @@
   "paper": "Toxic-GS-SO-26-2023",
   "q_no": 14,
   "context": null,
-  "question": "Polarizability is the principle of which\nof the following spectroscopies?",
+  "question": "Polarizability is the principle of which of the following spectroscopies?",
   "options": {
    "A": "UV-Vis spectroscopy",
    "B": "IR spectroscopy",
@@ -393,7 +414,7 @@
   "paper": "Toxic-GS-SO-26-2023",
   "q_no": 15,
   "context": null,
-  "question": "In the electron capture detector,\nwhich radioactive β-emitter is used?",
+  "question": "In the electron capture detector, which radioactive β-emitter is used?",
   "options": {
    "A": "Nickel-63",
    "B": "Uranium-238",
@@ -422,7 +443,7 @@
   "paper": "Toxic-GS-SO-26-2023",
   "q_no": 16,
   "context": null,
-  "question": "Mobile phase, in which a constant\nsolvent blend is used, is called",
+  "question": "Mobile phase, in which a constant solvent blend is used, is called",
   "options": {
    "A": "gradient",
    "B": "isocratic",
@@ -451,7 +472,7 @@
   "paper": "Toxic-GS-SO-26-2023",
   "q_no": 17,
   "context": null,
-  "question": "Which of the following is not a pump\nused in HPLC?",
+  "question": "Which of the following is not a pump used in HPLC?",
   "options": {
    "A": "Reciprocating pump",
    "B": "Syringe pump",
@@ -480,12 +501,12 @@
   "paper": "Toxic-GS-SO-26-2023",
   "q_no": 18,
   "context": null,
-  "question": "The point where a ferromagnetic\nmaterial becomes paramagnetic, is\ncalled\npour point\n(critical point\nCurie point\nmagnetic point",
+  "question": "The point where a ferromagnetic material becomes paramagnetic, is called",
   "options": {
-   "A": "",
-   "B": "",
-   "C": "",
-   "D": ""
+   "A": "pour point",
+   "B": "ritical point",
+   "C": "Curie point",
+   "D": "magnetic point"
   },
   "answer": "C",
   "answer_text": null,
@@ -498,13 +519,8 @@
   "subject": "",
   "topic": "",
   "subtopic": "",
-  "flags": [
-   "options_incomplete",
-   "options_repeat"
-  ],
-  "images": [
-   "images/APSC-Forensic-Scientific-Officer-2023-Toxic-GS-SO-26-2023/q018.webp"
-  ],
+  "flags": [],
+  "images": [],
   "in_site": true
  },
  {
@@ -514,12 +530,12 @@
   "paper": "Toxic-GS-SO-26-2023",
   "q_no": 19,
   "context": null,
-  "question": "Thermograms are produced by\nwhich of the following analysis\nmethods?",
+  "question": "Thermograms are produced by\nwhich of the following analysis methods?",
   "options": {
    "A": "TGA",
    "B": "NMR",
    "C": "Raman",
-   "D": "HPLC SORFSL/TOX/24/58-A 4"
+   "D": "HPLC"
   },
   "answer": "A",
   "answer_text": null,
@@ -543,7 +559,7 @@
   "paper": "Toxic-GS-SO-26-2023",
   "q_no": 20,
   "context": null,
-  "question": "How many signals does the aldehyde\n(CH3)3CCH2CHO have in 1H NMR\nand 13C NMR spectra?",
+  "question": "How many signals does the aldehyde (CH3)3CCH2CHO have in 1H NMR and 13C NMR spectra?",
   "options": {
    "A": "Five 1H signals and six 13C signals",
    "B": "Three 1H signals and four 13C signals",
@@ -572,12 +588,12 @@
   "paper": "Toxic-GS-SO-26-2023",
   "q_no": 21,
   "context": null,
-  "question": "Which of the following chemical tests\nis used for the detection of methyl\nalcohol?",
+  "question": "Which of the following chemical tests is used for the detection of methyl alcohol?",
   "options": {
    "A": "Iodoform test",
    "B": "Schiff's reagent test",
    "C": "Reinsch test",
-   "D": "Fujiwara test"
+   "D": "DFujiwara test"
   },
   "answer": "B",
   "answer_text": null,
@@ -601,7 +617,7 @@
   "paper": "Toxic-GS-SO-26-2023",
   "q_no": 22,
   "context": null,
-  "question": "For the quantitative determination\nof ethyl alcohol, which internal\nstandard is used?",
+  "question": "For the quantitative determination of ethyl alcohol, which internal standard is used?",
   "options": {
    "A": "Methanol",
    "B": "n-Propanol",
@@ -630,7 +646,7 @@
   "paper": "Toxic-GS-SO-26-2023",
   "q_no": 23,
   "context": null,
-  "question": "What is the BAC limit set in drunk\ndriving cases?",
+  "question": "What is the BAC limit set in drunk driving cases?",
   "options": {
    "A": "25 mg/dl",
    "B": "30 mg/dl",
@@ -659,7 +675,7 @@
   "paper": "Toxic-GS-SO-26-2023",
   "q_no": 24,
   "context": null,
-  "question": "Which of the following dyes is used\nfor coloring motor gasoline (petrol)?",
+  "question": "Which of the following dyes is used for coloring motor gasoline (petrol)?",
   "options": {
    "A": "Phenylazo 2-naphthol",
    "B": "Dialkyl amino anthraquinone",
@@ -688,12 +704,12 @@
   "paper": "Toxic-GS-SO-26-2023",
   "q_no": 25,
   "context": null,
-  "question": "Cetane number is used for which of\nthe following products?\nPetrol\nDiesel\nEthanol\nistilled water",
+  "question": "Cetane number is used for which of the following products?",
   "options": {
-   "A": "",
-   "B": "",
-   "C": "",
-   "D": ""
+   "A": "Petrol",
+   "B": "Diesel",
+   "C": "Ethanol",
+   "D": "istilled water"
   },
   "answer": "B",
   "answer_text": null,
@@ -706,13 +722,8 @@
   "subject": "",
   "topic": "",
   "subtopic": "",
-  "flags": [
-   "options_incomplete",
-   "options_repeat"
-  ],
-  "images": [
-   "images/APSC-Forensic-Scientific-Officer-2023-Toxic-GS-SO-26-2023/q025.webp"
-  ],
+  "flags": [],
+  "images": [],
   "in_site": true
  },
  {
@@ -722,12 +733,12 @@
   "paper": "Toxic-GS-SO-26-2023",
   "q_no": 26,
   "context": null,
-  "question": "The density at 15°C of a typical\nstandard petrol is",
+  "question": "The density at 15°C of a typical standard petrol is",
   "options": {
    "A": "650-700 kg/m3",
    "B": "710-770 kg/m³3",
    "C": "800-850 kg/m3",
-   "D": "860-910 kg/m3 SORFSL/TOX/24/58-A"
+   "D": "860-910 kg/m3"
   },
   "answer": "B",
   "answer_text": null,
@@ -751,7 +762,7 @@
   "paper": "Toxic-GS-SO-26-2023",
   "q_no": 27,
   "context": null,
-  "question": "Phenolphthalein is synthesized by\ncondensation of which of the\nfollowing chemicals?",
+  "question": "Phenolphthalein is synthesized by condensation of which of the following chemicals?",
   "options": {
    "A": "Anhydride chloride",
    "B": "Phthalic anhydride",
@@ -780,7 +791,7 @@
   "paper": "Toxic-GS-SO-26-2023",
   "q_no": 28,
   "context": null,
-  "question": "Which of the following explosives is\nalso known as 'cyclonite?",
+  "question": "Which of the following explosives is also known as 'cyclonite?",
   "options": {
    "A": "PETN",
    "B": "TNT",
@@ -809,7 +820,7 @@
   "paper": "Toxic-GS-SO-26-2023",
   "q_no": 29,
   "context": null,
-  "question": "Which of the following chemical\ntests is used for the detection of\nexplosives?",
+  "question": "Which of the following chemical tests is used for the detection of explosives?",
   "options": {
    "A": "Griess test",
    "B": "Reinsch test",
@@ -838,12 +849,12 @@
   "paper": "Toxic-GS-SO-26-2023",
   "q_no": 30,
   "context": null,
-  "question": "Which of the following is an example\nof low explosive?\nRDX\nLead azide\nMercury fulminate\nlack powder",
+  "question": "Which of the following is an example of low explosive?",
   "options": {
-   "A": "",
-   "B": "",
-   "C": "",
-   "D": ""
+   "A": "RDX",
+   "B": "Lead azide",
+   "C": "Mercury fulminate",
+   "D": "lack powder"
   },
   "answer": "D",
   "answer_text": null,
@@ -856,13 +867,8 @@
   "subject": "",
   "topic": "",
   "subtopic": "",
-  "flags": [
-   "options_incomplete",
-   "options_repeat"
-  ],
-  "images": [
-   "images/APSC-Forensic-Scientific-Officer-2023-Toxic-GS-SO-26-2023/q030.webp"
-  ],
+  "flags": [],
+  "images": [],
   "in_site": true
  },
  {
@@ -872,7 +878,7 @@
   "paper": "Toxic-GS-SO-26-2023",
   "q_no": 31,
   "context": null,
-  "question": "The NDPS Act was enacted in the\nyear",
+  "question": "The NDPS Act was enacted in the year",
   "options": {
    "A": "1975",
    "B": "1980",
@@ -901,7 +907,7 @@
   "paper": "Toxic-GS-SO-26-2023",
   "q_no": 32,
   "context": null,
-  "question": "Which of the following nations is not\na part of Golden Triangle?",
+  "question": "Which of the following nations is not a part of Golden Triangle?",
   "options": {
    "A": "Laos",
    "B": "Bhutan",
@@ -930,12 +936,12 @@
   "paper": "Toxic-GS-SO-26-2023",
   "q_no": 33,
   "context": null,
-  "question": "In opium, which alkaloid is present\nin the highest concentration?",
+  "question": "In opium, which alkaloid is present in the highest concentration?",
   "options": {
    "A": "Codeine",
    "B": "Morphine",
    "C": "Thebaine",
-   "D": "Papaverine SORFSL/TOX/24/58-A 6"
+   "D": "Papaverine"
   },
   "answer": "B",
   "answer_text": null,
@@ -959,7 +965,7 @@
   "paper": "Toxic-GS-SO-26-2023",
   "q_no": 34,
   "context": null,
-  "question": "Which of the following plants is also\nknown as 'hemp'?",
+  "question": "Which of the following plants is also known as 'hemp'?",
   "options": {
    "A": "Opium",
    "B": "Cannabis",
@@ -988,7 +994,7 @@
   "paper": "Toxic-GS-SO-26-2023",
   "q_no": 35,
   "context": null,
-  "question": "For the detection of barbiturates,\nwhich of the following chemical tests\nis used?",
+  "question": "For the detection of barbiturates,\nwhich of the following chemical tests is used?",
   "options": {
    "A": "Fujiwara test",
    "B": "Scott test",
@@ -1017,7 +1023,7 @@
   "paper": "Toxic-GS-SO-26-2023",
   "q_no": 36,
   "context": null,
-  "question": "Cocaine is extracted from the leaves\nof which plant?",
+  "question": "Cocaine is extracted from the leaves of which plant?",
   "options": {
    "A": "Erythroxylum coca",
    "B": "Theobroma cacao",
@@ -1046,7 +1052,7 @@
   "paper": "Toxic-GS-SO-26-2023",
   "q_no": 37,
   "context": null,
-  "question": "Which of the following drugs is\nknown as Mandrax?",
+  "question": "Which of the following drugs is known as Mandrax?",
   "options": {
    "A": "Methamphetamine",
    "B": "Methaqualone",
@@ -1075,7 +1081,7 @@
   "paper": "Toxic-GS-SO-26-2023",
   "q_no": 38,
   "context": null,
-  "question": "Which of the following chemicals is\nused as a precursor in the\nmanufacturing of heroin?",
+  "question": "Which of the following chemicals is used as a precursor in the manufacturing of heroin?",
   "options": {
    "A": "Acetic acid",
    "B": "Acetic borate",
@@ -1104,7 +1110,7 @@
   "paper": "Toxic-GS-SO-26-2023",
   "q_no": 39,
   "context": null,
-  "question": "In the preparation of Marquis\nreagent, which acid is used?",
+  "question": "In the preparation of Marquis reagent, which acid is used?",
   "options": {
    "A": "Nitric acid",
    "B": "Sulphuric acid",
@@ -1133,7 +1139,7 @@
   "paper": "Toxic-GS-SO-26-2023",
   "q_no": 40,
   "context": null,
-  "question": "For the sampling of LSD, the sample\nsize unit used is",
+  "question": "For the sampling of LSD, the sample size unit used is",
   "options": {
    "A": "DU",
    "B": "d1",
@@ -1162,12 +1168,12 @@
   "paper": "Toxic-GS-SO-26-2023",
   "q_no": 41,
   "context": null,
-  "question": "'Poudre de succession' nickname\nwas used for which of the following\npoisons?",
+  "question": "'Poudre de succession' nickname was used for which of the following poisons?",
   "options": {
    "A": "Thallium",
    "B": "Arsenic",
    "C": "Lead",
-   "D": "Mercury SORFSL/TOX/24/58-A"
+   "D": "Mercury"
   },
   "answer": "B",
   "answer_text": null,
@@ -1191,7 +1197,7 @@
   "paper": "Toxic-GS-SO-26-2023",
   "q_no": 42,
   "context": null,
-  "question": "The statement, \"Dose makes the\npoison\" was given by",
+  "question": "The statement, \"Dose makes the poison\" was given by",
   "options": {
    "A": "Mathieu Orfila",
    "B": "Paracelsus",
@@ -1220,7 +1226,7 @@
   "paper": "Toxic-GS-SO-26-2023",
   "q_no": 43,
   "context": null,
-  "question": "Aldrich-Mees lines are seen in which\nof the following poisonings?",
+  "question": "Aldrich-Mees lines are seen in which of the following poisonings?",
   "options": {
    "A": "Arsenic",
    "B": "Parathion",
@@ -1249,7 +1255,7 @@
   "paper": "Toxic-GS-SO-26-2023",
   "q_no": 44,
   "context": null,
-  "question": "Which of the following is a type of\nanticholinergic poison?",
+  "question": "Which of the following is a type of anticholinergic poison?",
   "options": {
    "A": "Datura",
    "B": "Parathion",
@@ -1278,10 +1284,10 @@
   "paper": "Toxic-GS-SO-26-2023",
   "q_no": 45,
   "context": null,
-  "question": "The dose at which 50% mortality is\nobserved, is called",
+  "question": "The dose at which 50% mortality is observed, is called",
   "options": {
    "A": "ED50",
-   "B": "BTD50",
+   "B": "TD50",
    "C": "CLD50",
    "D": "EC50"
   },
@@ -1307,7 +1313,7 @@
   "paper": "Toxic-GS-SO-26-2023",
   "q_no": 46,
   "context": null,
-  "question": "Wet digestion method is used\nfor the extraction of which\npoison?",
+  "question": "Wet digestion method is used for the extraction of which poison?",
   "options": {
    "A": "Organic volatile",
    "B": "Organic neutral",
@@ -1336,12 +1342,12 @@
   "paper": "Toxic-GS-SO-26-2023",
   "q_no": 47,
   "context": null,
-  "question": "Phosphine gas is produced by which\nof the following poisons?",
+  "question": "Phosphine gas is produced by which of the following poisons?",
   "options": {
    "A": "Aluminium phosphide",
    "B": "Parathion",
    "C": "Phenobarbitone",
-   "D": "Phosphorous SORFSL/TOX/24/58-A 8"
+   "D": "Phosphorous"
   },
   "answer": "A",
   "answer_text": null,
@@ -1394,7 +1400,7 @@
   "paper": "Toxic-GS-SO-26-2023",
   "q_no": 49,
   "context": null,
-  "question": "Deltamethrin is an example\nof which of the following insecticide\ncategories?",
+  "question": "Deltamethrin is an example of which of the following insecticide categories?",
   "options": {
    "A": "Organophosphorus",
    "B": "Carbamates",
@@ -1423,7 +1429,7 @@
   "paper": "Toxic-GS-SO-26-2023",
   "q_no": 50,
   "context": null,
-  "question": "Brick red colour of post-mortem\nlividity is seen under which\npoisoning?",
+  "question": "Brick red colour of post-mortem lividity is seen under which poisoning?",
   "options": {
    "A": "Hydrogen sulphide",
    "B": "Sodium nitrate",
@@ -1452,12 +1458,12 @@
   "paper": "Toxic-GS-SO-26-2023",
   "q_no": 51,
   "context": null,
-  "question": "Which of the following statements is\ncorrect about Aditya L1 mission?\n)It is India's first solar observatory\nthat is 1 million kilometre far\nfrom the earth.\nIt is India's first solar observatory\nthat is 1·8 million kilometre far\nfrom the earth.\nIt is launched at a point where\ngravitational forces of the sun\nand the earth are equal.\nIt is launched at a point where\ngravitational force of the sun is\ngreater than that of the earth.",
+  "question": "Which of the following statements is correct about Aditya L1 mission?",
   "options": {
-   "A": "",
-   "B": "",
-   "C": "",
-   "D": ""
+   "A": "It is India's first solar observatory that is 1 million kilometre far from the earth.",
+   "B": "It is India's first solar observatory that is 1·8 million kilometre far from the earth.",
+   "C": "It is launched at a point where gravitational forces of the sun and the earth are equal.",
+   "D": "It is launched at a point where gravitational force of the sun is greater than that of the earth."
   },
   "answer": "C",
   "answer_text": null,
@@ -1470,13 +1476,8 @@
   "subject": "",
   "topic": "",
   "subtopic": "",
-  "flags": [
-   "options_incomplete",
-   "options_repeat"
-  ],
-  "images": [
-   "images/APSC-Forensic-Scientific-Officer-2023-Toxic-GS-SO-26-2023/q051.webp"
-  ],
+  "flags": [],
+  "images": [],
   "in_site": true
  },
  {
@@ -1486,7 +1487,7 @@
   "paper": "Toxic-GS-SO-26-2023",
   "q_no": 52,
   "context": null,
-  "question": "The place of the moon where soft\nlanding of Chandrayaan-3 was done,\nwas named as",
+  "question": "The place of the moon where soft landing of Chandrayaan-3 was done, was named as",
   "options": {
    "A": "Shiv Aradhya",
    "B": "ishnu Shakti",
@@ -1515,14 +1516,47 @@
   "paper": "Toxic-GS-SO-26-2023",
   "q_no": 53,
   "context": null,
-  "question": "Which of the following is required in\nrusting of iron?",
+  "question": "Which of the following is required in rusting of iron?\n(A) Oxygen and nitrogen gases\n(B) Oxygen and water vapour\n(C) Carbon dioxide gas and water vapour\n(D) Carbon dioxide and dust List-II : ListI\n(Vitamin)\na. Vitamin D\nb. Vitamin B1\nc. Vitamin C\nd. Vitamin B12\ncodes given below.\n(A) a b 4 1\nBa b 4 1\n) a b 2 4\n(D)a b 1 3\n54. Match the vitamins given in ListI with the deficiency diseases given in ListII\n(Deficiency disease)\n1. Beriberi\n2. Scurvy\n3. Cognitive impairment\n4. Osteomalacia\nSelect the correct answer using the",
   "options": {
-   "A": "Oxygen and nitrogen gases",
-   "B": "Oxygen and water vapour",
-   "C": "Carbon dioxide gas and water vapour",
-   "D": "Carbon dioxide and dust SORFSL/TOX/24/58-A"
+   "A": "c d 2 3",
+   "B": "c d 3 2",
+   "C": "c d 1 3",
+   "D": "c d 4 2"
   },
   "answer": "B",
+  "answer_text": null,
+  "answer_note": null,
+  "answer_source": "official_provisional_key",
+  "has_visual": false,
+  "text_source": "ocr",
+  "page": 9,
+  "series": "A",
+  "subject": "",
+  "topic": "",
+  "subtopic": "",
+  "flags": [
+   "match_unverified"
+  ],
+  "images": [
+   "images/APSC-Forensic-Scientific-Officer-2023-Toxic-GS-SO-26-2023/q053.webp"
+  ],
+  "in_site": true
+ },
+ {
+  "id": "APSC-Forensic-Scientific-Officer-2023-Toxic-GS-SO-26-2023-Q054",
+  "exam": "APSC-Forensic-Scientific-Officer",
+  "cycle": "2023",
+  "paper": "Toxic-GS-SO-26-2023",
+  "q_no": 54,
+  "context": null,
+  "question": "Match the vitamins given in ListI\nwith the deficiency diseases given in\nList-II :\nListI\tListII\n(Vitamin)\t(Deficiency\ndisease)\nList-I:\n  a. Vitamin D\n  b. Vitamin B1\n  c. Vitamin C\n  d. Vitamin B12\nList-II:\n  1. Beriberi\n  2. Scurvy\n  3. Cognitive impairment\n  4. Osteomalacia\nSelect the correct answer using the\ncodes given below.",
+  "options": {
+   "A": "a-4, b-1, c-2, d-3",
+   "B": "a-4, b-1, c-3, d-2",
+   "C": "a-2, b-4, c-1, d-3",
+   "D": "a-1, b-3, c-4, d-2"
+  },
+  "answer": "A",
   "answer_text": null,
   "answer_note": null,
   "answer_source": "official_provisional_key",
@@ -1538,46 +1572,13 @@
   "in_site": true
  },
  {
-  "id": "APSC-Forensic-Scientific-Officer-2023-Toxic-GS-SO-26-2023-Q054",
-  "exam": "APSC-Forensic-Scientific-Officer",
-  "cycle": "2023",
-  "paper": "Toxic-GS-SO-26-2023",
-  "q_no": 54,
-  "context": null,
-  "question": "Match the vitamins given in ListI\nwith the deficiency diseases given in\nList-II :\nListI\tListII\n(Vitamin)\t(Deficiency\ndisease)\na. Vitamin D\t1. Beriberi\nb. Vitamin B1 2. Scurvy\nc. Vitamin C\t3. Cognitive\nimpairment\nd. Vitamin B12 4. Osteomalacia\nSelect the correct answer using the\ncodes given below.",
-  "options": {
-   "A": "a b c d 4 1 2 3",
-   "B": "Ba b c d 4 1 3 2",
-   "C": "a b c d 2 4 1 3",
-   "D": "a b c d 1 3 4 2"
-  },
-  "answer": "A",
-  "answer_text": null,
-  "answer_note": null,
-  "answer_source": "official_provisional_key",
-  "has_visual": false,
-  "text_source": "ocr",
-  "page": 9,
-  "series": "A",
-  "subject": "",
-  "topic": "",
-  "subtopic": "",
-  "flags": [
-   "layout"
-  ],
-  "images": [
-   "images/APSC-Forensic-Scientific-Officer-2023-Toxic-GS-SO-26-2023/q054.webp"
-  ],
-  "in_site": true
- },
- {
   "id": "APSC-Forensic-Scientific-Officer-2023-Toxic-GS-SO-26-2023-Q055",
   "exam": "APSC-Forensic-Scientific-Officer",
   "cycle": "2023",
   "paper": "Toxic-GS-SO-26-2023",
   "q_no": 55,
   "context": null,
-  "question": "Ali-Ai-Ligang and Chomangkan\nare festivals of Assam celebrated\nby",
+  "question": "Ali-Ai-Ligang and Chomangkan are festivals of Assam celebrated by",
   "options": {
    "A": "Ahom people and Karbi community respectively",
    "B": "Mising community and Ahom people respectively",
@@ -1606,7 +1607,7 @@
   "paper": "Toxic-GS-SO-26-2023",
   "q_no": 56,
   "context": null,
-  "question": "The winner(s) of the 2023 Nobel\nPeace Prize is/are",
+  "question": "The winner(s) of the 2023 Nobel Peace Prize is/are",
   "options": {
    "A": "Narges Mohammadi",
    "B": "Katalin Karikó",
@@ -1624,12 +1625,8 @@
   "subject": "",
   "topic": "",
   "subtopic": "",
-  "flags": [
-   "symbols"
-  ],
-  "images": [
-   "images/APSC-Forensic-Scientific-Officer-2023-Toxic-GS-SO-26-2023/q056.webp"
-  ],
+  "flags": [],
+  "images": [],
   "in_site": true
  },
  {
@@ -1639,7 +1636,7 @@
   "paper": "Toxic-GS-SO-26-2023",
   "q_no": 57,
   "context": null,
-  "question": "India's first Girl Sainik School\nhas been founded at",
+  "question": "India's first Girl Sainik School has been founded at",
   "options": {
    "A": "Gandhinagar",
    "B": "Bhubaneswar",
@@ -1668,12 +1665,12 @@
   "paper": "Toxic-GS-SO-26-2023",
   "q_no": 58,
   "context": null,
-  "question": "Who among the following personalities\nis the winner of both Assam Baibhav\nAward and P. V. Narasimha Rao\nMemorial Award?",
+  "question": "Who among the following personalities is the winner of both Assam Baibhav Award and P. V. Narasimha Rao Memorial Award?",
   "options": {
    "A": "Jadav Payeng",
    "B": "Ratan Tata",
    "C": "Dr. Tapan Kumar Saikia",
-   "D": "Kamalendu Deb Krori SORFSL/TOX/24/58-A 10"
+   "D": "Kamalendu Deb Krori"
   },
   "answer": "B",
   "answer_text": null,
@@ -1697,7 +1694,7 @@
   "paper": "Toxic-GS-SO-26-2023",
   "q_no": 59,
   "context": null,
-  "question": "Consider the following statements :\nI. Rima Das is recipient of\nRupkonwar Jyoti Prasad\nAgarwala Award for her film\nBulbul Can Sing of 8th Assam\nState Film Awards.\nII. Best animated Assamese short\nfilm is Lachit : The Warrior\ndirected by Parthasarathi\nMahanta.\nIII. Benjamin Daimari is the\nrecipient of Natasurjya Phani\nSarma Award for his film\nSuspended Inspector Bodo.\nIV. Tarali Sarma is the recipient of\nPratima Baruah Pandey Award\nof 8th Assam State Film Awards\nfor the best playback singer.\nWhich of the above statements are\ncorrect?",
+  "question": "Consider the following statements : I. Rima Das is recipient of Rupkonwar Jyoti Prasad Agarwala Award for her film Bulbul Can Sing of 8th Assam State Film Awards.\nII. Best animated Assamese short film is Lachit : The Warrior directed by Parthasarathi Mahanta.\nIII. Benjamin Daimari is the recipient of Natasurjya Phani Sarma Award for his film Suspended Inspector Bodo.\nIV. Tarali Sarma is the recipient of Pratima Baruah Pandey Award of 8th Assam State Film Awards for the best playback singer.\nWhich of the above statements are correct?",
   "options": {
    "A": "I and IV",
    "B": "II and III",
@@ -1726,12 +1723,12 @@
   "paper": "Toxic-GS-SO-26-2023",
   "q_no": 60,
   "context": null,
-  "question": "Oxygen is the most abundant\nelement in earth's crust and human\nbody, because\nit is able to form oxides with\nmany elements and % mass\ncomposition of water in the\nhuman body is highest\nII. it is released into the soil on\ndegradation of dead matter and\n% mass composition of proteins\nin the human body is highest\nIII. it is released into the soil on\ndegradation of dead matter and\n% mass composition of water in\nthe human body is highest\nIV. it is able to form oxides with\nmany elements and % mass\ncomposition of carbohydrates of\nthe human body is highest\nSelect the correct answer using the\ncodes given below.",
+  "question": "Oxygen is the most abundant element in earth's crust and human body, because it is able to form oxides with\nmany elements and % mass composition of water in the human body is highest\nII. it is released into the soil on degradation of dead matter and % mass composition of proteins in the human body is highest\nIII. it is released into the soil on degradation of dead matter and % mass composition of water in the human body is highest\nIV. it is able to form oxides with many elements and % mass composition of carbohydrates of the human body is highest\nSelect the correct answer using the\ncodes given below.",
   "options": {
    "A": "Only I is correct",
    "B": "Only IV is correct",
    "C": "Both I and IV are correct",
-   "D": "I and III are correct SORFSL/TOX/24/58-A"
+   "D": "I and III are correct"
   },
   "answer": "A",
   "answer_text": null,
@@ -1755,7 +1752,7 @@
   "paper": "Toxic-GS-SO-26-2023",
   "q_no": 61,
   "context": null,
-  "question": "Which of the following statements\nare correct for 19th Asian Games\nand ICC Cricket World Cup 2023?\nJapan is the winner of highest\nnumber of gold medals in 19th\nAsian Games and India is the\nwinner of highest number of\nmatches in ICC Cricket World\nCup 2023.\nII. China is the winner of highest\nnumber of gold medals in 19th\nAsian Games and Australia is\nthe winner of highest number of\nmatches in ICC Cricket World\nCup 2023.\nIII. China is the winner of highest\nnumber of gold medals in 19th\nAsian Games and India is the\nwinner of highest number of\nmatches in ICC Cricket World\nCup 2023.\nIV. India is in the 4th position\nwinning gold medals in 19th\nAsian Games and Glenn\nMaxwell of Australian team\nscored double centuries against\nAfghanistan in ICC Cricket\nWorld Cup 2023.\nSelect the correct answer using the\ncodes given below.",
+  "question": "Which of the following statements are correct for 19th Asian Games and ICC Cricket World Cup 2023? Japan is the winner of highest number of gold medals in 19th Asian Games and India is the winner of highest number of matches in ICC Cricket World Cup 2023.\nII. China is the winner of highest number of gold medals in 19th Asian Games and Australia is the winner of highest number of matches in ICC Cricket World Cup 2023.\nIII. China is the winner of highest number of gold medals in 19th Asian Games and India is the winner of highest number of matches in ICC Cricket World Cup 2023.\nIV. India is in the 4th position winning gold medals in 19th Asian Games and Glenn Maxwell of Australian team scored double centuries against Afghanistan in ICC Cricket World Cup 2023.\nSelect the correct answer using the\ncodes given below.",
   "options": {
    "A": "I and III",
    "B": "III and IV",
@@ -1784,12 +1781,12 @@
   "paper": "Toxic-GS-SO-26-2023",
   "q_no": 62,
   "context": null,
-  "question": "Which of the following socio-\neconomic schemes of Government\nof Assam is 'Chief Minister's\nAtmanirbhar Asom Abhijan'?",
+  "question": "Which of the following socio-economic schemes of Government of Assam is 'Chief Minister's Atmanirbhar Asom Abhijan'?",
   "options": {
    "A": "Swanirbhar Naari Scheme",
    "B": "Arunodoi Scheme",
    "C": "Assam Arogya Nidhi",
-   "D": "Financial assistance to unemployed educated youth with an amount of 3 2 lakh to 25 lakh to make them self- reliant"
+   "D": "Financial assistance to unemployed educated youth with an amount of 3 2 lakh to 25 lakh to make them self-reliant"
   },
   "answer": "D",
   "answer_text": null,
@@ -1813,12 +1810,12 @@
   "paper": "Toxic-GS-SO-26-2023",
   "q_no": 63,
   "context": null,
-  "question": "Which of the following is correct\nabout the Assam Government's\n'Swanirbhar Naari' Scheme?",
+  "question": "Which of the following is correct about the Assam Government's 'Swanirbhar Naari' Scheme?",
   "options": {
    "A": "Briddha pension to senior lady citizens of age above 60 years",
    "B": "Supporting indigenous weavers of Assam and promoting their traditional handlooms",
    "C": "Monthly financial assistance to poor households of the State",
-   "D": "It caters for prevention of trafficking and rescue, rehabilitation and re-integration of victims of trafficking and commercial sexual exploitation SORFSL/TOX/24/58-A 12"
+   "D": "It caters for prevention of trafficking and rescue, rehabilitation and re-integration of victims of trafficking and commercial sexual exploitation"
   },
   "answer": "B",
   "answer_text": null,
@@ -1842,7 +1839,7 @@
   "paper": "Toxic-GS-SO-26-2023",
   "q_no": 64,
   "context": null,
-  "question": "State flower, State aquatic animal,\nState tree and State bird of Assam\nare respectively",
+  "question": "State flower, State aquatic animal, State tree and State bird of Assam are respectively",
   "options": {
    "A": "Lotus, Tortoise, Tea plant and Pigeon",
    "B": "Lotus, Xihu, Bamboo and Pigeon",
@@ -1871,7 +1868,7 @@
   "paper": "Toxic-GS-SO-26-2023",
   "q_no": 65,
   "context": null,
-  "question": "Directive Principles and Funda-\nmental Rights mentioned in the\nConstitution of India are different\nfrom each other. Which of the\nfollowing statements conform to\ntheir difference?\nDirective Principles are legally\nenforceable while Fundamental\nRights are not legally\nenforceable.\nII. Directive Principle are not\nlegally enforceable while\nFundamental Rights are legally\nenforceable.\nIII. Directive Principles are socio-\neconomic rights of a nation\nwhile Fundamental Rights are\nindividualistic.\nIV. Directive Principles strengthen\nthe political democracy of a\nnation while Fundamental\nRights strengthen the socio-\neconomic democracy of a\nnation.\nSelect the correct answer using the\ncodes given below.",
+  "question": "Directive Principles and Funda-mental Rights mentioned in the Constitution of India are different from each other. Which of the following statements conform to their difference? Directive Principles are legally enforceable while Fundamental Rights are not legally enforceable.\nII. Directive Principle are not legally enforceable while Fundamental Rights are legally enforceable.\nIII. Directive Principles are socio-economic rights of a nation while Fundamental Rights are individualistic. IV. Directive Principles strengthen the political democracy of a nation while Fundamental Rights strengthen the socio-economic democracy of a nation.\nSelect the correct answer using the\ncodes given below.",
   "options": {
    "A": "II pue I (∀)",
    "B": "II and III",
@@ -1892,10 +1889,7 @@
   "flags": [
    "symbols"
   ],
-  "images": [
-   "images/APSC-Forensic-Scientific-Officer-2023-Toxic-GS-SO-26-2023/q065.webp",
-   "images/APSC-Forensic-Scientific-Officer-2023-Toxic-GS-SO-26-2023/q065-1.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -1905,7 +1899,7 @@
   "paper": "Toxic-GS-SO-26-2023",
   "q_no": 66,
   "context": null,
-  "question": "The recently held Joint Military\nExercise between India and Saudi\nArabia is",
+  "question": "The recently held Joint Military Exercise between India and Saudi Arabia is",
   "options": {
    "A": "Sada Tanseeq",
    "B": "Vajra Prahar",
@@ -1934,12 +1928,12 @@
   "paper": "Toxic-GS-SO-26-2023",
   "q_no": 67,
   "context": null,
-  "question": "Which Schedule of the Constitution\nof India has system of formation of\nautonomous district council?",
+  "question": "Which Schedule of the Constitution of India has system of formation of autonomous district council?",
   "options": {
    "A": "Third Schedule",
    "B": "Eighth Schedule",
    "C": "Sixth Schedule",
-   "D": "Fifth Schedule SORFSL/TOX/24/58-A"
+   "D": "Fifth Schedule"
   },
   "answer": "C",
   "answer_text": null,
@@ -1963,7 +1957,7 @@
   "paper": "Toxic-GS-SO-26-2023",
   "q_no": 68,
   "context": null,
-  "question": "The name of the smallest book\nwritten by Sankardeva is",
+  "question": "The name of the smallest book written by Sankardeva is",
   "options": {
    "A": "Bhakti Ratnakar",
    "B": "Gunamala",
@@ -1992,7 +1986,7 @@
   "paper": "Toxic-GS-SO-26-2023",
   "q_no": 69,
   "context": null,
-  "question": "The Chief Guest of the 75th Republic\nDay of India was",
+  "question": "The Chief Guest of the 75th Republic Day of India was",
   "options": {
    "A": "Boris Johnson",
    "B": "Emmanuel Macron",
@@ -2021,7 +2015,7 @@
   "paper": "Toxic-GS-SO-26-2023",
   "q_no": 70,
   "context": null,
-  "question": "The Government of India announced\nthat one crore household would get\nrooftop solar panels at subsidized\nrate. This announcement came as\npart of",
+  "question": "The Government of India announced that one crore household would get rooftop solar panels at subsidized rate. This announcement came as part of",
   "options": {
    "A": "PM Awas Yojana",
    "B": "PM Jan Dhan Yojana",
@@ -2050,7 +2044,7 @@
   "paper": "Toxic-GS-SO-26-2023",
   "q_no": 71,
   "context": null,
-  "question": "Haloform reaction is shown by\nI. benzaldehyde\nII. acetophenone\nIII. cyclohexanone\nIV. 2-butanone\nSelect the correct answer using the\ncodes given below.",
+  "question": "Haloform reaction is shown by I. benzaldehyde\nII. acetophenone\nIII. cyclohexanone\nIV. 2-butanone\nSelect the correct answer using the\ncodes given below.",
   "options": {
    "A": "II pue I (∀)",
    "B": "II and III",
@@ -2071,9 +2065,7 @@
   "flags": [
    "symbols"
   ],
-  "images": [
-   "images/APSC-Forensic-Scientific-Officer-2023-Toxic-GS-SO-26-2023/q071.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -2083,12 +2075,12 @@
   "paper": "Toxic-GS-SO-26-2023",
   "q_no": 72,
   "context": null,
-  "question": "Considering only monochlorination\nin the reaction\nCl2\nC4H10\nhv\nhow many monochlorinated products\nwould be obtained?",
+  "question": "Considering only monochlorination in the reaction C4H10 Cl2 hv\nhow many monochlorinated products would be obtained?",
   "options": {
    "A": "2",
    "B": "3",
    "C": "4",
-   "D": "5 SORFSL/TOX/24/58-A 14"
+   "D": "5"
   },
   "answer": "C",
   "answer_text": null,
@@ -2134,9 +2126,7 @@
    "symbols",
    "math"
   ],
-  "images": [
-   "images/APSC-Forensic-Scientific-Officer-2023-Toxic-GS-SO-26-2023/q073.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -2146,7 +2136,7 @@
   "paper": "Toxic-GS-SO-26-2023",
   "q_no": 74,
   "context": null,
-  "question": "Which of the following are reducing\nsugars?\nI. Fructose\nII. Sucrose\nIII. β-D-glucopyranose\nIV. Methyl-α-D-glucopyranoside\nSelect the correct answer using the\ncodes given below.",
+  "question": "Which of the following are reducing sugars?\nI. Fructose\nII. Sucrose\nIII. β-D-glucopyranose\nIV. Methyl-α-D-glucopyranoside\nSelect the correct answer using the\ncodes given below.",
   "options": {
    "A": "ⅡI pue I (∀)",
    "B": "I and III",
@@ -2167,9 +2157,7 @@
   "flags": [
    "symbols"
   ],
-  "images": [
-   "images/APSC-Forensic-Scientific-Officer-2023-Toxic-GS-SO-26-2023/q074.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -2179,12 +2167,12 @@
   "paper": "Toxic-GS-SO-26-2023",
   "q_no": 75,
   "context": null,
-  "question": "For the given reaction\nKOH\nNH\t→\nR-X\nNaOH (aq)\nwhich of the following statements\nare correct?\nI. A primary aliphatic amine can\nbe prepared by this method\nwhereas a primary aromatic\namine cannot be prepared by\nthis method.\nII. A primary aliphatic amine\ncannot be prepared by this\nmethod whereas a primary\naromatic amine can be prepared\nby this method.\nIII. The second step of the method\ninvolves Sn2 reaction which is\nfeasible in a primary alkyl\nhalide while it is not feasible in\nan aryl halide.\nIV. Aliphatic secondary and tertiary\namines can also be synthesized\nby this method.\nSelect the correct answer using the\ncodes given below.",
+  "question": "For the given reaction KOH NH → R-X NaOH (aq)\nwhich of the following statements are correct?\nI. A primary aliphatic amine can be prepared by this method whereas a primary aromatic amine cannot be prepared by this method.\nII. A primary aliphatic amine cannot be prepared by this method whereas a primary aromatic amine can be prepared by this method.\nIII. The second step of the method involves Sn2 reaction which is feasible in a primary alkyl halide while it is not feasible in an aryl halide.\nIV. Aliphatic secondary and tertiary amines can also be synthesized by this method.\nSelect the correct answer using the\ncodes given below.",
   "options": {
    "A": "I and III",
    "B": "II and III",
    "C": "III and IV",
-   "D": "I and II SORFSL/TOX/24/58-A"
+   "D": "I and II"
   },
   "answer": "A",
   "answer_text": null,
@@ -2208,7 +2196,7 @@
   "paper": "Toxic-GS-SO-26-2023",
   "q_no": 76,
   "context": null,
-  "question": "Which of the following objects are\nchiral?",
+  "question": "Which of the following objects are chiral?",
   "options": {
    "A": "A conch shell and a rectangle",
    "B": "A hand glove and a shoe",
@@ -2237,7 +2225,7 @@
   "paper": "Toxic-GS-SO-26-2023",
   "q_no": 77,
   "context": null,
-  "question": "The number of lattice sites per\nunit cell of a face-centered cubic\nsolid is",
+  "question": "The number of lattice sites per unit cell of a face-centered cubic solid is",
   "options": {
    "A": "1",
    "B": "",
@@ -2270,7 +2258,7 @@
   "paper": "Toxic-GS-SO-26-2023",
   "q_no": 78,
   "context": null,
-  "question": "A solid is formed by two elements X\nand Y. Element X forms hexagonal\nclosed packed lattice while element Y\noccupies two-thirds of the tetra-\nhedral voids. The formula of the\ncompound would be",
+  "question": "A solid is formed by two elements X and Y. Element X forms hexagonal closed packed lattice while element Y occupies two-thirds of the tetra-hedral voids. The formula of the compound would be",
   "options": {
    "A": "XY",
    "B": "X2Y3",
@@ -2299,7 +2287,7 @@
   "paper": "Toxic-GS-SO-26-2023",
   "q_no": 79,
   "context": null,
-  "question": "A chemical reaction A+B → C has\nthe following rate expression :\nRate = k[A][B]\nWhich of the following statements is\ncorrect for the reaction?",
+  "question": "A chemical reaction A+B → C has the following rate expression : Rate = k[A][B]\nWhich of the following statements is correct for the reaction?",
   "options": {
    "A": "Rate of the reaction depends on concentration of A only.",
    "B": "Rate of the reaction depends on concentration of B only.",
@@ -2321,9 +2309,7 @@
    "symbols",
    "math"
   ],
-  "images": [
-   "images/APSC-Forensic-Scientific-Officer-2023-Toxic-GS-SO-26-2023/q079.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -2333,12 +2319,12 @@
   "paper": "Toxic-GS-SO-26-2023",
   "q_no": 80,
   "context": null,
-  "question": "Which of the following statements is\ntrue for the two complexes [Cr(ox)3]3-\nand [Co(en)3]3+?\n[Cr(ox)3]3- exhibits geometrical\nisomerism while [Co(en)3]3+\nexhibits optical isomerism.\nr(ox)3]3- exhibits optical\nisomerism while [Co(en)3]3+\nexhibits geometrical isomerism.\nBoth exhibit geometrical\nisomerism and they do not\nexhibit optical isomerism.\nBoth exhibit optical isomerism\nand they do not exhibit\ngeometrical isomerism.\nSORFSL/TOX/24/58-A\t16",
+  "question": "Which of the following statements is true for the two complexes [Cr(ox)3]3-and [Co(en)3]3+?",
   "options": {
-   "A": "",
-   "B": "",
-   "C": "",
-   "D": ""
+   "A": "[Cr(ox)3]3- exhibits geometrical isomerism while [Co(en)3]3+ exhibits optical isomerism.",
+   "B": "r(ox)3]3- exhibits optical isomerism while [Co(en)3]3+ exhibits geometrical isomerism.",
+   "C": "Both exhibit geometrical isomerism and they do not exhibit optical isomerism.",
+   "D": "Both exhibit optical isomerism and they do not exhibit geometrical isomerism."
   },
   "answer": "D",
   "answer_text": null,
@@ -2351,13 +2337,8 @@
   "subject": "",
   "topic": "",
   "subtopic": "",
-  "flags": [
-   "options_incomplete",
-   "options_repeat"
-  ],
-  "images": [
-   "images/APSC-Forensic-Scientific-Officer-2023-Toxic-GS-SO-26-2023/q080.webp"
-  ],
+  "flags": [],
+  "images": [],
   "in_site": true
  },
  {
@@ -2367,7 +2348,7 @@
   "paper": "Toxic-GS-SO-26-2023",
   "q_no": 81,
   "context": null,
-  "question": "Which of the following statements\nare true for an inner orbital complex\nand an outer orbital complex?\nI. An inner orbital complex is\nformed by use of (n- 1)d orbital\nwhile an outer orbital complex\nis formed by use of nd orbital.\nII. Weak field ligands tend to form\ninner orbital complex while\nstrong field ligands tend to form\nouter orbital complex.\nIII. Magnetic moment of an inner\norbital complex is higher than\nmagnetic moment of an outer\norbital complex.\nIV. State of hybridization of an\ninner orbital octahedral\ncomplex is d2sp³ while state of\nhybridization of an outer orbital\noctahedral complex is sp3d2.\nSelect the correct answer using the\ncodes given below.",
+  "question": "Which of the following statements are true for an inner orbital complex and an outer orbital complex?\nI. An inner orbital complex is formed by use of (n- 1)d orbital while an outer orbital complex is formed by use of nd orbital.\nII. Weak field ligands tend to form inner orbital complex while strong field ligands tend to form outer orbital complex.\nIII. Magnetic moment of an inner orbital complex is higher than magnetic moment of an outer orbital complex.\nIV. State of hybridization of an inner orbital octahedral complex is d2sp³ while state of hybridization of an outer orbital octahedral complex is sp3d2.\nSelect the correct answer using the\ncodes given below.",
   "options": {
    "A": "II pue I (∀)",
    "B": "II and III",
@@ -2388,9 +2369,7 @@
   "flags": [
    "symbols"
   ],
-  "images": [
-   "images/APSC-Forensic-Scientific-Officer-2023-Toxic-GS-SO-26-2023/q081.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -2400,12 +2379,12 @@
   "paper": "Toxic-GS-SO-26-2023",
   "q_no": 82,
   "context": null,
-  "question": "An electrolytic cell is different from a\ngalvanic cell. Which of the following\nstatements conform to their\ndifference?\nI. Anon-spontaneous redox\nreaction occurs in an\nelectrolytic cell while in a\ngalvanic cell a spontaneous\nredox reaction occurs.\nII. A spontaneous redox reaction\na\toccurs in an electrolytic cell\nwhile in a galvanic cell a non-\nspontaneous redox reaction\noccurs.\nIII. Electrical energy is converted\ninto chemical energy in an\nelectrolytic cell while in a\ngalvanic cell chemical energy is\nconverted to electrical energy.\nIV. A battery used in a torch is an\nexample of an electrolytic cell\nwhile electroplating is an\nexample of an electrochemical\ncell.\nSelect the correct answer using the\ncodes given below.",
+  "question": "An electrolytic cell is different from a galvanic cell. Which of the following statements conform to their difference?\nI. Anon-spontaneous redox reaction occurs in an electrolytic cell while in a galvanic cell a spontaneous redox reaction occurs.\nII. A spontaneous redox reaction a occurs in an electrolytic cell while in a galvanic cell a non-spontaneous redox reaction occurs.\nIII. Electrical energy is converted into chemical energy in an electrolytic cell while in a galvanic cell chemical energy is converted to electrical energy.\nIV. A battery used in a torch is an example of an electrolytic cell while electroplating is an example of an electrochemical cell.\nSelect the correct answer using the\ncodes given below.",
   "options": {
    "A": "I and II",
    "B": "II and III",
    "C": "I and III",
-   "D": "III and IV SORFSL/TOX/24/58-A"
+   "D": "III and IV"
   },
   "answer": "C",
   "answer_text": null,
@@ -2429,10 +2408,10 @@
   "paper": "Toxic-GS-SO-26-2023",
   "q_no": 83,
   "context": null,
-  "question": "A pure Si chip has 5×1028 atoms per\ncubic metre. It is doped by 1 ppm\nconcentration of pentavalent As. If\nthe number of thermally generated\nelectrons is 1·5×1016m-3, the\nnumber of conduction electrons and\nholes per cubic metre would be",
+  "question": "A pure Si chip has 5×1028 atoms per cubic metre. It is doped by 1 ppm concentration of pentavalent As. If the number of thermally generated electrons is 1·5×1016m-3, the number of conduction electrons and holes per cubic metre would be",
   "options": {
    "A": "1·5×1022, 2×1010",
-   "B": "B5×1022, 4. 5×109",
+   "B": "B5×1022, 4.5×109",
    "C": "2×1022, 4×1010",
    "D": "5×1022, 2×109"
   },
@@ -2458,7 +2437,7 @@
   "paper": "Toxic-GS-SO-26-2023",
   "q_no": 84,
   "context": null,
-  "question": "Which of the following statements is\ncorrect for a p-n junction?",
+  "question": "Which of the following statements is correct for a p-n junction?",
   "options": {
    "A": "Application of forward bias lowers the potential barrier.",
    "B": "Application of forward bias raises the potential barrier.",
@@ -2487,7 +2466,7 @@
   "paper": "Toxic-GS-SO-26-2023",
   "q_no": 85,
   "context": null,
-  "question": "The product X of the nuclear\nreaction\nN14 + 0n1 → 6C14 + X\nis",
+  "question": "The product X of the nuclear reaction N14 + 0n1 → 6C14 + X is",
   "options": {
    "A": "electron",
    "B": "proton",
@@ -2516,7 +2495,7 @@
   "paper": "Toxic-GS-SO-26-2023",
   "q_no": 86,
   "context": null,
-  "question": "A laser emits radiation of\nfrequency 4. 5 × 1015 Hz with power\n1. 5 × 10-3W. The number of\nphotons emitted per second by the\nlaser is",
+  "question": "A laser emits radiation of frequency 4.5 × 1015 Hz with power 1.5 × 10-3W. The number of photons emitted per second by the laser is",
   "options": {
    "A": "3× 1015",
    "B": "4× 1014",
@@ -2545,12 +2524,12 @@
   "paper": "Toxic-GS-SO-26-2023",
   "q_no": 87,
   "context": null,
-  "question": "Nicotinic acid, also called niacin, is\nan important vitamin which plays\nsome of the vital roles in\nmetabolism. Our body converts it to\na coenzyme for a class of enzymes.\nWhich of the following coenzymes\nand enzymes are referred to here?\nI. Flavin adenine nucleotide\n(FAD), isomerases\nII. Nicotinamide adenine dinu-\ncleotide (NAD+), oxido-\nreductases\nIII. Nicotinamide adenine dinu-\ncleotide phosphate (NADP†),\noxidoreductases\nIV. Thiamine pyrophosphate (TPP)\nand lyases\nSelect the correct answer using the\ncodes given below.\nI pue I (∀)\n(II and III\nII and IV\nI and IV\nSORFSL/TOX/24/58-A\t18",
+  "question": "Nicotinic acid, also called niacin, is an important vitamin which plays some of the vital roles in metabolism. Our body converts it to a coenzyme for a class of enzymes.\nWhich of the following coenzymes and enzymes are referred to here?\nI. Flavin adenine nucleotide (FAD), isomerases\nII. Nicotinamide adenine dinu-cleotide (NAD+), oxido-reductases\nIII. Nicotinamide adenine dinu-cleotide phosphate (NADP†), oxidoreductases\nIV. Thiamine pyrophosphate (TPP) and lyases\nSelect the correct answer using the\ncodes given below.",
   "options": {
-   "A": "",
-   "B": "",
-   "C": "",
-   "D": ""
+   "A": "I pue I (∀)",
+   "B": "II and III",
+   "C": "II and IV",
+   "D": "I and IV"
   },
   "answer": "B",
   "answer_text": null,
@@ -2564,13 +2543,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete",
-   "options_repeat",
    "symbols"
   ],
-  "images": [
-   "images/APSC-Forensic-Scientific-Officer-2023-Toxic-GS-SO-26-2023/q087.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -2580,12 +2555,12 @@
   "paper": "Toxic-GS-SO-26-2023",
   "q_no": 88,
   "context": null,
-  "question": "Match List-I with List-II :\nList—I\tList—II\na. Monoecious 1. Having only male or\nplants\tfemale flower in one\nplant\nb. Dioecious 2. Having both male and\nplants\tfemale reproductive\nstructures in the\nsame flower\nc. Bisexual 3. Having both male and\nplants\tfemale flowers sepa-\nrately on the same\nplant\nSelect the correct answer using the\ncodes given below.\nB",
+  "question": "Match List-I with List-II :\nList-I:\n  a. Monoecious 1. Having only male or plants\n  b. Dioecious plants\n  c. Bisexual plants\nList-II:\n  female flower in one plant\n  2.Having both male and female reproductive structures in the same flower\n  3.Having both male and female flowers sepa-rately on the same plant\nSelect the correct answer using the codes given below. B",
   "options": {
-   "A": "a b c 1 2 3",
-   "B": "a b c 2 1 3",
-   "C": "a b c 3 2 1",
-   "D": "a b c 3 1 2"
+   "A": "a-1, b-2, c-3",
+   "B": "a-2, b-1, c-3",
+   "C": "a-3, b-2, c-1",
+   "D": "a-3, b-1, c-2"
   },
   "answer": "D",
   "answer_text": null,
@@ -2598,8 +2573,9 @@
   "subject": "",
   "topic": "",
   "subtopic": "",
+  "match": true,
   "flags": [
-   "layout"
+   "match_unverified"
   ],
   "images": [
    "images/APSC-Forensic-Scientific-Officer-2023-Toxic-GS-SO-26-2023/q088.webp"
@@ -2613,12 +2589,12 @@
   "paper": "Toxic-GS-SO-26-2023",
   "q_no": 89,
   "context": null,
-  "question": "The number of tRNA molecules that\nparticipate in the translation of\namino acids during biosynthesis of\nproteins is\n61\t64\n68\t70",
+  "question": "The number of tRNA molecules that participate in the translation of amino acids during biosynthesis of proteins is",
   "options": {
-   "A": "",
-   "B": "",
-   "C": "",
-   "D": ""
+   "A": "61",
+   "B": "64",
+   "C": "68",
+   "D": "70"
   },
   "answer": "A",
   "answer_text": null,
@@ -2631,13 +2607,8 @@
   "subject": "",
   "topic": "",
   "subtopic": "",
-  "flags": [
-   "options_incomplete",
-   "options_repeat"
-  ],
-  "images": [
-   "images/APSC-Forensic-Scientific-Officer-2023-Toxic-GS-SO-26-2023/q089.webp"
-  ],
+  "flags": [],
+  "images": [],
   "in_site": true
  },
  {
@@ -2647,13 +2618,8 @@
   "paper": "Toxic-GS-SO-26-2023",
   "q_no": 90,
   "context": null,
-  "question": "The DNA of a bacterium is 2·2 m long.\nIf the pitch of DNA is 3·4 nm, the\nnumber of base pairs present in the\nDNA is\n6×10 9$ 6'6×109\n6. 6×108 6. 6×1010",
-  "options": {
-   "A": "",
-   "B": "",
-   "C": "",
-   "D": ""
-  },
+  "question": "The DNA of a bacterium is 2·2 m long. If the pitch of DNA is 3·4 nm, the number of base pairs present in the DNA is\nA) 6×10 9$ 6'6×109 6.6×108 6.6×1010",
+  "options": {},
   "answer": "B",
   "answer_text": null,
   "answer_note": null,
@@ -2667,7 +2633,6 @@
   "subtopic": "",
   "flags": [
    "options_incomplete",
-   "options_repeat",
    "symbols"
   ],
   "images": [
@@ -2682,7 +2647,7 @@
   "paper": "Toxic-GS-SO-26-2023",
   "q_no": 91,
   "context": null,
-  "question": "Choose the synonym for the word\n'Gall'.",
+  "question": "Choose the synonym for the word 'Gall'.",
   "options": {
    "A": "Respect",
    "B": "Recognition",
@@ -2711,12 +2676,12 @@
   "paper": "Toxic-GS-SO-26-2023",
   "q_no": 92,
   "context": null,
-  "question": "Find the suitable antonym for\nthe word 'Concise'.",
+  "question": "Find the suitable antonym for the word 'Concise'.",
   "options": {
    "A": "Summarized",
    "B": "Discursive",
    "C": "Embellished",
-   "D": "Succinct SORFSL/TOX/24/58-A"
+   "D": "Succinct"
   },
   "answer": "B",
   "answer_text": null,
@@ -2740,7 +2705,7 @@
   "paper": "Toxic-GS-SO-26-2023",
   "q_no": 93,
   "context": null,
-  "question": "Select the most appropriate word to\nfill in the blank :\nA legitimate _ should not include\nthe possibility of coercion or violence\nagainst the participants.",
+  "question": "Select the most appropriate word to fill in the blank :\nA legitimate _ should not include the possibility of coercion or violence against the participants.",
   "options": {
    "A": "fracas",
    "B": "plebiscite",
@@ -2769,7 +2734,7 @@
   "paper": "Toxic-GS-SO-26-2023",
   "q_no": 94,
   "context": null,
-  "question": "Select the correct indirect form of\nthe given sentence :\nDeepa asked Rahul, \"How will you\npay off your debts?\"",
+  "question": "Select the correct indirect form of the given sentence :\nDeepa asked Rahul, \"How will you pay off your debts?\"",
   "options": {
    "A": "Deepa asked Rahul how will he pay off his debts.",
    "B": "Deepa asked Rahul how would he pay off his debts.",
@@ -2798,12 +2763,12 @@
   "paper": "Toxic-GS-SO-26-2023",
   "q_no": 95,
   "context": null,
-  "question": "Select the most appropriate word to\nfill in the blank :\nThe company has the\tof\nproducing the best cricket balls in\nthe country.\nopinion\nbrand\nreputation\nposition",
+  "question": "Select the most appropriate word to fill in the blank :\nThe company has the of producing the best cricket balls in the country.",
   "options": {
-   "A": "",
-   "B": "",
-   "C": "",
-   "D": ""
+   "A": "opinion",
+   "B": "brand",
+   "C": "reputation",
+   "D": "position"
   },
   "answer": "C",
   "answer_text": null,
@@ -2816,13 +2781,8 @@
   "subject": "",
   "topic": "",
   "subtopic": "",
-  "flags": [
-   "options_incomplete",
-   "options_repeat"
-  ],
-  "images": [
-   "images/APSC-Forensic-Scientific-Officer-2023-Toxic-GS-SO-26-2023/q095.webp"
-  ],
+  "flags": [],
+  "images": [],
   "in_site": true
  },
  {
@@ -2832,7 +2792,7 @@
   "paper": "Toxic-GS-SO-26-2023",
   "q_no": 96,
   "context": null,
-  "question": "Select the most appropriate word to\nfill in the blank :\nAround 12 bands in colourful\ntook part in the Hornbill Carnival.",
+  "question": "Select the most appropriate word to fill in the blank :\nAround 12 bands in colourful took part in the Hornbill Carnival.",
   "options": {
    "A": "clothings",
    "B": "costumes",
@@ -2861,12 +2821,12 @@
   "paper": "Toxic-GS-SO-26-2023",
   "q_no": 97,
   "context": null,
-  "question": "Identify the correct meaning of the\nfollowing phrase :\nTo play ducks and drakes.",
+  "question": "Identify the correct meaning of the following phrase :\nTo play ducks and drakes.",
   "options": {
    "A": "To use recklessly",
    "B": "To change places",
    "C": "To be friendly",
-   "D": "To act cleverly SORFSL/TOX/24/58-A 20"
+   "D": "To act cleverly"
   },
   "answer": "A",
   "answer_text": null,
@@ -2890,7 +2850,7 @@
   "paper": "Toxic-GS-SO-26-2023",
   "q_no": 98,
   "context": null,
-  "question": "A person who is good at foreign\nlanguage is known as",
+  "question": "A person who is good at foreign language is known as",
   "options": {
    "A": "virtuoso",
    "B": "linguist",
@@ -2919,12 +2879,12 @@
   "paper": "Toxic-GS-SO-26-2023",
   "q_no": 99,
   "context": null,
-  "question": "Regional variations of a language is\ncalled\npidgin\n(lingua franca\ndialect\nmother tongue",
+  "question": "Regional variations of a language is called",
   "options": {
-   "A": "",
-   "B": "",
-   "C": "",
-   "D": ""
+   "A": "pidgin",
+   "B": "lingua franca",
+   "C": "dialect",
+   "D": "mother tongue"
   },
   "answer": "C",
   "answer_text": null,
@@ -2937,13 +2897,8 @@
   "subject": "",
   "topic": "",
   "subtopic": "",
-  "flags": [
-   "options_incomplete",
-   "options_repeat"
-  ],
-  "images": [
-   "images/APSC-Forensic-Scientific-Officer-2023-Toxic-GS-SO-26-2023/q099.webp"
-  ],
+  "flags": [],
+  "images": [],
   "in_site": true
  },
  {
@@ -2953,12 +2908,12 @@
   "paper": "Toxic-GS-SO-26-2023",
   "q_no": 100,
   "context": null,
-  "question": "Choose the option that best\nexpresses the meaning of the idiom\n'whistle in the dark'.",
+  "question": "Choose the option that best expresses the meaning of the idiom 'whistle in the dark'.\n(A) A ray of hope in the worst of time\n(B) See a ghost while dreaming",
   "options": {
-   "A": "A ray of hope in the worst of time",
-   "B": "See a ghost while dreaming",
-   "C": "Be blind and fall into a trap",
-   "D": "Pretend to be unafraid SORFSL/TOX/24/58-A 21 SORFSL/TOX/24/58-A 22 SORFSL/TOX/24/58-A 23 24T-110×4"
+   "A": "Be blind and fall into a trap",
+   "B": "Pretend to be unafraid",
+   "C": "SORFSL/TOX/24/58-A 21 [ P.T.O.",
+   "D": "SORFSL/TOX/24/58-A 23 24T-110×4"
   },
   "answer": "D",
   "answer_text": null,
@@ -2971,8 +2926,14 @@
   "subject": "",
   "topic": "",
   "subtopic": "",
-  "flags": [],
-  "images": [],
+  "flags": [
+   "match_unverified"
+  ],
+  "images": [
+   "images/APSC-Forensic-Scientific-Officer-2023-Toxic-GS-SO-26-2023/q100.webp",
+   "images/APSC-Forensic-Scientific-Officer-2023-Toxic-GS-SO-26-2023/q100-1.webp",
+   "images/APSC-Forensic-Scientific-Officer-2023-Toxic-GS-SO-26-2023/q100-2.webp"
+  ],
   "in_site": true
  }
 ]

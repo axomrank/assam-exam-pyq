@@ -1,17 +1,75 @@
 [
  {
+  "id": "APSC-Soil-Conservation-Ranger-2025-25-2025-SCR-QP-Botany-Q001",
+  "exam": "APSC-Soil-Conservation-Ranger",
+  "cycle": "2025",
+  "paper": "25-2025-SCR-QP-Botany",
+  "q_no": 1,
+  "context": null,
+  "question": "The movement of a gene from one linkage group to another is possible. The mechanism behind this is",
+  "options": {
+   "A": "inversion",
+   "B": "translocation",
+   "C": "duplication",
+   "D": "crossing-over"
+  },
+  "answer": "B",
+  "answer_text": null,
+  "answer_note": null,
+  "answer_source": "official_provisional_key",
+  "has_visual": false,
+  "text_source": "ocr",
+  "page": 2,
+  "series": "A",
+  "subject": "",
+  "topic": "",
+  "subtopic": "",
+  "flags": [],
+  "images": [],
+  "in_site": true
+ },
+ {
+  "id": "APSC-Soil-Conservation-Ranger-2025-25-2025-SCR-QP-Botany-Q002",
+  "exam": "APSC-Soil-Conservation-Ranger",
+  "cycle": "2025",
+  "paper": "25-2025-SCR-QP-Botany",
+  "q_no": 2,
+  "context": null,
+  "question": "The spindle fibres of a mitotic cell consist of",
+  "options": {
+   "A": "actin",
+   "B": "myosin",
+   "C": "collagen",
+   "D": "tubulin"
+  },
+  "answer": "D",
+  "answer_text": null,
+  "answer_note": null,
+  "answer_source": "official_provisional_key",
+  "has_visual": false,
+  "text_source": "ocr",
+  "page": 2,
+  "series": "A",
+  "subject": "",
+  "topic": "",
+  "subtopic": "",
+  "flags": [],
+  "images": [],
+  "in_site": true
+ },
+ {
   "id": "APSC-Soil-Conservation-Ranger-2025-25-2025-SCR-QP-Botany-Q003",
   "exam": "APSC-Soil-Conservation-Ranger",
   "cycle": "2025",
   "paper": "25-2025-SCR-QP-Botany",
   "q_no": 3,
   "context": null,
-  "question": "All questions carry equal marks.\nThe Answer-Sheet should be submitted to the Invigilator.\nDirections for giving the answers : Directions for answering questions have already been issued to the respective\ncandidates in the Instructions for marking in the OMR Answer-Sheet' along with the Admit Card and Specimen\nCopy of the OMR Answer-Sheet.\nExample:\nSuppose the following question is asked :\nThe capital of Bangladesh is",
+  "question": "Hydroxylamine causes mutation specifically by modifying",
   "options": {
-   "A": "Chennai",
-   "B": "London",
-   "C": "Dhaka, i.e., Dhaka, then the same should be marked on the Answer-Sheet by blackening the relevant circle with a Black/Blue ballpoint pen only as below :",
-   "D": "Dhubri You will have four alternatives in the Answer-Sheet for your response corresponding to each question of the Test SEAL Booklet as below: In the above illustration, if your chosen response is alternative"
+   "A": "cytosine to hydroxylamino-cytosin",
+   "B": "adenine to hypoxanthine",
+   "C": "guanine to xanthine",
+   "D": "thymine to 5-hydroxymethyl-uracil"
   },
   "answer": "A",
   "answer_text": null,
@@ -19,17 +77,13 @@
   "answer_source": "official_provisional_key",
   "has_visual": false,
   "text_source": "ocr",
-  "page": 1,
+  "page": 2,
   "series": "A",
   "subject": "",
   "topic": "",
   "subtopic": "",
-  "flags": [
-   "possibly_merged"
-  ],
-  "images": [
-   "images/APSC-Soil-Conservation-Ranger-2025-25-2025-SCR-QP-Botany/q003.webp"
-  ],
+  "flags": [],
+  "images": [],
   "in_site": true
  },
  {
@@ -39,12 +93,12 @@
   "paper": "25-2025-SCR-QP-Botany",
   "q_no": 4,
   "context": null,
-  "question": "The example shown above is the only correct method of answering.",
+  "question": "The interphase of a cell cycle is not associated with",
   "options": {
-   "A": "",
-   "B": "",
-   "C": "",
-   "D": ""
+   "A": "G1 phase",
+   "B": "S phase",
+   "C": "G2 phase",
+   "D": "M phase"
   },
   "answer": "D",
   "answer_text": null,
@@ -52,18 +106,13 @@
   "answer_source": "official_provisional_key",
   "has_visual": false,
   "text_source": "ocr",
-  "page": 1,
+  "page": 2,
   "series": "A",
   "subject": "",
   "topic": "",
   "subtopic": "",
-  "flags": [
-   "options_incomplete",
-   "options_repeat"
-  ],
-  "images": [
-   "images/APSC-Soil-Conservation-Ranger-2025-25-2025-SCR-QP-Botany/q004.webp"
-  ],
+  "flags": [],
+  "images": [],
   "in_site": true
  },
  {
@@ -76,7 +125,7 @@
   "question": "The cristae are",
   "options": {
    "A": "outer mitochondrial membrane",
-   "B": "structure within the mitochon- drial matrix",
+   "B": "structure within the mitochon-drial matrix",
    "C": "folded mitochondrial inner membrane",
    "D": "mitochondrial lumen"
   },
@@ -102,12 +151,12 @@
   "paper": "25-2025-SCR-QP-Botany",
   "q_no": 6,
   "context": null,
-  "question": "opening the Booklet. In case of any discrepancy, please report the same to the Invigilator.\nNo candidate shall be admitted to the Examination Hall/Room 20 minutes after the commencement of the\nexamination.",
+  "question": "The lysosomes are 'suicidal bags' of cell. This is because they",
   "options": {
-   "A": "",
-   "B": "",
-   "C": "",
-   "D": ""
+   "A": "cause autolysis when ruptured",
+   "B": "digest other cell organelles",
+   "C": "digest non-functional proteins",
+   "D": "contain digestive enzymes"
   },
   "answer": "A",
   "answer_text": null,
@@ -115,18 +164,13 @@
   "answer_source": "official_provisional_key",
   "has_visual": false,
   "text_source": "ocr",
-  "page": 1,
+  "page": 2,
   "series": "A",
   "subject": "",
   "topic": "",
   "subtopic": "",
-  "flags": [
-   "options_incomplete",
-   "options_repeat"
-  ],
-  "images": [
-   "images/APSC-Soil-Conservation-Ranger-2025-25-2025-SCR-QP-Botany/q006.webp"
-  ],
+  "flags": [],
+  "images": [],
   "in_site": true
  },
  {
@@ -136,12 +180,12 @@
   "paper": "25-2025-SCR-QP-Botany",
   "q_no": 7,
   "context": null,
-  "question": "No candidate shall leave the Examination Hall/Room without prior permission of the Supervisor/Invigilator. No\ncandidate shall be permitted to hand over his/her Answer-Sheet and leave the Examination Hall/Room before",
+  "question": "In case of incomplete dominance'",
   "options": {
-   "A": "",
-   "B": "",
-   "C": "",
-   "D": ""
+   "A": "both the gene products are expressed",
+   "B": "a new phenotype is developed from both the gene products",
+   "C": "recessive gene becomes dominant",
+   "D": "dominant gene supressed"
   },
   "answer": "B",
   "answer_text": null,
@@ -149,18 +193,13 @@
   "answer_source": "official_provisional_key",
   "has_visual": false,
   "text_source": "ocr",
-  "page": 1,
+  "page": 2,
   "series": "A",
   "subject": "",
   "topic": "",
   "subtopic": "",
-  "flags": [
-   "options_incomplete",
-   "options_repeat"
-  ],
-  "images": [
-   "images/APSC-Soil-Conservation-Ranger-2025-25-2025-SCR-QP-Botany/q007.webp"
-  ],
+  "flags": [],
+  "images": [],
   "in_site": true
  },
  {
@@ -170,12 +209,12 @@
   "paper": "25-2025-SCR-QP-Botany",
   "q_no": 8,
   "context": null,
-  "question": "expiry of the full time allotted for each paper.\nNo Mobile Phone, Electronic Communication Device, etc., are allowed to be carried inside the Examination Hall/\nRoom by the candidates. Any Mobile Phone, Electronic Communication Device, etc., found in possession of the",
+  "question": "Example of industrial melanism in peppered moth is a classic case of",
   "options": {
-   "A": "",
-   "B": "",
-   "C": "",
-   "D": ""
+   "A": "mutation pressure",
+   "B": "gene flow",
+   "C": "directional selection",
+   "D": "genetic drift"
   },
   "answer": "C",
   "answer_text": null,
@@ -183,18 +222,13 @@
   "answer_source": "official_provisional_key",
   "has_visual": false,
   "text_source": "ocr",
-  "page": 1,
+  "page": 2,
   "series": "A",
   "subject": "",
   "topic": "",
   "subtopic": "",
-  "flags": [
-   "options_incomplete",
-   "options_repeat"
-  ],
-  "images": [
-   "images/APSC-Soil-Conservation-Ranger-2025-25-2025-SCR-QP-Botany/q008.webp"
-  ],
+  "flags": [],
+  "images": [],
   "in_site": true
  },
  {
@@ -204,12 +238,12 @@
   "paper": "25-2025-SCR-QP-Botany",
   "q_no": 9,
   "context": null,
-  "question": "candidate inside the Examination Hall/Room, even if on off mode, shall be liable for confiscation.\nNo candidate shall have in his/her possession inside the Examination Hall/Room any book, notebook or loose",
+  "question": "Cellulose is a complex polysac-charide made up of repeating units of",
   "options": {
-   "A": "",
-   "B": "",
-   "C": "",
-   "D": ""
+   "A": "α-D-glucose",
+   "B": "β-D-glucose",
+   "C": "fructose",
+   "D": "galactose"
   },
   "answer": "B",
   "answer_text": null,
@@ -217,18 +251,13 @@
   "answer_source": "official_provisional_key",
   "has_visual": false,
   "text_source": "ocr",
-  "page": 1,
+  "page": 3,
   "series": "A",
   "subject": "",
   "topic": "",
   "subtopic": "",
-  "flags": [
-   "options_incomplete",
-   "options_repeat"
-  ],
-  "images": [
-   "images/APSC-Soil-Conservation-Ranger-2025-25-2025-SCR-QP-Botany/q009.webp"
-  ],
+  "flags": [],
+  "images": [],
   "in_site": true
  },
  {
@@ -238,12 +267,12 @@
   "paper": "25-2025-SCR-QP-Botany",
   "q_no": 10,
   "context": null,
-  "question": "paper, except his/her Admission Certificate and other connected papers permitted by the Commission.\nComplete silence must be observed in the Examination Hall/Room. No candidate shall copy from the paper of",
+  "question": "The first mutant discovered by Morgan in Drosophila had",
   "options": {
-   "A": "",
-   "B": "",
-   "C": "",
-   "D": ""
+   "A": "vestigial wing",
+   "B": "white eye",
+   "C": "curly wing",
+   "D": "yellow body"
   },
   "answer": "B",
   "answer_text": null,
@@ -251,18 +280,13 @@
   "answer_source": "official_provisional_key",
   "has_visual": false,
   "text_source": "ocr",
-  "page": 1,
+  "page": 3,
   "series": "A",
   "subject": "",
   "topic": "",
   "subtopic": "",
-  "flags": [
-   "options_incomplete",
-   "options_repeat"
-  ],
-  "images": [
-   "images/APSC-Soil-Conservation-Ranger-2025-25-2025-SCR-QP-Botany/q010.webp"
-  ],
+  "flags": [],
+  "images": [],
   "in_site": true
  },
  {
@@ -272,12 +296,12 @@
   "paper": "25-2025-SCR-QP-Botany",
   "q_no": 11,
   "context": null,
-  "question": "to obtain irregular assistance of any kind.",
+  "question": "Independent assortment of genes takes place because of chromosomal orientation during",
   "options": {
-   "A": "",
-   "B": "",
-   "C": "",
-   "D": ""
+   "A": "M phase of mitosis",
+   "B": "M phase I of meiosis",
+   "C": "M phase II of meiosis",
+   "D": "All of the above"
   },
   "answer": "B",
   "answer_text": null,
@@ -285,18 +309,13 @@
   "answer_source": "official_provisional_key",
   "has_visual": false,
   "text_source": "ocr",
-  "page": 1,
+  "page": 3,
   "series": "A",
   "subject": "",
   "topic": "",
   "subtopic": "",
-  "flags": [
-   "options_incomplete",
-   "options_repeat"
-  ],
-  "images": [
-   "images/APSC-Soil-Conservation-Ranger-2025-25-2025-SCR-QP-Botany/q011.webp"
-  ],
+  "flags": [],
+  "images": [],
   "in_site": true
  },
  {
@@ -306,12 +325,12 @@
   "paper": "25-2025-SCR-QP-Botany",
   "q_no": 12,
   "context": null,
-  "question": "This Test Booklet can be carried with you after answering the questions in the prescribed Answer-Sheet.",
+  "question": "In photorespiration, the enzyme Rubisco fixes",
   "options": {
-   "A": "",
-   "B": "",
-   "C": "",
-   "D": ""
+   "A": "only CO2",
+   "B": "both CO2 and O2",
+   "C": "only O2",
+   "D": "None of the above"
   },
   "answer": "C",
   "answer_text": null,
@@ -319,18 +338,13 @@
   "answer_source": "official_provisional_key",
   "has_visual": false,
   "text_source": "ocr",
-  "page": 1,
+  "page": 3,
   "series": "A",
   "subject": "",
   "topic": "",
   "subtopic": "",
-  "flags": [
-   "options_incomplete",
-   "options_repeat"
-  ],
-  "images": [
-   "images/APSC-Soil-Conservation-Ranger-2025-25-2025-SCR-QP-Botany/q012.webp"
-  ],
+  "flags": [],
+  "images": [],
   "in_site": true
  },
  {
@@ -340,12 +354,12 @@
   "paper": "25-2025-SCR-QP-Botany",
   "q_no": 13,
   "context": null,
-  "question": "Noncompliance with any of the above instructions will render a candidate liable to penalty as may be deemed fit.\nNo rough work is to be done on the OMR Answer-Sheet. You can do the rough work on the space provided in the\nTest Booklet.\nN.B. : There will be negative marking @ O·25 per 1 (one) mark against each wrong answer.\n/80-A\t[ No. of Questions : 100 (?)\n1. The movement of a gene from one\nlinkage group to another is possible.\nThe mechanism behind this is\n(A) inversion\n(translocation\n)duplication\n(D) crossing-over\n2. The spindle fibres of a mitotic cell\nconsist of\n(?) actin\nmyosin\n(?) collagen\ntubulin\n3. Hydroxylamine causes mutation\nspecifically by modifying\n(A) cytosine to hydroxylamino-\ncytosin\n(B) adenine to hypoxanthine\n(C) guanine to xanthine\n(D) thymine to 5-hydroxymethyl-\nuracil\n4. The interphase of a cell cycle is not\nassociated with\n(A) G1 phase\nS phase\n(C) G2 phase\n(?) M phase\nBTNY/CSR/03/26/80-A\t2\n5. The cristae are\n(A) outer mitochondrial membrane\n(B) structure within the mitochon-\ndrial matrix\n(C) folded mitochondrial inner\nmembrane\n(D) mitochondrial lumen\n6. The lysosomes are 'suicidal bags' of\ncell. This is because they\n(A) cause autolysis when ruptured\n(B) digest other cell organelles\n(?) digest non-functional proteins\n(D) contain digestive enzymes\n7. In case of incomplete dominance'\n(A) both the gene products are\nexpressed\n(B) a new phenotype is developed\nfrom both the gene products\nrecessive gene becomes\ndominant\n(D) dominant gene supressed\n8. Example of industrial melanism in\npeppered moth is a classic case of\n(A) mutation pressure\ngene flow\n(C) directional selection\ngenetic drift\n9. Cellulose is a complex polysac-\ncharide made up of repeating units\nof\n(A) α-D-glucose\n(β-D-glucose\n)fructose\n(D) galactose\n10. The first mutant discovered by\nMorgan in Drosophila had\n(A) vestigial wing\nwhite eye\ncurly wing\n(?) yellow body\n11. Independent assortment of genes\ntakes place because of chromosomal\norientation during\n(A) M phase of mitosis\n(M phase I of meiosis\n(C) M phase II of meiosis\n(D) All of the above\n12. In photorespiration, the enzyme\nRubisco fixes",
+  "question": "During oxidative decarboxylation of pyruvate, which molecules are produced?",
   "options": {
-   "A": "only CO2",
-   "B": "both CO2 and O2",
-   "C": "only O2",
-   "D": "None of the above BTNY/CSR/03/26/80-A 3"
+   "A": "Acetyl CoA + CO2 + NADH",
+   "B": "Acetyl CoA + ATP + FADH2",
+   "C": "Acetyl CoA + CO2 + FADH2",
+   "D": "Pyruvate + CO2 + ATP"
   },
   "answer": "A",
   "answer_text": null,
@@ -353,20 +367,13 @@
   "answer_source": "official_provisional_key",
   "has_visual": false,
   "text_source": "ocr",
-  "page": 1,
+  "page": 3,
   "series": "A",
   "subject": "",
   "topic": "",
   "subtopic": "",
-  "flags": [
-   "possibly_merged"
-  ],
-  "images": [
-   "images/APSC-Soil-Conservation-Ranger-2025-25-2025-SCR-QP-Botany/q013.webp",
-   "images/APSC-Soil-Conservation-Ranger-2025-25-2025-SCR-QP-Botany/q013-1.webp",
-   "images/APSC-Soil-Conservation-Ranger-2025-25-2025-SCR-QP-Botany/q013-2.webp",
-   "images/APSC-Soil-Conservation-Ranger-2025-25-2025-SCR-QP-Botany/q013-3.webp"
-  ],
+  "flags": [],
+  "images": [],
   "in_site": true
  },
  {
@@ -376,7 +383,7 @@
   "paper": "25-2025-SCR-QP-Botany",
   "q_no": 14,
   "context": null,
-  "question": "High auxin to cytokinin ratio\nfavours",
+  "question": "High auxin to cytokinin ratio favours",
   "options": {
    "A": "root formation",
    "B": "shoot formation",
@@ -405,7 +412,7 @@
   "paper": "25-2025-SCR-QP-Botany",
   "q_no": 15,
   "context": null,
-  "question": "Which of the following is not a\nday-neutral plant?",
+  "question": "Which of the following is not a day-neutral plant?",
   "options": {
    "A": "Cotton",
    "B": "Soybean",
@@ -434,7 +441,7 @@
   "paper": "25-2025-SCR-QP-Botany",
   "q_no": 16,
   "context": null,
-  "question": "In potato tuber, the small white dots\nvisible on the surface are",
+  "question": "In potato tuber, the small white dots visible on the surface are",
   "options": {
    "A": "stomata",
    "B": "nodes",
@@ -463,7 +470,7 @@
   "paper": "25-2025-SCR-QP-Botany",
   "q_no": 17,
   "context": null,
-  "question": "Thermus aquaticus is important in\nbiotechnology because it provides",
+  "question": "Thermus aquaticus is important in biotechnology because it provides",
   "options": {
    "A": "ribosomes",
    "B": "DNA polymerase",
@@ -495,7 +502,7 @@
   "question": "Histone protein plays a role in",
   "options": {
    "A": "spindle formation",
-   "B": "DNA packaging",
+   "B": "NA packaging",
    "C": "cytokinesis",
    "D": "kinetochore attachment"
   },
@@ -521,7 +528,7 @@
   "paper": "25-2025-SCR-QP-Botany",
   "q_no": 19,
   "context": null,
-  "question": "Which of the following is an example\nof distant hybridization?",
+  "question": "Which of the following is an example of distant hybridization?",
   "options": {
    "A": "Triticum aestivum × Triticum durum",
    "B": "Triticum aestivum × Aegilops squarrosa",
@@ -550,12 +557,12 @@
   "paper": "25-2025-SCR-QP-Botany",
   "q_no": 20,
   "context": null,
-  "question": "Which of the following is useful to\nfind out genotype of an unknown\nparent?",
+  "question": "Which of the following is useful to find out genotype of an unknown parent?",
   "options": {
    "A": "Backcross",
    "B": "Test cross",
    "C": "Monohybrid test cross",
-   "D": "Recessive cross BTNY/CSR/03/26/80-A"
+   "D": "Recessive cross"
   },
   "answer": "B",
   "answer_text": null,
@@ -579,7 +586,7 @@
   "paper": "25-2025-SCR-QP-Botany",
   "q_no": 21,
   "context": null,
-  "question": "Which of the following is correct in\ncase of dihybrid test cross?",
+  "question": "Which of the following is correct in case of dihybrid test cross?",
   "options": {
    "A": "9:3:3:1",
    "B": "2:2:2:2",
@@ -608,7 +615,7 @@
   "paper": "25-2025-SCR-QP-Botany",
   "q_no": 22,
   "context": null,
-  "question": "The mutation that arises in absence\nof a known mutagen is called",
+  "question": "The mutation that arises in absence of a known mutagen is called",
   "options": {
    "A": "fused mutation",
    "B": "induced mutation",
@@ -637,7 +644,7 @@
   "paper": "25-2025-SCR-QP-Botany",
   "q_no": 23,
   "context": null,
-  "question": "In Drosophila, sometimes X chromo-\nsome is attached to one another\nand becomes (XX). They always\nsegregate together. Some flies thus\ncontain a set of attached X\nchromosomes plus Y chromosome.\nThe sex of such fly will be",
+  "question": "In Drosophila, sometimes X chromo-some is attached to one another and becomes (XX). They always segregate together. Some flies thus contain a set of attached X chromosomes plus Y chromosome. The sex of such fly will be",
   "options": {
    "A": "male",
    "B": "female",
@@ -666,7 +673,7 @@
   "paper": "25-2025-SCR-QP-Botany",
   "q_no": 24,
   "context": null,
-  "question": "The classical theory of ecological\nsuccession can be explained by",
+  "question": "The classical theory of ecological succession can be explained by",
   "options": {
    "A": "random colonization model",
    "B": "tolerance model",
@@ -695,12 +702,12 @@
   "paper": "25-2025-SCR-QP-Botany",
   "q_no": 25,
   "context": null,
-  "question": "Colchicine arrests mitosis at\nprophase\nmetaphase\nanaphase\ntelophase",
+  "question": "Colchicine arrests mitosis at",
   "options": {
-   "A": "",
-   "B": "",
-   "C": "",
-   "D": ""
+   "A": "prophase",
+   "B": "metaphase",
+   "C": "anaphase",
+   "D": "telophase"
   },
   "answer": "B",
   "answer_text": null,
@@ -713,13 +720,8 @@
   "subject": "",
   "topic": "",
   "subtopic": "",
-  "flags": [
-   "options_incomplete",
-   "options_repeat"
-  ],
-  "images": [
-   "images/APSC-Soil-Conservation-Ranger-2025-25-2025-SCR-QP-Botany/q025.webp"
-  ],
+  "flags": [],
+  "images": [],
   "in_site": true
  },
  {
@@ -729,7 +731,7 @@
   "paper": "25-2025-SCR-QP-Botany",
   "q_no": 26,
   "context": null,
-  "question": "The age-area hypothesis assumes\nthat",
+  "question": "The age-area hypothesis assumes that",
   "options": {
    "A": "all species have different rates of dispersal",
    "B": "all species have the same rate of dispersal",
@@ -758,7 +760,7 @@
   "paper": "25-2025-SCR-QP-Botany",
   "q_no": 27,
   "context": null,
-  "question": "Which enzyme is primarily involved\nin mobilizing stored food in\ngerminating seeds?",
+  "question": "Which enzyme is primarily involved in mobilizing stored food in germinating seeds?",
   "options": {
    "A": "Amylase",
    "B": "Protease",
@@ -787,12 +789,12 @@
   "paper": "25-2025-SCR-QP-Botany",
   "q_no": 28,
   "context": null,
-  "question": "The peninsular India has highest\ndiversity in endemic plants. The\nmost appropriate explanation for\nthis is",
+  "question": "The peninsular India has highest diversity in endemic plants. The most appropriate explanation for this is",
   "options": {
    "A": "Western Ghat is a part of peninsular India",
    "B": "the disturbance is less in peninsular India",
    "C": "unique and diverse habitats are common in peninsular India",
-   "D": "the disturbance is very high in peninsular India BTNY/CSR/03/26/80-A"
+   "D": "the disturbance is very high in peninsular India"
   },
   "answer": "C",
   "answer_text": null,
@@ -816,7 +818,7 @@
   "paper": "25-2025-SCR-QP-Botany",
   "q_no": 29,
   "context": null,
-  "question": "Which of the following exclusively\ncomes from mother to child?",
+  "question": "Which of the following exclusively comes from mother to child?",
   "options": {
    "A": "X chromosome",
    "B": "Y chromosome",
@@ -845,7 +847,7 @@
   "paper": "25-2025-SCR-QP-Botany",
   "q_no": 30,
   "context": null,
-  "question": "Geographically isolated populations\nare known as",
+  "question": "Geographically isolated populations are known as",
   "options": {
    "A": "sympatric population",
    "B": "parapatric population",
@@ -903,10 +905,10 @@
   "paper": "25-2025-SCR-QP-Botany",
   "q_no": 32,
   "context": null,
-  "question": "The theory of tolerance in\nphytogeography is",
+  "question": "The theory of tolerance in phytogeography is",
   "options": {
    "A": "based on macro-distribution of plants",
-   "B": "based on macro- and micro- distributions of plants",
+   "B": "based on macro- and micro-distributions of plants",
    "C": "based on micro-distribution of plants",
    "D": "None of the above"
   },
@@ -932,7 +934,7 @@
   "paper": "25-2025-SCR-QP-Botany",
   "q_no": 33,
   "context": null,
-  "question": "Which of the following is not a\nterrestrial food chain?",
+  "question": "Which of the following is not a terrestrial food chain?",
   "options": {
    "A": "Oak tree → Aphids → Spiders → Small birds → Hawk",
    "B": "Phytoplankton → Zooplankton → Predator insects → Stork → Kingfisher",
@@ -961,7 +963,7 @@
   "paper": "25-2025-SCR-QP-Botany",
   "q_no": 34,
   "context": null,
-  "question": "The State that has the lowest\npercentage of its geographical area\nunder forest is",
+  "question": "The State that has the lowest percentage of its geographical area under forest is",
   "options": {
    "A": "Manipur",
    "B": "Meghalaya",
@@ -1019,13 +1021,8 @@
   "paper": "25-2025-SCR-QP-Botany",
   "q_no": 36,
   "context": null,
-  "question": "How many ATP molecules are\nrequired to reduce one molecule of\nN2 to NH3 by nitrogenase?\n2\n8\n16\nBTNY/CSR/03/26/80-A\t6",
-  "options": {
-   "A": "",
-   "B": "",
-   "C": "",
-   "D": ""
-  },
+  "question": "How many ATP molecules are required to reduce one molecule of N2 to NH3 by nitrogenase?\n(A) 2\n(B) 8 ) 16",
+  "options": {},
   "answer": "C",
   "answer_text": null,
   "answer_note": null,
@@ -1038,8 +1035,7 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete",
-   "options_repeat"
+   "options_incomplete"
   ],
   "images": [
    "images/APSC-Soil-Conservation-Ranger-2025-25-2025-SCR-QP-Botany/q036.webp"
@@ -1053,12 +1049,12 @@
   "paper": "25-2025-SCR-QP-Botany",
   "q_no": 37,
   "context": null,
-  "question": "In nitrogenase-catalyzed reduction\nof N2 to NH3, the electrons required\nfor the reaction are primarily\nsupplied by\nNAD+ and FAD\nferredoxin\nATP directly\ncytochrome C.",
+  "question": "In nitrogenase-catalyzed reduction of N2 to NH3, the electrons required for the reaction are primarily supplied by",
   "options": {
-   "A": "",
-   "B": "",
-   "C": "",
-   "D": ""
+   "A": "NAD+ and FAD",
+   "B": "ferredoxin",
+   "C": "ATP directly",
+   "D": "cytochrome C."
   },
   "answer": "B",
   "answer_text": null,
@@ -1071,13 +1067,8 @@
   "subject": "",
   "topic": "",
   "subtopic": "",
-  "flags": [
-   "options_incomplete",
-   "options_repeat"
-  ],
-  "images": [
-   "images/APSC-Soil-Conservation-Ranger-2025-25-2025-SCR-QP-Botany/q037.webp"
-  ],
+  "flags": [],
+  "images": [],
   "in_site": true
  },
  {
@@ -1087,7 +1078,7 @@
   "paper": "25-2025-SCR-QP-Botany",
   "q_no": 38,
   "context": null,
-  "question": "Okazaki fragments are formed\nduring replication of",
+  "question": "Okazaki fragments are formed during replication of",
   "options": {
    "A": "leading strand",
    "B": "lagging strand",
@@ -1116,7 +1107,7 @@
   "paper": "25-2025-SCR-QP-Botany",
   "q_no": 39,
   "context": null,
-  "question": "The experiment which proved\nsemiconservative replication of DNA\nwas conducted by",
+  "question": "The experiment which proved semiconservative replication of DNA was conducted by",
   "options": {
    "A": "Hershey and Chase",
    "B": "Griffith",
@@ -1145,7 +1136,7 @@
   "paper": "25-2025-SCR-QP-Botany",
   "q_no": 40,
   "context": null,
-  "question": "Which shade tree is known for\nnitrogen fixation and soil fertility\nimprovement in tea gardens?",
+  "question": "Which shade tree is known for nitrogen fixation and soil fertility improvement in tea gardens?",
   "options": {
    "A": "Grevillea robusta",
    "B": "Albizia lebbeck",
@@ -1174,12 +1165,12 @@
   "paper": "25-2025-SCR-QP-Botany",
   "q_no": 41,
   "context": null,
-  "question": "Which statement is correct regarding\nxylem and phloem development?\n)Protoxylem matures after\nmetaxylem.\nProtophloem matures before\nmetaphloem.\nMetaxylem is formed before\nprotoxylem.\nProtophloem and metaphloem\nmature simultaneously.",
+  "question": "Which statement is correct regarding xylem and phloem development?",
   "options": {
-   "A": "",
-   "B": "",
-   "C": "",
-   "D": ""
+   "A": "Protoxylem matures after metaxylem.",
+   "B": "Protophloem matures before metaphloem.",
+   "C": "Metaxylem is formed before protoxylem.",
+   "D": "Protophloem and metaphloem mature simultaneously."
   },
   "answer": "B",
   "answer_text": null,
@@ -1192,13 +1183,8 @@
   "subject": "",
   "topic": "",
   "subtopic": "",
-  "flags": [
-   "options_incomplete",
-   "options_repeat"
-  ],
-  "images": [
-   "images/APSC-Soil-Conservation-Ranger-2025-25-2025-SCR-QP-Botany/q041.webp"
-  ],
+  "flags": [],
+  "images": [],
   "in_site": true
  },
  {
@@ -1208,7 +1194,7 @@
   "paper": "25-2025-SCR-QP-Botany",
   "q_no": 42,
   "context": null,
-  "question": "Bicollateral vascular bundles are\nfound in",
+  "question": "Bicollateral vascular bundles are found in",
   "options": {
    "A": "sunflower",
    "B": "Cucurbita",
@@ -1266,12 +1252,12 @@
   "paper": "25-2025-SCR-QP-Botany",
   "q_no": 44,
   "context": null,
-  "question": "Black tea is an excellent beverage,\nhowever, it also contains anti-\nnutritional component, namely",
+  "question": "Black tea is an excellent beverage, however, it also contains anti-nutritional component, namely",
   "options": {
    "A": "tannin",
-   "B": "alcohol",
+   "B": "lcohol",
    "C": "phytate",
-   "D": "sugar BTNY/CSR/03/26/80-A 7"
+   "D": "sugar"
   },
   "answer": "A",
   "answer_text": null,
@@ -1295,7 +1281,7 @@
   "paper": "25-2025-SCR-QP-Botany",
   "q_no": 45,
   "context": null,
-  "question": "Which traditional fermented alcoholic\nbeverage conferred 'geographical\nindication tag'?",
+  "question": "Which traditional fermented alcoholic beverage conferred 'geographical indication tag'?",
   "options": {
    "A": "Judima",
    "B": "Xaj pani",
@@ -1324,7 +1310,7 @@
   "paper": "25-2025-SCR-QP-Botany",
   "q_no": 46,
   "context": null,
-  "question": "The most appropriate method for\nbreeding of 'self-pollinated crop' is",
+  "question": "The most appropriate method for breeding of 'self-pollinated crop' is",
   "options": {
    "A": "bulk breeding",
    "B": "mass selection",
@@ -1353,7 +1339,7 @@
   "paper": "25-2025-SCR-QP-Botany",
   "q_no": 47,
   "context": null,
-  "question": "The visible spectrum of light used\nby plants is",
+  "question": "The visible spectrum of light used by plants is",
   "options": {
    "A": "200-800 nm",
    "B": "100-300 nm",
@@ -1382,7 +1368,7 @@
   "paper": "25-2025-SCR-QP-Botany",
   "q_no": 48,
   "context": null,
-  "question": "The concentration of certain\nchemicals, such as DDT, in higher\ntrophic levels of an ecosystem is\nknown as",
+  "question": "The concentration of certain chemicals, such as DDT, in higher trophic levels of an ecosystem is known as",
   "options": {
    "A": "eutrophication",
    "B": "biomagnification",
@@ -1440,12 +1426,12 @@
   "paper": "25-2025-SCR-QP-Botany",
   "q_no": 50,
   "context": null,
-  "question": "Rice inflorescence is known as\nradicle\nspikelet\npanicle\near",
+  "question": "Rice inflorescence is known as",
   "options": {
-   "A": "",
-   "B": "",
-   "C": "",
-   "D": ""
+   "A": "radicle",
+   "B": "spikelet",
+   "C": "panicle",
+   "D": "ear"
   },
   "answer": "B",
   "answer_text": null,
@@ -1458,13 +1444,8 @@
   "subject": "",
   "topic": "",
   "subtopic": "",
-  "flags": [
-   "options_incomplete",
-   "options_repeat"
-  ],
-  "images": [
-   "images/APSC-Soil-Conservation-Ranger-2025-25-2025-SCR-QP-Botany/q050.webp"
-  ],
+  "flags": [],
+  "images": [],
   "in_site": true
  },
  {
@@ -1474,12 +1455,12 @@
   "paper": "25-2025-SCR-QP-Botany",
   "q_no": 51,
   "context": null,
-  "question": "Which region of India is known as\n'home of primitive flowering plant'?\nEastern Himalaya\neccan Peninsula\nWestern Ghat\nGangetic Plains",
+  "question": "Which region of India is known as 'home of primitive flowering plant'?",
   "options": {
-   "A": "",
-   "B": "",
-   "C": "",
-   "D": ""
+   "A": "Eastern Himalaya",
+   "B": "eccan Peninsula",
+   "C": "Western Ghat",
+   "D": "Gangetic Plains"
   },
   "answer": "A",
   "answer_text": null,
@@ -1492,13 +1473,8 @@
   "subject": "",
   "topic": "",
   "subtopic": "",
-  "flags": [
-   "options_incomplete",
-   "options_repeat"
-  ],
-  "images": [
-   "images/APSC-Soil-Conservation-Ranger-2025-25-2025-SCR-QP-Botany/q051.webp"
-  ],
+  "flags": [],
+  "images": [],
   "in_site": true
  },
  {
@@ -1508,12 +1484,12 @@
   "paper": "25-2025-SCR-QP-Botany",
   "q_no": 52,
   "context": null,
-  "question": "Which of the following is/are\nattribute(s) of a community?\nNumber of species\nRelative abundance\nPrimary structure\nAll of the above\nBTNY/CSR/03/26/80-A",
+  "question": "Which of the following is/are attribute(s) of a community?",
   "options": {
-   "A": "",
-   "B": "",
-   "C": "",
-   "D": ""
+   "A": "Number of species",
+   "B": "Relative abundance",
+   "C": "Primary structure",
+   "D": "All of the above"
   },
   "answer": "D",
   "answer_text": null,
@@ -1526,13 +1502,8 @@
   "subject": "",
   "topic": "",
   "subtopic": "",
-  "flags": [
-   "options_incomplete",
-   "options_repeat"
-  ],
-  "images": [
-   "images/APSC-Soil-Conservation-Ranger-2025-25-2025-SCR-QP-Botany/q052.webp"
-  ],
+  "flags": [],
+  "images": [],
   "in_site": true
  },
  {
@@ -1542,12 +1513,12 @@
   "paper": "25-2025-SCR-QP-Botany",
   "q_no": 53,
   "context": null,
-  "question": "Cotton fibres are separated from\nseeds by means of.\nspinning\nginning\nretting\n(D)All of the above",
+  "question": "Cotton fibres are separated from seeds by means of.",
   "options": {
-   "A": "",
-   "B": "",
-   "C": "",
-   "D": ""
+   "A": "spinning",
+   "B": "ginning",
+   "C": "retting",
+   "D": "All of the above"
   },
   "answer": "B",
   "answer_text": null,
@@ -1560,13 +1531,8 @@
   "subject": "",
   "topic": "",
   "subtopic": "",
-  "flags": [
-   "options_incomplete",
-   "options_repeat"
-  ],
-  "images": [
-   "images/APSC-Soil-Conservation-Ranger-2025-25-2025-SCR-QP-Botany/q053.webp"
-  ],
+  "flags": [],
+  "images": [],
   "in_site": true
  },
  {
@@ -1605,7 +1571,7 @@
   "paper": "25-2025-SCR-QP-Botany",
   "q_no": 55,
   "context": null,
-  "question": "Which of the following is a highly\nproductive ecosystem, if considered\nglobally?",
+  "question": "Which of the following is a highly productive ecosystem, if considered globally?",
   "options": {
    "A": "Tropical rain forest ecosystem",
    "B": "Sub-tropical rain forest ecosystem",
@@ -1634,10 +1600,10 @@
   "paper": "25-2025-SCR-QP-Botany",
   "q_no": 56,
   "context": null,
-  "question": "The theory of chemical evolution of\nlife was first proposed by",
+  "question": "The theory of chemical evolution of life was first proposed by",
   "options": {
    "A": "Miller and Urey",
-   "B": "A. I. Oparin",
+   "B": "I. Oparin",
    "C": "Sydney Fox",
    "D": "None of them"
   },
@@ -1663,7 +1629,7 @@
   "paper": "25-2025-SCR-QP-Botany",
   "q_no": 57,
   "context": null,
-  "question": "Which of the following soil water\nfractions is most strongly influenced\nby matric potential?",
+  "question": "Which of the following soil water fractions is most strongly influenced by matric potential?",
   "options": {
    "A": "Gravitational water",
    "B": "Hygroscopic water",
@@ -1721,7 +1687,7 @@
   "paper": "25-2025-SCR-QP-Botany",
   "q_no": 59,
   "context": null,
-  "question": "Recapitulation theory was proposed\nby",
+  "question": "Recapitulation theory was proposed by",
   "options": {
    "A": "Weismann",
    "B": "Haeckel",
@@ -1750,12 +1716,12 @@
   "paper": "25-2025-SCR-QP-Botany",
   "q_no": 60,
   "context": null,
-  "question": "Which of the following is not\nproperly associated with plants?",
+  "question": "Which of the following is not properly associated with plants?",
   "options": {
    "A": "Cell wall",
    "B": "Sexual reproduction",
    "C": "Hox genes",
-   "D": "None of the above BTNY/CSR/03/26/80-A"
+   "D": "None of the above"
   },
   "answer": "C",
   "answer_text": null,
@@ -1779,7 +1745,7 @@
   "paper": "25-2025-SCR-QP-Botany",
   "q_no": 61,
   "context": null,
-  "question": "The rapid thigmonastic movement\nin Mimosa pudica is due to",
+  "question": "The rapid thigmonastic movement in Mimosa pudica is due to",
   "options": {
    "A": "cell division at the pulvinous",
    "B": "turgor changes in motor cells",
@@ -1808,7 +1774,7 @@
   "paper": "25-2025-SCR-QP-Botany",
   "q_no": 62,
   "context": null,
-  "question": "Which of the following statements\ncorrectly describes Cuscuta?",
+  "question": "Which of the following statements correctly describes Cuscuta?",
   "options": {
    "A": "It is a green, photosynthetic epiphyte.",
    "B": "It is a leafless holoparasite.",
@@ -1837,12 +1803,12 @@
   "paper": "25-2025-SCR-QP-Botany",
   "q_no": 63,
   "context": null,
-  "question": "The geological periods of Paleozoic\nEra in order from oldest to the\nyoungest are",
+  "question": "The geological periods of Paleozoic Era in order from oldest to the youngest are",
   "options": {
    "A": "Cambrian, Ordovician, Silurian, Devonian, Carboniferous, Permian",
    "B": "Silurian, Cambrian, Devonian, Carboniferous, Permian, Ordovician",
-   "C": "Devonian, Cambrian, Ordo- vician, Silurian, Permian, Carboniferous",
-   "D": "Cambrian, Silurian, Ordovician, Devonian, Permian, Carbo- niferous"
+   "C": "Devonian, Cambrian, Ordo-vician, Silurian, Permian, Carboniferous",
+   "D": "Cambrian, Silurian, Ordovician, Devonian, Permian, Carbo-niferous"
   },
   "answer": "A",
   "answer_text": null,
@@ -1866,7 +1832,7 @@
   "paper": "25-2025-SCR-QP-Botany",
   "q_no": 64,
   "context": null,
-  "question": "The 'Age of Ferns' in the geological\ntimescale refers to which period?",
+  "question": "The 'Age of Ferns' in the geological timescale refers to which period?",
   "options": {
    "A": "Paleozoic",
    "B": "Mesozoic",
@@ -1895,7 +1861,7 @@
   "paper": "25-2025-SCR-QP-Botany",
   "q_no": 65,
   "context": null,
-  "question": "A drug which reduces high blood\npressure is obtained from",
+  "question": "A drug which reduces high blood pressure is obtained from",
   "options": {
    "A": "Solanum nigrum",
    "B": "Rauvolfia serpentina",
@@ -1924,7 +1890,7 @@
   "paper": "25-2025-SCR-QP-Botany",
   "q_no": 66,
   "context": null,
-  "question": "Which of the following is considered\nas living linking species between\nreptiles and mammals?",
+  "question": "Which of the following is considered as living linking species between reptiles and mammals?",
   "options": {
    "A": "Ichthyostega",
    "B": "Archaeopteryx",
@@ -1953,12 +1919,12 @@
   "paper": "25-2025-SCR-QP-Botany",
   "q_no": 67,
   "context": null,
-  "question": "In a Gram staining procedure, if\ncrystal violet is omitted, cells will\nappear after counterstaining as",
+  "question": "In a Gram staining procedure, if crystal violet is omitted, cells will appear after counterstaining as",
   "options": {
-   "A": "gram-positive → purple; gram- negative → pink",
-   "B": "both gram-positive and gram- negative → pink",
-   "C": "both gram-positive and gram- negative → purple",
-   "D": "both gram-positive and gram- negative → colourless BTNY/CSR/03/26/80-A 10"
+   "A": "gram-positive → purple; gram-negative → pink",
+   "B": "both gram-positive and gram-negative → pink",
+   "C": "both gram-positive and gram-negative → purple",
+   "D": "both gram-positive and gram-negative → colourless"
   },
   "answer": "B",
   "answer_text": null,
@@ -1982,12 +1948,12 @@
   "paper": "25-2025-SCR-QP-Botany",
   "q_no": 68,
   "context": null,
-  "question": "The mordant in Gram staining is\n(safranin\n(alcohol\niodine\nmalachite green",
+  "question": "The mordant in Gram staining is",
   "options": {
-   "A": "",
-   "B": "",
-   "C": "",
-   "D": ""
+   "A": "safranin",
+   "B": "lcohol",
+   "C": "iodine",
+   "D": "malachite green"
   },
   "answer": "C",
   "answer_text": null,
@@ -2000,13 +1966,8 @@
   "subject": "",
   "topic": "",
   "subtopic": "",
-  "flags": [
-   "options_incomplete",
-   "options_repeat"
-  ],
-  "images": [
-   "images/APSC-Soil-Conservation-Ranger-2025-25-2025-SCR-QP-Botany/q068.webp"
-  ],
+  "flags": [],
+  "images": [],
   "in_site": true
  },
  {
@@ -2016,7 +1977,7 @@
   "paper": "25-2025-SCR-QP-Botany",
   "q_no": 69,
   "context": null,
-  "question": "Which codon serves as the universal\nstart codon in eukaryotes and\nprokaryotes?",
+  "question": "Which codon serves as the universal start codon in eukaryotes and prokaryotes?",
   "options": {
    "A": "UAA",
    "B": "AUG",
@@ -2045,7 +2006,7 @@
   "paper": "25-2025-SCR-QP-Botany",
   "q_no": 70,
   "context": null,
-  "question": "Which of the following gases was not\nused in the Miller-Urey experiment?",
+  "question": "Which of the following gases was not used in the Miller-Urey experiment?",
   "options": {
    "A": "Methane",
    "B": "Ammonia",
@@ -2074,7 +2035,7 @@
   "paper": "25-2025-SCR-QP-Botany",
   "q_no": 71,
   "context": null,
-  "question": "Which type of humus is acidic,\npoorly decomposed, and commonly\nfound in coniferous forests?",
+  "question": "Which type of humus is acidic, poorly decomposed, and commonly found in coniferous forests?",
   "options": {
    "A": "Mor humus",
    "B": "Mull humus",
@@ -2132,7 +2093,7 @@
   "paper": "25-2025-SCR-QP-Botany",
   "q_no": 73,
   "context": null,
-  "question": "Phytochrome-mediated response\nthat promotes germination in lettuce\nseeds is triggered by",
+  "question": "Phytochrome-mediated response that promotes germination in lettuce seeds is triggered by",
   "options": {
    "A": "red light",
    "B": "far-red light",
@@ -2161,7 +2122,7 @@
   "paper": "25-2025-SCR-QP-Botany",
   "q_no": 74,
   "context": null,
-  "question": "The main chemical component of\nbast fibre is",
+  "question": "The main chemical component of bast fibre is",
   "options": {
    "A": "lignin",
    "B": "cellulose",
@@ -2190,12 +2151,12 @@
   "paper": "25-2025-SCR-QP-Botany",
   "q_no": 75,
   "context": null,
-  "question": "Which of the following is an example\nof intraspecific competition affecting\npopulation size?",
+  "question": "Which of the following is an example of intraspecific competition affecting population size?",
   "options": {
    "A": "Lion predating on zebra",
    "B": "Overcrowded deer competing for grass",
    "C": "birds competing for nesting sites with squirrels",
-   "D": "cowbird laying eggs in host bird's nest BTNY/CSR/03/26/80-A"
+   "D": "cowbird laying eggs in host bird's nest"
   },
   "answer": "B",
   "answer_text": null,
@@ -2219,12 +2180,12 @@
   "paper": "25-2025-SCR-QP-Botany",
   "q_no": 76,
   "context": null,
-  "question": "The chief alkaloid present in\nSarpagandha is\natropine\nreserpine\nquinine\npiperine",
+  "question": "The chief alkaloid present in Sarpagandha is",
   "options": {
-   "A": "",
-   "B": "",
-   "C": "",
-   "D": ""
+   "A": "atropine",
+   "B": "reserpine",
+   "C": "quinine",
+   "D": "piperine"
   },
   "answer": "B",
   "answer_text": null,
@@ -2237,13 +2198,8 @@
   "subject": "",
   "topic": "",
   "subtopic": "",
-  "flags": [
-   "options_incomplete",
-   "options_repeat"
-  ],
-  "images": [
-   "images/APSC-Soil-Conservation-Ranger-2025-25-2025-SCR-QP-Botany/q076.webp"
-  ],
+  "flags": [],
+  "images": [],
   "in_site": true
  },
  {
@@ -2253,7 +2209,7 @@
   "paper": "25-2025-SCR-QP-Botany",
   "q_no": 77,
   "context": null,
-  "question": "Which phase is the shortest in\nmitosis?",
+  "question": "Which phase is the shortest in mitosis?",
   "options": {
    "A": "Prophase",
    "B": "Metaphase",
@@ -2311,7 +2267,7 @@
   "paper": "25-2025-SCR-QP-Botany",
   "q_no": 79,
   "context": null,
-  "question": "Which of the following is an\nexception to Mendel's law of\nindependent assortment?",
+  "question": "Which of the following is an exception to Mendel's law of independent assortment?",
   "options": {
    "A": "Multiple alleles",
    "B": "Linkage",
@@ -2340,7 +2296,7 @@
   "paper": "25-2025-SCR-QP-Botany",
   "q_no": 80,
   "context": null,
-  "question": "Alternate segregation of a reciprocal\ntranslocation heterozygote produces",
+  "question": "Alternate segregation of a reciprocal translocation heterozygote produces",
   "options": {
    "A": "only unbalanced gametes",
    "B": "only balanced gametes",
@@ -2369,7 +2325,7 @@
   "paper": "25-2025-SCR-QP-Botany",
   "q_no": 81,
   "context": null,
-  "question": "In self-pollinated species, which\nevolutionary trend is more\nprominent?",
+  "question": "In self-pollinated species, which evolutionary trend is more prominent?",
   "options": {
    "A": "High genetic variability",
    "B": "Increased homozygosity",
@@ -2398,7 +2354,7 @@
   "paper": "25-2025-SCR-QP-Botany",
   "q_no": 82,
   "context": null,
-  "question": "Pollinia are characteristics of which\nplant family?",
+  "question": "Pollinia are characteristics of which plant family?",
   "options": {
    "A": "Fabaceae",
    "B": "Poaceae",
@@ -2427,12 +2383,12 @@
   "paper": "25-2025-SCR-QP-Botany",
   "q_no": 83,
   "context": null,
-  "question": "The first successful experimental\nproof of totipotency in plants was\ngiven by",
+  "question": "The first successful experimental proof of totipotency in plants was given by",
   "options": {
    "A": "Skoog and Miller",
    "B": "Haberlandt",
    "C": "Steward",
-   "D": "White BTNY/CSR/03/26/80-A 12"
+   "D": "White"
   },
   "answer": "C",
   "answer_text": null,
@@ -2456,7 +2412,7 @@
   "paper": "25-2025-SCR-QP-Botany",
   "q_no": 84,
   "context": null,
-  "question": "The Khasi pine (Pinus kesiya) mostly\nfound in",
+  "question": "The Khasi pine (Pinus kesiya) mostly found in",
   "options": {
    "A": "Nalbari and Barpeta",
    "B": "Dhubri and Goalpara",
@@ -2485,7 +2441,7 @@
   "paper": "25-2025-SCR-QP-Botany",
   "q_no": 85,
   "context": null,
-  "question": "Triploid plants (3n), such as\nseedless bananas, are typically\nsterile because",
+  "question": "Triploid plants (3n), such as seedless bananas, are typically sterile because",
   "options": {
    "A": "they cannot undergo mitosis",
    "B": "they produce aneuploid gametes during meiosis",
@@ -2514,7 +2470,7 @@
   "paper": "25-2025-SCR-QP-Botany",
   "q_no": 86,
   "context": null,
-  "question": "Raphanobrassica is a classic\nintergeneric hybrid and allopolyploid\ndeveloped by crossing",
+  "question": "Raphanobrassica is a classic intergeneric hybrid and allopolyploid developed by crossing",
   "options": {
    "A": "cabbage and mustard",
    "B": "radish and cabbage",
@@ -2543,7 +2499,7 @@
   "paper": "25-2025-SCR-QP-Botany",
   "q_no": 87,
   "context": null,
-  "question": "Cytoplasmic male sterility (CMS) in\nplant breeding is essential for the.\ncommercial production of",
+  "question": "Cytoplasmic male sterility (CMS) in plant breeding is essential for the. commercial production of",
   "options": {
    "A": "pure line varieties",
    "B": "hybrid seeds",
@@ -2572,7 +2528,7 @@
   "paper": "25-2025-SCR-QP-Botany",
   "q_no": 88,
   "context": null,
-  "question": "Magnolia represents a primitive\nangiosperm because it has",
+  "question": "Magnolia represents a primitive angiosperm because it has",
   "options": {
    "A": "tygomorphic floral symmetry",
    "B": "spiral arrangement of floral parts",
@@ -2601,7 +2557,7 @@
   "paper": "25-2025-SCR-QP-Botany",
   "q_no": 89,
   "context": null,
-  "question": "Which subfamily of fabaceae\nis characterized by diadelphous\nstamens?",
+  "question": "Which subfamily of fabaceae is characterized by diadelphous stamens?",
   "options": {
    "A": "Mimosoideae",
    "B": "Papilionoideae",
@@ -2630,12 +2586,12 @@
   "paper": "25-2025-SCR-QP-Botany",
   "q_no": 90,
   "context": null,
-  "question": "Which of the following viruses\ncontains double-stranded RNA\n(ds RNA) as genetic material?",
+  "question": "Which of the following viruses contains double-stranded RNA (ds RNA) as genetic material?",
   "options": {
    "A": "Retrovirus",
    "B": "Reovirus",
    "C": "Adenovirus",
-   "D": "Bacteriophage λ BTNY/CSR/03/26/80-A"
+   "D": "Bacteriophage λ"
   },
   "answer": "B",
   "answer_text": null,
@@ -2659,12 +2615,12 @@
   "paper": "25-2025-SCR-QP-Botany",
   "q_no": 91,
   "context": null,
-  "question": "Deficiency of which micronutrient\ncauses whiptail disease' in cauli-\nflower?\nZinc (Zn)\noron\nMolybdenum (Mo)\nCopper (Cu)",
+  "question": "Deficiency of which micronutrient causes whiptail disease' in cauli-flower?",
   "options": {
-   "A": "",
-   "B": "",
-   "C": "",
-   "D": ""
+   "A": "Zinc (Zn)",
+   "B": "oron (B)",
+   "C": "Molybdenum (Mo)",
+   "D": "Copper (Cu)"
   },
   "answer": "C",
   "answer_text": null,
@@ -2677,13 +2633,8 @@
   "subject": "",
   "topic": "",
   "subtopic": "",
-  "flags": [
-   "options_incomplete",
-   "options_repeat"
-  ],
-  "images": [
-   "images/APSC-Soil-Conservation-Ranger-2025-25-2025-SCR-QP-Botany/q091.webp"
-  ],
+  "flags": [],
+  "images": [],
   "in_site": true
  },
  {
@@ -2693,7 +2644,7 @@
   "paper": "25-2025-SCR-QP-Botany",
   "q_no": 92,
   "context": null,
-  "question": "Frankia species form nitrogen-fixing\nnodules in",
+  "question": "Frankia species form nitrogen-fixing nodules in",
   "options": {
    "A": "grasses",
    "B": "woody plants like Alnus",
@@ -2722,7 +2673,7 @@
   "paper": "25-2025-SCR-QP-Botany",
   "q_no": 93,
   "context": null,
-  "question": "Barbara McClintock worked exten-\nsively on which organism?",
+  "question": "Barbara McClintock worked exten-sively on which organism?",
   "options": {
    "A": "Drosophila melanogaster",
    "B": "Escherichia coli",
@@ -2751,7 +2702,7 @@
   "paper": "25-2025-SCR-QP-Botany",
   "q_no": 94,
   "context": null,
-  "question": "In the inactive state, the G-protein\nα-subunit binds",
+  "question": "In the inactive state, the G-protein α-subunit binds",
   "options": {
    "A": "GDP",
    "B": "GTP",
@@ -2780,7 +2731,7 @@
   "paper": "25-2025-SCR-QP-Botany",
   "q_no": 95,
   "context": null,
-  "question": "The composite fruit in Mulberry is\nformed from",
+  "question": "The composite fruit in Mulberry is formed from",
   "options": {
    "A": "calyx",
    "B": "perianth and peduncle",
@@ -2809,7 +2760,7 @@
   "paper": "25-2025-SCR-QP-Botany",
   "q_no": 96,
   "context": null,
-  "question": "In lichens, the fungal partner\nderives its nutrition mainly from",
+  "question": "In lichens, the fungal partner derives its nutrition mainly from",
   "options": {
    "A": "a nitrogen-fixing bacteria",
    "B": "algal partner",
@@ -2838,12 +2789,12 @@
   "paper": "25-2025-SCR-QP-Botany",
   "q_no": 97,
   "context": null,
-  "question": "The natural polyploidy during cell\ndivision is due to\ncrossing-over in prophase I\n(failure of cytokinesis after\ntelophase\npoint mutation in DNA repli-\ncation\nNone of the above\nBTNY/CSR/03/26/80-A\t14",
+  "question": "The natural polyploidy during cell division is due to",
   "options": {
-   "A": "",
-   "B": "",
-   "C": "",
-   "D": ""
+   "A": "crossing-over in prophase I",
+   "B": "failure of cytokinesis after telophase",
+   "C": "point mutation in DNA repli-cation",
+   "D": "None of the above"
   },
   "answer": "B",
   "answer_text": null,
@@ -2856,13 +2807,8 @@
   "subject": "",
   "topic": "",
   "subtopic": "",
-  "flags": [
-   "options_incomplete",
-   "options_repeat"
-  ],
-  "images": [
-   "images/APSC-Soil-Conservation-Ranger-2025-25-2025-SCR-QP-Botany/q097.webp"
-  ],
+  "flags": [],
+  "images": [],
   "in_site": true
  },
  {
@@ -2872,7 +2818,7 @@
   "paper": "25-2025-SCR-QP-Botany",
   "q_no": 98,
   "context": null,
-  "question": "Bagasse', the raw material used\nto produce ecofriendly disposable\ntableware and paper, is",
+  "question": "Bagasse', the raw material used to produce ecofriendly disposable tableware and paper, is",
   "options": {
    "A": "the liquid residue left after sugar crystallization",
    "B": "the fibrous, dry pulp remaining after sugarcane juice extraction",
@@ -2901,7 +2847,7 @@
   "paper": "25-2025-SCR-QP-Botany",
   "q_no": 99,
   "context": null,
-  "question": "Heredity of a character within pure\nline is",
+  "question": "Heredity of a character within pure line is",
   "options": {
    "A": "zero",
    "B": "100%",
@@ -2930,12 +2876,12 @@
   "paper": "25-2025-SCR-QP-Botany",
   "q_no": 100,
   "context": null,
-  "question": "The plant breeding method which is\nmost effective to correct a specific\ndefect in popular high-yielding\nvariety is",
+  "question": "The plant breeding method which is most effective to correct a specific defect in popular high-yielding variety is\n(A) backcross method",
   "options": {
-   "A": "backcross method",
-   "B": "test cross method",
-   "C": "alternate cross method",
-   "D": "pedigree method BTNY/CSR/03/26/80-A 15"
+   "A": "test cross method",
+   "B": "alternate cross method",
+   "C": "pedigree method",
+   "D": "BTNY/CSR/03/26/80-A 15 [P.T.O."
   },
   "answer": "A",
   "answer_text": null,
@@ -2948,8 +2894,13 @@
   "subject": "",
   "topic": "",
   "subtopic": "",
-  "flags": [],
-  "images": [],
+  "flags": [
+   "match_unverified"
+  ],
+  "images": [
+   "images/APSC-Soil-Conservation-Ranger-2025-25-2025-SCR-QP-Botany/q100.webp",
+   "images/APSC-Soil-Conservation-Ranger-2025-25-2025-SCR-QP-Botany/q100-1.webp"
+  ],
   "in_site": true
  }
 ]

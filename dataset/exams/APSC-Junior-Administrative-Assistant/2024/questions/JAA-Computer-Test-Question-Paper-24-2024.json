@@ -28,11 +28,7 @@
    "symbols",
    "math"
   ],
-  "images": [
-   "images/APSC-Junior-Administrative-Assistant-2024-JAA-Computer-Test-Question-Paper-24-2024/q001.webp",
-   "images/APSC-Junior-Administrative-Assistant-2024-JAA-Computer-Test-Question-Paper-24-2024/q001-1.webp",
-   "images/APSC-Junior-Administrative-Assistant-2024-JAA-Computer-Test-Question-Paper-24-2024/q001-2.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -53,7 +49,7 @@
   "answer_text": null,
   "answer_note": null,
   "answer_source": null,
-  "has_visual": false,
+  "has_visual": true,
   "text_source": "ocr",
   "page": 3,
   "series": null,
@@ -100,7 +96,6 @@
   "flags": [
    "possibly_merged",
    "question_short",
-   "layout",
    "math"
   ],
   "images": [
@@ -126,7 +121,7 @@
   "answer_text": null,
   "answer_note": null,
   "answer_source": null,
-  "has_visual": false,
+  "has_visual": true,
   "text_source": "ocr",
   "page": 4,
   "series": null,
@@ -138,7 +133,8 @@
    "possibly_merged",
    "question_short",
    "layout",
-   "math"
+   "math",
+   "match_unverified"
   ],
   "images": [
    "images/APSC-Junior-Administrative-Assistant-2024-JAA-Computer-Test-Question-Paper-24-2024/q004.webp",
@@ -178,6 +174,161 @@
   ],
   "images": [
    "images/APSC-Junior-Administrative-Assistant-2024-JAA-Computer-Test-Question-Paper-24-2024/q005.webp"
+  ],
+  "in_site": true
+ },
+ {
+  "id": "APSC-Junior-Administrative-Assistant-2024-JAA-Computer-Test-Question-Paper-24-2024-Q101",
+  "exam": "APSC-Junior-Administrative-Assistant",
+  "cycle": "2024",
+  "paper": "JAA-Computer-Test-Question-Paper-24-2024",
+  "q_no": 101,
+  "context": null,
+  "question": "Priya 85 90",
+  "options": {},
+  "answer": null,
+  "answer_text": null,
+  "answer_note": null,
+  "answer_source": null,
+  "has_visual": false,
+  "text_source": "ocr",
+  "page": 3,
+  "series": null,
+  "subject": "",
+  "topic": "",
+  "subtopic": "",
+  "flags": [
+   "options_incomplete",
+   "question_short"
+  ],
+  "images": [
+   "images/APSC-Junior-Administrative-Assistant-2024-JAA-Computer-Test-Question-Paper-24-2024/q101.webp"
+  ],
+  "in_site": true
+ },
+ {
+  "id": "APSC-Junior-Administrative-Assistant-2024-JAA-Computer-Test-Question-Paper-24-2024-Q102",
+  "exam": "APSC-Junior-Administrative-Assistant",
+  "cycle": "2024",
+  "paper": "JAA-Computer-Test-Question-Paper-24-2024",
+  "q_no": 102,
+  "context": null,
+  "question": "Ankit 78 82",
+  "options": {},
+  "answer": null,
+  "answer_text": null,
+  "answer_note": null,
+  "answer_source": null,
+  "has_visual": false,
+  "text_source": "ocr",
+  "page": 3,
+  "series": null,
+  "subject": "",
+  "topic": "",
+  "subtopic": "",
+  "flags": [
+   "options_incomplete",
+   "question_short"
+  ],
+  "images": [
+   "images/APSC-Junior-Administrative-Assistant-2024-JAA-Computer-Test-Question-Paper-24-2024/q102.webp"
+  ],
+  "in_site": true
+ },
+ {
+  "id": "APSC-Junior-Administrative-Assistant-2024-JAA-Computer-Test-Question-Paper-24-2024-Q103",
+  "exam": "APSC-Junior-Administrative-Assistant",
+  "cycle": "2024",
+  "paper": "JAA-Computer-Test-Question-Paper-24-2024",
+  "q_no": 103,
+  "context": null,
+  "question": "Sneha 92 88",
+  "options": {},
+  "answer": null,
+  "answer_text": null,
+  "answer_note": null,
+  "answer_source": null,
+  "has_visual": false,
+  "text_source": "ocr",
+  "page": 3,
+  "series": null,
+  "subject": "",
+  "topic": "",
+  "subtopic": "",
+  "flags": [
+   "options_incomplete",
+   "question_short"
+  ],
+  "images": [
+   "images/APSC-Junior-Administrative-Assistant-2024-JAA-Computer-Test-Question-Paper-24-2024/q103.webp"
+  ],
+  "in_site": true
+ },
+ {
+  "id": "APSC-Junior-Administrative-Assistant-2024-JAA-Computer-Test-Question-Paper-24-2024-Q104",
+  "exam": "APSC-Junior-Administrative-Assistant",
+  "cycle": "2024",
+  "paper": "JAA-Computer-Test-Question-Paper-24-2024",
+  "q_no": 104,
+  "context": null,
+  "question": "Rohan 65 70",
+  "options": {},
+  "answer": null,
+  "answer_text": null,
+  "answer_note": null,
+  "answer_source": null,
+  "has_visual": false,
+  "text_source": "ocr",
+  "page": 3,
+  "series": null,
+  "subject": "",
+  "topic": "",
+  "subtopic": "",
+  "flags": [
+   "options_incomplete",
+   "question_short"
+  ],
+  "images": [
+   "images/APSC-Junior-Administrative-Assistant-2024-JAA-Computer-Test-Question-Paper-24-2024/q104.webp"
+  ],
+  "in_site": true
+ },
+ {
+  "id": "APSC-Junior-Administrative-Assistant-2024-JAA-Computer-Test-Question-Paper-24-2024-Q105",
+  "exam": "APSC-Junior-Administrative-Assistant",
+  "cycle": "2024",
+  "paper": "JAA-Computer-Test-Question-Paper-24-2024",
+  "q_no": 105,
+  "context": null,
+  "question": "Meera 95 $6\n(a) Calculate Total = Marks 1 + Marks 2 using a formula\n(b) Calculate Percentage = (Total/200) * 100\n(c) Fill Grade using the following conditions : If Percentage ≥> 90→ Grade A+\nIf 75 ≤≤ Percentage << 90 → Grade A\n• If 60 ≤≤ Percentage << 75→ Grade B • Else→ Grade C\n(d) Format the Percentage column to show values with a % symbol and one decimal place (e.g., 87·5%).\n(e) Apply All Borders to the entire data range and shade the header row in L Gray. 2+1+3+2+2=10\n26T/50 ( Turn Over )\n3. (a) Create a table named Book_Inventory with the following structure : Field Name Data Type BookID Varchar Title Text Author Text Price Number (Decimal) PublishedYear Date InStock Boolean (Yes/No)\n(b) Insert at least 5 records into the table.\n(c) Write a query to display the Title and Author of all books where the InStock status is Yes.\n(d) Write a query to display all books published after the year 2015, sorted by Price in descending order.\n(e) Delete the Published Year column from the table. 2+2+2+3+1=10\n4. (a) Create a presentation of three slides on the topic The Benefits of E-Learning'. Use automatic slide advancement after 5 seconds. 5\n26T/50 ( Continued )\n(b) Prepare a slide containing the flowchart shown below : 3 START\nInput Marks for Subject1, Subject2, Subject3\nCalculate Average=(Subject1 + Subject2 + Subject3)/3\nIs Subject1 < 40 OR Subject2 < 40 QR Subject3 < 40 Yes No Print \"Result : Fail\" Is Average >=75? END Yes No Print \"Grade : Distinction\" Is Average >=50? END Yes No\nPrint \"Grade : Pass\" Print \"Result : Fail\" ↑ END END",
+  "options": {
+   "A": "26T/50 ( Turn Over )",
+   "B": "Insert a relevant image (e.g., a student using a laptop) and write 3-4 lines explaining how e-learning facilitates remote education. 2",
+   "C": "5. Type the following paragraph using the given Assamese typing tool : 10 *",
+   "D": "26T100/50 AAJ/SPA/CPT/25/12"
+  },
+  "answer": null,
+  "answer_text": null,
+  "answer_note": null,
+  "answer_source": null,
+  "has_visual": true,
+  "text_source": "ocr",
+  "page": 3,
+  "series": null,
+  "subject": "",
+  "topic": "",
+  "subtopic": "",
+  "flags": [
+   "symbols",
+   "layout",
+   "math",
+   "match_unverified"
+  ],
+  "images": [
+   "images/APSC-Junior-Administrative-Assistant-2024-JAA-Computer-Test-Question-Paper-24-2024/q105.webp",
+   "images/APSC-Junior-Administrative-Assistant-2024-JAA-Computer-Test-Question-Paper-24-2024/q105-1.webp",
+   "images/APSC-Junior-Administrative-Assistant-2024-JAA-Computer-Test-Question-Paper-24-2024/q105-2.webp",
+   "images/APSC-Junior-Administrative-Assistant-2024-JAA-Computer-Test-Question-Paper-24-2024/q105-3.webp"
   ],
   "in_site": true
  }

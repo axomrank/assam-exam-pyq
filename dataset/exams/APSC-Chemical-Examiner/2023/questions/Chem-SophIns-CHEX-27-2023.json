@@ -6,7 +6,7 @@
   "paper": "Chem-SophIns-CHEX-27-2023",
   "q_no": 1,
   "context": null,
-  "question": "Nylon 66 is prepared by the\ncondensation polymerization of",
+  "question": "Nylon 66 is prepared by the condensation polymerization of",
   "options": {
    "A": "styrene and 1,3-butadiene",
    "B": "ethylene glycol and terephthalic acid",
@@ -54,10 +54,42 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_repeat"
+   "options_repeat",
+   "match_unverified"
   ],
+  "images": [
+   "images/APSC-Chemical-Examiner-2023-Chem-SophIns-CHEX-27-2023/q002.webp"
+  ],
+  "in_site": true
+ },
+ {
+  "id": "APSC-Chemical-Examiner-2023-Chem-SophIns-CHEX-27-2023-Q003",
+  "exam": "APSC-Chemical-Examiner",
+  "cycle": "2023",
+  "paper": "Chem-SophIns-CHEX-27-2023",
+  "q_no": 3,
+  "context": null,
+  "question": "In the most stable conformer of 1,3-dimethylcyclohexane, the methyl groups at C1 and C3 are",
+  "options": {
+   "A": "axial and equatorial respectively",
+   "B": "equatorial and equatorial respectively",
+   "C": "equatorial and axial respectively",
+   "D": "axial and axial respectively"
+  },
+  "answer": "B",
+  "answer_text": null,
+  "answer_note": null,
+  "answer_source": "official_provisional_key",
+  "has_visual": false,
+  "text_source": "ocr",
+  "page": 2,
+  "series": "A",
+  "subject": "",
+  "topic": "",
+  "subtopic": "",
+  "flags": [],
   "images": [],
-  "in_site": false
+  "in_site": true
  },
  {
   "id": "APSC-Chemical-Examiner-2023-Chem-SophIns-CHEX-27-2023-Q004",
@@ -66,12 +98,12 @@
   "paper": "Chem-SophIns-CHEX-27-2023",
   "q_no": 4,
   "context": null,
-  "question": "",
+  "question": "The configuration at C-2 and C-3 of the molecule COOH |1 H-C-OH |2 H—C- -OH |3 COOH is",
   "options": {
-   "A": "",
-   "B": "",
-   "C": "",
-   "D": ""
+   "A": "2R, 3S",
+   "B": "2R, 3R",
+   "C": "2S, 3R",
+   "D": "2S, 3S"
   },
   "answer": "A",
   "answer_text": null,
@@ -79,18 +111,14 @@
   "answer_source": "official_provisional_key",
   "has_visual": false,
   "text_source": "ocr",
-  "page": 1,
+  "page": 2,
   "series": "A",
   "subject": "",
   "topic": "",
   "subtopic": "",
-  "flags": [
-   "options_incomplete",
-   "options_repeat",
-   "question_short"
-  ],
+  "flags": [],
   "images": [],
-  "in_site": false
+  "in_site": true
  },
  {
   "id": "APSC-Chemical-Examiner-2023-Chem-SophIns-CHEX-27-2023-Q005",
@@ -99,7 +127,7 @@
   "paper": "Chem-SophIns-CHEX-27-2023",
   "q_no": 5,
   "context": null,
-  "question": "Use of eraser, blade, chemical whitener fluid to rectify any response is prohibited.\nPlease ensure that the Test Booklet has the required number of pages (20) and 100 questions immediately after\nopening the Booklet. In case of any discrepancy, please report the same to the Invigilator.",
+  "question": "Among the following dienes, which one will undergo a degenerate Cope rearrangement?",
   "options": {
    "A": "",
    "B": "",
@@ -112,7 +140,7 @@
   "answer_source": "official_provisional_key",
   "has_visual": false,
   "text_source": "ocr",
-  "page": 1,
+  "page": 2,
   "series": "A",
   "subject": "",
   "topic": "",
@@ -133,11 +161,11 @@
   "paper": "Chem-SophIns-CHEX-27-2023",
   "q_no": 6,
   "context": null,
-  "question": "No candidate shall be admitted to the Examination Hall/Room 20 minutes after the commencement of the\nexamination.",
+  "question": "Which of the following compounds is the strongest base?",
   "options": {
    "A": "",
-   "B": "",
-   "C": "",
+   "B": "N H",
+   "C": "H NH2",
    "D": ""
   },
   "answer": "C",
@@ -146,7 +174,7 @@
   "answer_source": "official_provisional_key",
   "has_visual": false,
   "text_source": "ocr",
-  "page": 1,
+  "page": 3,
   "series": "A",
   "subject": "",
   "topic": "",
@@ -167,12 +195,12 @@
   "paper": "Chem-SophIns-CHEX-27-2023",
   "q_no": 7,
   "context": null,
-  "question": "No candidate shall leave the Examination Hall/Room without prior permission of the Supervisor/Invigilator. No\ncandidate shall be permitted to hand over his/her Answer-Sheet and leave the Examination Hall/Room before\nexpiry of the full time allotted for each paper.",
+  "question": "Consider the following sequence of reactions : COOH PCl5 NH3 Br2 X Y >Z KOH\nThe product Z is",
   "options": {
-   "A": "",
-   "B": "",
-   "C": "",
-   "D": ""
+   "A": "aniline",
+   "B": "phenol",
+   "C": "benzene",
+   "D": "benzenediazonium chloride"
   },
   "answer": "A",
   "answer_text": null,
@@ -180,18 +208,13 @@
   "answer_source": "official_provisional_key",
   "has_visual": false,
   "text_source": "ocr",
-  "page": 1,
+  "page": 3,
   "series": "A",
   "subject": "",
   "topic": "",
   "subtopic": "",
-  "flags": [
-   "options_incomplete",
-   "options_repeat"
-  ],
-  "images": [
-   "images/APSC-Chemical-Examiner-2023-Chem-SophIns-CHEX-27-2023/q007.webp"
-  ],
+  "flags": [],
+  "images": [],
   "in_site": true
  },
  {
@@ -201,7 +224,7 @@
   "paper": "Chem-SophIns-CHEX-27-2023",
   "q_no": 8,
   "context": null,
-  "question": "The polymer 'Bakelite' is prepared by\nthe reaction of",
+  "question": "The polymer 'Bakelite' is prepared by the reaction of",
   "options": {
    "A": "melamine and formaldehyde",
    "B": "phenol and formaldehyde",
@@ -230,7 +253,7 @@
   "paper": "Chem-SophIns-CHEX-27-2023",
   "q_no": 9,
   "context": null,
-  "question": "An organic compound X has\nmolecular formula C5HgO2. The\ncompound can be reduced to\nn-pentane by reduction with\nZn-Hg/HCl. The compound reacts\nwith hydroxylamine to give a\ndioxime. The compound also gives\npositive iodoform test. The structure\nof the compound X is",
+  "question": "An organic compound X has molecular formula C5HgO2. The compound can be reduced to n-pentane by reduction with Zn-Hg/HCl. The compound reacts with hydroxylamine to give a dioxime. The compound also gives positive iodoform test. The structure of the compound X is",
   "options": {
    "A": "H H O O",
    "B": "O O",
@@ -261,12 +284,12 @@
   "paper": "Chem-SophIns-CHEX-27-2023",
   "q_no": 10,
   "context": null,
-  "question": "Complete silence must be observed in the Examination Hall/Room. No candidate shall copy from the paper of\nany other candidate, or permit his/her own paper to be copied, or give, or attempt to give, or obtain, or attempt\nto obtain irregular assistance of any kind.",
+  "question": "The major product formed when (3R, 4R)-dimethylhexa-1,5-diene is heated at 240 °C is",
   "options": {
-   "A": "",
-   "B": "",
-   "C": "",
-   "D": ""
+   "A": "(2Z, 6Z)-octa-2,6-diene",
+   "B": "(2E, 6E)-octa-2,6-diene",
+   "C": "(2E, 6Z)-octa-2,6-diene",
+   "D": "(3Z, 5E)-octa-2,6-diene"
   },
   "answer": "B",
   "answer_text": null,
@@ -274,18 +297,13 @@
   "answer_source": "official_provisional_key",
   "has_visual": false,
   "text_source": "ocr",
-  "page": 1,
+  "page": 3,
   "series": "A",
   "subject": "",
   "topic": "",
   "subtopic": "",
-  "flags": [
-   "options_incomplete",
-   "options_repeat"
-  ],
-  "images": [
-   "images/APSC-Chemical-Examiner-2023-Chem-SophIns-CHEX-27-2023/q010.webp"
-  ],
+  "flags": [],
+  "images": [],
   "in_site": true
  },
  {
@@ -295,12 +313,12 @@
   "paper": "Chem-SophIns-CHEX-27-2023",
   "q_no": 11,
   "context": null,
-  "question": "This Test Booklet can be carried with you after answering the questions in the prescribed Answer-Sheet.",
+  "question": "The symmetry point group of m-xylene is",
   "options": {
-   "A": "",
+   "A": "C2",
    "B": "",
-   "C": "",
-   "D": ""
+   "C": "C2v",
+   "D": "2h"
   },
   "answer": "C",
   "answer_text": null,
@@ -308,14 +326,13 @@
   "answer_source": "official_provisional_key",
   "has_visual": false,
   "text_source": "ocr",
-  "page": 1,
+  "page": 4,
   "series": "A",
   "subject": "",
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete",
-   "options_repeat"
+   "options_incomplete"
   ],
   "images": [
    "images/APSC-Chemical-Examiner-2023-Chem-SophIns-CHEX-27-2023/q011.webp"
@@ -329,7 +346,7 @@
   "paper": "Chem-SophIns-CHEX-27-2023",
   "q_no": 12,
   "context": null,
-  "question": "Which one of the following\ncompounds does not give a tertiary\nalcohol on reaction with methyl\nmagnesium bromide followed by\nhydrolysis?",
+  "question": "Which one of the following compounds does not give a tertiary alcohol on reaction with methyl magnesium bromide followed by hydrolysis?",
   "options": {
    "A": "3-methylpentanal",
    "B": "Ethyl benzoate",
@@ -358,12 +375,12 @@
   "paper": "Chem-SophIns-CHEX-27-2023",
   "q_no": 13,
   "context": null,
-  "question": "No rough work is to be done on the OMR Answer-Sheet. You can do the rough work on the space provided in the\nTest Booklet.\nN.B. : There will be negative marking @ O·25 per 1 (one) mark against each wrong answer.\n/52-A\t[ No. of Questions : 100 (?)\n1. Nylon 66 is prepared by the\ncondensation polymerization of\n(A) styrene and 1,3-butadiene\n(B) ethylene glycol and terephthalic\nacid\n(C) ethene and propene\n(D) hexamethylenediamine and\nadipic acid\n2. The major product formed in the\nreaction of isoprene with ethyl\nacrylate is\nCOOEt\n(A)\nCOOEt\n(B)\nCOOEt\n(C)\nCOOEt\n(D)\nCHEX/CHSOIN/I/24/52-A\t2\n3. In the most stable conformer of\n1,3-dimethylcyclohexane, the methyl\ngroups at C1 and C3 are\n(A) axial and equatorial respectively\n(equatorial and equatorial\nrespectively\n(C) equatorial and axial respectively\n(D) axial and axial respectively\n4. The configuration at C-2 and C-3 of\nthe molecule\nCOOH\n|1\nH-C-OH\n|2\nH—C- -OH\n|3\nCOOH\nis\n(A) 2R, 3S\n2R, 3R\n(?) 2S, 3R\n(D) 2S, 3S\n5. Among the following dienes, which\none will undergo a degenerate Cope\nrearrangement?\n(A)\n(B)\n(C)\n(D)\n6. Which of the following compounds\nis the strongest base?\n(A)\n(B)\nN\nH\n(C)\nH\nNH2\n(D)\n7. Consider the following sequence of\nreactions :\nCOOH\nPCl5 NH3 Br2\nX\tY >Z\nKOH\nThe product Z is\n(A) aniline\nphenol\n(C) benzene\n(D) benzenediazonium chloride\nCHEX/CHSOIN/I/24/52-A\n8. The polymer 'Bakelite' is prepared by\nthe reaction of\n(A) melamine and formaldehyde\n(B) phenol and formaldehyde\n(C) urea and phenol\n(D) ethylene glycol and phthalic\nacid\n9. An organic compound X has\nmolecular formula C5HgO2. The\ncompound can be reduced to\nn-pentane by reduction with\nZn-Hg/HCl. The compound reacts\nwith hydroxylamine to give a\ndioxime. The compound also gives\npositive iodoform test. The structure\nof the compound X is\nH\tH\n(A)\nO\tO\n(B)\nO O\n(C)\tCOOH\n=\n(D)\nCOOH\n10. The major product formed when\n(3R, 4R)-dimethylhexa-1,5-diene is\nheated at 240 °C is\n(A) (2Z, 6Z)-octa-2,6-diene\n((2E, 6E)-octa-2,6-diene\n(C) (2E, 6Z)-octa-2,6-diene\n(D) (3Z, 5E)-octa-2,6-diene\n11. The symmetry point group of m-\nxylene is\n(A) C2\n(B)\n(C) C2v\n2h\n12. Which one of the following\ncompounds does not give a tertiary\nalcohol on reaction with methyl\nmagnesium bromide followed by\nhydrolysis?",
+  "question": "The oxidation number of phosphorus in the molecule H4P2O6 is",
   "options": {
-   "A": "3-methylpentanal",
-   "B": "Ethyl benzoate",
-   "C": "4,4-dimethylcyclohexanone",
-   "D": "4-heptanone"
+   "A": "+4",
+   "B": "B+6",
+   "C": "-6",
+   "D": "-4"
   },
   "answer": "A",
   "answer_text": null,
@@ -371,23 +388,13 @@
   "answer_source": "official_provisional_key",
   "has_visual": false,
   "text_source": "ocr",
-  "page": 1,
+  "page": 4,
   "series": "A",
   "subject": "",
   "topic": "",
   "subtopic": "",
-  "flags": [
-   "possibly_merged",
-   "math"
-  ],
-  "images": [
-   "images/APSC-Chemical-Examiner-2023-Chem-SophIns-CHEX-27-2023/q013.webp",
-   "images/APSC-Chemical-Examiner-2023-Chem-SophIns-CHEX-27-2023/q013-1.webp",
-   "images/APSC-Chemical-Examiner-2023-Chem-SophIns-CHEX-27-2023/q013-2.webp",
-   "images/APSC-Chemical-Examiner-2023-Chem-SophIns-CHEX-27-2023/q013-3.webp",
-   "images/APSC-Chemical-Examiner-2023-Chem-SophIns-CHEX-27-2023/q013-4.webp",
-   "images/APSC-Chemical-Examiner-2023-Chem-SophIns-CHEX-27-2023/q013-5.webp"
-  ],
+  "flags": [],
+  "images": [],
   "in_site": true
  },
  {
@@ -397,12 +404,12 @@
   "paper": "Chem-SophIns-CHEX-27-2023",
   "q_no": 14,
   "context": null,
-  "question": "The compounds B5H9 and B4H10 are\nrespectively",
+  "question": "The compounds B5H9 and B4H10 are respectively",
   "options": {
    "A": "nido and arachno boranes",
    "B": "nido and closo boranes",
    "C": "closo and arachno boranes",
-   "D": "Both are nido boranes CHEX/CHSOIN/I/24/52-A 4"
+   "D": "Both are nido boranes"
   },
   "answer": "A",
   "answer_text": null,
@@ -426,12 +433,12 @@
   "paper": "Chem-SophIns-CHEX-27-2023",
   "q_no": 15,
   "context": null,
-  "question": "In the coordination complex ions\ngiven below, which one exhibits\nlowest energy electronic absorption\nband?",
+  "question": "In the coordination complex ions given below, which one exhibits lowest energy electronic absorption band?",
   "options": {
    "A": "[NiC14]2−",
    "B": "[Ni(H2O)6]2+",
    "C": "[Ni(CN)4]2-",
-   "D": "(DNi(CO)4"
+   "D": "Ni(CO)4"
   },
   "answer": "A",
   "answer_text": null,
@@ -447,9 +454,7 @@
   "flags": [
    "symbols"
   ],
-  "images": [
-   "images/APSC-Chemical-Examiner-2023-Chem-SophIns-CHEX-27-2023/q015.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -459,7 +464,7 @@
   "paper": "Chem-SophIns-CHEX-27-2023",
   "q_no": 16,
   "context": null,
-  "question": "Which one of the following is the\nstrongest base?",
+  "question": "Which one of the following is the strongest base?",
   "options": {
    "A": "PH3",
    "B": "NH3",
@@ -488,7 +493,7 @@
   "paper": "Chem-SophIns-CHEX-27-2023",
   "q_no": 17,
   "context": null,
-  "question": "The pKa value of the following\nhydrogen halides namely HI, HBr,\nHCI and HF follows which one of the\nfollowing orders?",
+  "question": "The pKa value of the following hydrogen halides namely HI, HBr, HCI and HF follows which one of the following orders?",
   "options": {
    "A": "HF < HCl < HBr < HI",
    "B": "HI < HBr < HCl < HF",
@@ -517,7 +522,7 @@
   "paper": "Chem-SophIns-CHEX-27-2023",
   "q_no": 18,
   "context": null,
-  "question": "The complexes [Co(H2O)4Cl2]NO2\nand [Co(H2O)4Cl(NO2)]Cl are",
+  "question": "The complexes [Co(H2O)4Cl2]NO2 and [Co(H2O)4Cl(NO2)]Cl are",
   "options": {
    "A": "ionization isomers",
    "B": "positional isomers",
@@ -546,7 +551,7 @@
   "paper": "Chem-SophIns-CHEX-27-2023",
   "q_no": 19,
   "context": null,
-  "question": "Choose the correct statement\nregarding Fischer and Schrock\ncarbene complexes.",
+  "question": "Choose the correct statement regarding Fischer and Schrock carbene complexes.",
   "options": {
    "A": "A Fischer carbene complex has a triplet carbene.",
    "B": "A Schrock carbene complex has a singlet carbene.",
@@ -575,7 +580,7 @@
   "paper": "Chem-SophIns-CHEX-27-2023",
   "q_no": 20,
   "context": null,
-  "question": "Jahn-Teller effect is expected to be\nweak in an octahedral complex of\nwhich of the following metal centres?",
+  "question": "Jahn-Teller effect is expected to be weak in an octahedral complex of\nwhich of the following metal centres?",
   "options": {
    "A": "High spin Cr(II)(d4)",
    "B": "Cu(II)(d 9)",
@@ -604,12 +609,12 @@
   "paper": "Chem-SophIns-CHEX-27-2023",
   "q_no": 21,
   "context": null,
-  "question": "Which one of the following\nstatements is not correct?",
+  "question": "Which one of the following statements is not correct?",
   "options": {
    "A": "An Ln3+ ion is a soft Lewis acid.",
    "B": "An Ln3+ ion is a hard Lewis acid.",
    "C": "The spin only formula is not appropriate for estimating values of µeff (effective magnetic moment) for lanthanide metal ions.",
-   "D": "An Ln3+ ion prefers to bind with oxygen atom coordinating ligands. CHEX/CHSOIN/I/24/52-A"
+   "D": "An Ln3+ ion prefers to bind with oxygen atom coordinating ligands."
   },
   "answer": "A",
   "answer_text": null,
@@ -625,9 +630,7 @@
   "flags": [
    "symbols"
   ],
-  "images": [
-   "images/APSC-Chemical-Examiner-2023-Chem-SophIns-CHEX-27-2023/q021.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -637,7 +640,7 @@
   "paper": "Chem-SophIns-CHEX-27-2023",
   "q_no": 22,
   "context": null,
-  "question": "Which one of the following factors\ndoes not affect the magnitude\nof ligand field splitting in a\ncoordination complex?",
+  "question": "Which one of the following factors does not affect the magnitude of ligand field splitting in a coordination complex?",
   "options": {
    "A": "Oxidation state of the metal ion",
    "B": "Identity of the metal",
@@ -666,7 +669,7 @@
   "paper": "Chem-SophIns-CHEX-27-2023",
   "q_no": 23,
   "context": null,
-  "question": "The trend in ligand-to-metal charge\ntransfer (LMCT) transition energy is",
+  "question": "The trend in ligand-to-metal charge transfer (LMCT) transition energy is",
   "options": {
    "A": "> CrO2> MnO4",
    "B": "> CrO < MnO4",
@@ -687,9 +690,7 @@
   "flags": [
    "symbols"
   ],
-  "images": [
-   "images/APSC-Chemical-Examiner-2023-Chem-SophIns-CHEX-27-2023/q023.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -699,7 +700,7 @@
   "paper": "Chem-SophIns-CHEX-27-2023",
   "q_no": 24,
   "context": null,
-  "question": "If f is the fugacity and p is the\npressure of a gas, then which one of\nthe following expressions is correct?",
+  "question": "If f is the fugacity and p is the pressure of a gas, then which one of the following expressions is correct?",
   "options": {
    "A": "Lt f =0 p→ p Lt f =1",
    "B": "p→0 p",
@@ -720,9 +721,7 @@
   "flags": [
    "math"
   ],
-  "images": [
-   "images/APSC-Chemical-Examiner-2023-Chem-SophIns-CHEX-27-2023/q024.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -732,7 +731,7 @@
   "paper": "Chem-SophIns-CHEX-27-2023",
   "q_no": 25,
   "context": null,
-  "question": "At temperature T= 0 and T= ∞, what\nwill be the partition functions\nrespectively, if in a three-level\nsystem, all levels are non-degenerate\nhaving energies 0, ε, 2ε, respectively?",
+  "question": "At temperature T= 0 and T= ∞, what will be the partition functions respectively, if in a three-level system, all levels are non-degenerate having energies 0, ε, 2ε, respectively?",
   "options": {
    "A": "0 and 3",
    "B": "1 and 3",
@@ -754,9 +753,7 @@
    "symbols",
    "math"
   ],
-  "images": [
-   "images/APSC-Chemical-Examiner-2023-Chem-SophIns-CHEX-27-2023/q025.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -766,7 +763,7 @@
   "paper": "Chem-SophIns-CHEX-27-2023",
   "q_no": 26,
   "context": null,
-  "question": "From entropy production definition\nfor all irreversible processes\noccurring within a system, it can be\nproved that",
+  "question": "From entropy production definition for all irreversible processes occurring within a system, it can be proved that",
   "options": {
    "A": "primary coefficients are always positive but cross-coefficients are always negative",
    "B": "primary coefficients may be positive or negative",
@@ -795,12 +792,12 @@
   "paper": "Chem-SophIns-CHEX-27-2023",
   "q_no": 27,
   "context": null,
-  "question": "For a three-component system at\nconstant temperature (but not at\nconstant pressure), the phase rule is",
+  "question": "For a three-component system at constant temperature (but not at constant pressure), the phase rule is",
   "options": {
    "A": "4-P",
    "B": "5-P",
    "C": "3-P",
-   "D": "2-P CHEX/CHSOIN/I/24/52-A 6"
+   "D": "2-P"
   },
   "answer": "A",
   "answer_text": null,
@@ -824,10 +821,10 @@
   "paper": "Chem-SophIns-CHEX-27-2023",
   "q_no": 28,
   "context": null,
-  "question": "Dehydrogenation of ethane to form\nethene according to Rice-Herzfeld\nmechanism follows the sequence\ngiven below :\n(i) CH3CH3 →2CH3 •\n(ii) CH3 • +CH3−CH3 →\nCH4 + CH3CH2\n(ii) CH3CH2 • → CH2 : CH2 + H•\n(iv) H • + CH3CH3 →\nH2 + CH3-CH2 •\nWhich one of the following\nstatements is correct?",
+  "question": "Dehydrogenation of ethane to form ethene according to Rice-Herzfeld mechanism follows the sequence given below :\n(i) CH3CH3 →2CH3 •\n(ii) CH3 • +CH3−CH3 → CH4 + CH3CH2\n(ii) CH3CH2 • → CH2 : CH2 + H•\n(iv) H • + CH3CH3 → H2 + CH3-CH2 •\nWhich one of the following statements is correct?",
   "options": {
    "A": "(i) and (iij) are initiation steps.",
-   "B": "((ii), (iii) and (iv) are propagation steps.",
+   "B": "(ii), (iii) and (iv) are propagation steps.",
    "C": "(ii) and (iii) are propagation steps.",
    "D": "(ii) and (iv) are termination steps."
   },
@@ -845,9 +842,7 @@
   "flags": [
    "symbols"
   ],
-  "images": [
-   "images/APSC-Chemical-Examiner-2023-Chem-SophIns-CHEX-27-2023/q028.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -857,12 +852,12 @@
   "paper": "Chem-SophIns-CHEX-27-2023",
   "q_no": 29,
   "context": null,
-  "question": "For a reaction between two species\nA and B in a solution, the overall\nreaction scheme may be considered\nas\nk3\tk1\nA+B (AB)- →Product (P)\nk4\nIf we consider overall rate law to be\nsecond order, then the second-order\nrate coefficient is\nk2 = k1k3\n(k4 +k1)\nIf the rate of breakup of encounter\npair (AB) is much slower than the\nrate at which it forms the product,\nthen the expression of the rate law\ngiven above reduces to\nA)k2 = k3\tk2 = k4\nk2 > k3\tk2 <k3",
+  "question": "For a reaction between two species A and B in a solution, the overall reaction scheme may be considered as k3 A+B (AB)- k1 →Product (P) k4 If we consider overall rate law to be second order, then the second-order rate coefficient is k2 = k1k3 (k4 +k1) If the rate of breakup of encounter pair (AB) is much slower than the rate at which it forms the product, then the expression of the rate law given above reduces to",
   "options": {
-   "A": "",
-   "B": "",
-   "C": "",
-   "D": ""
+   "A": "k2 = k3",
+   "B": "k2 = k4",
+   "C": "k2 > k3",
+   "D": "k2 <k3"
   },
   "answer": "A",
   "answer_text": null,
@@ -876,8 +871,6 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete",
-   "options_repeat",
    "math"
   ],
   "images": [
@@ -892,7 +885,7 @@
   "paper": "Chem-SophIns-CHEX-27-2023",
   "q_no": 30,
   "context": null,
-  "question": "According to Michaelis and Menten\nproposition, the rate of enzymolysis\ndepends on",
+  "question": "According to Michaelis and Menten proposition, the rate of enzymolysis depends on",
   "options": {
    "A": "the amount of enzyme added only",
    "B": "the amount of substrate present only",
@@ -921,12 +914,12 @@
   "paper": "Chem-SophIns-CHEX-27-2023",
   "q_no": 31,
   "context": null,
-  "question": "Half-life for a third-order reaction\n3A→ Products\nwhere a is the initial concentration\nof A, is given by which one of the\nfollowing expressions?",
+  "question": "Half-life for a third-order reaction 3A→ Products where a is the initial concentration of A, is given by which one of the following expressions? 3 2",
   "options": {
-   "A": "3 2",
-   "B": "2ka2 3ka",
-   "C": "3 2",
-   "D": "2ka 3ka2"
+   "A": "2ka2 3",
+   "B": "3ka 2",
+   "C": "2ka",
+   "D": "3ka2"
   },
   "answer": "A",
   "answer_text": null,
@@ -939,12 +932,8 @@
   "subject": "",
   "topic": "",
   "subtopic": "",
-  "flags": [
-   "options_repeat"
-  ],
-  "images": [
-   "images/APSC-Chemical-Examiner-2023-Chem-SophIns-CHEX-27-2023/q031.webp"
-  ],
+  "flags": [],
+  "images": [],
   "in_site": true
  },
  {
@@ -954,12 +943,12 @@
   "paper": "Chem-SophIns-CHEX-27-2023",
   "q_no": 32,
   "context": null,
-  "question": "Osmometric method of molecular\nweight determination of macro-\nmolecules determines",
+  "question": "Osmometric method of molecular weight determination of macro-molecules determines",
   "options": {
    "A": "weight average molecular weight",
    "B": "number average molecular weight",
    "C": "viscosity average molecular weight",
-   "D": "sedimentation average molecular weight CHEX/CHSOIN/I/24/52-A"
+   "D": "sedimentation average molecular weight"
   },
   "answer": "B",
   "answer_text": null,
@@ -983,7 +972,7 @@
   "paper": "Chem-SophIns-CHEX-27-2023",
   "q_no": 33,
   "context": null,
-  "question": "In a reversible reaction going from\nreactant to product, an amount of\n250 kJ/mol of energy is released.\nThe reaction is exothermic. If the\ntemperature of the reaction is\nincreased, then",
+  "question": "In a reversible reaction going from reactant to product, an amount of 250 kJ/mol of energy is released. The reaction is exothermic. If the temperature of the reaction is increased, then",
   "options": {
    "A": "equilibrium will shift towards the products",
    "B": "equilibrium will shift towards the reactants",
@@ -1012,12 +1001,12 @@
   "paper": "Chem-SophIns-CHEX-27-2023",
   "q_no": 34,
   "context": null,
-  "question": "For the electrochemical cell\nAg/AgCl/MCl (O·01 M)/\nMCI (0·02 M)/AgCl/Ag\nthe junction potential is highest\nwhen M † is",
+  "question": "For the electrochemical cell Ag/AgCl/MCl (O·01 M)/ MCI (0·02 M)/AgCl/Ag\nthe junction potential is highest when M † is",
   "options": {
    "A": "H+",
-   "B": "Li+",
+   "B": "BLi+",
    "C": "Na+",
-   "D": "DK+"
+   "D": "K+"
   },
   "answer": "A",
   "answer_text": null,
@@ -1033,9 +1022,7 @@
   "flags": [
    "symbols"
   ],
-  "images": [
-   "images/APSC-Chemical-Examiner-2023-Chem-SophIns-CHEX-27-2023/q034.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -1045,7 +1032,7 @@
   "paper": "Chem-SophIns-CHEX-27-2023",
   "q_no": 35,
   "context": null,
-  "question": "The heat evolved during a polymeri-\nzation reaction is attributed to",
+  "question": "The heat evolved during a polymeri-zation reaction is attributed to",
   "options": {
    "A": "decrease in entropy",
    "B": "decrease in enthalpy",
@@ -1074,7 +1061,7 @@
   "paper": "Chem-SophIns-CHEX-27-2023",
   "q_no": 36,
   "context": null,
-  "question": "From Debye-Hückel theory, which\none of the statements given below\nis not correct?",
+  "question": "From Debye-Hückel theory, which one of the statements given below is not correct?",
   "options": {
    "A": "Debye length decreases with increasing ionic strength.",
    "B": "Higher the concentration of ions, more effective is the shielding.",
@@ -1092,12 +1079,8 @@
   "subject": "",
   "topic": "",
   "subtopic": "",
-  "flags": [
-   "symbols"
-  ],
-  "images": [
-   "images/APSC-Chemical-Examiner-2023-Chem-SophIns-CHEX-27-2023/q036.webp"
-  ],
+  "flags": [],
+  "images": [],
   "in_site": true
  },
  {
@@ -1107,7 +1090,7 @@
   "paper": "Chem-SophIns-CHEX-27-2023",
   "q_no": 37,
   "context": null,
-  "question": "In which one of the following\ntechniques of studying fast reactions,\nmonitoring concentration and\nmeasurement of rate coefficients\nare not used?",
+  "question": "In which one of the following techniques of studying fast reactions, monitoring concentration and measurement of rate coefficients are not used?",
   "options": {
    "A": "Flash photolysis",
    "B": "Flow techniques",
@@ -1136,12 +1119,12 @@
   "paper": "Chem-SophIns-CHEX-27-2023",
   "q_no": 38,
   "context": null,
-  "question": "An inorganic salt on strong\nheating gives a cracking sound\naccompanied by evolution of a brown\ngas. The inorganic salt is",
+  "question": "An inorganic salt on strong heating gives a cracking sound accompanied by evolution of a brown gas. The inorganic salt is",
   "options": {
    "A": "AgBr",
    "B": "CdS",
    "C": "Pb(NO3)2",
-   "D": "CuI2 CHEX/CHSOIN/I/24/52-A 8"
+   "D": "CuI2"
   },
   "answer": "C",
   "answer_text": null,
@@ -1165,7 +1148,7 @@
   "paper": "Chem-SophIns-CHEX-27-2023",
   "q_no": 39,
   "context": null,
-  "question": "In gravimetric analysis of nickel\nin steel, Ni2+ ions are brought into\nsolution using concentrated acids.\nThe solution is then made alkaline\nand Ni2+ precipitated out using\nwhich one of the following reagents?\n(A)",
+  "question": "In gravimetric analysis of nickel in steel, Ni2+ ions are brought into solution using concentrated acids. The solution is then made alkaline and Ni2+ precipitated out using which one of the following reagents?",
   "options": {
    "A": "α-nitroso-β-naphthol",
    "B": "Dimethylglyoxime",
@@ -1194,11 +1177,11 @@
   "paper": "Chem-SophIns-CHEX-27-2023",
   "q_no": 40,
   "context": null,
-  "question": "Chlorophenol red is an organic\ndye which is used in analytical\nchemistry as a/an",
+  "question": "Chlorophenol red is an organic dye which is used in analytical chemistry as a/an",
   "options": {
    "A": "redox indicator",
    "B": "adsorption indicator",
-   "C": "C)pH indicator",
+   "C": "pH indicator",
    "D": "colorimetric indicator"
   },
   "answer": "D",
@@ -1223,7 +1206,7 @@
   "paper": "Chem-SophIns-CHEX-27-2023",
   "q_no": 41,
   "context": null,
-  "question": "In the flame test for detection of\nmetals, concentrated HCl is used\ninstead of other acids because\nconcentrated HCl converts most\nmetal ions to the chlorides which are",
+  "question": "In the flame test for detection of metals, concentrated HCl is used instead of other acids because concentrated HCl converts most metal ions to the chlorides which are",
   "options": {
    "A": "coloured solids",
    "B": "volatile compounds",
@@ -1252,7 +1235,7 @@
   "paper": "Chem-SophIns-CHEX-27-2023",
   "q_no": 42,
   "context": null,
-  "question": "An alkaloid, on heating with\nhydroiodic acid at 126 °C, gives five\nmolecules of methyliodide besides\nother products. This indicates\nthat the alkaloid has\tin its\nstructure.",
+  "question": "An alkaloid, on heating with hydroiodic acid at 126 °C, gives five molecules of methyliodide besides other products. This indicates that the alkaloid has in its structure.",
   "options": {
    "A": "five -NMe2 groups",
    "B": "five -OMe groups",
@@ -1281,7 +1264,7 @@
   "paper": "Chem-SophIns-CHEX-27-2023",
   "q_no": 43,
   "context": null,
-  "question": "Morphine on heating with phenyl-\ntrimethylammonium hydroxide at\n130° forms a monomethyl\nderivative. The reaction involves\nmethylation of the",
+  "question": "Morphine on heating with phenyl-trimethylammonium hydroxide at 130° forms a monomethyl derivative. The reaction involves methylation of the",
   "options": {
    "A": "secondary alcoholic group in morphine",
    "B": "tertiary nitrogen atom in morphine",
@@ -1310,12 +1293,12 @@
   "paper": "Chem-SophIns-CHEX-27-2023",
   "q_no": 44,
   "context": null,
-  "question": "Which one of the following alkaloids\nis not an opium alkaloid?",
+  "question": "Which one of the following alkaloids is not an opium alkaloid?",
   "options": {
-   "A": "Morphine Cocaine",
-   "B": "Papaverine",
-   "C": "Codeine",
-   "D": "CHEX/CHSOIN/I/24/52-A"
+   "A": "Morphine",
+   "B": "Cocaine",
+   "C": "Papaverine",
+   "D": "Codeine"
   },
   "answer": "B",
   "answer_text": null,
@@ -1339,7 +1322,7 @@
   "paper": "Chem-SophIns-CHEX-27-2023",
   "q_no": 45,
   "context": null,
-  "question": "The structure of the alkaloid\npiperine is given below :\nThe major product formed on\nhydrolysis of this alkaloid with KOH\ngives which one of the following\nproducts?\nCOOH",
+  "question": "The structure of the alkaloid piperine is given below :\nThe major product formed on hydrolysis of this alkaloid with KOH gives which one of the following products? COOH",
   "options": {
    "A": "HO COOH",
    "B": "HO",
@@ -1372,7 +1355,7 @@
   "paper": "Chem-SophIns-CHEX-27-2023",
   "q_no": 46,
   "context": null,
-  "question": "The final product obtained on\nexhaustive methylation of the\ncompound\nN\nis",
+  "question": "The final product obtained on exhaustive methylation of the compound N\nis",
   "options": {
    "A": "",
    "B": "",
@@ -1406,7 +1389,7 @@
   "paper": "Chem-SophIns-CHEX-27-2023",
   "q_no": 47,
   "context": null,
-  "question": "The principal site of drug\nmetabolism is",
+  "question": "The principal site of drug metabolism is",
   "options": {
    "A": "stomach",
    "B": "liver",
@@ -1435,7 +1418,7 @@
   "paper": "Chem-SophIns-CHEX-27-2023",
   "q_no": 48,
   "context": null,
-  "question": "In drug-receptor interactions, the\nconstant Kd refers to",
+  "question": "In drug-receptor interactions, the constant Kd refers to",
   "options": {
    "A": "the drug concentration required to occupy 50% of receptors",
    "B": "maximal physiological effect",
@@ -1453,8 +1436,12 @@
   "subject": "",
   "topic": "",
   "subtopic": "",
-  "flags": [],
-  "images": [],
+  "flags": [
+   "match_unverified"
+  ],
+  "images": [
+   "images/APSC-Chemical-Examiner-2023-Chem-SophIns-CHEX-27-2023/q048.webp"
+  ],
   "in_site": true
  },
  {
@@ -1464,7 +1451,7 @@
   "paper": "Chem-SophIns-CHEX-27-2023",
   "q_no": 49,
   "context": null,
-  "question": "Which one of the following processes\ndoes not occur in phase I\nmetabolism?",
+  "question": "Which one of the following processes does not occur in phase I metabolism?",
   "options": {
    "A": "Oxidation",
    "B": "Reduction",
@@ -1493,12 +1480,12 @@
   "paper": "Chem-SophIns-CHEX-27-2023",
   "q_no": 50,
   "context": null,
-  "question": "The major route of elimination of\nthe volatile general anaesthetics is\nvia the",
+  "question": "The major route of elimination of the volatile general anaesthetics is via the",
   "options": {
    "A": "kidney",
    "B": "skin",
    "C": "lungs",
-   "D": "liver CHEX/CHSOIN/I/24/52-A 10"
+   "D": "liver"
   },
   "answer": "C",
   "answer_text": null,
@@ -1522,10 +1509,10 @@
   "paper": "Chem-SophIns-CHEX-27-2023",
   "q_no": 51,
   "context": null,
-  "question": "The term 'psychotropic substance'\ndenotes mind-altering drugs. Which\none of the following is not a\npsychotropic substance?",
+  "question": "The term 'psychotropic substance' denotes mind-altering drugs. Which one of the following is not a psychotropic substance?",
   "options": {
    "A": "Phencyclidine",
-   "B": "Barbiturate",
+   "B": "arbiturate",
    "C": "Amphetamine",
    "D": "Lysergic acid trimethylaniline"
   },
@@ -1551,7 +1538,7 @@
   "paper": "Chem-SophIns-CHEX-27-2023",
   "q_no": 52,
   "context": null,
-  "question": "One of the key reactions in the\nbiosynthesis of alkaloids is",
+  "question": "One of the key reactions in the biosynthesis of alkaloids is",
   "options": {
    "A": "Mannich reaction",
    "B": "Williamson ether synthesis",
@@ -1580,12 +1567,12 @@
   "paper": "Chem-SophIns-CHEX-27-2023",
   "q_no": 53,
   "context": null,
-  "question": "An alkaloid is defined as a\ncyclic organic compound containing\nnitrogen in a oxidation state.\npositive\nnegative\nC)neutral\n(DAll of the above",
+  "question": "An alkaloid is defined as a cyclic organic compound containing nitrogen in a oxidation state.",
   "options": {
-   "A": "",
-   "B": "",
-   "C": "",
-   "D": ""
+   "A": "positive",
+   "B": "negative",
+   "C": "neutral",
+   "D": "All of the above"
   },
   "answer": "B",
   "answer_text": null,
@@ -1598,13 +1585,8 @@
   "subject": "",
   "topic": "",
   "subtopic": "",
-  "flags": [
-   "options_incomplete",
-   "options_repeat"
-  ],
-  "images": [
-   "images/APSC-Chemical-Examiner-2023-Chem-SophIns-CHEX-27-2023/q053.webp"
-  ],
+  "flags": [],
+  "images": [],
   "in_site": true
  },
  {
@@ -1614,7 +1596,7 @@
   "paper": "Chem-SophIns-CHEX-27-2023",
   "q_no": 54,
   "context": null,
-  "question": "In a 400 MHz 1H-NMR spectrum, an\norganic compound exhibited a\ndoublet. The two lines of the doublet\nare at 82. 35 and 82·38 ppm. The\ncoupling constant (J) value is",
+  "question": "In a 400 MHz 1H-NMR spectrum, an organic compound exhibited a doublet. The two lines of the doublet are at 82.35 and 82·38 ppm. The coupling constant (J) value is",
   "options": {
    "A": "3 Hz",
    "B": "6 Hz",
@@ -1643,12 +1625,12 @@
   "paper": "Chem-SophIns-CHEX-27-2023",
   "q_no": 55,
   "context": null,
-  "question": "An organic compound having\nmolecular formula C15H14O shows\nthe following 1H- and 13C-NMR\nspectral data :\n1H-NMR : δ2·4(s), 7·2(d, J= 8 Hz),\n7·7(d, J= 8 Hz)\n13C-NMR : 821·0, 8129·0, δ130·0, 8136·0,\nδ141·0, 8190.0\nOn the basis of the above data,\nthe structure of the organic\ncompound is",
+  "question": "An organic compound having molecular formula C15H14O shows the following 1H- and 13C-NMR spectral data : 1H-NMR : δ2·4(s), 7·2(d, J= 8 Hz), 7·7(d, J= 8 Hz) 13C-NMR : 821·0, 8129·0, δ130·0, 8136·0, δ141·0, 8190.0 On the basis of the above data, the structure of the organic compound is",
   "options": {
    "A": "",
    "B": "",
    "C": "",
-   "D": "CHEX/CHSOIN/I/24/52-A"
+   "D": ""
   },
   "answer": "D",
   "answer_text": null,
@@ -1678,7 +1660,7 @@
   "paper": "Chem-SophIns-CHEX-27-2023",
   "q_no": 56,
   "context": null,
-  "question": "Both NMR and NQR spectra are\nobserved in which one of the\nfollowing regions?",
+  "question": "Both NMR and NQR spectra are observed in which one of the following regions?",
   "options": {
    "A": "Microwave",
    "B": "UV-visible",
@@ -1707,7 +1689,7 @@
   "paper": "Chem-SophIns-CHEX-27-2023",
   "q_no": 57,
   "context": null,
-  "question": "The electrons which contribute to\nisomers in Mössbauer spectroscopy\nare",
+  "question": "The electrons which contribute to isomers in Mössbauer spectroscopy are",
   "options": {
    "A": "s-electrons",
    "B": "p-electrons",
@@ -1725,12 +1707,8 @@
   "subject": "",
   "topic": "",
   "subtopic": "",
-  "flags": [
-   "symbols"
-  ],
-  "images": [
-   "images/APSC-Chemical-Examiner-2023-Chem-SophIns-CHEX-27-2023/q057.webp"
-  ],
+  "flags": [],
+  "images": [],
   "in_site": true
  },
  {
@@ -1740,7 +1718,7 @@
   "paper": "Chem-SophIns-CHEX-27-2023",
   "q_no": 58,
   "context": null,
-  "question": "Which one of the following properties\nof a molecule must change for an\nabsorption mode to be Raman\nactive?",
+  "question": "Which one of the following properties of a molecule must change for an absorption mode to be Raman active?",
   "options": {
    "A": "Volume",
    "B": "Dipole moment",
@@ -1769,7 +1747,7 @@
   "paper": "Chem-SophIns-CHEX-27-2023",
   "q_no": 59,
   "context": null,
-  "question": "The wave number (in cm-1) range for\nultraviolet region of the spectrum is",
+  "question": "The wave number (in cm-1) range for ultraviolet region of the spectrum is",
   "options": {
    "A": "20000-40000",
    "B": "40000-80000",
@@ -1798,7 +1776,7 @@
   "paper": "Chem-SophIns-CHEX-27-2023",
   "q_no": 60,
   "context": null,
-  "question": "The asymmetric vibration in the CO2\nmolecule is",
+  "question": "The asymmetric vibration in the CO2 molecule is",
   "options": {
    "A": "IR active but Raman inactive",
    "B": "IR inactive but Raman active",
@@ -1827,12 +1805,12 @@
   "paper": "Chem-SophIns-CHEX-27-2023",
   "q_no": 61,
   "context": null,
-  "question": "The uncertainty in the lifetime\nof an electronic excited state is\n10-8 seconds. The natural width of\nthe spectral line corresponding to a\ntransition would be close to",
+  "question": "The uncertainty in the lifetime of an electronic excited state is 10-8 seconds. The natural width of the spectral line corresponding to a transition would be close to",
   "options": {
    "A": "10 GHz",
    "B": "1 GHz",
    "C": "0·1 GHz",
-   "D": "D0·01 GHz"
+   "D": "0·01 GHz"
   },
   "answer": "C",
   "answer_text": null,
@@ -1856,12 +1834,12 @@
   "paper": "Chem-SophIns-CHEX-27-2023",
   "q_no": 62,
   "context": null,
-  "question": "The presence of a bromo group in an\norganic molecule can be conclusively\nproved by its",
+  "question": "The presence of a bromo group in an organic molecule can be conclusively proved by its",
   "options": {
    "A": "UV spectra",
    "B": "IR spectra",
    "C": "mass spectra",
-   "D": "1H-NMR spectra CHEX/CHSOIN/I/24/52-A 12"
+   "D": "1H-NMR spectra"
   },
   "answer": "C",
   "answer_text": null,
@@ -1885,7 +1863,7 @@
   "paper": "Chem-SophIns-CHEX-27-2023",
   "q_no": 63,
   "context": null,
-  "question": "Which one of the following\ncompounds will give the highest\ncarbonyl group absorption\nfrequency?\n-NH",
+  "question": "Which one of the following compounds will give the highest carbonyl group absorption frequency? -NH",
   "options": {
    "A": "=O H",
    "B": "H N",
@@ -1919,7 +1897,7 @@
   "paper": "Chem-SophIns-CHEX-27-2023",
   "q_no": 64,
   "context": null,
-  "question": "Which one of the following\ntechniques is used to determine\nbinding energy?",
+  "question": "Which one of the following techniques is used to determine binding energy?",
   "options": {
    "A": "FTIR",
    "B": "X-ray powder diffraction",
@@ -1937,12 +1915,8 @@
   "subject": "",
   "topic": "",
   "subtopic": "",
-  "flags": [
-   "symbols"
-  ],
-  "images": [
-   "images/APSC-Chemical-Examiner-2023-Chem-SophIns-CHEX-27-2023/q064.webp"
-  ],
+  "flags": [],
+  "images": [],
   "in_site": true
  },
  {
@@ -1952,7 +1926,7 @@
   "paper": "Chem-SophIns-CHEX-27-2023",
   "q_no": 65,
   "context": null,
-  "question": "The experimental technique used to\nstudy the surface morphology is",
+  "question": "The experimental technique used to study the surface morphology is",
   "options": {
    "A": "P-XRD",
    "B": "FTIR",
@@ -1981,7 +1955,7 @@
   "paper": "Chem-SophIns-CHEX-27-2023",
   "q_no": 66,
   "context": null,
-  "question": "The correct order of energy required\nfor electronic transition to occur is",
+  "question": "The correct order of energy required for electronic transition to occur is",
   "options": {
    "A": "σ→σ >π→πt> n→σ",
    "B": "←1<0←11<←(8)",
@@ -2000,7 +1974,8 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "symbols"
+   "symbols",
+   "low_confidence"
   ],
   "images": [
    "images/APSC-Chemical-Examiner-2023-Chem-SophIns-CHEX-27-2023/q066.webp"
@@ -2014,12 +1989,12 @@
   "paper": "Chem-SophIns-CHEX-27-2023",
   "q_no": 67,
   "context": null,
-  "question": "Which one of the following\ncomplexes has the lowest energy\nof C—O stretching vibration?\n(A)",
+  "question": "Which one of the following complexes has the lowest energy of C—O stretching vibration?",
   "options": {
    "A": "[V(CO)6}",
    "B": "[Mn(CO)6]",
-   "C": "[Ti(CO)6]2-",
-   "D": "[Fe(CO)6]2+"
+   "C": "Ti(CO)6]2-",
+   "D": "Fe(CO)6]2+"
   },
   "answer": "C",
   "answer_text": null,
@@ -2035,9 +2010,7 @@
   "flags": [
    "symbols"
   ],
-  "images": [
-   "images/APSC-Chemical-Examiner-2023-Chem-SophIns-CHEX-27-2023/q067.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -2047,12 +2020,12 @@
   "paper": "Chem-SophIns-CHEX-27-2023",
   "q_no": 68,
   "context": null,
-  "question": "In the mass spectra, the molecular\nion peak of an organic compound\nappears at odd m/z value. The odd\nmolecular ion peak is due to the\npresence of",
+  "question": "In the mass spectra, the molecular ion peak of an organic compound appears at odd m/z value. The odd molecular ion peak is due to the presence of",
   "options": {
    "A": "chlorine atom in the molecule",
    "B": "bromine atom in the molecule",
    "C": "nitrogen atom in the molecule",
-   "D": "deuterium atom in the molecule CHEX/CHSOIN/I/24/52-A"
+   "D": "deuterium atom in the molecule"
   },
   "answer": "C",
   "answer_text": null,
@@ -2076,7 +2049,7 @@
   "paper": "Chem-SophIns-CHEX-27-2023",
   "q_no": 69,
   "context": null,
-  "question": "Which one of the following molecules\nexhibits rotational spectra?",
+  "question": "Which one of the following molecules exhibits rotational spectra?",
   "options": {
    "A": "Carbon monoxide",
    "B": "Hydrogen",
@@ -2105,11 +2078,11 @@
   "paper": "Chem-SophIns-CHEX-27-2023",
   "q_no": 70,
   "context": null,
-  "question": "Which one of the following\nstatements is not correct regarding\npolarographic measurement proce-\ndure?",
+  "question": "Which one of the following statements is not correct regarding polarographic measurement proce-dure?",
   "options": {
    "A": "O2 is removed.",
    "B": "Dropping mercury electrode is the working electrode.",
-   "C": "Id is proportional to concen- tration of the electroactive substance.",
+   "C": "Id is proportional to concen-tration of the electroactive substance.",
    "D": "Residual current is made zero by adding supporting electrolyte."
   },
   "answer": "D",
@@ -2134,7 +2107,7 @@
   "paper": "Chem-SophIns-CHEX-27-2023",
   "q_no": 71,
   "context": null,
-  "question": "In the mass spectra of a hydro-\ncarbon of molecular formula C20H20,\nthe approximate ratio of the M and\nM+ 1 peak is",
+  "question": "In the mass spectra of a hydro-carbon of molecular formula C20H20, the approximate ratio of the M and M+ 1 peak is",
   "options": {
    "A": "1:1",
    "B": "5:1",
@@ -2163,7 +2136,7 @@
   "paper": "Chem-SophIns-CHEX-27-2023",
   "q_no": 72,
   "context": null,
-  "question": "A weak acid is titrated against a\nweak base. Which one of the\nfollowing will be an ideal indicator to\ndetect the end point?",
+  "question": "A weak acid is titrated against a weak base. Which one of the following will be an ideal indicator to detect the end point?",
   "options": {
    "A": "Congo red",
    "B": "Methylene blue",
@@ -2192,7 +2165,7 @@
   "paper": "Chem-SophIns-CHEX-27-2023",
   "q_no": 73,
   "context": null,
-  "question": "In a 'carbon dating' application of\nradioisotope 14C, the emission that\nmonitored is",
+  "question": "In a 'carbon dating' application of radioisotope 14C, the emission that monitored is",
   "options": {
    "A": "β-particle emission",
    "B": "α-particle emission",
@@ -2221,12 +2194,12 @@
   "paper": "Chem-SophIns-CHEX-27-2023",
   "q_no": 74,
   "context": null,
-  "question": "A metal chelate that can be used for\nseparation and quantitative analysis\nof aluminium by gas chromato-\ngraphy is",
+  "question": "A metal chelate that can be used for separation and quantitative analysis of aluminium by gas chromatography is",
   "options": {
    "A": "EDTA",
    "B": "ethylene glycol",
    "C": "dinonyl phthalate",
-   "D": "trifluoroacetylacetone CHEX/CHSOIN/I/24/52-A 14"
+   "D": "trifluoroacetylacetone"
   },
   "answer": "D",
   "answer_text": null,
@@ -2250,7 +2223,7 @@
   "paper": "Chem-SophIns-CHEX-27-2023",
   "q_no": 75,
   "context": null,
-  "question": "Which one of the following\ncompounds will give a base peak of\nm\n=91\nZ\nin the mass spectrum?",
+  "question": "Which one of the following compounds will give a base peak of m =91 Z in the mass spectrum?",
   "options": {
    "A": "Ethylbenzene",
    "B": "Benzyl alcohol",
@@ -2271,9 +2244,7 @@
   "flags": [
    "math"
   ],
-  "images": [
-   "images/APSC-Chemical-Examiner-2023-Chem-SophIns-CHEX-27-2023/q075.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -2283,12 +2254,12 @@
   "paper": "Chem-SophIns-CHEX-27-2023",
   "q_no": 76,
   "context": null,
-  "question": "List-I gives the names of some\nalkaloids and List-II gives the names\nof the class of alkaloid to which they\nbelong. Match List-I and List-II and\ngive the correct match from the\ncodes given below :\nList—I\tList—II\n(A) lkaloid)\t(Class)\na. (+) Coniine\t1. Cinchona\nalkaloid\nb. Atropine\t2. Hemlock\nalkaloid\nc. (?) Cocaine\t3. Solanaceous\nalkaloid\nd. (?) Quinine 4. Coca alkaloid\nCodes :",
+  "question": "76. List-I gives the names of some alkaloids and List-II gives the names of the class of alkaloid to which they belong. Match List-I and List-II and give the correct match from the codes given below : List-I (Alkaloid):\n  a. (+) Coniine\n  b. Atropine\n  c. () Cocaine\n  d. () Quinine\nList-II (Class):\n  1. Cinchona alkaloid\n  2. Hemlock alkaloid\n  3. Solanaceous alkaloid\n  4.Coca alkaloid\nCodes :",
   "options": {
-   "A": "a b c d 1 3 2 4",
-   "B": "a b c d 2 3 1 4",
-   "C": "a b c d 2 3 4 1",
-   "D": "a b C d 1 2 4 3"
+   "A": "a-1, b-3, c-2, d-4",
+   "B": "a-2, b-3, c-1, d-4",
+   "C": "a-2, b-3, c-4, d-1",
+   "D": "a-1, b-2, C-4, d-3"
   },
   "answer": "C",
   "answer_text": null,
@@ -2301,8 +2272,9 @@
   "subject": "",
   "topic": "",
   "subtopic": "",
+  "match": true,
   "flags": [
-   "layout"
+   "match_unverified"
   ],
   "images": [
    "images/APSC-Chemical-Examiner-2023-Chem-SophIns-CHEX-27-2023/q076.webp"
@@ -2316,12 +2288,12 @@
   "paper": "Chem-SophIns-CHEX-27-2023",
   "q_no": 77,
   "context": null,
-  "question": "In a gas chromatographic analysis,\ntwo hydrocarbons octane and decane\nare separated. The retention time of\nthe two compounds are respectively\n2. 53 and 4·75 minutes. If the\nretention time of impurity is\n0. 90 minutes, then the retention\nfactor for octane is",
+  "question": "In a gas chromatographic analysis, two hydrocarbons octane and decane are separated. The retention time of the two compounds are respectively 2.53 and 4·75 minutes. If the retention time of impurity is 0.90 minutes, then the retention factor for octane is",
   "options": {
    "A": "4·.27",
    "B": "B1·81",
-   "C": "2. 36",
-   "D": "5. 35"
+   "C": "2.36",
+   "D": "5.35"
   },
   "answer": "B",
   "answer_text": null,
@@ -2345,7 +2317,7 @@
   "paper": "Chem-SophIns-CHEX-27-2023",
   "q_no": 78,
   "context": null,
-  "question": "In which type of chromatography,\nthe stationary phase is more polar\nthan the mobile phase?",
+  "question": "In which type of chromatography, the stationary phase is more polar than the mobile phase?",
   "options": {
    "A": "Ion-exchange chromatography",
    "B": "Normal phase chromatography",
@@ -2374,12 +2346,12 @@
   "paper": "Chem-SophIns-CHEX-27-2023",
   "q_no": 79,
   "context": null,
-  "question": "Capillary columns may present a\nproblem to the user since residual\nsilanol groups that are usually\npresent on the surface of the silica\nin a chromatographic analysis may\nlead to physical adsorption of polar\ncompounds. This is manifested in\nthe chromatogram by",
+  "question": "Capillary columns may present a problem to the user since residual silanol groups that are usually present on the surface of the silica in a chromatographic analysis may lead to physical adsorption of polar compounds. This is manifested in the chromatogram by",
   "options": {
    "A": "peak sharpening",
    "B": "peak broadening or total absence of peak",
    "C": "early desorption",
-   "D": "peak tailing CHEX/CHSOIN/I/24/52-A"
+   "D": "peak tailing"
   },
   "answer": "B",
   "answer_text": null,
@@ -2403,7 +2375,7 @@
   "paper": "Chem-SophIns-CHEX-27-2023",
   "q_no": 80,
   "context": null,
-  "question": "Gas chromatography can be used as\nan analytical tool for compounds\nwhich are",
+  "question": "Gas chromatography can be used as an analytical tool for compounds which are",
   "options": {
    "A": "volatile and thermally unstable",
    "B": "non-volatile and thermally stable",
@@ -2432,7 +2404,7 @@
   "paper": "Chem-SophIns-CHEX-27-2023",
   "q_no": 81,
   "context": null,
-  "question": "Solvent programming in HPLC\nmeans",
+  "question": "Solvent programming in HPLC means",
   "options": {
    "A": "successive injection of samples",
    "B": "changing the mobile phase composition",
@@ -2461,7 +2433,7 @@
   "paper": "Chem-SophIns-CHEX-27-2023",
   "q_no": 82,
   "context": null,
-  "question": "Which one of the following gases is\nnot used as a carrier gas in a gas\nchromatography experiment?",
+  "question": "Which one of the following gases is not used as a carrier gas in a gas chromatography experiment?",
   "options": {
    "A": "Helium",
    "B": "Hydrogen",
@@ -2490,12 +2462,12 @@
   "paper": "Chem-SophIns-CHEX-27-2023",
   "q_no": 83,
   "context": null,
-  "question": "Which one of the following is the\ncorrect relative retention time (RRT)\nformula used in HPLC?",
+  "question": "Which one of the following is the correct relative retention time (RRT) formula used in HPLC?\n(A) RRT = Ta (Ta − Tr)",
   "options": {
-   "A": "RRT = Ta (Ta − Tr)",
-   "B": "RRT = Ta (Tr − Ta)",
-   "C": "RRT = (Tr - Ta) Ta",
-   "D": "DRRT = Ta Tr where Ta = retention time for analyte T, = retention time for reference"
+   "A": "RRT = Ta (Tr − Ta)",
+   "B": "RRT = (Tr - Ta) Ta",
+   "C": "RRT = Ta Tr",
+   "D": "where Ta = retention time for analyte T, = retention time for reference"
   },
   "answer": "D",
   "answer_text": null,
@@ -2512,9 +2484,7 @@
    "symbols",
    "math"
   ],
-  "images": [
-   "images/APSC-Chemical-Examiner-2023-Chem-SophIns-CHEX-27-2023/q083.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -2524,12 +2494,12 @@
   "paper": "Chem-SophIns-CHEX-27-2023",
   "q_no": 84,
   "context": null,
-  "question": "Which one of the following\nstatements is not correct for\nadsorption process?",
+  "question": "Which one of the following statements is not correct for adsorption process?",
   "options": {
    "A": "Enthalpy of adsorption is always negative.",
    "B": "Entropy of adsorption may either be positive or negative.",
-   "C": "Free energy change of adsorp- tion is always negative.",
-   "D": "Helmholtz work function is positive. CHEX/CHSOIN/I/24/52-A 16"
+   "C": "Free energy change of adsorption is always negative.",
+   "D": "Helmholtz work function is positive."
   },
   "answer": "A",
   "answer_text": null,
@@ -2553,11 +2523,11 @@
   "paper": "Chem-SophIns-CHEX-27-2023",
   "q_no": 85,
   "context": null,
-  "question": "The distance between two\nconsecutive [2, 2, 1] planes of a cubic\nlattice with side 6 Å is",
+  "question": "The distance between two consecutive [2, 2, 1] planes of a cubic lattice with side 6 Å is",
   "options": {
    "A": "2Å",
    "B": "4Å",
-   "C": "C)0.5Å",
+   "C": "0.5Å",
    "D": "0·25Å"
   },
   "answer": "A",
@@ -2571,12 +2541,8 @@
   "subject": "",
   "topic": "",
   "subtopic": "",
-  "flags": [
-   "symbols"
-  ],
-  "images": [
-   "images/APSC-Chemical-Examiner-2023-Chem-SophIns-CHEX-27-2023/q085.webp"
-  ],
+  "flags": [],
+  "images": [],
   "in_site": true
  },
  {
@@ -2586,7 +2552,7 @@
   "paper": "Chem-SophIns-CHEX-27-2023",
   "q_no": 86,
   "context": null,
-  "question": "Which one of the following is not a\ngreen solvent?",
+  "question": "Which one of the following is not a green solvent?",
   "options": {
    "A": "Ionic liquid",
    "B": "Supercritical carbon dioxide",
@@ -2615,7 +2581,7 @@
   "paper": "Chem-SophIns-CHEX-27-2023",
   "q_no": 87,
   "context": null,
-  "question": "Which one of the following\ncompounds will give the Cannizzaro's\nreaction?",
+  "question": "Which one of the following compounds will give the Cannizzaro's reaction?",
   "options": {
    "A": "Acetaldehyde",
    "B": "enzaldehyde",
@@ -2644,12 +2610,12 @@
   "paper": "Chem-SophIns-CHEX-27-2023",
   "q_no": 88,
   "context": null,
-  "question": "While carrying out an organic trans-\nformation, if you start with 10g\nof the substrate (MW = 100) and you\nget 10 g of the product (MW = 200),\nthe percentage yield will be\n25%\n-50%\n75%\n100%",
+  "question": "While carrying out an organic trans-formation, if you start with 10g of the substrate (MW = 100) and you get 10 g of the product (MW = 200), the percentage yield will be",
   "options": {
-   "A": "",
-   "B": "",
-   "C": "",
-   "D": ""
+   "A": "25%",
+   "B": "-50%",
+   "C": "75%",
+   "D": "100%"
   },
   "answer": "B",
   "answer_text": null,
@@ -2663,13 +2629,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete",
-   "options_repeat",
    "math"
   ],
-  "images": [
-   "images/APSC-Chemical-Examiner-2023-Chem-SophIns-CHEX-27-2023/q088.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -2679,12 +2641,12 @@
   "paper": "Chem-SophIns-CHEX-27-2023",
   "q_no": 89,
   "context": null,
-  "question": "The correct point groups for the\nmolecules SF4 and XeF4 are\nrespectively",
+  "question": "The correct point groups for the molecules SF4 and XeF4 are respectively",
   "options": {
    "A": "4 and C2ν",
    "B": "2 an ν",
    "C": "2 and 4h",
-   "D": "(ν and 4h"
+   "D": "ν and 4h"
   },
   "answer": "C",
   "answer_text": null,
@@ -2700,9 +2662,7 @@
   "flags": [
    "symbols"
   ],
-  "images": [
-   "images/APSC-Chemical-Examiner-2023-Chem-SophIns-CHEX-27-2023/q089.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -2712,12 +2672,12 @@
   "paper": "Chem-SophIns-CHEX-27-2023",
   "q_no": 90,
   "context": null,
-  "question": "In a homogeneous catalytic reaction,\n1·0 µM catalyst is added to a solution\ncontaining 1·0 M of a substance.\nIf the reaction yields 1·0 mM of a\nproduct in 10 seconds, what will be\nthe turnover frequency (TOF) of the\nreaction?",
+  "question": "In a homogeneous catalytic reaction, 1·0 µM catalyst is added to a solution containing 1·0 M of a substance. If the reaction yields 1·0 mM of a product in 10 seconds, what will be the turnover frequency (TOF) of the reaction?",
   "options": {
    "A": "10-2 sec-1",
    "B": "103 sec-1",
    "C": "102 sec-1",
-   "D": "10-3 sec−1 CHEX/CHSOIN/I/24/52-A"
+   "D": "10-3 sec−1"
   },
   "answer": "C",
   "answer_text": null,
@@ -2733,9 +2693,7 @@
   "flags": [
    "symbols"
   ],
-  "images": [
-   "images/APSC-Chemical-Examiner-2023-Chem-SophIns-CHEX-27-2023/q090.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -2745,7 +2703,7 @@
   "paper": "Chem-SophIns-CHEX-27-2023",
   "q_no": 91,
   "context": null,
-  "question": "Which one of the following factors\ndoes not affect the voltage produced\nby a galvanic cell?",
+  "question": "Which one of the following factors does not affect the voltage produced by a galvanic cell?",
   "options": {
    "A": "Temperature",
    "B": "Concentration of electrolyte solutions",
@@ -2774,7 +2732,7 @@
   "paper": "Chem-SophIns-CHEX-27-2023",
   "q_no": 92,
   "context": null,
-  "question": "The reagent which is used to\ndistinguish between phenol and\nbenzoic acid is",
+  "question": "The reagent which is used to distinguish between phenol and benzoic acid is",
   "options": {
    "A": "neutral FeCl3",
    "B": "Tollens'reagent",
@@ -2803,7 +2761,7 @@
   "paper": "Chem-SophIns-CHEX-27-2023",
   "q_no": 93,
   "context": null,
-  "question": "Among the following compounds,\nwhich one will be most acidic?",
+  "question": "Among the following compounds, which one will be most acidic?",
   "options": {
    "A": "2-chloroethanol",
    "B": "Phenol",
@@ -2832,12 +2790,12 @@
   "paper": "Chem-SophIns-CHEX-27-2023",
   "q_no": 94,
   "context": null,
-  "question": "Electronic absorption spectral bands\nof lanthanoid ion complexes arising\nfrom f-f transitions are\nsharp\nbroad\nstrong\ndependent on the type of ligand",
+  "question": "Electronic absorption spectral bands of lanthanoid ion complexes arising from f-f transitions are",
   "options": {
-   "A": "",
-   "B": "",
-   "C": "",
-   "D": ""
+   "A": "sharp",
+   "B": "broad",
+   "C": "strong",
+   "D": "dependent on the type of ligand"
   },
   "answer": "A",
   "answer_text": null,
@@ -2850,13 +2808,8 @@
   "subject": "",
   "topic": "",
   "subtopic": "",
-  "flags": [
-   "options_incomplete",
-   "options_repeat"
-  ],
-  "images": [
-   "images/APSC-Chemical-Examiner-2023-Chem-SophIns-CHEX-27-2023/q094.webp"
-  ],
+  "flags": [],
+  "images": [],
   "in_site": true
  },
  {
@@ -2866,7 +2819,7 @@
   "paper": "Chem-SophIns-CHEX-27-2023",
   "q_no": 95,
   "context": null,
-  "question": "Which one of the following proteins\ndoes not contain iron?",
+  "question": "Which one of the following proteins does not contain iron?",
   "options": {
    "A": "Cytochrome P450",
    "B": "Hemerythrin",
@@ -2895,12 +2848,12 @@
   "paper": "Chem-SophIns-CHEX-27-2023",
   "q_no": 96,
   "context": null,
-  "question": "Which one of the following oxyacids\nof chlorine is the strongest acid in\naqueous solution?",
+  "question": "Which one of the following oxyacids of chlorine is the strongest acid in aqueous solution?",
   "options": {
    "A": "HC1O4",
    "B": "HC1O3",
    "C": "HOCI",
-   "D": "HC1O2"
+   "D": "DHC1O2"
   },
   "answer": "A",
   "answer_text": null,
@@ -2929,7 +2882,7 @@
    "A": "acquiring a representative fraction from the material to be analyzed",
    "B": "a substance or chemical constituent that is being analyzed",
    "C": "a procedure of calibrating the instruments used",
-   "D": "screening of appropriate reagent and physical parameters for doing chemical analysis CHEX/CHSOIN/I/24/52-A 18"
+   "D": "screening of appropriate reagent and physical parameters for doing chemical analysis"
   },
   "answer": "A",
   "answer_text": null,
@@ -2953,7 +2906,7 @@
   "paper": "Chem-SophIns-CHEX-27-2023",
   "q_no": 98,
   "context": null,
-  "question": "The number of nodes present in\nthe HOMO of 1,3,5-hexatriene in its\nground state is",
+  "question": "The number of nodes present in the HOMO of 1,3,5-hexatriene in its ground state is",
   "options": {
    "A": "one",
    "B": "two",
@@ -2982,7 +2935,7 @@
   "paper": "Chem-SophIns-CHEX-27-2023",
   "q_no": 99,
   "context": null,
-  "question": "Which one of the following reagents\nis used in the laboratory for the\ndetection of a carbonyl compound?",
+  "question": "Which one of the following reagents is used in the laboratory for the detection of a carbonyl compound?",
   "options": {
    "A": "Hydroxylamine",
    "B": "Hydrazine",
@@ -3011,12 +2964,12 @@
   "paper": "Chem-SophIns-CHEX-27-2023",
   "q_no": 100,
   "context": null,
-  "question": "In inorganic salt analysis, the NO3\nanion radical is detected by a test\nknown as the 'brown ring test'. The\nbrown ring is obtained due to the\nformation of\n(A)[Fe(NO)3(H2O)2]SO4\n(BH2Fe(CN)6·6NO\n[Fe(H2O)5 NO]SO4\n(FeSO4·3HNO3\nCHEX/CHSOIN/I/24/52-A\t19\nSEAL\nCHEX/CHSOIN/I/24/52-A\t20\t24T—30×4",
+  "question": "In inorganic salt analysis, the NO3 anion radical is detected by a test known as the 'brown ring test'. The brown ring is obtained due to the formation of",
   "options": {
-   "A": "",
-   "B": "",
-   "C": "",
-   "D": ""
+   "A": "[Fe(NO)3(H2O)2]SO4",
+   "B": "H2Fe(CN)6·6NO",
+   "C": "[Fe(H2O)5 NO]SO4 (FeSO4·3HNO3 CHEX/CHSOIN/I/24/52-A 19 [ P.T.O.",
+   "D": "CHEX/CHSOIN/I/24/52-A 20 24T—30×4"
   },
   "answer": "C",
   "answer_text": null,
@@ -3030,8 +2983,7 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete",
-   "options_repeat"
+   "match_unverified"
   ],
   "images": [
    "images/APSC-Chemical-Examiner-2023-Chem-SophIns-CHEX-27-2023/q100.webp",

@@ -1,17 +1,46 @@
 [
  {
-  "id": "APSC-Inspector-of-Legal-Metrology-2025-GScience-10-2025-Q004",
+  "id": "APSC-Inspector-of-Legal-Metrology-2025-GScience-10-2025-Q001",
   "exam": "APSC-Inspector-of-Legal-Metrology",
   "cycle": "2025",
   "paper": "GScience-10-2025",
-  "q_no": 4,
+  "q_no": 1,
   "context": null,
-  "question": "Use of eraser, blade, chemical whitener fluid to rectify any response is prohibited.",
+  "question": "The average of first 100 natural numbers is",
   "options": {
-   "A": "",
-   "B": "",
-   "C": "",
-   "D": ""
+   "A": "9.09 (0)",
+   "B": "50·0",
+   "C": "55·5",
+   "D": "55.0"
+  },
+  "answer": "A",
+  "answer_text": null,
+  "answer_note": null,
+  "answer_source": "official_provisional_key",
+  "has_visual": false,
+  "text_source": "ocr",
+  "page": 2,
+  "series": "A",
+  "subject": "",
+  "topic": "",
+  "subtopic": "",
+  "flags": [],
+  "images": [],
+  "in_site": true
+ },
+ {
+  "id": "APSC-Inspector-of-Legal-Metrology-2025-GScience-10-2025-Q002",
+  "exam": "APSC-Inspector-of-Legal-Metrology",
+  "cycle": "2025",
+  "paper": "GScience-10-2025",
+  "q_no": 2,
+  "context": null,
+  "question": "If the average of m numbers is n2 and that of n numbers is m², then the average of (m + n) numbers is",
+  "options": {
+   "A": "(m-n)",
+   "B": "mn",
+   "C": "(m+n)",
+   "D": "m n"
   },
   "answer": "B",
   "answer_text": null,
@@ -19,18 +48,73 @@
   "answer_source": "official_provisional_key",
   "has_visual": false,
   "text_source": "ocr",
-  "page": 1,
+  "page": 2,
+  "series": "A",
+  "subject": "",
+  "topic": "",
+  "subtopic": "",
+  "flags": [],
+  "images": [],
+  "in_site": true
+ },
+ {
+  "id": "APSC-Inspector-of-Legal-Metrology-2025-GScience-10-2025-Q003",
+  "exam": "APSC-Inspector-of-Legal-Metrology",
+  "cycle": "2025",
+  "paper": "GScience-10-2025",
+  "q_no": 3,
+  "context": null,
+  "question": "If 16a +16b = 48, then what is the average of a and b?",
+  "options": {
+   "A": "1·5",
+   "B": "2.5",
+   "C": "3",
+   "D": "5"
+  },
+  "answer": "A",
+  "answer_text": null,
+  "answer_note": null,
+  "answer_source": "official_provisional_key",
+  "has_visual": false,
+  "text_source": "ocr",
+  "page": 2,
   "series": "A",
   "subject": "",
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete",
-   "options_repeat"
+   "math"
   ],
-  "images": [
-   "images/APSC-Inspector-of-Legal-Metrology-2025-GScience-10-2025/q004.webp"
-  ],
+  "images": [],
+  "in_site": true
+ },
+ {
+  "id": "APSC-Inspector-of-Legal-Metrology-2025-GScience-10-2025-Q004",
+  "exam": "APSC-Inspector-of-Legal-Metrology",
+  "cycle": "2025",
+  "paper": "GScience-10-2025",
+  "q_no": 4,
+  "context": null,
+  "question": "3 litres of water is added to 15 litres of a mixture of 20% solution of alcohol in water. The strength of alcohol is now 12 1 % 16 21 %",
+  "options": {
+   "A": "2",
+   "B": "3",
+   "C": "24%",
+   "D": "16%"
+  },
+  "answer": "B",
+  "answer_text": null,
+  "answer_note": null,
+  "answer_source": "official_provisional_key",
+  "has_visual": false,
+  "text_source": "ocr",
+  "page": 2,
+  "series": "A",
+  "subject": "",
+  "topic": "",
+  "subtopic": "",
+  "flags": [],
+  "images": [],
   "in_site": true
  },
  {
@@ -40,12 +124,12 @@
   "paper": "GScience-10-2025",
   "q_no": 5,
   "context": null,
-  "question": "Please ensure that the Test Booklet has the required number of pages (23) and 100 questions immediately after\nopening the Booklet. In case of any discrepancy, please report the same to the Invigilator.",
+  "question": "A reduction of 20% in the price of rice enables a person to buy 3·5 kg more rice for 385·00. The original price of rice was",
   "options": {
-   "A": "",
-   "B": "",
-   "C": "",
-   "D": ""
+   "A": "20·00 per kg",
+   "B": "22·50 per kg",
+   "C": "25·00 per kg",
+   "D": "27·50 per kg"
   },
   "answer": "D",
   "answer_text": null,
@@ -53,18 +137,13 @@
   "answer_source": "official_provisional_key",
   "has_visual": false,
   "text_source": "ocr",
-  "page": 1,
+  "page": 2,
   "series": "A",
   "subject": "",
   "topic": "",
   "subtopic": "",
-  "flags": [
-   "options_incomplete",
-   "options_repeat"
-  ],
-  "images": [
-   "images/APSC-Inspector-of-Legal-Metrology-2025-GScience-10-2025/q005.webp"
-  ],
+  "flags": [],
+  "images": [],
   "in_site": true
  },
  {
@@ -74,12 +153,12 @@
   "paper": "GScience-10-2025",
   "q_no": 6,
   "context": null,
-  "question": "No candidate shall be admitted to the Examination Hall/Room 20 minutes after the commencement of the\nexamination.",
+  "question": "If the side of a square is increased by 25%, its area increases by",
   "options": {
-   "A": "",
-   "B": "",
-   "C": "",
-   "D": ""
+   "A": "25%",
+   "B": "55%",
+   "C": "40·5%",
+   "D": "56·25%"
   },
   "answer": "D",
   "answer_text": null,
@@ -87,18 +166,13 @@
   "answer_source": "official_provisional_key",
   "has_visual": false,
   "text_source": "ocr",
-  "page": 1,
+  "page": 2,
   "series": "A",
   "subject": "",
   "topic": "",
   "subtopic": "",
-  "flags": [
-   "options_incomplete",
-   "options_repeat"
-  ],
-  "images": [
-   "images/APSC-Inspector-of-Legal-Metrology-2025-GScience-10-2025/q006.webp"
-  ],
+  "flags": [],
+  "images": [],
   "in_site": true
  },
  {
@@ -108,12 +182,12 @@
   "paper": "GScience-10-2025",
   "q_no": 7,
   "context": null,
-  "question": "No candidate shall leave the Examination Hall/Room without prior permission of the Supervisor/Invigilator. No\ncandidate shall be permitted to hand over his/her Answer-Sheet and leave the Examination Hall/Room before\nexpiry of the full time allotted for each paper.",
+  "question": "If sin42°= x, then what is cos48°?",
   "options": {
-   "A": "",
-   "B": "",
-   "C": "",
-   "D": ""
+   "A": "-x",
+   "B": "B",
+   "C": "+ 1",
+   "D": "$\\xx$"
   },
   "answer": "B",
   "answer_text": null,
@@ -121,18 +195,16 @@
   "answer_source": "official_provisional_key",
   "has_visual": false,
   "text_source": "ocr",
-  "page": 1,
+  "page": 2,
   "series": "A",
   "subject": "",
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete",
-   "options_repeat"
+   "symbols",
+   "math"
   ],
-  "images": [
-   "images/APSC-Inspector-of-Legal-Metrology-2025-GScience-10-2025/q007.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -142,27 +214,23 @@
   "paper": "GScience-10-2025",
   "q_no": 8,
   "context": null,
-  "question": "No Mobile Phone, Electronic Communication Device, etc., are allowed to be carried inside the Examination\nHall/Room by the candidates. Any Mobile Phone, Electronic Communication Device, etc., found in possession\nof the candidate inside the Examination Hall/Room, even if on off mode, shall be liable for confiscation.",
-  "options": {
-   "A": "",
-   "B": "",
-   "C": "",
-   "D": ""
-  },
+  "question": "If (tanθ+cotθ)=5, then what is (tan{2 θ+cot2θ)?\n(A) 25\n(B) 27",
+  "options": {},
   "answer": null,
   "answer_text": null,
   "answer_note": null,
   "answer_source": null,
   "has_visual": false,
   "text_source": "ocr",
-  "page": 1,
+  "page": 2,
   "series": "A",
   "subject": "",
   "topic": "",
   "subtopic": "",
   "flags": [
    "options_incomplete",
-   "options_repeat"
+   "symbols",
+   "math"
   ],
   "images": [
    "images/APSC-Inspector-of-Legal-Metrology-2025-GScience-10-2025/q008.webp"
@@ -176,12 +244,12 @@
   "paper": "GScience-10-2025",
   "q_no": 9,
   "context": null,
-  "question": "No candidate shall have in his/her possession inside the Examination Hall/Room any book, notebook or loose\npaper, except his/her Admission Certificate and other connected papers permitted by the Commission.",
+  "question": "If a vertical pole of 6 m has a shadow of length 2√3 m, then what is the angle of elevation of the sun?",
   "options": {
-   "A": "",
-   "B": "",
-   "C": "",
-   "D": ""
+   "A": "30°",
+   "B": "45°",
+   "C": "60°",
+   "D": "65° sin θ - cos θ"
   },
   "answer": "C",
   "answer_text": null,
@@ -189,14 +257,13 @@
   "answer_source": "official_provisional_key",
   "has_visual": false,
   "text_source": "ocr",
-  "page": 1,
+  "page": 3,
   "series": "A",
   "subject": "",
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete",
-   "options_repeat"
+   "math"
   ],
   "images": [
    "images/APSC-Inspector-of-Legal-Metrology-2025-GScience-10-2025/q009.webp"
@@ -210,12 +277,12 @@
   "paper": "GScience-10-2025",
   "q_no": 10,
   "context": null,
-  "question": "Complete silence must be observed in the Examination Hall/Room. No candidate shall copy from the paper of",
+  "question": "If 4cotθ= 3, then is sin θ+ cosθ",
   "options": {
-   "A": "",
-   "B": "",
-   "C": "",
-   "D": ""
+   "A": "1",
+   "B": "7",
+   "C": "3I2",
+   "D": "None of the above"
   },
   "answer": "A",
   "answer_text": null,
@@ -223,18 +290,15 @@
   "answer_source": "official_provisional_key",
   "has_visual": false,
   "text_source": "ocr",
-  "page": 1,
+  "page": 3,
   "series": "A",
   "subject": "",
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete",
-   "options_repeat"
+   "math"
   ],
-  "images": [
-   "images/APSC-Inspector-of-Legal-Metrology-2025-GScience-10-2025/q010.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -244,12 +308,12 @@
   "paper": "GScience-10-2025",
   "q_no": 11,
   "context": null,
-  "question": "to obtain irregular assistance of any kind.",
+  "question": "If sin A:cosA= 4:7, then 7 sin A - 3 cos A 7 sin A + 2 cos A is",
   "options": {
-   "A": "",
-   "B": "",
-   "C": "",
-   "D": ""
+   "A": "16",
+   "B": "3",
+   "C": "3",
+   "D": "312"
   },
   "answer": "A",
   "answer_text": null,
@@ -257,14 +321,14 @@
   "answer_source": "official_provisional_key",
   "has_visual": false,
   "text_source": "ocr",
-  "page": 1,
+  "page": 3,
   "series": "A",
   "subject": "",
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete",
-   "options_repeat"
+   "options_repeat",
+   "math"
   ],
   "images": [
    "images/APSC-Inspector-of-Legal-Metrology-2025-GScience-10-2025/q011.webp"
@@ -278,12 +342,12 @@
   "paper": "GScience-10-2025",
   "q_no": 12,
   "context": null,
-  "question": "This Test Booklet can be carried with you after answering the questions in the prescribed Answer-Sheet.\nNoncompliance with any of the above instructions will render a candidate liable to penalty as may be\ndeemed fit.",
+  "question": "The length of a rectangular plot is 4.5 times that of its breadth. If the area of the plot is 200 square metres, then its length is",
   "options": {
-   "A": "",
-   "B": "",
-   "C": "",
-   "D": ""
+   "A": "25 m",
+   "B": "62 m",
+   "C": "27 m",
+   "D": "None of the above"
   },
   "answer": "D",
   "answer_text": null,
@@ -291,18 +355,13 @@
   "answer_source": "official_provisional_key",
   "has_visual": false,
   "text_source": "ocr",
-  "page": 1,
+  "page": 3,
   "series": "A",
   "subject": "",
   "topic": "",
   "subtopic": "",
-  "flags": [
-   "options_incomplete",
-   "options_repeat"
-  ],
-  "images": [
-   "images/APSC-Inspector-of-Legal-Metrology-2025-GScience-10-2025/q012.webp"
-  ],
+  "flags": [],
+  "images": [],
   "in_site": true
  },
  {
@@ -312,11 +371,11 @@
   "paper": "GScience-10-2025",
   "q_no": 13,
   "context": null,
-  "question": "No rough work is to be done on the OMR Answer-Sheet. You can do the rough work on the space provided in the\nTest Booklet.\nN.B. : There will be negative marking @ O·25 per 1 (one) mark against each wrong answer.\n/15-A\t[ No. of Questions : 100]\n1. The average of first 100 natural\nnumbers is\n9. 09 (0)\n(B) 50·0\n(C) 55·5\n)55.0\n2. If the average of m numbers is n2\nand that of n numbers is m², then\nthe average of (m + n) numbers is\n(A) (m-n)\n(B) mn\n(C) (m+n)\nm\n(D)\nn\n3. If 16a +16b = 48, then what is the\naverage of a and b?\n(A) 1·5\n2. 5\n(?) 3\n(D) 5\n4. 3 litres of water is added to 15 litres\nof a mixture of 20% solution of\nalcohol in water. The strength of\nalcohol is now\n1\t21\n(A) 12 % (B) 16 %\n2\t3\n(C) 24%\t(D) 16%\nLMI/FPCA/II/25/8/15-A\t2\n5. A reduction of 20% in the price of\nrice enables a person to buy 3·5 kg\nmore rice for 385·00. The original\nprice of rice was\n(?) 20·00 per kg\n()22·50 per kg\n(?) 25·00 per kg\n()27·50 per kg\n6. If the side of a square is increased by\n25%, its area increases by\n(A) 25%\n(B) 55%\n(C) 40·5%\n56·25%\n7. If sin42°= x, then what is cos48°?\n(A) -x\nB\n(?) + 1\n(D) $\\xx$\n8. If (tanθ+cotθ)=5, then what is\n(tan{2 θ+cot2θ)?\n(A) 25\n(B) 27\n9. If a vertical pole of 6 m has a shadow\nof length 2√3 m, then what is the\nangle of elevation of the sun?\n(A) 30°\n(B) 45°\n(C) 60°\nD 65°\nsin θ - cos θ\n10. If 4cotθ= 3, then\tis\nsin θ+ cosθ\n(A)\n(B) 7\n(C) 3I2\n(DNone of the above\n11. If sin A:cosA= 4:7, then\n7 sin A - 3 cos A\n7 sin A + 2 cos A\nis\n(A) 16\n(B) 3\n(C)\n(D) 312\nLMI/FPCA/II/25/8/15-A\t3\n12. The length of a rectangular plot is\n4. 5 times that of its breadth. If the\narea of the plot is 200 square\nmetres, then its length is",
+  "question": "If the diagonal of a cube is 4√3 cm, then its volume is",
   "options": {
-   "A": "25 m",
-   "B": "B62 m",
-   "C": "27 m",
+   "A": "64 cc",
+   "B": "69 cc",
+   "C": "36 cc",
    "D": "None of the above"
   },
   "answer": "A",
@@ -325,21 +384,16 @@
   "answer_source": "official_provisional_key",
   "has_visual": false,
   "text_source": "ocr",
-  "page": 1,
+  "page": 3,
   "series": "A",
   "subject": "",
   "topic": "",
   "subtopic": "",
   "flags": [
-   "symbols",
    "math"
   ],
   "images": [
-   "images/APSC-Inspector-of-Legal-Metrology-2025-GScience-10-2025/q013.webp",
-   "images/APSC-Inspector-of-Legal-Metrology-2025-GScience-10-2025/q013-1.webp",
-   "images/APSC-Inspector-of-Legal-Metrology-2025-GScience-10-2025/q013-2.webp",
-   "images/APSC-Inspector-of-Legal-Metrology-2025-GScience-10-2025/q013-3.webp",
-   "images/APSC-Inspector-of-Legal-Metrology-2025-GScience-10-2025/q013-4.webp"
+   "images/APSC-Inspector-of-Legal-Metrology-2025-GScience-10-2025/q013.webp"
   ],
   "in_site": true
  },
@@ -350,7 +404,7 @@
   "paper": "GScience-10-2025",
   "q_no": 14,
   "context": null,
-  "question": "The product of the areas of three\nadjacent faces of a rectangular box is\nequal to",
+  "question": "The product of the areas of three adjacent faces of a rectangular box is equal to",
   "options": {
    "A": "the volume of the box",
    "B": "twice the volume of the box",
@@ -379,7 +433,7 @@
   "paper": "GScience-10-2025",
   "q_no": 15,
   "context": null,
-  "question": "If the variance of 5 values is 0·64,\nthen its standard deviation is",
+  "question": "If the variance of 5 values is 0·64, then its standard deviation is",
   "options": {
    "A": "5·64",
    "B": "0·128",
@@ -408,7 +462,7 @@
   "paper": "GScience-10-2025",
   "q_no": 16,
   "context": null,
-  "question": "If the mean is 25 and the standard\ndeviation is 5, then the coefficient of\nvariation is",
+  "question": "If the mean is 25 and the standard deviation is 5, then the coefficient of variation is",
   "options": {
    "A": "20%",
    "B": "48%",
@@ -437,12 +491,12 @@
   "paper": "GScience-10-2025",
   "q_no": 17,
   "context": null,
-  "question": "The variance of the seven observa-\ntions 6, 7, 10, 12, 13, 8, 14 is\n6 (∀)\n9·25\n8·50\n8·29",
+  "question": "The variance of the seven observations 6, 7, 10, 12, 13, 8, 14 is",
   "options": {
-   "A": "",
-   "B": "",
-   "C": "",
-   "D": ""
+   "A": "6 (∀)",
+   "B": "9·25",
+   "C": "8·50",
+   "D": "8·29"
   },
   "answer": "D",
   "answer_text": null,
@@ -456,13 +510,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete",
-   "options_repeat",
    "symbols"
   ],
-  "images": [
-   "images/APSC-Inspector-of-Legal-Metrology-2025-GScience-10-2025/q017.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -472,12 +522,12 @@
   "paper": "GScience-10-2025",
   "q_no": 18,
   "context": null,
-  "question": "If all the values in a data set are the\nsame, the standard deviation is\n0 (∀)\n1\nequal to the mean\nDundefined\nLMI/FPCA/II/25/8/15-A\t4",
+  "question": "If all the values in a data set are the same, the standard deviation is",
   "options": {
-   "A": "",
-   "B": "",
-   "C": "",
-   "D": ""
+   "A": "0 (∀)",
+   "B": "1",
+   "C": "equal to the mean",
+   "D": "Dundefined"
   },
   "answer": "A",
   "answer_text": null,
@@ -491,13 +541,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete",
-   "options_repeat",
    "symbols"
   ],
-  "images": [
-   "images/APSC-Inspector-of-Legal-Metrology-2025-GScience-10-2025/q018.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -507,7 +553,7 @@
   "paper": "GScience-10-2025",
   "q_no": 19,
   "context": null,
-  "question": "The square of the standard deviation\nis called",
+  "question": "The square of the standard deviation is called",
   "options": {
    "A": "mode",
    "B": "mean",
@@ -536,7 +582,7 @@
   "paper": "GScience-10-2025",
   "q_no": 20,
   "context": null,
-  "question": "The area enclosed between one arch\nof the cycloid\n= a(θ− sinθ),y = a(1−cos θ)\nand its base is",
+  "question": "The area enclosed between one arch of the cycloid = a(θ− sinθ),y = a(1−cos θ) and its base is",
   "options": {
    "A": "3πα2",
    "B": "3i2 $\\πα}$",
@@ -558,9 +604,7 @@
    "symbols",
    "math"
   ],
-  "images": [
-   "images/APSC-Inspector-of-Legal-Metrology-2025-GScience-10-2025/q020.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -570,7 +614,7 @@
   "paper": "GScience-10-2025",
   "q_no": 21,
   "context": null,
-  "question": "The area of the cardioid\nr = a (1 − cos θ)is",
+  "question": "The area of the cardioid r = a (1 − cos θ)is",
   "options": {
    "A": "3πα{2",
    "B": "6παa2",
@@ -590,7 +634,8 @@
   "subtopic": "",
   "flags": [
    "symbols",
-   "math"
+   "math",
+   "low_confidence"
   ],
   "images": [
    "images/APSC-Inspector-of-Legal-Metrology-2025-GScience-10-2025/q021.webp"
@@ -604,7 +649,7 @@
   "paper": "GScience-10-2025",
   "q_no": 22,
   "context": null,
-  "question": "The length of the arc of the parabola\nx2 = 4ay measured from the vertex\nto one extremity of the latus rectum\nis",
+  "question": "The length of the arc of the parabola x2 = 4ay measured from the vertex to one extremity of the latus rectum is",
   "options": {
    "A": "log(1+√\\sqt{})",
    "B": "log$√\\sqrt2$",
@@ -638,12 +683,12 @@
   "paper": "GScience-10-2025",
   "q_no": 23,
   "context": null,
-  "question": "The volume of the solid generated\nby the revolution of the cardioid\nr = a (1 + cos θ) about the initial line is\n8 $πa^{}$\n3\n3 $πa^}$\n8\n3πα\n(8πα2",
+  "question": "The volume of the solid generated by the revolution of the cardioid r = a (1 + cos θ) about the initial line is 8 $πa^{}$",
   "options": {
-   "A": "",
-   "B": "",
-   "C": "",
-   "D": ""
+   "A": "3 3 $πa^}$",
+   "B": "8",
+   "C": "3πα",
+   "D": "8πα2"
   },
   "answer": "A",
   "answer_text": null,
@@ -657,14 +702,10 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete",
-   "options_repeat",
    "symbols",
    "math"
   ],
-  "images": [
-   "images/APSC-Inspector-of-Legal-Metrology-2025-GScience-10-2025/q023.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -674,12 +715,12 @@
   "paper": "GScience-10-2025",
   "q_no": 24,
   "context": null,
-  "question": "The surface area of the solid\ngenerated by the revolution of\nthe astroid = acos³3, y=asin³t\nabout the y-axis is",
+  "question": "The surface area of the solid generated by the revolution of the astroid = acos³3, y=asin³t about the y-axis is",
   "options": {
    "A": "12πα{2",
    "B": "12 πα}$ 5 $παa^{2$",
    "C": "12",
-   "D": "5πα{2 LMI/FPCA/II/25/8/15-A 5"
+   "D": "5πα{2"
   },
   "answer": "B",
   "answer_text": null,
@@ -706,7 +747,7 @@
   "paper": "GScience-10-2025",
   "q_no": 25,
   "context": null,
-  "question": "Which of the following statements\nis correct in respect of frictional\nforce?",
+  "question": "Which of the following statements is correct in respect of frictional force?",
   "options": {
    "A": "Frictional force does not obey Newton's second law of motion.",
    "B": "Frictional force does not depend on normal force.",
@@ -735,7 +776,7 @@
   "paper": "GScience-10-2025",
   "q_no": 26,
   "context": null,
-  "question": "A torque of 30N-m applied on a\nwheel causes it to suffer an angular\ndisplacement θ-θ0 =5t2, where θ0\nis a constant. Which of the following\nquantities can be directly derived\nfrom the above data?",
+  "question": "A torque of 30N-m applied on a wheel causes it to suffer an angular displacement θ-θ0 =5t2, where θ0 is a constant. Which of the following quantities can be directly derived from the above data?",
   "options": {
    "A": "Linear acceleration of the wheel",
    "B": "Linear momentum of the wheel",
@@ -756,9 +797,7 @@
   "flags": [
    "math"
   ],
-  "images": [
-   "images/APSC-Inspector-of-Legal-Metrology-2025-GScience-10-2025/q026.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -768,11 +807,11 @@
   "paper": "GScience-10-2025",
   "q_no": 27,
   "context": null,
-  "question": "A big asteroid of mass M breaks into\ntwo parts of masses m and M-m,\nwhich are separated by a distance\nof 200 km. The ratio m/M which\ngives the maximum value of the\ngravitational force between the two\nparts is\n1\t2\n1\t1\n$2}$",
+  "question": "A big asteroid of mass M breaks into two parts of masses m and M-m, which are separated by a distance of 200 km. The ratio m/M which gives the maximum value of the gravitational force between the two parts is",
   "options": {
-   "A": "",
-   "B": "",
-   "C": "",
+   "A": "1 1",
+   "B": "2 1",
+   "C": "$2}$",
    "D": ""
   },
   "answer": "C",
@@ -788,7 +827,6 @@
   "subtopic": "",
   "flags": [
    "options_incomplete",
-   "options_repeat",
    "symbols"
   ],
   "images": [
@@ -803,9 +841,9 @@
   "paper": "GScience-10-2025",
   "q_no": 28,
   "context": null,
-  "question": "A desperado fires a bullet horizon-\ntally into an open water tank\ncreating a hole at a distance h below\nthe surface of water. The pressure\nat the surface of water and the\npressure at the exit hole is same\nas the atmospheric pressure. If the\nhole is taken as a reference level for\nthe vertical height, h of the water\nsurface, then which of the following\nis the correct answer for speed v of\nthe water running out of the hole?\n(g = acceleration due to gravity)\ngh",
+  "question": "A desperado fires a bullet horizon-tally into an open water tank creating a hole at a distance h below the surface of water. The pressure at the surface of water and the pressure at the exit hole is same as the atmospheric pressure. If the hole is taken as a reference level for the vertical height, h of the water surface, then which of the following is the correct answer for speed v of the water running out of the hole? (g = acceleration due to gravity)",
   "options": {
-   "A": "ν=",
+   "A": "ν= gh",
    "B": "ν = √2gh",
    "C": "ν= √q4gh gh",
    "D": "ν ="
@@ -837,12 +875,12 @@
   "paper": "GScience-10-2025",
   "q_no": 29,
   "context": null,
-  "question": "Assume a first-order binomial\nexpansion of\nh -2\n1+ R\nwhere h+ R is the distance to an\nobject from the centre of the earth, R\nbeing the radius of the earth. The\nacceleration dueto gravity\nexperienced by the object at a height\nh is 5·8 m-s-2. If M is the mass of the\nearth, then which one of the\nfollowing is the correct expression\nfor the height of the object from the\nsurface of the earth? (G= universal\nconstant of gravitation and\ng=9.8 m-s-2).\n2R2 2R3",
+  "question": "Assume a first-order binomial expansion of h -2 1+ R where h+ R is the distance to an object from the centre of the earth, R being the radius of the earth. The acceleration dueto gravity experienced by the object at a height h is 5·8 m-s-2. If M is the mass of the earth, then which one of the following is the correct expression for the height of the object from the surface of the earth? (G= universal constant of gravitation and g=9.8 m-s-2). 2R2 2R3",
   "options": {
-   "A": "h =",
-   "B": "h = GM GM $R^{}$ R3",
-   "C": "h =",
-   "D": "h =$ GM GM LMI/FPCA/II/25/8/15-A 6"
+   "A": "h = GM $R^{}$",
+   "B": "h = GM R3",
+   "C": "h = GM",
+   "D": "h =$ GM"
   },
   "answer": "B",
   "answer_text": null,
@@ -856,12 +894,13 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_repeat",
    "symbols",
    "math"
   ],
-  "images": [],
-  "in_site": false
+  "images": [
+   "images/APSC-Inspector-of-Legal-Metrology-2025-GScience-10-2025/q029.webp"
+  ],
+  "in_site": true
  },
  {
   "id": "APSC-Inspector-of-Legal-Metrology-2025-GScience-10-2025-Q030",
@@ -870,12 +909,12 @@
   "paper": "GScience-10-2025",
   "q_no": 30,
   "context": null,
-  "question": "In rotational motion, torque (t) and\nangular velocity (ω) are analogous\nto force and linear velocity in\nlinear motion. What is the\ncorrect expression for the power\ngenerated due to work done by a\ntorque?\nP = ω\nP = 0\nτ\n)P = τ\n(P = dτ\ndω",
+  "question": "In rotational motion, torque (t) and angular velocity (ω) are analogous to force and linear velocity in linear motion. What is the correct expression for the power generated due to work done by a torque?",
   "options": {
-   "A": "",
-   "B": "",
-   "C": "",
-   "D": ""
+   "A": "P = ω",
+   "B": "P = 0 τ",
+   "C": "P = τ",
+   "D": "P = dτ dω"
   },
   "answer": "A",
   "answer_text": null,
@@ -889,14 +928,10 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete",
-   "options_repeat",
    "symbols",
    "math"
   ],
-  "images": [
-   "images/APSC-Inspector-of-Legal-Metrology-2025-GScience-10-2025/q030.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -906,10 +941,10 @@
   "paper": "GScience-10-2025",
   "q_no": 31,
   "context": null,
-  "question": "A statue of mass m is completely\nimmersed in seawater with a rope\nhoisting the statue. If B is the\nbuoyant force on the statue and\nthe statue is at rest, then which\none of the following is the correct\nexpression for the tension in the\nrope?",
+  "question": "A statue of mass m is completely immersed in seawater with a rope hoisting the statue. If B is the buoyant force on the statue and the statue is at rest, then which one of the following is the correct expression for the tension in the rope?",
   "options": {
-   "A": "T = mg + B",
-   "B": "a T = mg",
+   "A": "T = mg + B a",
+   "B": "T = mg",
    "C": "T = mg − B",
    "D": "T = B"
   },
@@ -928,9 +963,7 @@
    "symbols",
    "math"
   ],
-  "images": [
-   "images/APSC-Inspector-of-Legal-Metrology-2025-GScience-10-2025/q031.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -940,7 +973,7 @@
   "paper": "GScience-10-2025",
   "q_no": 32,
   "context": null,
-  "question": "The density of a material is\n8. 0 × 103 kg/m3. The volume of\nwater that has the same mass as\none cubic metre of that material is to\nbe placed inside a cubical container\nof side L such that water completely\nfills the container. The value of L\nthat is chosen is (density of water =\n103}kg/m3)",
+  "question": "The density of a material is 8.0 × 103 kg/m3. The volume of water that has the same mass as one cubic metre of that material is to be placed inside a cubical container of side L such that water completely fills the container. The value of L that is chosen is (density of water = 103}kg/m3)",
   "options": {
    "A": "1·78 m",
    "B": "2·00 m",
@@ -974,10 +1007,10 @@
   "paper": "GScience-10-2025",
   "q_no": 33,
   "context": null,
-  "question": "Bodies when heated undergo thermal\nexpansion because",
+  "question": "Bodies when heated undergo thermal expansion because",
   "options": {
    "A": "volume of atoms/molecules inside the bodies increases with temperature",
-   "B": "amplitude of vibration of atoms/molecules increases and hence the average distance among them increases",
+   "B": "mplitude of vibration of atoms/molecules increases and hence the average distance among them increases",
    "C": "atoms/molecules start repelling one another athigher temperatures",
    "D": "None of the above"
   },
@@ -1003,12 +1036,12 @@
   "paper": "GScience-10-2025",
   "q_no": 34,
   "context": null,
-  "question": "The magnitude of electric field E\nproduced by a uniformly charged\nsphere varies with distance r from its\ncentre as\n1\t1\n$\\2}$\n1\t1\n$\\sqrtr$\nLMI/FPCA/II/25/8/15-A\t7",
+  "question": "The magnitude of electric field E produced by a uniformly charged sphere varies with distance r from its centre as 1 1",
   "options": {
-   "A": "",
-   "B": "",
+   "A": "$\\2}$ 1",
+   "B": "1",
    "C": "",
-   "D": ""
+   "D": "$\\sqrtr$"
   },
   "answer": "A",
   "answer_text": null,
@@ -1023,7 +1056,6 @@
   "subtopic": "",
   "flags": [
    "options_incomplete",
-   "options_repeat",
    "symbols"
   ],
   "images": [
@@ -1038,7 +1070,7 @@
   "paper": "GScience-10-2025",
   "q_no": 35,
   "context": null,
-  "question": "Electric field of a dipole measured\nat a distant point varies as ε\nwhereas that of a single point charge\nvaries as. It means that the\n$\\2}$\nelectric field of a dipole decreases\nmore rapidly with distance. What is\nthe reason?",
+  "question": "Electric field of a dipole measured at a distant point varies as ε whereas that of a single point charge varies as $\\2}$ . It means that the electric field of a dipole decreases more rapidly with distance. What is the reason?",
   "options": {
    "A": "Coulomb's law is not applicable for charges of an electric dipole",
    "B": "From a large distance, the dipole looks like a combination of two equal and opposite charges which almost coincide, thus reducing the strength of the field",
@@ -1059,9 +1091,7 @@
   "flags": [
    "symbols"
   ],
-  "images": [
-   "images/APSC-Inspector-of-Legal-Metrology-2025-GScience-10-2025/q035.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -1071,7 +1101,7 @@
   "paper": "GScience-10-2025",
   "q_no": 36,
   "context": null,
-  "question": "An insulating sphere of radius R is\nuniformly charged with total electric\ncharge Q. Consider a concentric\nspherical surface of radius r inside\nthe sphere. Which of the following\nexpresses Gauss' law for electric field\nE at r?",
+  "question": "An insulating sphere of radius R is uniformly charged with total electric charge Q. Consider a concentric spherical surface of radius r inside the sphere. Which of the following expresses Gauss' law for electric field E at r?",
   "options": {
    "A": "4πr2E= Qr2$ ε0R^3}$",
    "B": "4πr{2E= Q 4πε0r",
@@ -1093,9 +1123,7 @@
    "symbols",
    "math"
   ],
-  "images": [
-   "images/APSC-Inspector-of-Legal-Metrology-2025-GScience-10-2025/q036.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -1105,7 +1133,7 @@
   "paper": "GScience-10-2025",
   "q_no": 37,
   "context": null,
-  "question": "When a dielectric material of\ndielectric constant K is inserted\nbetween the plates of a parallel-\nplate capacitor, which one of\nthe following represents a correct\nphysical process?",
+  "question": "When a dielectric material of dielectric constant K is inserted between the plates of a parallel-plate capacitor, which one of the following represents a correct physical process?",
   "options": {
    "A": "The capacitance of the capacitor is reduced by a factor K.",
    "B": "The potential difference between the plates increases by a factor K.",
@@ -1134,12 +1162,12 @@
   "paper": "GScience-10-2025",
   "q_no": 38,
   "context": null,
-  "question": "A copper wire is carrying a current\non account of the applied electric\nfield E. The electric field required\nto generate a current density J in\nthe wire is directly proportional to J.\nThe proportionality factor is known\nas",
+  "question": "A copper wire is carrying a current on account of the applied electric field E. The electric field required to generate a current density J in the wire is directly proportional to J. The proportionality factor is known as",
   "options": {
    "A": "resistance",
-   "B": "dielectric constant",
+   "B": "ielectric constant",
    "C": "resistivity",
-   "D": "conductivity LMI/FPCA/II/25/8/15-A"
+   "D": "conductivity"
   },
   "answer": "C",
   "answer_text": null,
@@ -1163,7 +1191,7 @@
   "paper": "GScience-10-2025",
   "q_no": 39,
   "context": null,
-  "question": "Magnetic field lines always form\nclosed loops because",
+  "question": "Magnetic field lines always form closed loops because",
   "options": {
    "A": "magnetic field is produced by current-carrying loops",
    "B": "there is no magnetic monopole",
@@ -1192,7 +1220,7 @@
   "paper": "GScience-10-2025",
   "q_no": 40,
   "context": null,
-  "question": "A charged particle of mass m and\ncharge q is moving with a\nvelocity v in a uniform magnetic field\nB and is describing a helical path\nwith radius R. The time required\nto complete one revolution of the\ncharged particle is",
+  "question": "A charged particle of mass m and charge q is moving with a velocity v in a uniform magnetic field B and is describing a helical path with radius R. The time required to complete one revolution of the charged particle is",
   "options": {
    "A": "T=$ qB m",
    "B": "BT = m qB",
@@ -1214,9 +1242,7 @@
    "symbols",
    "math"
   ],
-  "images": [
-   "images/APSC-Inspector-of-Legal-Metrology-2025-GScience-10-2025/q040.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -1226,10 +1252,10 @@
   "paper": "GScience-10-2025",
   "q_no": 41,
   "context": null,
-  "question": "The figure shows an electric dipole\nwhere charge separation is d and the\npoint P is situated at a distance z\nfrom the centre of the dipole. P lies\non the dipole axis. If z= 50d, then\nthe electric field E of the positive\ncharge (+q)at P is\nP ↑\n+q\nd\nb-\nq",
+  "question": "The figure shows an electric dipole where charge separation is d and the point P is situated at a distance z from the centre of the dipole. P lies on the dipole axis. If z= 50d, then the electric field E of the positive charge (+q)at P is P ↑ +q d b-",
   "options": {
-   "A": "4πε0d2 q",
-   "B": "4πεo(40d)2 q",
+   "A": "q 4πε0d2",
+   "B": "q 4πεo(40d)2 q",
    "C": "πε0(99d)2",
    "D": "b πε0(100d)2"
   },
@@ -1237,7 +1263,7 @@
   "answer_text": null,
   "answer_note": null,
   "answer_source": "official_provisional_key",
-  "has_visual": false,
+  "has_visual": true,
   "text_source": "ocr",
   "page": 9,
   "series": "A",
@@ -1260,12 +1286,12 @@
   "paper": "GScience-10-2025",
   "q_no": 42,
   "context": null,
-  "question": "The electric potential at the centre P\nof the square of side length d whose\nfour corners are occupied by charges\n+Q, $+Q,-Q,+4Qis\n+Q +Q\nP•\n-Q +4Q\n→\nd",
+  "question": "The electric potential at the centre P of the square of side length d whose four corners are occupied by charges +Q, $+Q,-Q,+4Qis +Q +Q P•\n-Q +4Q → d",
   "options": {
-   "A": "$3√sqr2}$",
-   "B": "10Q 4πε0d 4πε0d",
-   "C": "6Q",
-   "D": "$5\\sqrt2}$ 4πε0d 4πε0d LMI/FPCA/II/25/8/15-A 9"
+   "A": "$3√sqr2}$ 4πε0d",
+   "B": "10Q 4πε0d",
+   "C": "6Q 4πε0d",
+   "D": "$5\\sqrt2}$ 4πε0d"
   },
   "answer": "D",
   "answer_text": null,
@@ -1282,7 +1308,9 @@
    "symbols",
    "math"
   ],
-  "images": [],
+  "images": [
+   "images/APSC-Inspector-of-Legal-Metrology-2025-GScience-10-2025/q042.webp"
+  ],
   "in_site": true
  },
  {
@@ -1292,12 +1320,12 @@
   "paper": "GScience-10-2025",
   "q_no": 43,
   "context": null,
-  "question": "Four statements are given below.\nWhich two of the statements are\nsimultaneously true about the\nelectric field lines?\n(i) Electric field lines are always\nclosed loops.\n(ii) Electric field lines are always\nparallel to each other.\n(iii) Electric field lines can begin or\nend inside a region space only\nwhen there is charge within the\nregion.\n(iv) The number of electric field\nlines per unit area is propor-\ntional to the electric field.",
+  "question": "Four statements are given below. Which two of the statements are simultaneously true about the electric field lines?\n(i) Electric field lines are always closed loops.\n(ii) Electric field lines are always parallel to each other.\n(iii) Electric field lines can begin or end inside a region space only when there is charge within the region.\n(iv) The number of electric field lines per unit area is propor-tional to the electric field.",
   "options": {
    "A": "(i) and (ii)",
-   "B": "(ii) and (iii)",
-   "C": "(i) and (iv)",
-   "D": "(iii) and (iv)"
+   "B": "ii) and (iii)",
+   "C": "i) and (iv)",
+   "D": "iii) and (iv)"
   },
   "answer": "D",
   "answer_text": null,
@@ -1321,7 +1349,7 @@
   "paper": "GScience-10-2025",
   "q_no": 44,
   "context": null,
-  "question": "Magnetic flux through a solenoid\nof 100 turns changes from\n1·44 × 10-5 Wb to zero within 25 ms.\nThe induced emf in the solenoid\nis",
+  "question": "Magnetic flux through a solenoid of 100 turns changes from 1·44 × 10-5 Wb to zero within 25 ms. The induced emf in the solenoid is",
   "options": {
    "A": "5·76 mV",
    "B": "57.6 mV",
@@ -1350,7 +1378,7 @@
   "paper": "GScience-10-2025",
   "q_no": 45,
   "context": null,
-  "question": "A source emf e is connected to\na resistor of resistance R and an\ninductor of inductance L. The\ncurrent flowing in the circuit is I.\nThe energy conservation in the\ncircuit implies the following\nequation :\nel = R{2 +L dI\nI\ndt\nThe second term in the right-hand\nside represents",
+  "question": "A source emf e is connected to a resistor of resistance R and an inductor of inductance L. The current flowing in the circuit is I. The energy conservation in the circuit implies the following equation : el = R{2 +L dI I dt The second term in the right-hand side represents",
   "options": {
    "A": "thermal energy dissipated in the circuit",
    "B": "the rate at which thermal energy is dissipated",
@@ -1372,9 +1400,7 @@
    "symbols",
    "math"
   ],
-  "images": [
-   "images/APSC-Inspector-of-Legal-Metrology-2025-GScience-10-2025/q045.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -1384,12 +1410,12 @@
   "paper": "GScience-10-2025",
   "q_no": 46,
   "context": null,
-  "question": "Identify the correct statement about\nelectromagnetic induction.",
+  "question": "Identify the correct statement about electromagnetic induction.",
   "options": {
    "A": "Induced electric field E i$ related to induced emf e as e= $fE.asfr}$ where S is the surface area.",
    "B": "Induced emf is produced by static electric charges.",
    "C": "Lenz's law of electromagnetic induction gives the magnitude of the induced emf.",
-   "D": "Induced emf is produced by a changing magnetic field. LMI/FPCA/II/25/8/15-A"
+   "D": "Induced emf is produced by a changing magnetic field."
   },
   "answer": "D",
   "answer_text": null,
@@ -1404,7 +1430,8 @@
   "subtopic": "",
   "flags": [
    "symbols",
-   "math"
+   "math",
+   "low_confidence"
   ],
   "images": [
    "images/APSC-Inspector-of-Legal-Metrology-2025-GScience-10-2025/q046.webp"
@@ -1418,12 +1445,12 @@
   "paper": "GScience-10-2025",
   "q_no": 47,
   "context": null,
-  "question": "Which one of the following is an\nincorrect statement about electro-\nmagnetic induction?\nA current is induced in a loop of\nconducting wire when a bar\nmagnet is moved towards it.\ncurrent is induced in a loop of\nconducting wire when the loop\nis moved towards a bar magnet.\nThe magnitude of the induced\ncurrent does not depend on the\nsize of the loop.\nA current is induced in the\nloop whenever the number of\nmagnetic field lines passing\nthrough it changes.",
+  "question": "Which one of the following is an incorrect statement about electro-magnetic induction?",
   "options": {
-   "A": "",
-   "B": "",
-   "C": "",
-   "D": ""
+   "A": "A current is induced in a loop of conducting wire when a bar magnet is moved towards it.",
+   "B": "current is induced in a loop of conducting wire when the loop is moved towards a bar magnet.",
+   "C": "The magnitude of the induced current does not depend on the size of the loop.",
+   "D": "A current is induced in the loop whenever the number of magnetic field lines passing through it changes."
   },
   "answer": "C",
   "answer_text": null,
@@ -1436,13 +1463,8 @@
   "subject": "",
   "topic": "",
   "subtopic": "",
-  "flags": [
-   "options_incomplete",
-   "options_repeat"
-  ],
-  "images": [
-   "images/APSC-Inspector-of-Legal-Metrology-2025-GScience-10-2025/q047.webp"
-  ],
+  "flags": [],
+  "images": [],
   "in_site": true
  },
  {
@@ -1481,7 +1503,7 @@
   "paper": "GScience-10-2025",
   "q_no": 49,
   "context": null,
-  "question": "An object is freely falling under\ngravity with acceleration due to\ngravity, g= 9·8 m/s2. Which one of\nthe following is a correct statement\nabout the motion?",
+  "question": "An object is freely falling under gravity with acceleration due to gravity, g= 9·8 m/s2. Which one of the following is a correct statement about the motion?",
   "options": {
    "A": "The speed of the object increases but the force on the object remains constant.",
    "B": "The speed of the object remains constant as the acceleration is constant.",
@@ -1514,7 +1536,7 @@
   "paper": "GScience-10-2025",
   "q_no": 50,
   "context": null,
-  "question": "While loosening or tightening a\nscrew, a screwdriver of large radius\nhandle is required. The reason is",
+  "question": "While loosening or tightening a screw, a screwdriver of large radius handle is required. The reason is",
   "options": {
    "A": "it causes largeangular acceleration with a small torque",
    "B": "it causes large angular acceleration with a large torque",
@@ -1543,11 +1565,11 @@
   "paper": "GScience-10-2025",
   "q_no": 51,
   "context": null,
-  "question": "Given 1 atomic mass unit as\n1 u = 1·66 × 10-27 kg, the number of\ncarbon atoms that is to be\nassembled to make 1 kg mass is",
+  "question": "Given 1 atomic mass unit as 1 u = 1·66 × 10-27 kg, the number of carbon atoms that is to be assembled to make 1 kg mass is",
   "options": {
-   "A": "5. 02× 1025",
+   "A": "5.02× 1025",
    "B": "5·02× 1027",
-   "C": "6. 02× 1026",
+   "C": "6.02× 1026",
    "D": "6·02 × 1027"
   },
   "answer": "A",
@@ -1564,9 +1586,7 @@
   "flags": [
    "math"
   ],
-  "images": [
-   "images/APSC-Inspector-of-Legal-Metrology-2025-GScience-10-2025/q051.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -1576,12 +1596,12 @@
   "paper": "GScience-10-2025",
   "q_no": 52,
   "context": null,
-  "question": "A piston with a small cross-sectional\narea A1 exerts a force F1 on a\nconfined incompressible fluid. The\npressure is transmitted through the\nfluid undiminished in magnitude to\na large area of cross-section A2,\nwhere F2 is the force. Which one of\nthe following relations is true?",
+  "question": "A piston with a small cross-sectional area A1 exerts a force F1 on a confined incompressible fluid. The pressure is transmitted through the fluid undiminished in magnitude to a large area of cross-section A2, where F2 is the force. Which one of the following relations is true?",
   "options": {
    "A": "F2 =$ A1 F1 A2",
-   "B": "F2 A2 = F1 $A_1$",
-   "C": "A1A2 A_2",
-   "D": "F2 = F2 = F1 $A1F LMI/FPCA/II/25/8/15-A 11"
+   "B": "F2 A2 F1 = $A_1$",
+   "C": "F2 = A1A2 F1",
+   "D": "F2 = A_2 $A1F"
   },
   "answer": "B",
   "answer_text": null,
@@ -1596,7 +1616,8 @@
   "subtopic": "",
   "flags": [
    "symbols",
-   "math"
+   "math",
+   "low_confidence"
   ],
   "images": [
    "images/APSC-Inspector-of-Legal-Metrology-2025-GScience-10-2025/q052.webp"
@@ -1610,11 +1631,11 @@
   "paper": "GScience-10-2025",
   "q_no": 53,
   "context": null,
-  "question": "An object of mass m is initially at\nrest. It is acted upon by a varying\nforce F=kji+k2t³}, t is in second\nand k1 and k2 are constants. The\nvelocity of the object at t= 1s is\nK2",
+  "question": "An object of mass m is initially at rest. It is acted upon by a varying force F=kji+k2t³}, t is in second and k1 and k2 are constants. The velocity of the object at t= 1s is K2",
   "options": {
    "A": "k+ k1 4k2 <)",
-   "B": "i+ m m k1 k2 j",
-   "C": "m m k1 k2",
+   "B": "i+ m m",
+   "C": "k1 k2 j m m k1 k2",
    "D": "i+ m 4m"
   },
   "answer": "D",
@@ -1644,12 +1665,12 @@
   "paper": "GScience-10-2025",
   "q_no": 54,
   "context": null,
-  "question": "Which one of the following is the\ncorrect expression for temperature at\nwhich a gas escapes the earth?\nGiven M and R are the mass and\nthe radius of the earth, m is the\nmass of one molecule of the gas,\nkB is the Boltzmann constant and\nG is the universal constant of\ngravitation.\n=L (∀ 5GMm\n3kBR\n2GMm\nT=\n3kBR\n= 2GMm\n3kBR{2\n5GMm\nT=\n3kBR2",
+  "question": "Which one of the following is the correct expression for temperature at which a gas escapes the earth? Given M and R are the mass and the radius of the earth, m is the mass of one molecule of the gas, kB is the Boltzmann constant and G is the universal constant of gravitation.",
   "options": {
-   "A": "",
-   "B": "",
-   "C": "",
-   "D": ""
+   "A": "=L (∀ 5GMm 3kBR",
+   "B": "T= 2GMm 3kBR",
+   "C": "= 2GMm 3kBR{2",
+   "D": "T= 5GMm 3kBR2"
   },
   "answer": "B",
   "answer_text": null,
@@ -1663,14 +1684,10 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete",
-   "options_repeat",
    "symbols",
    "math"
   ],
-  "images": [
-   "images/APSC-Inspector-of-Legal-Metrology-2025-GScience-10-2025/q054.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -1680,12 +1697,12 @@
   "paper": "GScience-10-2025",
   "q_no": 55,
   "context": null,
-  "question": "The depth in seawater where the\ngauge pressure is 1·00 × 105 Pa is\n(Given the density of seawater is\n1·03× 103kg/m³3and g= 9·8 m-s-2)",
+  "question": "The depth in seawater where the gauge pressure is 1·00 × 105 Pa is (Given the density of seawater is 1·03× 103kg/m³3and g= 9·8 m-s-2)",
   "options": {
    "A": "12·91 m",
    "B": "11·91 m",
-   "C": "9. 91 m",
-   "D": "7. 91 m"
+   "C": "9.91 m",
+   "D": "7.91 m"
   },
   "answer": "C",
   "answer_text": null,
@@ -1701,9 +1718,7 @@
   "flags": [
    "math"
   ],
-  "images": [
-   "images/APSC-Inspector-of-Legal-Metrology-2025-GScience-10-2025/q055.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -1713,7 +1728,7 @@
   "paper": "GScience-10-2025",
   "q_no": 56,
   "context": null,
-  "question": "There are two particles of mass\nm1 = 1 kg and m2= 2 kg on the xy-\nplane. Their position vectors are\ngiven as 2i+3j and 5i+6j, where\ndistances are in metres. The\nmagnitude of x-component of the\nposition vector of the centre of mass\nof the system is",
+  "question": "There are two particles of mass m1 = 1 kg and m2= 2 kg on the xy-plane. Their position vectors are given as 2i+3j and 5i+6j, where distances are in metres. The magnitude of x-component of the position vector of the centre of mass of the system is",
   "options": {
    "A": "4 m",
    "B": "5 m",
@@ -1746,12 +1761,12 @@
   "paper": "GScience-10-2025",
   "q_no": 57,
   "context": null,
-  "question": "Which one of the following is\nthe rotational equivalence of\nNewton'slaw dp ? (Symbols\ndt\ndenote their usual meanings)\n$\\fa =$ $da$ $\\frac}$ aL",
+  "question": "Which one of the following is the rotational equivalence of Newton'slaw dp ? (Symbols dt denote their usual meanings) $\\fa =$ $da$ $\\frac}$ aL",
   "options": {
    "A": "pp",
    "B": "= p",
    "C": "$d\\fr{2}$ $\\f {2 }$ d (r·u",
-   "D": "= pp dt LMI/FPCA/II/25/8/15-A 12"
+   "D": "= pp dt"
   },
   "answer": "B",
   "answer_text": null,
@@ -1778,7 +1793,7 @@
   "paper": "GScience-10-2025",
   "q_no": 58,
   "context": null,
-  "question": "The dimension of torque is same\nas that of",
+  "question": "The dimension of torque is same as that of",
   "options": {
    "A": "work",
    "B": "angular momentum",
@@ -1807,12 +1822,12 @@
   "paper": "GScience-10-2025",
   "q_no": 59,
   "context": null,
-  "question": "A physicist tries to estimate\nthe density of the earth by\nmeasuring the acceleration due to\ngravity. He knows the value of\nthe earth's radius R. If he assumes\nthat the earth is a uniform sphere,\nthen which of the following\nrepresents a correct formula for\nthe density of the earth? (Symbols\ndenote their usual meanings)\ng",
+  "question": "A physicist tries to estimate the density of the earth by measuring the acceleration due to gravity. He knows the value of the earth's radius R. If he assumes that the earth is a uniform sphere, then which of the following represents a correct formula for the density of the earth? (Symbols denote their usual meanings)",
   "options": {
-   "A": "ρ= 3πGR³3",
-   "B": "3g ρ= 4πGR 3g",
-   "C": "ρ = 4πGR g",
-   "D": "ρ = GR3"
+   "A": "ρ= g 3πGR³3",
+   "B": "ρ= 3g 4πGR",
+   "C": "ρ = 3g 4πGR",
+   "D": "ρ = g GR3"
   },
   "answer": "C",
   "answer_text": null,
@@ -1829,9 +1844,7 @@
    "symbols",
    "math"
   ],
-  "images": [
-   "images/APSC-Inspector-of-Legal-Metrology-2025-GScience-10-2025/q059.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -1841,7 +1854,7 @@
   "paper": "GScience-10-2025",
   "q_no": 60,
   "context": null,
-  "question": "A body of mass O·3 kg is attached to\none end of a spring of length 1 m.\nThe string will break if the tension\nexceeds 120 N. The body is whirled\nin a horizontal circle, the other end\nof the string being fixed at the centre\nof the circle. The maximum speed\nthe body attains without breaking\nthe string is",
+  "question": "A body of mass O·3 kg is attached to one end of a spring of length 1 m. The string will break if the tension exceeds 120 N. The body is whirled in a horizontal circle, the other end of the string being fixed at the centre of the circle. The maximum speed the body attains without breaking the string is",
   "options": {
    "A": "30 m/s",
    "B": "20m/s",
@@ -1870,12 +1883,12 @@
   "paper": "GScience-10-2025",
   "q_no": 61,
   "context": null,
-  "question": "A particle is acted by a conservative\nforce. Its potential energy is given by\n1 $(x {2+y2})\nU =\nThe magnitude of the force at the\npoint (x, y)= (3, 4) is\nF=25 N (BF= 16 N\nF=9N\tF=5N",
+  "question": "A particle is acted by a conservative force. Its potential energy is given by U = 1 $(x {2+y2}) The magnitude of the force at the point (x, y)= (3, 4) is",
   "options": {
-   "A": "",
-   "B": "",
-   "C": "",
-   "D": ""
+   "A": "F=25 N",
+   "B": "F= 16 N",
+   "C": "F=9N",
+   "D": "F=5N"
   },
   "answer": "D",
   "answer_text": null,
@@ -1889,8 +1902,6 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete",
-   "options_repeat",
    "symbols",
    "math"
   ],
@@ -1906,12 +1917,12 @@
   "paper": "GScience-10-2025",
   "q_no": 62,
   "context": null,
-  "question": "A ball of mass 1 kg hits a wall by\nmoving towards the negative x-axis\nwith a speed of 30 m/s. It then\nbounces back towards the positive\nx-axis with a speed of 20 m/s. If the\ncollision time is O·01 second, then\nwhat is the force experienced by the\nball at the collision with wall?",
+  "question": "A ball of mass 1 kg hits a wall by moving towards the negative x-axis with a speed of 30 m/s. It then bounces back towards the positive x-axis with a speed of 20 m/s. If the collision time is O·01 second, then what is the force experienced by the ball at the collision with wall?",
   "options": {
    "A": "0·05 N",
-   "B": "0. 5 N",
+   "B": "0.5 N",
    "C": "50 N",
-   "D": "5000 N LMI/FPCA/II/25/8/15-A"
+   "D": "5000 N"
   },
   "answer": "D",
   "answer_text": null,
@@ -1935,7 +1946,7 @@
   "paper": "GScience-10-2025",
   "q_no": 63,
   "context": null,
-  "question": "The moment of inertia of a\ncylinder of mass M and radius R\n1 MR{2\nabout the axis of rotation is\nA force of 9 N has been applied on\nthe lever arm of the cylinder\nobtaining the maximum torque. The\nlever arm is equal to twice the radius\nof the cylinder, R= O·06 m. If the\nmass of the cylinder is 25 kg, then\nthe angular acceleration of the\ncylinder due to the applied torque is",
+  "question": "The moment of inertia of a cylinder of mass M and radius R 1 MR{2 about the axis of rotation is 2 A force of 9 N has been applied on the lever arm of the cylinder obtaining the maximum torque. The lever arm is equal to twice the radius of the cylinder, R= O·06 m. If the mass of the cylinder is 25 kg, then the angular acceleration of the cylinder due to the applied torque is",
   "options": {
    "A": "12 rad/s2",
    "B": "16 rad/s2",
@@ -1969,11 +1980,11 @@
   "paper": "GScience-10-2025",
   "q_no": 64,
   "context": null,
-  "question": "Which of the following statements is\ncorrect in respect of dew point?",
+  "question": "Which of the following statements is correct in respect of dew point?",
   "options": {
    "A": "The dew point is the temperature at which the air becomes saturated with the water vapour present in the air.",
    "B": "When the air is cooled down to its dew point, the relative humidity of the air becomes 100%.",
-   "C": "When the temperature drops below the dew point, condensa- tion takes place.",
+   "C": "When the temperature drops below the dew point, condensation takes place.",
    "D": "All of the above statements are true."
   },
   "answer": "D",
@@ -1998,7 +2009,7 @@
   "paper": "GScience-10-2025",
   "q_no": 65,
   "context": null,
-  "question": "Which of the following is a\ncorrect statement about buoyant\nforce?",
+  "question": "Which of the following is a correct statement about buoyant force?",
   "options": {
    "A": "Buoyant force does not depend on the acceleration due to gravity.",
    "B": "uoyant force is proportional to the density of the fluid.",
@@ -2027,12 +2038,12 @@
   "paper": "GScience-10-2025",
   "q_no": 66,
   "context": null,
-  "question": "Which one of the following is\nthe definition of relative humidity?",
+  "question": "Which one of the following is the definition of relative humidity?",
   "options": {
    "A": "It is the ratio of the partial pressure of water vapour in the air to the saturation water vapour pressure at the same temperature, expressed as a percentage.",
    "B": "It is the ratio of partial pressure of water vapour at room temperature to the pressure of air at the same temperature, expressed as a percentage.",
    "C": "It is mass of the water vapour present in 1·0 m³3 of air, expressed as a percentage.",
-   "D": "It is the partial pressure of water vapour in the air, expressed as a percentage. LMI/FPCA/II/25/8/15-A 14"
+   "D": "It is the partial pressure of water vapour in the air, expressed as a percentage."
   },
   "answer": "A",
   "answer_text": null,
@@ -2056,7 +2067,7 @@
   "paper": "GScience-10-2025",
   "q_no": 67,
   "context": null,
-  "question": "Absolute zero temperature (O K=\n273·15°Crefers to",
+  "question": "Absolute zero temperature (O K= 273·15°Crefers to",
   "options": {
    "A": "temperature at which water freezes to solid state",
    "B": "temperature at which absolute pressure of all gases becomes zero",
@@ -2077,9 +2088,7 @@
   "flags": [
    "math"
   ],
-  "images": [
-   "images/APSC-Inspector-of-Legal-Metrology-2025-GScience-10-2025/q067.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -2089,7 +2098,7 @@
   "paper": "GScience-10-2025",
   "q_no": 68,
   "context": null,
-  "question": "The volume of certain amount of\nwater changes with temperature as\nshown in the figure. What can be\nsaid about water from the figure?\nExpansion of water\n1008\nVolume of 1 kg of water (in 1005·75 mL)\n1003·5\n1001·25\n0 4 8 12 16 20 24 28\nTemperature (in °C)",
+  "question": "The volume of certain amount of water changes with temperature as shown in the figure. What can be said about water from the figure? Expansion of water 1008 Volume of 1 kg of water (in mL) 1005·75 1003·5\n1001·25 0 4 8 12 16 20 24 28 Temperature (in °C)",
   "options": {
    "A": "Water contracts on freezing.",
    "B": "Water has positive coefficient of volume expansion between 0 °C and 4 °C.",
@@ -2100,7 +2109,7 @@
   "answer_text": null,
   "answer_note": null,
   "answer_source": "official_provisional_key",
-  "has_visual": false,
+  "has_visual": true,
   "text_source": "ocr",
   "page": 14,
   "series": "A",
@@ -2108,7 +2117,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [],
-  "images": [],
+  "images": [
+   "images/APSC-Inspector-of-Legal-Metrology-2025-GScience-10-2025/q068.webp"
+  ],
   "in_site": true
  },
  {
@@ -2129,7 +2140,7 @@
   "answer_text": null,
   "answer_note": null,
   "answer_source": "official_provisional_key",
-  "has_visual": false,
+  "has_visual": true,
   "text_source": "ocr",
   "page": 15,
   "series": "A",
@@ -2138,10 +2149,13 @@
   "subtopic": "",
   "flags": [
    "options_repeat",
-   "math"
+   "math",
+   "match_unverified"
   ],
-  "images": [],
-  "in_site": false
+  "images": [
+   "images/APSC-Inspector-of-Legal-Metrology-2025-GScience-10-2025/q069.webp"
+  ],
+  "in_site": true
  },
  {
   "id": "APSC-Inspector-of-Legal-Metrology-2025-GScience-10-2025-Q070",
@@ -2150,7 +2164,7 @@
   "paper": "GScience-10-2025",
   "q_no": 70,
   "context": null,
-  "question": "Two parallel-plate capacitors have\nidentical charge q and area of cross-\nsection A. The plates of capacitor 1\nare separated by twice the separa-\ntion of the plates of capacitor 2.\nWhich one of the following\nstatements is correct?",
+  "question": "Two parallel-plate capacitors have identical charge q and area of cross-section A. The plates of capacitor 1 are separated by twice the separation of the plates of capacitor 2. Which one of the following statements is correct?",
   "options": {
    "A": "Capacitances of both the capacitors are same.",
    "B": "Capacitance of the capacitor 1 is twice the capacitance of the capacitor 2.",
@@ -2179,7 +2193,7 @@
   "paper": "GScience-10-2025",
   "q_no": 71,
   "context": null,
-  "question": "In an experimental setup, an electric\nfield E and a magnetic field B are\nkept perpendicular to each other.\nA charge q with mass m moves along\nthe direction of the electric field and\nhence perpendicular to the magnetic\nfield with a velocity ν. The charge\nhas been accelerated by a potential\ndifference V. If the electric force and\nthe magnetic force on the charged\nparticle balance, and E, B and V are\nknown, the experiment can be used\nto measure",
+  "question": "In an experimental setup, an electric field E and a magnetic field B are kept perpendicular to each other. A charge q with mass m moves along the direction of the electric field and hence perpendicular to the magnetic field with a velocity ν. The charge has been accelerated by a potential difference V. If the electric force and the magnetic force on the charged particle balance, and E, B and V are known, the experiment can be used to measure",
   "options": {
    "A": "only the charge of the particle",
    "B": "only the mass of the particle",
@@ -2200,9 +2214,7 @@
   "flags": [
    "symbols"
   ],
-  "images": [
-   "images/APSC-Inspector-of-Legal-Metrology-2025-GScience-10-2025/q071.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -2212,12 +2224,12 @@
   "paper": "GScience-10-2025",
   "q_no": 72,
   "context": null,
-  "question": "A circular area of radius 2 cm is\nplaced in the xy-plane. A uniform\nmagnetic field B= O·14 T is applied\nalong the +z direction. The flux\npassing through the circular\narea is\n=1·76× 10-3 Wb\n(B)= 1·76× 10-4 Wb\n= 1·21× 10-5 Wb\n()=2·76×10-4 Wb",
+  "question": "A circular area of radius 2 cm is placed in the xy-plane. A uniform magnetic field B= O·14 T is applied along the +z direction. The flux passing through the circular area is",
   "options": {
-   "A": "",
-   "B": "",
-   "C": "",
-   "D": ""
+   "A": "=1·76× 10-3 Wb",
+   "B": "= 1·76× 10-4 Wb",
+   "C": "= 1·21× 10-5 Wb",
+   "D": "=2·76×10-4 Wb"
   },
   "answer": "B",
   "answer_text": null,
@@ -2231,13 +2243,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete",
-   "options_repeat",
    "math"
   ],
-  "images": [
-   "images/APSC-Inspector-of-Legal-Metrology-2025-GScience-10-2025/q072.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -2247,12 +2255,12 @@
   "paper": "GScience-10-2025",
   "q_no": 73,
   "context": null,
-  "question": "Three forces act on a body\nsimultaneously. The body executes\na rectilinear uniform motion\nwith velocity v = (2ms-1)i - (7ms−1)j\nin the xy-plane. Two of the forces\nare\n(2N)i +(3N)j + (-2N) and\n(-5N)i +(8N)j + (-2N)k\nThe third force is",
+  "question": "Three forces act on a body simultaneously. The body executes a rectilinear uniform motion with velocity v = (2ms-1)i - (7ms−1)j in the xy-plane. Two of the forces are (2N)i +(3N)j + (-2N) and (-5N)i +(8N)j + (-2N)k The third force is",
   "options": {
    "A": "zero",
    "B": "(-3Ni + (1 1N)j + (4N)",
    "C": "(3N)i + (−11N)j + (-4N)",
-   "D": "((3N + (−11)j + (4N) LMI/FPCA/II/25/8/15-A 16"
+   "D": "(3N + (−11)j + (4N)"
   },
   "answer": "D",
   "answer_text": null,
@@ -2269,9 +2277,7 @@
    "symbols",
    "math"
   ],
-  "images": [
-   "images/APSC-Inspector-of-Legal-Metrology-2025-GScience-10-2025/q073.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -2281,10 +2287,10 @@
   "paper": "GScience-10-2025",
   "q_no": 74,
   "context": null,
-  "question": "A constant electric field E along\npositive x-axis acts on a charged\nparticle of mass m = 3 × 10-5 kg and\ncharge Q= 6 C, which is initially\nat rest at the origin (x=O). The\ndistance covered by the particle after\ntime t is",
+  "question": "A constant electric field E along positive x-axis acts on a charged particle of mass m = 3 × 10-5 kg and charge Q= 6 C, which is initially at rest at the origin (x=O). The distance covered by the particle after time t is",
   "options": {
    "A": "= 3×105Et2$",
-   "B": "(= 105t2",
+   "B": "= 105t2",
    "C": "= 2× 10 5Et2$",
    "D": "= 213 ×105Et2"
   },
@@ -2303,9 +2309,7 @@
    "symbols",
    "math"
   ],
-  "images": [
-   "images/APSC-Inspector-of-Legal-Metrology-2025-GScience-10-2025/q074.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -2315,7 +2319,7 @@
   "paper": "GScience-10-2025",
   "q_no": 75,
   "context": null,
-  "question": "The working principle of a thermo-\nmeter (A) temperature measuring\ndevice) is based on",
+  "question": "The working principle of a thermo-meter (a temperature measuring device) is based on",
   "options": {
    "A": "equipartition of energy",
    "B": "conservation of energy",
@@ -2344,7 +2348,7 @@
   "paper": "GScience-10-2025",
   "q_no": 76,
   "context": null,
-  "question": "Which of the following represents\nbest of the law of constant\ncomposition?",
+  "question": "Which of the following represents best of the law of constant composition?",
   "options": {
    "A": "Elements exist in atomic form",
    "B": "Compounds always have fixed ratios",
@@ -2373,7 +2377,7 @@
   "paper": "GScience-10-2025",
   "q_no": 77,
   "context": null,
-  "question": "Which of the following is a\nmetalloid?",
+  "question": "Which of the following is a metalloid?",
   "options": {
    "A": "Boron",
    "B": "Aluminum",
@@ -2402,7 +2406,7 @@
   "paper": "GScience-10-2025",
   "q_no": 78,
   "context": null,
-  "question": "An experiment gives the following\nvalues of titrant in a titration\nexperiment :\n11·9 ml, 11·8 ml and 11·8 ml\nThe true value of the titrant should\nbe 11·3 ml. The experimental data\nare",
+  "question": "An experiment gives the following values of titrant in a titration experiment : 11·9 ml, 11·8 ml and 11·8 ml The true value of the titrant should be 11·3 ml. The experimental data are",
   "options": {
    "A": "precise and accurate",
    "B": "precise but not accurate",
@@ -2431,12 +2435,12 @@
   "paper": "GScience-10-2025",
   "q_no": 79,
   "context": null,
-  "question": "What is the percentage\nuncertainty in measuring 10·0 g of\nsolid with ±0·01 g error?",
+  "question": "What is the percentage uncertainty in measuring 10·0 g of solid with ±0·01 g error?",
   "options": {
    "A": "0·01%",
    "B": "1·0%",
    "C": "10%",
-   "D": "0·1% LMI/FPCA/II/25/8/15-A"
+   "D": "0·1%"
   },
   "answer": "D",
   "answer_text": null,
@@ -2460,18 +2464,18 @@
   "paper": "GScience-10-2025",
   "q_no": 80,
   "context": null,
-  "question": "Express O·0003141 in scientific\nnotation with 4 significant figures.",
+  "question": "Express O·0003141 in scientific notation with 4 significant figures.",
   "options": {
    "A": "3·14× 10-4",
    "B": "31·410 × 10-5",
    "C": "3·141 × 10-4",
-   "D": "D0·31410 × 10-3"
+   "D": "0·31410 × 10-3"
   },
   "answer": "C",
   "answer_text": null,
   "answer_note": null,
   "answer_source": "official_provisional_key",
-  "has_visual": false,
+  "has_visual": true,
   "text_source": "ocr",
   "page": 17,
   "series": "A",
@@ -2479,7 +2483,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [],
-  "images": [],
+  "images": [
+   "images/APSC-Inspector-of-Legal-Metrology-2025-GScience-10-2025/q080.webp"
+  ],
   "in_site": true
  },
  {
@@ -2489,7 +2495,7 @@
   "paper": "GScience-10-2025",
   "q_no": 81,
   "context": null,
-  "question": "Calculate the pressure exerted\nby 12 g of helium gas when kept\nin a vessel of volume 1·0 dm³3\nat 25°C assuming it behaves\nideally.",
+  "question": "Calculate the pressure exerted by 12 g of helium gas when kept in a vessel of volume 1·0 dm³3 at 25°C assuming it behaves ideally.",
   "options": {
    "A": "7436·45 atm",
    "B": "83·00 atm",
@@ -2518,12 +2524,12 @@
   "paper": "GScience-10-2025",
   "q_no": 82,
   "context": null,
-  "question": "The density of Hg is 13·596 g per cc\nand acceleration due to gravity is\n980·67 cm-s-2. The pressure exerted\nby a column of 76 cm of Hg is",
+  "question": "The density of Hg is 13·596 g per cc and acceleration due to gravity is 980·67 cm-s-2. The pressure exerted by a column of 76 cm of Hg is\n(A) 101·33 Pa",
   "options": {
-   "A": "101·33 Pa",
-   "B": "B10·133 kPa",
-   "C": "101·33 kPa",
-   "D": "1·0133 kPa"
+   "A": "10·133 kPa",
+   "B": "101·33 kPa",
+   "C": "1·0133 kPa",
+   "D": "PcV"
   },
   "answer": "C",
   "answer_text": null,
@@ -2547,7 +2553,7 @@
   "paper": "GScience-10-2025",
   "q_no": 83,
   "context": null,
-  "question": "PcV\nThe value of the ratio\tfor the\nRTC\nvan der Waals equation is",
+  "question": "The value of the ratio RTC for the van der Waals equation is",
   "options": {
    "A": "∞13",
    "B": "3|∞",
@@ -2568,9 +2574,7 @@
   "flags": [
    "symbols"
   ],
-  "images": [
-   "images/APSC-Inspector-of-Legal-Metrology-2025-GScience-10-2025/q083.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -2580,7 +2584,7 @@
   "paper": "GScience-10-2025",
   "q_no": 84,
   "context": null,
-  "question": "The ratio between the Boyle's\ntemperature and the critical\ntemperature for a van der Waals\ngas is",
+  "question": "The ratio between the Boyle's temperature and the critical temperature for a van der Waals gas is",
   "options": {
    "A": "8",
    "B": "27",
@@ -2611,12 +2615,12 @@
   "paper": "GScience-10-2025",
   "q_no": 85,
   "context": null,
-  "question": "In an experiment, a lower value of\nstandard deviation indicates",
+  "question": "In an experiment, a lower value of standard deviation indicates",
   "options": {
    "A": "the result is accurate",
    "B": "the result is accurate and precise",
    "C": "the result is precise",
-   "D": "the result is neither accurate nor precise LMI/FPCA/II/25/8/15-A 18"
+   "D": "the result is neither accurate nor precise"
   },
   "answer": "C",
   "answer_text": null,
@@ -2640,7 +2644,7 @@
   "paper": "GScience-10-2025",
   "q_no": 86,
   "context": null,
-  "question": "An instrument with systematic error\nwill affect",
+  "question": "An instrument with systematic error will affect",
   "options": {
    "A": "accuracy",
    "B": "precision",
@@ -2669,10 +2673,10 @@
   "paper": "GScience-10-2025",
   "q_no": 87,
   "context": null,
-  "question": "Glucose contains 6 carbon, 6 oxygen\nand 12 hydrogen atoms. The\nempirical formula of glucose is",
+  "question": "Glucose contains 6 carbon, 6 oxygen and 12 hydrogen atoms. The empirical formula of glucose is",
   "options": {
    "A": "C6H1206",
-   "B": "CH2O",
+   "B": "H2O",
    "C": "1212H24",
    "D": "None of the above"
   },
@@ -2698,12 +2702,12 @@
   "paper": "GScience-10-2025",
   "q_no": 88,
   "context": null,
-  "question": "The electronic configuration of\nCu+is",
+  "question": "The electronic configuration of Cu+is",
   "options": {
    "A": "[Ar]3d10",
    "B": "[Ar]4s13α9",
    "C": "[Ar]4s23α9",
-   "D": "([Ar]4s23α8"
+   "D": "[Ar]4s23α8"
   },
   "answer": "A",
   "answer_text": null,
@@ -2727,7 +2731,7 @@
   "paper": "GScience-10-2025",
   "q_no": 89,
   "context": null,
-  "question": "Which of the following is not a\nd-block element?",
+  "question": "Which of the following is not a d-block element?",
   "options": {
    "A": "Hafnium",
    "B": "Cerium",
@@ -2756,7 +2760,7 @@
   "paper": "GScience-10-2025",
   "q_no": 90,
   "context": null,
-  "question": "Which of the following is\nhomogeneous mixture?",
+  "question": "Which of the following is homogeneous mixture?",
   "options": {
    "A": "Air",
    "B": "Concrete",
@@ -2785,12 +2789,12 @@
   "paper": "GScience-10-2025",
   "q_no": 91,
   "context": null,
-  "question": "Froth flotation method is used\nfor",
+  "question": "Froth flotation method is used for",
   "options": {
    "A": "carbonate ores",
    "B": "oxide ores",
    "C": "halide ores",
-   "D": "sulphide ores LMI/FPCA/II/25/8/15-A"
+   "D": "sulphide ores"
   },
   "answer": "D",
   "answer_text": null,
@@ -2814,7 +2818,7 @@
   "paper": "GScience-10-2025",
   "q_no": 92,
   "context": null,
-  "question": "Which of the following metals\nis found in native state in\nnature?",
+  "question": "Which of the following metals is found in native state in nature?",
   "options": {
    "A": "Sodium",
    "B": "Iron",
@@ -2843,12 +2847,12 @@
   "paper": "GScience-10-2025",
   "q_no": 93,
   "context": null,
-  "question": "In the extraction of iron, iron oxide\nis reduced by\nhydrogen\n(carbon dioxide\ncarbon monoxide\n(D)None of the above",
+  "question": "In the extraction of iron, iron oxide is reduced by",
   "options": {
-   "A": "",
-   "B": "",
-   "C": "",
-   "D": ""
+   "A": "hydrogen",
+   "B": "arbon dioxide",
+   "C": "carbon monoxide",
+   "D": "None of the above"
   },
   "answer": "C",
   "answer_text": null,
@@ -2861,13 +2865,8 @@
   "subject": "",
   "topic": "",
   "subtopic": "",
-  "flags": [
-   "options_incomplete",
-   "options_repeat"
-  ],
-  "images": [
-   "images/APSC-Inspector-of-Legal-Metrology-2025-GScience-10-2025/q093.webp"
-  ],
+  "flags": [],
+  "images": [],
   "in_site": true
  },
  {
@@ -2877,7 +2876,7 @@
   "paper": "GScience-10-2025",
   "q_no": 94,
   "context": null,
-  "question": "The alloy of copper and zinc is\nknown as",
+  "question": "The alloy of copper and zinc is known as",
   "options": {
    "A": "brass",
    "B": "bronze",
@@ -2906,7 +2905,7 @@
   "paper": "GScience-10-2025",
   "q_no": 95,
   "context": null,
-  "question": "The method by which aluminum is\nextracted from bauxite is",
+  "question": "The method by which aluminum is extracted from bauxite is",
   "options": {
    "A": "Down's process",
    "B": "Pidgeon process",
@@ -2964,12 +2963,12 @@
   "paper": "GScience-10-2025",
   "q_no": 97,
   "context": null,
-  "question": "Which of the following is an\namphoteric oxide?",
+  "question": "Which of the following is an amphoteric oxide?",
   "options": {
    "A": "CuO",
    "B": "PbO",
    "C": "MgO",
-   "D": "FeO LMI/FPCA/II/25/8/15-A 20"
+   "D": "FeO"
   },
   "answer": "B",
   "answer_text": null,
@@ -2993,12 +2992,12 @@
   "paper": "GScience-10-2025",
   "q_no": 98,
   "context": null,
-  "question": "In hematite ore, the major impurity\nis\nsilica\nsulphide\ngypsum\nmanganese",
+  "question": "In hematite ore, the major impurity is",
   "options": {
-   "A": "",
-   "B": "",
-   "C": "",
-   "D": ""
+   "A": "silica",
+   "B": "sulphide",
+   "C": "gypsum",
+   "D": "manganese"
   },
   "answer": "A",
   "answer_text": null,
@@ -3011,13 +3010,8 @@
   "subject": "",
   "topic": "",
   "subtopic": "",
-  "flags": [
-   "options_incomplete",
-   "options_repeat"
-  ],
-  "images": [
-   "images/APSC-Inspector-of-Legal-Metrology-2025-GScience-10-2025/q098.webp"
-  ],
+  "flags": [],
+  "images": [],
   "in_site": true
  },
  {
@@ -3027,7 +3021,7 @@
   "paper": "GScience-10-2025",
   "q_no": 99,
   "context": null,
-  "question": "Among the following, which one is\nnot an ore of zinc?",
+  "question": "Among the following, which one is not an ore of zinc?",
   "options": {
    "A": "Hematite",
    "B": "Sphalerite",
@@ -3075,14 +3069,14 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "symbols"
+   "symbols",
+   "match_unverified"
   ],
   "images": [
    "images/APSC-Inspector-of-Legal-Metrology-2025-GScience-10-2025/q100.webp",
    "images/APSC-Inspector-of-Legal-Metrology-2025-GScience-10-2025/q100-1.webp",
    "images/APSC-Inspector-of-Legal-Metrology-2025-GScience-10-2025/q100-2.webp",
-   "images/APSC-Inspector-of-Legal-Metrology-2025-GScience-10-2025/q100-3.webp",
-   "images/APSC-Inspector-of-Legal-Metrology-2025-GScience-10-2025/q100-4.webp"
+   "images/APSC-Inspector-of-Legal-Metrology-2025-GScience-10-2025/q100-3.webp"
   ],
   "in_site": true
  }

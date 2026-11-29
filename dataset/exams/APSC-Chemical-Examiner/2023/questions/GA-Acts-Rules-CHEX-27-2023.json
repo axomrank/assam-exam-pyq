@@ -1,17 +1,104 @@
 [
  {
+  "id": "APSC-Chemical-Examiner-2023-GA-Acts-Rules-CHEX-27-2023-Q001",
+  "exam": "APSC-Chemical-Examiner",
+  "cycle": "2023",
+  "paper": "GA-Acts-Rules-CHEX-27-2023",
+  "q_no": 1,
+  "context": null,
+  "question": "Which of the following Sections of the Assam Excise (Amendment) Act, 2018 provides for penalty for unlawful import, export, transport, manufacture, possession, sale, etc.?",
+  "options": {
+   "A": "Section 49",
+   "B": "Section 53",
+   "C": "Section 55",
+   "D": "None of the above"
+  },
+  "answer": "B",
+  "answer_text": null,
+  "answer_note": null,
+  "answer_source": "official_provisional_key",
+  "has_visual": false,
+  "text_source": "ocr",
+  "page": 2,
+  "series": "A",
+  "subject": "",
+  "topic": "",
+  "subtopic": "",
+  "flags": [],
+  "images": [],
+  "in_site": true
+ },
+ {
+  "id": "APSC-Chemical-Examiner-2023-GA-Acts-Rules-CHEX-27-2023-Q002",
+  "exam": "APSC-Chemical-Examiner",
+  "cycle": "2023",
+  "paper": "GA-Acts-Rules-CHEX-27-2023",
+  "q_no": 2,
+  "context": null,
+  "question": "Which of the following Sections of the Assam Excise (Amendment) Act, 2018 provides for bail?",
+  "options": {
+   "A": "Section 49",
+   "B": "Section 53",
+   "C": "Section 55",
+   "D": "None of the above"
+  },
+  "answer": "A",
+  "answer_text": null,
+  "answer_note": null,
+  "answer_source": "official_provisional_key",
+  "has_visual": false,
+  "text_source": "ocr",
+  "page": 2,
+  "series": "A",
+  "subject": "",
+  "topic": "",
+  "subtopic": "",
+  "flags": [],
+  "images": [],
+  "in_site": true
+ },
+ {
+  "id": "APSC-Chemical-Examiner-2023-GA-Acts-Rules-CHEX-27-2023-Q003",
+  "exam": "APSC-Chemical-Examiner",
+  "cycle": "2023",
+  "paper": "GA-Acts-Rules-CHEX-27-2023",
+  "q_no": 3,
+  "context": null,
+  "question": "Which of the following processes is used in production of beer?",
+  "options": {
+   "A": "Fermentation",
+   "B": "Distillation",
+   "C": "Both fermentation and distillation",
+   "D": "None of the above"
+  },
+  "answer": "A",
+  "answer_text": null,
+  "answer_note": null,
+  "answer_source": "official_provisional_key",
+  "has_visual": false,
+  "text_source": "ocr",
+  "page": 2,
+  "series": "A",
+  "subject": "",
+  "topic": "",
+  "subtopic": "",
+  "flags": [],
+  "images": [],
+  "in_site": true
+ },
+ {
   "id": "APSC-Chemical-Examiner-2023-GA-Acts-Rules-CHEX-27-2023-Q004",
   "exam": "APSC-Chemical-Examiner",
   "cycle": "2023",
   "paper": "GA-Acts-Rules-CHEX-27-2023",
   "q_no": 4,
   "context": null,
-  "question": "",
+  "question": "As per the Assam Excise Act, 2020,\nwhich of the following terms means to move from one place to another within the territories to which the Act applies?",
   "options": {
-   "A": "",
-   "B": "",
-   "C": "",
-   "D": ""
+   "A": "Import",
+   "B": "Export",
+   "C": "Transport",
+   "D": "Manufacture"
   },
   "answer": "C",
   "answer_text": null,
@@ -19,18 +106,14 @@
   "answer_source": "official_provisional_key",
   "has_visual": false,
   "text_source": "ocr",
-  "page": 1,
+  "page": 2,
   "series": "A",
   "subject": "",
   "topic": "",
   "subtopic": "",
-  "flags": [
-   "options_incomplete",
-   "options_repeat",
-   "question_short"
-  ],
+  "flags": [],
   "images": [],
-  "in_site": false
+  "in_site": true
  },
  {
   "id": "APSC-Chemical-Examiner-2023-GA-Acts-Rules-CHEX-27-2023-Q005",
@@ -39,12 +122,12 @@
   "paper": "GA-Acts-Rules-CHEX-27-2023",
   "q_no": 5,
   "context": null,
-  "question": "Use of eraser, blade, chemical whitener fluid to rectify any response is prohibited.\nPlease ensure that the Test Booklet has the required number of pages (16) and 100 questions immediately after\nopening the Booklet. In case of any discrepancy, please report the same to the Invigilator.",
+  "question": "In the assessment of duty on spirit and in commercial transactions relating thereto the standard of strength is termed as",
   "options": {
-   "A": "",
-   "B": "",
-   "C": "",
-   "D": ""
+   "A": "degree",
+   "B": "proof",
+   "C": "bulk litre",
+   "D": "None of the above"
   },
   "answer": "B",
   "answer_text": null,
@@ -52,18 +135,13 @@
   "answer_source": "official_provisional_key",
   "has_visual": false,
   "text_source": "ocr",
-  "page": 1,
+  "page": 2,
   "series": "A",
   "subject": "",
   "topic": "",
   "subtopic": "",
-  "flags": [
-   "options_incomplete",
-   "options_repeat"
-  ],
-  "images": [
-   "images/APSC-Chemical-Examiner-2023-GA-Acts-Rules-CHEX-27-2023/q005.webp"
-  ],
+  "flags": [],
+  "images": [],
   "in_site": true
  },
  {
@@ -73,12 +151,12 @@
   "paper": "GA-Acts-Rules-CHEX-27-2023",
   "q_no": 6,
   "context": null,
-  "question": "No candidate shall be admitted to the Examination Hall/Room 20 minutes after the commencement of the\nexamination.",
+  "question": "Which of the following instruments is used for ascertaining the specific gravity of sugar solutions?",
   "options": {
-   "A": "",
-   "B": "",
-   "C": "",
-   "D": ""
+   "A": "Hydrometer",
+   "B": "Saccharometer",
+   "C": "Thermometer",
+   "D": "None of the above"
   },
   "answer": "B",
   "answer_text": null,
@@ -86,18 +164,13 @@
   "answer_source": "official_provisional_key",
   "has_visual": false,
   "text_source": "ocr",
-  "page": 1,
+  "page": 2,
   "series": "A",
   "subject": "",
   "topic": "",
   "subtopic": "",
-  "flags": [
-   "options_incomplete",
-   "options_repeat"
-  ],
-  "images": [
-   "images/APSC-Chemical-Examiner-2023-GA-Acts-Rules-CHEX-27-2023/q006.webp"
-  ],
+  "flags": [],
+  "images": [],
   "in_site": true
  },
  {
@@ -107,12 +180,12 @@
   "paper": "GA-Acts-Rules-CHEX-27-2023",
   "q_no": 7,
   "context": null,
-  "question": "No candidate shall leave the Examination Hall/Room without prior permission of the Supervisor/Invigilator. No\ncandidate shall be permitted to hand over his/her Answer-Sheet and leave the Examination Hall/Room before\nexpiry of the full time allotted for each paper.",
+  "question": "Which of the following terms means the difference caused by matter in solution between the true strength of spirit and that indicated by the hydrometer?",
   "options": {
-   "A": "",
-   "B": "",
-   "C": "",
-   "D": ""
+   "A": "Obscuration",
+   "B": "Distillation",
+   "C": "Reduction",
+   "D": "None of the above"
   },
   "answer": "A",
   "answer_text": null,
@@ -120,18 +193,13 @@
   "answer_source": "official_provisional_key",
   "has_visual": false,
   "text_source": "ocr",
-  "page": 1,
+  "page": 2,
   "series": "A",
   "subject": "",
   "topic": "",
   "subtopic": "",
-  "flags": [
-   "options_incomplete",
-   "options_repeat"
-  ],
-  "images": [
-   "images/APSC-Chemical-Examiner-2023-GA-Acts-Rules-CHEX-27-2023/q007.webp"
-  ],
+  "flags": [],
+  "images": [],
   "in_site": true
  },
  {
@@ -141,12 +209,12 @@
   "paper": "GA-Acts-Rules-CHEX-27-2023",
   "q_no": 8,
   "context": null,
-  "question": "No Mobile Phone, Electronic Communication Device, etc., are allowed to be carried inside the Examination\nHall/Room by the candidates. Any Mobile Phone, Electronic Communication Device, etc., found in possession\nof the candidate inside the Examination Hall/Room, even if on off mode, shall be liable for confiscation.",
+  "question": "Which of the following terms means a vessel in which fermentation is carried on?",
   "options": {
-   "A": "",
-   "B": "",
-   "C": "",
-   "D": ""
+   "A": "Vat",
+   "B": "Cask",
+   "C": "Washback",
+   "D": "None of the above"
   },
   "answer": "C",
   "answer_text": null,
@@ -154,18 +222,13 @@
   "answer_source": "official_provisional_key",
   "has_visual": false,
   "text_source": "ocr",
-  "page": 1,
+  "page": 3,
   "series": "A",
   "subject": "",
   "topic": "",
   "subtopic": "",
-  "flags": [
-   "options_incomplete",
-   "options_repeat"
-  ],
-  "images": [
-   "images/APSC-Chemical-Examiner-2023-GA-Acts-Rules-CHEX-27-2023/q008.webp"
-  ],
+  "flags": [],
+  "images": [],
   "in_site": true
  },
  {
@@ -175,12 +238,12 @@
   "paper": "GA-Acts-Rules-CHEX-27-2023",
   "q_no": 9,
   "context": null,
-  "question": "No candidate shall have in his/her possession inside the Examination Hall/Room any book, notebook or loose",
+  "question": "Which of the following items is manufactured in a microbrewery?",
   "options": {
-   "A": "",
-   "B": "",
-   "C": "",
-   "D": ""
+   "A": "Wine",
+   "B": "Draught beer",
+   "C": "Spirit",
+   "D": "None of the above"
   },
   "answer": "B",
   "answer_text": null,
@@ -188,18 +251,13 @@
   "answer_source": "official_provisional_key",
   "has_visual": false,
   "text_source": "ocr",
-  "page": 1,
+  "page": 3,
   "series": "A",
   "subject": "",
   "topic": "",
   "subtopic": "",
-  "flags": [
-   "options_incomplete",
-   "options_repeat"
-  ],
-  "images": [
-   "images/APSC-Chemical-Examiner-2023-GA-Acts-Rules-CHEX-27-2023/q009.webp"
-  ],
+  "flags": [],
+  "images": [],
   "in_site": true
  },
  {
@@ -209,7 +267,7 @@
   "paper": "GA-Acts-Rules-CHEX-27-2023",
   "q_no": 10,
   "context": null,
-  "question": "Medicated wines or spirits means\nthe wines or spirits compounded\nwith various drugs which do not\ncontain more than",
+  "question": "Medicated wines or spirits means the wines or spirits compounded with various drugs which do not contain more than",
   "options": {
    "A": "40 percent of proof spirit",
    "B": "42 percent of proof spirit",
@@ -238,12 +296,12 @@
   "paper": "GA-Acts-Rules-CHEX-27-2023",
   "q_no": 11,
   "context": null,
-  "question": "This Test Booklet can be carried with you after answering the questions in the prescribed Answer-Sheet.",
+  "question": "Which of the following means 'intoxicating' as per the Assam Excise Act, 2000?",
   "options": {
-   "A": "",
-   "B": "",
-   "C": "",
-   "D": ""
+   "A": "Any liquor",
+   "B": "Any intoxicating drug",
+   "C": "Any liquor or intoxicating drug",
+   "D": "None of the above"
   },
   "answer": "C",
   "answer_text": null,
@@ -251,18 +309,13 @@
   "answer_source": "official_provisional_key",
   "has_visual": false,
   "text_source": "ocr",
-  "page": 1,
+  "page": 3,
   "series": "A",
   "subject": "",
   "topic": "",
   "subtopic": "",
-  "flags": [
-   "options_incomplete",
-   "options_repeat"
-  ],
-  "images": [
-   "images/APSC-Chemical-Examiner-2023-GA-Acts-Rules-CHEX-27-2023/q011.webp"
-  ],
+  "flags": [],
+  "images": [],
   "in_site": true
  },
  {
@@ -272,12 +325,12 @@
   "paper": "GA-Acts-Rules-CHEX-27-2023",
   "q_no": 12,
   "context": null,
-  "question": "Noncompliance with any of the above instructions will render a candidate liable to penalty as may be deemed\nfit.",
+  "question": "Which of the following is not a distilled liquor?",
   "options": {
-   "A": "",
-   "B": "",
-   "C": "",
-   "D": ""
+   "A": "Rum",
+   "B": "Beer",
+   "C": "Rectified spirit",
+   "D": "Gin"
   },
   "answer": "B",
   "answer_text": null,
@@ -285,18 +338,13 @@
   "answer_source": "official_provisional_key",
   "has_visual": false,
   "text_source": "ocr",
-  "page": 1,
+  "page": 3,
   "series": "A",
   "subject": "",
   "topic": "",
   "subtopic": "",
-  "flags": [
-   "options_incomplete",
-   "options_repeat"
-  ],
-  "images": [
-   "images/APSC-Chemical-Examiner-2023-GA-Acts-Rules-CHEX-27-2023/q012.webp"
-  ],
+  "flags": [],
+  "images": [],
   "in_site": true
  },
  {
@@ -306,12 +354,12 @@
   "paper": "GA-Acts-Rules-CHEX-27-2023",
   "q_no": 13,
   "context": null,
-  "question": "No rough work is to be done on the OMR Answer-Sheet. You can do the rough work on the space provided in the\nTest Booklet.\nN.B. : There will be negative marking @ O·25 per 1 (one) mark against each wrong answer.\n/53-A\t[ No. of Questions : 100]\n1. Which of the following Sections of\nthe Assam Excise (Amendment)\nAct, 2018 provides for penalty for\nunlawful import, export, transport,\nmanufacture, possession, sale, etc.?\n(A) Section 49\n(B) Section 53\nSection 55\n(D) None of the above\n2. Which of the following Sections\nof the Assam Excise (Amendment)\nAct, 2018 provides for bail?\n(?) Section 49\n(Section 53\n(?) Section 55\n(D) None of the above\n3. Which of the following processes is\nused in production of beer?\n(A) Fermentation\nDistillation\n(C) Both fermentation and\ndistillation\n(D) None of the above\n4. As per the Assam Excise Act, 2020,\nwhich of the following terms means\nto move from one place to another\nwithin the territories to which the\nAct applies?\nImport\nExport\n(?) Transport\nManufacture\nCHEX/GENAR/II/24/53-A\t2\n5. In the assessment of duty on spirit\nand in commercial transactions\nrelating thereto the standard of\nstrength is termed as\n(?) degree\nproof\nbulk litre\n(D) None of the above\n6. Which of the following instruments\nis used for ascertaining the specific\ngravity of sugar solutions?\n(A) Hydrometer\n(B) Saccharometer\n(?) Thermometer\n(D) None of the above\n7. Which of the following terms means\nthe difference caused by matter in\nsolution between the true strength of\nspirit and that indicated by the\nhydrometer?\n(A) Obscuration\nDistillation\nReduction\n(D) None of the above\n8. Which of the following terms means\na vessel in which fermentation is\ncarried on?\n(A) Vat\nCask\nWashback\n(D) None of the above\n9. Which of the following items is\nmanufactured in a microbrewery?\n(A) Wine\n(B) Draught beer\nSpirit\n(D) None of the above\n10. Medicated wines or spirits means\nthe wines or spirits compounded\nwith various drugs which do not\ncontain more than\n(A) 40 percent of proof spirit\n(B) 42 percent of proof spirit\n(C) 45 percent of proof spirit\n(D) None of the above\n11. Which of the following means\n'intoxicating' as per the Assam\nExcise Act, 2000?\n(A) Any liquor\n(B) Any intoxicating drug\n(C) Any liquor or intoxicating drug\n(D) None of the above\nCHEX/GENAR/II/24/53-A\n12. Which of the following is not a\ndistilled liquor?",
+  "question": "Which of the following liquors is made from apples?",
   "options": {
-   "A": "Rum",
-   "B": "Beer",
-   "C": "Rectified spirit",
-   "D": "Gin"
+   "A": "Cider",
+   "B": "Perry",
+   "C": "Beer",
+   "D": "None of the above"
   },
   "answer": "A",
   "answer_text": null,
@@ -319,21 +367,13 @@
   "answer_source": "official_provisional_key",
   "has_visual": false,
   "text_source": "ocr",
-  "page": 1,
+  "page": 3,
   "series": "A",
   "subject": "",
   "topic": "",
   "subtopic": "",
-  "flags": [
-   "possibly_merged"
-  ],
-  "images": [
-   "images/APSC-Chemical-Examiner-2023-GA-Acts-Rules-CHEX-27-2023/q013.webp",
-   "images/APSC-Chemical-Examiner-2023-GA-Acts-Rules-CHEX-27-2023/q013-1.webp",
-   "images/APSC-Chemical-Examiner-2023-GA-Acts-Rules-CHEX-27-2023/q013-2.webp",
-   "images/APSC-Chemical-Examiner-2023-GA-Acts-Rules-CHEX-27-2023/q013-3.webp",
-   "images/APSC-Chemical-Examiner-2023-GA-Acts-Rules-CHEX-27-2023/q013-4.webp"
-  ],
+  "flags": [],
+  "images": [],
   "in_site": true
  },
  {
@@ -343,7 +383,7 @@
   "paper": "GA-Acts-Rules-CHEX-27-2023",
   "q_no": 14,
   "context": null,
-  "question": "Which of the following Sections\nof the Assam Excise Act, 2000\nprovides for surrender of licence?",
+  "question": "Which of the following Sections of the Assam Excise Act, 2000 provides for surrender of licence?",
   "options": {
    "A": "Section 32",
    "B": "Section 33",
@@ -372,7 +412,7 @@
   "paper": "GA-Acts-Rules-CHEX-27-2023",
   "q_no": 15,
   "context": null,
-  "question": "Which of the following rules of the\nAssam Excise Rules, 2016 provides\nfor definition of hologram?",
+  "question": "Which of the following rules of the Assam Excise Rules, 2016 provides for definition of hologram?",
   "options": {
    "A": "Rule 580",
    "B": "Rule 581",
@@ -401,7 +441,7 @@
   "paper": "GA-Acts-Rules-CHEX-27-2023",
   "q_no": 16,
   "context": null,
-  "question": "Which of the following statements is\ncorrect?\nI. 'State Anti-Drug and Prohibition\nCouncil' means the body of\nofficial residents of the State as\nmay be constituted by the State\nGovernment by notification in\nthe official gazette.\nII. State Anti-Drug and Prohibition\nCouncil' means the body of\nGovernment officers as may be\nconstituted by the State\nGovernment by notification in\nthe official gazette.\nIII. 'State Anti-Drug and Prohibition\nCouncil' means a council of\nofficials and non-officials as may\nbe constituted by the State\nGovernment and duly notified in\nthe official gazette.\nIV. 'State Anti-Drug and Prohibition\nCouncil' means the body of non-\nofficial residents of the State as\nmay be constituted by the State\nGovernment by notification in\nthe official gazette.\nSelect the correct option from the\ncodes given below.",
+  "question": "Which of the following statements is correct? I. 'State Anti-Drug and Prohibition Council' means the body of official residents of the State as may be constituted by the State Government by notification in the official gazette. II. State Anti-Drug and Prohibition Council' means the body of Government officers as may be constituted by the State Government by notification in the official gazette. III. 'State Anti-Drug and Prohibition Council' means a council of officials and non-officials as may be constituted by the State Government and duly notified in the official gazette. IV. 'State Anti-Drug and Prohibition Council' means the body of non-official residents of the State as may be constituted by the State Government by notification in the official gazette.\nSelect the correct option from the\ncodes given below.",
   "options": {
    "A": "I only",
    "B": "II only",
@@ -448,8 +488,12 @@
   "subject": "",
   "topic": "",
   "subtopic": "",
-  "flags": [],
-  "images": [],
+  "flags": [
+   "match_unverified"
+  ],
+  "images": [
+   "images/APSC-Chemical-Examiner-2023-GA-Acts-Rules-CHEX-27-2023/q017.webp"
+  ],
   "in_site": true
  },
  {
@@ -459,7 +503,7 @@
   "paper": "GA-Acts-Rules-CHEX-27-2023",
   "q_no": 18,
   "context": null,
-  "question": "Which of the following Sections of\nthe Assam Liquor Prohibition Act,\n1952 talks about punishment for\ncontravention of the provisions of\nthe Act?",
+  "question": "Which of the following Sections of the Assam Liquor Prohibition Act, 1952 talks about punishment for contravention of the provisions of the Act?",
   "options": {
    "A": "Section 3",
    "B": "Section 4",
@@ -488,7 +532,7 @@
   "paper": "GA-Acts-Rules-CHEX-27-2023",
   "q_no": 19,
   "context": null,
-  "question": "In which year was the Narcotics\nControl Bureau created by the\nGovernment of India?",
+  "question": "In which year was the Narcotics Control Bureau created by the Government of India?",
   "options": {
    "A": "1985",
    "B": "1986",
@@ -517,12 +561,12 @@
   "paper": "GA-Acts-Rules-CHEX-27-2023",
   "q_no": 20,
   "context": null,
-  "question": "Under the NDPS Act, who has the\npower to add or omit from the list of\npsychotropic substances?\nCentral Government\nCentral Government and the\nState Government\nThe Narcotics Commissioner\nll of the above",
+  "question": "Under the NDPS Act, who has the power to add or omit from the list of psychotropic substances?",
   "options": {
-   "A": "",
-   "B": "",
-   "C": "",
-   "D": ""
+   "A": "Central Government",
+   "B": "Central Government and the State Government",
+   "C": "The Narcotics Commissioner",
+   "D": "ll of the above"
   },
   "answer": "A",
   "answer_text": null,
@@ -535,13 +579,8 @@
   "subject": "",
   "topic": "",
   "subtopic": "",
-  "flags": [
-   "options_incomplete",
-   "options_repeat"
-  ],
-  "images": [
-   "images/APSC-Chemical-Examiner-2023-GA-Acts-Rules-CHEX-27-2023/q020.webp"
-  ],
+  "flags": [],
+  "images": [],
   "in_site": true
  },
  {
@@ -551,7 +590,7 @@
   "paper": "GA-Acts-Rules-CHEX-27-2023",
   "q_no": 21,
   "context": null,
-  "question": "Which of the following Sections of\nthe NDPS Act, 1985 provides for\nConstitution of Special Court for\nspeedy trial of the offences under\nthe Act?",
+  "question": "Which of the following Sections of the NDPS Act, 1985 provides for Constitution of Special Court for speedy trial of the offences under the Act?",
   "options": {
    "A": "Section 36",
    "B": "Section 37",
@@ -580,7 +619,7 @@
   "paper": "GA-Acts-Rules-CHEX-27-2023",
   "q_no": 22,
   "context": null,
-  "question": "Which of the following confessions\nneeds a closer scrutiny?",
+  "question": "Which of the following confessions needs a closer scrutiny?",
   "options": {
    "A": "Confession made to officers under the NDPS Act",
    "B": "Confession made to private citizen",
@@ -609,7 +648,7 @@
   "paper": "GA-Acts-Rules-CHEX-27-2023",
   "q_no": 23,
   "context": null,
-  "question": "The right to cross-examination on an\nanswer to Court question is available",
+  "question": "The right to cross-examination on an answer to Court question is available",
   "options": {
    "A": "to the adverse party only",
    "B": "to the party calling the witness only",
@@ -638,12 +677,12 @@
   "paper": "GA-Acts-Rules-CHEX-27-2023",
   "q_no": 24,
   "context": null,
-  "question": "A leading question has been defined\nas a question suggesting the answer\nwhich the person putting if wishes\nor expects to receive under which\nSections of the Indian Evidence Act?\n(ASection 140\nSection 141\nSection 142\n()Section 143\nCHEX/GENAR/II/24/53-A",
+  "question": "A leading question has been defined as a question suggesting the answer which the person putting if wishes or expects to receive under which Sections of the Indian Evidence Act?",
   "options": {
-   "A": "",
-   "B": "",
-   "C": "",
-   "D": ""
+   "A": "Section 140",
+   "B": "Section 141",
+   "C": "Section 142",
+   "D": "Section 143"
   },
   "answer": "B",
   "answer_text": null,
@@ -656,13 +695,8 @@
   "subject": "",
   "topic": "",
   "subtopic": "",
-  "flags": [
-   "options_incomplete",
-   "options_repeat"
-  ],
-  "images": [
-   "images/APSC-Chemical-Examiner-2023-GA-Acts-Rules-CHEX-27-2023/q024.webp"
-  ],
+  "flags": [],
+  "images": [],
   "in_site": true
  },
  {
@@ -672,7 +706,7 @@
   "paper": "GA-Acts-Rules-CHEX-27-2023",
   "q_no": 25,
   "context": null,
-  "question": "A dumb person is a competent\nwitness as has been provided under\nthe Indian Evidence Act. Name the\nSection.",
+  "question": "A dumb person is a competent witness as has been provided under the Indian Evidence Act. Name the Section.",
   "options": {
    "A": "Section 118",
    "B": "Section 119",
@@ -701,7 +735,7 @@
   "paper": "GA-Acts-Rules-CHEX-27-2023",
   "q_no": 26,
   "context": null,
-  "question": "On which of the following dates,\nChandrayaan-3 achieved a soft\nlanding near Lunar South Pole?",
+  "question": "On which of the following dates, Chandrayaan-3 achieved a soft landing near Lunar South Pole?",
   "options": {
    "A": "July 14, 2023",
    "B": "August 20, 2023",
@@ -730,7 +764,7 @@
   "paper": "GA-Acts-Rules-CHEX-27-2023",
   "q_no": 27,
   "context": null,
-  "question": "When was the AIIMS (All India\nInstitute of Medical Sciences) opened\nin Assam?",
+  "question": "When was the AIIMS (All India Institute of Medical Sciences) opened in Assam?",
   "options": {
    "A": "12 April, 2022",
    "B": "14 April, 2023",
@@ -759,7 +793,7 @@
   "paper": "GA-Acts-Rules-CHEX-27-2023",
   "q_no": 28,
   "context": null,
-  "question": "Who won the Men's Singles Title,\nWimbledon, 2023?",
+  "question": "Who won the Men's Singles Title, Wimbledon, 2023?",
   "options": {
    "A": "Novak Djokovic",
    "B": "Rafael Nadal",
@@ -788,7 +822,7 @@
   "paper": "GA-Acts-Rules-CHEX-27-2023",
   "q_no": 29,
   "context": null,
-  "question": "The number of phases for the\nGeneral Election, 2024 is",
+  "question": "The number of phases for the General Election, 2024 is",
   "options": {
    "A": "5",
    "B": "6",
@@ -817,7 +851,7 @@
   "paper": "GA-Acts-Rules-CHEX-27-2023",
   "q_no": 30,
   "context": null,
-  "question": "Tata Electronics Private Ltd. has\nsubmitted a proposal for setting up a\nsemiconductor processing plant at",
+  "question": "Tata Electronics Private Ltd. has submitted a proposal for setting up a semiconductor processing plant at",
   "options": {
    "A": "Jagiroad, Assam",
    "B": "North Guwahati, Assam",
@@ -846,7 +880,7 @@
   "paper": "GA-Acts-Rules-CHEX-27-2023",
   "q_no": 31,
   "context": null,
-  "question": "Which of the following categories of\nNobel Prize, 2023 was awarded to\nMoungi G. Bawendi, Louis E. Brus\nand Alexei Ekimov?",
+  "question": "Which of the following categories of Nobel Prize, 2023 was awarded to Moungi G. Bawendi, Louis E. Brus and Alexei Ekimov?",
   "options": {
    "A": "Physiology or Medicine",
    "B": "Physics",
@@ -875,12 +909,12 @@
   "paper": "GA-Acts-Rules-CHEX-27-2023",
   "q_no": 32,
   "context": null,
-  "question": "What term is used to describe old,\nend of life or discarded electronic\nappliances?\ne-garbage\ne-waste\ne-by product\nNone of the above",
+  "question": "What term is used to describe old, end of life or discarded electronic appliances?",
   "options": {
-   "A": "",
-   "B": "",
-   "C": "",
-   "D": ""
+   "A": "e-garbage",
+   "B": "e-waste",
+   "C": "e-by product",
+   "D": "None of the above"
   },
   "answer": "B",
   "answer_text": null,
@@ -893,13 +927,8 @@
   "subject": "",
   "topic": "",
   "subtopic": "",
-  "flags": [
-   "options_incomplete",
-   "options_repeat"
-  ],
-  "images": [
-   "images/APSC-Chemical-Examiner-2023-GA-Acts-Rules-CHEX-27-2023/q032.webp"
-  ],
+  "flags": [],
+  "images": [],
   "in_site": true
  },
  {
@@ -927,8 +956,12 @@
   "subject": "",
   "topic": "",
   "subtopic": "",
-  "flags": [],
-  "images": [],
+  "flags": [
+   "match_unverified"
+  ],
+  "images": [
+   "images/APSC-Chemical-Examiner-2023-GA-Acts-Rules-CHEX-27-2023/q033.webp"
+  ],
   "in_site": true
  },
  {
@@ -938,7 +971,7 @@
   "paper": "GA-Acts-Rules-CHEX-27-2023",
   "q_no": 34,
   "context": null,
-  "question": "The Vande Bharat Express train\nbetween New Jalpaiguri and\nGuwahati was flagged off on which\ndate?",
+  "question": "The Vande Bharat Express train between New Jalpaiguri and Guwahati was flagged off on which date?",
   "options": {
    "A": "May 29, 2023",
    "B": "May 29, 2022",
@@ -967,9 +1000,9 @@
   "paper": "GA-Acts-Rules-CHEX-27-2023",
   "q_no": 35,
   "context": null,
-  "question": "Which of the following statements\nare correct?\nI. Sweden became a member of\nNATO in the year 2024.\nII. Finland became a member of\nNATO in the year 2023.\nIII. Ukraine is a member of NATO\nfrom 2022.\nIV. People's Republic of China is a\nmember of NATO since 1949.\nSelect the correct option from the\ncodes given below.",
+  "question": "Which of the following statements are correct? I. Sweden became a member of NATO in the year 2024. II. Finland became a member of NATO in the year 2023. III. Ukraine is a member of NATO from 2022. IV. People's Republic of China is a member of NATO since 1949.",
   "options": {
-   "A": "ⅡI pue I (∀)",
+   "A": "Select the correct option from the codes given below. ⅡI pue I (∀)",
    "B": "I, II and III",
    "C": "II, III and IV",
    "D": "All of the above"
@@ -986,7 +1019,8 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "symbols"
+   "symbols",
+   "match_unverified"
   ],
   "images": [
    "images/APSC-Chemical-Examiner-2023-GA-Acts-Rules-CHEX-27-2023/q035.webp"
@@ -1000,7 +1034,7 @@
   "paper": "GA-Acts-Rules-CHEX-27-2023",
   "q_no": 36,
   "context": null,
-  "question": "The COP28 UN Climate Change\nConference was held in which of the\ncities mentioned below?",
+  "question": "The COP28 UN Climate Change Conference was held in which of the cities mentioned below?",
   "options": {
    "A": "Doha",
    "B": "Riyadh",
@@ -1029,13 +1063,8 @@
   "paper": "GA-Acts-Rules-CHEX-27-2023",
   "q_no": 37,
   "context": null,
-  "question": "The Houthis, the armed political and\nreligious group, operates from\nIran\tSyria\nYemen\tQatar",
-  "options": {
-   "A": "",
-   "B": "",
-   "C": "",
-   "D": ""
-  },
+  "question": "The Houthis, the armed political and religious group, operates from\n(A) Iran Syria Yemen (D) Qatar",
+  "options": {},
   "answer": "C",
   "answer_text": null,
   "answer_note": null,
@@ -1048,8 +1077,7 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete",
-   "options_repeat"
+   "options_incomplete"
   ],
   "images": [
    "images/APSC-Chemical-Examiner-2023-GA-Acts-Rules-CHEX-27-2023/q037.webp"
@@ -1063,7 +1091,7 @@
   "paper": "GA-Acts-Rules-CHEX-27-2023",
   "q_no": 38,
   "context": null,
-  "question": "Which of the following is not a Covid\nappropriate behaviour?",
+  "question": "Which of the following is not a Covid appropriate behaviour?",
   "options": {
    "A": "Maintain physical distance",
    "B": "Maintain respiratory hygiene",
@@ -1092,7 +1120,7 @@
   "paper": "GA-Acts-Rules-CHEX-27-2023",
   "q_no": 39,
   "context": null,
-  "question": "Katchatheevu Island was given to\nSri Lanka by India in the year",
+  "question": "Katchatheevu Island was given to Sri Lanka by India in the year",
   "options": {
    "A": "1971",
    "B": "1972",
@@ -1121,7 +1149,7 @@
   "paper": "GA-Acts-Rules-CHEX-27-2023",
   "q_no": 40,
   "context": null,
-  "question": "Women Reservation Bill aims to\nreserve seats for women in both\ndirectly elected Lok Sabha and State\nLegislative Assemblies. The percent\nof reservation for women as\nproposed is",
+  "question": "Women Reservation Bill aims to reserve seats for women in both directly elected Lok Sabha and State Legislative Assemblies. The percent of reservation for women as proposed is",
   "options": {
    "A": "50%",
    "B": "30%",
@@ -1150,12 +1178,12 @@
   "paper": "GA-Acts-Rules-CHEX-27-2023",
   "q_no": 41,
   "context": null,
-  "question": "Super cyclonic storm Amphan\ncaused widespread damage in which\narea of India?\nWestern India\n(Southern India\nEastern India\nAll of the above\nCHEX/GENAR/II/24/53-A",
+  "question": "Super cyclonic storm Amphan caused widespread damage in which area of India?",
   "options": {
-   "A": "",
-   "B": "",
-   "C": "",
-   "D": ""
+   "A": "Western India",
+   "B": "Southern India",
+   "C": "Eastern India",
+   "D": "All of the above"
   },
   "answer": "C",
   "answer_text": null,
@@ -1168,13 +1196,8 @@
   "subject": "",
   "topic": "",
   "subtopic": "",
-  "flags": [
-   "options_incomplete",
-   "options_repeat"
-  ],
-  "images": [
-   "images/APSC-Chemical-Examiner-2023-GA-Acts-Rules-CHEX-27-2023/q041.webp"
-  ],
+  "flags": [],
+  "images": [],
   "in_site": true
  },
  {
@@ -1184,7 +1207,7 @@
   "paper": "GA-Acts-Rules-CHEX-27-2023",
   "q_no": 42,
   "context": null,
-  "question": "Who can receive funding through\nelectoral bonds?",
+  "question": "Who can receive funding through electoral bonds?",
   "options": {
    "A": "Political leaders of leading national parties",
    "B": "NGOs involved in the process of election",
@@ -1213,12 +1236,12 @@
   "paper": "GA-Acts-Rules-CHEX-27-2023",
   "q_no": 43,
   "context": null,
-  "question": "Aditya-L1 mission is\nIndia's first solar mission\n(B)India's second solar mission\n()India's future solar mission\nNone of the above",
+  "question": "Aditya-L1 mission is",
   "options": {
-   "A": "",
-   "B": "",
-   "C": "",
-   "D": ""
+   "A": "India's first solar mission",
+   "B": "India's second solar mission",
+   "C": "India's future solar mission",
+   "D": "None of the above"
   },
   "answer": "A",
   "answer_text": null,
@@ -1231,13 +1254,8 @@
   "subject": "",
   "topic": "",
   "subtopic": "",
-  "flags": [
-   "options_incomplete",
-   "options_repeat"
-  ],
-  "images": [
-   "images/APSC-Chemical-Examiner-2023-GA-Acts-Rules-CHEX-27-2023/q043.webp"
-  ],
+  "flags": [],
+  "images": [],
   "in_site": true
  },
  {
@@ -1276,7 +1294,7 @@
   "paper": "GA-Acts-Rules-CHEX-27-2023",
   "q_no": 45,
   "context": null,
-  "question": "One Nation One Ration Card Scheme\nis an\n(?) initiative by the Central\nGovernment to detect bogus\nration card\n(B) initiative to provide\nsecurity to beneficiaries across\nthe States by enabling ration\ncard portability\n(C) initiative to cover more people\nto provide food\n(D) initiative to issue ration card to\nall eligible citizens\n4. What is Iron Dome?",
+  "question": "One Nation One Ration Card Scheme is an () initiative by the Central Government to detect bogus ration card\n(B) initiative to provide security to beneficiaries across the States by enabling ration card portability\n(C) initiative to cover more people to provide food\n(D) initiative to issue ration card to all eligible citizens\n7 [ P.T.O.\n4. What is Iron Dome?",
   "options": {
    "A": "Air defence system used by Israel",
    "B": "Russia",
@@ -1334,7 +1352,7 @@
   "paper": "GA-Acts-Rules-CHEX-27-2023",
   "q_no": 48,
   "context": null,
-  "question": "Who was/were awarded the Major\nDhyan Chand Khel Ratna Award,\n2023?",
+  "question": "Who was/were awarded the Major Dhyan Chand Khel Ratna Award, 2023?",
   "options": {
    "A": "Ashmita Chaliha",
    "B": "P. V. Sindhu",
@@ -1363,12 +1381,12 @@
   "paper": "GA-Acts-Rules-CHEX-27-2023",
   "q_no": 49,
   "context": null,
-  "question": "Vocal for Local is an initiative of\nwhom of the following?",
+  "question": "Vocal for Local is an initiative of whom of the following?",
   "options": {
    "A": "Ministry of Information Technology, Government of India",
    "B": "Ministry of Industries, Government of India",
    "C": "Ministry of Finance, Government of India",
-   "D": "NITI Aayog CHEX/GENAR/II/24/53-A 8"
+   "D": "NITI Aayog"
   },
   "answer": "D",
   "answer_text": null,
@@ -1392,7 +1410,7 @@
   "paper": "GA-Acts-Rules-CHEX-27-2023",
   "q_no": 50,
   "context": null,
-  "question": "Who among the following persons\nfrom Assam has been awarded\nPadma Shri in the year 2024?",
+  "question": "Who among the following persons from Assam has been awarded Padma Shri in the year 2024?",
   "options": {
    "A": "Parbati Baruah",
    "B": "Jadav Payeng",
@@ -1421,12 +1439,12 @@
   "paper": "GA-Acts-Rules-CHEX-27-2023",
   "q_no": 51,
   "context": null,
-  "question": "The Fundamental Rules were\noriginally made by the Secretary of\nState for India under",
+  "question": "The Fundamental Rules were originally made by the Secretary of State for India under",
   "options": {
    "A": "Article 309 of the Constitution of India",
    "B": "Article 311 of the Constitution of India",
    "C": "Article 372 of the Constitution of India",
-   "D": "Section 96B(2) of the Govern- ment of India Act, 1919"
+   "D": "Section 96B(2) of the Government of India Act, 1919"
   },
   "answer": "D",
   "answer_text": null,
@@ -1450,10 +1468,10 @@
   "paper": "GA-Acts-Rules-CHEX-27-2023",
   "q_no": 52,
   "context": null,
-  "question": "An allowance granted to meet\npersonal expenditure necessitated by\nthe special circumstances in which\nduty is performed is said to be",
+  "question": "An allowance granted to meet personal expenditure necessitated by the special circumstances in which duty is performed is said to be",
   "options": {
    "A": "sumptuary allowance",
-   "B": "duty allowance",
+   "B": "uty allowance",
    "C": "compensatory allowance",
    "D": "extraordinary allowance"
   },
@@ -1479,7 +1497,7 @@
   "paper": "GA-Acts-Rules-CHEX-27-2023",
   "q_no": 53,
   "context": null,
-  "question": "A permanent post vacated by\nreduction of a Government servant\nto a lower service, grade or post\nshould not be filled up substantively\nuntil the expiry of a period of",
+  "question": "A permanent post vacated by reduction of a Government servant to a lower service, grade or post should not be filled up substantively until the expiry of a period of",
   "options": {
    "A": "three months",
    "B": "six months",
@@ -1508,7 +1526,7 @@
   "paper": "GA-Acts-Rules-CHEX-27-2023",
   "q_no": 54,
   "context": null,
-  "question": "As per provision of ROP 2017, a\nGovernment servant will have to\ncross the Efficiency Bar (EB) stage",
+  "question": "As per provision of ROP 2017, a Government servant will have to cross the Efficiency Bar (EB) stage",
   "options": {
    "A": "after completion of ten years of service",
    "B": "before joining a higher post",
@@ -1537,7 +1555,7 @@
   "paper": "GA-Acts-Rules-CHEX-27-2023",
   "q_no": 55,
   "context": null,
-  "question": "\"Unless in any case it would be\notherwise distinctly provided, the\nwhole time of a Government servant\nis at the disposal of the Government,\nwhich pays him.\" This is as per",
+  "question": "\"Unless in any case it would be otherwise distinctly provided, the whole time of a Government servant is at the disposal of the Government, which pays him.\" This is as per",
   "options": {
    "A": "FR 11",
    "B": "FR 19",
@@ -1566,7 +1584,7 @@
   "paper": "GA-Acts-Rules-CHEX-27-2023",
   "q_no": 56,
   "context": null,
-  "question": "\"The Fundamental Rules apply to all\nGovernment servants whose pay is\ndebitable to the Consolidated Fund\nof the State.\" This is as per the\nprovision of the",
+  "question": "\"The Fundamental Rules apply to all Government servants whose pay is debitable to the Consolidated Fund of the State.\" This is as per the provision of the",
   "options": {
    "A": "FR 49",
    "B": "FR 27",
@@ -1595,12 +1613,12 @@
   "paper": "GA-Acts-Rules-CHEX-27-2023",
   "q_no": 57,
   "context": null,
-  "question": "The maximum period of 'quasi-lien'\ncan be granted for",
+  "question": "The maximum period of 'quasi-lien' can be granted for",
   "options": {
    "A": "six months",
    "B": "one year",
    "C": "two years",
-   "D": "three years CHEX/GENAR/II/24/53-A"
+   "D": "three years"
   },
   "answer": "D",
   "answer_text": null,
@@ -1624,7 +1642,7 @@
   "paper": "GA-Acts-Rules-CHEX-27-2023",
   "q_no": 58,
   "context": null,
-  "question": "Pay of a Government servant which\nhe would be entitled if he holds the\npost substantively is said to be",
+  "question": "Pay of a Government servant which he would be entitled if he holds the post substantively is said to be",
   "options": {
    "A": "personal pay",
    "B": "special pay",
@@ -1653,7 +1671,7 @@
   "paper": "GA-Acts-Rules-CHEX-27-2023",
   "q_no": 59,
   "context": null,
-  "question": "A competent authority refused the\nrequest of a Government servant to\nchange his date of birth before two\nyears from the date of super-\nannuation. In this case, the act of\nthe competent authority is",
+  "question": "A competent authority refused the request of a Government servant to change his date of birth before two years from the date of super-annuation. In this case, the act of the competent authority is",
   "options": {
    "A": "not justifiable",
    "B": "justifiable",
@@ -1682,12 +1700,12 @@
   "paper": "GA-Acts-Rules-CHEX-27-2023",
   "q_no": 60,
   "context": null,
-  "question": "The term Next Below Rule' is related\nto",
+  "question": "The term Next Below Rule' is related to",
   "options": {
    "A": "equalization of pay",
    "B": "advance increment",
    "C": "paper promotion",
-   "D": "demotion"
+   "D": "emotion"
   },
   "answer": "C",
   "answer_text": null,
@@ -1711,7 +1729,7 @@
   "paper": "GA-Acts-Rules-CHEX-27-2023",
   "q_no": 61,
   "context": null,
-  "question": "A Government servant may not be\ntransferred to foreign service",
+  "question": "A Government servant may not be transferred to foreign service",
   "options": {
    "A": "if he holds a permanent post",
    "B": "if he is on leave",
@@ -1740,7 +1758,7 @@
   "paper": "GA-Acts-Rules-CHEX-27-2023",
   "q_no": 62,
   "context": null,
-  "question": "When a Government servant dies\nwhile under suspension, the period\nof suspension shall be treated as",
+  "question": "When a Government servant dies while under suspension, the period of suspension shall be treated as",
   "options": {
    "A": "dies non",
    "B": "leave",
@@ -1769,7 +1787,7 @@
   "paper": "GA-Acts-Rules-CHEX-27-2023",
   "q_no": 63,
   "context": null,
-  "question": "A Government servant under\nsuspension",
+  "question": "A Government servant under suspension",
   "options": {
    "A": "may be granted earned leave only",
    "B": "may be granted half pay leave only",
@@ -1798,7 +1816,7 @@
   "paper": "GA-Acts-Rules-CHEX-27-2023",
   "q_no": 64,
   "context": null,
-  "question": "A service in which a Government\nservant receives his substantive pay\nwith sanction of Government from\nany source other than the\nConsolidated Fund of the State is\nsaid to be",
+  "question": "A service in which a Government servant receives his substantive pay with sanction of Government from any source other than the Consolidated Fund of the State is said to be",
   "options": {
    "A": "contractual service",
    "B": "temporary service",
@@ -1827,12 +1845,12 @@
   "paper": "GA-Acts-Rules-CHEX-27-2023",
   "q_no": 65,
   "context": null,
-  "question": "A Government servant who is\ndirected to hold current charge of\nthe routine duties of a higher post is\nentitled to\n(special pay\ncompensatory pay\nadditional pay\nno additional pay\nCHEX/GENAR/II/24/53-A\t10",
+  "question": "A Government servant who is directed to hold current charge of the routine duties of a higher post is entitled to",
   "options": {
-   "A": "",
-   "B": "",
-   "C": "",
-   "D": ""
+   "A": "special pay",
+   "B": "compensatory pay",
+   "C": "additional pay",
+   "D": "no additional pay"
   },
   "answer": "D",
   "answer_text": null,
@@ -1845,13 +1863,8 @@
   "subject": "",
   "topic": "",
   "subtopic": "",
-  "flags": [
-   "options_incomplete",
-   "options_repeat"
-  ],
-  "images": [
-   "images/APSC-Chemical-Examiner-2023-GA-Acts-Rules-CHEX-27-2023/q065.webp"
-  ],
+  "flags": [],
+  "images": [],
   "in_site": true
  },
  {
@@ -1861,7 +1874,7 @@
   "paper": "GA-Acts-Rules-CHEX-27-2023",
   "q_no": 66,
   "context": null,
-  "question": "When the period of suspension\nexceeds three months, the competent\nauthority may increase the subsis-\ntence allowance 50% of the",
+  "question": "When the period of suspension exceeds three months, the competent authority may increase the subsis-tence allowance 50% of the",
   "options": {
    "A": "average pay and allowances of the last three months before suspension",
    "B": "leave salary admissible, had he been on leave",
@@ -1890,7 +1903,7 @@
   "paper": "GA-Acts-Rules-CHEX-27-2023",
   "q_no": 67,
   "context": null,
-  "question": "According to the provisions of\nArticle 311(2) of the Constitution of\nIndia, against the charges framed, a\nGovernment servant should be given",
+  "question": "According to the provisions of Article 311(2) of the Constitution of India, against the charges framed, a Government servant should be given",
   "options": {
    "A": "reasonable opportunity to go to the Court of law",
    "B": "reasonable opportunity to claim subsistence allowance",
@@ -1919,12 +1932,12 @@
   "paper": "GA-Acts-Rules-CHEX-27-2023",
   "q_no": 68,
   "context": null,
-  "question": "The strength of a service or a part of\na service sanctioned as a separate\nunit is said to be\ngrade\nclass\ncadre\ngroup",
+  "question": "The strength of a service or a part of a service sanctioned as a separate unit is said to be",
   "options": {
-   "A": "",
-   "B": "",
-   "C": "",
-   "D": ""
+   "A": "grade",
+   "B": "class",
+   "C": "cadre",
+   "D": "group"
   },
   "answer": "C",
   "answer_text": null,
@@ -1937,13 +1950,8 @@
   "subject": "",
   "topic": "",
   "subtopic": "",
-  "flags": [
-   "options_incomplete",
-   "options_repeat"
-  ],
-  "images": [
-   "images/APSC-Chemical-Examiner-2023-GA-Acts-Rules-CHEX-27-2023/q068.webp"
-  ],
+  "flags": [],
+  "images": [],
   "in_site": true
  },
  {
@@ -1953,12 +1961,12 @@
   "paper": "GA-Acts-Rules-CHEX-27-2023",
   "q_no": 69,
   "context": null,
-  "question": "Leave as defined in the Revised\nLeave Rules, 1934 includes",
+  "question": "Leave as defined in the Revised Leave Rules, 1934 includes",
   "options": {
    "A": "casual leave, earned leave, half pay leave, commuted leave and special leave",
    "B": "earned leave, half pay leave, commuted leave, leave not due and extraordinary leave",
    "C": "casual leave, maternity leave, special disability leave, earned leave and study leave",
-   "D": "earned leave, study leave, commuted leave and extra- ordinary leave"
+   "D": "earned leave, study leave, commuted leave and extra-ordinary leave"
   },
   "answer": "B",
   "answer_text": null,
@@ -1982,7 +1990,7 @@
   "paper": "GA-Acts-Rules-CHEX-27-2023",
   "q_no": 70,
   "context": null,
-  "question": "Leave cannot be claimed as right is\nderived from the",
+  "question": "Leave cannot be claimed as right is derived from the",
   "options": {
    "A": "Assam Civil Services (Conduct) Rules, 1965",
    "B": "Revised Leave Rules, 1934",
@@ -2011,12 +2019,12 @@
   "paper": "GA-Acts-Rules-CHEX-27-2023",
   "q_no": 71,
   "context": null,
-  "question": "A Government servant can be\nremoved from service following due\nprocedure for remaining continuously\nabsent without authority",
+  "question": "A Government servant can be removed from service following due procedure for remaining continuously absent without authority",
   "options": {
    "A": "for a period of 3 years",
    "B": "for a period of 5 years",
    "C": "for a period of 7 years",
-   "D": "for a period of 2 years CHEX/GENAR/II/24/53-A"
+   "D": "for a period of 2 years"
   },
   "answer": "B",
   "answer_text": null,
@@ -2040,7 +2048,7 @@
   "paper": "GA-Acts-Rules-CHEX-27-2023",
   "q_no": 72,
   "context": null,
-  "question": "Conversion of one kind of leave\napplied for into another",
+  "question": "Conversion of one kind of leave applied for into another",
   "options": {
    "A": "can unilaterally be done by the sanctioning authority",
    "B": "cannot be done unilaterally by the sanctioning authority until and unless applied for by the Government servant during service",
@@ -2069,7 +2077,7 @@
   "paper": "GA-Acts-Rules-CHEX-27-2023",
   "q_no": 73,
   "context": null,
-  "question": "Apart from earned leave, a\nGovernment servant also earns half\npay leave",
+  "question": "Apart from earned leave, a Government servant also earns half pay leave",
   "options": {
    "A": "at the same rate as earned leave that is 30 days in a calendar year",
    "B": "at half the rate of earned leave that is 15 days in a calendar year",
@@ -2098,12 +2106,12 @@
   "paper": "GA-Acts-Rules-CHEX-27-2023",
   "q_no": 74,
   "context": null,
-  "question": "Commuted leave basically is a\nconverted leave or so. It has a\nrelationship with",
+  "question": "Commuted leave basically is a converted leave or so. It has a relationship with",
   "options": {
    "A": "half pay leave",
    "B": "earned leave",
    "C": "leave not due",
-   "D": "casual leave"
+   "D": "asual leave"
   },
   "answer": "A",
   "answer_text": null,
@@ -2127,7 +2135,7 @@
   "paper": "GA-Acts-Rules-CHEX-27-2023",
   "q_no": 75,
   "context": null,
-  "question": "Leave not due is granted when other\nregular leaves are exhausted. It is\ngranted",
+  "question": "Leave not due is granted when other regular leaves are exhausted. It is granted",
   "options": {
    "A": "with no leave salary",
    "B": "with leave salary but subsequently adjusted with earned leave credited",
@@ -2156,7 +2164,7 @@
   "paper": "GA-Acts-Rules-CHEX-27-2023",
   "q_no": 76,
   "context": null,
-  "question": "Extraordinary leave is granted under\nspecial circumstances to a Govern-\nment servant up to various\nmaximums depending on status and\nlength of service",
+  "question": "Extraordinary leave is granted under special circumstances to a Government servant up to various maximums depending on status and length of service",
   "options": {
    "A": "with full leave salary",
    "B": "with partial leave salary",
@@ -2214,12 +2222,12 @@
   "paper": "GA-Acts-Rules-CHEX-27-2023",
   "q_no": 78,
   "context": null,
-  "question": "There is one kind of leave which\ncannot be combined with any other\nkinds of leave. It is",
+  "question": "There is one kind of leave which cannot be combined with any other kinds of leave. It is",
   "options": {
    "A": "casual leave",
    "B": "extraordinary leave",
    "C": "maternity leave",
-   "D": "earned leave CHEX/GENAR/II/24/53-A 12"
+   "D": "earned leave"
   },
   "answer": "A",
   "answer_text": null,
@@ -2243,9 +2251,9 @@
   "paper": "GA-Acts-Rules-CHEX-27-2023",
   "q_no": 79,
   "context": null,
-  "question": "Period spent on a foreign service\nshall not be counted as on duty if",
+  "question": "Period spent on a foreign service shall not be counted as on duty if",
   "options": {
-   "A": "the Government servant over- stays the period of deputation",
+   "A": "the Government servant over-stays the period of deputation",
    "B": "the Government servant is deputed on his/her interest",
    "C": "the contribution towards leave salary of the Government servant concerned is not paid on account of such period",
    "D": "the borrowing authority initiates departmental action against the lent Government servant"
@@ -2272,10 +2280,10 @@
   "paper": "GA-Acts-Rules-CHEX-27-2023",
   "q_no": 80,
   "context": null,
-  "question": "Is a Government servant of vacation\ndepartment entitled to earned leave?",
+  "question": "Is a Government servant of vacation department entitled to earned leave?",
   "options": {
    "A": "No",
-   "B": "Yes, but half of that non- vacation department, that is 15 days a year",
+   "B": "Yes, but half of that non-vacation department, that is 15 days a year",
    "C": "Yes, but 10 days a year only",
    "D": "Yes, but 10 days less than that of a non-vacation department"
   },
@@ -2330,7 +2338,7 @@
   "paper": "GA-Acts-Rules-CHEX-27-2023",
   "q_no": 82,
   "context": null,
-  "question": "A probationer appointed to a\nsubstantive post is entitled to",
+  "question": "A probationer appointed to a substantive post is entitled to",
   "options": {
    "A": "casual leave and extraordinary leave only",
    "B": "casual leave and special casual leave",
@@ -2359,7 +2367,7 @@
   "paper": "GA-Acts-Rules-CHEX-27-2023",
   "q_no": 83,
   "context": null,
-  "question": "When is a departmental enquiry\ndeemed started?",
+  "question": "When is a departmental enquiry deemed started?",
   "options": {
    "A": "From the date of initiating the preliminary enquiry",
    "B": "From the date of order to institute the departmental proceedings",
@@ -2388,12 +2396,12 @@
   "paper": "GA-Acts-Rules-CHEX-27-2023",
   "q_no": 84,
   "context": null,
-  "question": "Can the appointing authority and\nthe disciplinary authority be two\ndifferent entities at times?",
+  "question": "Can the appointing authority and the disciplinary authority be two different entities at times?",
   "options": {
    "A": "Question does not arise, because only the appointing authority has the power of the disciplinary authority",
    "B": "No, as the relevant rules do not define and describe the appointing and disciplinary authorities can be two separate entities sometimes",
    "C": "Yes, they are always two separate authorities, exercise different powers and functions, and do not overlap",
-   "D": "Yes, the disciplinary authority not necessarily be the appointing authority always CHEX/GENAR/II/24/53-A"
+   "D": "Yes, the disciplinary authority not necessarily be the appointing authority always"
   },
   "answer": "D",
   "answer_text": null,
@@ -2417,7 +2425,7 @@
   "paper": "GA-Acts-Rules-CHEX-27-2023",
   "q_no": 85,
   "context": null,
-  "question": "Whether it is mandatory to issue\nsuspension order before initiating a\nDP against a Government servant?",
+  "question": "Whether it is mandatory to issue suspension order before initiating a DP against a Government servant?",
   "options": {
    "A": "Yes, it is the first step integral to a DP and not a punishment",
    "B": "Yes, as no Government servant in active service can be discharged or demoted at the close of a DP",
@@ -2446,9 +2454,9 @@
   "paper": "GA-Acts-Rules-CHEX-27-2023",
   "q_no": 86,
   "context": null,
-  "question": "Can DP be drawn against a retired\nemployee?",
+  "question": "Can DP be drawn against a retired employee?",
   "options": {
-   "A": "As he ceases to be a Govern- ment servant except on charges with criminal angle, he cannot be proceeded against",
+   "A": "As he ceases to be a Government servant except on charges with criminal angle, he cannot be proceeded against",
    "B": "No, as on the day of his retirement his service contract with the Government comes to an end",
    "C": "Yes, within 4 years of his retirement",
    "D": "Yes, within 3 years of his retirement"
@@ -2464,8 +2472,12 @@
   "subject": "",
   "topic": "",
   "subtopic": "",
-  "flags": [],
-  "images": [],
+  "flags": [
+   "match_unverified"
+  ],
+  "images": [
+   "images/APSC-Chemical-Examiner-2023-GA-Acts-Rules-CHEX-27-2023/q086.webp"
+  ],
   "in_site": true
  },
  {
@@ -2475,7 +2487,7 @@
   "paper": "GA-Acts-Rules-CHEX-27-2023",
   "q_no": 87,
   "context": null,
-  "question": "Can there be more than one\ndisciplinary authority with regard to\npenalty?",
+  "question": "Can there be more than one disciplinary authority with regard to penalty?",
   "options": {
    "A": "Question does not arise",
    "B": "Yes, there may be two",
@@ -2504,13 +2516,8 @@
   "paper": "GA-Acts-Rules-CHEX-27-2023",
   "q_no": 88,
   "context": null,
-  "question": "An officer posted at Dhakuakhana\nhas been suspended and the DP\nis being conducted by the State\nenquiry officer at Guwahati. His\nheadquarter should normally be at\nGuwahati\nDhakuakhana\nNorth Lakhimpur, the district\nheadquarter\nany place that the State\nGovernment may decide",
-  "options": {
-   "A": "",
-   "B": "",
-   "C": "",
-   "D": ""
-  },
+  "question": "An officer posted at Dhakuakhana has been suspended and the DP is being conducted by the State enquiry officer at Guwahati. His headquarter should normally be at Guwahati\n(B) Dhakuakhana () North Lakhimpur, the district headquarter\n(D) any place that the State Government may decide",
+  "options": {},
   "answer": "B",
   "answer_text": null,
   "answer_note": null,
@@ -2523,8 +2530,7 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete",
-   "options_repeat"
+   "options_incomplete"
   ],
   "images": [
    "images/APSC-Chemical-Examiner-2023-GA-Acts-Rules-CHEX-27-2023/q088.webp"
@@ -2538,11 +2544,11 @@
   "paper": "GA-Acts-Rules-CHEX-27-2023",
   "q_no": 89,
   "context": null,
-  "question": "Can a Government servant under\nsuspension be considered for\npromotion?",
+  "question": "Can a Government servant under suspension be considered for promotion?",
   "options": {
    "A": "No, Selection Committee/Board cannot take up his case until suspension is revoked",
    "B": "Yes, Selection Committee/ Board can consider his case and keep the recommendation in sealed cover until suspension is revoked",
-   "C": "Yes, on the basis of Selection Committee/Board recommen- dation a suspended Govern- ment servant may be given proforma promotion",
+   "C": "Yes, on the basis of Selection Committee/Board recommen-dation a suspended Government servant may be given proforma promotion",
    "D": "Yes, his case can be considered on obtaining an undertaking from the suspended employee"
   },
   "answer": "B",
@@ -2567,12 +2573,12 @@
   "paper": "GA-Acts-Rules-CHEX-27-2023",
   "q_no": 90,
   "context": null,
-  "question": "A Government servant under\nsuspension is required to remain in\nthe headquarter. So he is entitled to",
+  "question": "A Government servant under suspension is required to remain in the headquarter. So he is entitled to",
   "options": {
    "A": "leave as any other Government servant on duty",
    "B": "casual leave only",
    "C": "casual leave and study leave only",
-   "D": "no leave CHEX/GENAR/II/24/53-A 14"
+   "D": "no leave"
   },
   "answer": "D",
   "answer_text": null,
@@ -2596,7 +2602,7 @@
   "paper": "GA-Acts-Rules-CHEX-27-2023",
   "q_no": 91,
   "context": null,
-  "question": "An appeal against the order of\ndisciplinary authority in respect of\na class of employees lies with the\nGovernor. So, those employees\nrequire to submit their appeal to the",
+  "question": "An appeal against the order of disciplinary authority in respect of a class of employees lies with the Governor. So, those employees require to submit their appeal to the",
   "options": {
    "A": "Governor",
    "B": "authority (or through the Head of his office), whose order has been appealed against",
@@ -2625,7 +2631,7 @@
   "paper": "GA-Acts-Rules-CHEX-27-2023",
   "q_no": 92,
   "context": null,
-  "question": "'Censure' connotes warning'. Yet\nthey have differences. Which of the\nfollowing statements is not correct?",
+  "question": "'Censure' connotes warning'. Yet they have differences. Which of the following statements is not correct?",
   "options": {
    "A": "When 'censure' is formal, warning' is not.",
    "B": "'Censure' can be inflicted after following due procedure as laid down in the rules.",
@@ -2654,7 +2660,7 @@
   "paper": "GA-Acts-Rules-CHEX-27-2023",
   "q_no": 93,
   "context": null,
-  "question": "Which part of the following\nstatements is wrong?\nThe Assam services (Discipline and\nAppeal) Rules, 1964 are not\napplicable to",
+  "question": "Which part of the following statements is wrong? The Assam services (Discipline and Appeal) Rules, 1964 are not applicable to",
   "options": {
    "A": "All India Services Personnel",
    "B": "persons in casual employment",
@@ -2712,7 +2718,7 @@
   "paper": "GA-Acts-Rules-CHEX-27-2023",
   "q_no": 95,
   "context": null,
-  "question": "The ratio of major and minor\npenalties under the Rules, 1964 is",
+  "question": "The ratio of major and minor penalties under the Rules, 1964 is",
   "options": {
    "A": "4:3",
    "B": "5:2",
@@ -2741,7 +2747,7 @@
   "paper": "GA-Acts-Rules-CHEX-27-2023",
   "q_no": 96,
   "context": null,
-  "question": "The show cause notice to a charged\nGovernment servant has",
+  "question": "The show cause notice to a charged Government servant has",
   "options": {
    "A": "3 constituents",
    "B": "4 constituents",
@@ -2770,12 +2776,12 @@
   "paper": "GA-Acts-Rules-CHEX-27-2023",
   "q_no": 97,
   "context": null,
-  "question": "As a matter of principle, the period\nof suspension",
+  "question": "As a matter of principle, the period of suspension",
   "options": {
    "A": "should be the minimum required",
    "B": "should not be more than 3 months",
    "C": "should not be more than 6 months",
-   "D": "should come to an end immediately after the receipt of written statement from the Government servant under suspension CHEX/GENAR/II/24/53-A"
+   "D": "should come to an end immediately after the receipt of written statement from the Government servant under suspension"
   },
   "answer": "A",
   "answer_text": null,
@@ -2788,8 +2794,12 @@
   "subject": "",
   "topic": "",
   "subtopic": "",
-  "flags": [],
-  "images": [],
+  "flags": [
+   "match_unverified"
+  ],
+  "images": [
+   "images/APSC-Chemical-Examiner-2023-GA-Acts-Rules-CHEX-27-2023/q097.webp"
+  ],
   "in_site": true
  },
  {
@@ -2799,11 +2809,11 @@
   "paper": "GA-Acts-Rules-CHEX-27-2023",
   "q_no": 98,
   "context": null,
-  "question": "Issue of chargesheet to a delinquent\nofficial by the disciplinary authority\nis",
+  "question": "Issue of chargesheet to a delinquent official by the disciplinary authority is",
   "options": {
    "A": "optional",
    "B": "a constitutional obligation",
-   "C": "a mere formality in depart- mental proceedings",
+   "C": "a mere formality in depart-mental proceedings",
    "D": "necessary only when there is likelihood of charges being established"
   },
   "answer": "B",
@@ -2828,7 +2838,7 @@
   "paper": "GA-Acts-Rules-CHEX-27-2023",
   "q_no": 99,
   "context": null,
-  "question": "The inquiry authority comes across\nduring the inquiry such charge(s)\nwhich is/are not there in the\noriginal chargesheet. As per rule",
+  "question": "The inquiry authority comes across during the inquiry such charge(s) which is/are not there in the original chargesheet. As per rule",
   "options": {
    "A": "he cannot take cognizance of the same",
    "B": "he may incorporate the same to record his findings",
@@ -2875,8 +2885,13 @@
   "subject": "",
   "topic": "",
   "subtopic": "",
-  "flags": [],
-  "images": [],
+  "flags": [
+   "match_unverified"
+  ],
+  "images": [
+   "images/APSC-Chemical-Examiner-2023-GA-Acts-Rules-CHEX-27-2023/q100.webp",
+   "images/APSC-Chemical-Examiner-2023-GA-Acts-Rules-CHEX-27-2023/q100-1.webp"
+  ],
   "in_site": true
  }
 ]

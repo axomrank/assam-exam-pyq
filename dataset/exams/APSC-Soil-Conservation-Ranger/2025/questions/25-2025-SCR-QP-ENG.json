@@ -6,12 +6,12 @@
   "paper": "25-2025-SCR-QP-ENG",
   "q_no": 1,
   "context": null,
-  "question": "Answer the questions that follow the given\npassage :\nThe Titanic, hailed as 'unsinkable', sank\nafter it struck an iceberg on its very first trip\nacross the Atlantic Ocean. The ship weighed\nmore than 50000 tons was unsinkable. That\nnight, the crow's nest's binoculars were\nmissing. At approximately 11:40 p.m., about\n400 nautical miles (740 km) South of\nNewfoundland, Canada, an iceberg was\nsighted, and the First Officer William\nMurdoch ordered the ship \"hard astar-\nboard\"—a manoeuvre that would turn the\nship to the left. The Titanic began to turn\nbut it was too close to avoid a collision. The\nstarboard side scraped along the iceberg\nand at least five of its supposedly watertight\ncompartments towards the bow were\nruptured. There were myths about the\nTitanic that considered it unsinkable. Many\n26T/87 ( Turn Over )\npassengers were calm even when the ship\nwas sinking because they believed the\npassenger liner's safety design was state-of-\nthe-art. The Vice President of the company\nin charge of the voyage told the US Congress\nthat he initially did not believe that the ship\nwas sinking. The myth of the Titanic was\nadvanced by newspapers and magazines as\nwell as the advertisements from the shipping\ncompany. The design of the liner had\nadvanced safety features. There were 16\ncompartments within the hull that could be\nshut by the flick of a switch if there was a\ncase of breaching. The Titanic was already\nfamous for its grandeur and luxury in all the\nreports and advertisements. The wealthy\npassengers chose to travel by it because of\nthe prestige and comfort. The irony was loud\nand clear in its tragic sinking during its\nmaiden journey.\nQuestions :",
+  "question": "Answer the questions that follow the given passage : The Titanic, hailed as 'unsinkable', sank after it struck an iceberg on its very first trip across the Atlantic Ocean. The ship weighed more than 50000 tons was unsinkable. That night, the crow's nest's binoculars were missing. At approximately 11:40 p.m., about 400 nautical miles (740 km) South of Newfoundland, Canada, an iceberg was sighted, and the First Officer William Murdoch ordered the ship \"hard astar-board\"—a manoeuvre that would turn the ship to the left. The Titanic began to turn but it was too close to avoid a collision. The starboard side scraped along the iceberg and at least five of its supposedly watertight compartments towards the bow were ruptured. There were myths about the Titanic that considered it unsinkable. Many\n26T/87 ( Turn Over ) passengers were calm even when the ship was sinking because they believed the passenger liner's safety design was state-of-the-art. The Vice President of the company in charge of the voyage told the US Congress that he initially did not believe that the ship was sinking. The myth of the Titanic was advanced by newspapers and magazines as well as the advertisements from the shipping company. The design of the liner had advanced safety features. There were 16 compartments within the hull that could be shut by the flick of a switch if there was a case of breaching. The Titanic was already famous for its grandeur and luxury in all the reports and advertisements. The wealthy passengers chose to travel by it because of the prestige and comfort. The irony was loud and clear in its tragic sinking during its maiden journey.\nQuestions :\n(a) Why did the Titanic sink? : 5\n(b) What was the myth of the Titanic? 3\n(c) What is the meaning of 'maiden journey'? 2",
   "options": {
-   "A": "Why did the Titanic sink? 5",
-   "B": "What was the myth of the Titanic? 3",
-   "C": "What is the meaning of 'maiden journey'? 2 26T/87 ( Continued )",
-   "D": "Give a synonym of 'wealthy'. 2 (e) How did the newspapers and advertisements report on the Titanic? 2 () What was the irony about the Titanic's sinking? 1"
+   "A": "ontinued )",
+   "B": "Give a synonym of 'wealthy'. 2",
+   "C": "e) How did the newspapers and advertisements report on the Titanic? 2",
+   "D": "What was the irony about the Titanic's sinking? 1"
   },
   "answer": null,
   "answer_text": null,
@@ -35,7 +35,7 @@
   "paper": "25-2025-SCR-QP-ENG",
   "q_no": 2,
   "context": null,
-  "question": "Write an essay on any one topic from the\nfollowing :\t15",
+  "question": "Write an essay on any one topic from the following : 15",
   "options": {
    "A": "Managing personal interests in professional duties",
    "B": "Violence against women in our society",
@@ -64,12 +64,12 @@
   "paper": "25-2025-SCR-QP-ENG",
   "q_no": 3,
   "context": null,
-  "question": "Write a précis within 1/3rd length of the",
+  "question": "Write a précis within 1/3rd length of the passage given below : 15 Applications and devices equipped with AI can see and identify objects. They can understand and respond to human language. They can learn from new information and experience. They can act\n26T/87 ( Turn Over )",
   "options": {
-   "A": "",
-   "B": "",
-   "C": "",
-   "D": ""
+   "A": "independently, replacing the need for human intelligence or intervention. An example can be the self-driven car. Generative Al is a technology that can create original text, images, video and other content. Generative AI uses Machine Learning and Deep Learning. Machine Learning is algorithm including linear regression, logistic regression, decision trees, random forest, support vector machines, clustering, etc. It creates models by training an algorithm to make predictions or decisions based on data. It encompasses a broad range of techniques that enable computers to learn from and make inferences based on data without explicitly programmed for specific tasks. Deep Learning does not require human intervention, it enables machine learning at a tremendous scale. The deep neural networks are multilayered neural networks and they simulate the complex decision-making power of the human brain. There is an input layer and hundreds of hidden layers. They enable unsupervised learning, i.e., they can automate the extraction of features from large, unlabelled and unstructured data sets and make predictions. Some form of Deep Learning powers most of the AI applications in our lives today. AI enables faster, more accurate",
+   "B": "26T/87",
+   "C": "ontinued )",
+   "D": "predictions and reliable data-driven decisions. It can reduce human errors. Healthcare industry will definitely benefit from this feature. However, AI needs governance and ethics. Developers, users, policymakers and ethicists need to collaborate to ensure that AI related systems are developed and used to align with society's values. Responsible AI will strive for fairness, inclusion, explainability, trans-parency, privacy and compliance to privacy principles."
   },
   "answer": null,
   "answer_text": null,
@@ -83,11 +83,12 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete",
-   "options_repeat"
+   "possibly_merged"
   ],
   "images": [
-   "images/APSC-Soil-Conservation-Ranger-2025-25-2025-SCR-QP-ENG/q003.webp"
+   "images/APSC-Soil-Conservation-Ranger-2025-25-2025-SCR-QP-ENG/q003.webp",
+   "images/APSC-Soil-Conservation-Ranger-2025-25-2025-SCR-QP-ENG/q003-1.webp",
+   "images/APSC-Soil-Conservation-Ranger-2025-25-2025-SCR-QP-ENG/q003-2.webp"
   ],
   "in_site": true
  },
@@ -98,12 +99,12 @@
   "paper": "25-2025-SCR-QP-ENG",
   "q_no": 4,
   "context": "passage given below :\t15\nApplications and devices equipped with AI\ncan see and identify objects. They can\nunderstand and respond to human\nlanguage. They can learn from new\ninformation and experience. They can act\n26T/87\t(Turn Over (?)\n(4)\nindependently, replacing the need for human\nintelligence or intervention. An example can\nbe the self-driven car. Generative Al is a\ntechnology that can create original text,\nimages, video and other content. Generative\nAI uses Machine Learning and Deep\nLearning. Machine Learning is algorithm\nincluding linear regression, logistic\nregression, decision trees, random forest,\nsupport vector machines, clustering, etc. It\ncreates models by training an algorithm to\nmake predictions or decisions based on\ndata. It encompasses a broad range of\ntechniques that enable computers to learn\nfrom and make inferences based on data\nwithout explicitly programmed for specific\ntasks. Deep Learning does not require\nhuman intervention, it enables machine\nlearning at a tremendous scale. The deep\nneural networks are multilayered neural\nnetworks and they simulate the complex\ndecision-making power of the human brain.\nThere is an input layer and hundreds of\nhidden layers. They enable unsupervised\nlearning, i.e., they can automate the\nextraction of features from large, unlabelled\nand unstructured data sets and make\npredictions. Some form of Deep Learning\npowers most of the AI applications in our lives\ntoday. AI enables faster, more accurate\n26T/87\t(Continued (?)\n(5)\npredictions and reliable data-driven\ndecisions. It can reduce human errors.\nHealthcare industry will definitely benefit\nfrom this feature. However, AI needs\ngovernance and ethics. Developers, users,\npolicymakers and ethicists need to\ncollaborate to ensure that AI related systems\nare developed and used to align with\nsociety's values. Responsible AI will strive\nfor fairness, inclusion, explainability, trans-\nparency, privacy and compliance to privacy\nprinciples.",
-  "question": "Choose the meaning of the following idioms\nand phrases :\t5",
+  "question": "Choose the meaning of the following idioms and phrases : 5\n(a) Under the weather\n(i) feeling happy\n(ii) feeling unwell\n(iii) feeling angry (iν) feeling unhappy\n(b) Spill the beans\n(i) ruin the work one is doing\n(ii) leave the place\n(iii) reveal the secret (iν) allow one to enter\n26T/87 ( Turn Over )\n(c) To take the bull by the horns\n(i) to face the challenge\n(ii) to act foolishly\n(iii) to run away (iν) to catch the bull\n(d) To face the music\n(i) to escape punishment\n(ii) to accept punishment\n(iii) to play music (iu) to avoid responsibility\n(e) In the loop",
   "options": {
-   "A": "Under the weather (i) feeling happy (ii) feeling unwell (iii) feeling angry (iν) feeling unhappy",
-   "B": "Spill the beans (i) ruin the work one is doing (ii) leave the place (iii) reveal the secret (iν) allow one to enter",
-   "C": "26T/87 (Turn Over (6 To take the bull by the horns (i) to face the challenge (ii) to act foolishly (iii) to run away (iν) to catch the bull",
-   "D": "To face the music (i) to escape punishment (ii) to accept punishment (iii) to play music (iu) to avoid responsibility (e) In the loop (i) to go about in circles (ii) to hang something on the wall (iii) to be informed (iu) to stay in contact"
+   "A": "i) to go about in circles",
+   "B": "ii) to hang something on the wall",
+   "C": "iii) to be informed",
+   "D": "iu) to stay in contact"
   },
   "answer": null,
   "answer_text": null,
@@ -117,13 +118,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "symbols",
-   "possibly_merged"
+   "symbols"
   ],
-  "images": [
-   "images/APSC-Soil-Conservation-Ranger-2025-25-2025-SCR-QP-ENG/q004.webp",
-   "images/APSC-Soil-Conservation-Ranger-2025-25-2025-SCR-QP-ENG/q004-1.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -133,12 +130,12 @@
   "paper": "25-2025-SCR-QP-ENG",
   "q_no": 5,
   "context": null,
-  "question": "Choose the correct option and fill up the\nblanks :\t5",
+  "question": "Choose the correct option and fill up the blanks : 5\n(a) The knot was (lose/loose) and the camp tent collapsed.\n(b) We are still in the (mourning/ morning) period since my cousin's demise.",
   "options": {
-   "A": "The knot was (lose/loose) and the camp tent collapsed.",
-   "B": "We are still in the (mourning/ morning) period since my cousin's demise.",
-   "C": "26T/87 (Continued 17))She (paws/paused) during her speech.",
-   "D": "The summer _ (sail/sale) is on. (e) We booked the _ (sweet/suite) at the hotel."
+   "A": "ontinued )",
+   "B": "She (paws/paused) during her speech.",
+   "C": "The summer _ (sail/sale) is on.",
+   "D": "e) We booked the _ (sweet/suite) at the hotel."
   },
   "answer": null,
   "answer_text": null,
@@ -162,12 +159,12 @@
   "paper": "25-2025-SCR-QP-ENG",
   "q_no": 6,
   "context": null,
-  "question": "Fill in the missing words in the passage from\nthe list given below :\t5\nThe most beautiful are found in the\nWest Indies and __ America. The\nthe tiny head of one of these birds shines\nlike a sparkling _ of coloured light. The\nshades of colours that _ its breast are\nequally brilliant.\n[ crest, crown, adorn, hummingbirds, South",
+  "question": "Fill in the missing words in the passage from the list given below : 5 The most beautiful are found in the West Indies and __ America. The the tiny head of one of these birds shines",
   "options": {
-   "A": "",
-   "B": "",
-   "C": "",
-   "D": ""
+   "A": "like a sparkling _ of coloured light. The",
+   "B": "shades of colours that _ its breast are",
+   "C": "equally brilliant.",
+   "D": "rest, crown, adorn, hummingbirds, South ]"
   },
   "answer": null,
   "answer_text": null,
@@ -180,14 +177,8 @@
   "subject": "",
   "topic": "",
   "subtopic": "",
-  "flags": [
-   "options_incomplete",
-   "options_repeat",
-   "layout"
-  ],
-  "images": [
-   "images/APSC-Soil-Conservation-Ranger-2025-25-2025-SCR-QP-ENG/q006.webp"
-  ],
+  "flags": [],
+  "images": [],
   "in_site": true
  },
  {
@@ -197,12 +188,12 @@
   "paper": "25-2025-SCR-QP-ENG",
   "q_no": 7,
   "context": null,
-  "question": "Correct the errors in the following sentences : 5",
+  "question": "Correct the errors in the following sentences : 5\n(a) There's many reasons to celebrate.\n(b) The books on the shelf is dusty and old.",
   "options": {
-   "A": "There's many reasons to celebrate.",
-   "B": "The books on the shelf is dusty and old.",
-   "C": "Me and my friend are going to the concert.",
-   "D": "I don't use a watch. (e) We regret informing you that. 26T/87 (Turn Over (8)"
+   "A": "Me and my friend are going to the concert.",
+   "B": "I don't use a watch.",
+   "C": "e) We regret informing you that.",
+   "D": "26T/87 ( Turn Over )"
   },
   "answer": null,
   "answer_text": null,
@@ -226,12 +217,12 @@
   "paper": "25-2025-SCR-QP-ENG",
   "q_no": 8,
   "context": null,
-  "question": "(A) Write the synonyms of the following\nwords :\t3\n(i) Fragile\n(ii) Ancient\n(ii)Meagre\n(B) Write the antonyms of the following",
+  "question": "(a) Write the synonyms of the following words : 3\n(i) Fragile\n(ii) Ancient\n(ii)Meagre",
   "options": {
-   "A": "words : 3",
-   "B": "(i) Ascent",
-   "C": "(ii) Professional",
-   "D": "(iii) Dawn"
+   "A": "Write the antonyms of the following words : 3",
+   "B": "i) Ascent",
+   "C": "ii) Professional",
+   "D": "iii) Dawn"
   },
   "answer": null,
   "answer_text": null,
@@ -255,12 +246,12 @@
   "paper": "25-2025-SCR-QP-ENG",
   "q_no": 9,
   "context": null,
-  "question": "Replace the underlined phrases with one\nword :\t4",
+  "question": "Replace the underlined phrases with one word : 4\n(a) A person who can speak many languages can always find it easy to interact.\n(b) I couldn't understand how could the pet dog speak; I soon realized it was the owner throwing his voice.",
   "options": {
-   "A": "A person who can speak many languages can always find it easy to interact.",
-   "B": "I couldn't understand how could the pet dog speak; I soon realized it was the owner throwing his voice.",
-   "C": "My colleague claimed he never makes a mistake.",
-   "D": "I watched the diner eat too much and was surprised. 26T/87 (Continued (6)"
+   "A": "My colleague claimed he never makes a mistake.",
+   "B": "I watched the diner eat too much and was surprised.",
+   "C": "26T/87",
+   "D": "ontinued )"
   },
   "answer": null,
   "answer_text": null,
@@ -284,12 +275,12 @@
   "paper": "25-2025-SCR-QP-ENG",
   "q_no": 10,
   "context": null,
-  "question": "Do as directed :\t10",
+  "question": "Do as directed : 10\n(a) People speak English all over the world. (Write in passive form)\n(b) The letter has been written by her. (Write in active form) ) I have apples in my basket. (Fill in with correct determiner)\n(d) The cow jumped. the moon. (Fill in with correct preposition)\n(e) She said, \"I have been working on this subject for months.\" (Write in indirect speech) () He said that he could not attend the meeting that day. (Write in direct speech)\n(g) Choose the correct spelling from the options :\n(i) Paranoiad\n(ii)Paranoid\n(iii) Paranaid (iν) Paranoa",
   "options": {
-   "A": "People speak English all over the world. (Write in passive form)",
-   "B": "The letter has been written by her. (Write in active form)",
-   "C": "I have apples in my basket. (Fill in with correct determiner)",
-   "D": "The cow jumped. the moon. (Fill in with correct preposition) (e) She said, \"I have been working on this subject for months.\" (Write in indirect speech) He said that he could not attend the meeting that day. (Write in direct speech) (g) Choose the correct spelling from the options : (i) Paranoiad (ii)Paranoid (iii) Paranaid (iν) Paranoa (h) The mayor was not invited. (Write the noun form of 'invited') 26T/87 (Turn Over (10 (i) A diplomat negotiates international relations. (Write the adjective form of 'diplomat') (i) practiced / the whole / band / songs/ the / together (Rearrange the words to make a sentence)"
+   "A": "h) The mayor was not invited. (Write the noun form of 'invited')",
+   "B": "26T/87 ( Turn Over )",
+   "C": "i) A diplomat negotiates international relations. (Write the adjective form of 'diplomat')",
+   "D": "i) practiced / the whole / band / songs/ the / together (Rearrange the words to make a sentence)"
   },
   "answer": null,
   "answer_text": null,
@@ -303,13 +294,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "symbols",
-   "possibly_merged"
+   "symbols"
   ],
-  "images": [
-   "images/APSC-Soil-Conservation-Ranger-2025-25-2025-SCR-QP-ENG/q010.webp",
-   "images/APSC-Soil-Conservation-Ranger-2025-25-2025-SCR-QP-ENG/q010-1.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -319,12 +306,12 @@
   "paper": "25-2025-SCR-QP-ENG",
   "q_no": 11,
   "context": null,
-  "question": "Give the correct tense of the verbs :\t5",
+  "question": "Give the correct tense of the verbs : 5\n(a) The man regularly. (run) on this field.\n(b) She claimed that she (wait) for three hours for her friend.",
   "options": {
-   "A": "The man regularly. (run) on this field.",
-   "B": "She claimed that she (wait) for three hours for her friend.",
-   "C": "I wish I (be) a bird and fly to freedom.",
-   "D": "The Speaker of the House __ (may) have anticipated a ruckus by the members. (e) The restaurant only _ (cater) to fine dining."
+   "A": "I wish I freedom.",
+   "B": "e) a bird and fly to",
+   "C": "The Speaker of the House __ (may) have anticipated a ruckus by the members.",
+   "D": "e) The restaurant only _ (cater) to fine dining."
   },
   "answer": null,
   "answer_text": null,
@@ -348,12 +335,12 @@
   "paper": "25-2025-SCR-QP-ENG",
   "q_no": 12,
   "context": null,
-  "question": "Write the plural forms of the nouns :\t5",
+  "question": "Write the plural forms of the nouns : 5\n(a) There are _ (knife) on the table. Cu I (u Jo to noq I () new house.",
   "options": {
-   "A": "There are _ (knife) on the table. (Hoof) absorb and protect bones and joints from shock.",
-   "B": "Cu I (u Jo to noq I new house. 26T/87 (Continued",
-   "C": "My grandfather has got some (goose) at his farm.",
-   "D": "(11 The gang of __ (thief) was caught by the police."
+   "A": "ontinued )",
+   "B": "My grandfather has got some (goose) at his farm.",
+   "C": "The gang of __ (thief) was caught by the police.",
+   "D": "(Hoof) absorb and protect bones and joints from shock."
   },
   "answer": null,
   "answer_text": null,
@@ -367,7 +354,7 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "layout"
+   "low_confidence"
   ],
   "images": [
    "images/APSC-Soil-Conservation-Ranger-2025-25-2025-SCR-QP-ENG/q012.webp",
@@ -382,12 +369,12 @@
   "paper": "25-2025-SCR-QP-ENG",
   "q_no": 13,
   "context": null,
-  "question": "Change as directed : 5",
+  "question": "Change as directed : 5\n(a) I love tea but also drink coffee. (Change into a simple sentence)\n(b) In spite of his poverty, he is honest. (Change into a complex sentence)\n(c) Unless you work hard you will not get good results. (Change into a compound sentence)\n(d) My father was a schoolteacher.",
   "options": {
-   "A": "I love tea but also drink coffee. (Change into a simple sentence)",
-   "B": "In spite of his poverty, he is honest. (Change into a complex sentence)",
-   "C": "Unless you work hard you will not get good results. (Change into a compound sentence)",
-   "D": "My father was a schoolteacher. (Change into a question) (e) Please give me a glass of water. (Change into an interrogative sentence) 26T-15000/87 ENGH/CSR/03/26"
+   "A": "hange into a question)",
+   "B": "e) Please give me a glass of water.",
+   "C": "hange into an interrogative sentence)",
+   "D": "26T-15000/87 ENGH/CSR/03/26"
   },
   "answer": null,
   "answer_text": null,
@@ -400,8 +387,12 @@
   "subject": "",
   "topic": "",
   "subtopic": "",
-  "flags": [],
-  "images": [],
+  "flags": [
+   "match_unverified"
+  ],
+  "images": [
+   "images/APSC-Soil-Conservation-Ranger-2025-25-2025-SCR-QP-ENG/q013.webp"
+  ],
   "in_site": true
  }
 ]

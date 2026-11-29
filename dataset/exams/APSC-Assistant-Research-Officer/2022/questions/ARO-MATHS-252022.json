@@ -1,17 +1,116 @@
 [
  {
+  "id": "APSC-Assistant-Research-Officer-2022-ARO-MATHS-252022-Q001",
+  "exam": "APSC-Assistant-Research-Officer",
+  "cycle": "2022",
+  "paper": "ARO-MATHS-252022",
+  "q_no": 1,
+  "context": null,
+  "question": "For what value of k does the equation 12x2 +7xy +ky^2 +13x− y + 3= 0 represent two straight lines?",
+  "options": {
+   "A": "10",
+   "B": "-10",
+   "C": "20",
+   "D": "D-20"
+  },
+  "answer": "B",
+  "answer_text": null,
+  "answer_note": null,
+  "answer_source": "official_provisional_key",
+  "has_visual": false,
+  "text_source": "ocr",
+  "page": 2,
+  "series": "A",
+  "subject": "",
+  "topic": "",
+  "subtopic": "",
+  "flags": [
+   "symbols",
+   "math"
+  ],
+  "images": [],
+  "in_site": true
+ },
+ {
+  "id": "APSC-Assistant-Research-Officer-2022-ARO-MATHS-252022-Q002",
+  "exam": "APSC-Assistant-Research-Officer",
+  "cycle": "2022",
+  "paper": "ARO-MATHS-252022",
+  "q_no": 2,
+  "context": null,
+  "question": "The equation of the circle which touches the line 5x+12y=1 and which has its centre at (3, 4) is 62 2",
+  "options": {
+   "A": "(x − 3)2 + (y − 4)2 =",
+   "B": "(x − 3)2 + (y − 4)2 = 22 61 2",
+   "C": "(x− 3)2 + (y −4)2 = 62 2",
+   "D": "(x − 4)2 + (y −3)2 ="
+  },
+  "answer": "A",
+  "answer_text": null,
+  "answer_note": null,
+  "answer_source": "official_provisional_key",
+  "has_visual": false,
+  "text_source": "ocr",
+  "page": 2,
+  "series": "A",
+  "subject": "",
+  "topic": "",
+  "subtopic": "",
+  "flags": [
+   "symbols",
+   "math"
+  ],
+  "images": [],
+  "in_site": true
+ },
+ {
+  "id": "APSC-Assistant-Research-Officer-2022-ARO-MATHS-252022-Q003",
+  "exam": "APSC-Assistant-Research-Officer",
+  "cycle": "2022",
+  "paper": "ARO-MATHS-252022",
+  "q_no": 3,
+  "context": null,
+  "question": "Prove that the circles x2 + y2 +2ax +c2 = 0 and x2 + y2 + 2by +c2 = 0 touch each other if",
+  "options": {
+   "A": "α2 }+b{2}= c2$",
+   "B": "α2 + b2 +c2 = 0 1 1 1",
+   "C": "$aα + b2 = c2 1 1 1",
+   "D": "92 + $b2}$ + =0"
+  },
+  "answer": "C",
+  "answer_text": null,
+  "answer_note": null,
+  "answer_source": "official_provisional_key",
+  "has_visual": false,
+  "text_source": "ocr",
+  "page": 2,
+  "series": "A",
+  "subject": "",
+  "topic": "",
+  "subtopic": "",
+  "flags": [
+   "symbols",
+   "math",
+   "low_confidence"
+  ],
+  "images": [
+   "images/APSC-Assistant-Research-Officer-2022-ARO-MATHS-252022/q003.webp"
+  ],
+  "in_site": true
+ },
+ {
   "id": "APSC-Assistant-Research-Officer-2022-ARO-MATHS-252022-Q004",
   "exam": "APSC-Assistant-Research-Officer",
   "cycle": "2022",
   "paper": "ARO-MATHS-252022",
   "q_no": 4,
   "context": null,
-  "question": "The example shown above is the only correct method of answering.",
+  "question": "The equation of the parabola, whose 5 ,1 focus is and directrix is 4-13=0,is",
   "options": {
-   "A": "",
-   "B": "",
-   "C": "",
-   "D": ""
+   "A": "y2 2y-4x-8= 0",
+   "B": "y^2 + 2y + 4x−8= 0",
+   "C": "y2 −2y +4 +8 = 0",
+   "D": "y^22y +4−8= 0"
   },
   "answer": "D",
   "answer_text": null,
@@ -19,14 +118,15 @@
   "answer_source": "official_provisional_key",
   "has_visual": false,
   "text_source": "ocr",
-  "page": 1,
+  "page": 2,
   "series": "A",
   "subject": "",
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete",
-   "options_repeat"
+   "symbols",
+   "math",
+   "low_confidence"
   ],
   "images": [
    "images/APSC-Assistant-Research-Officer-2022-ARO-MATHS-252022/q004.webp"
@@ -40,12 +140,12 @@
   "paper": "ARO-MATHS-252022",
   "q_no": 5,
   "context": null,
-  "question": "Use of eraser, blade, chemical whitener fluid to rectify any response is prohibited.\nPlease ensure that the Test Booklet has the required number of pages (20) and 100 questions immediately after",
+  "question": "The condition that the line lx + my + n = 0 may touch the ellipse $x}$ y2 92 + $b2}$ = 1 is",
   "options": {
-   "A": "",
-   "B": "",
-   "C": "",
-   "D": ""
+   "A": "α22 +b²22 = n2 92 b{",
+   "B": "l2 + $m^2}$",
+   "C": "α212 + b2m2 + n2 = 0",
+   "D": "(a212 + b2m2)n2 = 1"
   },
   "answer": "A",
   "answer_text": null,
@@ -53,14 +153,14 @@
   "answer_source": "official_provisional_key",
   "has_visual": false,
   "text_source": "ocr",
-  "page": 1,
+  "page": 2,
   "series": "A",
   "subject": "",
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete",
-   "options_repeat"
+   "symbols",
+   "math"
   ],
   "images": [
    "images/APSC-Assistant-Research-Officer-2022-ARO-MATHS-252022/q005.webp"
@@ -74,12 +174,12 @@
   "paper": "ARO-MATHS-252022",
   "q_no": 6,
   "context": null,
-  "question": "opening the Booklet. In case of any discrepancy, please report the same to the Invigilator.\nNo candidate shall be admitted to the Examination Hall/Room 20 minutes after the commencement of the",
+  "question": "The equation of the sphere passing through the origin and the points (a, O, 0), (0, b, O)and (0, 0, c) is",
   "options": {
-   "A": "",
-   "B": "",
-   "C": "",
-   "D": ""
+   "A": "x2 +y2 +z2 +ax +by +cz = 0",
+   "B": "x2 + y2 + z2 axby −cz = 0",
+   "C": "x2 + y2 + z2 +ax −by − cz = 0",
+   "D": "x2 + y2 + z2 − ax + by − cz = 0"
   },
   "answer": "B",
   "answer_text": null,
@@ -87,14 +187,15 @@
   "answer_source": "official_provisional_key",
   "has_visual": false,
   "text_source": "ocr",
-  "page": 1,
+  "page": 2,
   "series": "A",
   "subject": "",
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete",
-   "options_repeat"
+   "symbols",
+   "math",
+   "low_confidence"
   ],
   "images": [
    "images/APSC-Assistant-Research-Officer-2022-ARO-MATHS-252022/q006.webp"
@@ -108,12 +209,12 @@
   "paper": "ARO-MATHS-252022",
   "q_no": 7,
   "context": null,
-  "question": "examination.\nNo candidate shall leave the Examination Hall/Room without prior permission of the Supervisor/Invigilator. No\ncandidate shall be permitted to hand over his/her Answer-Sheet and leave the Examination Hall/Room before",
+  "question": "The vector equation for the line passing through the points (-1, 0, 2) and (3, 4, 6) is",
   "options": {
-   "A": "",
-   "B": "",
-   "C": "",
-   "D": ""
+   "A": "= + 2k+λ(4 + 4j +4k)",
+   "B": "= +λ(4j 4k)",
+   "C": "= 2k+λ (4 +4j)",
+   "D": "None of the above"
   },
   "answer": "A",
   "answer_text": null,
@@ -121,14 +222,14 @@
   "answer_source": "official_provisional_key",
   "has_visual": false,
   "text_source": "ocr",
-  "page": 1,
+  "page": 3,
   "series": "A",
   "subject": "",
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete",
-   "options_repeat"
+   "math",
+   "low_confidence"
   ],
   "images": [
    "images/APSC-Assistant-Research-Officer-2022-ARO-MATHS-252022/q007.webp"
@@ -142,12 +243,12 @@
   "paper": "ARO-MATHS-252022",
   "q_no": 8,
   "context": null,
-  "question": "expiry of the full time allotted for each paper.\nNo Mobile Phone, Electronic Communication Device, etc., are allowed to be carried inside the Examination\nHall/Room by the candidates. Any Mobile Phone, Electronic Communication Device, etc., found in possession",
+  "question": "Two systems of rectangular axes have the same origin. If a plane cuts them at distances a, b, c and p, q, r from the origin, then\n1+b+=+q+(∀)\n[-d = [− + [−q + [− (8) [−d +\n(C) α−2 + b-2 + c−-2 = p−2 +q −2 +r-2",
   "options": {
-   "A": "",
-   "B": "",
-   "C": "",
-   "D": ""
+   "A": "a = p, b= qand c=r",
+   "B": ". If $λx{2}+5y^{2 +μz2axy +2λx −4μy − 2az + d = 0",
+   "C": "represents a sphere of radius 2, then the value of d is",
+   "D": "120"
   },
   "answer": "C",
   "answer_text": null,
@@ -155,18 +256,16 @@
   "answer_source": "official_provisional_key",
   "has_visual": false,
   "text_source": "ocr",
-  "page": 1,
+  "page": 3,
   "series": "A",
   "subject": "",
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete",
-   "options_repeat"
+   "symbols",
+   "math"
   ],
-  "images": [
-   "images/APSC-Assistant-Research-Officer-2022-ARO-MATHS-252022/q008.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -210,12 +309,12 @@
   "paper": "ARO-MATHS-252022",
   "q_no": 10,
   "context": null,
-  "question": "paper, except his/her Admission Certificate and other connected papers permitted by the Commission.\nComplete silence must be observed in the Examination Hall/Room. No candidate shall copy from the paper of\nany other candidate, or permit his/her own paper to be copied, or give, or attempt to give, or obtain, or attempt",
+  "question": "If α and β are the roots of x2-2x+4=0, then the value of α + β is 2n+1 cos nπ",
   "options": {
    "A": "",
-   "B": "",
-   "C": "",
-   "D": ""
+   "B": "2n+1 sin nπ 2n cos nπ",
+   "C": "$n+1$ nπ",
+   "D": "2 $\\2 }$ cos"
   },
   "answer": "A",
   "answer_text": null,
@@ -223,14 +322,15 @@
   "answer_source": "official_provisional_key",
   "has_visual": false,
   "text_source": "ocr",
-  "page": 1,
+  "page": 3,
   "series": "A",
   "subject": "",
   "topic": "",
   "subtopic": "",
   "flags": [
    "options_incomplete",
-   "options_repeat"
+   "symbols",
+   "math"
   ],
   "images": [
    "images/APSC-Assistant-Research-Officer-2022-ARO-MATHS-252022/q010.webp"
@@ -244,12 +344,12 @@
   "paper": "ARO-MATHS-252022",
   "q_no": 11,
   "context": null,
-  "question": "to obtain irregular assistance of any kind.",
+  "question": "Suppose ax3 +bx{2+cx+d=0 has three roots α, β, β. Then choose the correct answer. b $αβ2$ d\n(A) α+2β= = a a b $αβ2$ d",
   "options": {
-   "A": "",
-   "B": "",
-   "C": "",
-   "D": ""
+   "A": "α+2β= = a a b αβ2 d",
+   "B": "α+2β= = a a",
+   "C": "None of the above",
+   "D": "Consider a ≠ 0."
   },
   "answer": "B",
   "answer_text": null,
@@ -257,18 +357,16 @@
   "answer_source": "official_provisional_key",
   "has_visual": false,
   "text_source": "ocr",
-  "page": 1,
+  "page": 3,
   "series": "A",
   "subject": "",
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete",
-   "options_repeat"
+   "symbols",
+   "math"
   ],
-  "images": [
-   "images/APSC-Assistant-Research-Officer-2022-ARO-MATHS-252022/q011.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -278,44 +376,10 @@
   "paper": "ARO-MATHS-252022",
   "q_no": 12,
   "context": null,
-  "question": "This Test Booklet can be carried with you after answering the questions in the prescribed Answer-Sheet.\nNoncompliance with any of the above instructions will render a candidate liable to penalty as may be deemed",
+  "question": "The value of lim [(n +1)(n+2)..2n]n n→∞ n is\n(A) 410\n(B) e v\n(C)\n(D) 4\n3 [ P.T.O.\n1. The relative maximum of f (x) = x²ex is",
   "options": {
-   "A": "",
-   "B": "",
-   "C": "",
-   "D": ""
-  },
-  "answer": "A",
-  "answer_text": null,
-  "answer_note": null,
-  "answer_source": "official_provisional_key",
-  "has_visual": false,
-  "text_source": "ocr",
-  "page": 1,
-  "series": "A",
-  "subject": "",
-  "topic": "",
-  "subtopic": "",
-  "flags": [
-   "options_incomplete",
-   "options_repeat"
-  ],
-  "images": [
-   "images/APSC-Assistant-Research-Officer-2022-ARO-MATHS-252022/q012.webp"
-  ],
-  "in_site": true
- },
- {
-  "id": "APSC-Assistant-Research-Officer-2022-ARO-MATHS-252022-Q013",
-  "exam": "APSC-Assistant-Research-Officer",
-  "cycle": "2022",
-  "paper": "ARO-MATHS-252022",
-  "q_no": 13,
-  "context": null,
-  "question": "fit.\nNo rough work is to be done on the OMR Answer-Sheet. You can do the rough work on the space provided in the\nTest Booklet.\nN.B. : There will be negative marking @ O·25 per 1 (one) mark against each wrong answer.\n/28-A\t[ No. of Questions : 100]\n1. For what value of k does the\nequation\n12x2 +7xy +ky^2 +13x− y + 3= 0\nrepresent two straight lines?\n(A) 10\n(B) -10\n(?) 20\nD-20\n2. The equation of the circle which\ntouches the line 5x+12y=1 and\nwhich has its centre at (3, 4) is\n62 2\n(A) (x − 3)2 + (y − 4)2 =\n(B) (x − 3)2 + (y − 4)2 = 22\n61 2\n(C) (x− 3)2 + (y −4)2 =\n62 2\n(D) (x − 4)2 + (y −3)2 =\n3. Prove that the circles\nx2 + y2 +2ax +c2 = 0\nand\nx2 + y2 + 2by +c2 = 0\ntouch each other if\n(A) α2 }+b{2}= c2$\n(B)α2 (B)α2 + b2 +c2 = 0\n1 1 1\n(C) + b2 =\n$aα\tc2\n1 1 1\n(D) 92 + $b2}$ + =0\nMATH/ARO/II/24/28-A\t2\n4. The equation of the parabola, whose\nfocus is,1 and directrix is\n4-13=0,is\n(A) y2 2y-4x-8= 0\n(B) y^2 + 2y + 4x−8= 0\n(C) y2 −2y +4 +8 = 0\n()y^22y +4−8= 0\n5. The condition that the line\nlx + my + n = 0 may touch the ellipse\n$x}$ y2\n+ = 1\n92 $b2}$\nis\n(A) α22 +b²22 = n2\n92 b{\n(B) +\nl2 $m^2}$\n(C) α212 + b2m2 + n2 = 0\n(D) (a212 + b2m2)n2 = 1\n6. The equation of the sphere passing\nthrough the origin and the points\n(a, O, 0), (0, b, O)and (0, 0, (C) is\n(A) x2 +y2 +z2 +ax +by +cz = 0\n(B) x2 + y2 + z2 axby −cz = 0\n(C) x2 + y2 + z2 +ax −by − cz = 0\n(D) x2 + y2 + z2 − ax + by − cz = 0\n7. The vector equation for the line\npassing through the points (-1, 0, 2)\nand (3, 4, 6) is\n(A) = + 2k+λ(4 + 4j +4k)\n(B) = +λ(4j 4k)\n(C) = 2k+λ (4 +4j)\n(D)None (D)None of the above\n8. Two systems of rectangular axes\nhave the same origin. If a plane cuts\nthem at distances a, b, c and p, q, r\nfrom the origin, then\n1+b+=+q+(∀)\n[-d = [− + [−q + [− (8) [−d +\n(C) α−2 + b-2 + c−-2 = p−2 +q −2 +r-2\n(D) a = p, b= qand c=r\n. If\n$λx{2}+5y^{2 +μz2axy +2λx\n−4μy − 2az + d = 0\nrepresents a sphere of radius 2, then\nthe value of d is\n(A) 120\nMATH/ARO/II/24/28-A\n10. If α and β are the roots of\nx2-2x+4=0, then the value of\nα + β is\n2n+1 nπ\n(A) cos\n2n+1 nπ\n(B) sin\n2n cos nπ\n(C)\n$n+1$ nπ\n(D) 2 $\\2 }$ cos\n11. Suppose ax3 +bx{2+cx+d=0 has\nthree roots α, β, β. Then choose the\ncorrect answer.\nb $αβ2$ d\n(A) α+2β=\t=\na\ta\nb $αβ2$ d\nB)α+2β=\t=\na\ta\nb αβ2 d\n(C)α+2β= (C)α+2β=\t=\na\ta\n(None of the above\nConsider a ≠ 0.\n12. The value of\n[(n +1)(n+2)..2n]n\nlim\nn→∞\tn\nis\n(A) 410\n(B) e\nv\n(C)\n(D) 4\n1. The relative maximum of f (x) = x²ex\nis",
-  "options": {
-   "A": "e2",
-   "B": "e",
+   "A": "4 e2",
+   "B": "4 e",
    "C": "e2}$",
    "D": "e2"
   },
@@ -325,24 +389,19 @@
   "answer_source": "official_provisional_key",
   "has_visual": false,
   "text_source": "ocr",
-  "page": 1,
+  "page": 3,
   "series": "A",
   "subject": "",
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_repeat",
    "symbols",
-   "possibly_merged",
-   "math"
+   "math",
+   "match_unverified"
   ],
   "images": [
-   "images/APSC-Assistant-Research-Officer-2022-ARO-MATHS-252022/q013.webp",
-   "images/APSC-Assistant-Research-Officer-2022-ARO-MATHS-252022/q013-1.webp",
-   "images/APSC-Assistant-Research-Officer-2022-ARO-MATHS-252022/q013-2.webp",
-   "images/APSC-Assistant-Research-Officer-2022-ARO-MATHS-252022/q013-3.webp",
-   "images/APSC-Assistant-Research-Officer-2022-ARO-MATHS-252022/q013-4.webp",
-   "images/APSC-Assistant-Research-Officer-2022-ARO-MATHS-252022/q013-5.webp"
+   "images/APSC-Assistant-Research-Officer-2022-ARO-MATHS-252022/q012.webp",
+   "images/APSC-Assistant-Research-Officer-2022-ARO-MATHS-252022/q012-1.webp"
   ],
   "in_site": true
  },
@@ -353,12 +412,12 @@
   "paper": "ARO-MATHS-252022",
   "q_no": 14,
   "context": null,
-  "question": "The value of r2 dx\nis\n(x2 − 2x + 4)\\2$ 3",
+  "question": "The value of r2 dx 3 is (x2 − 2x + 4)\\2$",
   "options": {
-   "A": "13",
+   "A": "1",
    "B": "114",
    "C": "",
-   "D": "16"
+   "D": "1"
   },
   "answer": "D",
   "answer_text": null,
@@ -373,6 +432,7 @@
   "subtopic": "",
   "flags": [
    "options_incomplete",
+   "options_repeat",
    "symbols"
   ],
   "images": [
@@ -387,12 +447,12 @@
   "paper": "ARO-MATHS-252022",
   "q_no": 15,
   "context": null,
-  "question": "Given\n$α^{$ sin(αx)\nφ(α) =\tdxα≠0\nα x\ndφ\nThen the value of is\ndα\n3 sinα 3",
+  "question": "Given $α^{$ sin(αx) φ(α) = dxα≠0 α x dφ Then the value of is dα",
   "options": {
-   "A": "α 2 sinα2",
-   "B": "α 3 sinα{3 - 2 sin α2",
+   "A": "3 sinα 3 α",
+   "B": "2 sinα2 α 3 sinα{3 - 2 sin α2",
    "C": "α",
-   "D": "None of the above MATH/ARO/II/24/28-A 4"
+   "D": "None of the above"
   },
   "answer": "C",
   "answer_text": null,
@@ -407,7 +467,8 @@
   "subtopic": "",
   "flags": [
    "symbols",
-   "math"
+   "math",
+   "low_confidence"
   ],
   "images": [
    "images/APSC-Assistant-Research-Officer-2022-ARO-MATHS-252022/q015.webp"
@@ -421,7 +482,7 @@
   "paper": "ARO-MATHS-252022",
   "q_no": 16,
   "context": null,
-  "question": "If\nX3 +y3}$\nu = tan\nx-y\n∂u ∂u\nthen x + is equal to\n∂x ∂y",
+  "question": "If X3 +y3}$ u = tan x-y then x ∂u ∂u + is equal to ∂x ∂y",
   "options": {
    "A": "sin 2u",
    "B": "cos 2u",
@@ -455,10 +516,10 @@
   "paper": "ARO-MATHS-252022",
   "q_no": 17,
   "context": null,
-  "question": "The nth derivative of\n$x}$\ny =\n(x +2)(2+3)\nis\n(−1)nn![ 9·2n\t8",
+  "question": "The nth derivative of $x}$ y = (x +2)(2+3) is (−1)nn![ 9·2n 8",
   "options": {
-   "A": "2 (2x +3)n+1 (x +2)n+1 (−1)n · n!| 9. 2n 8",
-   "B": "+ 2 (2 + 3)n+1 (x +2)n+1 (−1)nn![ 9. 2n 8",
+   "A": "2 (2x +3)n+1 (x +2)n+1 (−1)n · n!| 9.2n 8",
+   "B": "+ 2 (2 + 3)n+1 (x +2)n+1 (−1)nn![ 9.2n 8",
    "C": "2 _(2x +3)n$ (x + 2)n+1 (−1)n · n!| 9·2n 8",
    "D": "+ 2 (2x + 3)n+1 (x +2)n$"
   },
@@ -475,7 +536,8 @@
   "subtopic": "",
   "flags": [
    "symbols",
-   "math"
+   "math",
+   "low_confidence"
   ],
   "images": [
    "images/APSC-Assistant-Research-Officer-2022-ARO-MATHS-252022/q017.webp"
@@ -489,7 +551,7 @@
   "paper": "ARO-MATHS-252022",
   "q_no": 18,
   "context": null,
-  "question": "The points of inflexion on the curve\ny = (log x){3are\n(?) (0,1) and (2,8)\n(?) 1, 0)and (2,8)\n(?) (0, 1) and (e, 8)\n(?) ((1, 0) and (e2, 8)\n1. The area of the cardioid\nr = 2a(1 + cos θ) is",
+  "question": "The points of inflexion on the curve y = (log x){3are () (0,1) and (2,8) 1, 0)and (2,8) (0, 1) and (e, 8) ((1, 0) and (e2, 8)\n1. The area of r = 2a(1 + cos θ) is",
   "options": {
    "A": "6πα{2",
    "B": "5πα2",
@@ -524,12 +586,12 @@
   "paper": "ARO-MATHS-252022",
   "q_no": 20,
   "context": null,
-  "question": "If n is even, then sin}x dx is\nJo\nn-1 n -3 n-5 3 π",
+  "question": "If n is even, then n-1 n -3",
   "options": {
-   "A": "n n-2 n-4 4 2 n -1 n -3 n -5 4 2",
-   "B": ".1 n n-2 n-4 5 3 n-2 n -3 n-5 3 1",
-   "C": "·π n-1 n-2 n-4 4 2 n-2 n-3 n-5 4 2",
-   "D": ".1 n−1 n-4 n-4 5 3"
+   "A": "n-2 n n -1 n -3",
+   "B": "n-2 n n-2 n -3",
+   "C": "n-1 n-2 n-2 n-3",
+   "D": "n−1 n-4 \\svrt{}$"
   },
   "answer": "A",
   "answer_text": null,
@@ -543,7 +605,8 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "symbols"
+   "symbols",
+   "low_confidence"
   ],
   "images": [
    "images/APSC-Assistant-Research-Officer-2022-ARO-MATHS-252022/q020.webp"
@@ -557,12 +620,12 @@
   "paper": "ARO-MATHS-252022",
   "q_no": 21,
   "context": null,
-  "question": "\\svrt{}$\nIf In = tann xdx, then choose the\nJo\ncorrect answer.",
+  "question": "If In = Jo correct answer.\n(A) In + In−1 = 1 n − 1\n(B) In + In−1 = 1 n+ 1\n(C) In + In−2 1 n−1\n() In + In−2 = 1 n+ 1 the cardioid\nsin}x dx is Jo\nn-5 3 π n-4 4 2",
   "options": {
-   "A": "In + In−1 = n − 1",
-   "B": "In + In−1 = n+ 1",
-   "C": "In + In−2 n−1",
-   "D": "In + In−2 = n+ 1 MATH/ARO/II/24/28-A"
+   "A": "n -5 4 2 .1 n-4 5 3",
+   "B": "n-5 3 1 ·π n-4 4 2",
+   "C": "n-5 4 2 .1 n-4 5 3",
+   "D": "tann xdx, then choose the"
   },
   "answer": "C",
   "answer_text": null,
@@ -579,9 +642,7 @@
    "symbols",
    "math"
   ],
-  "images": [
-   "images/APSC-Assistant-Research-Officer-2022-ARO-MATHS-252022/q021.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -591,12 +652,12 @@
   "paper": "ARO-MATHS-252022",
   "q_no": 22,
   "context": null,
-  "question": "If two vectors a=5i +j-7 and\nb = λi +j-7k are parallel, then the\nvalue of λ is",
+  "question": "If two vectors a=5i +j-7 and b = λi +j-7k are parallel, then the value of λ is\n(A) 1\n(B) 7\n) 2\n(D) 5\n23. If f = cs i +(3xy −2x2) −(3x +2y) $\\2\\frac {{ }$ then is equal to e () (xy cos xy + sin xy)i +3}\n()(xy sin xy +cos xy)j−k () −(xy cos xy + sin xy)i + 3j () -xycosxy +k\n24. If = ti − t2 } + (t − 1)k and $s = 2t2 +6tk, then × i Jo\n) 24 + 40 64 k 3 5",
   "options": {
-   "A": "1",
-   "B": "7",
-   "C": "2",
-   "D": "5"
+   "A": "-24 + 40 64 k 3 5",
+   "B": "-24- 40 j +( 64 k 3 5",
+   "C": "−24 − 40 i 64 k 3 5",
+   "D": "5 [ P.T.O."
   },
   "answer": "D",
   "answer_text": null,
@@ -610,7 +671,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "math"
+   "symbols",
+   "math",
+   "match_unverified"
   ],
   "images": [
    "images/APSC-Assistant-Research-Officer-2022-ARO-MATHS-252022/q022.webp"
@@ -646,9 +709,7 @@
    "symbols",
    "math"
   ],
-  "images": [
-   "images/APSC-Assistant-Research-Officer-2022-ARO-MATHS-252022/q023.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -694,7 +755,7 @@
   "paper": "ARO-MATHS-252022",
   "q_no": 25,
   "context": null,
-  "question": "If = xi +yj+zk is a vector, then\ncurl F is",
+  "question": "If = xi +yj+zk is a vector, then curl F is",
   "options": {
    "A": "-i$",
    "B": "0",
@@ -716,9 +777,7 @@
    "symbols",
    "math"
   ],
-  "images": [
-   "images/APSC-Assistant-Research-Officer-2022-ARO-MATHS-252022/q025.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -728,12 +787,12 @@
   "paper": "ARO-MATHS-252022",
   "q_no": 26,
   "context": null,
-  "question": "If (x, y,z)=3x{2y2 +zy, then\ngrad f at the point (1, -2, -1) is\n(A)-14-2j+2\n−14+2}2\n)7 +j+6k\n()5-j+k",
+  "question": "If (x, y,z)=3x{2y2 +zy, then grad f at the point (1, -2, -1) is",
   "options": {
-   "A": "",
-   "B": "",
-   "C": "",
-   "D": ""
+   "A": "-14-2j+2",
+   "B": "−14+2}2",
+   "C": "7 +j+6k",
+   "D": "5-j+k"
   },
   "answer": "B",
   "answer_text": null,
@@ -747,10 +806,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete",
-   "options_repeat",
    "symbols",
-   "math"
+   "math",
+   "low_confidence"
   ],
   "images": [
    "images/APSC-Assistant-Research-Officer-2022-ARO-MATHS-252022/q026.webp"
@@ -764,12 +822,12 @@
   "paper": "ARO-MATHS-252022",
   "q_no": 27,
   "context": null,
-  "question": "If A and B are irrotational, then\n× p = [n '0= n (∀)\nis not solenoidal\ndiv Å = 0, div B = 0 and Å× B is\nnot solenoidal\ncurlÅ= 0, curl B = 0 and A× B\nis solenoidal\ndiv Å= 0, div B = 0 and Å× B\nis solenoidal\nMATH/ARO/II/24/28-A\t6",
+  "question": "If A and B are irrotational, then",
   "options": {
-   "A": "",
-   "B": "",
-   "C": "",
-   "D": ""
+   "A": "× p = [n '0= n (∀) is not solenoidal",
+   "B": "div Å = 0, div B = 0 and Å× B is not solenoidal",
+   "C": "curlÅ= 0, curl B = 0 and A× B is solenoidal",
+   "D": "div Å= 0, div B = 0 and Å× B is solenoidal"
   },
   "answer": "C",
   "answer_text": null,
@@ -783,10 +841,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete",
-   "options_repeat",
    "symbols",
-   "math"
+   "math",
+   "low_confidence"
   ],
   "images": [
    "images/APSC-Assistant-Research-Officer-2022-ARO-MATHS-252022/q027.webp"
@@ -800,13 +857,8 @@
   "paper": "ARO-MATHS-252022",
   "q_no": 28,
   "context": null,
-  "question": "The volume of the parallelepiped\nwhose edges are a=2i-3j+4k,\nb = + 2j−k and c = 3i - j + 2k is\n5\n-7\n7",
-  "options": {
-   "A": "",
-   "B": "",
-   "C": "",
-   "D": ""
-  },
+  "question": "The volume of the parallelepiped whose edges are a=2i-3j+4k, b = + 2j−k and c = 3i - j + 2k is\n(B) 5\n) -7\n(D) 7",
+  "options": {},
   "answer": "D",
   "answer_text": null,
   "answer_note": null,
@@ -820,7 +872,6 @@
   "subtopic": "",
   "flags": [
    "options_incomplete",
-   "options_repeat",
    "symbols",
    "math"
   ],
@@ -836,7 +887,7 @@
   "paper": "ARO-MATHS-252022",
   "q_no": 29,
   "context": null,
-  "question": "An integer is chosen at random from\n1, 2,.., 199, 200. The probability\nthat the integer is divisible by 8 or 6\nis",
+  "question": "An integer is chosen at random from 1, 2, .., 199, 200. The probability that the integer is divisible by 8 or 6 is",
   "options": {
    "A": "|∞",
    "B": "",
@@ -870,11 +921,11 @@
   "paper": "ARO-MATHS-252022",
   "q_no": 30,
   "context": null,
-  "question": "A, B and C are three mutually\nexclusive and exhaustive events\nassociated with a random\nexperiment. If P(B) = 3 P(A) and\nP(C) = 1\nP(B), then P(A) is equal to",
+  "question": "A, B and C are three mutually exclusive and exhaustive events associated with a random experiment. If P(B) = 3 P(A) and P(C) = 1 P(B), then P(A) is equal to",
   "options": {
-   "A": "13",
+   "A": "4",
    "B": "13",
-   "C": "",
+   "C": "1",
    "D": "None of the above"
   },
   "answer": "A",
@@ -889,13 +940,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete",
-   "options_repeat",
    "math"
   ],
-  "images": [
-   "images/APSC-Assistant-Research-Officer-2022-ARO-MATHS-252022/q030.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -905,12 +952,12 @@
   "paper": "ARO-MATHS-252022",
   "q_no": 31,
   "context": null,
-  "question": "A box contains 6 red, 4 white and 5\nblack balls. A person draws 4 balls\nfrom the box at random at a time.\nThe probability that among the balls\ndrawn, there is at least one ball of\neach colour is approximately",
+  "question": "A box contains 6 red, 4 white and 5 black balls. A person draws 4 balls from the box at random at a time. The probability that among the balls drawn, there is at least one ball of each colour is approximately",
   "options": {
-   "A": "0. 6",
+   "A": "0.6",
    "B": "B0.7",
-   "C": "0. 5",
-   "D": "None of the above"
+   "C": "0.5",
+   "D": "DNone of the above"
   },
   "answer": "C",
   "answer_text": null,
@@ -934,10 +981,10 @@
   "paper": "ARO-MATHS-252022",
   "q_no": 32,
   "context": null,
-  "question": "Let the random variable X have the\ndistribution P(X = 0) = P(X = 2) = p;\nP(X = 1)= 1−2p;for 0 ≤ p ≤ For\nwhat value of p is the vårX a\nmaximum?",
+  "question": "Let the random variable X have the distribution P(X = 0) = P(X = 2) = p; 1 For P(X = 1)= 1−2p;for 0 ≤ p ≤ what value of p is the vårX a maximum?",
   "options": {
    "A": "0",
-   "B": "4",
+   "B": "1",
    "C": "2",
    "D": "None of the above"
   },
@@ -956,9 +1003,7 @@
    "symbols",
    "math"
   ],
-  "images": [
-   "images/APSC-Assistant-Research-Officer-2022-ARO-MATHS-252022/q032.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -968,12 +1013,12 @@
   "paper": "ARO-MATHS-252022",
   "q_no": 33,
   "context": null,
-  "question": "In the Poisson distribution, the\nvalues of mean and variance are",
+  "question": "In the Poisson distribution, the values of mean and variance are",
   "options": {
    "A": "0 and 1 respectively",
-   "B": "B1 and 0 respectively",
+   "B": "1 and 0 respectively",
    "C": "equal",
-   "D": "None of the above MATH/ARO/II/24/28-A"
+   "D": "None of the above"
   },
   "answer": "C",
   "answer_text": null,
@@ -997,12 +1042,12 @@
   "paper": "ARO-MATHS-252022",
   "q_no": 34,
   "context": null,
-  "question": "If a and b are constants, then choose\nthe correct answer.",
+  "question": "If a and b are constants, then choose the correct answer.\n(A) cov(X + a, Y + b)= cov(X, Y)",
   "options": {
-   "A": "cov(X + a, Y + b)= cov(X, Y)",
-   "B": "cov(X, bY)= cov(X, Y)",
-   "C": "ar(aX + b)= 2 var(X) +b2",
-   "D": "(cov(aX, bY) = cov(X, Y) X, Y are random variables."
+   "A": "cov(X, bY)= cov(X, Y)",
+   "B": "ar(aX + b)= 2 var(X) +b2",
+   "C": "ov(aX, bY) = cov(X, Y)",
+   "D": "X, Y are random variables."
   },
   "answer": "A",
   "answer_text": null,
@@ -1030,10 +1075,10 @@
   "paper": "ARO-MATHS-252022",
   "q_no": 35,
   "context": null,
-  "question": "A random variable X has the\nfollowing probability function :\nX =x : -2 -1 0\t2 3\nP(x) : 0·1 k 0·2 2k 0·3 3k\nThen the value of P(X < 2) is",
+  "question": "A random variable X has the following probability function : X =x : -2 -1 0 2 3 P(x) : 0·1 k 0·2 2k 0·3 3k\nThen the value of P(X < 2) is",
   "options": {
-   "A": "0. 7",
-   "B": "B0.5",
+   "A": "0.7",
+   "B": "0.5",
    "C": "0·3",
    "D": "0·15"
   },
@@ -1051,9 +1096,7 @@
   "flags": [
    "math"
   ],
-  "images": [
-   "images/APSC-Assistant-Research-Officer-2022-ARO-MATHS-252022/q035.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -1063,12 +1106,12 @@
   "paper": "ARO-MATHS-252022",
   "q_no": 36,
   "context": null,
-  "question": "In the case of binomial distribution,\nthe recurrence relation for proba-\nbilities is\nn p f(x",
+  "question": "In the case of binomial distribution, the recurrence relation for proba-bilities is\n(A) ( + 1) = n p f(x x+1 q",
   "options": {
-   "A": "(+ 1) = x+1 q",
-   "B": "((+ 1) = n P f(x x−1 q n- p f(x)",
-   "C": "(+ 1) = x+1 q",
-   "D": "(+ 1) = − p f(x −1 q Consider ()= b(x; n, p with its usual meaning."
+   "A": "( + 1) = n P f(x x−1 q",
+   "B": "( + 1) = n- p f(x) x+1 q",
+   "C": "( + 1) = − p f(x −1 q",
+   "D": "Consider ()= b(x; n, p with its usual meaning."
   },
   "answer": "C",
   "answer_text": null,
@@ -1082,9 +1125,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_repeat",
    "symbols",
-   "math"
+   "math",
+   "low_confidence"
   ],
   "images": [
    "images/APSC-Assistant-Research-Officer-2022-ARO-MATHS-252022/q036.webp"
@@ -1098,7 +1141,7 @@
   "paper": "ARO-MATHS-252022",
   "q_no": 37,
   "context": null,
-  "question": "The binomial distribution having\nparameters n, p and q=1− p yields\nPoisson distribution under which of\nthe following conditions?",
+  "question": "The binomial distribution having parameters n, p and q=1− p yields Poisson distribution under which of the following conditions?",
   "options": {
    "A": "p(or q)→ 0, n → ∞ and np is not a finite constant",
    "B": "p(or q) → ∞, n → 0 and np is not a finite constant",
@@ -1120,9 +1163,7 @@
    "symbols",
    "math"
   ],
-  "images": [
-   "images/APSC-Assistant-Research-Officer-2022-ARO-MATHS-252022/q037.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -1132,7 +1173,7 @@
   "paper": "ARO-MATHS-252022",
   "q_no": 38,
   "context": null,
-  "question": "The value of the determinant\na b c\nz+2 +q +2\nx y Z\nis",
+  "question": "The value of the determinant a b c z+2 +q +2 x y Z is",
   "options": {
    "A": "-1",
    "B": "1",
@@ -1163,10 +1204,10 @@
   "context": null,
   "question": "If A is a non-singular matrix, then",
   "options": {
-   "A": "adj(adjA)=|A |n−2A =| A |n+1A 8",
+   "A": "adj(adjA)=|A |n−2A",
    "B": "adj(adjA) =| A |n−1A",
    "C": "adj(adjA)=| A |nA",
-   "D": "adj(adj MATH/ARO/II/24/28-A"
+   "D": "adj(adj A) =| A |n+1A"
   },
   "answer": "A",
   "answer_text": null,
@@ -1183,9 +1224,7 @@
    "symbols",
    "math"
   ],
-  "images": [
-   "images/APSC-Assistant-Research-Officer-2022-ARO-MATHS-252022/q039.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -1195,12 +1234,12 @@
   "paper": "ARO-MATHS-252022",
   "q_no": 40,
   "context": null,
-  "question": "Let\n1 2 3]\nA = 3 4 5\n[4 5 6]\nbe a matrix. Then rank A is\n3\n1\n0",
+  "question": "Let 1 2 3] A = 3 4 5 [4 5 6]",
   "options": {
-   "A": "",
-   "B": "",
-   "C": "",
-   "D": ""
+   "A": "be a matrix. Then rank A is",
+   "B": "3",
+   "C": "1",
+   "D": "0"
   },
   "answer": "B",
   "answer_text": null,
@@ -1214,13 +1253,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete",
-   "options_repeat",
    "math"
   ],
-  "images": [
-   "images/APSC-Assistant-Research-Officer-2022-ARO-MATHS-252022/q040.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -1230,7 +1265,7 @@
   "paper": "ARO-MATHS-252022",
   "q_no": 41,
   "context": null,
-  "question": "The minimal polynomial of\n[4 -2 2]\nA= 6 -3 4\n[3 −2 3]\nis",
+  "question": "The minimal polynomial of [4 -2 2] A= 6 -3 4 [3 −2 3] is",
   "options": {
    "A": "t2 +3t + 2",
    "B": "2 -3t + 2",
@@ -1264,7 +1299,7 @@
   "paper": "ARO-MATHS-252022",
   "q_no": 42,
   "context": null,
-  "question": "The characteristic roots of a skew-\nHermitian matrix are",
+  "question": "The characteristic roots of a skew- Hermitian matrix are",
   "options": {
    "A": "either zero or pure imaginary",
    "B": "all real",
@@ -1293,7 +1328,7 @@
   "paper": "ARO-MATHS-252022",
   "q_no": 43,
   "context": null,
-  "question": "The degree of the ordinary\ndifferential equation\ndy 4 $\\f3 }$ $^}$\n1+\t= $dx^}$\ndx\nis",
+  "question": "The degree of the ordinary differential equation dy 4 $\\f3 }$ $^}$ 1+ = $dx^}$ dx is",
   "options": {
    "A": "1",
    "B": "4",
@@ -1327,12 +1362,12 @@
   "paper": "ARO-MATHS-252022",
   "q_no": 44,
   "context": null,
-  "question": "The solution of the equation\n(2xy+ ex)ydx−exy = 0\nis\n$e+ +{2}",
+  "question": "The solution of the equation (2xy+ ex)ydx−exy = 0 is $e+ +{2}\n(A) y",
   "options": {
-   "A": "y",
-   "B": "exy + {2}=",
-   "C": "$e +y = c",
-   "D": "ex = c where c is an arbitrary constant."
+   "A": "exy + {2}=",
+   "B": "$e +y = c",
+   "C": "ex = c",
+   "D": "where c is an arbitrary constant."
   },
   "answer": "A",
   "answer_text": null,
@@ -1347,7 +1382,8 @@
   "subtopic": "",
   "flags": [
    "symbols",
-   "math"
+   "math",
+   "low_confidence"
   ],
   "images": [
    "images/APSC-Assistant-Research-Officer-2022-ARO-MATHS-252022/q044.webp"
@@ -1361,12 +1397,12 @@
   "paper": "ARO-MATHS-252022",
   "q_no": 45,
   "context": null,
-  "question": "The first-order ordinary differential\nequation whose solution is\n(x − c)2 + y2 = 4, c being a constant, is\ndy +1 y = 4\ndx\ndy +1 y2$ = 4\ndx\ndy 2\n+1 = 4\ndx\n(D)None of the above\nMATH/ARO/II/24/28-A",
+  "question": "The first-order ordinary differential equation whose solution is (x − c)2 + y2 = 4, c being a constant, is",
   "options": {
-   "A": "",
-   "B": "",
-   "C": "",
-   "D": ""
+   "A": "dy +1 y = 4 dx",
+   "B": "dy +1 y2$ = 4 dx dy 2",
+   "C": "+1 = 4 dx",
+   "D": "None of the above"
   },
   "answer": "C",
   "answer_text": null,
@@ -1380,8 +1416,6 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete",
-   "options_repeat",
    "symbols",
    "math"
   ],
@@ -1419,9 +1453,7 @@
    "symbols",
    "math"
   ],
-  "images": [
-   "images/APSC-Assistant-Research-Officer-2022-ARO-MATHS-252022/q046.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -1453,9 +1485,7 @@
    "symbols",
    "math"
   ],
-  "images": [
-   "images/APSC-Assistant-Research-Officer-2022-ARO-MATHS-252022/q047.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -1487,9 +1517,7 @@
    "symbols",
    "math"
   ],
-  "images": [
-   "images/APSC-Assistant-Research-Officer-2022-ARO-MATHS-252022/q048.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -1499,11 +1527,11 @@
   "paper": "ARO-MATHS-252022",
   "q_no": 49,
   "context": null,
-  "question": "The radius of convergence of the\nseries\nx 1·3 +2 1·3.5 +3\n+\t+\t+\n2 2. 5 2. 5.8\nis",
+  "question": "The radius of convergence of the series x 1·3 +2 1·3.5 +3 + + + 2 2.5 2.5.8 is",
   "options": {
-   "A": "2",
+   "A": "3",
    "B": "213",
-   "C": "|3",
+   "C": "1 |3",
    "D": "2"
   },
   "answer": "A",
@@ -1517,12 +1545,8 @@
   "subject": "",
   "topic": "",
   "subtopic": "",
-  "flags": [
-   "options_repeat"
-  ],
-  "images": [
-   "images/APSC-Assistant-Research-Officer-2022-ARO-MATHS-252022/q049.webp"
-  ],
+  "flags": [],
+  "images": [],
   "in_site": true
  },
  {
@@ -1532,7 +1556,7 @@
   "paper": "ARO-MATHS-252022",
   "q_no": 50,
   "context": null,
-  "question": "The series\n8 1\nn=2 (ln (?)\nconverges for",
+  "question": "The series 3 8 1 n=2 (ln ) converges for",
   "options": {
    "A": "p ≤1",
    "B": "= 1",
@@ -1551,7 +1575,8 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "math"
+   "math",
+   "low_confidence"
   ],
   "images": [
    "images/APSC-Assistant-Research-Officer-2022-ARO-MATHS-252022/q050.webp"
@@ -1565,12 +1590,12 @@
   "paper": "ARO-MATHS-252022",
   "q_no": 51,
   "context": null,
-  "question": "The alternating series\n1 1 1\n1 − + +\n2 3 4\nis",
+  "question": "The alternating series 1 − 1 1 1 + + 2 3 4 is",
   "options": {
-   "A": "neither convergent nor abso- lutely convergent",
+   "A": "neither convergent nor abso-lutely convergent",
    "B": "both convergent and absolutely convergent",
    "C": "convergent but not absolutely convergent",
-   "D": "absolutely convergent but not convergent MATH/ARO/II/24/28-A 10"
+   "D": "absolutely convergent but not convergent"
   },
   "answer": "C",
   "answer_text": null,
@@ -1586,10 +1611,7 @@
   "flags": [
    "symbols"
   ],
-  "images": [
-   "images/APSC-Assistant-Research-Officer-2022-ARO-MATHS-252022/q051.webp",
-   "images/APSC-Assistant-Research-Officer-2022-ARO-MATHS-252022/q051-1.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -1599,12 +1621,12 @@
   "paper": "ARO-MATHS-252022",
   "q_no": 52,
   "context": null,
-  "question": "1 1\t1\nThe series 1+ 3 + + +\n5 2n − 1\nis\nconvergent\n(not convergent\nan alternating series\n()None of the above",
+  "question": "The series 1+ 1 1 1 3 + + + 5 2n − 1 is",
   "options": {
-   "A": "",
-   "B": "",
-   "C": "",
-   "D": ""
+   "A": "convergent",
+   "B": "not convergent",
+   "C": "an alternating series",
+   "D": "None of the above"
   },
   "answer": "B",
   "answer_text": null,
@@ -1618,13 +1640,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete",
-   "options_repeat",
    "symbols"
   ],
-  "images": [
-   "images/APSC-Assistant-Research-Officer-2022-ARO-MATHS-252022/q052.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -1634,7 +1652,7 @@
   "paper": "ARO-MATHS-252022",
   "q_no": 53,
   "context": null,
-  "question": "A function f :R → R, R=(-∞, ∞) is\nsuch that f-l(G) is open in R\nwhenever G is open in R. Then f is",
+  "question": "A function f :R → R, R=(-∞, ∞) is such that f-l(G) is open in R whenever G is open in R. Then f is",
   "options": {
    "A": "bounded",
    "B": "unbounded",
@@ -1656,9 +1674,7 @@
    "symbols",
    "math"
   ],
-  "images": [
-   "images/APSC-Assistant-Research-Officer-2022-ARO-MATHS-252022/q053.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -1668,7 +1684,7 @@
   "paper": "ARO-MATHS-252022",
   "q_no": 54,
   "context": null,
-  "question": "Let f : R → R, R = (−∞, ∞) be defined\nby\n$x2$ 1\nsin x ≠ 0\nf (?) =\t+2\nO = 0\nd\nThen (is\ndx",
+  "question": "Let f : R → R, R = (−∞, ∞) be defined by $x2$ sin 1 f () = +2 x ≠ 0 O = 0 Then d ( is dx",
   "options": {
    "A": "continuous and unbounded",
    "B": "continuous and bounded",
@@ -1702,7 +1718,7 @@
   "paper": "ARO-MATHS-252022",
   "q_no": 55,
   "context": null,
-  "question": "The improper integral\ne −ax sin x\n8\tdx\nJo x\nis convergent if",
+  "question": "The improper integral e −ax sin x 8 dx Jo x is convergent if",
   "options": {
    "A": "a <0",
    "B": "≥ 0",
@@ -1724,9 +1740,7 @@
    "symbols",
    "math"
   ],
-  "images": [
-   "images/APSC-Assistant-Research-Officer-2022-ARO-MATHS-252022/q055.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -1736,7 +1750,7 @@
   "paper": "ARO-MATHS-252022",
   "q_no": 56,
   "context": null,
-  "question": "If f :R → R satisfies the relation\nf (x +y)= f (x) + f (y), ∀ x, y R and\nif f is continuous at x= 0, then",
+  "question": "If f :R → R satisfies the relation f (x +y)= f (x) + f (y), ∀ x, y R and if f is continuous at x= 0, then",
   "options": {
    "A": "f is continuous at every point c R",
    "B": "must be I monotonically increasing",
@@ -1758,9 +1772,7 @@
    "symbols",
    "math"
   ],
-  "images": [
-   "images/APSC-Assistant-Research-Officer-2022-ARO-MATHS-252022/q056.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -1770,12 +1782,12 @@
   "paper": "ARO-MATHS-252022",
   "q_no": 57,
   "context": null,
-  "question": "Consider the sequence {xn}, given\nby xn = −n2, n N. Then the limit\ninferior of{xn}is",
+  "question": "Consider the sequence {xn}, given by xn = −n2, n N. Then the limit inferior of{xn}is",
   "options": {
    "A": "-1",
    "B": "0",
    "C": "n",
-   "D": "None of the above MATH/ARO/II/24/28-A"
+   "D": "None of the above"
   },
   "answer": "D",
   "answer_text": null,
@@ -1833,12 +1845,12 @@
   "paper": "ARO-MATHS-252022",
   "q_no": 59,
   "context": null,
-  "question": "If the interval of differencing is h,\nthen the value of Δ(x + cos x) is\nh h",
+  "question": "If the interval of differencing is h, then the value of Δ(x + cos x) is",
   "options": {
-   "A": "2h sin + 2 sin 12",
-   "B": "h h",
-   "C": "2h sin x+ $fac{2 }$ cos",
-   "D": "h h h + 2sin x+ sin 2 2 h h (h −2sin + sin 2 2"
+   "A": "2h sin h sin h + 2 12 h h",
+   "B": "2h sin x+ $fac{2 }$ cos 2 h h",
+   "C": "h + 2sin x+ sin 2 2 h sin h",
+   "D": "h −2sin + 2 2"
   },
   "answer": "D",
   "answer_text": null,
@@ -1854,9 +1866,7 @@
   "flags": [
    "symbols"
   ],
-  "images": [
-   "images/APSC-Assistant-Research-Officer-2022-ARO-MATHS-252022/q059.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -1866,7 +1876,7 @@
   "paper": "ARO-MATHS-252022",
   "q_no": 60,
   "context": null,
-  "question": "If f(z) and (z are analyticin a\nregion D, then f (z) = u(, y) + iν(x, y),\nz = x + iy is",
+  "question": "If f(z) and (z are analyticin a region D, then f (z) = u(, y) + iν(x, y), z = x + iy is",
   "options": {
    "A": "constant",
    "B": "zero",
@@ -1888,9 +1898,7 @@
    "symbols",
    "math"
   ],
-  "images": [
-   "images/APSC-Assistant-Research-Officer-2022-ARO-MATHS-252022/q060.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -1900,7 +1908,7 @@
   "paper": "ARO-MATHS-252022",
   "q_no": 61,
   "context": null,
-  "question": "The bilinear transformation which\nmaps the points z1 = 0, Z2 = −i, Z3 = −1\ninto ω1 = i, ω2 = 1, ω3 = 0,\nrespectively is\nz-1\n(A) ω = i\nZ+1\nz+1\n(B) ω = i\nz-1\n(C) ω = −i| z+1\nZ\nz+1\n()ω = −|\nz-1\nThe value of c z+2\ndz, where C is the\nZ\nsemi-circle z = 2eθ, where 0 ≤ θ ≤ π, is",
+  "question": "The bilinear transformation which maps the points z1 = 0, Z2 = −i, Z3 = −1 into ω1 = i, ω2 = 1, ω3 = 0, respectively is\n(A) ω = i z-1 Z+1\n(B) ω = i z+1 z-1\n(C) ω = −i| z+1 Z ()ω = −| z+1 z-1\nThe value of c z+2 dz, where C is the semi-circle z = 2eθ, where 0 ≤ θ ≤ π, is Z",
   "options": {
    "A": "4+2",
    "B": "4+2π",
@@ -1934,12 +1942,12 @@
   "paper": "ARO-MATHS-252022",
   "q_no": 63,
   "context": null,
-  "question": "Let f(z) be analytic inside and on\nthe circle C with centre Zo and\nradius r, and let M denote the\nmaximum of f(z)| on C. Then\nf (n)(z0)| ≤ n!\nr_$\nf (n)(z0)| ≤ n!M\nf (n)(z0)| ≤ Mn!\nr_n$\n(DNone of the above\nMATH/ARO/II/24/28-A\t12",
+  "question": "Let f(z) be analytic inside and on the circle C with centre Zo and radius r, and let M denote the maximum of | f(z)| on C. Then",
   "options": {
-   "A": "",
-   "B": "",
-   "C": "",
-   "D": ""
+   "A": "| f (n)(z0)| ≤ n! r_$",
+   "B": "| f (n)(z0)| ≤ n!M",
+   "C": "| f (n)(z0)| ≤ Mn! r_n$",
+   "D": "None of the above"
   },
   "answer": "C",
   "answer_text": null,
@@ -1953,13 +1961,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete",
-   "options_repeat",
    "symbols"
   ],
-  "images": [
-   "images/APSC-Assistant-Research-Officer-2022-ARO-MATHS-252022/q063.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -1969,7 +1973,7 @@
   "paper": "ARO-MATHS-252022",
   "q_no": 64,
   "context": null,
-  "question": "Laurent's series of\tin\n$z {23z+2\n1 <|z|<2 is\n8 $z_n$",
+  "question": "Laurent's series of $z {23z+2 in 1 <|z|<2 is 8 $z_n$",
   "options": {
    "A": "∑ 2_n+1$ n=0 8 8 1",
    "B": "$2_n}$ 3 $\\1}$ n=0 n=0 8 1",
@@ -2004,7 +2008,7 @@
   "paper": "ARO-MATHS-252022",
   "q_no": 65,
   "context": null,
-  "question": "The linear transformation w= iz + i,\nz = x + iy, maps the right half-plane\nRe(z) ≥1 onto",
+  "question": "The linear transformation w= iz + i, z = x + iy, maps the right half-plane Re(z) ≥1 onto",
   "options": {
    "A": "the upper half-plane Im(w) ≥ 2",
    "B": "the upper half-plane Im (w) ≥ 2−1",
@@ -2026,9 +2030,7 @@
    "symbols",
    "math"
   ],
-  "images": [
-   "images/APSC-Assistant-Research-Officer-2022-ARO-MATHS-252022/q065.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -2038,12 +2040,12 @@
   "paper": "ARO-MATHS-252022",
   "q_no": 66,
   "context": null,
-  "question": "Let zo denote a fixed complex value.\nIf C is a simple closed contour with\npositive orientation such that zo lies\ninterior to C, then\ndz",
+  "question": "Let zo denote a fixed complex value. If C is a simple closed contour with positive orientation such that zo lies interior to C, then dz\n(A) : =2πi (z -z0)n dz",
   "options": {
-   "A": "=2πi (z -z0)n dz",
-   "B": "$∫c =0 (z − z0)n dz",
-   "C": "=0 (z −z0) dz 2πi",
-   "D": "3! where n is any integer, except n = 1."
+   "A": "$∫c =0 (z − z0)n dz",
+   "B": "(z −z0) =0",
+   "C": "dz 2πi 3!",
+   "D": "where n is any integer, except n = 1."
   },
   "answer": "B",
   "answer_text": null,
@@ -2072,10 +2074,10 @@
   "paper": "ARO-MATHS-252022",
   "q_no": 67,
   "context": null,
-  "question": "Let G= {0, 1, 2} and define * on G\nby α*b=|a-b|, ∀ a,bG. The\nidentity element of G is",
+  "question": "Let G= {0, 1, 2} and define * on G by α*b=|a-b|, ∀ a,bG. The identity element of G is",
   "options": {
    "A": "0",
-   "B": "B 1",
+   "B": "1",
    "C": "2",
    "D": "None of the above"
   },
@@ -2094,9 +2096,7 @@
    "symbols",
    "math"
   ],
-  "images": [
-   "images/APSC-Assistant-Research-Officer-2022-ARO-MATHS-252022/q067.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -2106,7 +2106,7 @@
   "paper": "ARO-MATHS-252022",
   "q_no": 68,
   "context": null,
-  "question": "If G is a finite group and H is a\nsubgroup of G, then",
+  "question": "If G is a finite group and H is a subgroup of G, then",
   "options": {
    "A": "order of G divides order of H",
    "B": "order of G equals order of H",
@@ -2135,12 +2135,12 @@
   "paper": "ARO-MATHS-252022",
   "q_no": 69,
   "context": null,
-  "question": "Let G be a permutation group. Then\nan odd permutation is of\nodd order\n(even order\neven or odd order\nNone of the above\nMATH/ARO/II/24/28-A",
+  "question": "Let G be a permutation group. Then an odd permutation is of",
   "options": {
-   "A": "",
-   "B": "",
-   "C": "",
-   "D": ""
+   "A": "odd order",
+   "B": "even order",
+   "C": "even or odd order",
+   "D": "None of the above"
   },
   "answer": "B",
   "answer_text": null,
@@ -2153,13 +2153,8 @@
   "subject": "",
   "topic": "",
   "subtopic": "",
-  "flags": [
-   "options_incomplete",
-   "options_repeat"
-  ],
-  "images": [
-   "images/APSC-Assistant-Research-Officer-2022-ARO-MATHS-252022/q069.webp"
-  ],
+  "flags": [],
+  "images": [],
   "in_site": true
  },
  {
@@ -2169,7 +2164,7 @@
   "paper": "ARO-MATHS-252022",
   "q_no": 70,
   "context": null,
-  "question": "Let G be any group of order 2p,\nwhere p is an odd prime. Then G is",
+  "question": "Let G be any group of order 2p, where p is an odd prime. Then G is",
   "options": {
    "A": "cyclic",
    "B": "dihedral",
@@ -2198,12 +2193,12 @@
   "paper": "ARO-MATHS-252022",
   "q_no": 71,
   "context": null,
-  "question": "Let G and G' be two groups and a\nhomomorphism f : G→ G' is one-one\nif and only if",
+  "question": "Let G and G' be two groups and a homomorphism f : G→ G' is one-one if and only if\nA) kerf = φ",
   "options": {
-   "A": "kerf = φ",
-   "B": "ker f ≠ and contains at least two elements",
-   "C": "ker f = {e{$",
-   "D": "None of the above where e is the identity element."
+   "A": "ker f ≠ and contains at least two elements",
+   "B": "ker f = {e{$",
+   "C": "None of the above",
+   "D": "where e is the identity element."
   },
   "answer": "C",
   "answer_text": null,
@@ -2220,9 +2215,7 @@
    "symbols",
    "math"
   ],
-  "images": [
-   "images/APSC-Assistant-Research-Officer-2022-ARO-MATHS-252022/q071.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -2232,12 +2225,12 @@
   "paper": "ARO-MATHS-252022",
   "q_no": 72,
   "context": null,
-  "question": "In a permutation group G, consider\nthe following statements :\nP : The product of two even permu-\ntations is even.\nQ : The product of two odd permu-\ntations is even.\nChoose the correct answer.",
+  "question": "In a permutation group G, consider the following statements : P : The product of two even permu-tations is even. Q : The product of two odd permu-tations is even.\nChoose the correct answer.\n(A) Both P and Q are true\n(B) P is true but Q is false\n(C) P is false but Q is true\n(DBoth P and Q are false\n13 [ P.T.O.\n7. The order of (8, 4, 10) in the group Z12× Z60 × Z24 is",
   "options": {
-   "A": "Both P and Q are true 60",
-   "B": "P is true but Q is false C 12",
-   "C": "P is false but Q is true",
-   "D": "(DBoth P and Q are false 7. The order of (8, 4, 10) in the group Z12× Z60 × Z24 is 6 The binary operations are usual."
+   "A": "60",
+   "B": "12",
+   "C": "6",
+   "D": "The binary operations are usual."
   },
   "answer": "A",
   "answer_text": null,
@@ -2250,8 +2243,13 @@
   "subject": "",
   "topic": "",
   "subtopic": "",
-  "flags": [],
-  "images": [],
+  "flags": [
+   "match_unverified"
+  ],
+  "images": [
+   "images/APSC-Assistant-Research-Officer-2022-ARO-MATHS-252022/q072.webp",
+   "images/APSC-Assistant-Research-Officer-2022-ARO-MATHS-252022/q072-1.webp"
+  ],
   "in_site": true
  },
  {
@@ -2261,12 +2259,12 @@
   "paper": "ARO-MATHS-252022",
   "q_no": 74,
   "context": null,
-  "question": "Choose the correct statement.\nZ2 is an integral domain but\nnot a field.\n(B)Z2 is a field but not an integral\ndomain.\nZ2 is both a field and an\nintegral domain.\n(DNone of the above\nThe binary operations are usual.",
+  "question": "Choose the correct statement.\n(A) Z2 is an integral domain but not a field.",
   "options": {
-   "A": "",
-   "B": "",
-   "C": "",
-   "D": ""
+   "A": "Z2 is a field but not an integral domain.",
+   "B": "Z2 is both a field and an integral domain.",
+   "C": "None of the above",
+   "D": "The binary operations are usual."
   },
   "answer": "C",
   "answer_text": null,
@@ -2279,13 +2277,8 @@
   "subject": "",
   "topic": "",
   "subtopic": "",
-  "flags": [
-   "options_incomplete",
-   "options_repeat"
-  ],
-  "images": [
-   "images/APSC-Assistant-Research-Officer-2022-ARO-MATHS-252022/q074.webp"
-  ],
+  "flags": [],
+  "images": [],
   "in_site": true
  },
  {
@@ -2295,12 +2288,12 @@
   "paper": "ARO-MATHS-252022",
   "q_no": 75,
   "context": null,
-  "question": "Let G:R3 → R3 be the linear\nmapping defined by\nG(, y,z)= (x + 2y− z, y + z, x + y −2z)\nThe dimension of image of G is\n1\n3\n(DNone of the above\nMATH/ARO/II/24/28-A\t14",
+  "question": "Let G:R3 → R3 be the linear mapping defined by G(, y,z)= (x + 2y− z, y + z, x + y −2z)",
   "options": {
-   "A": "",
-   "B": "",
-   "C": "",
-   "D": ""
+   "A": "The dimension of image of G is",
+   "B": "1",
+   "C": "3",
+   "D": "None of the above"
   },
   "answer": "B",
   "answer_text": null,
@@ -2314,8 +2307,6 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete",
-   "options_repeat",
    "symbols",
    "math"
   ],
@@ -2331,7 +2322,7 @@
   "paper": "ARO-MATHS-252022",
   "q_no": 76,
   "context": null,
-  "question": "Consider the vector space R3 with\nusual vector addition and scalar\nmultiplication. Let\nU = {(a, b, c): a = b = c{\nThen",
+  "question": "Consider the vector space R3 with usual vector addition and scalar multiplication. Let U = {(a, b, c): a = b = c{ Then",
   "options": {
    "A": "U is a subspace of R3",
    "B": "U is not a subspace of R3",
@@ -2365,12 +2356,12 @@
   "paper": "ARO-MATHS-252022",
   "q_no": 77,
   "context": null,
-  "question": "Let f :R2 → R2 be a mapping\ndefined as follows :\nf (x, y)= (ax +by,cx +dy)\nThen fis\nlinear\nnon-linear\nnot bounded\n(DNone of the above",
+  "question": "Let f :R2 → R2 be a mapping defined as follows : f (x, y)= (ax +by,cx +dy) Then fis",
   "options": {
-   "A": "",
-   "B": "",
-   "C": "",
-   "D": ""
+   "A": "linear",
+   "B": "non-linear",
+   "C": "not bounded",
+   "D": "None of the above"
   },
   "answer": "A",
   "answer_text": null,
@@ -2384,8 +2375,6 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete",
-   "options_repeat",
    "math"
   ],
   "images": [
@@ -2400,7 +2389,7 @@
   "paper": "ARO-MATHS-252022",
   "q_no": 78,
   "context": null,
-  "question": "Let W be a subspace of R3, such\nthatW = {(, y_,z) R3 (?) + y + Z = 0}.\nA basis of W will contain",
+  "question": "Let W be a subspace of R3, such thatW = {(, y_,z) R3 | + y + Z = 0}. A basis of W will contain",
   "options": {
    "A": "3 elements",
    "B": "2 elements",
@@ -2434,7 +2423,7 @@
   "paper": "ARO-MATHS-252022",
   "q_no": 79,
   "context": null,
-  "question": "Any superset of linearly dependent\nvectors is",
+  "question": "Any superset of linearly dependent vectors is",
   "options": {
    "A": "basis",
    "B": "linearly independent",
@@ -2463,12 +2452,12 @@
   "paper": "ARO-MATHS-252022",
   "q_no": 80,
   "context": null,
-  "question": "Consider the following two state-\nments :\nP : An orthogonal set of non-zero\nvectors is linearly independent.\nQ : An orthonormal set of vectors is\nlinearly independent.\nChoose the correct answer.\nOnly P is true\nOnly Q is true\noth P and Q are false\nBoth P and Q are true",
+  "question": "Consider the following two statements : P : An orthogonal set of non-zero vectors is linearly independent. Q : An orthonormal set of vectors is linearly independent.\nChoose the correct answer.",
   "options": {
-   "A": "",
-   "B": "",
-   "C": "",
-   "D": ""
+   "A": "Only P is true",
+   "B": "Only Q is true",
+   "C": "oth P and Q are false",
+   "D": "Both P and Q are true"
   },
   "answer": "D",
   "answer_text": null,
@@ -2481,13 +2470,8 @@
   "subject": "",
   "topic": "",
   "subtopic": "",
-  "flags": [
-   "options_incomplete",
-   "options_repeat"
-  ],
-  "images": [
-   "images/APSC-Assistant-Research-Officer-2022-ARO-MATHS-252022/q080.webp"
-  ],
+  "flags": [],
+  "images": [],
   "in_site": true
  },
  {
@@ -2497,12 +2481,12 @@
   "paper": "ARO-MATHS-252022",
   "q_no": 81,
   "context": null,
-  "question": "A particle moves along a straight\nline according to the law\nx2 = 6t2 + 4t + 3, where x= distance,\nt= time. The acceleration varies as",
+  "question": "A particle moves along a straight line according to the law x2 = 6t2 + 4t + 3, where x= distance, t= time. The acceleration varies as",
   "options": {
    "A": "t",
    "B": "x",
    "C": "$x2}$",
-   "D": "$x 3 }$ MATH/ARO/II/24/28-A"
+   "D": "$x 3 }$"
   },
   "answer": "D",
   "answer_text": null,
@@ -2531,12 +2515,12 @@
   "paper": "ARO-MATHS-252022",
   "q_no": 82,
   "context": null,
-  "question": "A point moves in a straight line so\nthat its distance x from a fixed point\nat time t is proportional to tn. If v is\nthe velocity and f is the acceleration\nat any time t, then\nν = fx\n2$ nux\nn -1\nU2 nfx\nn-1\nDNone of the above",
+  "question": "A point moves in a straight line so that its distance x from a fixed point at time t is proportional to tn. If v is the velocity and f is the acceleration at any time t, then",
   "options": {
-   "A": "",
-   "B": "",
-   "C": "",
-   "D": ""
+   "A": "ν = fx",
+   "B": "2$ nux n -1",
+   "C": "U2 nfx n-1",
+   "D": "DNone of the above"
   },
   "answer": "C",
   "answer_text": null,
@@ -2550,8 +2534,6 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete",
-   "options_repeat",
    "symbols",
    "math"
   ],
@@ -2567,12 +2549,12 @@
   "paper": "ARO-MATHS-252022",
   "q_no": 83,
   "context": null,
-  "question": "A particle moves towards a centre of\nattraction starting from rest at a\ndistance a from the centre; if its\nvelocity when at any distance x from\nthe centre varies as\n+2\nThen the law of force is\nd2 −μ2α2",
+  "question": "A particle moves towards a centre of attraction starting from rest at a distance a from the centre; if its velocity when at any distance x from the centre varies as +2 Then the law of force is d2 −μ2α2\n(A) dt2 +3 $d^{$",
   "options": {
-   "A": "dt2 +3 $d^{$",
-   "B": "dt2 $x2 $^{}$ -μαa^{2$",
-   "C": "dt}$ +3 $d{$ _μαa^{2}$",
-   "D": "dt2$ $x^{}$ where μ is a constant of propor- tionality."
+   "A": "dt2 $x2 $^{}$ -μαa^{2$",
+   "B": "dt}$ +3 $d{$ _μαa^{2}$",
+   "C": "dt2$ $x^{}$",
+   "D": "where μ is a constant of propor-tionality."
   },
   "answer": "A",
   "answer_text": null,
@@ -2586,7 +2568,8 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "symbols"
+   "symbols",
+   "low_confidence"
   ],
   "images": [
    "images/APSC-Assistant-Research-Officer-2022-ARO-MATHS-252022/q083.webp"
@@ -2600,12 +2583,12 @@
   "paper": "ARO-MATHS-252022",
   "q_no": 84,
   "context": null,
-  "question": "A particle describes an ellipse under\na force μ and has a velocity ν\n$y2}$\nat a distance r from the centre of\nforce. Then the periodic time is\nν2 3/2",
+  "question": "A particle describes an ellipse under a force μ and has a velocity ν $y2}$ at a distance r from the centre of force. Then the periodic time is ν2 3/2",
   "options": {
    "A": "2π 2 $\\rtu$ r μ u2 -3/2",
-   "B": "2π 2 \\rtu r μ 22 1/2 2π 2",
-   "C": "$\\rt$ r μ ν2 −1/2 2π 2",
-   "D": "\\r r μ"
+   "B": "2π 2 \\rtu r μ 2π 2 22 1/2",
+   "C": "$\\rt$ r μ 2π ν2 −1/2",
+   "D": "2 \\r r μ"
   },
   "answer": "B",
   "answer_text": null,
@@ -2621,9 +2604,7 @@
   "flags": [
    "symbols"
   ],
-  "images": [
-   "images/APSC-Assistant-Research-Officer-2022-ARO-MATHS-252022/q084.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -2633,12 +2614,12 @@
   "paper": "ARO-MATHS-252022",
   "q_no": 85,
   "context": null,
-  "question": "If a particle of mass m describes\na circle of radius r with angular\nvelocity ω, the only acceleration is\ntowards the centre and is equal to",
+  "question": "If a particle of mass m describes a circle of radius r with angular velocity ω, the only acceleration is towards the centre and is equal to",
   "options": {
    "A": "ω2r",
    "B": "ωr2",
    "C": "ωr",
-   "D": "(ωr/2 MATH/ARO/II/24/28-A 16"
+   "D": "ωr/2"
   },
   "answer": "A",
   "answer_text": null,
@@ -2662,7 +2643,7 @@
   "paper": "ARO-MATHS-252022",
   "q_no": 86,
   "context": null,
-  "question": "The algebraic sum of the moments of\nany two forces about any point in\ntheir plane is",
+  "question": "The algebraic sum of the moments of any two forces about any point in their plane is",
   "options": {
    "A": "equal to the moment of their resultant about the same point",
    "B": "greater than the moment of their resultant about the same point",
@@ -2691,10 +2672,10 @@
   "paper": "ARO-MATHS-252022",
   "q_no": 87,
   "context": null,
-  "question": "Three forces P, Q, R act along the\nsides BC, CA, AB of a triangle ABC,\ntaken in order. If their resultant\npasses through the incentre of\nΔABC, then",
+  "question": "Three forces P, Q, R act along the sides BC, CA, AB of a triangle ABC, taken in order. If their resultant passes through the incentre of ΔABC, then",
   "options": {
    "A": "P +Q= R",
-   "B": "B + Q+R= 0",
+   "B": "+ Q+R= 0",
    "C": "PQR= 0",
    "D": "None of the above"
   },
@@ -2712,9 +2693,7 @@
   "flags": [
    "math"
   ],
-  "images": [
-   "images/APSC-Assistant-Research-Officer-2022-ARO-MATHS-252022/q087.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -2724,12 +2703,12 @@
   "paper": "ARO-MATHS-252022",
   "q_no": 88,
   "context": null,
-  "question": "The complete integral of\nze ∂z\n, p = q =\nxe ∂y\nis",
+  "question": "The complete integral of ze ∂z , p = q = xe ∂y is\n(A) z = ax +by",
   "options": {
-   "A": "z = ax +by",
-   "B": "z = ax +by +√aα2 +b2",
-   "C": "z = ab",
-   "D": "None of the above Here a and b are arbitrary constants."
+   "A": "z = ax +by +√aα2 +b2",
+   "B": "z = ab",
+   "C": "None of the above",
+   "D": "Here a and b are arbitrary constants."
   },
   "answer": "B",
   "answer_text": null,
@@ -2758,12 +2737,12 @@
   "paper": "ARO-MATHS-252022",
   "q_no": 89,
   "context": null,
-  "question": "The solution of\n∂z ze\nx + yq = z, p =, q =\n∂x ∂y\nis\n$φ(xy,xz)= 0\nx x =0\nφ\ny z\ny z = 0\nφ\nx x\n(None of the above\nwhere is any arbitrary function.",
+  "question": "The solution of ∂z ze x + yq = z, p = ∂x , q = ∂y is\n(A) $φ(xy,xz)= 0 x x =0",
   "options": {
-   "A": "",
-   "B": "",
-   "C": "",
-   "D": ""
+   "A": "φ y z y z = 0",
+   "B": "φ x x",
+   "C": "None of the above",
+   "D": "where is any arbitrary function."
   },
   "answer": "B",
   "answer_text": null,
@@ -2777,14 +2756,10 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete",
-   "options_repeat",
    "symbols",
    "math"
   ],
-  "images": [
-   "images/APSC-Assistant-Research-Officer-2022-ARO-MATHS-252022/q089.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -2794,7 +2769,7 @@
   "paper": "ARO-MATHS-252022",
   "q_no": 90,
   "context": null,
-  "question": "If u + iν = cot(x + iy), where x, y, u, υ\nare real numbers, then",
+  "question": "If u + iν = cot(x + iy), where x, y, u, υ are real numbers, then",
   "options": {
    "A": "u2 + ν2 2 ot 2 = 0",
    "B": "u2 + ν2 + 2𝑢 cot 2 = 1",
@@ -2814,7 +2789,8 @@
   "subtopic": "",
   "flags": [
    "symbols",
-   "math"
+   "math",
+   "low_confidence"
   ],
   "images": [
    "images/APSC-Assistant-Research-Officer-2022-ARO-MATHS-252022/q090.webp"
@@ -2828,12 +2804,12 @@
   "paper": "ARO-MATHS-252022",
   "q_no": 91,
   "context": null,
-  "question": "The solution of the linear\nprogramming problem\nMin Z = 200x+500y\nsubject to the constraints\nx+2y ≥ 10\n3x+4y ≤24\nx ≥ 0\ny ≥ 0\nis",
+  "question": "The solution of the linear programming problem Min Z = 200x+500y subject to the constraints x+2y ≥ 10 3x+4y ≤24 x ≥ 0 y ≥ 0 is",
   "options": {
    "A": "= 3,y = 4",
    "B": "= 4y = 3",
    "C": "= 2y = 1",
-   "D": "None of the above MATH/ARO/II/24/28-A"
+   "D": "None of the above"
   },
   "answer": "B",
   "answer_text": null,
@@ -2849,9 +2825,7 @@
   "flags": [
    "math"
   ],
-  "images": [
-   "images/APSC-Assistant-Research-Officer-2022-ARO-MATHS-252022/q091.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -2861,12 +2835,12 @@
   "paper": "ARO-MATHS-252022",
   "q_no": 92,
   "context": null,
-  "question": "The linear programming problem\nMinZ = 3x+2y\nsubject to the constraints\nx+y ≥ 8\n3+5y ≤15\nx ≥ 0\ny ≥ 0\nhas\n)no solution\nmore than one solution\nunique solution\n(D)None of the above",
+  "question": "The linear programming problem MinZ = 3x+2y subject to the constraints x+y ≥ 8 3+5y ≤15 x ≥ 0 y ≥ 0 has",
   "options": {
-   "A": "",
-   "B": "",
-   "C": "",
-   "D": ""
+   "A": "no solution",
+   "B": "more than one solution",
+   "C": "unique solution",
+   "D": "None of the above"
   },
   "answer": "A",
   "answer_text": null,
@@ -2880,13 +2854,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete",
-   "options_repeat",
    "math"
   ],
-  "images": [
-   "images/APSC-Assistant-Research-Officer-2022-ARO-MATHS-252022/q092.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -2925,7 +2895,7 @@
   "paper": "ARO-MATHS-252022",
   "q_no": 94,
   "context": null,
-  "question": "Consider the following two\nstatements :\nP : The set of all feasible solutions\n(if non-empty) of a linear\nprogramming problem is a\nconcave set.\nQ : Intersection of any finite\nnumber of convex sets is also\na convex set.\nChoose the correct answer.",
+  "question": "Consider the following two statements : P : The set of all feasible solutions (if non-empty) of a linear programming problem is a concave set. Q : Intersection of any finite number of convex sets is also a convex set.\nChoose the correct answer.",
   "options": {
    "A": "Both P and Q are true",
    "B": "oth P and Q are false",
@@ -2954,7 +2924,7 @@
   "paper": "ARO-MATHS-252022",
   "q_no": 95,
   "context": null,
-  "question": "The remainder when 2340 is divided\nby 341 is",
+  "question": "The remainder when 2340 is divided by 341 is",
   "options": {
    "A": "-1",
    "B": "3412",
@@ -3012,12 +2982,12 @@
   "paper": "ARO-MATHS-252022",
   "q_no": 97,
   "context": null,
-  "question": "Imagine P as the largest known\nprime till date. Then choose the\ncorrect answer.",
+  "question": "Imagine P as the largest known prime till date. Then choose the correct answer.",
   "options": {
    "A": "(P − 1)!= 1 (mod P)",
    "B": "(P − 1)!≡−1 (mod P)",
    "C": "(P − 1)≡4P (mod P)",
-   "D": "(P − 1)!≡(−4)P (mod P) MATH/ARO/II/24/28-A 18"
+   "D": "(P − 1)!≡(−4)P (mod P)"
   },
   "answer": "B",
   "answer_text": null,
@@ -3034,9 +3004,7 @@
    "symbols",
    "math"
   ],
-  "images": [
-   "images/APSC-Assistant-Research-Officer-2022-ARO-MATHS-252022/q097.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -3046,7 +3014,7 @@
   "paper": "ARO-MATHS-252022",
   "q_no": 98,
   "context": null,
-  "question": "The remainder, when 19 divides\n(1)19 + (2)19 +.. +(18}19\nis",
+  "question": "The remainder, when 19 divides (1)19 + (2)19 + .. +(18}19 is",
   "options": {
    "A": "0",
    "B": "−1",
@@ -3067,9 +3035,7 @@
   "flags": [
    "symbols"
   ],
-  "images": [
-   "images/APSC-Assistant-Research-Officer-2022-ARO-MATHS-252022/q098.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -3079,7 +3045,7 @@
   "paper": "ARO-MATHS-252022",
   "q_no": 99,
   "context": null,
-  "question": "The order of convergence of Newton-\nRaphson method is",
+  "question": "The order of convergence of Newton- Raphson method is",
   "options": {
    "A": "1",
    "B": "1·5",
@@ -3108,12 +3074,12 @@
   "paper": "ARO-MATHS-252022",
   "q_no": 100,
   "context": null,
-  "question": "By Newton-Raphson method, the\nobtained recurrence formula to find\nthe square root of any number y is\n1\ty",
+  "question": "By Newton-Raphson method, the obtained recurrence formula to find the square root of any number y is 1 y\n(A) xn+1 = $a}$ $x_n xn",
   "options": {
-   "A": "xn+1 = $a}$ $x_n xn 1 y",
-   "B": "n+1 = 13 $x_n}+$ $2xn 12 y",
-   "C": "$xn+1 = $x_n}+$ $x_",
-   "D": "None of the above Here xn is the nth approximate of y. MATH/ARO/II/24/28-A 19 SEAL MATH/ARO/II/24/28-A 20 24T—15×4"
+   "A": "n+1 = 1 y 13 $x_n}+$ $2xn $xn+1 = 12 $x_n}+$ y",
+   "B": "$x_",
+   "C": "None of the above Here xn is the nth approximate of y. MATH/ARO/II/24/28-A 19 [ P.T.O.",
+   "D": "MATH/ARO/II/24/28-A 20 24T—15×4"
   },
   "answer": "D",
   "answer_text": null,
@@ -3128,7 +3094,8 @@
   "subtopic": "",
   "flags": [
    "symbols",
-   "math"
+   "math",
+   "match_unverified"
   ],
   "images": [
    "images/APSC-Assistant-Research-Officer-2022-ARO-MATHS-252022/q100.webp",

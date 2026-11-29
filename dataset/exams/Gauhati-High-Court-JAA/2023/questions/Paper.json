@@ -417,7 +417,8 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "possibly_merged"
+   "possibly_merged",
+   "match_unverified"
   ],
   "images": [
    "images/Gauhati-High-Court-JAA-2023-Paper/q020.webp"
@@ -856,40 +857,6 @@
   "in_site": true
  },
  {
-  "id": "Gauhati-High-Court-JAA-2023-Paper-Q035",
-  "exam": "Gauhati-High-Court-JAA",
-  "cycle": "2023",
-  "paper": "Paper",
-  "q_no": 35,
-  "context": null,
-  "question": "Ours is a democracy and any.........or use of force is out of question. Methods\nof.......and education are best suited to a democratic regime.\n(A) Attempt......coercion\n(B) Compulsion.....persuasion\n(?) Page 4of 13\n\t\nGoogle lay\n(C) Judgmet.......prayer\n(D) Inhuman........apprehension\nIn the following questions each sentence is given three possible solutions for the bold part. If\none of them—(a), (B) or (c)—is (c)—is better than the original sentence, indicate your response on\nthe answer sheet against the corresponding alphabet. If none of the substitutions improve\nthe sentence, indicate as your response on the answer sheet (D) \"no correction required\".\n36. All of us must try to consciously stop worrying about it.\n(A) To stop consciously worrying.\n(B) Conscious to stop worry.\n(C) And consciously stop worries.\n(D) No correction required.\n37, He generally reaches home by this time but the road may have blocked.\n(A) The roads might blocked.\n(B) The roads may be blocked.\n(C) May be the roads have blocks.\n(D) No correction required.\n38. I was so thrilling by his enchanting actions that I forgot to thank him.\n(A) Was so thrilling at.\n(B) Had so thrilled by.\n(C) Was so thrilled by.\n(D) No correction required.\n39. The visitors admired my paintings but they seem to have disliking my sculptures.\n(A) Seemed to have disliked.\n(B) Seemed to be disliked.\n(C) Seemed disliking.\n(D) No correction required.\n40. It is fortunate ihat he has been behaving weli.",
-  "options": {
-   "A": "Has to be behaved.",
-   "B": "Has to behave.",
-   "C": "Would have behaved.",
-   "D": "No correctionrequired. Fill in each of the numbered blanks in thefollowing passage withthe mostsuitable word from the choices provided underthepassage: In all compositions....41....is the most...42...virtue. You should write in a simple and....43....manner. The choice of words should be.....4....Try not to use....45......words merely because they are......46......Do not allow poetic images or.....47.....to spoil the grace of good style. It is no longer......48......to stuff your compositions with too many......49......or proverbs especially if their releva.nc.i.......5..."
-  },
-  "answer": null,
-  "answer_text": null,
-  "answer_note": null,
-  "answer_source": null,
-  "has_visual": false,
-  "text_source": "ocr",
-  "page": 5,
-  "series": null,
-  "subject": "",
-  "topic": "",
-  "subtopic": "",
-  "flags": [
-   "possibly_merged"
-  ],
-  "images": [
-   "images/Gauhati-High-Court-JAA-2023-Paper/q035.webp",
-   "images/Gauhati-High-Court-JAA-2023-Paper/q035-1.webp"
-  ],
-  "in_site": true
- },
- {
   "id": "Gauhati-High-Court-JAA-2023-Paper-Q041",
   "exam": "Gauhati-High-Court-JAA",
   "cycle": "2023",
@@ -1107,7 +1074,7 @@
   "answer_text": null,
   "answer_note": null,
   "answer_source": null,
-  "has_visual": false,
+  "has_visual": true,
   "text_source": "ocr",
   "page": 7,
   "series": null,
@@ -1258,12 +1225,12 @@
   "paper": "Paper",
   "q_no": 52,
   "context": null,
-  "question": "The term 'castling' is associatedwith whichsport?\nBridge\nChess\nilliards\nCroquet",
+  "question": "The term 'castling' is associatedwith whichsport?",
   "options": {
-   "A": "",
-   "B": "",
-   "C": "",
-   "D": ""
+   "A": "Bridge",
+   "B": "Chess",
+   "C": "illiards",
+   "D": "Croquet"
   },
   "answer": null,
   "answer_text": null,
@@ -1276,13 +1243,8 @@
   "subject": "",
   "topic": "",
   "subtopic": "",
-  "flags": [
-   "options_incomplete",
-   "options_repeat"
-  ],
-  "images": [
-   "images/Gauhati-High-Court-JAA-2023-Paper/q052.webp"
-  ],
+  "flags": [],
+  "images": [],
   "in_site": true
  },
  {
@@ -1325,7 +1287,7 @@
   "options": {
    "A": "Egypt",
    "B": "Estonia",
-   "C": "Kuwait",
+   "C": "c) Kuwait",
    "D": "Tanzania"
   },
   "answer": "A",
@@ -1379,12 +1341,12 @@
   "paper": "Paper",
   "q_no": 56,
   "context": null,
-  "question": "Services under the Union and the States are dealt under which Part of the\nConstitution of India?",
+  "question": "Services under the Union and the States are dealt under which Part of the Constitution of India?\n(a) XII () XIII",
   "options": {
-   "A": "XII",
-   "B": "XIII",
-   "C": "XIV",
-   "D": "XV Page 6 of 13 Gooe Play"
+   "A": "XIV",
+   "B": "XV",
+   "C": "Page 6 of 13",
+   "D": "Gooe Play"
   },
   "answer": "C",
   "answer_text": null,
@@ -1408,12 +1370,12 @@
   "paper": "Paper",
   "q_no": 57,
   "context": null,
-  "question": "By which Constitutional Amendment Act, the 9th Schedule was added in the\nConstitution of India?",
+  "question": "By which Constitutional Amendment Act, the 9th Schedule was added in the Constitution of India?",
   "options": {
    "A": "1st",
    "B": "2nd",
-   "C": "",
-   "D": "3rd 4th"
+   "C": "3rd",
+   "D": "4th"
   },
   "answer": "A",
   "answer_text": null,
@@ -1426,12 +1388,8 @@
   "subject": "",
   "topic": "",
   "subtopic": "",
-  "flags": [
-   "options_incomplete"
-  ],
-  "images": [
-   "images/Gauhati-High-Court-JAA-2023-Paper/q057.webp"
-  ],
+  "flags": [],
+  "images": [],
   "in_site": true
  },
  {
@@ -1441,10 +1399,10 @@
   "paper": "Paper",
   "q_no": 58,
   "context": null,
-  "question": "By which Constitutional Amendment Act, the Dogri language along with three others\nwere added in the 8th Schedule to the Constitution of India?",
+  "question": "By which Constitutional Amendment Act, the Dogri language along with three others were added in the 8th Schedule to the Constitution of India?",
   "options": {
    "A": "90th Amendment Act",
-   "B": "92nd Amendment Act",
+   "B": "b) 92nd Amendment Act",
    "C": "93d Amendment Act",
    "D": "94th Amendment Act"
   },
@@ -1499,7 +1457,7 @@
   "paper": "Paper",
   "q_no": 60,
   "context": null,
-  "question": "Which Mughal Emperor is also known as 'zindapir'?\n(?) Akbar\n(B) Aurangzeb\nShah Jahan\nBahadur Shah Zafar",
+  "question": "Which Mughal Emperor is also known as 'zindapir'? ) Akbar\n(b) Aurangzeb Shah Jahan Bahadur Shah Zafar",
   "options": {
    "A": "Mauritius",
    "B": "Maldives",
@@ -1528,13 +1486,8 @@
   "paper": "Paper",
   "q_no": 62,
   "context": null,
-  "question": "The incumbent Chief Justice of India Honourable Dr. Justice D.Y. Chandrachud will\ndemit office on November10, 2024. Going by the rule of seniority, who is expected to\nsucceed him?\nJustice S.K.Kaul\nJustice B.R. Gavai\nJustice Surya Kant",
-  "options": {
-   "A": "",
-   "B": "",
-   "C": "",
-   "D": ""
-  },
+  "question": "The incumbent Chief Justice of India Honourable Dr. Justice D.Y. Chandrachud will demit office on November10, 2024. Going by the rule of seniority, who is expected to succeed him?\n(a)Justice S.K.Kaul\nJustice B.R. Gavai\nd) Justice Surya Kant",
+  "options": {},
   "answer": null,
   "answer_text": null,
   "answer_note": null,
@@ -1547,8 +1500,7 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete",
-   "options_repeat"
+   "options_incomplete"
   ],
   "images": [
    "images/Gauhati-High-Court-JAA-2023-Paper/q062.webp"
@@ -1591,12 +1543,12 @@
   "paper": "Paper",
   "q_no": 64,
   "context": null,
-  "question": "Who amongst the following bears the distinction of being the only non-lawyer and\nonly officer of the Indian Civil Service (ICS) to serve as the Chief Justice of India?\nJustice Harilal J. Kania\nJustice M.C. Mahajan\nJustice B.K. Mukherjea",
+  "question": "Who amongst the following bears the distinction of being the only non-lawyer and only officer of the Indian Civil Service (ICS) to serve as the Chief Justice of India?",
   "options": {
-   "A": "",
-   "B": "",
-   "C": "",
-   "D": ""
+   "A": "Justice Harilal J. Kania",
+   "B": "Justice M.C. Mahajan",
+   "C": "Justice B.K. Mukherjea",
+   "D": "Justice K.N. Wanchoo"
   },
   "answer": null,
   "answer_text": null,
@@ -1609,13 +1561,8 @@
   "subject": "",
   "topic": "",
   "subtopic": "",
-  "flags": [
-   "options_incomplete",
-   "options_repeat"
-  ],
-  "images": [
-   "images/Gauhati-High-Court-JAA-2023-Paper/q064.webp"
-  ],
+  "flags": [],
+  "images": [],
   "in_site": true
  },
  {
@@ -1683,12 +1630,12 @@
   "paper": "Paper",
   "q_no": 67,
   "context": null,
-  "question": "A computer cannot \"boot\" if it does not have the-----?",
+  "question": "A computer cannot \"boot\" if it does not have the-----?\n(a) Compiler\n(b) loader",
   "options": {
-   "A": "Compiler",
-   "B": "loader",
-   "C": "operating system",
-   "D": "assembler"
+   "A": "operating system",
+   "B": "assembler",
+   "C": "68.--------is the process of dividing the disk into tracks and sectors?",
+   "D": "Tracking b) Formatting c) Crashing Allotting"
   },
   "answer": "C",
   "answer_text": null,
@@ -1746,12 +1693,12 @@
   "paper": "Paper",
   "q_no": 69,
   "context": null,
-  "question": "-\t--are attempts by individuals to obtain confidential information from\nyou by falsifying their identity?",
+  "question": "--are attempts by individuals to obtain confidential information from you by falsifying their identity?\n(a) phishing\n(b) fishing\nc) angling ) parkour",
   "options": {
-   "A": "phishing WiFi",
-   "B": "fishing",
-   "C": "angling",
-   "D": "parkour 0 The hardware device that converts digita! information from your computer into analog signals that can transmit over wires and vice-versa is ?"
+   "A": "0 The hardware device that converts digita! information from your computer into analog signals that can transmit over wires and vice-versa is ?",
+   "B": "WiFi",
+   "C": "USB c) Modem",
+   "D": "Port"
   },
   "answer": "A",
   "answer_text": null,
@@ -1775,12 +1722,12 @@
   "paper": "Paper",
   "q_no": 71,
   "context": null,
-  "question": "(bUSB\n(C) Modem\n(?) Port\nFull form of BIOS is?\t24",
+  "question": "Full form of BIOS is? 24\n(a) Binary Interchange OperationSystem\n(b) Basic Input Output System\n(c) Beginner's Input Operation Symbo!\n(d) Basic Interface Oriented Service\n72.---- -----------is not a storage device?",
   "options": {
-   "A": "Binary Interchange OperationSystem",
-   "B": "Basic Input Output System",
-   "C": "Beginner's Input Operation Symbo!",
-   "D": "Basic Interface Oriented Service"
+   "A": "iPOD",
+   "B": "Pendrives",
+   "C": "Linux",
+   "D": "Flash Disks"
   },
   "answer": "B",
   "answer_text": null,
@@ -1862,13 +1809,8 @@
   "paper": "Paper",
   "q_no": 74,
   "context": null,
-  "question": "In Microsoft Word,\tcontains tools for standard tasks like saving, printing,\ncutting, copying, pasting etc.?\nStandard Tool Bar\nMenu Bar\nPage 8 of 13\n\t\nGooe Play\nStatus Bar\nFormatting Tool Bar",
-  "options": {
-   "A": "",
-   "B": "",
-   "C": "",
-   "D": ""
-  },
+  "question": "In Microsoft Word, contains tools for standard tasks like saving, printing, cutting, copying, pasting etc.?\n(a) Standard Tool Bar ) Menu Bar Page 8 of 13 Gooe Play\nStatus Bar ) Formatting Tool Bar",
+  "options": {},
   "answer": null,
   "answer_text": null,
   "answer_note": null,
@@ -1881,8 +1823,7 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete",
-   "options_repeat"
+   "options_incomplete"
   ],
   "images": [
    "images/Gauhati-High-Court-JAA-2023-Paper/q074.webp",
@@ -1926,12 +1867,12 @@
   "paper": "Paper",
   "q_no": 76,
   "context": null,
-  "question": "Android is a mobile operating system designed primarily for touch screen mobile\ndevices such as smartphones and tablets. Which among the following was the earliest\nAndroid Operating System?\nCupcake\nMarshmallow\nGingerbread\nDoughnut",
+  "question": "Android is a mobile operating system designed primarily for touch screen mobile devices such as smartphones and tablets. Which among the following was the earliest Android Operating System?",
   "options": {
-   "A": "",
-   "B": "",
-   "C": "",
-   "D": ""
+   "A": "Cupcake",
+   "B": "Marshmallow",
+   "C": "c) Gingerbread",
+   "D": "Doughnut"
   },
   "answer": null,
   "answer_text": null,
@@ -1944,13 +1885,8 @@
   "subject": "",
   "topic": "",
   "subtopic": "",
-  "flags": [
-   "options_incomplete",
-   "options_repeat"
-  ],
-  "images": [
-   "images/Gauhati-High-Court-JAA-2023-Paper/q076.webp"
-  ],
+  "flags": [],
+  "images": [],
   "in_site": true
  },
  {
@@ -1989,12 +1925,12 @@
   "paper": "Paper",
   "q_no": 78,
   "context": null,
-  "question": "Software that helps run the computer hardware?",
+  "question": "Software that helps run the computer hardware?\n(a) Proprietary software\n(b) System software\nc) Beta software ) None of the above\n79.which system is used by the digitai Computers to encode data and programs?",
   "options": {
-   "A": "Proprietary software",
-   "B": "System software",
-   "C": "Beta software",
-   "D": "None of the above"
+   "A": "Binary",
+   "B": "Decimal",
+   "C": "Octal",
+   "D": "Hexa Decimal"
   },
   "answer": "B",
   "answer_text": null,
@@ -2052,12 +1988,12 @@
   "paper": "Paper",
   "q_no": 80,
   "context": null,
-  "question": "In Microsoft Excel,the\tfunctionreturns the largestvalue among the\nvalues passed as arguments.",
+  "question": "In Microsoft Excel,the functionreturns the largestvalue among the values passed as arguments.\n(a) HIGHEST",
   "options": {
-   "A": "HIGHEST",
-   "B": "MORE",
-   "C": "MAX",
-   "D": "HIGH REASONING AND QUANTITATIVE APTITUDE"
+   "A": "MORE",
+   "B": "MAX",
+   "C": "HIGH",
+   "D": "REASONING AND QUANTITATIVE APTITUDE"
   },
   "answer": "C",
   "answer_text": null,
@@ -2081,12 +2017,12 @@
   "paper": "Paper",
   "q_no": 81,
   "context": null,
-  "question": "Assertion (A) Population control measures do not necessarily help in checking\nenvironmental degradation.\nReasoning (R) The relationship between population growth and environmental\ndegradation is rather complex.\nCodes",
+  "question": "Assertion (A) Population control measures do not necessarily help in checking environmental degradation.\nReasoning (R) The relationship between population growth and environmental degradation is rather complex.\nCodes {a A ls false, but R is true.\n(b) Both A and R are true and R is the correct explanation of A.",
   "options": {
-   "A": "A ls false, but R is true.",
-   "B": "Both A and R are true and R is the correct explanation of A.",
-   "C": "Both A and R are true, but R is not the correct explanation of A.",
-   "D": "A is true, but R is false. Page 9 of 13 Gooe Play"
+   "A": "Both A and R are true, but R is not the correct explanation of A.",
+   "B": "A is true, but R is false.",
+   "C": "Page 9 of 13",
+   "D": "Gooe Play"
   },
   "answer": null,
   "answer_text": null,
@@ -2099,7 +2035,9 @@
   "subject": "",
   "topic": "",
   "subtopic": "",
-  "flags": [],
+  "flags": [
+   "symbols"
+  ],
   "images": [],
   "in_site": true
  },
@@ -2139,7 +2077,7 @@
   "paper": "Paper",
   "q_no": 83,
   "context": null,
-  "question": "A group of 210 students appeared in some test. The mean of 1/3'd of students is\nfound to be 60. The mean of remaining students is found to be 78. The mean of the whole\ngroup will be—",
+  "question": "A group of 210 students appeared in some test. The mean of 1/3'd of students is found to be 60. The mean of remaining students is found to be 78. The mean of the whole group will be—",
   "options": {
    "A": "72",
    "B": "80",
@@ -2168,7 +2106,7 @@
   "paper": "Paper",
   "q_no": 84,
   "context": null,
-  "question": "Anil after travelling 6km towards East from his house realized that he has travelied in\na wrong direction. He turned and travelled 12 km towards West, turned right and\ntravelled 8km to reach his office. The straight distance of the office from his house is—",
+  "question": "Anil after travelling 6km towards East from his house realized that he has travelied in a wrong direction. He turned and travelled 12 km towards West, turned right and travelled 8km to reach his office. The straight distance of the office from his house is—",
   "options": {
    "A": "10 km",
    "B": "20 km",
@@ -2226,7 +2164,7 @@
   "paper": "Paper",
   "q_no": 86,
   "context": null,
-  "question": "P and Q are brothers. R and S are sisters. The son of P is brother of S. Q is reiated to R\nas-",
+  "question": "P and Q are brothers. R and S are sisters. The son of P is brother of S. Q is reiated to R as-",
   "options": {
    "A": "father",
    "B": "son",
@@ -2255,7 +2193,7 @@
   "paper": "Paper",
   "q_no": 87,
   "context": null,
-  "question": "A party was held inwhicha grandmother,father, mother, foursons, theirwives and\none son and twodaughters to eachof thesons were present.The numberof females\npresent in the party is---",
+  "question": "A party was held inwhicha grandmother,father, mother, foursons, theirwives and one son and twodaughters to eachof thesons were present.The numberof females present in the party is---",
   "options": {
    "A": "24",
    "B": "12",
@@ -2313,12 +2251,12 @@
   "paper": "Paper",
   "q_no": 89,
   "context": null,
-  "question": "In a certain code MATHURA is coded as JXQEROX. The code of HOTELS will be---",
+  "question": "In a certain code MATHURA is coded as JXQEROX. The code of HOTELS will be---\n(a) LEQIBP\n(b) ELQBIP",
   "options": {
-   "A": "LEQIBP",
-   "B": "ELQBIP",
-   "C": "LEBIQP",
-   "D": "ELIPQB Page 10 of 13 Gooe Play"
+   "A": "LEBIQP",
+   "B": "ELIPQB",
+   "C": "Page 10 of 13",
+   "D": "Gooe Play"
   },
   "answer": null,
   "answer_text": null,
@@ -2342,12 +2280,12 @@
   "paper": "Paper",
   "q_no": 90,
   "context": null,
-  "question": "At present a person is 4 times older than his son and is 15 years older than his wife.\nAfter 3 years the age of son will be 15 years. The age of the person's wife after 5 years\nwill be—\n42 years\n48 years\n45 years\n50 years",
+  "question": "At present a person is 4 times older than his son and is 15 years older than his wife. After 3 years the age of son will be 15 years. The age of the person's wife after 5 years will be—",
   "options": {
-   "A": "",
-   "B": "",
-   "C": "",
-   "D": ""
+   "A": "42 years",
+   "B": "b) 48 years",
+   "C": "c) 45 years",
+   "D": "50 years"
   },
   "answer": null,
   "answer_text": null,
@@ -2360,13 +2298,8 @@
   "subject": "",
   "topic": "",
   "subtopic": "",
-  "flags": [
-   "options_incomplete",
-   "options_repeat"
-  ],
-  "images": [
-   "images/Gauhati-High-Court-JAA-2023-Paper/q090.webp"
-  ],
+  "flags": [],
+  "images": [],
   "in_site": true
  },
  {
@@ -2376,12 +2309,12 @@
   "paper": "Paper",
   "q_no": 91,
   "context": null,
-  "question": "Two numbers are in the ratio 3:5. If 9 is subtracted from the numbers, the ratio\nbecomes 12:23. The numbers are—\n30, 50\n36, 60\n33, 55\n42, 70",
+  "question": "Two numbers are in the ratio 3:5. If 9 is subtracted from the numbers, the ratio becomes 12:23. The numbers are—",
   "options": {
-   "A": "",
-   "B": "",
-   "C": "",
-   "D": ""
+   "A": "30, 50",
+   "B": "36, 60",
+   "C": "33, 55",
+   "D": "42, 70"
   },
   "answer": null,
   "answer_text": null,
@@ -2394,13 +2327,8 @@
   "subject": "",
   "topic": "",
   "subtopic": "",
-  "flags": [
-   "options_incomplete",
-   "options_repeat"
-  ],
-  "images": [
-   "images/Gauhati-High-Court-JAA-2023-Paper/q091.webp"
-  ],
+  "flags": [],
+  "images": [],
   "in_site": true
  },
  {
@@ -2410,7 +2338,7 @@
   "paper": "Paper",
   "q_no": 92,
   "context": null,
-  "question": "The mean of the ages of father and his son is 27 years. After 18 years, father will be\ntwice as old as his son. Their present ages are—",
+  "question": "The mean of the ages of father and his son is 27 years. After 18 years, father will be twice as old as his son. Their present ages are—",
   "options": {
    "A": "42, 12",
    "B": "40, 14",
@@ -2439,13 +2367,8 @@
   "paper": "Paper",
   "q_no": 93,
   "context": null,
-  "question": "One writes all numbers from 50 to 99 without the digits 2 and 7. How many numbers\nhave been written?\n(32\n36\n40\n38",
-  "options": {
-   "A": "",
-   "B": "",
-   "C": "",
-   "D": ""
-  },
+  "question": "One writes all numbers from 50 to 99 without the digits 2 and 7. How many numbers have been written?\n(b) 36\n(c) 40 () 38",
+  "options": {},
   "answer": null,
   "answer_text": null,
   "answer_note": null,
@@ -2458,8 +2381,7 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete",
-   "options_repeat"
+   "options_incomplete"
   ],
   "images": [
    "images/Gauhati-High-Court-JAA-2023-Paper/q093.webp"
@@ -2473,7 +2395,7 @@
   "paper": "Paper",
   "q_no": 94,
   "context": null,
-  "question": "In a post office, stamps of three different denominations of Rs. 7, Rs. 8, and Rs. 10\nare available. The exact amount for which one cannot buy stamps is-",
+  "question": "In a post office, stamps of three different denominations of Rs. 7, Rs. 8, and Rs. 10 are available. The exact amount for which one cannot buy stamps is-",
   "options": {
    "A": "Rs. 19",
    "B": "Rs.20",
@@ -2502,7 +2424,7 @@
   "paper": "Paper",
   "q_no": 95,
   "context": null,
-  "question": "A person has to buy bothapplesand mangoes.The cost of one apple is Rs. 7whereas\nthat of a mango is Rs. 5. If the person has Rs. 38,the number of apples he can buy?",
+  "question": "A person has to buy bothapplesand mangoes.The cost of one apple is Rs. 7whereas that of a mango is Rs. 5. If the person has Rs. 38,the number of apples he can buy?",
   "options": {
    "A": "1",
    "B": "2",
@@ -2531,7 +2453,7 @@
   "paper": "Paper",
   "q_no": 96,
   "context": null,
-  "question": "Ananya and Krishna can speak and follow English. Bulbul can write and speak Hindi\nas Archana does.Archana talks with Ananya also in Bengali. Krishna cannot follow\nBengali. Bulbul talks with Ananya in Hindi. Who can speak and follow English, Hindi and\nBengali?",
+  "question": "Ananya and Krishna can speak and follow English. Bulbul can write and speak Hindi as Archana does.Archana talks with Ananya also in Bengali. Krishna cannot follow Bengali. Bulbul talks with Ananya in Hindi. Who can speak and follow English, Hindi and Bengali?",
   "options": {
    "A": "Archana",
    "B": "Bulbul",
@@ -2560,7 +2482,7 @@
   "paper": "Paper",
   "q_no": 97,
   "context": null,
-  "question": "Choose the proper alternative given in the codes to replace the question mark.\nBee-Honey,Cow-Milk, Teacher-?",
+  "question": "Choose the proper alternative given in the codes to replace the question mark. Bee-Honey,Cow-Milk, Teacher-?",
   "options": {
    "A": "Intelligence",
    "B": "Marks Page 11 of 13 GoGoe Play",
@@ -2589,7 +2511,7 @@
   "paper": "Paper",
   "q_no": 98,
   "context": null,
-  "question": "In a certain cricket tournament 45 matches were played. Each team played once\nagainst each of the other teams. The number of teams participated in the tournament is—",
+  "question": "In a certain cricket tournament 45 matches were played. Each team played once against each of the other teams. The number of teams participated in the tournament is—",
   "options": {
    "A": "8",
    "B": "10",
@@ -2647,12 +2569,12 @@
   "paper": "Paper",
   "q_no": 100,
   "context": null,
-  "question": "If the radius of a circle is increased by 50%o, the perimeter of the circle will increase\nby-",
+  "question": "If the radius of a circle is increased by 50%o, the perimeter of the circle will increase by-\n(a) 20%\n(b) 30%\n(c) 40%",
   "options": {
-   "A": "20%",
-   "B": "30%",
-   "C": "40%",
-   "D": "50% Assamese Section- Q. (101- 105) 06703146173762429"
+   "A": "50%",
+   "B": "Assamese Section-",
+   "C": "Q. (101- 105)",
+   "D": "06703146173762429"
   },
   "answer": "D",
   "answer_text": null,
@@ -2665,8 +2587,12 @@
   "subject": "",
   "topic": "",
   "subtopic": "",
-  "flags": [],
-  "images": [],
+  "flags": [
+   "low_confidence"
+  ],
+  "images": [
+   "images/Gauhati-High-Court-JAA-2023-Paper/q100.webp"
+  ],
   "in_site": true
  },
  {
@@ -2676,12 +2602,12 @@
   "paper": "Paper",
   "q_no": 101,
   "context": null,
-  "question": "P04\nA.+b\tB. b\tD.:+09",
+  "question": "P04",
   "options": {
-   "A": "",
-   "B": "",
-   "C": "",
-   "D": ""
+   "A": "b",
+   "B": ":+09",
+   "C": "102.",
+   "D": "da241"
   },
   "answer": null,
   "answer_text": null,
@@ -2695,8 +2621,7 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete",
-   "options_repeat"
+   "question_short"
   ],
   "images": [
    "images/Gauhati-High-Court-JAA-2023-Paper/q101.webp"
@@ -2743,12 +2668,12 @@
   "paper": "Paper",
   "q_no": 103,
   "context": null,
-  "question": "A.\tda241\nb0\nA. g+ lot B.21c+t0\tC.1c7+00\t211+30",
+  "question": "b0\nA. g+ lot B.21c+t0 C.1c7+00 : 211+30 104.7o",
   "options": {
    "A": "",
-   "B": "",
-   "C": "",
-   "D": ""
+   "B": "7}+",
+   "C": "6+",
+   "D": "$2+"
   },
   "answer": null,
   "answer_text": null,
@@ -2763,7 +2688,7 @@
   "subtopic": "",
   "flags": [
    "options_incomplete",
-   "options_repeat"
+   "symbols"
   ],
   "images": [
    "images/Gauhati-High-Court-JAA-2023-Paper/q103.webp"
@@ -2812,12 +2737,12 @@
   "paper": "Paper",
   "q_no": 105,
   "context": null,
-  "question": "(111\nA.\tB.C11+0109\tC.C1+619\tD.(11+9\nQ. (106-110)\n-\tb\t11",
+  "question": "(111",
   "options": {
-   "A": "",
-   "B": "",
-   "C": "",
-   "D": ""
+   "A": "C11+0109",
+   "B": "C1+619",
+   "C": "(11+9",
+   "D": "Q. (106-110) - b 11"
   },
   "answer": null,
   "answer_text": null,
@@ -2831,8 +2756,8 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete",
-   "options_repeat"
+   "question_short",
+   "low_confidence"
   ],
   "images": [
    "images/Gauhati-High-Court-JAA-2023-Paper/q105.webp"
@@ -2846,13 +2771,8 @@
   "paper": "Paper",
   "q_no": 106,
   "context": null,
-  "question": "\"00061\nA. 210\tB.44\tD.144",
-  "options": {
-   "A": "",
-   "B": "",
-   "C": "",
-   "D": ""
-  },
+  "question": "\"00061\nA. 210 B.44 : D.144",
+  "options": {},
   "answer": null,
   "answer_text": null,
   "answer_note": null,
@@ -2865,8 +2785,7 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete",
-   "options_repeat"
+   "options_incomplete"
   ],
   "images": [
    "images/Gauhati-High-Court-JAA-2023-Paper/q106.webp"
@@ -2880,12 +2799,12 @@
   "paper": "Paper",
   "q_no": 107,
   "context": null,
-  "question": "\"24162 5< 414131 217,\nPage 12 of 13\n\t\nGooe Play\nA. 419\tB.0\tC.519\tD. $1159",
+  "question": "\"24162 5< 414131 217, Page 12 of 13 Gooe Play\nA. 419 : B.0 : C.519 : D. $1159",
   "options": {
-   "A": "",
-   "B": "",
+   "A": "108.\"",
+   "B": "121 1'8",
    "C": "",
-   "D": ""
+   "D": "713"
   },
   "answer": null,
   "answer_text": null,
@@ -2900,7 +2819,6 @@
   "subtopic": "",
   "flags": [
    "options_incomplete",
-   "options_repeat",
    "symbols"
   ],
   "images": [
@@ -2950,13 +2868,8 @@
   "paper": "Paper",
   "q_no": 109,
   "context": null,
-  "question": "\"3 6\t$$}\nN 'V\tB.1\tC.$\\sqrt}$\tD.1",
-  "options": {
-   "A": "",
-   "B": "",
-   "C": "",
-   "D": ""
-  },
+  "question": "\"3 6 $$} N 'V B.1 C.$\\sqrt}$ D.1",
+  "options": {},
   "answer": null,
   "answer_text": null,
   "answer_note": null,
@@ -2970,7 +2883,6 @@
   "subtopic": "",
   "flags": [
    "options_incomplete",
-   "options_repeat",
    "symbols"
   ],
   "images": [
@@ -2985,12 +2897,12 @@
   "paper": "Paper",
   "q_no": 110,
   "context": null,
-  "question": "\"56756,2\t061\"\nA.\tB.\tC.1\tD.U3}$\nQ. (111- 120)",
+  "question": "\"56756,2 061\"\nA. : B. : C.1 : D.U3}$\nQ. (111- 120)\n111.2150476 012\nA. $64 B.224144 : C.x$ : D.G70 112.46-",
   "options": {
-   "A": "",
-   "B": "",
-   "C": "",
-   "D": ""
+   "A": "<",
+   "B": "8",
+   "C": "716",
+   "D": "C6"
   },
   "answer": null,
   "answer_text": null,
@@ -3004,13 +2916,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete",
-   "options_repeat",
    "symbols"
   ],
-  "images": [
-   "images/Gauhati-High-Court-JAA-2023-Paper/q110.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -3123,13 +3031,8 @@
   "paper": "Paper",
   "q_no": 114,
   "context": null,
-  "question": "51\n54\tB.1728\tD.20051",
-  "options": {
-   "A": "",
-   "B": "",
-   "C": "",
-   "D": ""
-  },
+  "question": "51 54 B.1728 D.20051",
+  "options": {},
   "answer": null,
   "answer_text": null,
   "answer_note": null,
@@ -3142,8 +3045,7 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete",
-   "options_repeat"
+   "options_incomplete"
   ],
   "images": [
    "images/Gauhati-High-Court-JAA-2023-Paper/q114.webp"
@@ -3157,12 +3059,12 @@
   "paper": "Paper",
   "q_no": 115,
   "context": null,
-  "question": "0-\nA.\tB.193\tD.20",
+  "question": "0-\nA. : B.193 : D.20 116.25170 212192-\nA. k B.$G04 : C.21931\nA.13 118.\nA. 49991 : B.7 : D.27041 119.4 705-\nA. : B. : C. : D. 15",
   "options": {
-   "A": "",
+   "A": "120.30",
    "B": "",
-   "C": "",
-   "D": ""
+   "C": "2*1 ---XXXXXXXXXX Page 13 of 13",
+   "D": "82114"
   },
   "answer": null,
   "answer_text": null,
@@ -3177,7 +3079,7 @@
   "subtopic": "",
   "flags": [
    "options_incomplete",
-   "options_repeat"
+   "symbols"
   ],
   "images": [
    "images/Gauhati-High-Court-JAA-2023-Paper/q115.webp"

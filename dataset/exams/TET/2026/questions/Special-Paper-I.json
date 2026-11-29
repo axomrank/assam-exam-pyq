@@ -64,12 +64,12 @@
   "paper": "Special-Paper-I",
   "q_no": 3,
   "context": null,
-  "question": "Match the names of the psychologists with the ideas related to child development :\na. Jean Piaget\t1. Moral development\nb. Lev Vygotsky\t2. Psychosocial crises\nc. Kohlberg\t3. Schema\nd. Erikson\t4. Zone of proximal development",
+  "question": "Match the names of the psychologists with the ideas related to child development :\nList-I:\n  a. Jean Piaget\n  b. Lev Vygotsky\n  c. Kohlberg\n  d. Erikson\nList-II:\n  1. Moral development\n  2. Psychosocial crises\n  3. Schema\n  4. Zone of proximal development",
   "options": {
-   "A": "a b c d 3 4 2 1",
-   "B": "a b c d 3 4 1 2",
-   "C": "a b c d 2 4 3 1",
-   "D": "a b c d 4 1 2 3"
+   "A": "a-3, b-4, c-2, d-1",
+   "B": "a-3, b-4, c-1, d-2",
+   "C": "a-2, b-4, c-3, d-1",
+   "D": "a-4, b-1, c-2, d-3"
   },
   "answer": "B",
   "answer_text": null,
@@ -95,12 +95,12 @@
   "paper": "Special-Paper-I",
   "q_no": 4,
   "context": null,
-  "question": "Match the developmental stages with the specific cognitive developmental characteristics of\nthose stages :\na. Sensory motor\t1. Object permanence\nb. Preoperational (Preconceptual) 2. Reversibility\nc. Preoperational (Intuitive)\t3. Egocentric\nd. Concrete operational\t4. Symbolic thought",
+  "question": "Match the developmental stages with the specific cognitive developmental characteristics of\nthose stages :\nList-I:\n  a. Sensory motor\n  b. Preoperational (Preconceptual)\n  c. Preoperational (Intuitive)\n  d. Concrete operational\nList-II:\n  1. Object permanence\n  2. Reversibility\n  3. Egocentric\n  4. Symbolic thought",
   "options": {
-   "A": "a b c d 1 3 2 4",
-   "B": "a b c d 4 3 1 2",
-   "C": "a b c d 1 3 4 2",
-   "D": "a b c d 4 2 1 3"
+   "A": "a-1, b-3, c-2, d-4",
+   "B": "a-4, b-3, c-1, d-2",
+   "C": "a-1, b-3, c-4, d-2",
+   "D": "a-4, b-2, c-1, d-3"
   },
   "answer": "C",
   "answer_text": null,
@@ -213,12 +213,12 @@
   "paper": "Special-Paper-I",
   "q_no": 8,
   "context": null,
-  "question": "Match the Child Right Acts/Plans with the years of commencement :\na. The Juvenile Justice (Care and Protection 1. 2016\nof Children) Act\nb. The Protection of Children from\t2. 2015\nSexual Offences (POCSO) Act\nc. The Right to Education (RTE) Act\t3. 2012\nd. The National Plan of Action for Children 4. 2009",
+  "question": "Match the Child Right Acts/Plans with the years of commencement :\nList-I:\n  a. The Juvenile Justice (Care and Protection\n  b. The Protection of Children from\n  c. The Right to Education (RTE) Act\n  d. The National Plan of Action for Children\nList-II:\n  1. 2016 of Children) Act\n  2. 2015 Sexual Offences (POCSO) Act\n  3. 2012\n  4. 2009",
   "options": {
-   "A": "a b c d 2 3 4 1",
-   "B": "a b c d 2 1 4 3",
-   "C": "a b c d 3 2 4 1",
-   "D": "a b c d 3 2 1 4"
+   "A": "a-2, b-3, c-4, d-1",
+   "B": "a-2, b-1, c-4, d-3",
+   "C": "a-3, b-2, c-4, d-1",
+   "D": "a-3, b-2, c-1, d-4"
   },
   "answer": "A",
   "answer_text": null,

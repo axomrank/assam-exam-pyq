@@ -6,13 +6,8 @@
   "paper": "Technical",
   "q_no": 1,
   "context": null,
-  "question": "What is the synonym of bright'?\nClear\nBrilliant\nFrigid\nSerene",
-  "options": {
-   "A": "",
-   "B": "",
-   "C": "",
-   "D": ""
-  },
+  "question": "What is the synonym of bright'? Clear [B] Brilliant [C] Frigid [D] Serene",
+  "options": {},
   "answer": null,
   "answer_text": null,
   "answer_note": null,
@@ -25,8 +20,7 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete",
-   "options_repeat"
+   "options_incomplete"
   ],
   "images": [
    "images/DHS-Grade-III-2022-Technical/q001.webp"
@@ -87,8 +81,12 @@
   "subject": "",
   "topic": "",
   "subtopic": "",
-  "flags": [],
-  "images": [],
+  "flags": [
+   "match_unverified"
+  ],
+  "images": [
+   "images/DHS-Grade-III-2022-Technical/q003.webp"
+  ],
   "in_site": true
  },
  {
@@ -98,12 +96,12 @@
   "paper": "Technical",
   "q_no": 4,
   "context": null,
-  "question": "A person who sells flowers is called",
+  "question": "A person who sells flowers is called [A] flowerist [B] florist [C] flowerer [D] florer\n5. Complete the following proverb : \"An idle brain is the devil's",
   "options": {
-   "A": "flowerist",
-   "B": "florist",
-   "C": "flowerer",
-   "D": "florer"
+   "A": "house",
+   "B": "workshop",
+   "C": "heart",
+   "D": "kitchen"
   },
   "answer": "B",
   "answer_text": null,
@@ -145,7 +143,9 @@
   "subject": "",
   "topic": "",
   "subtopic": "",
-  "flags": [],
+  "flags": [
+   "match_unverified"
+  ],
   "images": [],
   "in_site": true
  },
@@ -214,12 +214,12 @@
   "paper": "Technical",
   "q_no": 8,
   "context": null,
-  "question": "Choose the correct verb from the\nfollowing to complete the sentence :\n\"Hari and I_ old school friends.\"\nam\nis\nhave",
+  "question": "Choose the correct verb from the following to complete the sentence : \"Hari and I_ old school friends.\"\n[B] am [] is [D] have",
   "options": {
-   "A": "",
-   "B": "",
-   "C": "",
-   "D": ""
+   "A": "9. What is the opposite gender of 'cob'?",
+   "B": "Sow",
+   "C": "Pen [] Doe",
+   "D": "Ewe"
   },
   "answer": null,
   "answer_text": null,
@@ -232,13 +232,8 @@
   "subject": "",
   "topic": "",
   "subtopic": "",
-  "flags": [
-   "options_incomplete",
-   "options_repeat"
-  ],
-  "images": [
-   "images/DHS-Grade-III-2022-Technical/q008.webp"
-  ],
+  "flags": [],
+  "images": [],
   "in_site": true
  },
  {
@@ -252,7 +247,7 @@
   "options": {
    "A": "Sow",
    "B": "Pen",
-   "C": "Doe",
+   "C": "[] Doe",
    "D": "Ewe"
   },
   "answer": "B",
@@ -277,7 +272,7 @@
   "paper": "Technical",
   "q_no": 10,
   "context": null,
-  "question": "Complete the following sentence with\ncorrect determiner :\n\"Please give us _help.\"\n(A) some\tB any\n(C) no\t(D) a\nScanned with CamScanner\nwww..com\nis 64·5?",
+  "question": "Complete the following sentence with correct determiner : \"Please give us _help.\" [A] some B any [C] no [D] a\n3 [ P.T.O. Scanned with CamScanner is 64·5?",
   "options": {
    "A": "516",
    "B": "32",
@@ -306,12 +301,12 @@
   "paper": "Technical",
   "q_no": 12,
   "context": null,
-  "question": "What is the value of the following?\n3 6 2\n(\t7) 3\n×\t× ×\n4 IN\n[8] 3\n7)\n4\t.5",
+  "question": "What is the value of the following? 3 6 2 7) ( ) × × 3 4 × IN",
   "options": {
    "A": "",
-   "B": "",
-   "C": "",
-   "D": ""
+   "B": "8] 3",
+   "C": "4",
+   "D": ".5"
   },
   "answer": null,
   "answer_text": null,
@@ -325,8 +320,7 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete",
-   "options_repeat"
+   "options_incomplete"
   ],
   "images": [
    "images/DHS-Grade-III-2022-Technical/q012.webp"
@@ -340,7 +334,7 @@
   "paper": "Technical",
   "q_no": 13,
   "context": null,
-  "question": "The arithmetic mean of 10 numbers\nis 20. If 5 is subtracted from every\nnumber, what will be the new mean?",
+  "question": "The arithmetic mean of 10 numbers is 20. If 5 is subtracted from every number, what will be the new mean?",
   "options": {
    "A": "25",
    "B": "15",
@@ -369,7 +363,7 @@
   "paper": "Technical",
   "q_no": 14,
   "context": null,
-  "question": "Simplify and choose the correct answer\nfrom the following :\n118-[121÷(11×11)-(-4)-{3-(9-2)}]",
+  "question": "Simplify and choose the correct answer from the following : 118-[121÷(11×11)-(-4)-{3-(9-2)}]",
   "options": {
    "A": "109",
    "B": "-109",
@@ -390,9 +384,7 @@
   "flags": [
    "symbols"
   ],
-  "images": [
-   "images/DHS-Grade-III-2022-Technical/q014.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -402,12 +394,12 @@
   "paper": "Technical",
   "q_no": 15,
   "context": null,
-  "question": "If the cost of a notebook is F 8·75, how\nmany notebooks can be purchased for\n131-25?",
+  "question": "If the cost of a notebook is F 8·75, how many notebooks can be purchased for 131-25?",
   "options": {
    "A": "12",
    "B": "15",
    "C": "30",
-   "D": "60 CMN/T/22/3-C"
+   "D": "60"
   },
   "answer": "B",
   "answer_text": null,
@@ -431,12 +423,12 @@
   "paper": "Technical",
   "q_no": 16,
   "context": null,
-  "question": "E\t-5\nSubtract\n8\t7\n-17\t17\n(v|\t28\n19\t-19\n56",
+  "question": "Subtract E -5 8 7\n-17 17",
   "options": {
-   "A": "",
-   "B": "",
-   "C": "",
-   "D": ""
+   "A": "v| 28 19",
+   "B": "28 -19",
+   "C": "56",
+   "D": "56"
   },
   "answer": null,
   "answer_text": null,
@@ -450,7 +442,6 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete",
    "options_repeat"
   ],
   "images": [
@@ -465,7 +456,7 @@
   "paper": "Technical",
   "q_no": 17,
   "context": null,
-  "question": "If 5n-2×32n-3 = 135, then the value\nof n is",
+  "question": "If 5n-2×32n-3 = 135, then the value of n is",
   "options": {
    "A": "1",
    "B": "2",
@@ -486,9 +477,7 @@
   "flags": [
    "math"
   ],
-  "images": [
-   "images/DHS-Grade-III-2022-Technical/q017.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -498,7 +487,7 @@
   "paper": "Technical",
   "q_no": 18,
   "context": null,
-  "question": "Suma is twice as old as her brother. In\n6 years time, the sum of their ages will\nbe 39 years. What is her age now?",
+  "question": "Suma is twice as old as her brother. In 6 years time, the sum of their ages will be 39 years. What is her age now?",
   "options": {
    "A": "16 years",
    "B": "18 years",
@@ -527,12 +516,12 @@
   "paper": "Technical",
   "q_no": 19,
   "context": null,
-  "question": "If each of the two equal angles of an\nisosceles triangle is twice the third\nangle, then the smallest angle is\n101 [0\t30°\n32°\t36°",
+  "question": "If each of the two equal angles of an isosceles triangle is twice the third angle, then the smallest angle is",
   "options": {
-   "A": "",
-   "B": "",
-   "C": "",
-   "D": ""
+   "A": "101 [0",
+   "B": "30°",
+   "C": "32°",
+   "D": "36°"
   },
   "answer": null,
   "answer_text": null,
@@ -546,8 +535,7 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete",
-   "options_repeat"
+   "low_confidence"
   ],
   "images": [
    "images/DHS-Grade-III-2022-Technical/q019.webp"
@@ -561,12 +549,12 @@
   "paper": "Technical",
   "q_no": 20,
   "context": null,
-  "question": "A man goes 10m due east and then\n24 m due north. What is his present\ndistance from the starting point?",
+  "question": "A man goes 10m due east and then 24 m due north. What is his present distance from the starting point?",
   "options": {
-   "A": "26 m 30 m",
-   "B": "32 m [D35 m",
-   "C": "Scanned with CamScanner",
-   "D": "www..com"
+   "A": "26 m",
+   "B": "30 m",
+   "C": "32 m",
+   "D": "35 m"
   },
   "answer": null,
   "answer_text": null,
@@ -706,12 +694,12 @@
   "paper": "Technical",
   "q_no": 25,
   "context": null,
-  "question": "Which of the following is the largest\ncontinent in the world?",
+  "question": "Which of the following is the largest continent in the world?",
   "options": {
    "A": "Asia",
    "B": "North America",
    "C": "South America",
-   "D": "Africa CMN/T/22/3-C 5"
+   "D": "Africa"
   },
   "answer": "A",
   "answer_text": null,
@@ -735,7 +723,7 @@
   "paper": "Technical",
   "q_no": 26,
   "context": null,
-  "question": "Varanasi is situated on the bank of\nwhich river?",
+  "question": "Varanasi is situated on the bank of which river?",
   "options": {
    "A": "Kosi",
    "B": "Patalganga",
@@ -764,7 +752,7 @@
   "paper": "Technical",
   "q_no": 27,
   "context": null,
-  "question": "Which of the following cities is known\nas 'Pink City'?",
+  "question": "Which of the following cities is known as 'Pink City'?",
   "options": {
    "A": "Jaipur",
    "B": "Kolkata",
@@ -793,7 +781,7 @@
   "paper": "Technical",
   "q_no": 28,
   "context": null,
-  "question": "Which waterway connects the Andaman\nSea with South China Sea?",
+  "question": "Which waterway connects the Andaman Sea with South China Sea?",
   "options": {
    "A": "Strait of Malacca",
    "B": "Strait of Hormuz",
@@ -822,7 +810,7 @@
   "paper": "Technical",
   "q_no": 29,
   "context": null,
-  "question": "Who is the author of the book,\nDavid Copperfield?",
+  "question": "Who is the author of the book, David Copperfield?",
   "options": {
    "A": "William Shakespeare",
    "B": "Lewis Carroll",
@@ -851,12 +839,12 @@
   "paper": "Technical",
   "q_no": 30,
   "context": null,
-  "question": "Which of the following sports is\nassociated with Santosh Trophy?",
+  "question": "Which of the following sports is associated with Santosh Trophy?",
   "options": {
    "A": "Football",
    "B": "Cricket",
    "C": "Hockey",
-   "D": "Badminton Scanned with CamScanner www..com"
+   "D": "Badminton"
   },
   "answer": "A",
   "answer_text": null,
@@ -880,10 +868,10 @@
   "paper": "Technical",
   "q_no": 31,
   "context": null,
-  "question": "Auesta is the holy book of which\nreligion?",
+  "question": "Auesta is the holy book of which religion?",
   "options": {
    "A": "Zoroastrianiam",
-   "B": "[8] Buddhiam",
+   "B": "8] Buddhiam",
    "C": "Sikhism",
    "D": "Jainism"
   },
@@ -909,7 +897,7 @@
   "paper": "Technical",
   "q_no": 32,
   "context": null,
-  "question": "Who wrote the Harry Potter series of\nbooks?",
+  "question": "Who wrote the Harry Potter series of books?",
   "options": {
    "A": "Jonathan Steele",
    "B": "Salman Rushdie",
@@ -967,7 +955,7 @@
   "paper": "Technical",
   "q_no": 34,
   "context": null,
-  "question": "Who was the first human to walk in\nspace?",
+  "question": "Who was the first human to walk in space?",
   "options": {
    "A": "Neil Armstrong",
    "B": "Michael Collins",
@@ -996,12 +984,12 @@
   "paper": "Technical",
   "q_no": 35,
   "context": null,
-  "question": "'The Taste of India' is the brand slogan\nof which company?",
+  "question": "'The Taste of India' is the brand slogan of which company?",
   "options": {
    "A": "Nestle",
    "B": "Cadbury",
    "C": "Amul",
-   "D": "Dabur CMN/T/22/3-C www..com"
+   "D": "Dabur"
   },
   "answer": "C",
   "answer_text": null,
@@ -1025,13 +1013,8 @@
   "paper": "Technical",
   "q_no": 36,
   "context": null,
-  "question": "How many Lok Sabha members\nrepresent Assam in the Indian\nParliament?\n14\n16\t24",
-  "options": {
-   "A": "",
-   "B": "",
-   "C": "",
-   "D": ""
-  },
+  "question": "How many Lok Sabha members represent Assam in the Indian Parliament? [B) 14 [C] 16 [D] 24",
+  "options": {},
   "answer": null,
   "answer_text": null,
   "answer_note": null,
@@ -1044,8 +1027,7 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete",
-   "options_repeat"
+   "options_incomplete"
   ],
   "images": [
    "images/DHS-Grade-III-2022-Technical/q036.webp"
@@ -1059,7 +1041,7 @@
   "paper": "Technical",
   "q_no": 37,
   "context": null,
-  "question": "Where is the Headquarters of the\nInternational Labour Organization (ILO)\nsituated?",
+  "question": "Where is the Headquarters of the International Labour Organization (ILO) situated?",
   "options": {
    "A": "New York",
    "B": "Washington, DC",
@@ -1088,7 +1070,7 @@
   "paper": "Technical",
   "q_no": 38,
   "context": null,
-  "question": "Who among the following was the\nfounder of Slave Dynasty in India?",
+  "question": "Who among the following was the founder of Slave Dynasty in India?",
   "options": {
    "A": "Sher Shah Suri",
    "B": "Altamash",
@@ -1117,7 +1099,7 @@
   "paper": "Technical",
   "q_no": 39,
   "context": null,
-  "question": "Who among the following was a son of\nEmperor Babar?",
+  "question": "Who among the following was a son of Emperor Babar?",
   "options": {
    "A": "Humayun",
    "B": "Jahangir",
@@ -1146,12 +1128,12 @@
   "paper": "Technical",
   "q_no": 40,
   "context": null,
-  "question": "Jallianwala Bagh Massacre took place\nin which of the following cities?",
+  "question": "Jallianwala Bagh Massacre took place in which of the following cities?",
   "options": {
    "A": "Ludhiana",
    "B": "Amritsar",
    "C": "Patiala",
-   "D": "Chandigarh Scanned with CamScanner"
+   "D": "Chandigarh"
   },
   "answer": "B",
   "answer_text": null,
@@ -1175,12 +1157,12 @@
   "paper": "Technical",
   "q_no": 41,
   "context": null,
-  "question": "Which of the following is also known as\n'common salt'?\n<[A) Sodium hydroxide\nSodium nitrate\nSodium chloride\nSodium sulphate",
+  "question": "Which of the following is also known as 'common salt'?",
   "options": {
-   "A": "",
-   "B": "",
-   "C": "",
-   "D": ""
+   "A": "<[A) Sodium hydroxide",
+   "B": "Sodium nitrate",
+   "C": "Sodium chloride",
+   "D": "Sodium sulphate"
   },
   "answer": null,
   "answer_text": null,
@@ -1193,13 +1175,8 @@
   "subject": "",
   "topic": "",
   "subtopic": "",
-  "flags": [
-   "options_incomplete",
-   "options_repeat"
-  ],
-  "images": [
-   "images/DHS-Grade-III-2022-Technical/q041.webp"
-  ],
+  "flags": [],
+  "images": [],
   "in_site": true
  },
  {
@@ -1209,13 +1186,8 @@
   "paper": "Technical",
   "q_no": 42,
   "context": null,
-  "question": "Typhoid fever is a disease caused by\n/[A] virus\nbacteria\nprotozoa\nfungus",
-  "options": {
-   "A": "",
-   "B": "",
-   "C": "",
-   "D": ""
-  },
+  "question": "Typhoid fever is a disease caused by /[A] virus [B] bacteria [C] protozoa [D] fungus",
+  "options": {},
   "answer": null,
   "answer_text": null,
   "answer_note": null,
@@ -1228,8 +1200,7 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete",
-   "options_repeat"
+   "options_incomplete"
   ],
   "images": [
    "images/DHS-Grade-III-2022-Technical/q042.webp"
@@ -1243,12 +1214,12 @@
   "paper": "Technical",
   "q_no": 43,
   "context": null,
-  "question": "Which among the following diseases is\nnot spread by mosquitoes?\n(A) Filaria\n(B) Dengue\n(C) Kala-azar\n(D) Chikungunya\n44. Deficiency in iron causes\n(A) beriberi\n(B) scurvy\n(C) anaemia\n(D) hepatitis\n45. Deficiency in which hormone leads to\ndiabetes mellitus?\n(A) Insulin\n(B) Adrenaline\n(C) Glucagon\n(D) Prolactin\nCMN/T/22/3-C\t7\n\ns6. Which of the following is an antibiotic?",
+  "question": "Which among the following diseases is not spread by mosquitoes?",
   "options": {
-   "A": "Phenol",
-   "B": "Alcohol",
-   "C": "Erythromycin",
-   "D": "Yeast"
+   "A": "Filaria",
+   "B": "Dengue",
+   "C": "Kala-azar",
+   "D": "D] Chikungunya"
   },
   "answer": null,
   "answer_text": null,
@@ -1301,12 +1272,12 @@
   "paper": "Technical",
   "q_no": 45,
   "context": null,
-  "question": "Deficiency in which hormone leads to\ndiabetes mellitus?",
+  "question": "Deficiency in which hormone leads to diabetes mellitus? [A] Insulin [B] Adrenaline [C] Glucagon [D] Prolactin s6. Which of the following is an antibiotic?",
   "options": {
-   "A": "Insulin",
-   "B": "Adrenaline",
-   "C": "Glucagon",
-   "D": "Prolactin CMN/T/22/3-C 7 s6. Which of the following is an antibiotic? [A] Phenol [B] Alcohol [C] Erythromycin [D] Yeast"
+   "A": "Phenol",
+   "B": "Alcohol",
+   "C": "Erythromycin",
+   "D": "Yeast"
   },
   "answer": "A",
   "answer_text": null,
@@ -1330,13 +1301,8 @@
   "paper": "Technical",
   "q_no": 47,
   "context": null,
-  "question": "Mitochondria are present in which part\nof the cell?\nCell wall\nNucleus\nCytoplasm",
-  "options": {
-   "A": "",
-   "B": "",
-   "C": "",
-   "D": ""
-  },
+  "question": "Mitochondria are present in which part of the cell? [A) Cell wall [B] Nucleus [C] Cytoplasm",
+  "options": {},
   "answer": null,
   "answer_text": null,
   "answer_note": null,
@@ -1349,8 +1315,7 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete",
-   "options_repeat"
+   "options_incomplete"
   ],
   "images": [
    "images/DHS-Grade-III-2022-Technical/q047.webp"
@@ -1364,7 +1329,7 @@
   "paper": "Technical",
   "q_no": 48,
   "context": null,
-  "question": "The force acting on unit area of surface\nis called",
+  "question": "The force acting on unit area of surface is called",
   "options": {
    "A": "pull",
    "B": "energy",
@@ -1393,12 +1358,12 @@
   "paper": "Technical",
   "q_no": 49,
   "context": null,
-  "question": "Which of the following is produced by a\nvibrating diaphragm?",
+  "question": "Which of the following is produced by a vibrating diaphragm? [A] Light [B] Sound wave [C} Electromagnetic wave [D] X-ray\n50. Deficiency in vitamin A causes",
   "options": {
-   "A": "Light",
-   "B": "Sound wave",
-   "C": "Electromagnetic wave",
-   "D": "X-ray"
+   "A": "cataract",
+   "B": "night blindness",
+   "C": "myopia",
+   "D": "All of the above"
   },
   "answer": "B",
   "answer_text": null,
@@ -1411,7 +1376,9 @@
   "subject": "",
   "topic": "",
   "subtopic": "",
-  "flags": [],
+  "flags": [
+   "symbols"
+  ],
   "images": [],
   "in_site": true
  },

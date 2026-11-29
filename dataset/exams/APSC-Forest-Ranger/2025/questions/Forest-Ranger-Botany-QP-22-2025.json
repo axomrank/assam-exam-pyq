@@ -1,17 +1,17 @@
 [
  {
-  "id": "APSC-Forest-Ranger-2025-Forest-Ranger-Botany-QP-22-2025-Q004",
+  "id": "APSC-Forest-Ranger-2025-Forest-Ranger-Botany-QP-22-2025-Q001",
   "exam": "APSC-Forest-Ranger",
   "cycle": "2025",
   "paper": "Forest-Ranger-Botany-QP-22-2025",
-  "q_no": 4,
+  "q_no": 1,
   "context": null,
-  "question": "The example shown above is the only correct method of answering.",
+  "question": "Clamp connections are very common in",
   "options": {
-   "A": "",
-   "B": "",
-   "C": "",
-   "D": ""
+   "A": "ascomycetes",
+   "B": "basidiomycetes",
+   "C": "phycomycetes",
+   "D": "deuteromycetes"
   },
   "answer": "B",
   "answer_text": null,
@@ -19,18 +19,100 @@
   "answer_source": "official_provisional_key",
   "has_visual": false,
   "text_source": "ocr",
-  "page": 1,
+  "page": 2,
   "series": "A",
   "subject": "",
   "topic": "",
   "subtopic": "",
-  "flags": [
-   "options_incomplete",
-   "options_repeat"
-  ],
-  "images": [
-   "images/APSC-Forest-Ranger-2025-Forest-Ranger-Botany-QP-22-2025/q004.webp"
-  ],
+  "flags": [],
+  "images": [],
+  "in_site": true
+ },
+ {
+  "id": "APSC-Forest-Ranger-2025-Forest-Ranger-Botany-QP-22-2025-Q002",
+  "exam": "APSC-Forest-Ranger",
+  "cycle": "2025",
+  "paper": "Forest-Ranger-Botany-QP-22-2025",
+  "q_no": 2,
+  "context": null,
+  "question": "The segment of DNA strand on which a new strand is produced is known as",
+  "options": {
+   "A": "codon",
+   "B": "anticodon",
+   "C": "template",
+   "D": "nucleotide"
+  },
+  "answer": "C",
+  "answer_text": null,
+  "answer_note": null,
+  "answer_source": "official_provisional_key",
+  "has_visual": false,
+  "text_source": "ocr",
+  "page": 2,
+  "series": "A",
+  "subject": "",
+  "topic": "",
+  "subtopic": "",
+  "flags": [],
+  "images": [],
+  "in_site": true
+ },
+ {
+  "id": "APSC-Forest-Ranger-2025-Forest-Ranger-Botany-QP-22-2025-Q003",
+  "exam": "APSC-Forest-Ranger",
+  "cycle": "2025",
+  "paper": "Forest-Ranger-Botany-QP-22-2025",
+  "q_no": 3,
+  "context": null,
+  "question": "Genes that shuffle from one location to the other are called",
+  "options": {
+   "A": "walking genes",
+   "B": "running genes",
+   "C": "jumping genes",
+   "D": "lethal genes"
+  },
+  "answer": "C",
+  "answer_text": null,
+  "answer_note": null,
+  "answer_source": "official_provisional_key",
+  "has_visual": false,
+  "text_source": "ocr",
+  "page": 2,
+  "series": "A",
+  "subject": "",
+  "topic": "",
+  "subtopic": "",
+  "flags": [],
+  "images": [],
+  "in_site": true
+ },
+ {
+  "id": "APSC-Forest-Ranger-2025-Forest-Ranger-Botany-QP-22-2025-Q004",
+  "exam": "APSC-Forest-Ranger",
+  "cycle": "2025",
+  "paper": "Forest-Ranger-Botany-QP-22-2025",
+  "q_no": 4,
+  "context": null,
+  "question": "Some of the diseases caused by bacteria are",
+  "options": {
+   "A": "measles, mumps, malaria",
+   "B": "tetanus, typhoid, tuberculosis",
+   "C": "smallpox, sleeping sickness, syphilis",
+   "D": "pneumonia, polio, ringworm"
+  },
+  "answer": "B",
+  "answer_text": null,
+  "answer_note": null,
+  "answer_source": "official_provisional_key",
+  "has_visual": false,
+  "text_source": "ocr",
+  "page": 2,
+  "series": "A",
+  "subject": "",
+  "topic": "",
+  "subtopic": "",
+  "flags": [],
+  "images": [],
   "in_site": true
  },
  {
@@ -40,7 +122,7 @@
   "paper": "Forest-Ranger-Botany-QP-22-2025",
   "q_no": 5,
   "context": null,
-  "question": "Ulothrix is more advanced than\nSpirogyra because in Ulothrix",
+  "question": "Ulothrix is more advanced than Spirogyra because in Ulothrix",
   "options": {
    "A": "filament is differentiated into holdfast and apical cell",
    "B": "gametes are motile",
@@ -63,18 +145,18 @@
   "in_site": true
  },
  {
-  "id": "APSC-Forest-Ranger-2025-Forest-Ranger-Botany-QP-22-2025-Q007",
+  "id": "APSC-Forest-Ranger-2025-Forest-Ranger-Botany-QP-22-2025-Q006",
   "exam": "APSC-Forest-Ranger",
   "cycle": "2025",
   "paper": "Forest-Ranger-Botany-QP-22-2025",
-  "q_no": 7,
+  "q_no": 6,
   "context": null,
-  "question": "examination.\nNo candidate shall leave the Examination Hall/Room without prior permission of the Supervisor/Invigilator. No\ncandidate shall be permitted to hand over his/her Answer-Sheet and leave the Examination Hall/Room before\nexpiry of the full time allotted for each paper.",
+  "question": "Vascular canals of Equisetum are situated",
   "options": {
-   "A": "",
-   "B": "",
-   "C": "",
-   "D": ""
+   "A": "beneath the ridges",
+   "B": "beneath the furrows",
+   "C": "between the ridges and furrows",
+   "D": "between the pith and endodermis"
   },
   "answer": "B",
   "answer_text": null,
@@ -82,18 +164,42 @@
   "answer_source": "official_provisional_key",
   "has_visual": false,
   "text_source": "ocr",
-  "page": 1,
+  "page": 2,
   "series": "A",
   "subject": "",
   "topic": "",
   "subtopic": "",
-  "flags": [
-   "options_incomplete",
-   "options_repeat"
-  ],
-  "images": [
-   "images/APSC-Forest-Ranger-2025-Forest-Ranger-Botany-QP-22-2025/q007.webp"
-  ],
+  "flags": [],
+  "images": [],
+  "in_site": true
+ },
+ {
+  "id": "APSC-Forest-Ranger-2025-Forest-Ranger-Botany-QP-22-2025-Q007",
+  "exam": "APSC-Forest-Ranger",
+  "cycle": "2025",
+  "paper": "Forest-Ranger-Botany-QP-22-2025",
+  "q_no": 7,
+  "context": null,
+  "question": "When F1 plants, heterozygous for tallness are selfed, F2 generation has both tall and dwarf plants. This depicts the principle of",
+  "options": {
+   "A": "dominance",
+   "B": "law of segregation",
+   "C": "law of independent assortment",
+   "D": "blended inheritance"
+  },
+  "answer": "B",
+  "answer_text": null,
+  "answer_note": null,
+  "answer_source": "official_provisional_key",
+  "has_visual": false,
+  "text_source": "ocr",
+  "page": 2,
+  "series": "A",
+  "subject": "",
+  "topic": "",
+  "subtopic": "",
+  "flags": [],
+  "images": [],
   "in_site": true
  },
  {
@@ -103,12 +209,12 @@
   "paper": "Forest-Ranger-Botany-QP-22-2025",
   "q_no": 8,
   "context": null,
-  "question": "No Mobile Phone, Electronic Communication Device, etc., are allowed to be carried inside the Examination Hall/\nRoom by the candidates. Any Mobile Phone, Electronic Communication Device, etc., found in possession of the\ncandidate inside the Examination Hall/Room, even if on off mode, shall be liable for confiscation.\n. No candidate shall have in his/her possession inside the Examination Hall/Room any book, notebook or loose\npaper, except his/her Admission Certificate and other connected papers permitted by the Commission.",
+  "question": "In meiosis, crossing-over is completed during",
   "options": {
-   "A": "",
-   "B": "",
-   "C": "",
-   "D": ""
+   "A": "pachytene",
+   "B": "leptotene",
+   "C": "zygotene",
+   "D": "diplotene"
   },
   "answer": "A",
   "answer_text": null,
@@ -116,18 +222,46 @@
   "answer_source": "official_provisional_key",
   "has_visual": false,
   "text_source": "ocr",
-  "page": 1,
+  "page": 2,
   "series": "A",
   "subject": "",
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete",
-   "options_repeat"
+   "match_unverified"
   ],
   "images": [
    "images/APSC-Forest-Ranger-2025-Forest-Ranger-Botany-QP-22-2025/q008.webp"
   ],
+  "in_site": true
+ },
+ {
+  "id": "APSC-Forest-Ranger-2025-Forest-Ranger-Botany-QP-22-2025-Q009",
+  "exam": "APSC-Forest-Ranger",
+  "cycle": "2025",
+  "paper": "Forest-Ranger-Botany-QP-22-2025",
+  "q_no": 9,
+  "context": null,
+  "question": "Membrane-bound oil bodies are a characteristic feature of",
+  "options": {
+   "A": "all bryophytes",
+   "B": "ll fungi",
+   "C": "all algae",
+   "D": "only liverworts"
+  },
+  "answer": "D",
+  "answer_text": null,
+  "answer_note": null,
+  "answer_source": "official_provisional_key",
+  "has_visual": false,
+  "text_source": "ocr",
+  "page": 3,
+  "series": "A",
+  "subject": "",
+  "topic": "",
+  "subtopic": "",
+  "flags": [],
+  "images": [],
   "in_site": true
  },
  {
@@ -137,7 +271,7 @@
   "paper": "Forest-Ranger-Botany-QP-22-2025",
   "q_no": 10,
   "context": null,
-  "question": "In cyclic photophosphorylation, ATP\nis produced without the generation\nof NADPH. Which of the following\nbest explains why plants use this\npathway?",
+  "question": "In cyclic photophosphorylation, ATP is produced without the generation of NADPH. Which of the following best explains why plants use this pathway?",
   "options": {
    "A": "To increase oxygen production",
    "B": "To prevent photoinhibition",
@@ -166,12 +300,12 @@
   "paper": "Forest-Ranger-Botany-QP-22-2025",
   "q_no": 11,
   "context": null,
-  "question": "to obtain irregular assistance of any kind.",
+  "question": "A biennial plant fails to flower if vernalization requirement is not fulfilled. This is because",
   "options": {
-   "A": "",
-   "B": "",
-   "C": "",
-   "D": ""
+   "A": "photoperiod sensitivity is absent",
+   "B": "flowering hormone is not synthesized",
+   "C": "nitrogen supply is insufficient",
+   "D": "phytochrome is non-functional"
   },
   "answer": "B",
   "answer_text": null,
@@ -179,18 +313,13 @@
   "answer_source": "official_provisional_key",
   "has_visual": false,
   "text_source": "ocr",
-  "page": 1,
+  "page": 3,
   "series": "A",
   "subject": "",
   "topic": "",
   "subtopic": "",
-  "flags": [
-   "options_incomplete",
-   "options_repeat"
-  ],
-  "images": [
-   "images/APSC-Forest-Ranger-2025-Forest-Ranger-Botany-QP-22-2025/q011.webp"
-  ],
+  "flags": [],
+  "images": [],
   "in_site": true
  },
  {
@@ -200,12 +329,12 @@
   "paper": "Forest-Ranger-Botany-QP-22-2025",
   "q_no": 12,
   "context": null,
-  "question": "This Test Booklet can be carried with you after answering the questions in the prescribed Answer-Sheet.",
+  "question": "Annual rings in woody dicot stems are formed due to",
   "options": {
-   "A": "",
-   "B": "",
-   "C": "",
-   "D": ""
+   "A": "alternating activity of apical meristem",
+   "B": "eposition of lignin in xylem",
+   "C": "seasonal activity of vascular cambium",
+   "D": "secondary phloem thickening"
   },
   "answer": "C",
   "answer_text": null,
@@ -213,18 +342,13 @@
   "answer_source": "official_provisional_key",
   "has_visual": false,
   "text_source": "ocr",
-  "page": 1,
+  "page": 3,
   "series": "A",
   "subject": "",
   "topic": "",
   "subtopic": "",
-  "flags": [
-   "options_incomplete",
-   "options_repeat"
-  ],
-  "images": [
-   "images/APSC-Forest-Ranger-2025-Forest-Ranger-Botany-QP-22-2025/q012.webp"
-  ],
+  "flags": [],
+  "images": [],
   "in_site": true
  },
  {
@@ -234,12 +358,12 @@
   "paper": "Forest-Ranger-Botany-QP-22-2025",
   "q_no": 13,
   "context": null,
-  "question": "Noncompliance with any of the above instructions will render a candidate liable to penalty as may be deemed fit.\nNo rough work is to be done on the OMR Answer-Sheet. You can do the rough work on the space provided in the\nN.B. Test : There Booklet. will be negative marking @ O·25 per 1 (one) mark against each wrong answer.\n[ No. of Questions : 100]\n/68-A\n1. Clamp connections are very\ncommon in\n(A) ascomycetes\n()basidiomycetes\n(?) phycomycetes\n(D) deuteromycetes\n2. The segment of DNA strand on\nwhich a new strand is produced is\nknown as\n(?) codon\nanticodon\ntemplate\n(D) nucleotide\n3. Genes that shuffle from one location\nto the other are called\n(?) walking genes\n(running genes\n(?) jumping genes\n(lethal genes\n4. Some of the diseases caused by\nbacteria are\n(A) measles, mumps, malaria\n(?) tetanus, typhoid, tuberculosis\n(?) smallpox, sleeping sickness,\nsyphilis\n(D) pneumonia, polio, ringworm\nRF/BOTY-26/68-A\t2\n5. Ulothrix is more advanced than\nSpirogyra because in Ulothrix\n(A) filament is differentiated into\nholdfast and apical cell\n(B) gametes are motile\n(C) chloroplast is parietal and\ngirdle-shaped\n(D) zoospores are found\n6. Vascular canals of Equisetum are\nsituated\n(A) beneath the ridges\n(B) beneath the furrows\n(?) between the ridges and furrows\n(D) between the pith and\nendodermis\n7. When F1 plants, heterozygous for\ntallness are selfed, F2 generation\nhas both tall and dwarf plants. This\ndepicts the principle of\n(A) dominance\nlaw of segregation\n(C) law of independent assortment\n(D) blended inheritance\n8. In meiosis, crossing-over is completed\nduring\n(?) pachytene\nleptotene\n(C) zygotene\ndiplotene\n9. Membrane-bound oil bodies are a\ncharacteristic feature of\n(A) all bryophytes\n(all fungi\nall algae\n(D) only liverworts\n10. In cyclic photophosphorylation, ATP\nis produced without the generation\nof NADPH. Which of the following\nbest explains why plants use this\npathway?\n(A) To increase oxygen production\n(B)To (B)To prevent photoinhibition\n(C) To utilize PSI when PSII is\ninactive\n(D) To balance the ATP/NADPH\nratio required for the Calvin\ncycle\n11. A biennial plant fails to flower\nif vernalization requirement is not\nfulfilled. This is because\n(A) photoperiod sensitivity is absent\n(B) flowering hormone is not\nsynthesized\n(?) nitrogen supply is insufficient\n(D) phytochrome is non-functional\nRF/BOTY-26/68-A\t3\n12. Annual rings in woody dicot stems\nare formed due to",
+  "question": "Which of the following best explains the pressure flow hypothesis of phloem transport?\n(A) Osmotic pressure difference drives bulk flow\n(B) ATP hydrolysis directly pumps sucrose along sieve tubes\n(C) Capillary action causes bulk movement of phloem sap\n(D) Root pressure drives long-distance phloem transport\n14. The main role of botanical garden is\n(A) only ex-situ conversation",
   "options": {
-   "A": "alternating activity of apical meristem",
-   "B": "deposition of lignin in xylem",
-   "C": "seasonal activity of vascular cambium",
-   "D": "secondary phloem thickening"
+   "A": "only in-situ conservation",
+   "B": "production of flowers and fruits",
+   "C": "conservation, education and research",
+   "D": "3 [ P.T.O."
   },
   "answer": "A",
   "answer_text": null,
@@ -247,20 +371,16 @@
   "answer_source": "official_provisional_key",
   "has_visual": false,
   "text_source": "ocr",
-  "page": 1,
+  "page": 3,
   "series": "A",
   "subject": "",
   "topic": "",
   "subtopic": "",
   "flags": [
-   "possibly_merged"
+   "match_unverified"
   ],
   "images": [
-   "images/APSC-Forest-Ranger-2025-Forest-Ranger-Botany-QP-22-2025/q013.webp",
-   "images/APSC-Forest-Ranger-2025-Forest-Ranger-Botany-QP-22-2025/q013-1.webp",
-   "images/APSC-Forest-Ranger-2025-Forest-Ranger-Botany-QP-22-2025/q013-2.webp",
-   "images/APSC-Forest-Ranger-2025-Forest-Ranger-Botany-QP-22-2025/q013-3.webp",
-   "images/APSC-Forest-Ranger-2025-Forest-Ranger-Botany-QP-22-2025/q013-4.webp"
+   "images/APSC-Forest-Ranger-2025-Forest-Ranger-Botany-QP-22-2025/q013.webp"
   ],
   "in_site": true
  },
@@ -300,7 +420,7 @@
   "paper": "Forest-Ranger-Botany-QP-22-2025",
   "q_no": 15,
   "context": null,
-  "question": "Magnoliaceae is considered as\nprimitive among angiosperms\nbecause",
+  "question": "Magnoliaceae is considered as primitive among angiosperms because",
   "options": {
    "A": "flowers are large with indefinite numbers of spirally arranged parts",
    "B": "seeds have large single cotyledon",
@@ -329,7 +449,7 @@
   "paper": "Forest-Ranger-Botany-QP-22-2025",
   "q_no": 16,
   "context": null,
-  "question": "The fluid mosaic model of plasma\nmembrane suggests",
+  "question": "The fluid mosaic model of plasma membrane suggests",
   "options": {
    "A": "proteins are rigidly fixed in lipid bilayer",
    "B": "lipids and proteins can move laterally within the bilayer",
@@ -358,7 +478,7 @@
   "paper": "Forest-Ranger-Botany-QP-22-2025",
   "q_no": 17,
   "context": null,
-  "question": "Endemic species are significant in\nconservation biology because",
+  "question": "Endemic species are significant in conservation biology because",
   "options": {
    "A": "they are widely distributed",
    "B": "they have high adaptability",
@@ -387,13 +507,8 @@
   "paper": "Forest-Ranger-Botany-QP-22-2025",
   "q_no": 18,
   "context": null,
-  "question": "How many base pairs are present in\neach turn of a double helix of\nB-DNA?\n12\n(11\n15",
-  "options": {
-   "A": "",
-   "B": "",
-   "C": "",
-   "D": ""
-  },
+  "question": "How many base pairs are present in each turn of a double helix of B-DNA?\nA) 12\n) 15",
+  "options": {},
   "answer": "C",
   "answer_text": null,
   "answer_note": null,
@@ -406,8 +521,7 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete",
-   "options_repeat"
+   "options_incomplete"
   ],
   "images": [
    "images/APSC-Forest-Ranger-2025-Forest-Ranger-Botany-QP-22-2025/q018.webp"
@@ -421,7 +535,7 @@
   "paper": "Forest-Ranger-Botany-QP-22-2025",
   "q_no": 19,
   "context": null,
-  "question": "Which one of the following green-\nhouse gases has the highest global\nwarming potential?",
+  "question": "Which one of the following green-house gases has the highest global warming potential?",
   "options": {
    "A": "Carbon dioxide",
    "B": "Methane",
@@ -450,7 +564,7 @@
   "paper": "Forest-Ranger-Botany-QP-22-2025",
   "q_no": 20,
   "context": null,
-  "question": "Excessive use of phosphate fertilizers\nleads to eutrophication because",
+  "question": "Excessive use of phosphate fertilizers leads to eutrophication because",
   "options": {
    "A": "phosphorus accumulates in fish tissues",
    "B": "it increases algal bloom",
@@ -479,7 +593,7 @@
   "paper": "Forest-Ranger-Botany-QP-22-2025",
   "q_no": 21,
   "context": null,
-  "question": "Xerophytic plants often develop\nthick cuticles and sunken stomata.\nThese adaptations help in",
+  "question": "Xerophytic plants often develop thick cuticles and sunken stomata. These adaptations help in",
   "options": {
    "A": "maximizing photosynthesis",
    "B": "increasing pollination efficiency",
@@ -508,7 +622,7 @@
   "paper": "Forest-Ranger-Botany-QP-22-2025",
   "q_no": 22,
   "context": null,
-  "question": "Which is the first herbarium of\nIndia?",
+  "question": "Which is the first herbarium of India?",
   "options": {
    "A": "The Central National Herbarium, Kolkata",
    "B": "The Forest Research Institute Herbarium, Dehradun",
@@ -537,12 +651,12 @@
   "paper": "Forest-Ranger-Botany-QP-22-2025",
   "q_no": 23,
   "context": null,
-  "question": "Which hormone breaks seed\ndormancy?",
+  "question": "Which hormone breaks seed dormancy?",
   "options": {
    "A": "Gibberellic acid",
    "B": "Auxin",
    "C": "Cytokinin",
-   "D": "Abscisic acid"
+   "D": "bscisic acid"
   },
   "answer": "A",
   "answer_text": null,
@@ -566,7 +680,7 @@
   "paper": "Forest-Ranger-Botany-QP-22-2025",
   "q_no": 24,
   "context": null,
-  "question": "In cyathium inflorescence, the ratio\nbetween male and female flowers is",
+  "question": "In cyathium inflorescence, the ratio between male and female flowers is",
   "options": {
    "A": "one:many",
    "B": "many:one",
@@ -600,7 +714,7 @@
    "A": "WWF",
    "B": "IBWL",
    "C": "IUCN",
-   "D": "BSI"
+   "D": "SI"
   },
   "answer": "C",
   "answer_text": null,
@@ -624,12 +738,12 @@
   "paper": "Forest-Ranger-Botany-QP-22-2025",
   "q_no": 26,
   "context": null,
-  "question": "Agar-agar is obtained from the\nspecies of",
+  "question": "Agar-agar is obtained from the species of () Laminaria Gelidium () both Gracilaria and Gelidium Gymnodinium\n27. Which one of the following pigments is found in all classes of algae?\n(A) Chl b\n(B) Chl c\n(C) Chl d Chla\n28. Polyembryony is the development of\n(A) multiple embryos from a single fertilized egg",
   "options": {
-   "A": "Laminaria",
-   "B": "Gelidium",
-   "C": "both Gracilaria and Gelidium",
-   "D": "Gymnodinium"
+   "A": "multiple embryos from multiple fertilized eggs",
+   "B": "single embryo from multiple fertilized eggs",
+   "C": "seeds without fertilization",
+   "D": "5 [ P.T.O."
   },
   "answer": "C",
   "answer_text": null,
@@ -642,8 +756,12 @@
   "subject": "",
   "topic": "",
   "subtopic": "",
-  "flags": [],
-  "images": [],
+  "flags": [
+   "match_unverified"
+  ],
+  "images": [
+   "images/APSC-Forest-Ranger-2025-Forest-Ranger-Botany-QP-22-2025/q026.webp"
+  ],
   "in_site": true
  },
  {
@@ -653,7 +771,7 @@
   "paper": "Forest-Ranger-Botany-QP-22-2025",
   "q_no": 27,
   "context": null,
-  "question": "Which one of the following pigments\nis found in all classes of algae?",
+  "question": "Which one of the following pigments is found in all classes of algae?",
   "options": {
    "A": "Chl b",
    "B": "Chl c",
@@ -711,12 +829,12 @@
   "paper": "Forest-Ranger-Botany-QP-22-2025",
   "q_no": 29,
   "context": null,
-  "question": "The mechanism of DNA modification\nis carried out by\nacetylation\nmethylation\n)proto-reactivation\nexcessive repair system",
+  "question": "The mechanism of DNA modification is carried out by",
   "options": {
-   "A": "",
-   "B": "",
-   "C": "",
-   "D": ""
+   "A": "acetylation",
+   "B": "methylation",
+   "C": "proto-reactivation",
+   "D": "excessive repair system"
   },
   "answer": "B",
   "answer_text": null,
@@ -729,13 +847,8 @@
   "subject": "",
   "topic": "",
   "subtopic": "",
-  "flags": [
-   "options_incomplete",
-   "options_repeat"
-  ],
-  "images": [
-   "images/APSC-Forest-Ranger-2025-Forest-Ranger-Botany-QP-22-2025/q029.webp"
-  ],
+  "flags": [],
+  "images": [],
   "in_site": true
  },
  {
@@ -745,12 +858,12 @@
   "paper": "Forest-Ranger-Botany-QP-22-2025",
   "q_no": 30,
   "context": null,
-  "question": "The steps in commercial production\nof tea are\nplucking, drying, withering,\nrolling, fermentation\nplucking, drying, rolling,\nwithering, fermentation\nplucking, withering, rolling,\nfermentation, drying\n)plucking, rolling, drying,\nwithering, fermentation",
+  "question": "The steps in commercial production of tea are",
   "options": {
-   "A": "",
-   "B": "",
-   "C": "",
-   "D": ""
+   "A": "plucking, drying, withering, rolling, fermentation",
+   "B": "plucking, drying, rolling, withering, fermentation",
+   "C": "plucking, withering, rolling, fermentation, drying",
+   "D": "plucking, rolling, drying, withering, fermentation"
   },
   "answer": "C",
   "answer_text": null,
@@ -763,13 +876,8 @@
   "subject": "",
   "topic": "",
   "subtopic": "",
-  "flags": [
-   "options_incomplete",
-   "options_repeat"
-  ],
-  "images": [
-   "images/APSC-Forest-Ranger-2025-Forest-Ranger-Botany-QP-22-2025/q030.webp"
-  ],
+  "flags": [],
+  "images": [],
   "in_site": true
  },
  {
@@ -779,7 +887,7 @@
   "paper": "Forest-Ranger-Botany-QP-22-2025",
   "q_no": 31,
   "context": null,
-  "question": "Which cofactor is essential for\nnitrite reductase activity in plants?",
+  "question": "Which cofactor is essential for nitrite reductase activity in plants?",
   "options": {
    "A": "Copper",
    "B": "Zinc",
@@ -808,7 +916,7 @@
   "paper": "Forest-Ranger-Botany-QP-22-2025",
   "q_no": 32,
   "context": null,
-  "question": "In virus, the genetic material is\nsurrounded by a protein wall called",
+  "question": "In virus, the genetic material is surrounded by a protein wall called",
   "options": {
    "A": "capsule",
    "B": "sheath",
@@ -837,12 +945,12 @@
   "paper": "Forest-Ranger-Botany-QP-22-2025",
   "q_no": 33,
   "context": null,
-  "question": "Chrysolaminarin and oil are the\nreserve foods of\ndiatoms\nprokaryotes\nblue-green algae\nEuglena",
+  "question": "Chrysolaminarin and oil are the reserve foods of",
   "options": {
-   "A": "",
-   "B": "",
-   "C": "",
-   "D": ""
+   "A": "diatoms",
+   "B": "prokaryotes",
+   "C": "blue-green algae",
+   "D": "Euglena"
   },
   "answer": "A",
   "answer_text": null,
@@ -855,13 +963,8 @@
   "subject": "",
   "topic": "",
   "subtopic": "",
-  "flags": [
-   "options_incomplete",
-   "options_repeat"
-  ],
-  "images": [
-   "images/APSC-Forest-Ranger-2025-Forest-Ranger-Botany-QP-22-2025/q033.webp"
-  ],
+  "flags": [],
+  "images": [],
   "in_site": true
  },
  {
@@ -874,7 +977,7 @@
   "question": "Middle lamella is composed of",
   "options": {
    "A": "muramic acid",
-   "B": "calcium pectate",
+   "B": "alcium pectate",
    "C": "hemicellulose",
    "D": "phosphoglycerides"
   },
@@ -900,7 +1003,7 @@
   "paper": "Forest-Ranger-Botany-QP-22-2025",
   "q_no": 35,
   "context": null,
-  "question": "The major site of lipid synthesis in\nthe cell is",
+  "question": "The major site of lipid synthesis in the cell is",
   "options": {
    "A": "cytoplasm",
    "B": "rough-walled endoplasmic reticulum",
@@ -929,12 +1032,12 @@
   "paper": "Forest-Ranger-Botany-QP-22-2025",
   "q_no": 36,
   "context": null,
-  "question": "The largest organelle in the plant\ncell is\nmitochondria\nchloroplast\nGolgi body\nD)vacuole",
+  "question": "The largest organelle in the plant cell is",
   "options": {
-   "A": "",
-   "B": "",
-   "C": "",
-   "D": ""
+   "A": "mitochondria",
+   "B": "chloroplast",
+   "C": "Golgi body",
+   "D": "vacuole"
   },
   "answer": "D",
   "answer_text": null,
@@ -947,13 +1050,8 @@
   "subject": "",
   "topic": "",
   "subtopic": "",
-  "flags": [
-   "options_incomplete",
-   "options_repeat"
-  ],
-  "images": [
-   "images/APSC-Forest-Ranger-2025-Forest-Ranger-Botany-QP-22-2025/q036.webp"
-  ],
+  "flags": [],
+  "images": [],
   "in_site": true
  },
  {
@@ -963,7 +1061,7 @@
   "paper": "Forest-Ranger-Botany-QP-22-2025",
   "q_no": 37,
   "context": null,
-  "question": "Coconut milk plays an important\nrole in tissue culture because it\ncontains",
+  "question": "Coconut milk plays an important role in tissue culture because it contains",
   "options": {
    "A": "auxin",
    "B": "gibberellin",
@@ -992,7 +1090,7 @@
   "paper": "Forest-Ranger-Botany-QP-22-2025",
   "q_no": 38,
   "context": null,
-  "question": "The term 'mitochondria' was given\nby",
+  "question": "The term 'mitochondria' was given by",
   "options": {
    "A": "Benda",
    "B": "Altmann",
@@ -1010,12 +1108,8 @@
   "subject": "",
   "topic": "",
   "subtopic": "",
-  "flags": [
-   "symbols"
-  ],
-  "images": [
-   "images/APSC-Forest-Ranger-2025-Forest-Ranger-Botany-QP-22-2025/q038.webp"
-  ],
+  "flags": [],
+  "images": [],
   "in_site": true
  },
  {
@@ -1054,7 +1148,7 @@
   "paper": "Forest-Ranger-Botany-QP-22-2025",
   "q_no": 40,
   "context": null,
-  "question": "The characteristic smell of onion\nbulb is due to the presence of",
+  "question": "The characteristic smell of onion bulb is due to the presence of",
   "options": {
    "A": "sugars",
    "B": "sulphur compounds",
@@ -1083,7 +1177,7 @@
   "paper": "Forest-Ranger-Botany-QP-22-2025",
   "q_no": 41,
   "context": null,
-  "question": "Ozone layer protects biosphere from\nhigh-energy",
+  "question": "Ozone layer protects biosphere from high-energy",
   "options": {
    "A": "infrared rays",
    "B": "X-rays",
@@ -1112,46 +1206,12 @@
   "paper": "Forest-Ranger-Botany-QP-22-2025",
   "q_no": 42,
   "context": null,
-  "question": "Halophytes are\n(cold-resistant\nsalt-loving\nsalt-resistant\nsand-loving",
+  "question": "Halophytes are",
   "options": {
-   "A": "",
-   "B": "",
-   "C": "",
-   "D": ""
-  },
-  "answer": "C",
-  "answer_text": null,
-  "answer_note": null,
-  "answer_source": "official_provisional_key",
-  "has_visual": false,
-  "text_source": "ocr",
-  "page": 7,
-  "series": "A",
-  "subject": "",
-  "topic": "",
-  "subtopic": "",
-  "flags": [
-   "options_incomplete",
-   "options_repeat"
-  ],
-  "images": [
-   "images/APSC-Forest-Ranger-2025-Forest-Ranger-Botany-QP-22-2025/q042.webp"
-  ],
-  "in_site": true
- },
- {
-  "id": "APSC-Forest-Ranger-2025-Forest-Ranger-Botany-QP-22-2025-Q043",
-  "exam": "APSC-Forest-Ranger",
-  "cycle": "2025",
-  "paper": "Forest-Ranger-Botany-QP-22-2025",
-  "q_no": 43,
-  "context": null,
-  "question": "Which of the following amino acids\ncontains a heterocyclic ring?",
-  "options": {
-   "A": "Phenylalanine",
-   "B": "Tyrosine",
-   "C": "Tryptophan",
-   "D": "Glutamine"
+   "A": "old-resistant",
+   "B": "salt-loving",
+   "C": "salt-resistant",
+   "D": "sand-loving"
   },
   "answer": "C",
   "answer_text": null,
@@ -1166,6 +1226,39 @@
   "subtopic": "",
   "flags": [],
   "images": [],
+  "in_site": true
+ },
+ {
+  "id": "APSC-Forest-Ranger-2025-Forest-Ranger-Botany-QP-22-2025-Q043",
+  "exam": "APSC-Forest-Ranger",
+  "cycle": "2025",
+  "paper": "Forest-Ranger-Botany-QP-22-2025",
+  "q_no": 43,
+  "context": null,
+  "question": "Which of the following amino acids contains a heterocyclic ring?\nA) Phenylalanine\nTyrosine\n) Tryptophan\nGlutamine\n44. The amount of energy transferred from one trophic level to the next level is\n(A) 10%",
+  "options": {
+   "A": "15%",
+   "B": "16%",
+   "C": "20%",
+   "D": "7 [P.T.O."
+  },
+  "answer": "C",
+  "answer_text": null,
+  "answer_note": null,
+  "answer_source": "official_provisional_key",
+  "has_visual": false,
+  "text_source": "ocr",
+  "page": 7,
+  "series": "A",
+  "subject": "",
+  "topic": "",
+  "subtopic": "",
+  "flags": [
+   "match_unverified"
+  ],
+  "images": [
+   "images/APSC-Forest-Ranger-2025-Forest-Ranger-Botany-QP-22-2025/q043.webp"
+  ],
   "in_site": true
  },
  {
@@ -1204,7 +1297,7 @@
   "paper": "Forest-Ranger-Botany-QP-22-2025",
   "q_no": 45,
   "context": null,
-  "question": "A bisexual flower which always\nremains close is called",
+  "question": "A bisexual flower which always remains close is called",
   "options": {
    "A": "dichogamous",
    "B": "cleistogamous",
@@ -1233,7 +1326,7 @@
   "paper": "Forest-Ranger-Botany-QP-22-2025",
   "q_no": 46,
   "context": null,
-  "question": "Single cotyledon of grass embryo is\ncalled",
+  "question": "Single cotyledon of grass embryo is called",
   "options": {
    "A": "perisperm",
    "B": "endosperm",
@@ -1262,7 +1355,7 @@
   "paper": "Forest-Ranger-Botany-QP-22-2025",
   "q_no": 47,
   "context": null,
-  "question": "Timber is obtained from some\nmembers of the family",
+  "question": "Timber is obtained from some members of the family",
   "options": {
    "A": "Liliaceae",
    "B": "Fabaceae",
@@ -1291,7 +1384,7 @@
   "paper": "Forest-Ranger-Botany-QP-22-2025",
   "q_no": 48,
   "context": null,
-  "question": "Which type of inflorescence is found\nin Ficus?",
+  "question": "Which type of inflorescence is found in Ficus?",
   "options": {
    "A": "Cymose",
    "B": "Racemose",
@@ -1320,12 +1413,12 @@
   "paper": "Forest-Ranger-Botany-QP-22-2025",
   "q_no": 49,
   "context": null,
-  "question": "Photosynthesis is a/an\ncatabolic process\nanabolic process\ndegenerative process\namphibolic process",
+  "question": "Photosynthesis is a/an",
   "options": {
-   "A": "",
-   "B": "",
-   "C": "",
-   "D": ""
+   "A": "catabolic process",
+   "B": "anabolic process",
+   "C": "degenerative process",
+   "D": "amphibolic process"
   },
   "answer": "B",
   "answer_text": null,
@@ -1338,13 +1431,8 @@
   "subject": "",
   "topic": "",
   "subtopic": "",
-  "flags": [
-   "options_incomplete",
-   "options_repeat"
-  ],
-  "images": [
-   "images/APSC-Forest-Ranger-2025-Forest-Ranger-Botany-QP-22-2025/q049.webp"
-  ],
+  "flags": [],
+  "images": [],
   "in_site": true
  },
  {
@@ -1383,7 +1471,7 @@
   "paper": "Forest-Ranger-Botany-QP-22-2025",
   "q_no": 51,
   "context": null,
-  "question": "The potentiality of a plant cell to\ndevelop into a whole plant is called",
+  "question": "The potentiality of a plant cell to develop into a whole plant is called",
   "options": {
    "A": "tissue culture",
    "B": "pluripotency",
@@ -1441,7 +1529,7 @@
   "paper": "Forest-Ranger-Botany-QP-22-2025",
   "q_no": 53,
   "context": null,
-  "question": "The instrument used to measure\nthe rate of transpiration is",
+  "question": "The instrument used to measure the rate of transpiration is",
   "options": {
    "A": "auxometer",
    "B": "Ganong's potometer",
@@ -1499,12 +1587,12 @@
   "paper": "Forest-Ranger-Botany-QP-22-2025",
   "q_no": 55,
   "context": null,
-  "question": "Endospore in bacteria provides\nresistance against\nUV radiation\nhigh temperature\ndesiccation\nAll of the above",
+  "question": "Endospore in bacteria provides resistance against",
   "options": {
-   "A": "",
-   "B": "",
-   "C": "",
-   "D": ""
+   "A": "UV radiation",
+   "B": "high temperature",
+   "C": "desiccation",
+   "D": "All of the above"
   },
   "answer": "D",
   "answer_text": null,
@@ -1517,13 +1605,8 @@
   "subject": "",
   "topic": "",
   "subtopic": "",
-  "flags": [
-   "options_incomplete",
-   "options_repeat"
-  ],
-  "images": [
-   "images/APSC-Forest-Ranger-2025-Forest-Ranger-Botany-QP-22-2025/q055.webp"
-  ],
+  "flags": [],
+  "images": [],
   "in_site": true
  },
  {
@@ -1533,7 +1616,7 @@
   "paper": "Forest-Ranger-Botany-QP-22-2025",
   "q_no": 56,
   "context": null,
-  "question": "The primary function of bacterial\nfimbriae is",
+  "question": "The primary function of bacterial fimbriae is",
   "options": {
    "A": "attachment to surfaces",
    "B": "motility",
@@ -1562,7 +1645,7 @@
   "paper": "Forest-Ranger-Botany-QP-22-2025",
   "q_no": 57,
   "context": null,
-  "question": "Which rank is not mandatory in the\nhierarchy of plant classification\nunder ICBN?",
+  "question": "Which rank is not mandatory in the hierarchy of plant classification under ICBN?",
   "options": {
    "A": "Family",
    "B": "Order",
@@ -1620,12 +1703,12 @@
   "paper": "Forest-Ranger-Botany-QP-22-2025",
   "q_no": 59,
   "context": null,
-  "question": "Homologous structures are the\nevidence for\nconvergent evolution\ndivergent evolution\nadaptive evolution\nBoth\tand",
+  "question": "Homologous structures are the evidence for",
   "options": {
-   "A": "",
-   "B": "",
-   "C": "",
-   "D": ""
+   "A": "convergent evolution",
+   "B": "divergent evolution",
+   "C": "adaptive evolution",
+   "D": "Both (B) and (C)"
   },
   "answer": "D",
   "answer_text": null,
@@ -1638,13 +1721,8 @@
   "subject": "",
   "topic": "",
   "subtopic": "",
-  "flags": [
-   "options_incomplete",
-   "options_repeat"
-  ],
-  "images": [
-   "images/APSC-Forest-Ranger-2025-Forest-Ranger-Botany-QP-22-2025/q059.webp"
-  ],
+  "flags": [],
+  "images": [],
   "in_site": true
  },
  {
@@ -1654,7 +1732,7 @@
   "paper": "Forest-Ranger-Botany-QP-22-2025",
   "q_no": 60,
   "context": null,
-  "question": "A synthetic auxin used as a\nweedicide is",
+  "question": "A synthetic auxin used as a weedicide is",
   "options": {
    "A": "NAA",
    "B": "2,4-D",
@@ -1683,7 +1761,7 @@
   "paper": "Forest-Ranger-Botany-QP-22-2025",
   "q_no": 61,
   "context": null,
-  "question": "Which of the following is not\nstomatal type?",
+  "question": "Which of the following is not stomatal type?",
   "options": {
    "A": "Anisocytic",
    "B": "Diacytic",
@@ -1741,7 +1819,7 @@
   "paper": "Forest-Ranger-Botany-QP-22-2025",
   "q_no": 63,
   "context": null,
-  "question": "Flowers in which the ovary is above\nthe other floral parts are called",
+  "question": "Flowers in which the ovary is above the other floral parts are called",
   "options": {
    "A": "epigynous",
    "B": "perigynous",
@@ -1770,7 +1848,7 @@
   "paper": "Forest-Ranger-Botany-QP-22-2025",
   "q_no": 64,
   "context": null,
-  "question": "Anemophilous plants generally\nproduce pollen that are",
+  "question": "Anemophilous plants generally produce pollen that are",
   "options": {
    "A": "large and sticky",
    "B": "small, light and dry",
@@ -1799,7 +1877,7 @@
   "paper": "Forest-Ranger-Botany-QP-22-2025",
   "q_no": 65,
   "context": null,
-  "question": "The frequency of recombination\nbetween two linked genes is directly\nproportional to",
+  "question": "The frequency of recombination between two linked genes is directly proportional to",
   "options": {
    "A": "the distance between them on the chromosome",
    "B": "the size of the chromosome",
@@ -1828,7 +1906,7 @@
   "paper": "Forest-Ranger-Botany-QP-22-2025",
   "q_no": 66,
   "context": null,
-  "question": "The edge effect is most pronounced\nin",
+  "question": "The edge effect is most pronounced in",
   "options": {
    "A": "deserts",
    "B": "oceans",
@@ -1857,7 +1935,7 @@
   "paper": "Forest-Ranger-Botany-QP-22-2025",
   "q_no": 67,
   "context": null,
-  "question": "Pioneer species in primary succession\nare usually",
+  "question": "Pioneer species in primary succession are usually",
   "options": {
    "A": "grasses",
    "B": "mosses and lichens",
@@ -1886,7 +1964,7 @@
   "paper": "Forest-Ranger-Botany-QP-22-2025",
   "q_no": 68,
   "context": null,
-  "question": "Net Primary Productivity (NPP) is\ncalculated as",
+  "question": "Net Primary Productivity (NPP) is calculated as",
   "options": {
    "A": "GPP - Respiration",
    "B": "Respiration + GPP",
@@ -1915,7 +1993,7 @@
   "paper": "Forest-Ranger-Botany-QP-22-2025",
   "q_no": 69,
   "context": null,
-  "question": "The first stable product of the Calvin\ncycle is",
+  "question": "The first stable product of the Calvin cycle is",
   "options": {
    "A": "glyceraldehyde 3-phosphate",
    "B": "3-phosphoglycerate",
@@ -1944,7 +2022,7 @@
   "paper": "Forest-Ranger-Botany-QP-22-2025",
   "q_no": 70,
   "context": null,
-  "question": "Photosystem directly associated\nwith photolysis of water is",
+  "question": "Photosystem directly associated with photolysis of water is",
   "options": {
    "A": "PSI",
    "B": "PSII",
@@ -2002,7 +2080,7 @@
   "paper": "Forest-Ranger-Botany-QP-22-2025",
   "q_no": 72,
   "context": null,
-  "question": "The technique most suitable for\nproducing haploid plants is called",
+  "question": "The technique most suitable for producing haploid plants is called",
   "options": {
    "A": "anther culture",
    "B": "organogenesis",
@@ -2031,7 +2109,7 @@
   "paper": "Forest-Ranger-Botany-QP-22-2025",
   "q_no": 73,
   "context": null,
-  "question": "Somatic hybridization is achieved\nthrough",
+  "question": "Somatic hybridization is achieved through",
   "options": {
    "A": "micropropagation",
    "B": "protoplast fusion",
@@ -2060,7 +2138,7 @@
   "paper": "Forest-Ranger-Botany-QP-22-2025",
   "q_no": 74,
   "context": null,
-  "question": "The Irish potato famine was caused\nby",
+  "question": "The Irish potato famine was caused by",
   "options": {
    "A": "Rhizoctonia solani",
    "B": "Xanthomonas oryzae",
@@ -2118,12 +2196,12 @@
   "paper": "Forest-Ranger-Botany-QP-22-2025",
   "q_no": 76,
   "context": null,
-  "question": "The intoxicating drug in Papaver\nsomniferum is\nmorphine\ncaffeine\nnicotine\nquinine",
+  "question": "The intoxicating drug in Papaver somniferum is",
   "options": {
-   "A": "",
-   "B": "",
-   "C": "",
-   "D": ""
+   "A": "morphine",
+   "B": "caffeine",
+   "C": "nicotine",
+   "D": "quinine"
   },
   "answer": "A",
   "answer_text": null,
@@ -2136,13 +2214,8 @@
   "subject": "",
   "topic": "",
   "subtopic": "",
-  "flags": [
-   "options_incomplete",
-   "options_repeat"
-  ],
-  "images": [
-   "images/APSC-Forest-Ranger-2025-Forest-Ranger-Botany-QP-22-2025/q076.webp"
-  ],
+  "flags": [],
+  "images": [],
   "in_site": true
  },
  {
@@ -2152,7 +2225,7 @@
   "paper": "Forest-Ranger-Botany-QP-22-2025",
   "q_no": 77,
   "context": null,
-  "question": "The evolutionary advancement\nshown by heterospory is",
+  "question": "The evolutionary advancement shown by heterospory is",
   "options": {
    "A": "independent gametophyte",
    "B": "origin of seed habit",
@@ -2181,7 +2254,7 @@
   "paper": "Forest-Ranger-Botany-QP-22-2025",
   "q_no": 78,
   "context": null,
-  "question": "Which of the following is not one\nof the processes involved in Telome\ntheory?",
+  "question": "Which of the following is not one of the processes involved in Telome theory?",
   "options": {
    "A": "Overtopping",
    "B": "Planation",
@@ -2210,12 +2283,12 @@
   "paper": "Forest-Ranger-Botany-QP-22-2025",
   "q_no": 79,
   "context": null,
-  "question": "A protostele with xylem arranged in\nradiating arms is\nplectostele\n(actinostele\nsolenostele\neustele",
+  "question": "A protostele with xylem arranged in radiating arms is",
   "options": {
-   "A": "",
-   "B": "",
-   "C": "",
-   "D": ""
+   "A": "plectostele",
+   "B": "ctinostele",
+   "C": "solenostele",
+   "D": "eustele"
   },
   "answer": "A",
   "answer_text": null,
@@ -2228,13 +2301,8 @@
   "subject": "",
   "topic": "",
   "subtopic": "",
-  "flags": [
-   "options_incomplete",
-   "options_repeat"
-  ],
-  "images": [
-   "images/APSC-Forest-Ranger-2025-Forest-Ranger-Botany-QP-22-2025/q079.webp"
-  ],
+  "flags": [],
+  "images": [],
   "in_site": true
  },
  {
@@ -2244,7 +2312,7 @@
   "paper": "Forest-Ranger-Botany-QP-22-2025",
   "q_no": 80,
   "context": null,
-  "question": "Out of the following pteridophytes,\nwhich one is homosporous?",
+  "question": "Out of the following pteridophytes, which one is homosporous?",
   "options": {
    "A": "Selaginella",
    "B": "Salvinia",
@@ -2273,7 +2341,7 @@
   "paper": "Forest-Ranger-Botany-QP-22-2025",
   "q_no": 81,
   "context": null,
-  "question": "The Kranz anatomy of C4 plants is\ncharacterized by",
+  "question": "The Kranz anatomy of C4 plants is characterized by",
   "options": {
    "A": "presence of palisade and spongy cells",
    "B": "bundle sheath cells rich in chloroplasts",
@@ -2302,7 +2370,7 @@
   "paper": "Forest-Ranger-Botany-QP-22-2025",
   "q_no": 82,
   "context": null,
-  "question": "Heterocysts in Anabaena are\nspecialized for",
+  "question": "Heterocysts in Anabaena are specialized for",
   "options": {
    "A": "photosynthesis",
    "B": "spore formation",
@@ -2331,12 +2399,12 @@
   "paper": "Forest-Ranger-Botany-QP-22-2025",
   "q_no": 83,
   "context": null,
-  "question": "Lichen that appears like a thin,\nflat crust adhering tightly to the\nsubstrate is called\nfoliose\nfruticose\ncrustose\nsquamulose",
+  "question": "Lichen that appears like a thin, flat crust adhering tightly to the substrate is called",
   "options": {
-   "A": "",
-   "B": "",
-   "C": "",
-   "D": ""
+   "A": "foliose",
+   "B": "fruticose",
+   "C": "crustose",
+   "D": "squamulose"
   },
   "answer": "C",
   "answer_text": null,
@@ -2349,13 +2417,8 @@
   "subject": "",
   "topic": "",
   "subtopic": "",
-  "flags": [
-   "options_incomplete",
-   "options_repeat"
-  ],
-  "images": [
-   "images/APSC-Forest-Ranger-2025-Forest-Ranger-Botany-QP-22-2025/q083.webp"
-  ],
+  "flags": [],
+  "images": [],
   "in_site": true
  },
  {
@@ -2365,12 +2428,12 @@
   "paper": "Forest-Ranger-Botany-QP-22-2025",
   "q_no": 84,
   "context": null,
-  "question": "Aflatoxin is produced by\nRhizopus nigricans\nspergillus flavus\nPenicillium notatum\nCandida albicans",
+  "question": "Aflatoxin is produced by",
   "options": {
-   "A": "",
-   "B": "",
-   "C": "",
-   "D": ""
+   "A": "Rhizopus nigricans",
+   "B": "spergillus flavus",
+   "C": "Penicillium notatum",
+   "D": "Candida albicans"
   },
   "answer": "B",
   "answer_text": null,
@@ -2383,13 +2446,8 @@
   "subject": "",
   "topic": "",
   "subtopic": "",
-  "flags": [
-   "options_incomplete",
-   "options_repeat"
-  ],
-  "images": [
-   "images/APSC-Forest-Ranger-2025-Forest-Ranger-Botany-QP-22-2025/q084.webp"
-  ],
+  "flags": [],
+  "images": [],
   "in_site": true
  },
  {
@@ -2428,12 +2486,12 @@
   "paper": "Forest-Ranger-Botany-QP-22-2025",
   "q_no": 86,
   "context": null,
-  "question": "An exception to cell theory is\nbacteria\n(virus\nprotozoa\ncyanobacteria",
+  "question": "An exception to cell theory is",
   "options": {
-   "A": "",
-   "B": "",
-   "C": "",
-   "D": ""
+   "A": "bacteria",
+   "B": "virus",
+   "C": "protozoa",
+   "D": "cyanobacteria"
   },
   "answer": "B",
   "answer_text": null,
@@ -2446,13 +2504,8 @@
   "subject": "",
   "topic": "",
   "subtopic": "",
-  "flags": [
-   "options_incomplete",
-   "options_repeat"
-  ],
-  "images": [
-   "images/APSC-Forest-Ranger-2025-Forest-Ranger-Botany-QP-22-2025/q086.webp"
-  ],
+  "flags": [],
+  "images": [],
   "in_site": true
  },
  {
@@ -2462,7 +2515,7 @@
   "paper": "Forest-Ranger-Botany-QP-22-2025",
   "q_no": 87,
   "context": null,
-  "question": "In chloroplasts, non-cyclic electron\ntransport occurs in",
+  "question": "In chloroplasts, non-cyclic electron transport occurs in",
   "options": {
    "A": "grana thylakoids",
    "B": "stroma lamellae",
@@ -2491,7 +2544,7 @@
   "paper": "Forest-Ranger-Botany-QP-22-2025",
   "q_no": 88,
   "context": null,
-  "question": "Use and disuse theory of organs was\nproposed by",
+  "question": "Use and disuse theory of organs was proposed by",
   "options": {
    "A": "Darwin",
    "B": "Wallace",
@@ -2520,7 +2573,7 @@
   "paper": "Forest-Ranger-Botany-QP-22-2025",
   "q_no": 89,
   "context": null,
-  "question": "The mature embryo sac in\nPolygonum type is",
+  "question": "The mature embryo sac in Polygonum type is",
   "options": {
    "A": "8-celled; 7-nucleate",
    "B": "7-celled; 8-nucleate",
@@ -2549,10 +2602,10 @@
   "paper": "Forest-Ranger-Botany-QP-22-2025",
   "q_no": 90,
   "context": null,
-  "question": "A food chain in which organisms\nfeed on dead organic matter is",
+  "question": "A food chain in which organisms feed on dead organic matter is",
   "options": {
    "A": "grazing food chain",
-   "B": "detritus food chain",
+   "B": "etritus food chain",
    "C": "predator food chain",
    "D": "omnivore food chain"
   },
@@ -2578,7 +2631,7 @@
   "paper": "Forest-Ranger-Botany-QP-22-2025",
   "q_no": 91,
   "context": null,
-  "question": "Legumes are characteristic fruits of\nthe family",
+  "question": "Legumes are characteristic fruits of the family",
   "options": {
    "A": "Solanaceae",
    "B": "Poaceae",
@@ -2607,12 +2660,12 @@
   "paper": "Forest-Ranger-Botany-QP-22-2025",
   "q_no": 92,
   "context": null,
-  "question": "Asexual spores in deuteromycetes\nare called\nconidia\nbasidiospores\nzygospores\nascospores",
+  "question": "Asexual spores in deuteromycetes are called",
   "options": {
-   "A": "",
-   "B": "",
-   "C": "",
-   "D": ""
+   "A": "conidia",
+   "B": "basidiospores",
+   "C": "zygospores",
+   "D": "ascospores"
   },
   "answer": "A",
   "answer_text": null,
@@ -2625,13 +2678,8 @@
   "subject": "",
   "topic": "",
   "subtopic": "",
-  "flags": [
-   "options_incomplete",
-   "options_repeat"
-  ],
-  "images": [
-   "images/APSC-Forest-Ranger-2025-Forest-Ranger-Botany-QP-22-2025/q092.webp"
-  ],
+  "flags": [],
+  "images": [],
   "in_site": true
  },
  {
@@ -2641,12 +2689,12 @@
   "paper": "Forest-Ranger-Botany-QP-22-2025",
   "q_no": 93,
   "context": null,
-  "question": "Engler and Prantl system is based on\nmolecular data\nmorphological characters and\nevolutionary trends\ncytogenetics\npalynology",
+  "question": "Engler and Prantl system is based on",
   "options": {
-   "A": "",
-   "B": "",
-   "C": "",
-   "D": ""
+   "A": "molecular data",
+   "B": "morphological characters and evolutionary trends",
+   "C": "cytogenetics",
+   "D": "palynology"
   },
   "answer": "B",
   "answer_text": null,
@@ -2659,13 +2707,8 @@
   "subject": "",
   "topic": "",
   "subtopic": "",
-  "flags": [
-   "options_incomplete",
-   "options_repeat"
-  ],
-  "images": [
-   "images/APSC-Forest-Ranger-2025-Forest-Ranger-Botany-QP-22-2025/q093.webp"
-  ],
+  "flags": [],
+  "images": [],
   "in_site": true
  },
  {
@@ -2675,12 +2718,12 @@
   "paper": "Forest-Ranger-Botany-QP-22-2025",
   "q_no": 94,
   "context": null,
-  "question": "Kelp belongs to\nChlorophyta\nPhaeophyta\nRhodophyta\nCyanophyta",
+  "question": "Kelp belongs to",
   "options": {
-   "A": "",
-   "B": "",
-   "C": "",
-   "D": ""
+   "A": "Chlorophyta",
+   "B": "Phaeophyta",
+   "C": "Rhodophyta",
+   "D": "Cyanophyta"
   },
   "answer": "B",
   "answer_text": null,
@@ -2693,13 +2736,8 @@
   "subject": "",
   "topic": "",
   "subtopic": "",
-  "flags": [
-   "options_incomplete",
-   "options_repeat"
-  ],
-  "images": [
-   "images/APSC-Forest-Ranger-2025-Forest-Ranger-Botany-QP-22-2025/q094.webp"
-  ],
+  "flags": [],
+  "images": [],
   "in_site": true
  },
  {
@@ -2709,7 +2747,7 @@
   "paper": "Forest-Ranger-Botany-QP-22-2025",
   "q_no": 95,
   "context": null,
-  "question": "Coenocytic mycelium is a charac-\nteristic feature of",
+  "question": "Coenocytic mycelium is a charac-teristic feature of",
   "options": {
    "A": "ascomycetes",
    "B": "phycomycetes",
@@ -2825,7 +2863,7 @@
   "paper": "Forest-Ranger-Botany-QP-22-2025",
   "q_no": 99,
   "context": null,
-  "question": "In dicot stems, the arrangement of\nvascular bundles is",
+  "question": "In dicot stems, the arrangement of vascular bundles is",
   "options": {
    "A": "scattered",
    "B": "conjoint, collateral and open",
@@ -2854,12 +2892,12 @@
   "paper": "Forest-Ranger-Botany-QP-22-2025",
   "q_no": 100,
   "context": null,
-  "question": "The most highly evolved angio-\nspermic family is",
+  "question": "The most highly evolved angio-spermic family is",
   "options": {
-   "A": "Magnoliaceae",
-   "B": "Ranunculaceae",
-   "C": "Orchidaceae",
-   "D": "Fabaceae RF/BOTY-26/68-A 15 SEAL * RF/BOTY-26/68-A 16 26T-925×4"
+   "A": "Magnoliaceae (Ranunculaceae Orchidaceae",
+   "B": "Fabaceae",
+   "C": "RF/BOTY-26/68-A 15 [P.T.O. *",
+   "D": "RF/BOTY-26/68-A 16 26T-925×4"
   },
   "answer": "C",
   "answer_text": null,
@@ -2872,8 +2910,14 @@
   "subject": "",
   "topic": "",
   "subtopic": "",
-  "flags": [],
-  "images": [],
+  "flags": [
+   "match_unverified"
+  ],
+  "images": [
+   "images/APSC-Forest-Ranger-2025-Forest-Ranger-Botany-QP-22-2025/q100.webp",
+   "images/APSC-Forest-Ranger-2025-Forest-Ranger-Botany-QP-22-2025/q100-1.webp",
+   "images/APSC-Forest-Ranger-2025-Forest-Ranger-Botany-QP-22-2025/q100-2.webp"
+  ],
   "in_site": true
  }
 ]

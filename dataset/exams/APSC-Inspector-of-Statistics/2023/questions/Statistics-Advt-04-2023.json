@@ -6,12 +6,12 @@
   "paper": "Statistics-Advt-04-2023",
   "q_no": 1,
   "context": null,
-  "question": "",
+  "question": "(a) A candidate applies for a job in two firms S and T. The probability of his being selected in firm S is O·7 and being rejected in firm T is O·5. The probability of at least one of his applications being rejected is O·6. What is the probability that he will be selected in one of the",
   "options": {
-   "A": "A candidate applies for a job in two firms S and T. The probability of his being selected in firm S is O·7 and being rejected in firm T is O·5. The probability of at least one of his applications being rejected is O·6. What is the probability that he will be selected in one of the",
-   "B": "From a box containing 3 gold and 5 silver coins, 4 coins are transferred into an empty box. Then, from this box, a coin is drawn and is found to be golden. What is the probability that out of the 4 coins transferred, 3 were gold and 1 was silver? Which theorem of probability is used in solving the above problem? 4+1=5",
-   "C": "Define probability generating function (p.g.f.)of a random variable. 1",
-   "D": "T23/125 (Turn Over (2 (3"
+   "A": "From a box containing 3 gold and 5 silver coins, 4 coins are transferred into an empty box. Then, from this box, a coin is drawn and is found to be golden. What is the probability that out of the 4 coins transferred, 3 were gold and 1 was silver? Which theorem of probability is used in solving the above problem? 4+1=5",
+   "B": "Define probability generating function",
+   "C": "p.g.f.)of a random variable. 1",
+   "D": "T23/125 ( Turn Over )"
   },
   "answer": null,
   "answer_text": null,
@@ -26,12 +26,10 @@
   "subtopic": "",
   "flags": [
    "possibly_merged",
-   "question_short",
    "math"
   ],
   "images": [
-   "images/APSC-Inspector-of-Statistics-2023-Statistics-Advt-04-2023/q001.webp",
-   "images/APSC-Inspector-of-Statistics-2023-Statistics-Advt-04-2023/q001-1.webp"
+   "images/APSC-Inspector-of-Statistics-2023-Statistics-Advt-04-2023/q001.webp"
   ],
   "in_site": true
  },
@@ -42,12 +40,12 @@
   "paper": "Statistics-Advt-04-2023",
   "q_no": 2,
   "context": null,
-  "question": "If X is a random variable with\nprobability density function (p.d.f.)\t4. Point out the difference between one-\n(x= 4x^{,where 0≤x≤1,find—\ttailed and two-tailed tests in testing\nof hypothesis. Explain the concept of\nd (1\t1]\tcritical value with illustrations and\n>X5\n4 2\twrite down the 5% and 1% critical\n(ii) median of X\tvalues for both one-tailed and two-\n(i) Var (X)\ttailed tests when the sample size n >30. 5\nWith usual notations, find p for\tIf T is. an unbiased estimator for θ with\na binomial variate X, if n=6 and\tV(T)>0, show that T2 is a biased\nestimator for θ2.\t2\n9P(X= 4)= P(X=2).\t3\nIf X and Y are independent Poisson\tObtain the maximum likelihood\nvariates, show that the conditional\testimate of θ in\ndistribution of X given X+ Y is\t$f(x,θ)=1+θ)x {0<x<1$\nbinomial.\t4\nbased on an independent sample of size\n.(a) Draw the sketch of a normal probability\tn. Examine whether the estimate is\ncurve and show the area property of\tsufficient for θ.\t3\nthe normal distribution in it.\t3\nTwo independent random variables X\nand Y are both normally distributed\t5.\tWhen are two attributes said to be\nwith means 1 and 2 and standard\tcompletely associated? 800 candidates\ndeviations 3 and 4 respectively. If\tof both sexes appeared in an\nZ = X-Y, write down the probability\texamination. The boys outnumbered\ndensity function of Z. Also state the\tthe girls by 15% of the total. The\nmean and variance of the distribution\tnumber of candidates who were\nof Z.\t3\tsuccessful in the examination exceeds\nthe number of failures by 480. It was\nProve that for the normal distribution,\nfound that equal number of boys and\nthe quartile deviation, the mean\tgirls failed in the examination. Prepare\ndeviation and the standard deviation\ta 2 × 2 table and find the coefficient of\nare in the ratio 10: 12: 15.\t4\nassociation. Comment on your results.\n1+4=5\nT23/125\t(Continued\nT23/125\t(Turn Over\n(4\t(5\nSolve the following linear programming\tPART-2\nproblem :\t5\tAnswer any five questions\nMinZ = x1 -3x2+2x3\n7.\tWhat do you mean by analysis of\nsubject to the constraints\tvariance (ANOVA)? Discuss the effects\nof violations of the assumptions made\n3x1-x2+3x3≤7\tin ANOVA.\t5\n-2x1+4x2 ≤12\tExplain the concept of Latin square\n-4x1+3x2+8x3 ≤ 10\tdesign (LSD). Elaborate on the\n$x_1$x_{2$x_{3}≥ 0$\tprocedure of framing its layout,\nmentioning about the application of the\nprinciples of design of experiments.\nWrite down the model used to define an",
+  "question": "(a) If X is a random variable with probability density function (p.d.f.) (x= 4x^{,where 0≤x≤1,find— d ( 1 1] >X5 4 2\n(ii) median of X\n(i) Var (X) : 3\n(b) With usual notations, find p for a binomial variate X, if n=6 and 9P(X= 4)= P(X=2). 3\n(c) If X and Y are independent Poisson variates, show that the conditional distribution of X given X+ Y is binomial. 4 .(a) Draw the sketch of a normal probability curve and show the area property of the normal distribution in it. 3\n(b) Two independent random variables X and Y are both normally distributed with means 1 and 2 and standard deviations 3 and 4 respectively. If Z = X-Y, write down the probability density function of Z. Also state the mean and variance of the distribution of Z. 3",
   "options": {
-   "A": "",
-   "B": "",
-   "C": "",
-   "D": ""
+   "A": "Prove that for the normal distribution, the quartile deviation, the mean deviation and the standard deviation are in the ratio 10: 12: 15. 4",
+   "B": "T23/125",
+   "C": "ontinued )",
+   "D": "3 )"
   },
   "answer": null,
   "answer_text": null,
@@ -61,15 +59,80 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete",
-   "options_repeat",
    "symbols",
-   "possibly_merged",
    "math"
   ],
   "images": [
-   "images/APSC-Inspector-of-Statistics-2023-Statistics-Advt-04-2023/q002.webp",
-   "images/APSC-Inspector-of-Statistics-2023-Statistics-Advt-04-2023/q002-1.webp"
+   "images/APSC-Inspector-of-Statistics-2023-Statistics-Advt-04-2023/q002.webp"
+  ],
+  "in_site": true
+ },
+ {
+  "id": "APSC-Inspector-of-Statistics-2023-Statistics-Advt-04-2023-Q004",
+  "exam": "APSC-Inspector-of-Statistics",
+  "cycle": "2023",
+  "paper": "Statistics-Advt-04-2023",
+  "q_no": 4,
+  "context": null,
+  "question": "(a) Point out the difference between one-tailed and two-tailed tests in testing of hypothesis. Explain the concept of critical value with illustrations and write down the 5% and 1% critical values for both one-tailed and two-tailed tests when the sample size n >30. 5\n(b) If T is. an unbiased estimator for θ with V(T)>0, show that T2 is a biased estimator for θ2. 2\n(c) Obtain the maximum likelihood",
+  "options": {
+   "A": "estimate of θ in $f(x,θ)=1+θ)x {0<x<1$",
+   "B": "based on an independent sample of size",
+   "C": "n. Examine whether the estimate is",
+   "D": "sufficient for θ. 3"
+  },
+  "answer": null,
+  "answer_text": null,
+  "answer_note": null,
+  "answer_source": null,
+  "has_visual": false,
+  "text_source": "ocr",
+  "page": 2,
+  "series": null,
+  "subject": "",
+  "topic": "",
+  "subtopic": "",
+  "flags": [
+   "symbols",
+   "math"
+  ],
+  "images": [
+   "images/APSC-Inspector-of-Statistics-2023-Statistics-Advt-04-2023/q004.webp"
+  ],
+  "in_site": true
+ },
+ {
+  "id": "APSC-Inspector-of-Statistics-2023-Statistics-Advt-04-2023-Q005",
+  "exam": "APSC-Inspector-of-Statistics",
+  "cycle": "2023",
+  "paper": "Statistics-Advt-04-2023",
+  "q_no": 5,
+  "context": null,
+  "question": "(a) When are two attributes said to be completely associated? 800 candidates of both sexes appeared in an examination. The boys outnumbered the girls by 15% of the total. The number of candidates who were successful in the examination exceeds the number of failures by 480. It was found that equal number of boys and girls failed in the examination. Prepare a 2 × 2 table and find the coefficient of association. Comment on your results. 1+4=5\nT23/125 ( Turn Over ) (4 )\n(b) Solve the following linear programming problem : 5 MinZ = x1 -3x2+2x3\nsubject to the constraints 3x1-x2+3x3≤7 -2x1+4x2 ≤12 -4x1+3x2+8x3 ≤ 10 $x_1$x_{2$x_{3}≥ 0$\n6. (a) Reduce the following matrix to canonical (normal) form and hence find its rank : 5. 1 -1 2 -3 A= 4 1 0 2 0 3 4 0 2\n(b) Using Simpson's 3100 th rule, obtain the approximate value of",
+  "options": {
+   "A": "xp",
+   "B": "T23/125",
+   "C": "ontinued) ( 5 ) PART-2",
+   "D": "Answer any five questions"
+  },
+  "answer": null,
+  "answer_text": null,
+  "answer_note": null,
+  "answer_source": null,
+  "has_visual": false,
+  "text_source": "ocr",
+  "page": 2,
+  "series": null,
+  "subject": "",
+  "topic": "",
+  "subtopic": "",
+  "flags": [
+   "symbols",
+   "math"
+  ],
+  "images": [
+   "images/APSC-Inspector-of-Statistics-2023-Statistics-Advt-04-2023/q005.webp",
+   "images/APSC-Inspector-of-Statistics-2023-Statistics-Advt-04-2023/q005-1.webp"
   ],
   "in_site": true
  },
@@ -91,7 +154,7 @@
   "answer_text": null,
   "answer_note": null,
   "answer_source": null,
-  "has_visual": false,
+  "has_visual": true,
   "text_source": "ocr",
   "page": 3,
   "series": null,
@@ -111,24 +174,146 @@
   "in_site": true
  },
  {
-  "id": "APSC-Inspector-of-Statistics-2023-Statistics-Advt-04-2023-Q012",
+  "id": "APSC-Inspector-of-Statistics-2023-Statistics-Advt-04-2023-Q007",
   "exam": "APSC-Inspector-of-Statistics",
   "cycle": "2023",
   "paper": "Statistics-Advt-04-2023",
-  "q_no": 12,
+  "q_no": 7,
   "context": null,
-  "question": "Explain the basic principles underlying\nthe construction of control charts\nbringing out the difference between\nnatural tolerance limits and speci-\nfication limits.\t4\nTwo variables X and Y have regression\nequations\n3x+2y-26=0and6x+y-31=0\nFind the mean value and the coefficient\nof correlation between X and Y.\t3\nHow can scatter diagram be used to\nobtain an idea of the extent and nature\nof correlation between two variables? 3\nT23—140/125\tINSPS/TDD/V/23",
+  "question": "(a) What do you mean by analysis of variance (ANOVA)? Discuss the effects of violations of the assumptions made in ANOVA. 5\n(b) Explain the concept of Latin square design (LSD). Elaborate on the procedure of framing its layout,",
   "options": {
-   "A": "",
-   "B": "",
-   "C": "",
-   "D": ""
+   "A": "mentioning about the application of the",
+   "B": "principles of design of experiments.",
+   "C": "Write down the model used to define an",
+   "D": "LSD, explaining the terms used. 5"
   },
   "answer": null,
   "answer_text": null,
   "answer_note": null,
   "answer_source": null,
   "has_visual": false,
+  "text_source": "ocr",
+  "page": 3,
+  "series": null,
+  "subject": "",
+  "topic": "",
+  "subtopic": "",
+  "flags": [],
+  "images": [],
+  "in_site": true
+ },
+ {
+  "id": "APSC-Inspector-of-Statistics-2023-Statistics-Advt-04-2023-Q008",
+  "exam": "APSC-Inspector-of-Statistics",
+  "cycle": "2023",
+  "paper": "Statistics-Advt-04-2023",
+  "q_no": 8,
+  "context": null,
+  "question": "(a) Write a short note on sampling biases. 3\n(b) Describe precisely the procedure for drawing a systematic sample of n units from a population of N units, when—\n(i) N = nk, k is any integer;\n(ii) N ≠ nk. : 4\n(c) Discuss the similarities of the methods of stratified random sampling and randomised block design. 3",
+  "options": {},
+  "answer": null,
+  "answer_text": null,
+  "answer_note": null,
+  "answer_source": null,
+  "has_visual": false,
+  "text_source": "ocr",
+  "page": 3,
+  "series": null,
+  "subject": "",
+  "topic": "",
+  "subtopic": "",
+  "flags": [
+   "options_incomplete",
+   "math"
+  ],
+  "images": [
+   "images/APSC-Inspector-of-Statistics-2023-Statistics-Advt-04-2023/q008.webp"
+  ],
+  "in_site": true
+ },
+ {
+  "id": "APSC-Inspector-of-Statistics-2023-Statistics-Advt-04-2023-Q009",
+  "exam": "APSC-Inspector-of-Statistics",
+  "cycle": "2023",
+  "paper": "Statistics-Advt-04-2023",
+  "q_no": 9,
+  "context": null,
+  "question": "(a) Define and describe the measures which are used for comparing\n(i) the mortality situations and (ii) the fertility situations in two different regions. 4\nT23/125 ( Turn Over )\n(b) Interpret the results NRR = 1 and NRR>1. 2\n(c) Distinguish between a complete and an abridged life table. Mention two uses of a life table. 4\n0. (a) From the following data, calculate price index numbers for the year 2005 with 1995 as base by using—\ni) Laspeyres' formula\n(ii) Paasche's formula\n(iii) Marshall-Edgeworth formula (iν) Fisher's formula : 1995 2005 Commodities Price Quantity Price Quantity A 20 8 40 6 B 50 10 60 5 C 40 15 50 15 D 20 20 20 25 Also verify that Marshall-Edgeworth index number is a good approximation to Fisher's index number. 4+1=5",
+  "options": {
+   "A": "i) What is meant by consumer price index number? State two methods of construction of this index number. 2+1=3",
+   "B": "T23/125",
+   "C": "ontinued)",
+   "D": "ii) Given that consumer price index number (CPIN) for the current year is 325. It is also given that Mr. X, who was getting a salary of 24,000 p.m. in the base year, is presently getting 43,000 p.m. in the current year. Considering the value of CPIN, state how much Mr. X should have received as extra allowance to maintain his former standard of living. 2"
+  },
+  "answer": null,
+  "answer_text": null,
+  "answer_note": null,
+  "answer_source": null,
+  "has_visual": false,
+  "text_source": "ocr",
+  "page": 3,
+  "series": null,
+  "subject": "",
+  "topic": "",
+  "subtopic": "",
+  "flags": [
+   "symbols",
+   "possibly_merged",
+   "math"
+  ],
+  "images": [
+   "images/APSC-Inspector-of-Statistics-2023-Statistics-Advt-04-2023/q009.webp",
+   "images/APSC-Inspector-of-Statistics-2023-Statistics-Advt-04-2023/q009-1.webp"
+  ],
+  "in_site": true
+ },
+ {
+  "id": "APSC-Inspector-of-Statistics-2023-Statistics-Advt-04-2023-Q011",
+  "exam": "APSC-Inspector-of-Statistics",
+  "cycle": "2023",
+  "paper": "Statistics-Advt-04-2023",
+  "q_no": 11,
+  "context": null,
+  "question": "(a) Describe briefly the components of a time series. 4\n(b) Given below are the figures of production (in thousand tonnes) of a sugar factory :",
+  "options": {
+   "A": "Year (t) : 2013 2014 2015 2016 2017 2018 2019",
+   "B": "Production (yt) : 77 88 94 85 91 98 90 (i)Fit a straight-line by the method of least squares and obtain the trend values. (ii) Find the monthly increase in production. 3+1=4",
+   "C": "Mention two merits and two demerits. of the method of moving averages for determining trend in a time series. 2",
+   "D": "T23/125 ( Turn Over )"
+  },
+  "answer": null,
+  "answer_text": null,
+  "answer_note": null,
+  "answer_source": null,
+  "has_visual": true,
+  "text_source": "ocr",
+  "page": 4,
+  "series": null,
+  "subject": "",
+  "topic": "",
+  "subtopic": "",
+  "flags": [
+   "math"
+  ],
+  "images": [
+   "images/APSC-Inspector-of-Statistics-2023-Statistics-Advt-04-2023/q011.webp"
+  ],
+  "in_site": true
+ },
+ {
+  "id": "APSC-Inspector-of-Statistics-2023-Statistics-Advt-04-2023-Q012",
+  "exam": "APSC-Inspector-of-Statistics",
+  "cycle": "2023",
+  "paper": "Statistics-Advt-04-2023",
+  "q_no": 12,
+  "context": null,
+  "question": "(a) Explain the basic principles underlying the construction of control charts bringing out the difference between natural tolerance limits and speci-fication limits. 4\n(b) Two variables X and Y have regression equations 3x+2y-26=0and6x+y-31=0 Find the mean value and the coefficient of correlation between X and Y. 3\n(c) How can scatter diagram be used to obtain an idea of the extent and nature of correlation between two variables? 3\nT23—140/125 INSPS/TDD/V/23",
+  "options": {},
+  "answer": null,
+  "answer_text": null,
+  "answer_note": null,
+  "answer_source": null,
+  "has_visual": true,
   "text_source": "ocr",
   "page": 5,
   "series": null,
@@ -137,7 +322,6 @@
   "subtopic": "",
   "flags": [
    "options_incomplete",
-   "options_repeat",
    "layout",
    "math"
   ],

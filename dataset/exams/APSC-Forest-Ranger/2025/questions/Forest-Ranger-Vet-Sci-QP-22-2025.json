@@ -1,17 +1,46 @@
 [
  {
-  "id": "APSC-Forest-Ranger-2025-Forest-Ranger-Vet-Sci-QP-22-2025-Q004",
+  "id": "APSC-Forest-Ranger-2025-Forest-Ranger-Vet-Sci-QP-22-2025-Q001",
   "exam": "APSC-Forest-Ranger",
   "cycle": "2025",
   "paper": "Forest-Ranger-Vet-Sci-QP-22-2025",
-  "q_no": 4,
+  "q_no": 1,
   "context": null,
-  "question": "Use of eraser, blade, chemical whitener fluid to rectify any response is prohibited.",
+  "question": "Name the crossbred pig variety developed by CVSc, Khanapara.",
   "options": {
-   "A": "",
-   "B": "",
-   "C": "",
-   "D": ""
+   "A": "HD-K75",
+   "B": "Rani",
+   "C": "Asha",
+   "D": "Ghungroo"
+  },
+  "answer": "A",
+  "answer_text": null,
+  "answer_note": null,
+  "answer_source": "official_provisional_key",
+  "has_visual": false,
+  "text_source": "ocr",
+  "page": 2,
+  "series": "B",
+  "subject": "",
+  "topic": "",
+  "subtopic": "",
+  "flags": [],
+  "images": [],
+  "in_site": true
+ },
+ {
+  "id": "APSC-Forest-Ranger-2025-Forest-Ranger-Vet-Sci-QP-22-2025-Q002",
+  "exam": "APSC-Forest-Ranger",
+  "cycle": "2025",
+  "paper": "Forest-Ranger-Vet-Sci-QP-22-2025",
+  "q_no": 2,
+  "context": null,
+  "question": "Landrace breed was originated from",
+  "options": {
+   "A": "England",
+   "B": "USA",
+   "C": "Denmark",
+   "D": "Ireland"
   },
   "answer": "C",
   "answer_text": null,
@@ -19,18 +48,76 @@
   "answer_source": "official_provisional_key",
   "has_visual": false,
   "text_source": "ocr",
-  "page": 1,
+  "page": 2,
+  "series": "B",
+  "subject": "",
+  "topic": "",
+  "subtopic": "",
+  "flags": [],
+  "images": [],
+  "in_site": true
+ },
+ {
+  "id": "APSC-Forest-Ranger-2025-Forest-Ranger-Vet-Sci-QP-22-2025-Q003",
+  "exam": "APSC-Forest-Ranger",
+  "cycle": "2025",
+  "paper": "Forest-Ranger-Vet-Sci-QP-22-2025",
+  "q_no": 3,
+  "context": null,
+  "question": "The segment of a chromosome affecting the trait, but not necessarily a single loci is called",
+  "options": {
+   "A": "TLò (∀)",
+   "B": "gene",
+   "C": "centromere",
+   "D": "satellite"
+  },
+  "answer": "A",
+  "answer_text": null,
+  "answer_note": null,
+  "answer_source": "official_provisional_key",
+  "has_visual": false,
+  "text_source": "ocr",
+  "page": 2,
   "series": "B",
   "subject": "",
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete",
-   "options_repeat"
+   "symbols",
+   "low_confidence"
   ],
   "images": [
-   "images/APSC-Forest-Ranger-2025-Forest-Ranger-Vet-Sci-QP-22-2025/q004.webp"
+   "images/APSC-Forest-Ranger-2025-Forest-Ranger-Vet-Sci-QP-22-2025/q003.webp"
   ],
+  "in_site": true
+ },
+ {
+  "id": "APSC-Forest-Ranger-2025-Forest-Ranger-Vet-Sci-QP-22-2025-Q004",
+  "exam": "APSC-Forest-Ranger",
+  "cycle": "2025",
+  "paper": "Forest-Ranger-Vet-Sci-QP-22-2025",
+  "q_no": 4,
+  "context": null,
+  "question": "The difference of mean phenotypic value between the offspring of\nselected parents and the whole of the parental generation before\nselection is called",
+  "options": {
+   "A": "heredity",
+   "B": "repeatability",
+   "C": "response to selection",
+   "D": "inbreeding depression"
+  },
+  "answer": "C",
+  "answer_text": null,
+  "answer_note": null,
+  "answer_source": "official_provisional_key",
+  "has_visual": false,
+  "text_source": "ocr",
+  "page": 2,
+  "series": "B",
+  "subject": "",
+  "topic": "",
+  "subtopic": "",
+  "flags": [],
+  "images": [],
   "in_site": true
  },
  {
@@ -40,12 +127,12 @@
   "paper": "Forest-Ranger-Vet-Sci-QP-22-2025",
   "q_no": 5,
   "context": null,
-  "question": "Please ensure that the Test Booklet has the required number of pages (16) and 100 questions immediately after\nopening the Booklet. In case of any discrepancy, please report the same to the Invigilator.",
+  "question": "Suckling piglets are prone to anaemia due to lack of which nutrient in sow's milk?",
   "options": {
-   "A": "",
-   "B": "",
-   "C": "",
-   "D": ""
+   "A": "Magnesium",
+   "B": "Iron",
+   "C": "Copper",
+   "D": "Selenium"
   },
   "answer": "B",
   "answer_text": null,
@@ -53,18 +140,13 @@
   "answer_source": "official_provisional_key",
   "has_visual": false,
   "text_source": "ocr",
-  "page": 1,
+  "page": 2,
   "series": "B",
   "subject": "",
   "topic": "",
   "subtopic": "",
-  "flags": [
-   "options_incomplete",
-   "options_repeat"
-  ],
-  "images": [
-   "images/APSC-Forest-Ranger-2025-Forest-Ranger-Vet-Sci-QP-22-2025/q005.webp"
-  ],
+  "flags": [],
+  "images": [],
   "in_site": true
  },
  {
@@ -74,12 +156,12 @@
   "paper": "Forest-Ranger-Vet-Sci-QP-22-2025",
   "q_no": 6,
   "context": null,
-  "question": "No candidate shall be admitted to the Examination Hall/Room 20 minutes after the commencement of the\nexamination.",
+  "question": "When was Porcine Reproductive and Respiratory Syndrome (PRRS) first reported in India?",
   "options": {
-   "A": "",
-   "B": "",
-   "C": "",
-   "D": ""
+   "A": "2005 in Assam",
+   "B": "2010 in Nagaland",
+   "C": "2013 in Mizoram",
+   "D": "2015 in Meghalaya"
   },
   "answer": "C",
   "answer_text": null,
@@ -87,18 +169,13 @@
   "answer_source": "official_provisional_key",
   "has_visual": false,
   "text_source": "ocr",
-  "page": 1,
+  "page": 2,
   "series": "B",
   "subject": "",
   "topic": "",
   "subtopic": "",
-  "flags": [
-   "options_incomplete",
-   "options_repeat"
-  ],
-  "images": [
-   "images/APSC-Forest-Ranger-2025-Forest-Ranger-Vet-Sci-QP-22-2025/q006.webp"
-  ],
+  "flags": [],
+  "images": [],
   "in_site": true
  },
  {
@@ -108,7 +185,7 @@
   "paper": "Forest-Ranger-Vet-Sci-QP-22-2025",
   "q_no": 7,
   "context": null,
-  "question": "The first outbreak of African Swine\nFever (ASF) in India was officially\nreported in which year and State?",
+  "question": "The first outbreak of African Swine Fever (ASF) in India was officially reported in which year and State?",
   "options": {
    "A": "2018 in Nagaland and Manipur",
    "B": "2019 in Meghalaya and Tripura",
@@ -137,12 +214,12 @@
   "paper": "Forest-Ranger-Vet-Sci-QP-22-2025",
   "q_no": 8,
   "context": null,
-  "question": "No Mobile Phone, Electronic Communication Device, etc., are allowed to be carried inside the Examination\nHall/Room by the candidates. Any Mobile Phone, Electronic Communication Device, etc., found in possession\nof the candidate inside the Examination Hall/Room, even if on off mode, shall be liable for confiscation.",
+  "question": "Which country dominates global pig production, accounting for about 44% of total output?",
   "options": {
-   "A": "",
-   "B": "",
-   "C": "",
-   "D": ""
+   "A": "China",
+   "B": "BUSA",
+   "C": "India",
+   "D": "Brazil"
   },
   "answer": "A",
   "answer_text": null,
@@ -150,18 +227,13 @@
   "answer_source": "official_provisional_key",
   "has_visual": false,
   "text_source": "ocr",
-  "page": 1,
+  "page": 3,
   "series": "B",
   "subject": "",
   "topic": "",
   "subtopic": "",
-  "flags": [
-   "options_incomplete",
-   "options_repeat"
-  ],
-  "images": [
-   "images/APSC-Forest-Ranger-2025-Forest-Ranger-Vet-Sci-QP-22-2025/q008.webp"
-  ],
+  "flags": [],
+  "images": [],
   "in_site": true
  },
  {
@@ -171,12 +243,12 @@
   "paper": "Forest-Ranger-Vet-Sci-QP-22-2025",
   "q_no": 9,
   "context": null,
-  "question": "No candidate shall have in his/her possession inside the Examination Hall/Room any book, notebook or loose",
+  "question": "Which mineral is essential for normal blood coagulation?",
   "options": {
-   "A": "",
-   "B": "",
-   "C": "",
-   "D": ""
+   "A": "Sodium chloride",
+   "B": "Potassium",
+   "C": "Calcium",
+   "D": "Magnesium"
   },
   "answer": "C",
   "answer_text": null,
@@ -184,18 +256,13 @@
   "answer_source": "official_provisional_key",
   "has_visual": false,
   "text_source": "ocr",
-  "page": 1,
+  "page": 3,
   "series": "B",
   "subject": "",
   "topic": "",
   "subtopic": "",
-  "flags": [
-   "options_incomplete",
-   "options_repeat"
-  ],
-  "images": [
-   "images/APSC-Forest-Ranger-2025-Forest-Ranger-Vet-Sci-QP-22-2025/q009.webp"
-  ],
+  "flags": [],
+  "images": [],
   "in_site": true
  },
  {
@@ -205,7 +272,7 @@
   "paper": "Forest-Ranger-Vet-Sci-QP-22-2025",
   "q_no": 10,
   "context": null,
-  "question": "Which of the following salts is\ncommonly used as laxative in\nveterinary practice?",
+  "question": "Which of the following salts is commonly used as laxative in veterinary practice?",
   "options": {
    "A": "Sodium chloride",
    "B": "Magnesium sulphate",
@@ -234,12 +301,12 @@
   "paper": "Forest-Ranger-Vet-Sci-QP-22-2025",
   "q_no": 11,
   "context": null,
-  "question": "This Test Booklet can be carried with you after answering the questions in the prescribed Answer-Sheet.",
+  "question": "Atropine affects the heart by",
   "options": {
-   "A": "",
-   "B": "",
-   "C": "",
-   "D": ""
+   "A": "directly stimulating SA node",
+   "B": "blocking parasympathetic activity",
+   "C": "increasing vagus nerve activity",
+   "D": "depressing conduction of AV node"
   },
   "answer": "B",
   "answer_text": null,
@@ -247,18 +314,13 @@
   "answer_source": "official_provisional_key",
   "has_visual": false,
   "text_source": "ocr",
-  "page": 1,
+  "page": 3,
   "series": "B",
   "subject": "",
   "topic": "",
   "subtopic": "",
-  "flags": [
-   "options_incomplete",
-   "options_repeat"
-  ],
-  "images": [
-   "images/APSC-Forest-Ranger-2025-Forest-Ranger-Vet-Sci-QP-22-2025/q011.webp"
-  ],
+  "flags": [],
+  "images": [],
   "in_site": true
  },
  {
@@ -268,12 +330,12 @@
   "paper": "Forest-Ranger-Vet-Sci-QP-22-2025",
   "q_no": 12,
   "context": null,
-  "question": "Noncompliance with any of the above instructions will render a candidate liable to penalty as may be\ndeemed fit.",
+  "question": "Which of the following is considered a cardiac depressant?",
   "options": {
-   "A": "",
-   "B": "",
-   "C": "",
-   "D": ""
+   "A": "Epinephrine",
+   "B": "Quinidine",
+   "C": "Digitalis",
+   "D": "tropine"
   },
   "answer": "B",
   "answer_text": null,
@@ -281,18 +343,13 @@
   "answer_source": "official_provisional_key",
   "has_visual": false,
   "text_source": "ocr",
-  "page": 1,
+  "page": 3,
   "series": "B",
   "subject": "",
   "topic": "",
   "subtopic": "",
-  "flags": [
-   "options_incomplete",
-   "options_repeat"
-  ],
-  "images": [
-   "images/APSC-Forest-Ranger-2025-Forest-Ranger-Vet-Sci-QP-22-2025/q012.webp"
-  ],
+  "flags": [],
+  "images": [],
   "in_site": true
  },
  {
@@ -302,12 +359,12 @@
   "paper": "Forest-Ranger-Vet-Sci-QP-22-2025",
   "q_no": 13,
   "context": null,
-  "question": "No rough work is to be done on the OMR Answer-Sheet. You can do the rough work on the space provided in the\nTest Booklet.\nN.B. : There will be negative marking @ O·25 per 1 (one) mark against each wrong answer.\n/72\t[ No. of Questions : 100\n1. Name the crossbred pig variety\ndeveloped by CVSc, Khanapara.\n(A) HD-K75\n(B) Rani\n(C) Asha\nGhungroo\n2. Landrace breed was originated from\n(A) England\nB USA\nDenmark\nIreland\n3. The segment of a chromosome\naffecting the trait, but not\nnecessarily a single loci is called\nTLò (∀)\ngene\n(?) centromere\nsatellite\nRF/VETS-26/72-B\n4. The difference of mean phenotypic\nvalue between the offspring of\nselected parents and the whole of\nthe parental generation before\nselection is called\n(A) heredity\n(repeatability\n(C) response to selection\n(D) inbreeding depression\n5. Suckling piglets are prone to\nanaemia due to lack of which\nnutrient in sow's milk?\n(A) Magnesium\nIron\n(?) Copper\n(D) Selenium\n6. When was Porcine Reproductive and\nRespiratory Syndrome (PRRS) first\nreported in India?\n(A) 2005 in Assam\n(B2010 in Nagaland\n(C) 2013 in Mizoram\n(D) 2015 in Meghalaya\n7. The first outbreak of African Swine\nFever (ASF) in India was officially\nreported in which year and State?\n(A) 2018 in Nagaland and Manipur\n(B) 2019 in Meghalaya and\nTripura\n(C) 2020 in Assam and Arunachal\nPradesh\n(D) 2021 in Mizoram\n8. Which country dominates global pig\nproduction, accounting for about\n44% of total output?\n(A) China\nBUSA\n(C) India\nBrazil\n9. Which mineral is essential for\nnormal blood coagulation?\n(A) Sodium chloride\n(Potassium\nCalcium\n(D) Magnesium\n10. Which of the following salts is\ncommonly used as laxative in\nveterinary practice?",
+  "question": "Excessive use of morphine in animals leads to",
   "options": {
-   "A": "Sodium chloride directly stimulating SA node blocking parasympathetic activity Epinephrine Quinidine Digitalis tropine",
-   "B": "Magnesium sulphate",
-   "C": "Calcium carbonate increasing vagus nerve activity",
-   "D": "Potassium iodine RF/VETS-26/72-B 3 11. Atropine affects the heart by depressing conduction of AV node 12. Which of the following is considered a cardiac depressant?"
+   "A": "respiratory stimulation",
+   "B": "tachypnea",
+   "C": "ronchospasm",
+   "D": "respiratory depression"
   },
   "answer": "D",
   "answer_text": null,
@@ -315,21 +372,13 @@
   "answer_source": "official_provisional_key",
   "has_visual": false,
   "text_source": "ocr",
-  "page": 1,
+  "page": 3,
   "series": "B",
   "subject": "",
   "topic": "",
   "subtopic": "",
-  "flags": [
-   "symbols"
-  ],
-  "images": [
-   "images/APSC-Forest-Ranger-2025-Forest-Ranger-Vet-Sci-QP-22-2025/q013.webp",
-   "images/APSC-Forest-Ranger-2025-Forest-Ranger-Vet-Sci-QP-22-2025/q013-1.webp",
-   "images/APSC-Forest-Ranger-2025-Forest-Ranger-Vet-Sci-QP-22-2025/q013-2.webp",
-   "images/APSC-Forest-Ranger-2025-Forest-Ranger-Vet-Sci-QP-22-2025/q013-3.webp",
-   "images/APSC-Forest-Ranger-2025-Forest-Ranger-Vet-Sci-QP-22-2025/q013-4.webp"
-  ],
+  "flags": [],
+  "images": [],
   "in_site": true
  },
  {
@@ -339,7 +388,7 @@
   "paper": "Forest-Ranger-Vet-Sci-QP-22-2025",
   "q_no": 14,
   "context": null,
-  "question": "Which drug is often used as a\nvasopressor in shock therapy?",
+  "question": "Which drug is often used as a vasopressor in shock therapy?",
   "options": {
    "A": "Epinephrine",
    "B": "Atropine",
@@ -368,7 +417,7 @@
   "paper": "Forest-Ranger-Vet-Sci-QP-22-2025",
   "q_no": 15,
   "context": null,
-  "question": "The main danger of using chloroform\nas an anaesthetic in animals is",
+  "question": "The main danger of using chloroform as an anaesthetic in animals is",
   "options": {
    "A": "hypoglycaemia",
    "B": "cardiac depression and arrhythmia",
@@ -397,7 +446,7 @@
   "paper": "Forest-Ranger-Vet-Sci-QP-22-2025",
   "q_no": 16,
   "context": null,
-  "question": "Which type of bone is primarily\nresponsible for enclosing cavities\ncontaining marrow?",
+  "question": "Which type of bone is primarily responsible for enclosing cavities containing marrow?",
   "options": {
    "A": "Long bone",
    "B": "Short bone",
@@ -426,7 +475,7 @@
   "paper": "Forest-Ranger-Vet-Sci-QP-22-2025",
   "q_no": 17,
   "context": null,
-  "question": "The main structural protein of bone\nmatrix is",
+  "question": "The main structural protein of bone matrix is",
   "options": {
    "A": "actin",
    "B": "keratin",
@@ -455,12 +504,12 @@
   "paper": "Forest-Ranger-Vet-Sci-QP-22-2025",
   "q_no": 18,
   "context": null,
-  "question": "Which type of muscle is involuntary\nand non-striated?\nSkeletal\nSmooth\nCardiac\nMixed",
+  "question": "Which type of muscle is involuntary and non-striated?",
   "options": {
-   "A": "",
-   "B": "",
-   "C": "",
-   "D": ""
+   "A": "Skeletal",
+   "B": "Smooth",
+   "C": "Cardiac",
+   "D": "Mixed"
   },
   "answer": "B",
   "answer_text": null,
@@ -473,13 +522,8 @@
   "subject": "",
   "topic": "",
   "subtopic": "",
-  "flags": [
-   "options_incomplete",
-   "options_repeat"
-  ],
-  "images": [
-   "images/APSC-Forest-Ranger-2025-Forest-Ranger-Vet-Sci-QP-22-2025/q018.webp"
-  ],
+  "flags": [],
+  "images": [],
   "in_site": true
  },
  {
@@ -489,7 +533,7 @@
   "paper": "Forest-Ranger-Vet-Sci-QP-22-2025",
   "q_no": 19,
   "context": null,
-  "question": "The myelin sheath in the peripheral\nnervous system is formed by",
+  "question": "The myelin sheath in the peripheral nervous system is formed by",
   "options": {
    "A": "oligodendrocytes",
    "B": "Schwann cells",
@@ -547,7 +591,7 @@
   "paper": "Forest-Ranger-Vet-Sci-QP-22-2025",
   "q_no": 21,
   "context": null,
-  "question": "The primary site of gas exchange in\nthe lungs is the",
+  "question": "The primary site of gas exchange in the lungs is the",
   "options": {
    "A": "bronchi",
    "B": "bronchiole",
@@ -576,12 +620,12 @@
   "paper": "Forest-Ranger-Vet-Sci-QP-22-2025",
   "q_no": 22,
   "context": null,
-  "question": "The hormone that regulates\nmetabolic rate in animals is\ninsulin\ncortisol\nadrenaline\nthyroxine",
+  "question": "The hormone that regulates metabolic rate in animals is",
   "options": {
-   "A": "",
-   "B": "",
-   "C": "",
-   "D": ""
+   "A": "insulin",
+   "B": "cortisol",
+   "C": "adrenaline",
+   "D": "thyroxine"
   },
   "answer": "D",
   "answer_text": null,
@@ -594,13 +638,8 @@
   "subject": "",
   "topic": "",
   "subtopic": "",
-  "flags": [
-   "options_incomplete",
-   "options_repeat"
-  ],
-  "images": [
-   "images/APSC-Forest-Ranger-2025-Forest-Ranger-Vet-Sci-QP-22-2025/q022.webp"
-  ],
+  "flags": [],
+  "images": [],
   "in_site": true
  },
  {
@@ -610,7 +649,7 @@
   "paper": "Forest-Ranger-Vet-Sci-QP-22-2025",
   "q_no": 23,
   "context": null,
-  "question": "Which of the following is an example\nof killed vaccine?",
+  "question": "Which of the following is an example of killed vaccine?",
   "options": {
    "A": "Rinderpest vaccine (Lapinized)",
    "B": "Foot-and-mouth disease",
@@ -639,12 +678,12 @@
   "paper": "Forest-Ranger-Vet-Sci-QP-22-2025",
   "q_no": 24,
   "context": null,
-  "question": "The most effective disinfectant\nagainst anthrax spore is\nformalin\n5% sodium hydroxide\ncarbolic acid\nhydrogen peroxide",
+  "question": "The most effective disinfectant against anthrax spore is",
   "options": {
-   "A": "",
-   "B": "",
-   "C": "",
-   "D": ""
+   "A": "formalin",
+   "B": "5% sodium hydroxide",
+   "C": "carbolic acid",
+   "D": "hydrogen peroxide"
   },
   "answer": "B",
   "answer_text": null,
@@ -657,13 +696,8 @@
   "subject": "",
   "topic": "",
   "subtopic": "",
-  "flags": [
-   "options_incomplete",
-   "options_repeat"
-  ],
-  "images": [
-   "images/APSC-Forest-Ranger-2025-Forest-Ranger-Vet-Sci-QP-22-2025/q024.webp"
-  ],
+  "flags": [],
+  "images": [],
   "in_site": true
  },
  {
@@ -673,12 +707,12 @@
   "paper": "Forest-Ranger-Vet-Sci-QP-22-2025",
   "q_no": 25,
   "context": null,
-  "question": "Brucellosis in cattle is primarily\ntransmitted by\nbiting insects\n(inhalation\ningestion of contaminated\nfeed/water\ncontacts with aborted\nmaterials",
+  "question": "Brucellosis in cattle is primarily transmitted by",
   "options": {
-   "A": "",
-   "B": "",
-   "C": "",
-   "D": ""
+   "A": "biting insects",
+   "B": "inhalation",
+   "C": "ingestion of contaminated feed/water",
+   "D": "contacts with aborted materials"
   },
   "answer": "D",
   "answer_text": null,
@@ -691,13 +725,8 @@
   "subject": "",
   "topic": "",
   "subtopic": "",
-  "flags": [
-   "options_incomplete",
-   "options_repeat"
-  ],
-  "images": [
-   "images/APSC-Forest-Ranger-2025-Forest-Ranger-Vet-Sci-QP-22-2025/q025.webp"
-  ],
+  "flags": [],
+  "images": [],
   "in_site": true
  },
  {
@@ -707,7 +736,7 @@
   "paper": "Forest-Ranger-Vet-Sci-QP-22-2025",
   "q_no": 26,
   "context": null,
-  "question": "The first disease to be eradicated\nglobally by vaccination is",
+  "question": "The first disease to be eradicated globally by vaccination is",
   "options": {
    "A": "foot-and-mouth disease",
    "B": "smallpox",
@@ -736,7 +765,7 @@
   "paper": "Forest-Ranger-Vet-Sci-QP-22-2025",
   "q_no": 27,
   "context": null,
-  "question": "The intermediate host of Fasciola\ngigantica is",
+  "question": "The intermediate host of Fasciola gigantica is",
   "options": {
    "A": "housefly",
    "B": "snail",
@@ -765,7 +794,7 @@
   "paper": "Forest-Ranger-Vet-Sci-QP-22-2025",
   "q_no": 28,
   "context": null,
-  "question": "The best method of eradicating\nbovine tuberculosis from herds is",
+  "question": "The best method of eradicating bovine tuberculosis from herds is",
   "options": {
    "A": "antibiotic treatment",
    "B": "vaccination",
@@ -794,7 +823,7 @@
   "paper": "Forest-Ranger-Vet-Sci-QP-22-2025",
   "q_no": 29,
   "context": null,
-  "question": "Jugular venous distension in bovine\nis commonly associated with",
+  "question": "Jugular venous distension in bovine is commonly associated with",
   "options": {
    "A": "hypocalcaemia",
    "B": "right-sided heart failure",
@@ -823,12 +852,12 @@
   "paper": "Forest-Ranger-Vet-Sci-QP-22-2025",
   "q_no": 30,
   "context": null,
-  "question": "The normal urine pH of cattle is\n46\n6-7\n7-8\n8-9",
+  "question": "The normal urine pH of cattle is",
   "options": {
-   "A": "",
-   "B": "",
-   "C": "",
-   "D": ""
+   "A": "46",
+   "B": "6-7",
+   "C": "7-8",
+   "D": "8-9"
   },
   "answer": "D",
   "answer_text": null,
@@ -842,12 +871,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete",
-   "options_repeat"
+   "math"
   ],
-  "images": [
-   "images/APSC-Forest-Ranger-2025-Forest-Ranger-Vet-Sci-QP-22-2025/q030.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -857,7 +883,7 @@
   "paper": "Forest-Ranger-Vet-Sci-QP-22-2025",
   "q_no": 31,
   "context": null,
-  "question": "Sexed semen technology enables for\nproduction of offspring with",
+  "question": "Sexed semen technology enables for production of offspring with",
   "options": {
    "A": "desired sex",
    "B": "sex not known",
@@ -886,7 +912,7 @@
   "paper": "Forest-Ranger-Vet-Sci-QP-22-2025",
   "q_no": 32,
   "context": null,
-  "question": "In Japanese encephalitis disease, the\nhost of the virus is",
+  "question": "In Japanese encephalitis disease, the host of the virus is",
   "options": {
    "A": "cattle",
    "B": "sheep",
@@ -915,7 +941,7 @@
   "paper": "Forest-Ranger-Vet-Sci-QP-22-2025",
   "q_no": 33,
   "context": null,
-  "question": "Classical Swine Fever (CSF) is\ncaused by RNA virus whereas the\ncausative agent of African Swine\nFever (ASF) is",
+  "question": "Classical Swine Fever (CSF) is caused by RNA virus whereas the causative agent of African Swine Fever (ASF) is",
   "options": {
    "A": "bacteria",
    "B": "DNA virus",
@@ -944,7 +970,7 @@
   "paper": "Forest-Ranger-Vet-Sci-QP-22-2025",
   "q_no": 34,
   "context": null,
-  "question": "The pH of rumen content varies\nbetween 5. 8 to 6. 8 and the\ntemperature of rumen content is\naround",
+  "question": "The pH of rumen content varies between 5.8 to 6.8 and the temperature of rumen content is around",
   "options": {
    "A": "39",
    "B": "38 °F",
@@ -973,11 +999,11 @@
   "paper": "Forest-Ranger-Vet-Sci-QP-22-2025",
   "q_no": 35,
   "context": null,
-  "question": "The optimum pH of good quality\nsilage is",
+  "question": "The optimum pH of good quality silage is",
   "options": {
    "A": "2",
    "B": "3",
-   "C": "3. 5 to 4-2",
+   "C": "3.5 to 4-2",
    "D": "6"
   },
   "answer": "C",
@@ -1002,7 +1028,7 @@
   "paper": "Forest-Ranger-Vet-Sci-QP-22-2025",
   "q_no": 36,
   "context": null,
-  "question": "The name of the grass which can\nwithstand prolonged waterlogging is",
+  "question": "The name of the grass which can withstand prolonged waterlogging is",
   "options": {
    "A": "berseem",
    "B": "Guinea",
@@ -1031,7 +1057,7 @@
   "paper": "Forest-Ranger-Vet-Sci-QP-22-2025",
   "q_no": 37,
   "context": null,
-  "question": "Pica in cattle is caused due to the\ndeficiency of",
+  "question": "Pica in cattle is caused due to the deficiency of",
   "options": {
    "A": "calcium",
    "B": "phosphorus",
@@ -1065,7 +1091,7 @@
    "A": "caponization",
    "B": "castration",
    "C": "spaying",
-   "D": "debudding"
+   "D": "ebudding"
   },
   "answer": "C",
   "answer_text": null,
@@ -1118,7 +1144,7 @@
   "paper": "Forest-Ranger-Vet-Sci-QP-22-2025",
   "q_no": 40,
   "context": null,
-  "question": "In a newborn suckling calf, the\nfunctional compartment of stomach\nis",
+  "question": "In a newborn suckling calf, the functional compartment of stomach is",
   "options": {
    "A": "rumen",
    "B": "reticulum",
@@ -1147,7 +1173,7 @@
   "paper": "Forest-Ranger-Vet-Sci-QP-22-2025",
   "q_no": 41,
   "context": null,
-  "question": "The number of molars in the entire\nlife of an Asian elephant is",
+  "question": "The number of molars in the entire life of an Asian elephant is",
   "options": {
    "A": "six",
    "B": "four",
@@ -1176,12 +1202,12 @@
   "paper": "Forest-Ranger-Vet-Sci-QP-22-2025",
   "q_no": 42,
   "context": null,
-  "question": "Measly pork' refers to the presence\nof larval stage of\nTaenia solium\n(B)Paramphistomum\nTrichuris sp.\nStrongyloides",
+  "question": "Measly pork' refers to the presence of larval stage of",
   "options": {
-   "A": "",
-   "B": "",
-   "C": "",
-   "D": ""
+   "A": "Taenia solium",
+   "B": "Paramphistomum",
+   "C": "Trichuris sp.",
+   "D": "Strongyloides"
   },
   "answer": "A",
   "answer_text": null,
@@ -1194,13 +1220,8 @@
   "subject": "",
   "topic": "",
   "subtopic": "",
-  "flags": [
-   "options_incomplete",
-   "options_repeat"
-  ],
-  "images": [
-   "images/APSC-Forest-Ranger-2025-Forest-Ranger-Vet-Sci-QP-22-2025/q042.webp"
-  ],
+  "flags": [],
+  "images": [],
   "in_site": true
  },
  {
@@ -1210,7 +1231,7 @@
   "paper": "Forest-Ranger-Vet-Sci-QP-22-2025",
   "q_no": 43,
   "context": null,
-  "question": "The drug of choice for fascioliasis in\ncattle is",
+  "question": "The drug of choice for fascioliasis in cattle is",
   "options": {
    "A": "ivermectin",
    "B": "triclabendazole",
@@ -1239,7 +1260,7 @@
   "paper": "Forest-Ranger-Vet-Sci-QP-22-2025",
   "q_no": 44,
   "context": null,
-  "question": "The colostrum must be fed to the\nnewborns as it contains",
+  "question": "The colostrum must be fed to the newborns as it contains",
   "options": {
    "A": "albumin",
    "B": "fat",
@@ -1268,7 +1289,7 @@
   "paper": "Forest-Ranger-Vet-Sci-QP-22-2025",
   "q_no": 45,
   "context": null,
-  "question": "The optimum time for artificial\ninsemination of a cow is",
+  "question": "The optimum time for artificial insemination of a cow is",
   "options": {
    "A": "early heat",
    "B": "Bmid heat",
@@ -1297,7 +1318,7 @@
   "paper": "Forest-Ranger-Vet-Sci-QP-22-2025",
   "q_no": 46,
   "context": null,
-  "question": "The ideal dry period of cows should\nbe",
+  "question": "The ideal dry period of cows should be",
   "options": {
    "A": "6065 days",
    "B": "90-100 days",
@@ -1326,7 +1347,7 @@
   "paper": "Forest-Ranger-Vet-Sci-QP-22-2025",
   "q_no": 47,
   "context": null,
-  "question": "The mineral essential for synthesis of\nvitamin B12 is",
+  "question": "The mineral essential for synthesis of vitamin B12 is",
   "options": {
    "A": "calcium",
    "B": "cobalt",
@@ -1355,12 +1376,12 @@
   "paper": "Forest-Ranger-Vet-Sci-QP-22-2025",
   "q_no": 48,
   "context": null,
-  "question": "A cereal grain containing\nprovitamin A is\nrice\nwheat\nyellow maize\nragi",
+  "question": "A cereal grain containing provitamin A is",
   "options": {
-   "A": "",
-   "B": "",
-   "C": "",
-   "D": ""
+   "A": "rice",
+   "B": "wheat",
+   "C": "yellow maize",
+   "D": "ragi"
   },
   "answer": "C",
   "answer_text": null,
@@ -1373,13 +1394,8 @@
   "subject": "",
   "topic": "",
   "subtopic": "",
-  "flags": [
-   "options_incomplete",
-   "options_repeat"
-  ],
-  "images": [
-   "images/APSC-Forest-Ranger-2025-Forest-Ranger-Vet-Sci-QP-22-2025/q048.webp"
-  ],
+  "flags": [],
+  "images": [],
   "in_site": true
  },
  {
@@ -1389,7 +1405,7 @@
   "paper": "Forest-Ranger-Vet-Sci-QP-22-2025",
   "q_no": 49,
   "context": null,
-  "question": "In which of the following species the\nplacenta is of diffused type?",
+  "question": "In which of the following species the placenta is of diffused type?",
   "options": {
    "A": "Cow",
    "B": "Sheep",
@@ -1418,12 +1434,12 @@
   "paper": "Forest-Ranger-Vet-Sci-QP-22-2025",
   "q_no": 50,
   "context": null,
-  "question": "Manah' is a breed of\nbuffalo in Assam\npig\nsheep\ncattle",
+  "question": "Manah' is a breed of",
   "options": {
-   "A": "",
-   "B": "",
-   "C": "",
-   "D": ""
+   "A": "buffalo in Assam",
+   "B": "pig",
+   "C": "sheep",
+   "D": "cattle"
   },
   "answer": "A",
   "answer_text": null,
@@ -1436,13 +1452,8 @@
   "subject": "",
   "topic": "",
   "subtopic": "",
-  "flags": [
-   "options_incomplete",
-   "options_repeat"
-  ],
-  "images": [
-   "images/APSC-Forest-Ranger-2025-Forest-Ranger-Vet-Sci-QP-22-2025/q050.webp"
-  ],
+  "flags": [],
+  "images": [],
   "in_site": true
  },
  {
@@ -1452,12 +1463,12 @@
   "paper": "Forest-Ranger-Vet-Sci-QP-22-2025",
   "q_no": 51,
   "context": null,
-  "question": "The uterus is bipartite in\ncow\newe\nmare\nll of the above",
+  "question": "The uterus is bipartite in",
   "options": {
-   "A": "",
-   "B": "",
-   "C": "",
-   "D": ""
+   "A": "cow",
+   "B": "ewe",
+   "C": "mare",
+   "D": "ll of the above"
   },
   "answer": "D",
   "answer_text": null,
@@ -1470,13 +1481,8 @@
   "subject": "",
   "topic": "",
   "subtopic": "",
-  "flags": [
-   "options_incomplete",
-   "options_repeat"
-  ],
-  "images": [
-   "images/APSC-Forest-Ranger-2025-Forest-Ranger-Vet-Sci-QP-22-2025/q051.webp"
-  ],
+  "flags": [],
+  "images": [],
   "in_site": true
  },
  {
@@ -1515,7 +1521,7 @@
   "paper": "Forest-Ranger-Vet-Sci-QP-22-2025",
   "q_no": 53,
   "context": null,
-  "question": "The corpus luteum (CL) regression is\nmainly caused by",
+  "question": "The corpus luteum (CL) regression is mainly caused by",
   "options": {
    "A": "decreased secretion of LH",
    "B": "decreased secretion of prolactin",
@@ -1544,13 +1550,8 @@
   "paper": "Forest-Ranger-Vet-Sci-QP-22-2025",
   "q_no": 54,
   "context": null,
-  "question": "The percentage of methane in rumen\nis",
-  "options": {
-   "A": "20 to 25",
-   "B": "25 to 28",
-   "C": "30 to 40",
-   "D": ""
-  },
+  "question": "The percentage of methane in rumen is\n() 20 to 25\n25 to 28\nC) 30 to 40",
+  "options": {},
   "answer": "C",
   "answer_text": null,
   "answer_note": null,
@@ -1577,12 +1578,12 @@
   "paper": "Forest-Ranger-Vet-Sci-QP-22-2025",
   "q_no": 55,
   "context": null,
-  "question": "Which poultry disease is self-\nlimiting in nature?\nFowl pox\nAscariasis\nCoccidiosis\nNone of the above",
+  "question": "Which poultry disease is self-limiting in nature?",
   "options": {
-   "A": "",
-   "B": "",
-   "C": "",
-   "D": ""
+   "A": "Fowl pox",
+   "B": "Ascariasis",
+   "C": "Coccidiosis",
+   "D": "None of the above"
   },
   "answer": "A",
   "answer_text": null,
@@ -1595,13 +1596,8 @@
   "subject": "",
   "topic": "",
   "subtopic": "",
-  "flags": [
-   "options_incomplete",
-   "options_repeat"
-  ],
-  "images": [
-   "images/APSC-Forest-Ranger-2025-Forest-Ranger-Vet-Sci-QP-22-2025/q055.webp"
-  ],
+  "flags": [],
+  "images": [],
   "in_site": true
  },
  {
@@ -1611,7 +1607,7 @@
   "paper": "Forest-Ranger-Vet-Sci-QP-22-2025",
   "q_no": 56,
   "context": null,
-  "question": "The function of juxtaglomerular\napparatus is",
+  "question": "The function of juxtaglomerular apparatus is",
   "options": {
    "A": "salt balance",
    "B": "erythropoiesis",
@@ -1640,7 +1636,7 @@
   "paper": "Forest-Ranger-Vet-Sci-QP-22-2025",
   "q_no": 57,
   "context": null,
-  "question": "In ruminant, the absorption of water\ntakes place in",
+  "question": "In ruminant, the absorption of water takes place in",
   "options": {
    "A": "rumen",
    "B": "reticulum",
@@ -1698,7 +1694,7 @@
   "paper": "Forest-Ranger-Vet-Sci-QP-22-2025",
   "q_no": 59,
   "context": null,
-  "question": "Which of the following animals has\nshortest gestation period?",
+  "question": "Which of the following animals has shortest gestation period?",
   "options": {
    "A": "Pig",
    "B": "Goat",
@@ -1727,7 +1723,7 @@
   "paper": "Forest-Ranger-Vet-Sci-QP-22-2025",
   "q_no": 60,
   "context": null,
-  "question": "Koch's blue bodies in bovine\ntheileriosis are found in",
+  "question": "Koch's blue bodies in bovine theileriosis are found in",
   "options": {
    "A": "RBC",
    "B": "monocytes",
@@ -1785,12 +1781,12 @@
   "paper": "Forest-Ranger-Vet-Sci-QP-22-2025",
   "q_no": 62,
   "context": null,
-  "question": "Babesiosis is a haemoprotozoan\ndisease and drug of choice for its\ntreatment is",
+  "question": "Babesiosis is a haemoprotozoan disease and drug of choice for its treatment is",
   "options": {
-   "A": "diminazene aceturate and",
+   "A": "diminazene aceturate",
    "B": "imidocarb",
    "C": "albendazole",
-   "D": "Both"
+   "D": "Both (A) and (B)"
   },
   "answer": "D",
   "answer_text": null,
@@ -1814,7 +1810,7 @@
   "paper": "Forest-Ranger-Vet-Sci-QP-22-2025",
   "q_no": 63,
   "context": null,
-  "question": "Pathognomonic lesion of Classical\nSwine Fever on necropsy is",
+  "question": "Pathognomonic lesion of Classical Swine Fever on necropsy is",
   "options": {
    "A": "haemorrhages from eyes",
    "B": "button ulcer in intestine",
@@ -1843,7 +1839,7 @@
   "paper": "Forest-Ranger-Vet-Sci-QP-22-2025",
   "q_no": 64,
   "context": null,
-  "question": "African Swine Fever (ASF) is a highly\ncontagious viral disease of swine\nand only approach for its\ncontainment is",
+  "question": "African Swine Fever (ASF) is a highly contagious viral disease of swine and only approach for its containment is",
   "options": {
    "A": "vaccination",
    "B": "antibiotic",
@@ -1872,7 +1868,7 @@
   "paper": "Forest-Ranger-Vet-Sci-QP-22-2025",
   "q_no": 65,
   "context": null,
-  "question": "Thawing of frozen semen straw\nshould be carried out at",
+  "question": "Thawing of frozen semen straw should be carried out at",
   "options": {
    "A": "37 °C for 30 seconds",
    "B": "35 °C for 20 seconds",
@@ -1901,7 +1897,7 @@
   "paper": "Forest-Ranger-Vet-Sci-QP-22-2025",
   "q_no": 66,
   "context": null,
-  "question": "Thickened, softened, misshaped\nbones, worn out enamel, softening\nand breaking of teeth, teeth cavities\nand swollen gums are the toxicity\nindication of",
+  "question": "Thickened, softened, misshaped bones, worn out enamel, softening and breaking of teeth, teeth cavities and swollen gums are the toxicity indication of",
   "options": {
    "A": "selenium",
    "B": "molybdenum",
@@ -1930,7 +1926,7 @@
   "paper": "Forest-Ranger-Vet-Sci-QP-22-2025",
   "q_no": 67,
   "context": null,
-  "question": "The average daily feed intake of a\nlaying hen is",
+  "question": "The average daily feed intake of a laying hen is",
   "options": {
    "A": "80 gm",
    "B": "110 gm",
@@ -1959,12 +1955,12 @@
   "paper": "Forest-Ranger-Vet-Sci-QP-22-2025",
   "q_no": 68,
   "context": null,
-  "question": "Which of the following is a blood-\nforming mineral?\nIodine\nZinc\nIron\nManganese",
+  "question": "Which of the following is a blood-forming mineral?",
   "options": {
-   "A": "",
-   "B": "",
-   "C": "",
-   "D": ""
+   "A": "Iodine",
+   "B": "Zinc",
+   "C": "Iron",
+   "D": "Manganese"
   },
   "answer": "C",
   "answer_text": null,
@@ -1977,13 +1973,8 @@
   "subject": "",
   "topic": "",
   "subtopic": "",
-  "flags": [
-   "options_incomplete",
-   "options_repeat"
-  ],
-  "images": [
-   "images/APSC-Forest-Ranger-2025-Forest-Ranger-Vet-Sci-QP-22-2025/q068.webp"
-  ],
+  "flags": [],
+  "images": [],
   "in_site": true
  },
  {
@@ -1993,12 +1984,12 @@
   "paper": "Forest-Ranger-Vet-Sci-QP-22-2025",
   "q_no": 69,
   "context": null,
-  "question": "The capacity of stomach is minimum\nin relation to the body in\ndog\ncat\nsheep\n(horse",
+  "question": "The capacity of stomach is minimum in relation to the body in",
   "options": {
-   "A": "",
-   "B": "",
-   "C": "",
-   "D": ""
+   "A": "dog",
+   "B": "cat",
+   "C": "sheep",
+   "D": "horse"
   },
   "answer": "D",
   "answer_text": null,
@@ -2011,13 +2002,8 @@
   "subject": "",
   "topic": "",
   "subtopic": "",
-  "flags": [
-   "options_incomplete",
-   "options_repeat"
-  ],
-  "images": [
-   "images/APSC-Forest-Ranger-2025-Forest-Ranger-Vet-Sci-QP-22-2025/q069.webp"
-  ],
+  "flags": [],
+  "images": [],
   "in_site": true
  },
  {
@@ -2027,7 +2013,7 @@
   "paper": "Forest-Ranger-Vet-Sci-QP-22-2025",
   "q_no": 70,
   "context": null,
-  "question": "Which of the following in horse foot\nis not weight-bearing?",
+  "question": "Which of the following in horse foot is not weight-bearing?",
   "options": {
    "A": "Wall",
    "B": "Frog",
@@ -2114,7 +2100,7 @@
   "paper": "Forest-Ranger-Vet-Sci-QP-22-2025",
   "q_no": 73,
   "context": null,
-  "question": "Grass tetany in cows is caused by\nthe deficiency of",
+  "question": "Grass tetany in cows is caused by the deficiency of",
   "options": {
    "A": "manganese",
    "B": "magnesium",
@@ -2143,7 +2129,7 @@
   "paper": "Forest-Ranger-Vet-Sci-QP-22-2025",
   "q_no": 74,
   "context": null,
-  "question": "An example of gaseous anaesthetic\nagent is",
+  "question": "An example of gaseous anaesthetic agent is",
   "options": {
    "A": "isoflurane",
    "B": "ether",
@@ -2172,7 +2158,7 @@
   "paper": "Forest-Ranger-Vet-Sci-QP-22-2025",
   "q_no": 75,
   "context": null,
-  "question": "Which of the following is known as\ncoffin bone in horses?",
+  "question": "Which of the following is known as coffin bone in horses?",
   "options": {
    "A": "Splint bone",
    "B": "1st phalanx",
@@ -2201,12 +2187,12 @@
   "paper": "Forest-Ranger-Vet-Sci-QP-22-2025",
   "q_no": 76,
   "context": null,
-  "question": "The joint between metacarpus and\n1st phalanx in cow is known as\n(navicular joint\n(pastern joint\nfetlock joint\ncarpal joint",
+  "question": "The joint between metacarpus and 1st phalanx in cow is known as",
   "options": {
-   "A": "",
-   "B": "",
-   "C": "",
-   "D": ""
+   "A": "navicular joint",
+   "B": "pastern joint",
+   "C": "fetlock joint",
+   "D": "carpal joint"
   },
   "answer": "C",
   "answer_text": null,
@@ -2219,13 +2205,8 @@
   "subject": "",
   "topic": "",
   "subtopic": "",
-  "flags": [
-   "options_incomplete",
-   "options_repeat"
-  ],
-  "images": [
-   "images/APSC-Forest-Ranger-2025-Forest-Ranger-Vet-Sci-QP-22-2025/q076.webp"
-  ],
+  "flags": [],
+  "images": [],
   "in_site": true
  },
  {
@@ -2235,7 +2216,7 @@
   "paper": "Forest-Ranger-Vet-Sci-QP-22-2025",
   "q_no": 77,
   "context": null,
-  "question": "How many permanent teeth are\nthere in pigs?",
+  "question": "How many permanent teeth are there in pigs?",
   "options": {
    "A": "32",
    "B": "36",
@@ -2264,7 +2245,7 @@
   "paper": "Forest-Ranger-Vet-Sci-QP-22-2025",
   "q_no": 78,
   "context": null,
-  "question": "Which salivary gland is known as\nsubmaxillary salivary gland?",
+  "question": "Which salivary gland is known as submaxillary salivary gland?",
   "options": {
    "A": "Parotid",
    "B": "Mandibular",
@@ -2293,7 +2274,7 @@
   "paper": "Forest-Ranger-Vet-Sci-QP-22-2025",
   "q_no": 79,
   "context": null,
-  "question": "Antidiuretic hormone is also known\nas",
+  "question": "Antidiuretic hormone is also known as",
   "options": {
    "A": "calcitonin",
    "B": "oxytocin",
@@ -2322,7 +2303,7 @@
   "paper": "Forest-Ranger-Vet-Sci-QP-22-2025",
   "q_no": 80,
   "context": null,
-  "question": "The hormone that prepares the\nuterus for acceptance of fertilized\novum or embryo is",
+  "question": "The hormone that prepares the uterus for acceptance of fertilized ovum or embryo is",
   "options": {
    "A": "estrogen",
    "B": "progesterone",
@@ -2351,7 +2332,7 @@
   "paper": "Forest-Ranger-Vet-Sci-QP-22-2025",
   "q_no": 81,
   "context": null,
-  "question": "A lethal genetic condition, mostly\nreported in Jersey and Angus\ncattle, where the lower jaw of male\ncalf is shorter than the upper jaw is\ncalled",
+  "question": "A lethal genetic condition, mostly reported in Jersey and Angus cattle, where the lower jaw of male calf is shorter than the upper jaw is called",
   "options": {
    "A": "Achondroplasia",
    "B": "Bulldog Head",
@@ -2380,7 +2361,7 @@
   "paper": "Forest-Ranger-Vet-Sci-QP-22-2025",
   "q_no": 82,
   "context": null,
-  "question": "How does application of hot\nfomentation influence maturation\nof abscess?",
+  "question": "How does application of hot fomentation influence maturation of abscess?",
   "options": {
    "A": "Hasten",
    "B": "Delay",
@@ -2438,7 +2419,7 @@
   "paper": "Forest-Ranger-Vet-Sci-QP-22-2025",
   "q_no": 84,
   "context": null,
-  "question": "Name the incomplete fracture from\nthe following.",
+  "question": "Name the incomplete fracture from the following.",
   "options": {
    "A": "Greenstick fracture",
    "B": "Splintered fracture",
@@ -2467,12 +2448,12 @@
   "paper": "Forest-Ranger-Vet-Sci-QP-22-2025",
   "q_no": 85,
   "context": null,
-  "question": "Major regulatory proteins associated\nwith skeletal muscle are\ntroponin and tropomyosin\nalpha-actinin and beta-actinin\nBoth\tand\nNone of the above",
+  "question": "Major regulatory proteins associated with skeletal muscle are",
   "options": {
-   "A": "",
-   "B": "",
-   "C": "",
-   "D": ""
+   "A": "troponin and tropomyosin",
+   "B": "alpha-actinin and beta-actinin",
+   "C": "Both (A) and (B)",
+   "D": "None of the above"
   },
   "answer": "C",
   "answer_text": null,
@@ -2485,13 +2466,8 @@
   "subject": "",
   "topic": "",
   "subtopic": "",
-  "flags": [
-   "options_incomplete",
-   "options_repeat"
-  ],
-  "images": [
-   "images/APSC-Forest-Ranger-2025-Forest-Ranger-Vet-Sci-QP-22-2025/q085.webp"
-  ],
+  "flags": [],
+  "images": [],
   "in_site": true
  },
  {
@@ -2501,12 +2477,12 @@
   "paper": "Forest-Ranger-Vet-Sci-QP-22-2025",
   "q_no": 86,
   "context": null,
-  "question": "Holding of carcasses or meat at\nrefrigeration temperatures for\nextended periods following initial\nchilling is called\nageing\n(conditioning\nBoth and\nNone of the above",
+  "question": "Holding of carcasses or meat at refrigeration temperatures for extended periods following initial chilling is called",
   "options": {
-   "A": "",
-   "B": "",
-   "C": "",
-   "D": ""
+   "A": "ageing",
+   "B": "onditioning",
+   "C": "Both (A) and (B)",
+   "D": "None of the above"
   },
   "answer": "C",
   "answer_text": null,
@@ -2519,13 +2495,8 @@
   "subject": "",
   "topic": "",
   "subtopic": "",
-  "flags": [
-   "options_incomplete",
-   "options_repeat"
-  ],
-  "images": [
-   "images/APSC-Forest-Ranger-2025-Forest-Ranger-Vet-Sci-QP-22-2025/q086.webp"
-  ],
+  "flags": [],
+  "images": [],
   "in_site": true
  },
  {
@@ -2535,7 +2506,7 @@
   "paper": "Forest-Ranger-Vet-Sci-QP-22-2025",
   "q_no": 87,
   "context": null,
-  "question": "Drug of choice for ascariasis in\npuppies is",
+  "question": "Drug of choice for ascariasis in puppies is",
   "options": {
    "A": "piperazine citrate",
    "B": "albendazole",
@@ -2564,7 +2535,7 @@
   "paper": "Forest-Ranger-Vet-Sci-QP-22-2025",
   "q_no": 88,
   "context": null,
-  "question": "Drug of choice for treatment of\npasteurellosis in pig is",
+  "question": "Drug of choice for treatment of pasteurellosis in pig is",
   "options": {
    "A": "sulfademidine",
    "B": "oxytetracycline",
@@ -2593,7 +2564,7 @@
   "paper": "Forest-Ranger-Vet-Sci-QP-22-2025",
   "q_no": 89,
   "context": null,
-  "question": "The amount of_ _directly affects\nthe juiciness of meat.",
+  "question": "The amount of_ _directly affects the juiciness of meat.",
   "options": {
    "A": "intermuscular fat",
    "B": "intramuscular fat",
@@ -2622,12 +2593,12 @@
   "paper": "Forest-Ranger-Vet-Sci-QP-22-2025",
   "q_no": 90,
   "context": null,
-  "question": "Whiskers and black spots are some\nof the visible signs of meat spoilage.\nThese signs are attributed to growth\nof which type of microorganism?\nBacteria\nParasite\nMold\nVirus\nRF/VETS26/72-B",
+  "question": "Whiskers and black spots are some of the visible signs of meat spoilage. These signs are attributed to growth of which type of microorganism?",
   "options": {
-   "A": "",
-   "B": "",
-   "C": "",
-   "D": ""
+   "A": "Bacteria",
+   "B": "Parasite",
+   "C": "Mold",
+   "D": "Virus"
   },
   "answer": "C",
   "answer_text": null,
@@ -2640,13 +2611,8 @@
   "subject": "",
   "topic": "",
   "subtopic": "",
-  "flags": [
-   "options_incomplete",
-   "options_repeat"
-  ],
-  "images": [
-   "images/APSC-Forest-Ranger-2025-Forest-Ranger-Vet-Sci-QP-22-2025/q090.webp"
-  ],
+  "flags": [],
+  "images": [],
   "in_site": true
  },
  {
@@ -2656,7 +2622,7 @@
   "paper": "Forest-Ranger-Vet-Sci-QP-22-2025",
   "q_no": 91,
   "context": null,
-  "question": "Name the muscle present in hind\nlimb of cattle.",
+  "question": "Name the muscle present in hind limb of cattle.",
   "options": {
    "A": "Biceps femoris",
    "B": "Semimembranosus",
@@ -2685,7 +2651,7 @@
   "paper": "Forest-Ranger-Vet-Sci-QP-22-2025",
   "q_no": 92,
   "context": null,
-  "question": "Peroneal tenotomy in horse is also\nknown as",
+  "question": "Peroneal tenotomy in horse is also known as",
   "options": {
    "A": "Boccar's tenotomy",
    "B": "Stensen's operation",
@@ -2714,12 +2680,12 @@
   "paper": "Forest-Ranger-Vet-Sci-QP-22-2025",
   "q_no": 93,
   "context": null,
-  "question": "Total milk production in India (in\nmillion tons)is\n239. 30\n188·50\n292. 60\n108·20",
+  "question": "Total milk production in India (in million tons)is",
   "options": {
-   "A": "",
-   "B": "",
-   "C": "",
-   "D": ""
+   "A": "239.30",
+   "B": "188·50",
+   "C": "292.60",
+   "D": "108·20"
   },
   "answer": "A",
   "answer_text": null,
@@ -2732,13 +2698,8 @@
   "subject": "",
   "topic": "",
   "subtopic": "",
-  "flags": [
-   "options_incomplete",
-   "options_repeat"
-  ],
-  "images": [
-   "images/APSC-Forest-Ranger-2025-Forest-Ranger-Vet-Sci-QP-22-2025/q093.webp"
-  ],
+  "flags": [],
+  "images": [],
   "in_site": true
  },
  {
@@ -2748,7 +2709,7 @@
   "paper": "Forest-Ranger-Vet-Sci-QP-22-2025",
   "q_no": 94,
   "context": null,
-  "question": "First synthetic cattle breed registered\nin India is",
+  "question": "First synthetic cattle breed registered in India is",
   "options": {
    "A": "Lakhimi",
    "B": "Frieswal",
@@ -2777,7 +2738,7 @@
   "paper": "Forest-Ranger-Vet-Sci-QP-22-2025",
   "q_no": 95,
   "context": null,
-  "question": "Which of the following is not an\nindigenous cattle breed of\nRajasthan?",
+  "question": "Which of the following is not an indigenous cattle breed of Rajasthan?",
   "options": {
    "A": "Sanchori",
    "B": "Rathi",
@@ -2806,7 +2767,7 @@
   "paper": "Forest-Ranger-Vet-Sci-QP-22-2025",
   "q_no": 96,
   "context": null,
-  "question": "Home tract of pig breed 'Karkambi'\nis in",
+  "question": "Home tract of pig breed 'Karkambi' is in",
   "options": {
    "A": "Assam",
    "B": "Meghalaya",
@@ -2835,7 +2796,7 @@
   "paper": "Forest-Ranger-Vet-Sci-QP-22-2025",
   "q_no": 97,
   "context": null,
-  "question": "The World Veterinary Day' is\ncelebrated on",
+  "question": "The World Veterinary Day' is celebrated on",
   "options": {
    "A": "last Saturday of April",
    "B": "27th April",
@@ -2864,7 +2825,7 @@
   "paper": "Forest-Ranger-Vet-Sci-QP-22-2025",
   "q_no": 98,
   "context": null,
-  "question": "The headquarters of the World\nOrganization of Animal Health is\nlocated in",
+  "question": "The headquarters of the World Organization of Animal Health is located in",
   "options": {
    "A": "Lyon",
    "B": "Paris",
@@ -2893,7 +2854,7 @@
   "paper": "Forest-Ranger-Vet-Sci-QP-22-2025",
   "q_no": 99,
   "context": null,
-  "question": "The only veterinarian receiving Nobel\nPrize is",
+  "question": "The only veterinarian receiving Nobel Prize is",
   "options": {
    "A": "Dr. Martin J. Fettman",
    "B": "Dr. Claude Bourgelat",
@@ -2922,12 +2883,12 @@
   "paper": "Forest-Ranger-Vet-Sci-QP-22-2025",
   "q_no": 100,
   "context": null,
-  "question": "ICAR-National Research Center on\npig is located at",
+  "question": "ICAR-National Research Center on pig is located at",
   "options": {
    "A": "Umiam, Meghalaya",
-   "B": "Dirang, Arunachal Pradesh",
-   "C": "Jharnapani, Nagaland",
-   "D": "Rani, Assam SEAL RF/VETS-26/72-B 16 26T—35×4"
+   "B": "Dirang, Arunachal Pradesh () Jharnapani, Nagaland",
+   "C": "Rani, Assam",
+   "D": "RF/VETS-26/72-B 16 26T—35×4"
   },
   "answer": "D",
   "answer_text": null,

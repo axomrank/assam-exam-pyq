@@ -6,12 +6,12 @@
   "paper": "Paper-II-Part-II-Mathematics-AAO-APDCL",
   "q_no": 1,
   "context": null,
-  "question": "+12+13+.+150\nis divided by 15, is",
+  "question": "Let |z| ≥ Re (z) for a complex number z = x + iy. The equality occurs if",
   "options": {
-   "A": "1",
-   "B": "3",
-   "C": "6",
-   "D": "9 99. How many generators are there in the cyclic group of order 10? (A) 1 (B) 2"
+   "A": "z is real and x ≥ 0",
+   "B": "z is real and x < 0",
+   "C": "z is imaginary and x > 0",
+   "D": "None of the above"
   },
   "answer": "A",
   "answer_text": null,
@@ -19,12 +19,77 @@
   "answer_source": "official_provisional_key",
   "has_visual": false,
   "text_source": "ocr",
-  "page": 15,
+  "page": 2,
   "series": "A",
   "subject": "",
   "topic": "",
   "subtopic": "",
-  "flags": [],
+  "flags": [
+   "math"
+  ],
+  "images": [],
+  "in_site": true
+ },
+ {
+  "id": "APSC-APDCL-Assistant-Accounts-Officer-2024-Paper-II-Part-II-Mathematics-AAO-APDCL-Q002",
+  "exam": "APSC-APDCL-Assistant-Accounts-Officer",
+  "cycle": "2024",
+  "paper": "Paper-II-Part-II-Mathematics-AAO-APDCL",
+  "q_no": 2,
+  "context": null,
+  "question": "If the ratio of z-i is purely z-1 imaginary, where z is any complex number, then z lies on a circle whose centre is the point",
+  "options": {
+   "A": "1 +i 1 12 $\\sqrt2 }$",
+   "B": "1 1 2 $\\sqrt2}$",
+   "C": "?+ 2",
+   "D": "I2 1|"
+  },
+  "answer": "C",
+  "answer_text": null,
+  "answer_note": null,
+  "answer_source": "official_provisional_key",
+  "has_visual": false,
+  "text_source": "ocr",
+  "page": 2,
+  "series": "A",
+  "subject": "",
+  "topic": "",
+  "subtopic": "",
+  "flags": [
+   "symbols"
+  ],
+  "images": [],
+  "in_site": true
+ },
+ {
+  "id": "APSC-APDCL-Assistant-Accounts-Officer-2024-Paper-II-Part-II-Mathematics-AAO-APDCL-Q003",
+  "exam": "APSC-APDCL-Assistant-Accounts-Officer",
+  "cycle": "2024",
+  "paper": "Paper-II-Part-II-Mathematics-AAO-APDCL",
+  "q_no": 3,
+  "context": null,
+  "question": "The roots of the equation $x 3-3x^{2+kx+3=0 arein AP. Then the value of k is",
+  "options": {
+   "A": "1",
+   "B": "2",
+   "C": "- 2",
+   "D": "-1"
+  },
+  "answer": "D",
+  "answer_text": null,
+  "answer_note": null,
+  "answer_source": "official_provisional_key",
+  "has_visual": false,
+  "text_source": "ocr",
+  "page": 2,
+  "series": "A",
+  "subject": "",
+  "topic": "",
+  "subtopic": "",
+  "flags": [
+   "symbols",
+   "math"
+  ],
   "images": [],
   "in_site": true
  },
@@ -35,12 +100,12 @@
   "paper": "Paper-II-Part-II-Mathematics-AAO-APDCL",
   "q_no": 4,
   "context": null,
-  "question": "The example shown above is the only correct method of answering.\nUse of eraser, blade, chemical whitener fluid to rectify any response is prohibited.\nee b ee\ts q pb se be e e e\nBooklet. Students can attend questions of any one subject-Accountancy or Statistics or Mathematics.",
+  "question": "Let A be a matrix, where 4 2 6 -1 A = 10 3 9 16 4 12 15",
   "options": {
-   "A": "",
-   "B": "",
-   "C": "",
-   "D": ""
+   "A": "Find the rank of the matrix A.",
+   "B": "1",
+   "C": "3",
+   "D": "4"
   },
   "answer": "B",
   "answer_text": null,
@@ -48,18 +113,46 @@
   "answer_source": "official_provisional_key",
   "has_visual": false,
   "text_source": "ocr",
-  "page": 1,
+  "page": 2,
   "series": "A",
   "subject": "",
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete",
-   "options_repeat"
+   "math"
   ],
-  "images": [
-   "images/APSC-APDCL-Assistant-Accounts-Officer-2024-Paper-II-Part-II-Mathematics-AAO-APDCL/q004.webp"
+  "images": [],
+  "in_site": true
+ },
+ {
+  "id": "APSC-APDCL-Assistant-Accounts-Officer-2024-Paper-II-Part-II-Mathematics-AAO-APDCL-Q005",
+  "exam": "APSC-APDCL-Assistant-Accounts-Officer",
+  "cycle": "2024",
+  "paper": "Paper-II-Part-II-Mathematics-AAO-APDCL",
+  "q_no": 5,
+  "context": null,
+  "question": "If A is a square matrix such that A^2 = A, then (I + A)3 - 7A is equal to",
+  "options": {
+   "A": "I",
+   "B": "BA",
+   "C": "I-A",
+   "D": "3A"
+  },
+  "answer": "A",
+  "answer_text": null,
+  "answer_note": null,
+  "answer_source": "official_provisional_key",
+  "has_visual": false,
+  "text_source": "ocr",
+  "page": 2,
+  "series": "A",
+  "subject": "",
+  "topic": "",
+  "subtopic": "",
+  "flags": [
+   "math"
   ],
+  "images": [],
   "in_site": true
  },
  {
@@ -69,12 +162,12 @@
   "paper": "Paper-II-Part-II-Mathematics-AAO-APDCL",
   "q_no": 6,
   "context": null,
-  "question": "In case of any discrepancy, please report the same to the Invigilator.\nNo candidate shall be admitted to the Examination Hall/Room 20 minutes after the commencement of the",
+  "question": "Let A be a square matrix of order 3 × 3. Then |kA| is equal to",
   "options": {
-   "A": "",
-   "B": "",
-   "C": "",
-   "D": ""
+   "A": "|A|",
+   "B": "2|A|",
+   "C": "k{3}|A|",
+   "D": "2|A|"
   },
   "answer": "C",
   "answer_text": null,
@@ -82,14 +175,14 @@
   "answer_source": "official_provisional_key",
   "has_visual": false,
   "text_source": "ocr",
-  "page": 1,
+  "page": 2,
   "series": "A",
   "subject": "",
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete",
-   "options_repeat"
+   "options_repeat",
+   "symbols"
   ],
   "images": [
    "images/APSC-APDCL-Assistant-Accounts-Officer-2024-Paper-II-Part-II-Mathematics-AAO-APDCL/q006.webp"
@@ -103,12 +196,12 @@
   "paper": "Paper-II-Part-II-Mathematics-AAO-APDCL",
   "q_no": 7,
   "context": null,
-  "question": "examination.\nNo candidate shall leave the Examination Hall/Room without prior permission of the Supervisor/ Invigilator. No\ncandidate shall be permitted to hand over his/her Answer-Sheet and leave the Examination Hall/Room before",
+  "question": "If P, Q, R, Sare (1, 2, 5), (- 2, 1, 3),",
   "options": {
-   "A": "",
-   "B": "",
-   "C": "",
-   "D": ""
+   "A": ",4,2),(2,1,-4) respectively, then the projection of PQ on RS is",
+   "B": "2/7",
+   "C": "\\sqrt5/",
+   "D": "3 JOC[ P.T.O."
   },
   "answer": "C",
   "answer_text": null,
@@ -116,14 +209,14 @@
   "answer_source": "official_provisional_key",
   "has_visual": false,
   "text_source": "ocr",
-  "page": 1,
+  "page": 2,
   "series": "A",
   "subject": "",
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete",
-   "options_repeat"
+   "symbols",
+   "match_unverified"
   ],
   "images": [
    "images/APSC-APDCL-Assistant-Accounts-Officer-2024-Paper-II-Part-II-Mathematics-AAO-APDCL/q007.webp"
@@ -137,12 +230,12 @@
   "paper": "Paper-II-Part-II-Mathematics-AAO-APDCL",
   "q_no": 8,
   "context": null,
-  "question": "expiry of the full time allotted for each paper.\nNo Mobile Phone, Electronic Communication Device, etc., are allowed to be carried inside the Examination\nHall/Room by the candidates. Any Mobile Phone, Electronic Communication Device, etc., found in possession",
+  "question": "Let the vectors a and b be such that |à|= 3 and |b|= $\\sqr2 }$ Then ax b is a unit vector if the angle between a and b is",
   "options": {
-   "A": "",
-   "B": "",
-   "C": "",
-   "D": ""
+   "A": "π/6",
+   "B": "π/4",
+   "C": "π/3",
+   "D": "π/2"
   },
   "answer": "B",
   "answer_text": null,
@@ -150,18 +243,16 @@
   "answer_source": "official_provisional_key",
   "has_visual": false,
   "text_source": "ocr",
-  "page": 1,
+  "page": 3,
   "series": "A",
   "subject": "",
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete",
-   "options_repeat"
+   "symbols",
+   "math"
   ],
-  "images": [
-   "images/APSC-APDCL-Assistant-Accounts-Officer-2024-Paper-II-Part-II-Mathematics-AAO-APDCL/q008.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -171,12 +262,12 @@
   "paper": "Paper-II-Part-II-Mathematics-AAO-APDCL",
   "q_no": 9,
   "context": null,
-  "question": "of the candidate inside the Examination Hall/Room, even if on off mode, shall be liable for confiscation.\nNo candidate shall have in his/her possession inside the Examination Hall/Room any book, notebook or loose\npaper, except his/her Admission Certificate and other connected papers permitted by the Commission.\nany other candidate, or permit his/her own paper to be copied, or give, or attempt to give, or obtain, or attempt",
+  "question": "If the vectors 2i-j+, i+2j-3 and 3i + aj + 5k are coplanar, then the value of the constant a is",
   "options": {
-   "A": "",
-   "B": "",
-   "C": "",
-   "D": ""
+   "A": "-2",
+   "B": "3",
+   "C": "-4",
+   "D": "4"
   },
   "answer": "C",
   "answer_text": null,
@@ -184,139 +275,28 @@
   "answer_source": "official_provisional_key",
   "has_visual": false,
   "text_source": "ocr",
-  "page": 1,
+  "page": 3,
   "series": "A",
   "subject": "",
   "topic": "",
   "subtopic": "",
-  "flags": [
-   "options_incomplete",
-   "options_repeat"
-  ],
-  "images": [
-   "images/APSC-APDCL-Assistant-Accounts-Officer-2024-Paper-II-Part-II-Mathematics-AAO-APDCL/q009.webp"
-  ],
+  "flags": [],
+  "images": [],
   "in_site": true
  },
  {
-  "id": "APSC-APDCL-Assistant-Accounts-Officer-2024-Paper-II-Part-II-Mathematics-AAO-APDCL-Q011",
+  "id": "APSC-APDCL-Assistant-Accounts-Officer-2024-Paper-II-Part-II-Mathematics-AAO-APDCL-Q010",
   "exam": "APSC-APDCL-Assistant-Accounts-Officer",
   "cycle": "2024",
   "paper": "Paper-II-Part-II-Mathematics-AAO-APDCL",
-  "q_no": 11,
+  "q_no": 10,
   "context": null,
-  "question": "to obtain irregular assistance of any kind.",
+  "question": "The angle between the lines $x^{2}+xy-6y^{2}= 0 is",
   "options": {
-   "A": "",
-   "B": "",
-   "C": "",
-   "D": ""
-  },
-  "answer": "B",
-  "answer_text": null,
-  "answer_note": null,
-  "answer_source": "official_provisional_key",
-  "has_visual": false,
-  "text_source": "ocr",
-  "page": 1,
-  "series": "A",
-  "subject": "",
-  "topic": "",
-  "subtopic": "",
-  "flags": [
-   "options_incomplete",
-   "options_repeat"
-  ],
-  "images": [
-   "images/APSC-APDCL-Assistant-Accounts-Officer-2024-Paper-II-Part-II-Mathematics-AAO-APDCL/q011.webp"
-  ],
-  "in_site": true
- },
- {
-  "id": "APSC-APDCL-Assistant-Accounts-Officer-2024-Paper-II-Part-II-Mathematics-AAO-APDCL-Q012",
-  "exam": "APSC-APDCL-Assistant-Accounts-Officer",
-  "cycle": "2024",
-  "paper": "Paper-II-Part-II-Mathematics-AAO-APDCL",
-  "q_no": 12,
-  "context": null,
-  "question": "This Test Booklet can be carried with you after answering the questions in the prescribed Answer-Sheet.\nNoncompliance with any of the above instructions will render a candidate liable to penalty as may be",
-  "options": {
-   "A": "",
-   "B": "",
-   "C": "",
-   "D": ""
-  },
-  "answer": "A",
-  "answer_text": null,
-  "answer_note": null,
-  "answer_source": "official_provisional_key",
-  "has_visual": false,
-  "text_source": "ocr",
-  "page": 1,
-  "series": "A",
-  "subject": "",
-  "topic": "",
-  "subtopic": "",
-  "flags": [
-   "options_incomplete",
-   "options_repeat"
-  ],
-  "images": [
-   "images/APSC-APDCL-Assistant-Accounts-Officer-2024-Paper-II-Part-II-Mathematics-AAO-APDCL/q012.webp"
-  ],
-  "in_site": true
- },
- {
-  "id": "APSC-APDCL-Assistant-Accounts-Officer-2024-Paper-II-Part-II-Mathematics-AAO-APDCL-Q013",
-  "exam": "APSC-APDCL-Assistant-Accounts-Officer",
-  "cycle": "2024",
-  "paper": "Paper-II-Part-II-Mathematics-AAO-APDCL",
-  "q_no": 13,
-  "context": null,
-  "question": "deemed fit.\nNo rough work is to be done on the OMR Answer-Sheet. You can do the rough work on the space provided in the\nTest Booklet.\nN.B. : There will be negative marking @ O·25 per 1 (one) mark against each wrong answer.\n/202\t[ No. of Questions : 100\n1. Let |z| ≥ Re (z) for a complex number\nz = x + iy. The equality occurs if\n(A) z is real and x ≥ 0\n(z is real and x < 0\n()z is imaginary and x > 0\n()None of the above\n2. If the ratio of z-i is purely\nz-1\nimaginary, where z is any complex\nnumber, then z lies on a circle\nwhose centre is the point\n1 1\n(A) 12 +i\n$\\sqrt2 }$\n1 1\n(B)\n2 $\\sqrt2}$\n(C) ?+\n(D) I2 1|\n3. The roots of the equation\n$x 3-3x^{2+kx+3=0 arein AP.\nThen the value of k is\n(A) 1\n(B) 2\n(C)- (C)- 2\n()-1\nAAO/APDCL/P-II/202-A\nOR\nMATHEMATICS\n4. Let A be a matrix, where\n4 2 6 -1\nA =\n10 3 9 7\n16 4 12 15\nFind the rank of the matrix A.\n(A) 1\n(C) 3\n(D) 4\n5. If A is a square matrix such that\nA^2 = A, then (I + A)3 - 7A is equal to\n(A) I\nBA\nC)I-A\n3A\n6. Let A be a square matrix of order\n3 × 3. Then |kA| is equal to\n(A) (A)\n(2|A|\n)k{3}|A|\n2|A|\n7. If P, Q, R, Sare (1, 2, 5), (- 2, 1, 3),\n(,4,2),(2,1,-4) respectively,\nthen the projection of PQ on RS is\n(A) 2/7\n)\\sqrt5/\n(?) 3\n8. Let the vectors a and b be such\nthat |à|= 3 and |b|= $\\sqr2 }$\nThen\nax b is a unit vector if the angle\nbetween a and b is\n(A) π/6\n(B)π/4 (B)π/4\n(?) π/3\n()π/2\n9. If the vectors 2i-j+, i+2j-3\nand 3i + aj + 5k are coplanar, then\nthe value of the constant a is",
-  "options": {
-   "A": "-2 75° 120° 125° 135° 11. The least positive integral value of n, for which cos π/4 sin π/4 n -sin π/4 cos π/4 is an identity matrix, is 4 e-2nπ",
-   "B": "3 8)16 AAO/APDCL/P-II/202-A 40 12. The eigenvalues of the matrix 8 -6 2 -6 7 -4 2 -4 3 are e-(4n +1)π",
-   "C": "-4 0,3, 15 0,2,17)- 1, 3, 9 (-1, -3,12. The value of i is e-(4n-1)π/8 ()e−(4n + 1)π/2",
-   "D": "4 10. The angle between the lines $x^{2}+xy-6y^{2}= 0 is"
-  },
-  "answer": "D",
-  "answer_text": null,
-  "answer_note": null,
-  "answer_source": "official_provisional_key",
-  "has_visual": false,
-  "text_source": "ocr",
-  "page": 1,
-  "series": "A",
-  "subject": "",
-  "topic": "",
-  "subtopic": "",
-  "flags": [
-   "symbols",
-   "math"
-  ],
-  "images": [
-   "images/APSC-APDCL-Assistant-Accounts-Officer-2024-Paper-II-Part-II-Mathematics-AAO-APDCL/q013.webp",
-   "images/APSC-APDCL-Assistant-Accounts-Officer-2024-Paper-II-Part-II-Mathematics-AAO-APDCL/q013-1.webp",
-   "images/APSC-APDCL-Assistant-Accounts-Officer-2024-Paper-II-Part-II-Mathematics-AAO-APDCL/q013-2.webp",
-   "images/APSC-APDCL-Assistant-Accounts-Officer-2024-Paper-II-Part-II-Mathematics-AAO-APDCL/q013-3.webp",
-   "images/APSC-APDCL-Assistant-Accounts-Officer-2024-Paper-II-Part-II-Mathematics-AAO-APDCL/q013-4.webp"
-  ],
-  "in_site": true
- },
- {
-  "id": "APSC-APDCL-Assistant-Accounts-Officer-2024-Paper-II-Part-II-Mathematics-AAO-APDCL-Q014",
-  "exam": "APSC-APDCL-Assistant-Accounts-Officer",
-  "cycle": "2024",
-  "paper": "Paper-II-Part-II-Mathematics-AAO-APDCL",
-  "q_no": 14,
-  "context": null,
-  "question": "The value of (1 +)6 + (1−)6 is\n)2i-6\n(2-2 cos (π /4)\n8 cos (2π / 3)\n16 cos (3π /2)",
-  "options": {
-   "A": "",
-   "B": "",
-   "C": "",
-   "D": ""
+   "A": "75°",
+   "B": "120°",
+   "C": "125°",
+   "D": "135°"
   },
   "answer": "D",
   "answer_text": null,
@@ -330,9 +310,101 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete",
-   "options_repeat",
-   "symbols"
+   "symbols",
+   "math"
+  ],
+  "images": [],
+  "in_site": true
+ },
+ {
+  "id": "APSC-APDCL-Assistant-Accounts-Officer-2024-Paper-II-Part-II-Mathematics-AAO-APDCL-Q011",
+  "exam": "APSC-APDCL-Assistant-Accounts-Officer",
+  "cycle": "2024",
+  "paper": "Paper-II-Part-II-Mathematics-AAO-APDCL",
+  "q_no": 11,
+  "context": null,
+  "question": "The least positive integral value of n, for which cos π/4 sin π/4 n -sin π/4 cos π/4",
+  "options": {
+   "A": "is an identity matrix, is",
+   "B": "4",
+   "C": "8",
+   "D": "16"
+  },
+  "answer": "B",
+  "answer_text": null,
+  "answer_note": null,
+  "answer_source": "official_provisional_key",
+  "has_visual": false,
+  "text_source": "ocr",
+  "page": 3,
+  "series": "A",
+  "subject": "",
+  "topic": "",
+  "subtopic": "",
+  "flags": [],
+  "images": [],
+  "in_site": true
+ },
+ {
+  "id": "APSC-APDCL-Assistant-Accounts-Officer-2024-Paper-II-Part-II-Mathematics-AAO-APDCL-Q012",
+  "exam": "APSC-APDCL-Assistant-Accounts-Officer",
+  "cycle": "2024",
+  "paper": "Paper-II-Part-II-Mathematics-AAO-APDCL",
+  "q_no": 12,
+  "context": null,
+  "question": "The eigenvalues of the matrix 8 -6 2 -6 7 -4 2 -4 3\nare ) 0,3, 15 0,2,17 )- 1, 3, 9 (-1, -3,12\n. The value of i is",
+  "options": {
+   "A": "e-2nπ",
+   "B": "e-(4n +1)π",
+   "C": "e-(4n-1)π/8",
+   "D": "e−(4n + 1)π/2"
+  },
+  "answer": "A",
+  "answer_text": null,
+  "answer_note": null,
+  "answer_source": "official_provisional_key",
+  "has_visual": false,
+  "text_source": "ocr",
+  "page": 3,
+  "series": "A",
+  "subject": "",
+  "topic": "",
+  "subtopic": "",
+  "flags": [
+   "symbols",
+   "math"
+  ],
+  "images": [],
+  "in_site": true
+ },
+ {
+  "id": "APSC-APDCL-Assistant-Accounts-Officer-2024-Paper-II-Part-II-Mathematics-AAO-APDCL-Q014",
+  "exam": "APSC-APDCL-Assistant-Accounts-Officer",
+  "cycle": "2024",
+  "paper": "Paper-II-Part-II-Mathematics-AAO-APDCL",
+  "q_no": 14,
+  "context": null,
+  "question": "The value of (1 + )6 + (1−)6 is",
+  "options": {
+   "A": "2i-6",
+   "B": "2-2 cos (π /4)",
+   "C": "8 cos (2π / 3)",
+   "D": "16 cos (3π /2)"
+  },
+  "answer": "D",
+  "answer_text": null,
+  "answer_note": null,
+  "answer_source": "official_provisional_key",
+  "has_visual": false,
+  "text_source": "ocr",
+  "page": 3,
+  "series": "A",
+  "subject": "",
+  "topic": "",
+  "subtopic": "",
+  "flags": [
+   "symbols",
+   "low_confidence"
   ],
   "images": [
    "images/APSC-APDCL-Assistant-Accounts-Officer-2024-Paper-II-Part-II-Mathematics-AAO-APDCL/q014.webp"
@@ -346,12 +418,12 @@
   "paper": "Paper-II-Part-II-Mathematics-AAO-APDCL",
   "q_no": 15,
   "context": null,
-  "question": "If a and b are real numbers, then the\nvalue of\nsin {i log ((a-ib\na+ib\nis\n(A)$ab/(a^{2}+b^{2)}$\n(2ab/(a{2 +b{2)\nC)ab/(a^{2}-b^{2}$\n(2ab/(a^{2-b^{2)",
+  "question": "If a and b are real numbers, then the value of sin {i log ( (a-ib a+ib is",
   "options": {
-   "A": "",
-   "B": "",
-   "C": "",
-   "D": ""
+   "A": "$ab/(a^{2}+b^{2)}$",
+   "B": "2ab/(a{2 +b{2)",
+   "C": "ab/(a^{2}-b^{2}$",
+   "D": "2ab/(a^{2-b^{2)"
   },
   "answer": "B",
   "answer_text": null,
@@ -365,9 +437,8 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete",
-   "options_repeat",
-   "symbols"
+   "symbols",
+   "low_confidence"
   ],
   "images": [
    "images/APSC-APDCL-Assistant-Accounts-Officer-2024-Paper-II-Part-II-Mathematics-AAO-APDCL/q015.webp"
@@ -381,12 +452,12 @@
   "paper": "Paper-II-Part-II-Mathematics-AAO-APDCL",
   "q_no": 16,
   "context": null,
-  "question": "If α is a multiple root of order 3 of\nthe equation x 4 + bx^{2 +cx +d = 0,\nthen the value of α is",
+  "question": "If α is a multiple root of order 3 of the equation x 4 + bx^{2 +cx +d = 0, then the value of α is",
   "options": {
    "A": "0",
-   "B": "(B4b/(27c)",
+   "B": "4b/(27c)",
    "C": "- 8d /(3c)",
-   "D": "(8d/(9b)"
+   "D": "8d/(9b)"
   },
   "answer": "C",
   "answer_text": null,
@@ -403,9 +474,7 @@
    "symbols",
    "math"
   ],
-  "images": [
-   "images/APSC-APDCL-Assistant-Accounts-Officer-2024-Paper-II-Part-II-Mathematics-AAO-APDCL/q016.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -415,7 +484,7 @@
   "paper": "Paper-II-Part-II-Mathematics-AAO-APDCL",
   "q_no": 17,
   "context": null,
-  "question": "If 1+i is a root of the equation\nx4 +x{2-2x+6= 0, then find the\nother roots.",
+  "question": "If 1+i is a root of the equation x4 +x{2-2x+6= 0, then find the other roots.",
   "options": {
    "A": "1-i-1 ±i√\\sq2}$",
    "B": "1-i,1±i√\\sq2$",
@@ -435,7 +504,8 @@
   "subtopic": "",
   "flags": [
    "symbols",
-   "math"
+   "math",
+   "low_confidence"
   ],
   "images": [
    "images/APSC-APDCL-Assistant-Accounts-Officer-2024-Paper-II-Part-II-Mathematics-AAO-APDCL/q017.webp"
@@ -449,10 +519,10 @@
   "paper": "Paper-II-Part-II-Mathematics-AAO-APDCL",
   "q_no": 18,
   "context": null,
-  "question": "If α, β, γ are the roots of the\nequation 0 = +xb +zxd +εx\nwhere q≠ 1, then the value\nof tan-1 α + tan-1β+ tan-1γ in\nradian is",
+  "question": "If α, β, γ are the roots of the equation 0 = +xb +zxd +εx where q≠ 1, then the value of tan-1 α + tan-1β+ tan-1γ in radian is",
   "options": {
    "A": "0",
-   "B": "Bπ/4",
+   "B": "π/4",
    "C": "3π/2",
    "D": "nπ"
   },
@@ -471,9 +541,7 @@
    "symbols",
    "math"
   ],
-  "images": [
-   "images/APSC-APDCL-Assistant-Accounts-Officer-2024-Paper-II-Part-II-Mathematics-AAO-APDCL/q018.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -483,12 +551,12 @@
   "paper": "Paper-II-Part-II-Mathematics-AAO-APDCL",
   "q_no": 19,
   "context": null,
-  "question": "The congruence x + 50= 39 (mod 7)\npossesses",
+  "question": "The congruence x + 50= 39 (mod 7) possesses",
   "options": {
    "A": "one solution",
    "B": "two solutions",
    "C": "many solutions",
-   "D": "no solution AAO/APDCL/P-II/202-A 41"
+   "D": "no solution"
   },
   "answer": "C",
   "answer_text": null,
@@ -504,9 +572,7 @@
   "flags": [
    "math"
   ],
-  "images": [
-   "images/APSC-APDCL-Assistant-Accounts-Officer-2024-Paper-II-Part-II-Mathematics-AAO-APDCL/q019.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -519,7 +585,7 @@
   "question": "If p is prime, then",
   "options": {
    "A": "[p- 1+p = 0(mod p)",
-   "B": "(|p-1+1= 0(modp)",
+   "B": "|p-1+1= 0(modp)",
    "C": "[p+1 + 1 = 0(mod p)",
    "D": "[p +1= 0(mod p)"
   },
@@ -537,9 +603,7 @@
   "flags": [
    "math"
   ],
-  "images": [
-   "images/APSC-APDCL-Assistant-Accounts-Officer-2024-Paper-II-Part-II-Mathematics-AAO-APDCL/q020.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -549,7 +613,7 @@
   "paper": "Paper-II-Part-II-Mathematics-AAO-APDCL",
   "q_no": 21,
   "context": null,
-  "question": "The number of complex roots of the\nequation x 6+x^4 +x^²2 ++3= 0 is",
+  "question": "The number of complex roots of the equation x 6+x^4 +x^²2 ++3= 0 is",
   "options": {
    "A": "2",
    "B": "4",
@@ -570,9 +634,7 @@
   "flags": [
    "math"
   ],
-  "images": [
-   "images/APSC-APDCL-Assistant-Accounts-Officer-2024-Paper-II-Part-II-Mathematics-AAO-APDCL/q021.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -582,7 +644,7 @@
   "paper": "Paper-II-Part-II-Mathematics-AAO-APDCL",
   "q_no": 22,
   "context": null,
-  "question": "The rank of the matrix\n1 2 3 0\n2 4 3 2\n3 2 1 3\n687 5\nis",
+  "question": "The rank of the matrix 1 2 3 0 2 4 3 2 3 2 1 3 687 5 is",
   "options": {
    "A": "1",
    "B": "2",
@@ -611,12 +673,12 @@
   "paper": "Paper-II-Part-II-Mathematics-AAO-APDCL",
   "q_no": 23,
   "context": null,
-  "question": "For what value of the parameter λ\nwill the following equations fail to\nhave unique solution?\n3x-y +λ z = 1$\n2+y+z=2\nx+2y-λz=-1\nA)λ =-7/2\nλ =-6\nλ =-2/3\nNone of the above",
+  "question": "For what value of the parameter λ will the following equations fail to have unique solution? 3x-y +λ z = 1$ 2+y+z=2 x+2y-λz=-1",
   "options": {
-   "A": "",
-   "B": "",
-   "C": "",
-   "D": ""
+   "A": "λ =-7/2",
+   "B": "λ =-6",
+   "C": "λ =-2/3",
+   "D": "None of the above"
   },
   "answer": "A",
   "answer_text": null,
@@ -630,14 +692,10 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete",
-   "options_repeat",
    "symbols",
    "math"
   ],
-  "images": [
-   "images/APSC-APDCL-Assistant-Accounts-Officer-2024-Paper-II-Part-II-Mathematics-AAO-APDCL/q023.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -647,12 +705,12 @@
   "paper": "Paper-II-Part-II-Mathematics-AAO-APDCL",
   "q_no": 24,
   "context": null,
-  "question": "If α is the characteristic root of a\nnon-singular matrix A, then one of\nthe characteristic roots of adj A is\n1/α\n(B)α/|A|\n|A|/α\n(D)α|A|",
+  "question": "If α is the characteristic root of a non-singular matrix A, then one of the characteristic roots of adj A is",
   "options": {
-   "A": "",
-   "B": "",
-   "C": "",
-   "D": ""
+   "A": "1/α",
+   "B": "α/|A|",
+   "C": "|A|/α",
+   "D": "α|A|"
   },
   "answer": "B",
   "answer_text": null,
@@ -665,13 +723,8 @@
   "subject": "",
   "topic": "",
   "subtopic": "",
-  "flags": [
-   "options_incomplete",
-   "options_repeat"
-  ],
-  "images": [
-   "images/APSC-APDCL-Assistant-Accounts-Officer-2024-Paper-II-Part-II-Mathematics-AAO-APDCL/q024.webp"
-  ],
+  "flags": [],
+  "images": [],
   "in_site": true
  },
  {
@@ -681,7 +734,7 @@
   "paper": "Paper-II-Part-II-Mathematics-AAO-APDCL",
   "q_no": 25,
   "context": null,
-  "question": "If A and B are 3x3 real matrices\nsuch that rank (AB) = 1, then the\nrank (BA) cannot be",
+  "question": "If A and B are 3x3 real matrices such that rank (AB) = 1, then the rank (BA) cannot be",
   "options": {
    "A": "0",
    "B": "1",
@@ -702,9 +755,7 @@
   "flags": [
    "math"
   ],
-  "images": [
-   "images/APSC-APDCL-Assistant-Accounts-Officer-2024-Paper-II-Part-II-Mathematics-AAO-APDCL/q025.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -714,13 +765,8 @@
   "paper": "Paper-II-Part-II-Mathematics-AAO-APDCL",
   "q_no": 26,
   "context": null,
-  "question": "Let A be a 3x3 matrix with\neigenvalues - 1, 1, 3. Then\nA^2+ A is non-singular\nA2 - A is non-singular\nA{2 + 3A is non-singular\n()A2 -3A is non-singular",
-  "options": {
-   "A": "",
-   "B": "",
-   "C": "",
-   "D": ""
-  },
+  "question": "Let A be a 3x3 matrix with eigenvalues - 1, 1, 3. Then A^2+ A is non-singular A2 - A is non-singular A{2 + 3A is non-singular ()A2 -3A is non-singular",
+  "options": {},
   "answer": "C",
   "answer_text": null,
   "answer_note": null,
@@ -734,7 +780,6 @@
   "subtopic": "",
   "flags": [
    "options_incomplete",
-   "options_repeat",
    "symbols"
   ],
   "images": [
@@ -749,12 +794,12 @@
   "paper": "Paper-II-Part-II-Mathematics-AAO-APDCL",
   "q_no": 27,
   "context": null,
-  "question": "The characteristic polynomial for the\nmatrix\n1 1 0 0\n-1 -1 0 0\nA=\n-2 -2 2 0\n-1 0\nis\n$A)$x^{2(x}+1)+1}2}$\nB)(x-1)2(x} +1)}$\n$x^{2(x112}$\nNone of the above\nAAO/APDCL/P-II/202-A",
+  "question": "The characteristic polynomial for the matrix 1 1 0 0 -1 -1 0 0 A= -2 -2 2 0 -1 0\nis",
   "options": {
-   "A": "",
-   "B": "",
-   "C": "",
-   "D": ""
+   "A": "$A)$x^{2(x}+1)+1}2}$",
+   "B": "(x-1)2(x} +1)}$",
+   "C": "$x^{2(x112}$",
+   "D": "None of the above"
   },
   "answer": "D",
   "answer_text": null,
@@ -768,10 +813,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete",
-   "options_repeat",
    "symbols",
-   "math"
+   "math",
+   "low_confidence"
   ],
   "images": [
    "images/APSC-APDCL-Assistant-Accounts-Officer-2024-Paper-II-Part-II-Mathematics-AAO-APDCL/q027.webp"
@@ -785,12 +829,12 @@
   "paper": "Paper-II-Part-II-Mathematics-AAO-APDCL",
   "q_no": 28,
   "context": null,
-  "question": "The distance between the\nplanes 2x+3y+5z=4 and\n4x+6y+8z=12 is",
+  "question": "The distance between the planes 2x+3y+5z=4 and 4x+6y+8z=12 is",
   "options": {
-   "A": "unit $\\sqrt29$",
-   "B": "unit $\\srt26}$",
+   "A": "2 unit $\\sqrt29$",
+   "B": "4 unit $\\srt26}$",
    "C": "3 units",
-   "D": "unit $\\sqrt3 }$"
+   "D": "3 unit $\\sqrt3 }$"
   },
   "answer": null,
   "answer_text": null,
@@ -807,9 +851,7 @@
    "symbols",
    "math"
   ],
-  "images": [
-   "images/APSC-APDCL-Assistant-Accounts-Officer-2024-Paper-II-Part-II-Mathematics-AAO-APDCL/q028.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -819,12 +861,12 @@
   "paper": "Paper-II-Part-II-Mathematics-AAO-APDCL",
   "q_no": 29,
   "context": null,
-  "question": "The unit vector parallel to\n$a = 3 4} -2is\n\\sq29(3 +4-2)\n1 (3 +4}-2k\n$\\sqrt29$\n29(3 +4}-2)\n1 (3 +4-2k",
+  "question": "The unit vector parallel to $a = 3 4} -2is",
   "options": {
-   "A": "",
-   "B": "",
-   "C": "",
-   "D": ""
+   "A": "\\sq29(3 +4-2)",
+   "B": "1 (3 +4}-2k $\\sqrt29$",
+   "C": "29(3 +4}-2)",
+   "D": "1 (3 +4-2k 1 +√\\s2 + \\s{3 +$\\sq4+. +m\\$"
   },
   "answer": "B",
   "answer_text": null,
@@ -838,10 +880,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete",
-   "options_repeat",
    "symbols",
-   "math"
+   "math",
+   "low_confidence"
   ],
   "images": [
    "images/APSC-APDCL-Assistant-Accounts-Officer-2024-Paper-II-Part-II-Mathematics-AAO-APDCL/q029.webp"
@@ -855,7 +896,7 @@
   "paper": "Paper-II-Part-II-Mathematics-AAO-APDCL",
   "q_no": 30,
   "context": null,
-  "question": "1 +√\\s2 + \\s{3 +$\\sq4+. +m\\$\nlim\t=?\nn→∞\tn",
+  "question": "lim =? n→∞ n",
   "options": {
    "A": "1",
    "B": "0",
@@ -875,11 +916,11 @@
   "subtopic": "",
   "flags": [
    "symbols",
-   "math"
+   "math",
+   "low_confidence"
   ],
   "images": [
-   "images/APSC-APDCL-Assistant-Accounts-Officer-2024-Paper-II-Part-II-Mathematics-AAO-APDCL/q030.webp",
-   "images/APSC-APDCL-Assistant-Accounts-Officer-2024-Paper-II-Part-II-Mathematics-AAO-APDCL/q030-1.webp"
+   "images/APSC-APDCL-Assistant-Accounts-Officer-2024-Paper-II-Part-II-Mathematics-AAO-APDCL/q030.webp"
   ],
   "in_site": true
  },
@@ -890,7 +931,7 @@
   "paper": "Paper-II-Part-II-Mathematics-AAO-APDCL",
   "q_no": 31,
   "context": null,
-  "question": "cos nπ\nThe value of lim\tis\nn→∞ n",
+  "question": "The value of lim cos nπ is n→∞ n",
   "options": {
    "A": "-1",
    "B": "1",
@@ -911,9 +952,7 @@
   "flags": [
    "symbols"
   ],
-  "images": [
-   "images/APSC-APDCL-Assistant-Accounts-Officer-2024-Paper-II-Part-II-Mathematics-AAO-APDCL/q031.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -923,7 +962,7 @@
   "paper": "Paper-II-Part-II-Mathematics-AAO-APDCL",
   "q_no": 32,
   "context": null,
-  "question": "The sequence {an defined by\nan=√n+1-√n∀nN,converges\nto",
+  "question": "The sequence {an defined by an=√n+1-√n∀nN,converges to",
   "options": {
    "A": "1",
    "B": "2-1",
@@ -957,12 +996,12 @@
   "paper": "Paper-II-Part-II-Mathematics-AAO-APDCL",
   "q_no": 33,
   "context": null,
-  "question": "The sequence {an (?) where\n1 1 1\t1\n$a_{n}= 1+ × + + +\nL1 L2 L3\t|n\nis",
+  "question": "The sequence {an } where 1 × 1 1 1 $a_{n}= 1+ L1 + + + L2 L3 |n\nis",
   "options": {
    "A": "convergent and2 ≤ lim an ≤ 3 n →∞",
    "B": "convergent and2 < lim an < 3 n→∞",
    "C": "divergent",
-   "D": "convergent and4 ≤ lim an < 7 n→∞ AAO/APDCL/P-II/202-A 43"
+   "D": "convergent and4 ≤ lim an < 7 n→∞"
   },
   "answer": "A",
   "answer_text": null,
@@ -991,7 +1030,7 @@
   "paper": "Paper-II-Part-II-Mathematics-AAO-APDCL",
   "q_no": 34,
   "context": null,
-  "question": "The series\n∞ 1\nn = 2$ $n^{2log n",
+  "question": "The series 3 ∞ 1 n = 2$ $n^{2log n",
   "options": {
    "A": "is bounded above",
    "B": "converges",
@@ -1011,7 +1050,8 @@
   "subtopic": "",
   "flags": [
    "symbols",
-   "math"
+   "math",
+   "low_confidence"
   ],
   "images": [
    "images/APSC-APDCL-Assistant-Accounts-Officer-2024-Paper-II-Part-II-Mathematics-AAO-APDCL/q034.webp"
@@ -1025,12 +1065,12 @@
   "paper": "Paper-II-Part-II-Mathematics-AAO-APDCL",
   "q_no": 35,
   "context": null,
-  "question": "Suppose that A and B are two\nnon-empty subsets of R that satisfy\nthe property a ≤ b for all a A and\nall b B. Then\nsupA≥ inf B\nsupA≤ inB\nsupA > inf B\nsupA <inf B",
+  "question": "Suppose that A and B are two non-empty subsets of R that satisfy the property a ≤ b for all a A and all b B. Then",
   "options": {
-   "A": "",
-   "B": "",
-   "C": "",
-   "D": ""
+   "A": "supA≥ inf B",
+   "B": "supA≤ inB",
+   "C": "supA > inf B",
+   "D": "supA <inf B"
   },
   "answer": "B",
   "answer_text": null,
@@ -1043,13 +1083,8 @@
   "subject": "",
   "topic": "",
   "subtopic": "",
-  "flags": [
-   "options_incomplete",
-   "options_repeat"
-  ],
-  "images": [
-   "images/APSC-APDCL-Assistant-Accounts-Officer-2024-Paper-II-Part-II-Mathematics-AAO-APDCL/q035.webp"
-  ],
+  "flags": [],
+  "images": [],
   "in_site": true
  },
  {
@@ -1059,7 +1094,7 @@
   "paper": "Paper-II-Part-II-Mathematics-AAO-APDCL",
   "q_no": 36,
   "context": null,
-  "question": "If f : R2 → R is defined by\n$x^{3/(x^{2+x4if(xy≠(0,0)\n$$f(x_}y=$\n0, if$(xy=(0,0)\nthen",
+  "question": "If f : R2 → R is defined by\n$$f(x_}y=$ $x^{3/(x^{2+x4if(xy≠(0,0) 0 , if$(xy=(0,0)\nthen",
   "options": {
    "A": "x(0,0)= 0andfy(0,0)= 0",
    "B": "x(0, 0) = 0 and fy(0, 0) = 1",
@@ -1079,7 +1114,8 @@
   "subtopic": "",
   "flags": [
    "symbols",
-   "math"
+   "math",
+   "low_confidence"
   ],
   "images": [
    "images/APSC-APDCL-Assistant-Accounts-Officer-2024-Paper-II-Part-II-Mathematics-AAO-APDCL/q036.webp"
@@ -1093,7 +1129,7 @@
   "paper": "Paper-II-Part-II-Mathematics-AAO-APDCL",
   "q_no": 37,
   "context": null,
-  "question": "If [x] denotes the greatest integer not\ngreater than x, find the value of\nr3 [x] dx\nJo",
+  "question": "If [x] denotes the greatest integer not greater than x, find the value of r3 [x] dx Jo",
   "options": {
    "A": "9/4",
    "B": "",
@@ -1126,12 +1162,12 @@
   "paper": "Paper-II-Part-II-Mathematics-AAO-APDCL",
   "q_no": 38,
   "context": null,
-  "question": "The derived set of the set of irrational\nnumbers is",
+  "question": "The derived set of the set of irrational numbers is",
   "options": {
    "A": "the set of real numbers",
    "B": "the set of rational numbers",
    "C": "the set of irrational numbers",
-   "D": "the set of numbers of the form where n Z $2_"
+   "D": "the set of numbers of the form $2_ where n Z"
   },
   "answer": "A",
   "answer_text": null,
@@ -1147,9 +1183,7 @@
   "flags": [
    "symbols"
   ],
-  "images": [
-   "images/APSC-APDCL-Assistant-Accounts-Officer-2024-Paper-II-Part-II-Mathematics-AAO-APDCL/q038.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -1159,7 +1193,7 @@
   "paper": "Paper-II-Part-II-Mathematics-AAO-APDCL",
   "q_no": 39,
   "context": null,
-  "question": "The set\ns = 1 1 1\nnN\n3 n\nis",
+  "question": "The set s = 1 1 1 nN 3 n\nis",
   "options": {
    "A": "dense in R",
    "B": "dense in itself",
@@ -1180,9 +1214,7 @@
   "flags": [
    "math"
   ],
-  "images": [
-   "images/APSC-APDCL-Assistant-Accounts-Officer-2024-Paper-II-Part-II-Mathematics-AAO-APDCL/q039.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -1195,9 +1227,9 @@
   "question": "Every compact subset of R is",
   "options": {
    "A": "bounded and closed",
-   "B": "bounded but not closed",
+   "B": "ounded but not closed",
    "C": "closed but not bounded",
-   "D": "neither bounded nor closed AAO/APDCL/P-II/202-A"
+   "D": "neither bounded nor closed"
   },
   "answer": "A",
   "answer_text": null,
@@ -1221,10 +1253,10 @@
   "paper": "Paper-II-Part-II-Mathematics-AAO-APDCL",
   "q_no": 41,
   "context": null,
-  "question": "The integrating factor of the\ndifferential equation\ndy 21 $y3}$\n+ y=\nxp x\nis",
+  "question": "The integrating factor of the differential equation dy 21 $y3}$ + y= xp x is",
   "options": {
    "A": "$x4$",
-   "B": "B)x- 4",
+   "B": "x- 4",
    "C": "3/2",
    "D": "-1"
   },
@@ -1241,7 +1273,8 @@
   "subtopic": "",
   "flags": [
    "symbols",
-   "math"
+   "math",
+   "low_confidence"
   ],
   "images": [
    "images/APSC-APDCL-Assistant-Accounts-Officer-2024-Paper-II-Part-II-Mathematics-AAO-APDCL/q041.webp"
@@ -1255,7 +1288,7 @@
   "paper": "Paper-II-Part-II-Mathematics-AAO-APDCL",
   "q_no": 42,
   "context": null,
-  "question": "The integrating factor of the\ndifferential equation\n(2xy+3x^{2y+6y^{2)dx+(x^{2}+6y^{2)dy=0\nis",
+  "question": "The integrating factor of the differential equation (2xy+3x^{2y+6y^{2)dx+(x^{2}+6y^{2)dy=0 is",
   "options": {
    "A": "$x ^3}$",
    "B": "y^{}$",
@@ -1275,7 +1308,8 @@
   "subtopic": "",
   "flags": [
    "symbols",
-   "math"
+   "math",
+   "low_confidence"
   ],
   "images": [
    "images/APSC-APDCL-Assistant-Accounts-Officer-2024-Paper-II-Part-II-Mathematics-AAO-APDCL/q042.webp"
@@ -1289,7 +1323,7 @@
   "paper": "Paper-II-Part-II-Mathematics-AAO-APDCL",
   "q_no": 43,
   "context": null,
-  "question": "If y=(x^{2-1)n, then the value of\nY_2n is",
+  "question": "If y=(x^{2-1)n, then the value of Y_2n is",
   "options": {
    "A": "[n",
    "B": "2|n",
@@ -1309,7 +1343,8 @@
   "subtopic": "",
   "flags": [
    "symbols",
-   "math"
+   "math",
+   "low_confidence"
   ],
   "images": [
    "images/APSC-APDCL-Assistant-Accounts-Officer-2024-Paper-II-Part-II-Mathematics-AAO-APDCL/q043.webp"
@@ -1323,12 +1358,12 @@
   "paper": "Paper-II-Part-II-Mathematics-AAO-APDCL",
   "q_no": 44,
   "context": null,
-  "question": "The particular integral of the\ndifferential equation\n-2D{2 -5D+6)y=e3\nis\nx.e-3x/10\ne3x/10\n/10\ne-3x/10",
+  "question": "The particular integral of the differential equation",
   "options": {
-   "A": "",
-   "B": "",
-   "C": "",
-   "D": ""
+   "A": "-2D{2 -5D+6)y=e3 is",
+   "B": "x.e-3x/10 e3x/10",
+   "C": "/10",
+   "D": "e-3x/10"
   },
   "answer": "B",
   "answer_text": null,
@@ -1342,8 +1377,6 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete",
-   "options_repeat",
    "symbols",
    "math"
   ],
@@ -1359,12 +1392,12 @@
   "paper": "Paper-II-Part-II-Mathematics-AAO-APDCL",
   "q_no": 45,
   "context": null,
-  "question": "The complementary function of the\ndifferential equation (D2 -4)y= x2\nis\nce2+_2e-2x+x^2$\nB)ce2+c2e-22$\n()c1e{2x+c_2e-2x\n()$e2 +c2e-2x 1\n+\n$x^2}$\n1_x=x$π 9 (y Then\nx\n∂f ∂ f is equal to\nx $\\$\n∂x he\n2f\n3f\n)5f\n7f",
+  "question": "The complementary function of the differential equation (D2 -4)y= x2 is\n(A) ce2+_2e-2x+x^2$\nB)ce2+c2e-22$\n()c1e{2x+c_2e-2x\n()$e2 +c2e-2x 1 + $x^2}$\n1_x=x$π 9 (y Then x ∂f ∂ f is equal to x ∂x $\\$ he",
   "options": {
-   "A": "",
-   "B": "",
-   "C": "",
-   "D": ""
+   "A": "2f",
+   "B": "3f",
+   "C": "5f",
+   "D": "7f"
   },
   "answer": "C",
   "answer_text": null,
@@ -1378,8 +1411,6 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete",
-   "options_repeat",
    "symbols",
    "math"
   ],
@@ -1395,12 +1426,12 @@
   "paper": "Paper-II-Part-II-Mathematics-AAO-APDCL",
   "q_no": 47,
   "context": null,
-  "question": "The integrating factor of the\ndifferential equation\ndy\n+P(x)y=Q(x)\ndx\nis",
+  "question": "The integrating factor of the differential equation dy +P(x)y=Q(x) dx\nis",
   "options": {
    "A": "eP(x)dx",
    "B": "e-{P(x)dx",
    "C": "∫P(x)dx",
-   "D": "xp(x)0(a) AAO/APDCL/P-II/202-A 45"
+   "D": "xp(x)0(a)"
   },
   "answer": "A",
   "answer_text": null,
@@ -1415,7 +1446,8 @@
   "subtopic": "",
   "flags": [
    "symbols",
-   "math"
+   "math",
+   "low_confidence"
   ],
   "images": [
    "images/APSC-APDCL-Assistant-Accounts-Officer-2024-Paper-II-Part-II-Mathematics-AAO-APDCL/q047.webp"
@@ -1434,7 +1466,7 @@
    "A": "(1-x^{2)y_n+2 +(2n+1)yn+1 $ n^{2 yn}= 0$",
    "B": "1-)yn+2+2n+1)yn+1 + {2yn = 0",
    "C": "(1- 2)yn+2 -(2n+1)Yn+1 - n{2yn = 0",
-   "D": "((1-)yn+2-2n+1)yn+1 +y_n}= 0$"
+   "D": "(1-)yn+2-2n+1)yn+1 +y_n}= 0$ A2 $x^{3}"
   },
   "answer": "C",
   "answer_text": null,
@@ -1449,7 +1481,8 @@
   "subtopic": "",
   "flags": [
    "symbols",
-   "math"
+   "math",
+   "low_confidence"
   ],
   "images": [
    "images/APSC-APDCL-Assistant-Accounts-Officer-2024-Paper-II-Part-II-Mathematics-AAO-APDCL/q048.webp"
@@ -1463,12 +1496,12 @@
   "paper": "Paper-II-Part-II-Mathematics-AAO-APDCL",
   "q_no": 49,
   "context": null,
-  "question": "A2 $x^{3}\nThe value of\nE\n$A)$4x^{2}-6x+2$\n6x\n)\\s2x^{3}+9x}-3}+4\n()^{3}+3x^{2-3x+15",
+  "question": "The value of E",
   "options": {
-   "A": "",
-   "B": "",
-   "C": "",
-   "D": ""
+   "A": "$A)$4x^{2}-6x+2$",
+   "B": "6x",
+   "C": "\\s2x^{3}+9x}-3}+4",
+   "D": "^{3}+3x^{2-3x+15"
   },
   "answer": "B",
   "answer_text": null,
@@ -1482,9 +1515,8 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete",
-   "options_repeat",
-   "symbols"
+   "symbols",
+   "low_confidence"
   ],
   "images": [
    "images/APSC-APDCL-Assistant-Accounts-Officer-2024-Paper-II-Part-II-Mathematics-AAO-APDCL/q049.webp"
@@ -1498,13 +1530,8 @@
   "paper": "Paper-II-Part-II-Mathematics-AAO-APDCL",
   "q_no": 50,
   "context": null,
-  "question": "If u0=3,u1 =12,u2=81,u3 =200,\nu4 = 100 and u5 = 8, then the value\nof Δf{ is\n1362\n)755",
-  "options": {
-   "A": "",
-   "B": "",
-   "C": "",
-   "D": ""
-  },
+  "question": "If u0=3,u1 =12,u2=81,u3 =200, u4 = 100 and u5 = 8, then the value of Δf{ is\n) 1362\n)755",
+  "options": {},
   "answer": "C",
   "answer_text": null,
   "answer_note": null,
@@ -1518,7 +1545,6 @@
   "subtopic": "",
   "flags": [
    "options_incomplete",
-   "options_repeat",
    "symbols",
    "math"
   ],
@@ -1534,13 +1560,8 @@
   "paper": "Paper-II-Part-II-Mathematics-AAO-APDCL",
   "q_no": 51,
   "context": null,
-  "question": "A second-degree polynomial passes\nthrough (0, 1), (1, 3), (2, 7) and\n(3, 13). Then the polynomial is\n$A)$x^{2}++1B)$x^{2}+3x-2$\n$(C)$x^{2}- ()$x^{2}+7x",
-  "options": {
-   "A": "",
-   "B": "",
-   "C": "",
-   "D": ""
-  },
+  "question": "A second-degree polynomial passes through (0, 1), (1, 3), (2, 7) and (3, 13). Then the polynomial is $A)$x^{2}++1B)$x^{2}+3x-2$ $(C)$x^{2}- ()$x^{2}+7x",
+  "options": {},
   "answer": "A",
   "answer_text": null,
   "answer_note": null,
@@ -1554,7 +1575,6 @@
   "subtopic": "",
   "flags": [
    "options_incomplete",
-   "options_repeat",
    "symbols"
   ],
   "images": [
@@ -1569,7 +1589,7 @@
   "paper": "Paper-II-Part-II-Mathematics-AAO-APDCL",
   "q_no": 52,
   "context": null,
-  "question": "2b\nLet I = ydx, where y= f(x).\nConsider the following two\nstatements :\np : y= f(x) is a polynomial of first\ndegree in x for the trapezoidal\nrule.\nq: y= f(x) is a polynomial of\nthird degree in x for Simpson's\nth rule.\nChoose the correct answer.",
+  "question": "Let I = 2b ydx, where y= f(x). Consider the following two statements : p : y= f(x) is a polynomial of first degree in x for the trapezoidal rule. q: y= f(x) is a polynomial of third degree in x for Simpson's 3 th rule.\nChoose the correct answer.",
   "options": {
    "A": "p is true, q is true",
    "B": "p is false, q is false",
@@ -1590,9 +1610,7 @@
   "flags": [
    "math"
   ],
-  "images": [
-   "images/APSC-APDCL-Assistant-Accounts-Officer-2024-Paper-II-Part-II-Mathematics-AAO-APDCL/q052.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -1602,12 +1620,12 @@
   "paper": "Paper-II-Part-II-Mathematics-AAO-APDCL",
   "q_no": 53,
   "context": null,
-  "question": "The reduction formula for xn eaxdx,\nn being a positive integer, is\n$x_n- 1}eax$ n\nIn =\na\n$x_n}-1ex$ n\n(B)In =\t+\na a\n$x_}$ eax n\nIn =\t+\na a\n$x^n}$ eax n\nIn =\tIn-1\na a\nAAO/APDCL/P-II/202-A",
+  "question": "The reduction formula for xn eaxdx, n being a positive integer, is",
   "options": {
-   "A": "",
-   "B": "",
-   "C": "",
-   "D": ""
+   "A": "In = $x_n- 1}eax$ n a",
+   "B": "In $x_n}-1ex$ n = + a a",
+   "C": "In $x_}$ eax n = + a a",
+   "D": "In = $x^n}$ eax n In-1 a a"
   },
   "answer": "D",
   "answer_text": null,
@@ -1621,10 +1639,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete",
-   "options_repeat",
    "symbols",
-   "math"
+   "math",
+   "low_confidence"
   ],
   "images": [
    "images/APSC-APDCL-Assistant-Accounts-Officer-2024-Paper-II-Part-II-Mathematics-AAO-APDCL/q053.webp"
@@ -1638,7 +1655,7 @@
   "paper": "Paper-II-Part-II-Mathematics-AAO-APDCL",
   "q_no": 54,
   "context": null,
-  "question": "The surface area of a sphere\ngenerated by the circle x²2 + y2 = a2\nabout the x-axis is",
+  "question": "The surface area of a sphere generated by the circle x²2 + y2 = a2 about the x-axis is",
   "options": {
    "A": "$πa^{2$",
    "B": "4πα{",
@@ -1672,10 +1689,10 @@
   "paper": "Paper-II-Part-II-Mathematics-AAO-APDCL",
   "q_no": 55,
   "context": null,
-  "question": "The area of the centroid\nr = a(1-cosθ)is\n1 $πa^{2}$",
+  "question": "The area of the centroid r = a(1-cosθ)is",
   "options": {
-   "A": "",
-   "B": "B3πα{",
+   "A": "1 $πa^{2}$",
+   "B": "3πα{",
    "C": "312 $πa^{2$",
    "D": "2√sπrt}$"
   },
@@ -1691,9 +1708,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete",
    "symbols",
-   "math"
+   "math",
+   "low_confidence"
   ],
   "images": [
    "images/APSC-APDCL-Assistant-Accounts-Officer-2024-Paper-II-Part-II-Mathematics-AAO-APDCL/q055.webp"
@@ -1707,12 +1724,12 @@
   "paper": "Paper-II-Part-II-Mathematics-AAO-APDCL",
   "q_no": 56,
   "context": null,
-  "question": "The area of the region enclosed by\nthe curves y(x^{2+2)=3x and\n4y= x 2 is given by\nr2 $x^2}14$ dx dy",
+  "question": "The area of the region enclosed by the curves y(x^{2+2)=3x and 4y= x 2 is given by",
   "options": {
-   "A": "=0Jy=0 2 $3x/(x^{2+2) dxdy",
-   "B": "=0Jy=0",
-   "C": "f1 $3/(x^{2}+2 dxdy $x=0$y=x^{2}14 r2 $3x/(x^{2+2) dx dy",
-   "D": "$=0$y=x^{2}/4"
+   "A": "r2 $x^2}14$ dx dy =0Jy=0",
+   "B": "2 $3x/(x^{2+2) dxdy =0Jy=0",
+   "C": "f1 $3/(x^{2}+2 dxdy $x=0$y=x^{2}14",
+   "D": "r2 $3x/(x^{2+2) dx dy $=0$y=x^{2}/4"
   },
   "answer": "D",
   "answer_text": null,
@@ -1727,7 +1744,8 @@
   "subtopic": "",
   "flags": [
    "symbols",
-   "math"
+   "math",
+   "low_confidence"
   ],
   "images": [
    "images/APSC-APDCL-Assistant-Accounts-Officer-2024-Paper-II-Part-II-Mathematics-AAO-APDCL/q056.webp"
@@ -1741,12 +1759,12 @@
   "paper": "Paper-II-Part-II-Mathematics-AAO-APDCL",
   "q_no": 57,
   "context": null,
-  "question": "The value of ∫x{3ydxdy over\nR\nR:{0≤x≤1,0≤y≤2}is",
+  "question": "The value of ∫x{3ydxdy over R R:{0≤x≤1,0≤y≤2}is",
   "options": {
    "A": "14",
    "B": "",
    "C": "1",
-   "D": ""
+   "D": "1"
   },
   "answer": "B",
   "answer_text": null,
@@ -1777,12 +1795,12 @@
   "paper": "Paper-II-Part-II-Mathematics-AAO-APDCL",
   "q_no": 58,
   "context": null,
-  "question": "The line which can be drawn from\nthe point (2, - 1, 3) to intersect the\nlines\nx - 1 y-2 z-3\n2 3 4\nand\nx-4 y z+3\n4 5 3\nat right angle is\nx-2 y+1 z-3",
+  "question": "The line which can be drawn from the point (2, - 1, 3) to intersect the lines x - 1 y-2 z-3 2 3 4 and x-4 y z+3 4 5 3 at right angle is",
   "options": {
-   "A": "11 -10 2 x-2 y+1 z-3",
-   "B": "= 3 -4 5 x-2 y+1 2-3",
-   "C": "= 11 10 -8 x y+ 1$ z-3",
-   "D": "3 5 -7"
+   "A": "x-2 y+1 z-3 11 -10 2 x-2 y+1 z-3",
+   "B": "= 3 -4 5",
+   "C": "x-2 y+1 2-3 = 11 10 -8",
+   "D": "x y+ 1$ z-3 3 5 -7"
   },
   "answer": "A",
   "answer_text": null,
@@ -1799,9 +1817,7 @@
    "symbols",
    "math"
   ],
-  "images": [
-   "images/APSC-APDCL-Assistant-Accounts-Officer-2024-Paper-II-Part-II-Mathematics-AAO-APDCL/q058.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -1811,12 +1827,12 @@
   "paper": "Paper-II-Part-II-Mathematics-AAO-APDCL",
   "q_no": 59,
   "context": null,
-  "question": "Find the equation of the plane\npassing through the three points\n(2,2,-1), (3,4,2) and (7,0,6).\nA5x+2y-3z+17=0\n()5x+2y-3z-17=0\n2x+5y-17z+3=0\n(2x+5y-17z-3=0\nAAO/APDCL/P-II/202-A\t47",
+  "question": "Find the equation of the plane passing through the three points",
   "options": {
-   "A": "",
-   "B": "",
-   "C": "",
-   "D": ""
+   "A": "2,2,-1), (3,4,2) and (7,0,6). A5x+2y-3z+17=0",
+   "B": "5x+2y-3z-17=0",
+   "C": "2x+5y-17z+3=0",
+   "D": "2x+5y-17z-3=0"
   },
   "answer": "B",
   "answer_text": null,
@@ -1830,13 +1846,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete",
-   "options_repeat",
    "math"
   ],
-  "images": [
-   "images/APSC-APDCL-Assistant-Accounts-Officer-2024-Paper-II-Part-II-Mathematics-AAO-APDCL/q059.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -1846,12 +1858,12 @@
   "paper": "Paper-II-Part-II-Mathematics-AAO-APDCL",
   "q_no": 60,
   "context": null,
-  "question": "The angle between the planes\n2x-y+3z+7=0\nand x-2y-3z+8=0\nis\n-1 5",
+  "question": "The angle between the planes 2x-y+3z+7=0 and x-2y-3z+8=0",
   "options": {
-   "A": "cos (14)",
-   "B": "π/3",
-   "C": "cos-1 -5",
-   "D": "cos-1 -5"
+   "A": "is",
+   "B": "cos -1 5",
+   "C": "π/3 cos-1 -5",
+   "D": "os-1 -5"
   },
   "answer": "C",
   "answer_text": null,
@@ -1865,12 +1877,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_repeat",
    "math"
   ],
-  "images": [
-   "images/APSC-APDCL-Assistant-Accounts-Officer-2024-Paper-II-Part-II-Mathematics-AAO-APDCL/q060.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -1880,12 +1889,12 @@
   "paper": "Paper-II-Part-II-Mathematics-AAO-APDCL",
   "q_no": 61,
   "context": null,
-  "question": "Let T:R3 →R3 be the linear\ntransformation defined by\nT(x$yz=(x+yy+zz+x)\nfor all (x, y z) R3. Then\n)rank ()= 0,nullity ()= 0\nrank",
+  "question": "Let T:R3 →R3 be the linear transformation defined by T(x$yz=(x+yy+zz+x) for all (x, y z) R3. Then",
   "options": {
-   "A": "= 2,nullity",
-   "B": "= 1",
-   "C": "rank",
-   "D": "= 3, nullity (T) = 0 rank = 1, nullity = 2"
+   "A": "rank ()= 0,nullity ()= 0",
+   "B": "rank ) = 2,nullity ) = 1",
+   "C": "rank () = 3, nullity (T) = 0",
+   "D": "rank ) = 1, nullity ) = 2"
   },
   "answer": "C",
   "answer_text": null,
@@ -1900,7 +1909,8 @@
   "subtopic": "",
   "flags": [
    "symbols",
-   "math"
+   "math",
+   "low_confidence"
   ],
   "images": [
    "images/APSC-APDCL-Assistant-Accounts-Officer-2024-Paper-II-Part-II-Mathematics-AAO-APDCL/q061.webp"
@@ -1914,12 +1924,12 @@
   "paper": "Paper-II-Part-II-Mathematics-AAO-APDCL",
   "q_no": 62,
   "context": null,
-  "question": "The value of lim nn$ is\n∞←U\n)greater than 1\nless than 1\nequal to 0\nequal to 1",
+  "question": "The value of lim nn$ is ∞←U",
   "options": {
-   "A": "",
-   "B": "",
-   "C": "",
-   "D": ""
+   "A": "greater than 1",
+   "B": "less than 1",
+   "C": "equal to 0",
+   "D": "equal to 1"
   },
   "answer": "D",
   "answer_text": null,
@@ -1933,13 +1943,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete",
-   "options_repeat",
    "symbols"
   ],
-  "images": [
-   "images/APSC-APDCL-Assistant-Accounts-Officer-2024-Paper-II-Part-II-Mathematics-AAO-APDCL/q062.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -1949,7 +1955,7 @@
   "paper": "Paper-II-Part-II-Mathematics-AAO-APDCL",
   "q_no": 63,
   "context": null,
-  "question": "The value of\n$\\sqrty-2$\nlim\n(xy)→(2-2)x-y-4\nis",
+  "question": "The value of $\\sqrty-2$ lim (xy)→(2-2)x-y-4 is",
   "options": {
    "A": "0",
    "B": "1",
@@ -1968,7 +1974,8 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "symbols"
+   "symbols",
+   "low_confidence"
   ],
   "images": [
    "images/APSC-APDCL-Assistant-Accounts-Officer-2024-Paper-II-Part-II-Mathematics-AAO-APDCL/q063.webp"
@@ -1982,7 +1989,7 @@
   "paper": "Paper-II-Part-II-Mathematics-AAO-APDCL",
   "q_no": 64,
   "context": null,
-  "question": "Consider\tthe\tsequence\n{un} ={n(-1)n},where n ≥ 1. Then",
+  "question": "Consider the sequence {un} ={n(-1)n},where n ≥ 1. Then",
   "options": {
    "A": "lim un = ∞,lim un = -1",
    "B": "lim un = 1, lim un = -1",
@@ -2002,7 +2009,8 @@
   "subtopic": "",
   "flags": [
    "symbols",
-   "math"
+   "math",
+   "low_confidence"
   ],
   "images": [
    "images/APSC-APDCL-Assistant-Accounts-Officer-2024-Paper-II-Part-II-Mathematics-AAO-APDCL/q064.webp"
@@ -2016,10 +2024,10 @@
   "paper": "Paper-II-Part-II-Mathematics-AAO-APDCL",
   "q_no": 65,
   "context": null,
-  "question": "The generating factor for the\nsequence 1, a, a2,., where a is a\nfixed constant, is",
+  "question": "The generating factor for the sequence 1, a, a2, ., where a is a fixed constant, is",
   "options": {
-   "A": "(1+a)-1x benits",
-   "B": "(1-ax)-1",
+   "A": "(1+a)-1x",
+   "B": "(1-ax)-1 benits",
    "C": "(1-a)-1x",
    "D": "(1 +ax)-1"
   },
@@ -2034,8 +2042,12 @@
   "subject": "",
   "topic": "",
   "subtopic": "",
-  "flags": [],
-  "images": [],
+  "flags": [
+   "low_confidence"
+  ],
+  "images": [
+   "images/APSC-APDCL-Assistant-Accounts-Officer-2024-Paper-II-Part-II-Mathematics-AAO-APDCL/q065.webp"
+  ],
   "in_site": true
  },
  {
@@ -2045,11 +2057,11 @@
   "paper": "Paper-II-Part-II-Mathematics-AAO-APDCL",
   "q_no": 66,
   "context": null,
-  "question": "The sequence of functions Un n,\nnN,wherefn(x)= xn, 0≤ x≤ 1, is\nuniformly convergent on",
+  "question": "The sequence of functions Un n, nN,wherefn(x)= xn, 0≤ x≤ 1, is uniformly convergent on",
   "options": {
    "A": "[0, 1]",
    "B": "0,1]",
-   "C": "(0,1)",
+   "C": "0,1)",
    "D": "[0, k] for 0 < k < 1"
   },
   "answer": "D",
@@ -2066,9 +2078,7 @@
   "flags": [
    "math"
   ],
-  "images": [
-   "images/APSC-APDCL-Assistant-Accounts-Officer-2024-Paper-II-Part-II-Mathematics-AAO-APDCL/q066.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -2078,12 +2088,12 @@
   "paper": "Paper-II-Part-II-Mathematics-AAO-APDCL",
   "q_no": 67,
   "context": null,
-  "question": "The area of a triangle is 35 sq. units\nwith vertices (2,-6), (5,4) and\n(k, 4). Then the value(s) of k is/are\n12\nB)-2\n)-12-2\n(D)-2, 12\nAAO/APDCL/P-II/202-A",
+  "question": "The area of a triangle is 35 sq. units with vertices (2,-6), (5,4) and (k, 4). Then the value(s) of k is/are",
   "options": {
-   "A": "",
-   "B": "",
-   "C": "",
-   "D": ""
+   "A": "12",
+   "B": "-2",
+   "C": "-12-2 ()",
+   "D": "-2, 12"
   },
   "answer": "D",
   "answer_text": null,
@@ -2096,13 +2106,8 @@
   "subject": "",
   "topic": "",
   "subtopic": "",
-  "flags": [
-   "options_incomplete",
-   "options_repeat"
-  ],
-  "images": [
-   "images/APSC-APDCL-Assistant-Accounts-Officer-2024-Paper-II-Part-II-Mathematics-AAO-APDCL/q067.webp"
-  ],
+  "flags": [],
+  "images": [],
   "in_site": true
  },
  {
@@ -2112,12 +2117,12 @@
   "paper": "Paper-II-Part-II-Mathematics-AAO-APDCL",
   "q_no": 68,
   "context": null,
-  "question": "The area of a rectangle having\nvertices A, B, C, D with position\n1 j+4k, 1 j+4k,\nvectors\n2\t2\n<N 1 j+4k\t1 j+4k\nand\n2\t2\nrespectively, is",
+  "question": "The area of a rectangle having vertices A, B, C, D with position 1 j+4k, 1 j+4k, vectors 2 2 <N 1 j+4k and 1 j+4k 2 2 respectively, is",
   "options": {
    "A": "2",
    "B": "1",
    "C": "4",
-   "D": ""
+   "D": "1"
   },
   "answer": "A",
   "answer_text": null,
@@ -2131,7 +2136,7 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete"
+   "options_repeat"
   ],
   "images": [
    "images/APSC-APDCL-Assistant-Accounts-Officer-2024-Paper-II-Part-II-Mathematics-AAO-APDCL/q068.webp"
@@ -2145,10 +2150,10 @@
   "paper": "Paper-II-Part-II-Mathematics-AAO-APDCL",
   "q_no": 69,
   "context": null,
-  "question": "The eccentricity of the ellipse\n$2x^{2}+3y^{2-4x+5y+4= 0 is",
+  "question": "The eccentricity of the ellipse $2x^{2}+3y^{2-4x+5y+4= 0 is",
   "options": {
    "A": "-13",
-   "B": "$\\sqrt3}$",
+   "B": "1 $\\sqrt3}$",
    "C": "3",
    "D": "\\sqrt3 }$"
   },
@@ -2165,7 +2170,8 @@
   "subtopic": "",
   "flags": [
    "symbols",
-   "math"
+   "math",
+   "low_confidence"
   ],
   "images": [
    "images/APSC-APDCL-Assistant-Accounts-Officer-2024-Paper-II-Part-II-Mathematics-AAO-APDCL/q069.webp"
@@ -2179,12 +2185,12 @@
   "paper": "Paper-II-Part-II-Mathematics-AAO-APDCL",
   "q_no": 70,
   "context": null,
-  "question": "Which of the following conditions\ndoes not ensure the convergence of\na real sequence (an)?ε\n|an - an+11 0 as n→∞∞\n∞\n∑ |an-an+1| is convergent\n$n_ 1$\n∞\n∑nan is convergent\nn= 1\n(The sequences (a2n+1), (a2n + 2)\nand (a3n) are convergent",
+  "question": "Which of the following conditions does not ensure the convergence of a real sequence (an )?ε",
   "options": {
-   "A": "",
-   "B": "",
-   "C": "",
-   "D": ""
+   "A": "|an - an+11 0 as n→∞∞ ∞",
+   "B": "∑ |an-an+1| is convergent $n_ 1$ ∞",
+   "C": "∑nan is convergent n= 1",
+   "D": "The sequences (a2n+1), (a2n + 2) and (a3n) are convergent"
   },
   "answer": "A",
   "answer_text": null,
@@ -2198,10 +2204,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete",
-   "options_repeat",
    "symbols",
-   "math"
+   "math",
+   "low_confidence"
   ],
   "images": [
    "images/APSC-APDCL-Assistant-Accounts-Officer-2024-Paper-II-Part-II-Mathematics-AAO-APDCL/q070.webp"
@@ -2215,12 +2220,12 @@
   "paper": "Paper-II-Part-II-Mathematics-AAO-APDCL",
   "q_no": 71,
   "context": null,
-  "question": "Let T:R2 →R2 be a linear\ntransformation such that\nT(1, 2) = (2 3), T(0, 1) = (1,4). Then\nT (5, (?) is",
+  "question": "Let T:R2 →R2 be a linear transformation such that T(1, 2) = (2 3), T(0, 1) = (1,4). Then T (5, ) is",
   "options": {
    "A": "(6,- 1)",
    "B": "(-6,1)",
    "C": "(-1,6)",
-   "D": "(1,-6)"
+   "D": "1,-6)"
   },
   "answer": "A",
   "answer_text": null,
@@ -2234,7 +2239,8 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "math"
+   "math",
+   "low_confidence"
   ],
   "images": [
    "images/APSC-APDCL-Assistant-Accounts-Officer-2024-Paper-II-Part-II-Mathematics-AAO-APDCL/q071.webp"
@@ -2248,10 +2254,10 @@
   "paper": "Paper-II-Part-II-Mathematics-AAO-APDCL",
   "q_no": 72,
   "context": null,
-  "question": "Let G be an Abelian group of order\n10 and S={gG:g-1 = g} Then\nthe number of non-identity\nelements in S is",
+  "question": "Let G be an Abelian group of order 10 and S={gG:g-1 = g} Then the number of non-identity elements in S is",
   "options": {
    "A": "5",
-   "B": "B)2",
+   "B": "2",
    "C": "1",
    "D": "0"
   },
@@ -2270,9 +2276,7 @@
    "symbols",
    "math"
   ],
-  "images": [
-   "images/APSC-APDCL-Assistant-Accounts-Officer-2024-Paper-II-Part-II-Mathematics-AAO-APDCL/q072.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -2282,12 +2286,12 @@
   "paper": "Paper-II-Part-II-Mathematics-AAO-APDCL",
   "q_no": 73,
   "context": null,
-  "question": "Let f:R →R be a continuous\nfunction. If\tsin (πx) for\nπ\nall x R, then f(2) is equal to",
+  "question": "Let f:R →R be a continuous function. If sin (πx) for π all x R, then f(2) is equal to",
   "options": {
    "A": "-1",
    "B": "0",
    "C": "1",
-   "D": "D)2 AAO/APDCL/P-II/202-A 49"
+   "D": "2"
   },
   "answer": "A",
   "answer_text": null,
@@ -2311,7 +2315,7 @@
   "paper": "Paper-II-Part-II-Mathematics-AAO-APDCL",
   "q_no": 74,
   "context": null,
-  "question": "Let V be a vector space and let L(S)\ndenote the set of all linear\ncombinations of members of S.\nThen which of the following is\nincorrect?",
+  "question": "Let V be a vector space and let L(S) denote the set of all linear combinations of members of S. Then which of the following is incorrect?",
   "options": {
    "A": "L(S) is a subspace of V",
    "B": "A B⇒→ L(A) is a subspace of L(B)",
@@ -2333,9 +2337,7 @@
    "symbols",
    "math"
   ],
-  "images": [
-   "images/APSC-APDCL-Assistant-Accounts-Officer-2024-Paper-II-Part-II-Mathematics-AAO-APDCL/q074.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -2345,13 +2347,8 @@
   "paper": "Paper-II-Part-II-Mathematics-AAO-APDCL",
   "q_no": 75,
   "context": null,
-  "question": "The order of (8, 4, 10) in the group\nZ12×Z60 ×Z24 is\n6\n60\n)360",
-  "options": {
-   "A": "",
-   "B": "",
-   "C": "",
-   "D": ""
-  },
+  "question": "The order of (8, 4, 10) in the group Z12×Z60 ×Z24 is\n(A)6\n(C) 60 )360",
+  "options": {},
   "answer": "C",
   "answer_text": null,
   "answer_note": null,
@@ -2364,8 +2361,7 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete",
-   "options_repeat"
+   "options_incomplete"
   ],
   "images": [
    "images/APSC-APDCL-Assistant-Accounts-Officer-2024-Paper-II-Part-II-Mathematics-AAO-APDCL/q075.webp"
@@ -2379,7 +2375,7 @@
   "paper": "Paper-II-Part-II-Mathematics-AAO-APDCL",
   "q_no": 76,
   "context": null,
-  "question": "The number of elements in the cyclic\nsubgroup of Z 30 generated by 25 is",
+  "question": "The number of elements in the cyclic subgroup of Z 30 generated by 25 is",
   "options": {
    "A": "3",
    "B": "",
@@ -2412,7 +2408,7 @@
   "paper": "Paper-II-Part-II-Mathematics-AAO-APDCL",
   "q_no": 77,
   "context": null,
-  "question": "The solutions of the equation\nx2 -5x+6= 0 in Z12 are",
+  "question": "The solutions of the equation x2 -5x+6= 0 in Z12 are",
   "options": {
    "A": "2, 3",
    "B": "2,3,6,11",
@@ -2445,7 +2441,7 @@
   "paper": "Paper-II-Part-II-Mathematics-AAO-APDCL",
   "q_no": 78,
   "context": null,
-  "question": "Choose the correct statement from\nthe following.",
+  "question": "Choose the correct statement from the following.",
   "options": {
    "A": "Z is not an integral domain.",
    "B": "Z is a field.",
@@ -2474,7 +2470,7 @@
   "paper": "Paper-II-Part-II-Mathematics-AAO-APDCL",
   "q_no": 79,
   "context": null,
-  "question": "Let N be a normal subgroup of a\ngroup G. Which one of the following\nis true?",
+  "question": "Let N be a normal subgroup of a group G. Which one of the following is true?",
   "options": {
    "A": "If G is an infinite group, then G/ N is an infinite group",
    "B": "If G is a non-Abelian group, then G/N is a non-Abelian group",
@@ -2503,12 +2499,12 @@
   "paper": "Paper-II-Part-II-Mathematics-AAO-APDCL",
   "q_no": 80,
   "context": null,
-  "question": "Let R be the ring of all\nfunctions from R to R under\nthe pointwise addition and\nmultiplication. Let I = {f: R → R:\nf is a bounded function} and\nJ = { : R R : f (3)= O}. Choose the\ncorrect statement from the\nfollowing.\nJ is an ideal of R but I is not\nan ideal of R.\n(B)I is an ideal of R but J is not\nan ideal of R.\n(C)Both I and J are ideals of R.\n(DNeither I nor Jis an ideal of R.\nAAO/APDCL/P-II/202-A",
+  "question": "Let R be the ring of all functions from R to R under the pointwise addition and multiplication. Let I = {f: R → R: f is a bounded function} and J = { : R R : f (3)= O}. Choose the correct statement from the following.",
   "options": {
-   "A": "",
-   "B": "",
-   "C": "",
-   "D": ""
+   "A": "J is an ideal of R but I is not an ideal of R.",
+   "B": "I is an ideal of R but J is not an ideal of R.",
+   "C": "Both I and J are ideals of R.",
+   "D": "Neither I nor Jis an ideal of R."
   },
   "answer": "A",
   "answer_text": null,
@@ -2522,14 +2518,10 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete",
-   "options_repeat",
    "symbols",
    "math"
   ],
-  "images": [
-   "images/APSC-APDCL-Assistant-Accounts-Officer-2024-Paper-II-Part-II-Mathematics-AAO-APDCL/q080.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -2539,12 +2531,12 @@
   "paper": "Paper-II-Part-II-Mathematics-AAO-APDCL",
   "q_no": 81,
   "context": null,
-  "question": "Let R be the ring of all 2×2 matrices\nwith integer entries. Which of the\nfollowing subsets of R is an integral\ndomain?\n0 x\n(v)\t:x, yZ\ny 0\nx 0\n:x yZ\n0 (h\nx 0\n:x Z\n0 x\n(x y)\ny Z",
+  "question": "Let R be the ring of all 2×2 matrices with integer entries. Which of the following subsets of R is an integral domain?",
   "options": {
-   "A": "",
-   "B": "",
-   "C": "",
-   "D": ""
+   "A": "v) 0 x :x, yZ y 0 x 0",
+   "B": "0 :x yZ (h",
+   "C": "x 0 :x Z 0 x",
+   "D": "(x y) y Z"
   },
   "answer": "C",
   "answer_text": null,
@@ -2557,13 +2549,8 @@
   "subject": "",
   "topic": "",
   "subtopic": "",
-  "flags": [
-   "options_incomplete",
-   "options_repeat"
-  ],
-  "images": [
-   "images/APSC-APDCL-Assistant-Accounts-Officer-2024-Paper-II-Part-II-Mathematics-AAO-APDCL/q081.webp"
-  ],
+  "flags": [],
+  "images": [],
   "in_site": true
  },
  {
@@ -2573,13 +2560,8 @@
   "paper": "Paper-II-Part-II-Mathematics-AAO-APDCL",
   "q_no": 82,
   "context": null,
-  "question": "In the group {1, 2, 3,.., 16} under\nthe operation of multiplication\nmodulo 17, the order of the element\n3 is\n4\n8\n)12",
-  "options": {
-   "A": "",
-   "B": "",
-   "C": "",
-   "D": ""
-  },
+  "question": "In the group {1, 2, 3, .., 16} under the operation of multiplication modulo 17, the order of the element 3 is\n(A) 4\n(B)8 )12",
+  "options": {},
   "answer": "D",
   "answer_text": null,
   "answer_note": null,
@@ -2593,7 +2575,6 @@
   "subtopic": "",
   "flags": [
    "options_incomplete",
-   "options_repeat",
    "symbols"
   ],
   "images": [
@@ -2608,7 +2589,7 @@
   "paper": "Paper-II-Part-II-Mathematics-AAO-APDCL",
   "q_no": 83,
   "context": null,
-  "question": "If u(t)=u1(t) +u2(t)j+u3(t) isa\ndu\nunit vector and ≠ 0, then the\ndu\nangle between u(t) and is\ndt",
+  "question": "If u(t)=u1(t) +u2(t)j+u3(t) isa du unit vector and ≠ 0, then the du angle between u(t) and is dt",
   "options": {
    "A": "0",
    "B": "π/2",
@@ -2641,7 +2622,7 @@
   "paper": "Paper-II-Part-II-Mathematics-AAO-APDCL",
   "q_no": 84,
   "context": null,
-  "question": "If a graph of five vertices has degrees\nof vertices 1, 4, 3, 3, 3 respectively,\nthen its number of edges is",
+  "question": "If a graph of five vertices has degrees of vertices 1, 4, 3, 3, 3 respectively, then its number of edges is",
   "options": {
    "A": "7",
    "B": "8",
@@ -2652,7 +2633,7 @@
   "answer_text": null,
   "answer_note": null,
   "answer_source": "official_provisional_key",
-  "has_visual": false,
+  "has_visual": true,
   "text_source": "ocr",
   "page": 14,
   "series": "A",
@@ -2660,7 +2641,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [],
-  "images": [],
+  "images": [
+   "images/APSC-APDCL-Assistant-Accounts-Officer-2024-Paper-II-Part-II-Mathematics-AAO-APDCL/q084.webp"
+  ],
   "in_site": true
  },
  {
@@ -2670,18 +2653,18 @@
   "paper": "Paper-II-Part-II-Mathematics-AAO-APDCL",
   "q_no": 85,
   "context": null,
-  "question": "Let G=(V, E) be a simple graph,\nwhere |V|= α and |E|=β. If G'is\nthe complement of graph G, then\nhow many edges does G' have?",
+  "question": "Let G=(V, E) be a simple graph, where |V|= α and |E|=β. If G'is the complement of graph G, then how many edges does G' have?",
   "options": {
    "A": "α-β",
-   "B": "B)α+β α(α-1) -β",
-   "C": "",
+   "B": "α+β",
+   "C": "α(α-1) -β",
    "D": "α(α-1 +β"
   },
   "answer": "C",
   "answer_text": null,
   "answer_note": null,
   "answer_source": "official_provisional_key",
-  "has_visual": false,
+  "has_visual": true,
   "text_source": "ocr",
   "page": 14,
   "series": "A",
@@ -2689,7 +2672,6 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete",
    "math"
   ],
   "images": [
@@ -2704,7 +2686,7 @@
   "paper": "Paper-II-Part-II-Mathematics-AAO-APDCL",
   "q_no": 86,
   "context": null,
-  "question": "An elliptical lamina is such that\nwhen it swings about one latus\nrectum as a horizontal axis, the\nother latus rectum passes through\nthe centre of oscillation. The\neccentricity is",
+  "question": "An elliptical lamina is such that when it swings about one latus rectum as a horizontal axis, the other latus rectum passes through the centre of oscillation. The eccentricity is",
   "options": {
    "A": "4/7",
    "B": "2/3",
@@ -2725,9 +2707,7 @@
   "flags": [
    "math"
   ],
-  "images": [
-   "images/APSC-APDCL-Assistant-Accounts-Officer-2024-Paper-II-Part-II-Mathematics-AAO-APDCL/q086.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -2737,12 +2717,12 @@
   "paper": "Paper-II-Part-II-Mathematics-AAO-APDCL",
   "q_no": 87,
   "context": null,
-  "question": "If p and q are distinct primes\nsuch that a =a(modp) and\n$a{ = a (modq), then",
+  "question": "If p and q are distinct primes such that a =a(modp) and $a{ = a (modq), then",
   "options": {
    "A": "aPq = q(mod pq)",
    "B": "apq = p (mod pq)",
    "C": "αPq = 0 (mod p)",
-   "D": "aPq = a(mod pq) AAO/APDCL/P-II/202-A 51"
+   "D": "aPq = a(mod pq)"
   },
   "answer": "D",
   "answer_text": null,
@@ -2757,7 +2737,8 @@
   "subtopic": "",
   "flags": [
    "symbols",
-   "math"
+   "math",
+   "low_confidence"
   ],
   "images": [
    "images/APSC-APDCL-Assistant-Accounts-Officer-2024-Paper-II-Part-II-Mathematics-AAO-APDCL/q087.webp"
@@ -2771,18 +2752,13 @@
   "paper": "Paper-II-Part-II-Mathematics-AAO-APDCL",
   "q_no": 88,
   "context": null,
-  "question": "How many edges must a planar\ngraph have if it has 7 regions and\n5 vertices?\n8\n10\n12",
-  "options": {
-   "A": "",
-   "B": "",
-   "C": "",
-   "D": ""
-  },
+  "question": "How many edges must a planar graph have if it has 7 regions and 5 vertices?\n(A) 8\n(B)10 ) 12",
+  "options": {},
   "answer": "B",
   "answer_text": null,
   "answer_note": null,
   "answer_source": "official_provisional_key",
-  "has_visual": false,
+  "has_visual": true,
   "text_source": "ocr",
   "page": 14,
   "series": "A",
@@ -2790,8 +2766,7 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete",
-   "options_repeat"
+   "options_incomplete"
   ],
   "images": [
    "images/APSC-APDCL-Assistant-Accounts-Officer-2024-Paper-II-Part-II-Mathematics-AAO-APDCL/q088.webp"
@@ -2805,7 +2780,7 @@
   "paper": "Paper-II-Part-II-Mathematics-AAO-APDCL",
   "q_no": 89,
   "context": null,
-  "question": "The asymptotes to the curve\n$a^2}$ $b2$\n$x2}$ $z\\r}$ = 1 are",
+  "question": "The asymptotes to the curve $a^2}$ $b2$ $x2}$ $z\\r}$ = 1 are",
   "options": {
    "A": "y=±a",
    "B": "y=±b",
@@ -2825,7 +2800,8 @@
   "subtopic": "",
   "flags": [
    "symbols",
-   "math"
+   "math",
+   "low_confidence"
   ],
   "images": [
    "images/APSC-APDCL-Assistant-Accounts-Officer-2024-Paper-II-Part-II-Mathematics-AAO-APDCL/q089.webp"
@@ -2839,7 +2815,7 @@
   "paper": "Paper-II-Part-II-Mathematics-AAO-APDCL",
   "q_no": 90,
   "context": null,
-  "question": "Which of the following relations in\nthe set of natural numbers is not\nreflexive?",
+  "question": "Which of the following relations in the set of natural numbers is not reflexive?",
   "options": {
    "A": "x≤y",
    "B": "x divides y",
@@ -2868,12 +2844,12 @@
   "paper": "Paper-II-Part-II-Mathematics-AAO-APDCL",
   "q_no": 91,
   "context": null,
-  "question": "The general solution of\nthe differential equation\n(D2 _3D+2)y=ex is\nxx-xz2}+x =(\n(y= c1cos+C2 sin-xe\n()y=e^ }+c2e{2x +xe^\n(y= ccos+2sin+xex",
+  "question": "The general solution of the differential equation",
   "options": {
-   "A": "",
-   "B": "",
-   "C": "",
-   "D": ""
+   "A": "2 _3D+2)y=ex is xx-xz2}+x =(",
+   "B": "y= c1cos+C2 sin-xe",
+   "C": "y=e^ }+c2e{2x +xe^",
+   "D": "y= ccos+2sin+xex"
   },
   "answer": "A",
   "answer_text": null,
@@ -2887,10 +2863,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete",
-   "options_repeat",
    "symbols",
-   "math"
+   "math",
+   "low_confidence"
   ],
   "images": [
    "images/APSC-APDCL-Assistant-Accounts-Officer-2024-Paper-II-Part-II-Mathematics-AAO-APDCL/q091.webp"
@@ -2904,11 +2879,11 @@
   "paper": "Paper-II-Part-II-Mathematics-AAO-APDCL",
   "q_no": 92,
   "context": null,
-  "question": "If In dn\n= (xn log x), then\n$dx{",
+  "question": "If In dn (xn log x), then = $dx{",
   "options": {
-   "A": "In = n_In-1 +|n)In =n{n-1 +[n-1",
-   "B": "In = nIn−1",
-   "C": "",
+   "A": "In = n_In-1 +|n",
+   "B": "In =n{n-1 +[n-1",
+   "C": "In = nIn−1",
    "D": "In=n_{_n-1+|n+1"
   },
   "answer": "B",
@@ -2923,9 +2898,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete",
    "symbols",
-   "math"
+   "math",
+   "low_confidence"
   ],
   "images": [
    "images/APSC-APDCL-Assistant-Accounts-Officer-2024-Paper-II-Part-II-Mathematics-AAO-APDCL/q092.webp"
@@ -2939,12 +2914,12 @@
   "paper": "Paper-II-Part-II-Mathematics-AAO-APDCL",
   "q_no": 93,
   "context": null,
-  "question": "The radius of curvature at the pole\nfor the curve r = a sin nθ is",
+  "question": "The radius of curvature at the pole for the curve r = a sin nθ is",
   "options": {
    "A": "1 a(n+1)",
-   "B": "a(n-1)",
-   "C": "a|n",
-   "D": "a·n"
+   "B": "1 a(n-1)",
+   "C": "1 a|n",
+   "D": "1 a·n"
   },
   "answer": "D",
   "answer_text": null,
@@ -2960,9 +2935,7 @@
   "flags": [
    "math"
   ],
-  "images": [
-   "images/APSC-APDCL-Assistant-Accounts-Officer-2024-Paper-II-Part-II-Mathematics-AAO-APDCL/q093.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -2972,12 +2945,12 @@
   "paper": "Paper-II-Part-II-Mathematics-AAO-APDCL",
   "q_no": 94,
   "context": null,
-  "question": "The singular solution of the equation\ndy is\ny = px + where p =\np\tdx\nA)y=2ax+c\ny^{ }=x{}$\n)$y^{2}=4ax\n()y^{2}=$ax+2$\n$95.If$= (x^{2} +$y^{3)}+(x{3}-$y^{2)}$thenh$\nthe value of F·dr following the\npath y2 = x joining (0, 0) to (1, 1)\nis",
+  "question": "The singular solution of the equation where p = dy is y = px + p dx",
   "options": {
-   "A": "19/35",
-   "B": "128/331",
-   "C": "5/9",
-   "D": "2/3 AAO/APDCL/P-II/202-A"
+   "A": "y=2ax+c",
+   "B": "y^{ }=x{}$",
+   "C": "$y^{2}=4ax",
+   "D": "y^{2}=$ax+2$"
   },
   "answer": "C",
   "answer_text": null,
@@ -2992,10 +2965,46 @@
   "subtopic": "",
   "flags": [
    "symbols",
-   "math"
+   "math",
+   "low_confidence"
   ],
   "images": [
    "images/APSC-APDCL-Assistant-Accounts-Officer-2024-Paper-II-Part-II-Mathematics-AAO-APDCL/q094.webp"
+  ],
+  "in_site": true
+ },
+ {
+  "id": "APSC-APDCL-Assistant-Accounts-Officer-2024-Paper-II-Part-II-Mathematics-AAO-APDCL-Q095",
+  "exam": "APSC-APDCL-Assistant-Accounts-Officer",
+  "cycle": "2024",
+  "paper": "Paper-II-Part-II-Mathematics-AAO-APDCL",
+  "q_no": 95,
+  "context": null,
+  "question": "If$= (x^{2} +$y^{3)}+(x{3}-$y^{2)}$thenh$ the value of F·dr following the path y2 = x joining (0, 0) to (1, 1) is",
+  "options": {
+   "A": "19/35",
+   "B": "128/331",
+   "C": "5/9",
+   "D": "2/3"
+  },
+  "answer": "A",
+  "answer_text": null,
+  "answer_note": null,
+  "answer_source": "official_provisional_key",
+  "has_visual": false,
+  "text_source": "ocr",
+  "page": 15,
+  "series": "A",
+  "subject": "",
+  "topic": "",
+  "subtopic": "",
+  "flags": [
+   "symbols",
+   "math",
+   "low_confidence"
+  ],
+  "images": [
+   "images/APSC-APDCL-Assistant-Accounts-Officer-2024-Paper-II-Part-II-Mathematics-AAO-APDCL/q095.webp"
   ],
   "in_site": true
  },
@@ -3006,13 +3015,8 @@
   "paper": "Paper-II-Part-II-Mathematics-AAO-APDCL",
   "q_no": 96,
   "context": null,
-  "question": "A particle moves along the curve\n$x= t3 +1,y=t{2,z=2t+5,where t\nis the time. The component of its\nvelocity at time t = 1 in the direction\ni +j+3 is\n3√sqt11$\t\\qrt1\n)$\\sqrt1 $\t()\\sqrt1 1$",
-  "options": {
-   "A": "",
-   "B": "",
-   "C": "",
-   "D": ""
-  },
+  "question": "A particle moves along the curve $x= t3 +1,y=t{2,z=2t+5,where t is the time. The component of its velocity at time t = 1 in the direction i +j+3 is\n(A) 3√sqt11$ (B) \\qrt1 )$\\sqrt1 $ ()\\sqrt1 1$",
+  "options": {},
   "answer": "D",
   "answer_text": null,
   "answer_note": null,
@@ -3026,7 +3030,6 @@
   "subtopic": "",
   "flags": [
    "options_incomplete",
-   "options_repeat",
    "symbols",
    "math"
   ],
@@ -3042,13 +3045,8 @@
   "paper": "Paper-II-Part-II-Mathematics-AAO-APDCL",
   "q_no": 97,
   "context": null,
-  "question": "1 1 1\nThe value of + + +…\n1×3 5×7 9×11\nis\nπ/8\tπ/4\nπ/2\t(3π/4",
-  "options": {
-   "A": "",
-   "B": "",
-   "C": "",
-   "D": ""
-  },
+  "question": "The value of 1 1 1 + + +… 1×3 5×7 9×11 is\n(A) π/8 (B) π/4 π/2 (3π/4",
+  "options": {},
   "answer": "A",
   "answer_text": null,
   "answer_note": null,
@@ -3061,8 +3059,7 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete",
-   "options_repeat"
+   "options_incomplete"
   ],
   "images": [
    "images/APSC-APDCL-Assistant-Accounts-Officer-2024-Paper-II-Part-II-Mathematics-AAO-APDCL/q097.webp"
@@ -3076,7 +3073,7 @@
   "paper": "Paper-II-Part-II-Mathematics-AAO-APDCL",
   "q_no": 98,
   "context": null,
-  "question": "The remainder, when\n|1 +12+13+.+150\nis divided by 15, is",
+  "question": "The remainder, when |1 +12+13+.+150 is divided by 15, is",
   "options": {
    "A": "1",
    "B": "3",
@@ -3105,7 +3102,7 @@
   "paper": "Paper-II-Part-II-Mathematics-AAO-APDCL",
   "q_no": 99,
   "context": null,
-  "question": "How many generators are there in\nthe cyclic group of order 10?",
+  "question": "How many generators are there in the cyclic group of order 10?",
   "options": {
    "A": "1",
    "B": "2",
@@ -3134,12 +3131,12 @@
   "paper": "Paper-II-Part-II-Mathematics-AAO-APDCL",
   "q_no": 100,
   "context": null,
-  "question": "The general solution of the\ndifferential equation\n$d^{2$\n$dx^{}$ -y=2+3x\nis\n()y=e+c2e2-2-3x\ny=c1e^ +c2e-x+2+3x\n)y=1e^+c2e-x-2-3x\n()y=c1e^+c2e-2x+2-3x",
+  "question": "The general solution of the differential equation $d^{2$ $dx^{}$ -y=2+3x is",
   "options": {
-   "A": "",
-   "B": "",
-   "C": "",
-   "D": ""
+   "A": "y=e+c2e2-2-3x",
+   "B": "y=c1e^ +c2e-x+2+3x",
+   "C": "y=1e^+c2e-x-2-3x",
+   "D": "y=c1e^+c2e-2x+2-3x"
   },
   "answer": "C",
   "answer_text": null,
@@ -3153,10 +3150,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete",
-   "options_repeat",
    "symbols",
-   "math"
+   "math",
+   "low_confidence"
   ],
   "images": [
    "images/APSC-APDCL-Assistant-Accounts-Officer-2024-Paper-II-Part-II-Mathematics-AAO-APDCL/q100.webp"

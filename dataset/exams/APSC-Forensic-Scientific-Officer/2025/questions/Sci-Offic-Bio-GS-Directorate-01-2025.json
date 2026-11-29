@@ -1,17 +1,104 @@
 [
  {
+  "id": "APSC-Forensic-Scientific-Officer-2025-Sci-Offic-Bio-GS-Directorate-01-2025-Q001",
+  "exam": "APSC-Forensic-Scientific-Officer",
+  "cycle": "2025",
+  "paper": "Sci-Offic-Bio-GS-Directorate-01-2025",
+  "q_no": 1,
+  "context": null,
+  "question": "What is the purpose of serial dilution before plating forensic microbiology samples?",
+  "options": {
+   "A": "To kill pathogens",
+   "B": "To concentrate toxins",
+   "C": "To extract DNA",
+   "D": "To reduce microbial load for isolated colony growth"
+  },
+  "answer": null,
+  "answer_text": null,
+  "answer_note": null,
+  "answer_source": null,
+  "has_visual": false,
+  "text_source": "ocr",
+  "page": 2,
+  "series": null,
+  "subject": "",
+  "topic": "",
+  "subtopic": "",
+  "flags": [],
+  "images": [],
+  "in_site": true
+ },
+ {
+  "id": "APSC-Forensic-Scientific-Officer-2025-Sci-Offic-Bio-GS-Directorate-01-2025-Q002",
+  "exam": "APSC-Forensic-Scientific-Officer",
+  "cycle": "2025",
+  "paper": "Sci-Offic-Bio-GS-Directorate-01-2025",
+  "q_no": 2,
+  "context": null,
+  "question": "Which international treaty regulates trade in endangered wood species?",
+  "options": {
+   "A": "Kyoto protocol",
+   "B": "CITES",
+   "C": "Basel convention",
+   "D": "Cartagena protocol"
+  },
+  "answer": null,
+  "answer_text": null,
+  "answer_note": null,
+  "answer_source": null,
+  "has_visual": false,
+  "text_source": "ocr",
+  "page": 2,
+  "series": null,
+  "subject": "",
+  "topic": "",
+  "subtopic": "",
+  "flags": [],
+  "images": [],
+  "in_site": true
+ },
+ {
+  "id": "APSC-Forensic-Scientific-Officer-2025-Sci-Offic-Bio-GS-Directorate-01-2025-Q003",
+  "exam": "APSC-Forensic-Scientific-Officer",
+  "cycle": "2025",
+  "paper": "Sci-Offic-Bio-GS-Directorate-01-2025",
+  "q_no": 3,
+  "context": null,
+  "question": "Which cell line is used for monoclonal antibody production?",
+  "options": {
+   "A": "6JS ()",
+   "B": "Hybridoma",
+   "C": "CHO",
+   "D": "HeLa"
+  },
+  "answer": null,
+  "answer_text": null,
+  "answer_note": null,
+  "answer_source": null,
+  "has_visual": false,
+  "text_source": "ocr",
+  "page": 2,
+  "series": null,
+  "subject": "",
+  "topic": "",
+  "subtopic": "",
+  "flags": [],
+  "images": [],
+  "in_site": true
+ },
+ {
   "id": "APSC-Forensic-Scientific-Officer-2025-Sci-Offic-Bio-GS-Directorate-01-2025-Q004",
   "exam": "APSC-Forensic-Scientific-Officer",
   "cycle": "2025",
   "paper": "Sci-Offic-Bio-GS-Directorate-01-2025",
   "q_no": 4,
   "context": null,
-  "question": "The example shown above is the only correct method of answering.",
+  "question": "Dolly, the sheep, was created using",
   "options": {
-   "A": "",
-   "B": "",
-   "C": "",
-   "D": ""
+   "A": "IVF",
+   "B": "somatic cell nuclear transfer",
+   "C": "microinjection",
+   "D": "CRISPR"
   },
   "answer": "B",
   "answer_text": null,
@@ -19,18 +106,13 @@
   "answer_source": "official_provisional_key",
   "has_visual": false,
   "text_source": "ocr",
-  "page": 1,
+  "page": 2,
   "series": null,
   "subject": "",
   "topic": "",
   "subtopic": "",
-  "flags": [
-   "options_incomplete",
-   "options_repeat"
-  ],
-  "images": [
-   "images/APSC-Forensic-Scientific-Officer-2025-Sci-Offic-Bio-GS-Directorate-01-2025/q004.webp"
-  ],
+  "flags": [],
+  "images": [],
   "in_site": true
  },
  {
@@ -40,12 +122,12 @@
   "paper": "Sci-Offic-Bio-GS-Directorate-01-2025",
   "q_no": 5,
   "context": null,
-  "question": "Use of eraser, blade, chemical whitener fluid to rectify any response is prohibited.\nPlease ensure that the Test Booklet has the required number of pages (16) and 100 questions immediately after",
+  "question": "The main difference between somaclonal and gametoclonal variation is the",
   "options": {
-   "A": "",
-   "B": "",
-   "C": "",
-   "D": ""
+   "A": "type of culture media used",
+   "B": "source of the cells being cultured",
+   "C": "resulting ploidy level of the plants",
+   "D": "type of mutation that occurs"
   },
   "answer": "B",
   "answer_text": null,
@@ -53,18 +135,13 @@
   "answer_source": "official_provisional_key",
   "has_visual": false,
   "text_source": "ocr",
-  "page": 1,
+  "page": 2,
   "series": null,
   "subject": "",
   "topic": "",
   "subtopic": "",
-  "flags": [
-   "options_incomplete",
-   "options_repeat"
-  ],
-  "images": [
-   "images/APSC-Forensic-Scientific-Officer-2025-Sci-Offic-Bio-GS-Directorate-01-2025/q005.webp"
-  ],
+  "flags": [],
+  "images": [],
   "in_site": true
  },
  {
@@ -74,12 +151,12 @@
   "paper": "Sci-Offic-Bio-GS-Directorate-01-2025",
   "q_no": 6,
   "context": null,
-  "question": "opening the Booklet. In case of any discrepancy, please report the same to the Invigilator.\nNo candidate shall be admitted to the Examination Hall/Room 20 minutes after the commencement of the",
+  "question": "What is the function of the Ti plasmid in creating transgenic plants?",
   "options": {
-   "A": "",
-   "B": "",
-   "C": "",
-   "D": ""
+   "A": "It serves as a vector to transfer foreign DNA into plant cells",
+   "B": "It contains the gene for a desired trait",
+   "C": "It provides a source of nutrients for the plant",
+   "D": "It protects the plant from pathogens"
   },
   "answer": "A",
   "answer_text": null,
@@ -87,18 +164,13 @@
   "answer_source": "official_provisional_key",
   "has_visual": false,
   "text_source": "ocr",
-  "page": 1,
+  "page": 2,
   "series": null,
   "subject": "",
   "topic": "",
   "subtopic": "",
-  "flags": [
-   "options_incomplete",
-   "options_repeat"
-  ],
-  "images": [
-   "images/APSC-Forensic-Scientific-Officer-2025-Sci-Offic-Bio-GS-Directorate-01-2025/q006.webp"
-  ],
+  "flags": [],
+  "images": [],
   "in_site": true
  },
  {
@@ -108,31 +180,26 @@
   "paper": "Sci-Offic-Bio-GS-Directorate-01-2025",
   "q_no": 7,
   "context": null,
-  "question": "examination.\nNo candidate shall leave the Examination Hall/Room without prior permission of the Supervisor/Invigilator. No\ncandidate shall be permitted to hand over his/her Answer-Sheet and leave the Examination Hall/Room before\nexpiry of the full time allotted for each paper.",
+  "question": "The primary purpose of genetic engineering to create delayed ripening in fruits is to",
   "options": {
-   "A": "",
-   "B": "",
-   "C": "",
-   "D": ""
+   "A": "increase the fruit's sweetness",
+   "B": "improve its resistance to diseases",
+   "C": "extend its shelf life for trans-portation and storage",
+   "D": "make it more nutritious"
   },
-  "answer": "C",
+  "answer": null,
   "answer_text": null,
   "answer_note": null,
-  "answer_source": "official_provisional_key",
+  "answer_source": null,
   "has_visual": false,
   "text_source": "ocr",
-  "page": 1,
+  "page": 2,
   "series": null,
   "subject": "",
   "topic": "",
   "subtopic": "",
-  "flags": [
-   "options_incomplete",
-   "options_repeat"
-  ],
-  "images": [
-   "images/APSC-Forensic-Scientific-Officer-2025-Sci-Offic-Bio-GS-Directorate-01-2025/q007.webp"
-  ],
+  "flags": [],
+  "images": [],
   "in_site": true
  },
  {
@@ -142,12 +209,12 @@
   "paper": "Sci-Offic-Bio-GS-Directorate-01-2025",
   "q_no": 8,
   "context": null,
-  "question": "No Mobile Phone, Electronic Communication Device, etc., are allowed to be carried inside the Examination\nHall/Room by the candidates. Any Mobile Phone, Electronic Communication Device, etc., found in possession",
+  "question": "Southern blotting is primarily used to detect",
   "options": {
-   "A": "",
-   "B": "",
-   "C": "",
-   "D": ""
+   "A": "RNA sequences",
+   "B": "DNA sequences",
+   "C": "proteins",
+   "D": "lipids"
   },
   "answer": "C",
   "answer_text": null,
@@ -155,18 +222,13 @@
   "answer_source": "official_provisional_key",
   "has_visual": false,
   "text_source": "ocr",
-  "page": 1,
+  "page": 2,
   "series": null,
   "subject": "",
   "topic": "",
   "subtopic": "",
-  "flags": [
-   "options_incomplete",
-   "options_repeat"
-  ],
-  "images": [
-   "images/APSC-Forensic-Scientific-Officer-2025-Sci-Offic-Bio-GS-Directorate-01-2025/q008.webp"
-  ],
+  "flags": [],
+  "images": [],
   "in_site": true
  },
  {
@@ -176,12 +238,12 @@
   "paper": "Sci-Offic-Bio-GS-Directorate-01-2025",
   "q_no": 9,
   "context": null,
-  "question": "of the candidate inside the Examination Hall/Room, even if on off mode, shall be liable for confiscation.\nNo candidate shall have in his/her possession inside the Examination Hall/Room any book, notebook or loose",
+  "question": "The first step in Western blotting is",
   "options": {
-   "A": "",
-   "B": "",
-   "C": "",
-   "D": ""
+   "A": "protein digestion",
+   "B": "protein denaturation",
+   "C": "protein separation by SDS-",
+   "D": "protein amplification"
   },
   "answer": "C",
   "answer_text": null,
@@ -189,18 +251,13 @@
   "answer_source": "official_provisional_key",
   "has_visual": false,
   "text_source": "ocr",
-  "page": 1,
+  "page": 3,
   "series": null,
   "subject": "",
   "topic": "",
   "subtopic": "",
-  "flags": [
-   "options_incomplete",
-   "options_repeat"
-  ],
-  "images": [
-   "images/APSC-Forensic-Scientific-Officer-2025-Sci-Offic-Bio-GS-Directorate-01-2025/q009.webp"
-  ],
+  "flags": [],
+  "images": [],
   "in_site": true
  },
  {
@@ -210,12 +267,12 @@
   "paper": "Sci-Offic-Bio-GS-Directorate-01-2025",
   "q_no": 10,
   "context": null,
-  "question": "paper, except his/her Admission Certificate and other connected papers permitted by the Commission.\nComplete silence must be observed in the Examination Hall/Room. No candidate shall copy from the paper of\nany other candidate, or permit his/her own paper to be copied, or give, or attempt to give, or obtain, or attempt",
+  "question": "Ampholytes in IEF serve to",
   "options": {
-   "A": "",
-   "B": "",
-   "C": "",
-   "D": ""
+   "A": "denature proteins",
+   "B": "create a stable pH gradient",
+   "C": "stain proteins",
+   "D": "bind antibodies"
   },
   "answer": "B",
   "answer_text": null,
@@ -223,18 +280,13 @@
   "answer_source": "official_provisional_key",
   "has_visual": false,
   "text_source": "ocr",
-  "page": 1,
+  "page": 3,
   "series": null,
   "subject": "",
   "topic": "",
   "subtopic": "",
-  "flags": [
-   "options_incomplete",
-   "options_repeat"
-  ],
-  "images": [
-   "images/APSC-Forensic-Scientific-Officer-2025-Sci-Offic-Bio-GS-Directorate-01-2025/q010.webp"
-  ],
+  "flags": [],
+  "images": [],
   "in_site": true
  },
  {
@@ -244,12 +296,12 @@
   "paper": "Sci-Offic-Bio-GS-Directorate-01-2025",
   "q_no": 11,
   "context": null,
-  "question": "to obtain irregular assistance of any kind.",
+  "question": "Which bond is the strongest among the following?",
   "options": {
-   "A": "",
-   "B": "",
-   "C": "",
-   "D": ""
+   "A": "Single covalent bond",
+   "B": "Double covalent bond",
+   "C": "Triple covalent bond",
+   "D": "Hydrogen bond"
   },
   "answer": "C",
   "answer_text": null,
@@ -257,18 +309,13 @@
   "answer_source": "official_provisional_key",
   "has_visual": false,
   "text_source": "ocr",
-  "page": 1,
+  "page": 3,
   "series": null,
   "subject": "",
   "topic": "",
   "subtopic": "",
-  "flags": [
-   "options_incomplete",
-   "options_repeat"
-  ],
-  "images": [
-   "images/APSC-Forensic-Scientific-Officer-2025-Sci-Offic-Bio-GS-Directorate-01-2025/q011.webp"
-  ],
+  "flags": [],
+  "images": [],
   "in_site": true
  },
  {
@@ -278,7 +325,7 @@
   "paper": "Sci-Offic-Bio-GS-Directorate-01-2025",
   "q_no": 12,
   "context": null,
-  "question": "The double-helix model of DNA was\nproposed by",
+  "question": "The double-helix model of DNA was proposed by",
   "options": {
    "A": "Rosalind Franklin",
    "B": "Watson and Crick",
@@ -307,33 +354,26 @@
   "paper": "Sci-Offic-Bio-GS-Directorate-01-2025",
   "q_no": 13,
   "context": null,
-  "question": "fit.\nNo rough work is to be done on the OMR Answer-Sheet. You can do the rough work on the space provided in the\nTest Booklet.\nN.B. : There will be negative marking @ O·25 per 1 (one) mark against each wrong answer.\n[ No. of Questions : 100 (?)\n/32-D\n1. What is the purpose of serial dilution\nbefore plating forensic microbiology\nsamples?\n(A) To kill pathogens\n(B) To concentrate toxins\nTo extract DNA\n(D) To reduce microbial load for\nisolated colony growth\n2. Which international treaty regulates\ntrade in endangered wood species?\n(AKyoto protocol\nCITES\n(C) Basel convention\n(D) Cartagena protocol\n3. Which cell line is used for\nmonoclonal antibody production?\n6JS (?)\nHybridoma\n)CHO\nHeLa\n4. Dolly, the sheep, was created using\n(A) IVF\n(B) somatic cell nuclear transfer\n(?) microinjection\nCRISPR\nSO/DFS/BIO/25/9/32-D\n5. The main difference between\nsomaclonal and gametoclonal\nvariation is the\n(A) type of culture media used\n(B) source of the cells being\ncultured\nresulting ploidy level of the\nplants\n(D) type of mutation that occurs\n6. What is the function of the Ti\nplasmid in creating transgenic\nplants?\n(A) It serves as a vector to transfer\nforeign DNA into plant cells\n(B) It contains the gene for a\ndesired trait\n)It provides a source of nutrients\nfor the plant\n(D) It protects the plant from\npathogens\n7. The primary purpose of genetic\nengineering to create delayed\nripening in fruits is to\n(A) increase the fruit's sweetness\n(?) improve its resistance to\ndiseases\n(C) extend its shelf life for trans-\nportation and storage\n(D) make it more nutritious\n8. Southern blotting is primarily used\nto detect\n(A) RNA sequences\n(?) DNA sequences\nproteins\nlipids\n9. The first step in Western blotting is\n(A) protein digestion\n(B) protein denaturation\n(?) protein separation by SDS-\nPAGE\n(D) protein amplification\n10. Ampholytes in IEF serve to\n(A) denature proteins\n(B) create a stable pH gradient\nstain proteins\nbind antibodies\n11. Which bond is the strongest among\nthe following?\n(A) Single covalent bond\n(BDouble covalent bond\n(C) Triple covalent bond\nHydrogen bond\n12. The double-helix model of DNA was\nproposed by",
+  "question": "What is the role of EDTA in blood sample preservation for DNA analysis?",
   "options": {
-   "A": "Rosalind Franklin",
-   "B": "Watson and Crick",
-   "C": "Levene",
-   "D": "Meselson and Stahl"
+   "A": "It prevents clotting and preserves DNA integrity",
+   "B": "It enhances DNA yield",
+   "C": "It stains nucleic acids",
+   "D": "None of the above"
   },
-  "answer": "A",
+  "answer": null,
   "answer_text": null,
   "answer_note": null,
-  "answer_source": "official_provisional_key",
+  "answer_source": null,
   "has_visual": false,
   "text_source": "ocr",
-  "page": 1,
+  "page": 3,
   "series": null,
   "subject": "",
   "topic": "",
   "subtopic": "",
-  "flags": [
-   "possibly_merged"
-  ],
-  "images": [
-   "images/APSC-Forensic-Scientific-Officer-2025-Sci-Offic-Bio-GS-Directorate-01-2025/q013.webp",
-   "images/APSC-Forensic-Scientific-Officer-2025-Sci-Offic-Bio-GS-Directorate-01-2025/q013-1.webp",
-   "images/APSC-Forensic-Scientific-Officer-2025-Sci-Offic-Bio-GS-Directorate-01-2025/q013-2.webp",
-   "images/APSC-Forensic-Scientific-Officer-2025-Sci-Offic-Bio-GS-Directorate-01-2025/q013-3.webp"
-  ],
+  "flags": [],
+  "images": [],
   "in_site": true
  },
  {
@@ -343,12 +383,12 @@
   "paper": "Sci-Offic-Bio-GS-Directorate-01-2025",
   "q_no": 14,
   "context": null,
-  "question": "Which wavelength is used to\nmeasure DNA concentration using\nUV spectrophotometry?",
+  "question": "Which wavelength is used to measure DNA concentration using UV spectrophotometry?\n(A) 230 nm\n(B) 260 nm\n(C) 280 nm 320 nm\n15. The annealing temperature in PCR depends on\n(A) DNA concentration\n(B) primer melting temperature\n(C) polymerase activity\n(D) magnesium ion concentration\n16. Which of the following forensically important markers consists of short, repeating units of 2-6 base pairs?\nA) VNTR\n(B) STR\n(C) SNP\n(D) None of the above\n17. In a paternity test involving a father-daughter, which marker type is most informative?\n(A) Y-STR",
   "options": {
-   "A": "230 nm",
-   "B": "260 nm",
-   "C": "280 nm",
-   "D": "320 nm"
+   "A": "BmtDNA",
+   "B": "X-STR",
+   "C": "None of the above",
+   "D": "3 [ P.T.O."
   },
   "answer": "B",
   "answer_text": null,
@@ -361,8 +401,12 @@
   "subject": "",
   "topic": "",
   "subtopic": "",
-  "flags": [],
-  "images": [],
+  "flags": [
+   "match_unverified"
+  ],
+  "images": [
+   "images/APSC-Forensic-Scientific-Officer-2025-Sci-Offic-Bio-GS-Directorate-01-2025/q014.webp"
+  ],
   "in_site": true
  },
  {
@@ -459,12 +503,12 @@
   "paper": "Sci-Offic-Bio-GS-Directorate-01-2025",
   "q_no": 18,
   "context": null,
-  "question": "Which molecular technique is most\ncommonly used in wildlife forensics\nfor species identification?\nSTR profiling\n(BDNA barcoding using mitochon-\ndrial COI gene\nWestern blotting\nD)ELISA",
+  "question": "Which molecular technique is most commonly used in wildlife forensics for species identification?",
   "options": {
-   "A": "",
-   "B": "",
-   "C": "",
-   "D": ""
+   "A": "STR profiling",
+   "B": "DNA barcoding using mitochon-drial COI gene",
+   "C": "Western blotting",
+   "D": "ELISA"
   },
   "answer": "B",
   "answer_text": null,
@@ -477,13 +521,8 @@
   "subject": "",
   "topic": "",
   "subtopic": "",
-  "flags": [
-   "options_incomplete",
-   "options_repeat"
-  ],
-  "images": [
-   "images/APSC-Forensic-Scientific-Officer-2025-Sci-Offic-Bio-GS-Directorate-01-2025/q018.webp"
-  ],
+  "flags": [],
+  "images": [],
   "in_site": true
  },
  {
@@ -493,7 +532,7 @@
   "paper": "Sci-Offic-Bio-GS-Directorate-01-2025",
   "q_no": 19,
   "context": null,
-  "question": "A species listed as Extinct in the\nWild'(EW) means",
+  "question": "A species listed as Extinct in the Wild'(EW) means",
   "options": {
    "A": "no individual exists anywhere",
    "B": "only captive or cultivated populations remain",
@@ -522,7 +561,7 @@
   "paper": "Sci-Offic-Bio-GS-Directorate-01-2025",
   "q_no": 20,
   "context": null,
-  "question": "The Wildlife (Protection) Act, 1972\nwas enacted to",
+  "question": "The Wildlife (Protection) Act, 1972 was enacted to",
   "options": {
    "A": "promote hunting tourism",
    "B": "regulate forest produce trade",
@@ -551,12 +590,12 @@
   "paper": "Sci-Offic-Bio-GS-Directorate-01-2025",
   "q_no": 21,
   "context": null,
-  "question": "In capillary electrophoresis, PCR\nproducts of amelogenin generally\nappear as",
+  "question": "In capillary electrophoresis, PCR products of amelogenin generally appear as",
   "options": {
    "A": "106 bp for AMELX and 112 bp for AMELY",
    "B": "212 bp for AMELX and 218 bp for AMELY",
    "C": "150 bp for AMELX and 156 bp for AMELY",
-   "D": "90 bp for AMELX and 96 bp for AMELY SO/DFS/BIO/25/9/32-D 4"
+   "D": "90 bp for AMELX and 96 bp for AMELY"
   },
   "answer": "A",
   "answer_text": null,
@@ -580,7 +619,7 @@
   "paper": "Sci-Offic-Bio-GS-Directorate-01-2025",
   "q_no": 22,
   "context": null,
-  "question": "In Sanger sequencing, which type of\nnucleotides is responsible for chain\ntermination?",
+  "question": "In Sanger sequencing, which type of nucleotides is responsible for chain termination?",
   "options": {
    "A": "dNTPs",
    "B": "ddNTPs",
@@ -638,7 +677,7 @@
   "paper": "Sci-Offic-Bio-GS-Directorate-01-2025",
   "q_no": 24,
   "context": null,
-  "question": "Epigenetic markers in forensic DNA\nanalysis are useful for",
+  "question": "Epigenetic markers in forensic DNA analysis are useful for",
   "options": {
    "A": "identifying tissue type or age of donor",
    "B": "STR-based kinship analysis",
@@ -667,10 +706,10 @@
   "paper": "Sci-Offic-Bio-GS-Directorate-01-2025",
   "q_no": 25,
   "context": null,
-  "question": "In the CRISPR-Cas9 system, the\nguide RNA (gRNA) is responsible for",
+  "question": "In the CRISPR-Cas9 system, the guide RNA (gRNA) is responsible for",
   "options": {
    "A": "cleaving the target DNA",
-   "B": "directing Cas9 to a comple- mentary DNA sequence",
+   "B": "directing Cas9 to a comple-mentary DNA sequence",
    "C": "synthesizing new DNA strands",
    "D": "repairing DNA breaks"
   },
@@ -696,7 +735,7 @@
   "paper": "Sci-Offic-Bio-GS-Directorate-01-2025",
   "q_no": 26,
   "context": null,
-  "question": "What is one major limitation of\nmicrobiome analysis in forensic\ncasework?",
+  "question": "What is one major limitation of microbiome analysis in forensic casework?",
   "options": {
    "A": "Microbial DNA is too stable",
    "B": "Microbial signatures can change with time, environment, and lifestyle",
@@ -725,10 +764,10 @@
   "paper": "Sci-Offic-Bio-GS-Directorate-01-2025",
   "q_no": 27,
   "context": null,
-  "question": "Which of the following best defines\nQuality Control (QC)?",
+  "question": "Which of the following best defines Quality Control (QC)?",
   "options": {
    "A": "A system of external audits for laboratory accreditation",
-   "B": "Day-to-day operational tech- niques to check the quality of processes and outputs",
+   "B": "Day-to-day operational tech-niques to check the quality of processes and outputs",
    "C": "International regulations on wildlife forensic evidence",
    "D": "None of the above"
   },
@@ -754,7 +793,7 @@
   "paper": "Sci-Offic-Bio-GS-Directorate-01-2025",
   "q_no": 28,
   "context": null,
-  "question": "Why are negative controls important\nin forensic biology PCR assays?",
+  "question": "Why are negative controls important in forensic biology PCR assays?",
   "options": {
    "A": "To detect contamination during sample preparation",
    "B": "To confirm the accuracy of DNA sequencing",
@@ -783,12 +822,12 @@
   "paper": "Sci-Offic-Bio-GS-Directorate-01-2025",
   "q_no": 29,
   "context": null,
-  "question": "If a scientist discovers a new drug\nmolecule and gets exclusive rights\nfor 20 years, which IPR does this\nrepresent?",
+  "question": "If a scientist discovers a new drug molecule and gets exclusive rights for 20 years, which IPR does this represent?",
   "options": {
    "A": "Trademark",
    "B": "Patent",
    "C": "Copyright",
-   "D": "Geographical indication SO/DFS/BIO/25/9/32-D 5"
+   "D": "Geographical indication"
   },
   "answer": "B",
   "answer_text": null,
@@ -812,12 +851,12 @@
   "paper": "Sci-Offic-Bio-GS-Directorate-01-2025",
   "q_no": 30,
   "context": null,
-  "question": "The slogan 'Creative India,\nInnovative India' is associated with",
+  "question": "The slogan 'Creative India, Innovative India' is associated with\n(A) Make in India (National IPR Policy\n(C) Digital India Mission\n(D) Atmanirbhar Bharat Abhiyan\n31. Why is NABL accreditation important for forensic laboratories in India?\n(A) To reduce case backlog\n(B) To ensure scientific validity and international acceptance of reports\n(C) To allow forensic labs to conduct autopsies\n(D) To provide legal training to forensic scientists\n32. Which of the following factors contributes to uncertainty in forensic DNA analysis?\n(A) Pipetting error\n(B) Instrument calibration\n(C) Environmental contamination\n(D)All of the above\n33. Innate immunity is ) specific",
   "options": {
-   "A": "Make in India",
-   "B": "National IPR Policy",
-   "C": "Digital India Mission",
-   "D": "Atmanirbhar Bharat Abhiyan"
+   "A": "acquired after infection",
+   "B": "present from birth, nonspecific",
+   "C": "memory-based",
+   "D": "5 [ P.T.O."
   },
   "answer": "B",
   "answer_text": null,
@@ -830,8 +869,12 @@
   "subject": "",
   "topic": "",
   "subtopic": "",
-  "flags": [],
-  "images": [],
+  "flags": [
+   "match_unverified"
+  ],
+  "images": [
+   "images/APSC-Forensic-Scientific-Officer-2025-Sci-Offic-Bio-GS-Directorate-01-2025/q030.webp"
+  ],
   "in_site": true
  },
  {
@@ -928,7 +971,7 @@
   "paper": "Sci-Offic-Bio-GS-Directorate-01-2025",
   "q_no": 34,
   "context": null,
-  "question": "Metabolism of glucose to produce\npyruvate happens during",
+  "question": "Metabolism of glucose to produce pyruvate happens during",
   "options": {
    "A": "pentose phosphate pathway",
    "B": "glycolysis",
@@ -957,7 +1000,7 @@
   "paper": "Sci-Offic-Bio-GS-Directorate-01-2025",
   "q_no": 35,
   "context": null,
-  "question": "Taxonomic hierarchy from broader to\nspecific is",
+  "question": "Taxonomic hierarchy from broader to specific is",
   "options": {
    "A": "Species, Genus, Family, Order",
    "B": "Kingdom, Phylum, Class, Order, Family, Genus, Species",
@@ -986,7 +1029,7 @@
   "paper": "Sci-Offic-Bio-GS-Directorate-01-2025",
   "q_no": 36,
   "context": null,
-  "question": "The Bombay blood group is also\nknown as",
+  "question": "The Bombay blood group is also known as",
   "options": {
    "A": "Rh-null blood group",
    "B": "hh phenotype",
@@ -1015,7 +1058,7 @@
   "paper": "Sci-Offic-Bio-GS-Directorate-01-2025",
   "q_no": 37,
   "context": null,
-  "question": "Type I hypersensitivity is mediated\nby",
+  "question": "Type I hypersensitivity is mediated by",
   "options": {
    "A": "IgG and IgM antibodies",
    "B": "cytotoxic T cells",
@@ -1044,12 +1087,12 @@
   "paper": "Sci-Offic-Bio-GS-Directorate-01-2025",
   "q_no": 38,
   "context": null,
-  "question": "The ability of a microscope to\ndistinguish two points as separate is\ncalled",
+  "question": "The ability of a microscope to distinguish two points as separate is called",
   "options": {
    "A": "magnification",
    "B": "illumination",
    "C": "resolution",
-   "D": "refraction SO/DFS/BIO/25/9/32-D 6"
+   "D": "refraction"
   },
   "answer": "C",
   "answer_text": null,
@@ -1073,7 +1116,7 @@
   "paper": "Sci-Offic-Bio-GS-Directorate-01-2025",
   "q_no": 39,
   "context": null,
-  "question": "Who is known as the Father of\nTaxonomy'?",
+  "question": "Who is known as the Father of Taxonomy'?",
   "options": {
    "A": "Charles Darwin",
    "B": "Carl Linnaeus",
@@ -1102,12 +1145,12 @@
   "paper": "Sci-Offic-Bio-GS-Directorate-01-2025",
   "q_no": 40,
   "context": null,
-  "question": "The number of daughter cells formed\nafter one complete meiotic division is\n)2 diploids\n2 haploids\n4 haploids\n4 diploids",
+  "question": "The number of daughter cells formed after one complete meiotic division is",
   "options": {
-   "A": "",
-   "B": "",
-   "C": "",
-   "D": ""
+   "A": "2 diploids",
+   "B": "2 haploids",
+   "C": "4 haploids",
+   "D": "4 diploids"
   },
   "answer": "C",
   "answer_text": null,
@@ -1120,13 +1163,8 @@
   "subject": "",
   "topic": "",
   "subtopic": "",
-  "flags": [
-   "options_incomplete",
-   "options_repeat"
-  ],
-  "images": [
-   "images/APSC-Forensic-Scientific-Officer-2025-Sci-Offic-Bio-GS-Directorate-01-2025/q040.webp"
-  ],
+  "flags": [],
+  "images": [],
   "in_site": true
  },
  {
@@ -1136,7 +1174,7 @@
   "paper": "Sci-Offic-Bio-GS-Directorate-01-2025",
   "q_no": 41,
   "context": null,
-  "question": "In forensic science, SEM can be\nparticularly applied to",
+  "question": "In forensic science, SEM can be particularly applied to",
   "options": {
    "A": "DNA sequencing",
    "B": "analysis of gunshot residue (GSR)",
@@ -1165,7 +1203,7 @@
   "paper": "Sci-Offic-Bio-GS-Directorate-01-2025",
   "q_no": 42,
   "context": null,
-  "question": "The zone in which antigen-antibody\ncomplexes are formed optimally is\ncalled",
+  "question": "The zone in which antigen-antibody complexes are formed optimally is called",
   "options": {
    "A": "prozone",
    "B": "postzone",
@@ -1194,7 +1232,7 @@
   "paper": "Sci-Offic-Bio-GS-Directorate-01-2025",
   "q_no": 43,
   "context": null,
-  "question": "The Marsh test, developed in 1836,\nwas used to detect which poison?",
+  "question": "The Marsh test, developed in 1836, was used to detect which poison?",
   "options": {
    "A": "Cyanide",
    "B": "Arsenic",
@@ -1223,12 +1261,12 @@
   "paper": "Sci-Offic-Bio-GS-Directorate-01-2025",
   "q_no": 44,
   "context": null,
-  "question": "Which of the following international\nstandards does NABL use for\naccrediting testing and calibration\nlaboratories?\nISO 9001\nBISO/IEC 17025\nISO 14001\nll of the above",
+  "question": "Which of the following international standards does NABL use for accrediting testing and calibration laboratories?",
   "options": {
-   "A": "",
-   "B": "",
-   "C": "",
-   "D": ""
+   "A": "ISO 9001",
+   "B": "BISO/IEC 17025",
+   "C": "ISO 14001",
+   "D": "ll of the above"
   },
   "answer": "B",
   "answer_text": null,
@@ -1241,13 +1279,8 @@
   "subject": "",
   "topic": "",
   "subtopic": "",
-  "flags": [
-   "options_incomplete",
-   "options_repeat"
-  ],
-  "images": [
-   "images/APSC-Forensic-Scientific-Officer-2025-Sci-Offic-Bio-GS-Directorate-01-2025/q044.webp"
-  ],
+  "flags": [],
+  "images": [],
   "in_site": true
  },
  {
@@ -1257,9 +1290,9 @@
   "paper": "Sci-Offic-Bio-GS-Directorate-01-2025",
   "q_no": 45,
   "context": null,
-  "question": "What is the medullary index of\nhuman hair typically?",
+  "question": "What is the medullary index of human hair typically?",
   "options": {
-   "A": "Greater than 0. 5",
+   "A": "Greater than 0.5",
    "B": "Less than 0·3",
    "C": "Exactly 1",
    "D": "Between 0·3 and 0·5"
@@ -1286,12 +1319,12 @@
   "paper": "Sci-Offic-Bio-GS-Directorate-01-2025",
   "q_no": 46,
   "context": null,
-  "question": "Which microscopy technique is most\ncommonly used for pollen grain\nidentification?",
+  "question": "Which microscopy technique is most commonly used for pollen grain identification?",
   "options": {
    "A": "SEM",
    "B": "Light Microscopy",
    "C": "Fluorescence Microscopy",
-   "D": "Confocal Microscopy SO/DFS/BIO/25/9/32-D 7"
+   "D": "Confocal Microscopy"
   },
   "answer": "B",
   "answer_text": null,
@@ -1315,12 +1348,12 @@
   "paper": "Sci-Offic-Bio-GS-Directorate-01-2025",
   "q_no": 47,
   "context": null,
-  "question": "What is the role of spore prints in\nPsilocybe mushroom identification?",
+  "question": "What is the role of spore prints in Psilocybe mushroom identification?\n(A) Detecting toxins\n( Determining age\n(C) Confirming species via spore color\n(D) Measuring psilocybin content\n48. Which component is unique to Gram-negative bacterial outer membrane?\n(A) Teichoic acid\nPeptidoglycan\n(C) Lipopolysaccharide (LPS) Capsule\n49. Presence of diatoms in bone marrow indicates\n(A) postmortem immersion\n(B) antemortem drowning\npoisoning\n(hypothermia\n50. Algae can be used in forensic science to\n(A) identify time of death",
   "options": {
-   "A": "Detecting toxins",
-   "B": "Determining age",
-   "C": "Confirming species via spore color",
-   "D": "Measuring psilocybin content"
+   "A": "trace water source in drowning cases",
+   "B": "detect explosives",
+   "C": "analyze fingerprints",
+   "D": "7 [ P.T.O."
   },
   "answer": "C",
   "answer_text": null,
@@ -1333,8 +1366,12 @@
   "subject": "",
   "topic": "",
   "subtopic": "",
-  "flags": [],
-  "images": [],
+  "flags": [
+   "match_unverified"
+  ],
+  "images": [
+   "images/APSC-Forensic-Scientific-Officer-2025-Sci-Offic-Bio-GS-Directorate-01-2025/q047.webp"
+  ],
   "in_site": true
  },
  {
@@ -1431,7 +1468,7 @@
   "paper": "Sci-Offic-Bio-GS-Directorate-01-2025",
   "q_no": 51,
   "context": null,
-  "question": "Select the option that expresses the\ngiven sentence in active voice :\n\"Admittance was refused to him by\nthe airport security.\"",
+  "question": "Select the option that expresses the given sentence in active voice : \"Admittance was refused to him by the airport security.\"",
   "options": {
    "A": "The airport security is refusing him admittance.",
    "B": "The airport security refused him admittance.",
@@ -1460,7 +1497,7 @@
   "paper": "Sci-Offic-Bio-GS-Directorate-01-2025",
   "q_no": 52,
   "context": null,
-  "question": "What is the term for an imaginary\nideal society free from poverty and\nsuffering?",
+  "question": "What is the term for an imaginary ideal society free from poverty and suffering?",
   "options": {
    "A": "Arcadia",
    "B": "Utopia",
@@ -1489,12 +1526,12 @@
   "paper": "Sci-Offic-Bio-GS-Directorate-01-2025",
   "q_no": 53,
   "context": null,
-  "question": "Choose the correct option to\ncomplete the given sentence :\n\"Have you ever_ Delhi?\"",
+  "question": "Choose the correct option to complete the given sentence : \"Have you ever_ Delhi?\"",
   "options": {
    "A": "being in",
    "B": "being to",
    "C": "been in",
-   "D": "been to SO/DFS/BIO/25/9/32-D"
+   "D": "been to"
   },
   "answer": "D",
   "answer_text": null,
@@ -1518,7 +1555,7 @@
   "paper": "Sci-Offic-Bio-GS-Directorate-01-2025",
   "q_no": 54,
   "context": null,
-  "question": "Choose the correct sentence from\nthe given options.",
+  "question": "Choose the correct sentence from the given options.",
   "options": {
    "A": "Bina is clever but she lacks of experience.",
    "B": "Bina is clever but she lacks for experience.",
@@ -1547,7 +1584,7 @@
   "paper": "Sci-Offic-Bio-GS-Directorate-01-2025",
   "q_no": 55,
   "context": null,
-  "question": "Arrange the words in correct order to\nform a meaningful sentence :\nUnfortunately, I have \"\nP : to be a singer\nQ : although I always wanted\nR : little talent in singing",
+  "question": "Arrange the words in correct order to form a meaningful sentence : Unfortunately, I have \" P : to be a singer Q : although I always wanted R : little talent in singing",
   "options": {
    "A": "QRP",
    "B": "PQR",
@@ -1576,7 +1613,7 @@
   "paper": "Sci-Offic-Bio-GS-Directorate-01-2025",
   "q_no": 56,
   "context": null,
-  "question": "What is the right beginning of the\nsentence given below? Select the\ncorrect answer from the options.\nin this country as after the\nstrong earthquake.",
+  "question": "What is the right beginning of the sentence given below? Select the correct answer from the options. in this country as after the strong earthquake.",
   "options": {
    "A": "Never the conditions were so serious",
    "B": "When were the conditions so serious",
@@ -1605,7 +1642,7 @@
   "paper": "Sci-Offic-Bio-GS-Directorate-01-2025",
   "q_no": 57,
   "context": null,
-  "question": "Asexual reproduction takes place\nthrough budding in",
+  "question": "Asexual reproduction takes place through budding in",
   "options": {
    "A": "Amoeba",
    "B": "Yeast",
@@ -1634,7 +1671,7 @@
   "paper": "Sci-Offic-Bio-GS-Directorate-01-2025",
   "q_no": 58,
   "context": null,
-  "question": "Which of the following is not a part\nof the female reproductive system of\nhuman beings?",
+  "question": "Which of the following is not a part of the female reproductive system of human beings?",
   "options": {
    "A": "Ovary",
    "B": "Uterus",
@@ -1692,12 +1729,12 @@
   "paper": "Sci-Offic-Bio-GS-Directorate-01-2025",
   "q_no": 60,
   "context": null,
-  "question": "Which of the following is not an\nexample of source of biomass\nenergy?",
+  "question": "Which of the following is not an example of source of biomass energy?",
   "options": {
    "A": "Wood",
    "B": "Gobar gas",
    "C": "Nuclear energy",
-   "D": "Coal SO/DFS/BIO/25/9/32-D"
+   "D": "Coal"
   },
   "answer": "C",
   "answer_text": null,
@@ -1721,7 +1758,7 @@
   "paper": "Sci-Offic-Bio-GS-Directorate-01-2025",
   "q_no": 61,
   "context": null,
-  "question": "Which of the following constitute a\nfood chain?",
+  "question": "Which of the following constitute a food chain?",
   "options": {
    "A": "Grass, Wheat and Mango",
    "B": "Grass, Goat and Human",
@@ -1750,7 +1787,7 @@
   "paper": "Sci-Offic-Bio-GS-Directorate-01-2025",
   "q_no": 62,
   "context": null,
-  "question": "The human eye forms the image of\nan object at its\n(A) cornea\niris\npupil\nretina\n6. 2FeSO4(s) Heat → Fe203(s) +\nSO2(g) + SO3(g)\nThe above reaction is an example\nof a",
+  "question": "The human eye forms the image of an object at its\n(A) cornea iris pupil retina\n6. 2FeSO4(s) Heat → Fe203(s) + SO2(g) + SO3(g) The above reaction is an example of a",
   "options": {
    "A": "combination reaction",
    "B": "double displacement reaction",
@@ -1779,7 +1816,7 @@
   "paper": "Sci-Offic-Bio-GS-Directorate-01-2025",
   "q_no": 64,
   "context": null,
-  "question": "While cooking, if the bottom of the\nvessel is getting blackened on the\noutside, it means that",
+  "question": "While cooking, if the bottom of the vessel is getting blackened on the outside, it means that",
   "options": {
    "A": "the food is not cooking completely",
    "B": "the fuel is not burning completely",
@@ -1808,7 +1845,7 @@
   "paper": "Sci-Offic-Bio-GS-Directorate-01-2025",
   "q_no": 65,
   "context": null,
-  "question": "A solution turns red litmus blue, its\npH is likely to be",
+  "question": "A solution turns red litmus blue, its pH is likely to be",
   "options": {
    "A": "1",
    "B": "4",
@@ -1866,7 +1903,7 @@
   "paper": "Sci-Offic-Bio-GS-Directorate-01-2025",
   "q_no": 67,
   "context": null,
-  "question": "Which of the following is true when\ndilute hydrochloric acid is added to\niron fillings?",
+  "question": "Which of the following is true when dilute hydrochloric acid is added to iron fillings?",
   "options": {
    "A": "Hydrogen gas and iron chloride are produced",
    "B": "Chlorine gas and iron hydroxide are produced",
@@ -1895,13 +1932,8 @@
   "paper": "Sci-Offic-Bio-GS-Directorate-01-2025",
   "q_no": 68,
   "context": null,
-  "question": "Element X forms a chloride with the\nformula XCl2, which is a solid with a\nhigh melting point. X would most\nlikely be in the same group of the\nperiodic table as\nNa\nMg\nA1\nSO/DFS/BIO/25/9/32-D\t10",
-  "options": {
-   "A": "",
-   "B": "",
-   "C": "",
-   "D": ""
-  },
+  "question": "Element X forms a chloride with the formula XCl2, which is a solid with a high melting point. X would most likely be in the same group of the periodic table as\n(A) Na\n(B) Mg ) A1",
+  "options": {},
   "answer": "B",
   "answer_text": null,
   "answer_note": null,
@@ -1914,8 +1946,7 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete",
-   "options_repeat"
+   "options_incomplete"
   ],
   "images": [
    "images/APSC-Forensic-Scientific-Officer-2025-Sci-Offic-Bio-GS-Directorate-01-2025/q068.webp"
@@ -1929,12 +1960,12 @@
   "paper": "Sci-Offic-Bio-GS-Directorate-01-2025",
   "q_no": 69,
   "context": null,
-  "question": "The human eye can focus objects at\ndifferent distances by adjusting the\nfocal length of the eye lens. This is\ndue to\npresbyopia\naccommodation\nnearsightedness\nfarsightedness",
+  "question": "The human eye can focus objects at different distances by adjusting the focal length of the eye lens. This is due to",
   "options": {
-   "A": "",
-   "B": "",
-   "C": "",
-   "D": ""
+   "A": "presbyopia",
+   "B": "accommodation",
+   "C": "nearsightedness",
+   "D": "farsightedness"
   },
   "answer": "B",
   "answer_text": null,
@@ -1947,13 +1978,8 @@
   "subject": "",
   "topic": "",
   "subtopic": "",
-  "flags": [
-   "options_incomplete",
-   "options_repeat"
-  ],
-  "images": [
-   "images/APSC-Forensic-Scientific-Officer-2025-Sci-Offic-Bio-GS-Directorate-01-2025/q069.webp"
-  ],
+  "flags": [],
+  "images": [],
   "in_site": true
  },
  {
@@ -1963,7 +1989,7 @@
   "paper": "Sci-Offic-Bio-GS-Directorate-01-2025",
   "q_no": 70,
   "context": null,
-  "question": "An electric bulb is connected to a\n220V generator. The current is\n0·50 A. What is the power of the\nbulb?",
+  "question": "An electric bulb is connected to a 220V generator. The current is 0·50 A. What is the power of the bulb?",
   "options": {
    "A": "110 W",
    "B": "100 W",
@@ -1992,7 +2018,7 @@
   "paper": "Sci-Offic-Bio-GS-Directorate-01-2025",
   "q_no": 71,
   "context": null,
-  "question": "No matter how far you stand from a\nmirror, your image appears erect.\nThe mirror is likely to be",
+  "question": "No matter how far you stand from a mirror, your image appears erect. The mirror is likely to be",
   "options": {
    "A": "plane",
    "B": "concave",
@@ -2021,7 +2047,7 @@
   "paper": "Sci-Offic-Bio-GS-Directorate-01-2025",
   "q_no": 72,
   "context": null,
-  "question": "Most of the sources of energy we use\nrepresent stored solar energy. Which\nof the following is not ultimately\nderived from the sun's energy?",
+  "question": "Most of the sources of energy we use represent stored solar energy. Which of the following is not ultimately derived from the sun's energy?",
   "options": {
    "A": "Geothermal energy",
    "B": "Wind energy",
@@ -2050,7 +2076,7 @@
   "paper": "Sci-Offic-Bio-GS-Directorate-01-2025",
   "q_no": 73,
   "context": null,
-  "question": "The phenomenon of electromagnetic\ninduction is",
+  "question": "The phenomenon of electromagnetic induction is",
   "options": {
    "A": "the process of charging a body",
    "B": "the process of generating magnetic field due to a current passing through a coil",
@@ -2079,10 +2105,10 @@
   "paper": "Sci-Offic-Bio-GS-Directorate-01-2025",
   "q_no": 74,
   "context": null,
-  "question": "A spherical mirror and a thin\nspherical lens have each a focal\nlength of -15 cm. The mirror and the\nlens are likely to be",
+  "question": "A spherical mirror and a thin spherical lens have each a focal length of -15 cm. The mirror and the lens are likely to be",
   "options": {
    "A": "both concave",
-   "B": "both convex",
+   "B": "oth convex",
    "C": "the mirror is concave and the lens is convex",
    "D": "the mirror is convex, but the lens is concave"
   },
@@ -2108,12 +2134,12 @@
   "paper": "Sci-Offic-Bio-GS-Directorate-01-2025",
   "q_no": 75,
   "context": null,
-  "question": "The Constitutional Amendment Act\nrelated to GST (Goods and Services\nTax) is",
+  "question": "The Constitutional Amendment Act related to GST (Goods and Services Tax) is",
   "options": {
    "A": "95th, 2009",
    "B": "94th,2006",
    "C": "99th, 2014",
-   "D": "101st, 2016 SO/DFS/BIO/25/9/32-D 11"
+   "D": "101st, 2016"
   },
   "answer": "D",
   "answer_text": null,
@@ -2137,7 +2163,7 @@
   "paper": "Sci-Offic-Bio-GS-Directorate-01-2025",
   "q_no": 76,
   "context": null,
-  "question": "Match the following pen-names with\nthe original names of the persons\nand select the correct answer from\nthe options given below :\n. Rongmon\t(i) Imran Shah\n2. Sheelabhadra (ii)Nabakanta Barua\n3. Ekhud Kokaideu (iii) Robin Dey\n4. Kumbhakarna (iν) Rebati Mohan\nDutta Choudhury\nOptions :",
+  "question": "Match the following pen-names with the original names of the persons and select the correct answer from the options given below : . Rongmon (i) Imran Shah\n2. Sheelabhadra (ii)Nabakanta Barua\n3. Ekhud Kokaideu (iii) Robin Dey\n4. Kumbhakarna (iν) Rebati Mohan Dutta Choudhury Options :",
   "options": {
    "A": "1−(iν), 2−(ii), 3(i), 4(iii)",
    "B": "1−(iii), 2−(ν), 3(ii), 4(i)",
@@ -2158,9 +2184,7 @@
   "flags": [
    "symbols"
   ],
-  "images": [
-   "images/APSC-Forensic-Scientific-Officer-2025-Sci-Offic-Bio-GS-Directorate-01-2025/q076.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -2170,7 +2194,7 @@
   "paper": "Sci-Offic-Bio-GS-Directorate-01-2025",
   "q_no": 77,
   "context": null,
-  "question": "\"Swaraj is my birth right and I shall\nhave it.\" This slogan is associated\nwith",
+  "question": "\"Swaraj is my birth right and I shall have it.\" This slogan is associated with",
   "options": {
    "A": "Lal Bahadur Shastri",
    "B": "Sardar Vallabhbhai Patel",
@@ -2199,7 +2223,7 @@
   "paper": "Sci-Offic-Bio-GS-Directorate-01-2025",
   "q_no": 78,
   "context": null,
-  "question": "\"Assamese women weave fairy tales\nin their cloths.\" Who gave this\nstatement?",
+  "question": "\"Assamese women weave fairy tales in their cloths.\" Who gave this statement?",
   "options": {
    "A": "Jawaharlal Nehru",
    "B": "Lal Bahadur Shastri",
@@ -2228,7 +2252,7 @@
   "paper": "Sci-Offic-Bio-GS-Directorate-01-2025",
   "q_no": 79,
   "context": null,
-  "question": "Galileo was an Italian astronomer\nwho",
+  "question": "Galileo was an Italian astronomer who",
   "options": {
    "A": "developed the telescope",
    "B": "discovered four satellites of Jupiter",
@@ -2257,7 +2281,7 @@
   "paper": "Sci-Offic-Bio-GS-Directorate-01-2025",
   "q_no": 80,
   "context": null,
-  "question": "Recently the Pamban Bridge in Tamil\nNadu was in news. What is the\nsignificance about it?",
+  "question": "Recently the Pamban Bridge in Tamil Nadu was in news. What is the significance about it?",
   "options": {
    "A": "It is the longest railway bridge in India",
    "B": "It is the first undersea railway tunnel in India",
@@ -2286,12 +2310,12 @@
   "paper": "Sci-Offic-Bio-GS-Directorate-01-2025",
   "q_no": 81,
   "context": null,
-  "question": "Which one of the following sectors\ncurrently contributes the largest\nshare to India's Gross Domestic\nProduct (GDP)?",
+  "question": "Which one of the following sectors currently contributes the largest share to India's Gross Domestic Product (GDP)?",
   "options": {
    "A": "Agriculture",
    "B": "Industry",
    "C": "Services",
-   "D": "Mining SO/DFS/BIO/25/9/32-D"
+   "D": "Mining"
   },
   "answer": "C",
   "answer_text": null,
@@ -2315,7 +2339,7 @@
   "paper": "Sci-Offic-Bio-GS-Directorate-01-2025",
   "q_no": 82,
   "context": null,
-  "question": "'Carrying capacity' is intertwined\nwith the concept of",
+  "question": "'Carrying capacity' is intertwined with the concept of",
   "options": {
    "A": "natural resources",
    "B": "human resources",
@@ -2344,7 +2368,7 @@
   "paper": "Sci-Offic-Bio-GS-Directorate-01-2025",
   "q_no": 83,
   "context": null,
-  "question": "India's highest literary honour, the\nprestigious 59th Jnanpith Award in\n2025 was awarded to",
+  "question": "India's highest literary honour, the prestigious 59th Jnanpith Award in 2025 was awarded to",
   "options": {
    "A": "Jagadguru Rambhadracharya",
    "B": "Vinod Kumar Shukla",
@@ -2373,7 +2397,7 @@
   "paper": "Sci-Offic-Bio-GS-Directorate-01-2025",
   "q_no": 84,
   "context": null,
-  "question": "The full form of DoNER in the\ncontext of the Indian Government is",
+  "question": "The full form of DoNER in the context of the Indian Government is",
   "options": {
    "A": "Department of North East Research",
    "B": "Department of National Energy Resources",
@@ -2402,7 +2426,7 @@
   "paper": "Sci-Offic-Bio-GS-Directorate-01-2025",
   "q_no": 85,
   "context": null,
-  "question": "Which type of aircraft was involved\nin the Air India Flight 171 crash that\noccurred shortly at Ahmedabad on\n12th June, 2025?",
+  "question": "Which type of aircraft was involved in the Air India Flight 171 crash that occurred shortly at Ahmedabad on 12th June, 2025?",
   "options": {
    "A": "Boeing 737-800",
    "B": "irbus A320-200",
@@ -2431,10 +2455,10 @@
   "paper": "Sci-Offic-Bio-GS-Directorate-01-2025",
   "q_no": 86,
   "context": null,
-  "question": "Two women officers gained national\nattention for leading the official\nmedia briefing on Operation Sindoor\nin May, 2025 were",
+  "question": "Two women officers gained national attention for leading the official media briefing on Operation Sindoor in May, 2025 were",
   "options": {
    "A": "Wing Commander Manjula Mandal and Colonel Anita Desai",
-   "B": "Wing Commander Vyomika Singh and Colonel Sofiya Qureshi",
+   "B": "BWing Commander Vyomika Singh and Colonel Sofiya Qureshi",
    "C": "Squadron Leader Priya Singh and Major Aditi Rao",
    "D": "Flight Lieutenant Neha Sharma and Lieutenant Colonel Rekha Patel"
   },
@@ -2489,12 +2513,12 @@
   "paper": "Sci-Offic-Bio-GS-Directorate-01-2025",
   "q_no": 88,
   "context": null,
-  "question": "Which of the following statements\nabout Harappan people is correct?",
+  "question": "Which of the following statements about Harappan people is correct?",
   "options": {
    "A": "They were phallus worshipper.",
    "B": "They worshipped Gods in the form of human beings.",
    "C": "They placed their Gods in temples.",
-   "D": "They looked upon the earth as a fertility Goddess. SO/DFS/BIO/25/9/32-D 13"
+   "D": "They looked upon the earth as a fertility Goddess."
   },
   "answer": "C",
   "answer_text": null,
@@ -2518,7 +2542,7 @@
   "paper": "Sci-Offic-Bio-GS-Directorate-01-2025",
   "q_no": 89,
   "context": null,
-  "question": "Assam shares international border\nwith which of the following countries?",
+  "question": "Assam shares international border with which of the following countries?",
   "options": {
    "A": "Myanmar, Bhutan and Bangladesh",
    "B": "Bhutan and Bangladesh",
@@ -2547,7 +2571,7 @@
   "paper": "Sci-Offic-Bio-GS-Directorate-01-2025",
   "q_no": 90,
   "context": null,
-  "question": "Which one of the following does not\ncontribute to be the reason for the\nloss of forests?",
+  "question": "Which one of the following does not contribute to be the reason for the loss of forests?",
   "options": {
    "A": "Extinction of species",
    "B": "Increasing use of food",
@@ -2576,7 +2600,7 @@
   "paper": "Sci-Offic-Bio-GS-Directorate-01-2025",
   "q_no": 91,
   "context": null,
-  "question": "The concept of 'Black Hole' was given\nfirst time by",
+  "question": "The concept of 'Black Hole' was given first time by",
   "options": {
    "A": "Hermann Bondi",
    "B": "Meghnad Saha",
@@ -2605,7 +2629,7 @@
   "paper": "Sci-Offic-Bio-GS-Directorate-01-2025",
   "q_no": 92,
   "context": null,
-  "question": "Charaideo Moidams, the Mound\nBurial system of Ahom Dynasty was\nannounced as 43rd World Heritage\nSite of India listed by UNESCO on",
+  "question": "Charaideo Moidams, the Mound Burial system of Ahom Dynasty was announced as 43rd World Heritage Site of India listed by UNESCO on",
   "options": {
    "A": "24th February, 2024",
    "B": "26th July, 2024",
@@ -2634,7 +2658,7 @@
   "paper": "Sci-Offic-Bio-GS-Directorate-01-2025",
   "q_no": 93,
   "context": null,
-  "question": "Select the word closest in meaning\nto 'synergy'.",
+  "question": "Select the word closest in meaning to 'synergy'.",
   "options": {
    "A": "Alliance",
    "B": "Support",
@@ -2663,7 +2687,7 @@
   "paper": "Sci-Offic-Bio-GS-Directorate-01-2025",
   "q_no": 94,
   "context": null,
-  "question": "Which of the following can be\nassociated with the word 'erudition'?",
+  "question": "Which of the following can be associated with the word 'erudition'?",
   "options": {
    "A": "Affection",
    "B": "Execution",
@@ -2692,7 +2716,7 @@
   "paper": "Sci-Offic-Bio-GS-Directorate-01-2025",
   "q_no": 95,
   "context": null,
-  "question": "Which of the following is the opposite\nof 'promotion'?",
+  "question": "Which of the following is the opposite of 'promotion'?",
   "options": {
    "A": "Suspension",
    "B": "Demotion",
@@ -2721,12 +2745,12 @@
   "paper": "Sci-Offic-Bio-GS-Directorate-01-2025",
   "q_no": 96,
   "context": null,
-  "question": "Select one-word answer for the\nfollowing :\n\"The feeling of extreme physical or\nmental tiredness due to overwork or\nstress\"\nDelusion\nBurnout\nRevival\nTimeout\nSO/DFS/BIO/25/9/32-D",
+  "question": "Select one-word answer for the following : \"The feeling of extreme physical or mental tiredness due to overwork or stress\"",
   "options": {
-   "A": "",
-   "B": "",
-   "C": "",
-   "D": ""
+   "A": "Delusion",
+   "B": "Burnout",
+   "C": "Revival",
+   "D": "Timeout"
   },
   "answer": "B",
   "answer_text": null,
@@ -2739,13 +2763,8 @@
   "subject": "",
   "topic": "",
   "subtopic": "",
-  "flags": [
-   "options_incomplete",
-   "options_repeat"
-  ],
-  "images": [
-   "images/APSC-Forensic-Scientific-Officer-2025-Sci-Offic-Bio-GS-Directorate-01-2025/q096.webp"
-  ],
+  "flags": [],
+  "images": [],
   "in_site": true
  },
  {
@@ -2755,7 +2774,7 @@
   "paper": "Sci-Offic-Bio-GS-Directorate-01-2025",
   "q_no": 97,
   "context": null,
-  "question": "What is the opposite of\n'commendation?",
+  "question": "What is the opposite of 'commendation?",
   "options": {
    "A": "Approval",
    "B": "Recommendation",
@@ -2784,7 +2803,7 @@
   "paper": "Sci-Offic-Bio-GS-Directorate-01-2025",
   "q_no": 98,
   "context": null,
-  "question": "Fill in the blank with the correct\nanswer from the given options :\n\"Forgive my ___, I had some very\nimportant matters to attend to.\"",
+  "question": "Fill in the blank with the correct answer from the given options : \"Forgive my ___, I had some very important matters to attend to.\"",
   "options": {
    "A": "impatience",
    "B": "responsibility",
@@ -2813,7 +2832,7 @@
   "paper": "Sci-Offic-Bio-GS-Directorate-01-2025",
   "q_no": 99,
   "context": null,
-  "question": "What is the correct term for\nreleasing someone from a duty or\nobligation?",
+  "question": "What is the correct term for releasing someone from a duty or obligation?",
   "options": {
    "A": "Exonerate",
    "B": "Exculpate",
@@ -2860,8 +2879,14 @@
   "subject": "",
   "topic": "",
   "subtopic": "",
-  "flags": [],
-  "images": [],
+  "flags": [
+   "match_unverified"
+  ],
+  "images": [
+   "images/APSC-Forensic-Scientific-Officer-2025-Sci-Offic-Bio-GS-Directorate-01-2025/q100.webp",
+   "images/APSC-Forensic-Scientific-Officer-2025-Sci-Offic-Bio-GS-Directorate-01-2025/q100-1.webp",
+   "images/APSC-Forensic-Scientific-Officer-2025-Sci-Offic-Bio-GS-Directorate-01-2025/q100-2.webp"
+  ],
   "in_site": true
  }
 ]

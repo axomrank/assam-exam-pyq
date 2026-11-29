@@ -1,17 +1,17 @@
 [
  {
-  "id": "APSC-Forensic-Scientific-Officer-2023-Chem-GS-JSO-26-2023-Q004",
+  "id": "APSC-Forensic-Scientific-Officer-2023-Chem-GS-JSO-26-2023-Q001",
   "exam": "APSC-Forensic-Scientific-Officer",
   "cycle": "2023",
   "paper": "Chem-GS-JSO-26-2023",
-  "q_no": 4,
+  "q_no": 1,
   "context": null,
-  "question": "Use of eraser, blade, chemical whitener fluid to rectify any response is prohibited.",
+  "question": "Which one of the following materials is used for the control rods in uranium reactors?",
   "options": {
-   "A": "",
-   "B": "",
-   "C": "",
-   "D": ""
+   "A": "Boron",
+   "B": "ntimony",
+   "C": "Carbon steel",
+   "D": "Titanium"
   },
   "answer": "A",
   "answer_text": null,
@@ -19,18 +19,105 @@
   "answer_source": "official_provisional_key",
   "has_visual": false,
   "text_source": "ocr",
-  "page": 1,
+  "page": 2,
+  "series": "A",
+  "subject": "",
+  "topic": "",
+  "subtopic": "",
+  "flags": [],
+  "images": [],
+  "in_site": true
+ },
+ {
+  "id": "APSC-Forensic-Scientific-Officer-2023-Chem-GS-JSO-26-2023-Q002",
+  "exam": "APSC-Forensic-Scientific-Officer",
+  "cycle": "2023",
+  "paper": "Chem-GS-JSO-26-2023",
+  "q_no": 2,
+  "context": null,
+  "question": "Which of the following is an example of amphoteric oxide?",
+  "options": {
+   "A": "ε0 (0",
+   "B": "CO2",
+   "C": "Na20",
+   "D": "MgO"
+  },
+  "answer": "A",
+  "answer_text": null,
+  "answer_note": null,
+  "answer_source": "official_provisional_key",
+  "has_visual": false,
+  "text_source": "ocr",
+  "page": 2,
   "series": "A",
   "subject": "",
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete",
-   "options_repeat"
+   "symbols",
+   "low_confidence"
   ],
   "images": [
-   "images/APSC-Forensic-Scientific-Officer-2023-Chem-GS-JSO-26-2023/q004.webp"
+   "images/APSC-Forensic-Scientific-Officer-2023-Chem-GS-JSO-26-2023/q002.webp"
   ],
+  "in_site": true
+ },
+ {
+  "id": "APSC-Forensic-Scientific-Officer-2023-Chem-GS-JSO-26-2023-Q003",
+  "exam": "APSC-Forensic-Scientific-Officer",
+  "cycle": "2023",
+  "paper": "Chem-GS-JSO-26-2023",
+  "q_no": 3,
+  "context": null,
+  "question": "2-Electron, 3-centre bond is found in",
+  "options": {
+   "A": "H2O",
+   "B": "BCl3",
+   "C": "Al2(CH3)6",
+   "D": "NH3"
+  },
+  "answer": "C",
+  "answer_text": null,
+  "answer_note": null,
+  "answer_source": "official_provisional_key",
+  "has_visual": false,
+  "text_source": "ocr",
+  "page": 2,
+  "series": "A",
+  "subject": "",
+  "topic": "",
+  "subtopic": "",
+  "flags": [],
+  "images": [],
+  "in_site": true
+ },
+ {
+  "id": "APSC-Forensic-Scientific-Officer-2023-Chem-GS-JSO-26-2023-Q004",
+  "exam": "APSC-Forensic-Scientific-Officer",
+  "cycle": "2023",
+  "paper": "Chem-GS-JSO-26-2023",
+  "q_no": 4,
+  "context": null,
+  "question": "Which of the following has the highest priority according to the Cahn-Ingold-Prelog sequence rules?",
+  "options": {
+   "A": "CH2C1",
+   "B": "CH3",
+   "C": "CHO",
+   "D": "H2OH"
+  },
+  "answer": "A",
+  "answer_text": null,
+  "answer_note": null,
+  "answer_source": "official_provisional_key",
+  "has_visual": false,
+  "text_source": "ocr",
+  "page": 2,
+  "series": "A",
+  "subject": "",
+  "topic": "",
+  "subtopic": "",
+  "flags": [],
+  "images": [],
   "in_site": true
  },
  {
@@ -40,28 +127,25 @@
   "paper": "Chem-GS-JSO-26-2023",
   "q_no": 5,
   "context": null,
-  "question": "Please ensure that the Test Booklet has the required number of pages (16) and 100 questions immediately after\nopening the Booklet. In case of any discrepancy, please report the same to the Invigilator.",
+  "question": "Which of the following materials is used in high-tech racing automotive cars?",
   "options": {
-   "A": "",
-   "B": "",
-   "C": "",
-   "D": ""
+   "A": "Carbotanium—carbon-titanium",
+   "B": "Silicon carbide with carbon fibre",
+   "C": "Pure carbon-carbon",
+   "D": "Graphite"
   },
   "answer": "A",
   "answer_text": null,
   "answer_note": null,
   "answer_source": "official_provisional_key",
-  "has_visual": false,
+  "has_visual": true,
   "text_source": "ocr",
-  "page": 1,
+  "page": 2,
   "series": "A",
   "subject": "",
   "topic": "",
   "subtopic": "",
-  "flags": [
-   "options_incomplete",
-   "options_repeat"
-  ],
+  "flags": [],
   "images": [
    "images/APSC-Forensic-Scientific-Officer-2023-Chem-GS-JSO-26-2023/q005.webp"
   ],
@@ -74,12 +158,12 @@
   "paper": "Chem-GS-JSO-26-2023",
   "q_no": 6,
   "context": null,
-  "question": "No candidate shall be admitted to the Examination Hall/Room 20 minutes after the commencement of the\nexamination.",
+  "question": "Which of the following is the most reactive as a nucleophile?",
   "options": {
-   "A": "",
-   "B": "",
-   "C": "",
-   "D": ""
+   "A": "PhO-",
+   "B": "PhS",
+   "C": "PhCH2O-",
+   "D": "PhCHNH2"
   },
   "answer": "B",
   "answer_text": null,
@@ -87,18 +171,13 @@
   "answer_source": "official_provisional_key",
   "has_visual": false,
   "text_source": "ocr",
-  "page": 1,
+  "page": 2,
   "series": "A",
   "subject": "",
   "topic": "",
   "subtopic": "",
-  "flags": [
-   "options_incomplete",
-   "options_repeat"
-  ],
-  "images": [
-   "images/APSC-Forensic-Scientific-Officer-2023-Chem-GS-JSO-26-2023/q006.webp"
-  ],
+  "flags": [],
+  "images": [],
   "in_site": true
  },
  {
@@ -108,27 +187,21 @@
   "paper": "Chem-GS-JSO-26-2023",
   "q_no": 7,
   "context": null,
-  "question": "No candidate shall leave the Examination Hall/Room without prior permission of the Supervisor/Invigilator. No\ncandidate shall be permitted to hand over his/her Answer-Sheet and leave the Examination Hall/Room before\nexpiry of the full time allotted for each paper.",
-  "options": {
-   "A": "",
-   "B": "",
-   "C": "",
-   "D": ""
-  },
+  "question": "Quartz is a form of SiO2 MgO\n(D) CaCO3",
+  "options": {},
   "answer": "B",
   "answer_text": null,
   "answer_note": null,
   "answer_source": "official_provisional_key",
   "has_visual": false,
   "text_source": "ocr",
-  "page": 1,
+  "page": 2,
   "series": "A",
   "subject": "",
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete",
-   "options_repeat"
+   "options_incomplete"
   ],
   "images": [
    "images/APSC-Forensic-Scientific-Officer-2023-Chem-GS-JSO-26-2023/q007.webp"
@@ -142,12 +215,12 @@
   "paper": "Chem-GS-JSO-26-2023",
   "q_no": 8,
   "context": null,
-  "question": "No Mobile Phone, Electronic Communication Device, etc., are allowed to be carried inside the Examination\nHall/Room by the candidates. Any Mobile Phone, Electronic Communication Device, etc., found in possession\nof the candidate inside the Examination Hall/Room, even if on off mode, shall be liable for confiscation.",
+  "question": "Borazine is also known as",
   "options": {
-   "A": "",
-   "B": "",
-   "C": "",
-   "D": ""
+   "A": "inorganic xylene",
+   "B": "inorganic benzene",
+   "C": "organic benzene",
+   "D": "organic xylene"
   },
   "answer": "B",
   "answer_text": null,
@@ -155,18 +228,13 @@
   "answer_source": "official_provisional_key",
   "has_visual": false,
   "text_source": "ocr",
-  "page": 1,
+  "page": 2,
   "series": "A",
   "subject": "",
   "topic": "",
   "subtopic": "",
-  "flags": [
-   "options_incomplete",
-   "options_repeat"
-  ],
-  "images": [
-   "images/APSC-Forensic-Scientific-Officer-2023-Chem-GS-JSO-26-2023/q008.webp"
-  ],
+  "flags": [],
+  "images": [],
   "in_site": true
  },
  {
@@ -176,12 +244,12 @@
   "paper": "Chem-GS-JSO-26-2023",
   "q_no": 9,
   "context": null,
-  "question": "No candidate shall have in his/her possession inside the Examination Hall/Room any book, notebook or loose",
+  "question": "Lithium is the strongest reducing agent among the alkali metals. The\nreason behind it is its high",
   "options": {
-   "A": "",
-   "B": "",
-   "C": "",
-   "D": ""
+   "A": "ionization energy",
+   "B": "electron affinity",
+   "C": "lattice energy",
+   "D": "hydration energy"
   },
   "answer": "D",
   "answer_text": null,
@@ -189,18 +257,13 @@
   "answer_source": "official_provisional_key",
   "has_visual": false,
   "text_source": "ocr",
-  "page": 1,
+  "page": 2,
   "series": "A",
   "subject": "",
   "topic": "",
   "subtopic": "",
-  "flags": [
-   "options_incomplete",
-   "options_repeat"
-  ],
-  "images": [
-   "images/APSC-Forensic-Scientific-Officer-2023-Chem-GS-JSO-26-2023/q009.webp"
-  ],
+  "flags": [],
+  "images": [],
   "in_site": true
  },
  {
@@ -210,12 +273,12 @@
   "paper": "Chem-GS-JSO-26-2023",
   "q_no": 10,
   "context": null,
-  "question": "paper, except his/her Admission Certificate and other connected papers permitted by the Commission.\nComplete silence must be observed in the Examination Hall/Room. No candidate shall copy from the paper of\nany other candidate, or permit his/her own paper to be copied, or give, or attempt to give, or obtain, or attempt\nto obtain irregular assistance of any kind.",
+  "question": "Which compound is most acidic?",
   "options": {
-   "A": "",
-   "B": "",
-   "C": "",
-   "D": ""
+   "A": "CH4",
+   "B": "CH6",
+   "C": "CH≡CH",
+   "D": "C2H5OH"
   },
   "answer": "D",
   "answer_text": null,
@@ -223,18 +286,15 @@
   "answer_source": "official_provisional_key",
   "has_visual": false,
   "text_source": "ocr",
-  "page": 1,
+  "page": 3,
   "series": "A",
   "subject": "",
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete",
-   "options_repeat"
+   "symbols"
   ],
-  "images": [
-   "images/APSC-Forensic-Scientific-Officer-2023-Chem-GS-JSO-26-2023/q010.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -244,12 +304,12 @@
   "paper": "Chem-GS-JSO-26-2023",
   "q_no": 11,
   "context": null,
-  "question": "This Test Booklet can be carried with you after answering the questions in the prescribed Answer-Sheet.",
+  "question": "Ultraviolet region spectrum falls under the range of",
   "options": {
-   "A": "",
-   "B": "",
-   "C": "",
-   "D": ""
+   "A": "180-400 nm",
+   "B": "400-800 nm",
+   "C": "800-1200 nm",
+   "D": "1200-1600 nm"
   },
   "answer": "A",
   "answer_text": null,
@@ -257,18 +317,13 @@
   "answer_source": "official_provisional_key",
   "has_visual": false,
   "text_source": "ocr",
-  "page": 1,
+  "page": 3,
   "series": "A",
   "subject": "",
   "topic": "",
   "subtopic": "",
-  "flags": [
-   "options_incomplete",
-   "options_repeat"
-  ],
-  "images": [
-   "images/APSC-Forensic-Scientific-Officer-2023-Chem-GS-JSO-26-2023/q011.webp"
-  ],
+  "flags": [],
+  "images": [],
   "in_site": true
  },
  {
@@ -278,12 +333,12 @@
   "paper": "Chem-GS-JSO-26-2023",
   "q_no": 12,
   "context": null,
-  "question": "Noncompliance with any of the above instructions will render a candidate liable to penalty as may be deemed\nfit.",
+  "question": "Which of the following lamps is used as the IR radiation source?",
   "options": {
-   "A": "",
-   "B": "",
-   "C": "",
-   "D": ""
+   "A": "Nernst glower",
+   "B": "Deuterium lamp",
+   "C": "Tungsten lamp",
+   "D": "Xenon lamp"
   },
   "answer": "A",
   "answer_text": null,
@@ -291,18 +346,13 @@
   "answer_source": "official_provisional_key",
   "has_visual": false,
   "text_source": "ocr",
-  "page": 1,
+  "page": 3,
   "series": "A",
   "subject": "",
   "topic": "",
   "subtopic": "",
-  "flags": [
-   "options_incomplete",
-   "options_repeat"
-  ],
-  "images": [
-   "images/APSC-Forensic-Scientific-Officer-2023-Chem-GS-JSO-26-2023/q012.webp"
-  ],
+  "flags": [],
+  "images": [],
   "in_site": true
  },
  {
@@ -312,12 +362,12 @@
   "paper": "Chem-GS-JSO-26-2023",
   "q_no": 13,
   "context": null,
-  "question": "No rough work is to be done on the OMR Answer-Sheet. You can do the rough work on the space provided in the\nTest Booklet.\nN.B. : There will be negative marking @ O·25 per 1 (one) mark against each wrong answer.\n/62-A\t[ No. of Questions : 100 (?)\n1. Which one of the following materials\nis used for the control rods in\nuranium reactors?\n(A) Boron\n(A) ntimony\n(?) Carbon steel\nTitanium\n2. Which of the following is an example\nof amphoteric oxide?\nε0 (0\nB CO2\nC)Na20\nD)MgO\n3. 2-Electron, 3-centre bond is found\nin\n(A) H2O\n(BBCl3\n(C) Al2(CH3)6\nNH3\n4. Which of the following has the\nhighest priority according to the\nCahn-Ingold-Prelog sequence rules?\n(A) CH2C1\nCH3\nCHO\n(CH2OH\nJSOMFL/CHE/24/62-A\t2\n5. Which of the following materials\nis used in high-tech racing\nautomotive cars?\n(A) Carbotanium—carbon-titanium\n(B) Silicon carbide with carbon fibre\n(C) Pure carbon-carbon\nGraphite\n6. Which of the following is the most\nreactive as a nucleophile?\n(?) PhO-\nPhS\nPhCH2O-\n(PhCHNH2\n7. Quartz is a form of\nSiO2\nMgO\n(D) CaCO3\n8. Borazine is also known as",
+  "question": "Fingerprint region in IR spectroscopy falls under the range of",
   "options": {
-   "A": "inorganic xylene ionization energy (electron affinity lattice energy CH4 180-400 nm (400-800 nm Nernst glower",
-   "B": "inorganic benzene CH6 Deuterium lamp",
-   "C": "organic benzene CH≡CH C2H5OH 11. Ultraviolet region spectrum falls under the range of 800-1200 nm (D1200-1600 nm 12. Which of the following lamps is used as the IR radiation source? Tungsten lamp (Xenon lamp",
-   "D": "organic xylene 9. Lithium is the strongest reducing agent among the alkali metals. The reason behind it is its high hydration energy 10. Which compound is most acidic?"
+   "A": "1600-800 cm-1",
+   "B": "1500-800 cm-1",
+   "C": "1200-600 cm-1",
+   "D": "1000-500 cm-1"
   },
   "answer": "C",
   "answer_text": null,
@@ -325,21 +375,13 @@
   "answer_source": "official_provisional_key",
   "has_visual": false,
   "text_source": "ocr",
-  "page": 1,
+  "page": 3,
   "series": "A",
   "subject": "",
   "topic": "",
   "subtopic": "",
-  "flags": [
-   "symbols",
-   "possibly_merged"
-  ],
-  "images": [
-   "images/APSC-Forensic-Scientific-Officer-2023-Chem-GS-JSO-26-2023/q013.webp",
-   "images/APSC-Forensic-Scientific-Officer-2023-Chem-GS-JSO-26-2023/q013-1.webp",
-   "images/APSC-Forensic-Scientific-Officer-2023-Chem-GS-JSO-26-2023/q013-2.webp",
-   "images/APSC-Forensic-Scientific-Officer-2023-Chem-GS-JSO-26-2023/q013-3.webp"
-  ],
+  "flags": [],
+  "images": [],
   "in_site": true
  },
  {
@@ -349,7 +391,7 @@
   "paper": "Chem-GS-JSO-26-2023",
   "q_no": 14,
   "context": null,
-  "question": "Amine compounds have infrared\nabsorption region in the frequency\nrange of",
+  "question": "Amine compounds have infrared absorption region in the frequency range of",
   "options": {
    "A": "600-1500 cm-1",
    "B": "1000-1300 cm-1",
@@ -378,10 +420,10 @@
   "paper": "Chem-GS-JSO-26-2023",
   "q_no": 15,
   "context": null,
-  "question": "Which of the following is not a\ndetector used in UV-Vis spectro-\nphotometer?",
+  "question": "Which of the following is not a detector used in UV-Vis spectro-photometer?",
   "options": {
    "A": "Photomultiplier tube",
-   "B": "Diode array detector",
+   "B": "iode array detector",
    "C": "Phototube",
    "D": "Thermal capture detector"
   },
@@ -407,7 +449,7 @@
   "paper": "Chem-GS-JSO-26-2023",
   "q_no": 16,
   "context": null,
-  "question": "Geiger-Muller counter is used for the\nmeasurement of which radiation?",
+  "question": "Geiger-Muller counter is used for the measurement of which radiation?",
   "options": {
    "A": "Gamma radiation",
    "B": "UV radiation",
@@ -436,7 +478,7 @@
   "paper": "Chem-GS-JSO-26-2023",
   "q_no": 17,
   "context": null,
-  "question": "Beer-Lambert law is the principle of\nwhich of the following spectro-\nscopies?",
+  "question": "Beer-Lambert law is the principle of\nwhich of the following spectro-scopies?",
   "options": {
    "A": "IR spectroscopy",
    "B": "UV-Vis spectroscopy",
@@ -465,7 +507,7 @@
   "paper": "Chem-GS-JSO-26-2023",
   "q_no": 18,
   "context": null,
-  "question": "Which of the following techniques\nworks on the Henry's gas law?",
+  "question": "Which of the following techniques works on the Henry's gas law?",
   "options": {
    "A": "GC-MS",
    "B": "HS-GC",
@@ -523,7 +565,7 @@
   "paper": "Chem-GS-JSO-26-2023",
   "q_no": 20,
   "context": null,
-  "question": "Which of the following is not an\nX-ray diffraction method?",
+  "question": "Which of the following is not an X-ray diffraction method?",
   "options": {
    "A": "Laue photographic method",
    "B": "Bragg X-ray spectrometer method",
@@ -552,12 +594,12 @@
   "paper": "Chem-GS-JSO-26-2023",
   "q_no": 21,
   "context": null,
-  "question": "Hooch poisoning' is associated with\nwhich type of alcohol?",
+  "question": "Hooch poisoning' is associated with which type of alcohol?",
   "options": {
    "A": "Ethanol",
    "B": "Methanol",
    "C": "Isoamyl alcohol",
-   "D": "Ethylene glycol JSOMFL/CHE/24/62-A 4"
+   "D": "Ethylene glycol"
   },
   "answer": "B",
   "answer_text": null,
@@ -581,7 +623,7 @@
   "paper": "Chem-GS-JSO-26-2023",
   "q_no": 22,
   "context": null,
-  "question": "Using iodoform test, which\ncolour is produced with a positive\nreaction?",
+  "question": "Using iodoform test, which colour is produced with a positive reaction?",
   "options": {
    "A": "Green",
    "B": "Yellow",
@@ -610,7 +652,7 @@
   "paper": "Chem-GS-JSO-26-2023",
   "q_no": 23,
   "context": null,
-  "question": "Pyknometer is used for the\nmeasurement of",
+  "question": "Pyknometer is used for the measurement of",
   "options": {
    "A": "temperature",
    "B": "specific gravity",
@@ -639,7 +681,7 @@
   "paper": "Chem-GS-JSO-26-2023",
   "q_no": 24,
   "context": null,
-  "question": "Phenolphthalein gives which colour\nin pH > 8·5?",
+  "question": "Phenolphthalein gives which colour in pH > 8·5?",
   "options": {
    "A": "Orange",
    "B": "White",
@@ -668,12 +710,12 @@
   "paper": "Chem-GS-JSO-26-2023",
   "q_no": 25,
   "context": null,
-  "question": "Which of the following is a high\nexplosive?",
+  "question": "Which of the following is a high explosive?",
   "options": {
-   "A": "Black powder",
+   "A": "lack powder",
    "B": "TNT",
    "C": "Potassium nitrate",
-   "D": "Barium nitrate"
+   "D": "DBarium nitrate"
   },
   "answer": "B",
   "answer_text": null,
@@ -697,7 +739,7 @@
   "paper": "Chem-GS-JSO-26-2023",
   "q_no": 26,
   "context": null,
-  "question": "The flash point of typical standard\ndiesel is",
+  "question": "The flash point of typical standard diesel is",
   "options": {
    "A": "3035 °",
    "B": "3540",
@@ -726,7 +768,7 @@
   "paper": "Chem-GS-JSO-26-2023",
   "q_no": 27,
   "context": null,
-  "question": "In bribe trap cases, which standard\ndye is used?",
+  "question": "In bribe trap cases, which standard dye is used?",
   "options": {
    "A": "Congo red",
    "B": "Phenolphthalein",
@@ -784,12 +826,12 @@
   "paper": "Chem-GS-JSO-26-2023",
   "q_no": 29,
   "context": null,
-  "question": "Which of the following explosives is\nalso known as 'hexogen?",
+  "question": "Which of the following explosives is also known as 'hexogen?",
   "options": {
    "A": "Tetryl",
    "B": "PETN",
    "C": "RDX",
-   "D": "TNT JSOMFL/CHE/24/62-A"
+   "D": "TNT"
   },
   "answer": "C",
   "answer_text": null,
@@ -813,7 +855,7 @@
   "paper": "Chem-GS-JSO-26-2023",
   "q_no": 30,
   "context": null,
-  "question": "Griess test is performed for the\ndetection of the presence of",
+  "question": "Griess test is performed for the detection of the presence of",
   "options": {
    "A": "nitrite",
    "B": "borate",
@@ -842,7 +884,7 @@
   "paper": "Chem-GS-JSO-26-2023",
   "q_no": 31,
   "context": null,
-  "question": "Which Act describes about prohibi-\ntion on narcotic and psychotropic\nsubstances?",
+  "question": "Which Act describes about prohibition on narcotic and psychotropic substances?",
   "options": {
    "A": "The Poisons Act, 1919",
    "B": "The Pharmacy Act, 1948",
@@ -871,12 +913,12 @@
   "paper": "Chem-GS-JSO-26-2023",
   "q_no": 32,
   "context": null,
-  "question": "Which of the following nations is\nnot a part of Golden Crescent?\n(A) Afghanistan\nPakistan\nIran\nSri Lanka\n3. Which of the following is 'diacetyl-\nmorphine?",
+  "question": "Which of the following nations is not a part of Golden Crescent?\n(A) Afghanistan\nPakistan\nIran\nSri Lanka\n3. Which of the following is 'diacetyl-morphine?\n(A) Cocaine",
   "options": {
-   "A": "Cocaine",
-   "B": "Morphine",
-   "C": "Heroin",
-   "D": "Ganja"
+   "A": "Morphine",
+   "B": "Heroin",
+   "C": "Ganja",
+   "D": "5 [ P.T.O."
   },
   "answer": "D",
   "answer_text": null,
@@ -889,8 +931,12 @@
   "subject": "",
   "topic": "",
   "subtopic": "",
-  "flags": [],
-  "images": [],
+  "flags": [
+   "match_unverified"
+  ],
+  "images": [
+   "images/APSC-Forensic-Scientific-Officer-2023-Chem-GS-JSO-26-2023/q032.webp"
+  ],
   "in_site": true
  },
  {
@@ -900,7 +946,7 @@
   "paper": "Chem-GS-JSO-26-2023",
   "q_no": 34,
   "context": null,
-  "question": "From which part of the poppy plant,\nopium is collected?",
+  "question": "From which part of the poppy plant, opium is collected?",
   "options": {
    "A": "Seeds",
    "B": "Roots",
@@ -929,7 +975,7 @@
   "paper": "Chem-GS-JSO-26-2023",
   "q_no": 35,
   "context": null,
-  "question": "For the detection of cocaine, which\nof the following chemical tests is\nused?",
+  "question": "For the detection of cocaine, which of the following chemical tests is used?",
   "options": {
    "A": "Fujiwara test",
    "B": "Scott test",
@@ -958,7 +1004,7 @@
   "paper": "Chem-GS-JSO-26-2023",
   "q_no": 36,
   "context": null,
-  "question": "Ganja is obtained from which of the\nfollowing plants?",
+  "question": "Ganja is obtained from which of the following plants?",
   "options": {
    "A": "Erythroxylum coca",
    "B": "Cannabis indica",
@@ -987,12 +1033,12 @@
   "paper": "Chem-GS-JSO-26-2023",
   "q_no": 37,
   "context": null,
-  "question": "Which of the following drugs is\nknown as 'ecstasy'?",
+  "question": "Which of the following drugs is known as 'ecstasy'?",
   "options": {
    "A": "Methamphetamine",
    "B": "Methaqualone",
    "C": "Mefenamic acid",
-   "D": "Metronidazole JSOMFL/CHE/24/62-A 6"
+   "D": "Metronidazole"
   },
   "answer": "A",
   "answer_text": null,
@@ -1016,7 +1062,7 @@
   "paper": "Chem-GS-JSO-26-2023",
   "q_no": 38,
   "context": null,
-  "question": "Fast Blue B test is generally used\nfor the detection of which narcotic\nsubstance?",
+  "question": "Fast Blue B test is generally used for the detection of which narcotic substance?",
   "options": {
    "A": "Heroin",
    "B": "Cannabis",
@@ -1045,7 +1091,7 @@
   "paper": "Chem-GS-JSO-26-2023",
   "q_no": 39,
   "context": null,
-  "question": "By using chromogenic reagent,\nCharas gives which of the following\ncolours?",
+  "question": "By using chromogenic reagent, Charas gives which of the following colours?",
   "options": {
    "A": "Blue",
    "B": "Green",
@@ -1074,7 +1120,7 @@
   "paper": "Chem-GS-JSO-26-2023",
   "q_no": 40,
   "context": null,
-  "question": "For the analysis of cocaine by using\nHPLC, which wavelength is used in\nUV detector?",
+  "question": "For the analysis of cocaine by using HPLC, which wavelength is used in UV detector?",
   "options": {
    "A": "400 nm",
    "B": "280 nm",
@@ -1103,7 +1149,7 @@
   "paper": "Chem-GS-JSO-26-2023",
   "q_no": 41,
   "context": null,
-  "question": "King of Poisons' nickname is used\nfor which of the following poisons?",
+  "question": "King of Poisons' nickname is used for which of the following poisons?",
   "options": {
    "A": "Thallium",
    "B": "Arsenic",
@@ -1132,7 +1178,7 @@
   "paper": "Chem-GS-JSO-26-2023",
   "q_no": 42,
   "context": null,
-  "question": "Who wrote the famous book, Traité\nDes Poisons?",
+  "question": "Who wrote the famous book, Traité Des Poisons?",
   "options": {
    "A": "Mathieu Orfila",
    "B": "Paracelsus",
@@ -1161,7 +1207,7 @@
   "paper": "Chem-GS-JSO-26-2023",
   "q_no": 43,
   "context": null,
-  "question": "Steam distillation method is used for\nthe extraction of which poison?",
+  "question": "Steam distillation method is used for the extraction of which poison?",
   "options": {
    "A": "Datura",
    "B": "Parathion",
@@ -1190,7 +1236,7 @@
   "paper": "Chem-GS-JSO-26-2023",
   "q_no": 44,
   "context": null,
-  "question": "Which of the following poisons is a\nrodenticide?",
+  "question": "Which of the following poisons is a rodenticide?",
   "options": {
    "A": "Monocrotophos",
    "B": "Parathion",
@@ -1219,7 +1265,7 @@
   "paper": "Chem-GS-JSO-26-2023",
   "q_no": 45,
   "context": null,
-  "question": "Glucuronidation is a part of which\nphase of metabolism?",
+  "question": "Glucuronidation is a part of which phase of metabolism?",
   "options": {
    "A": "Phase 0",
    "B": "Phase 1",
@@ -1248,12 +1294,12 @@
   "paper": "Chem-GS-JSO-26-2023",
   "q_no": 46,
   "context": null,
-  "question": "Stas-Otto method is used for the\nextraction of which poison?",
+  "question": "Stas-Otto method is used for the extraction of which poison?",
   "options": {
    "A": "Organic volatile poison",
    "B": "Organic non-volatile poison",
    "C": "Inorganic non-volatile poison",
-   "D": "Acidic poison JSOMFL/CHE/24/62-A"
+   "D": "Acidic poison"
   },
   "answer": "B",
   "answer_text": null,
@@ -1277,7 +1323,7 @@
   "paper": "Chem-GS-JSO-26-2023",
   "q_no": 47,
   "context": null,
-  "question": "Trinder's test is performed for the\ndetection of which of the following\ndrugs?",
+  "question": "Trinder's test is performed for the detection of which of the following drugs?",
   "options": {
    "A": "Diazepam",
    "B": "Acetyl salicylic acid",
@@ -1306,7 +1352,7 @@
   "paper": "Chem-GS-JSO-26-2023",
   "q_no": 48,
   "context": null,
-  "question": "Which of the following is an antidote\nin the case of cyanide poisoning?",
+  "question": "Which of the following is an antidote in the case of cyanide poisoning?",
   "options": {
    "A": "Sodium thiosulphate",
    "B": "Succimer",
@@ -1335,7 +1381,7 @@
   "paper": "Chem-GS-JSO-26-2023",
   "q_no": 49,
   "context": null,
-  "question": "Liquid-liquid extraction method\nworks on the principle of",
+  "question": "Liquid-liquid extraction method works on the principle of",
   "options": {
    "A": "partial pressure",
    "B": "immiscibility",
@@ -1364,7 +1410,7 @@
   "paper": "Chem-GS-JSO-26-2023",
   "q_no": 50,
   "context": null,
-  "question": "Cherry red colour of postmortem\nlividity is seen under which\npoisoning?",
+  "question": "Cherry red colour of postmortem lividity is seen under which poisoning?",
   "options": {
    "A": "Hydrogen sulphide",
    "B": "Sodium nitrate",
@@ -1393,7 +1439,7 @@
   "paper": "Chem-GS-JSO-26-2023",
   "q_no": 51,
   "context": null,
-  "question": "The joint sitting of the Parliament of\nIndia is presided over by the",
+  "question": "The joint sitting of the Parliament of India is presided over by the",
   "options": {
    "A": "Vice President of India",
    "B": "Speaker of the Lok Sabha",
@@ -1422,7 +1468,7 @@
   "paper": "Chem-GS-JSO-26-2023",
   "q_no": 52,
   "context": null,
-  "question": "Badan Barphukan was the Governor\nof",
+  "question": "Badan Barphukan was the Governor of",
   "options": {
    "A": "Sadiya",
    "B": "Solal",
@@ -1451,7 +1497,7 @@
   "paper": "Chem-GS-JSO-26-2023",
   "q_no": 53,
   "context": null,
-  "question": "The National Green Hydrogen\nMission is an initiative of the",
+  "question": "The National Green Hydrogen Mission is an initiative of the",
   "options": {
    "A": "Ministry of New and Renewable Energy",
    "B": "Ministry of Environment, Forest and Climate Change",
@@ -1480,12 +1526,12 @@
   "paper": "Chem-GS-JSO-26-2023",
   "q_no": 54,
   "context": null,
-  "question": "The oldest paramilitary force in\nIndia is",
+  "question": "The oldest paramilitary force in India is",
   "options": {
    "A": "the Assam Rifles",
    "B": "the Central Reserve Police Force",
    "C": "the Border Security Force",
-   "D": "the Indo-Tibetan Border Police JSOMFL/CHE/24/62-A 8"
+   "D": "the Indo-Tibetan Border Police"
   },
   "answer": "A",
   "answer_text": null,
@@ -1509,7 +1555,7 @@
   "paper": "Chem-GS-JSO-26-2023",
   "q_no": 55,
   "context": null,
-  "question": "Sheetal Devi received the Arjuna\nAward, 2023 for",
+  "question": "Sheetal Devi received the Arjuna Award, 2023 for",
   "options": {
    "A": "para-canoeing",
    "B": "para-archery",
@@ -1538,7 +1584,7 @@
   "paper": "Chem-GS-JSO-26-2023",
   "q_no": 56,
   "context": null,
-  "question": "Who speculated that the universe is\nexpanding?",
+  "question": "Who speculated that the universe is expanding?",
   "options": {
    "A": "Isaac Newton",
    "B": "Galileo Galilei",
@@ -1567,7 +1613,7 @@
   "paper": "Chem-GS-JSO-26-2023",
   "q_no": 57,
   "context": null,
-  "question": "Which Veda provides information\nabout the civilization of early Vedic\nperiod?",
+  "question": "Which Veda provides information about the civilization of early Vedic period?",
   "options": {
    "A": "Yajurveda",
    "B": "Samaveda",
@@ -1596,7 +1642,7 @@
   "paper": "Chem-GS-JSO-26-2023",
   "q_no": 58,
   "context": null,
-  "question": "The Miyawaki method is well-known\nfor",
+  "question": "The Miyawaki method is well-known for",
   "options": {
    "A": "the promotion of commercial farming in arid areas",
    "B": "the development of gardens using genetically modified flora",
@@ -1625,7 +1671,7 @@
   "paper": "Chem-GS-JSO-26-2023",
   "q_no": 59,
   "context": null,
-  "question": "The soils which are rich in calcium\nare known as",
+  "question": "The soils which are rich in calcium are known as",
   "options": {
    "A": "pedocals",
    "B": "pedalfers",
@@ -1672,8 +1718,12 @@
   "subject": "",
   "topic": "",
   "subtopic": "",
-  "flags": [],
-  "images": [],
+  "flags": [
+   "match_unverified"
+  ],
+  "images": [
+   "images/APSC-Forensic-Scientific-Officer-2023-Chem-GS-JSO-26-2023/q060.webp"
+  ],
   "in_site": true
  },
  {
@@ -1683,7 +1733,7 @@
   "paper": "Chem-GS-JSO-26-2023",
   "q_no": 61,
   "context": null,
-  "question": "Who has the authority to decide in\nthe event of dispute in election of the\nPresident of India?",
+  "question": "Who has the authority to decide in the event of dispute in election of the President of India?",
   "options": {
    "A": "The Election Commission",
    "B": "The Supreme Court",
@@ -1712,7 +1762,7 @@
   "paper": "Chem-GS-JSO-26-2023",
   "q_no": 62,
   "context": null,
-  "question": "INSAT-3DS, launched by ISRO, is\nwhat kind of satellite?\n(A) Meteorological\nGeostationary\nCommunication\n(D) Earth observation\n6. Which movie is the first colour movie\nof India?",
+  "question": "INSAT-3DS, launched by ISRO, is what kind of satellite?\n(A) Meteorological\nGeostationary\nCommunication\n(D) Earth observation\n6. Which movie is the first colour movie of India?",
   "options": {
    "A": "Alam Ara",
    "B": "Mughal-e-Azam",
@@ -1730,8 +1780,12 @@
   "subject": "",
   "topic": "",
   "subtopic": "",
-  "flags": [],
-  "images": [],
+  "flags": [
+   "match_unverified"
+  ],
+  "images": [
+   "images/APSC-Forensic-Scientific-Officer-2023-Chem-GS-JSO-26-2023/q062.webp"
+  ],
   "in_site": true
  },
  {
@@ -1741,12 +1795,12 @@
   "paper": "Chem-GS-JSO-26-2023",
   "q_no": 64,
   "context": null,
-  "question": "Pandit Birju Maharaj was associated\nwith the dance form\nAKathakali\nKuchipudi\nKathak\nMohiniattam",
+  "question": "Pandit Birju Maharaj was associated with the dance form",
   "options": {
-   "A": "",
-   "B": "",
-   "C": "",
-   "D": ""
+   "A": "AKathakali",
+   "B": "Kuchipudi",
+   "C": "Kathak",
+   "D": "Mohiniattam"
   },
   "answer": "C",
   "answer_text": null,
@@ -1759,13 +1813,8 @@
   "subject": "",
   "topic": "",
   "subtopic": "",
-  "flags": [
-   "options_incomplete",
-   "options_repeat"
-  ],
-  "images": [
-   "images/APSC-Forensic-Scientific-Officer-2023-Chem-GS-JSO-26-2023/q064.webp"
-  ],
+  "flags": [],
+  "images": [],
   "in_site": true
  },
  {
@@ -1775,7 +1824,7 @@
   "paper": "Chem-GS-JSO-26-2023",
   "q_no": 65,
   "context": null,
-  "question": "Which of the following diseases\nhas been officially recognized by\nWHO as a tropical disease?",
+  "question": "Which of the following diseases has been officially recognized by WHO as a tropical disease?",
   "options": {
    "A": "Covid-19",
    "B": "Lumpy skin disease",
@@ -1804,7 +1853,7 @@
   "paper": "Chem-GS-JSO-26-2023",
   "q_no": 66,
   "context": null,
-  "question": "What is the primary objective of\nthe PM Vishwakarma Yojana?",
+  "question": "What is the primary objective of the PM Vishwakarma Yojana?",
   "options": {
    "A": "Promoting industrial development in rural areas",
    "B": "Facilitating modern technology adoption for traditional crafts people",
@@ -1833,12 +1882,12 @@
   "paper": "Chem-GS-JSO-26-2023",
   "q_no": 67,
   "context": null,
-  "question": "Naam Ghosa was written by\nSankardev\nMadhavdev\nMadhava Kandali\n(D)Damodardev\nJSOMFL/CHE/24/62-A\t10",
+  "question": "Naam Ghosa was written by",
   "options": {
-   "A": "",
-   "B": "",
-   "C": "",
-   "D": ""
+   "A": "Sankardev",
+   "B": "Madhavdev",
+   "C": "Madhava Kandali",
+   "D": "Damodardev"
   },
   "answer": "B",
   "answer_text": null,
@@ -1851,13 +1900,8 @@
   "subject": "",
   "topic": "",
   "subtopic": "",
-  "flags": [
-   "options_incomplete",
-   "options_repeat"
-  ],
-  "images": [
-   "images/APSC-Forensic-Scientific-Officer-2023-Chem-GS-JSO-26-2023/q067.webp"
-  ],
+  "flags": [],
+  "images": [],
   "in_site": true
  },
  {
@@ -1867,7 +1911,7 @@
   "paper": "Chem-GS-JSO-26-2023",
   "q_no": 68,
   "context": null,
-  "question": "What type of software is Google\nChrome?",
+  "question": "What type of software is Google Chrome?",
   "options": {
    "A": "Word processing",
    "B": "Video editing",
@@ -1896,7 +1940,7 @@
   "paper": "Chem-GS-JSO-26-2023",
   "q_no": 69,
   "context": null,
-  "question": "Among the following countries,\nwhich country is not a member\nof BRICS?",
+  "question": "Among the following countries, which country is not a member of BRICS?",
   "options": {
    "A": "Argentina",
    "B": "Brazil",
@@ -1954,7 +1998,7 @@
   "paper": "Chem-GS-JSO-26-2023",
   "q_no": 71,
   "context": null,
-  "question": "If a semiconductor is cooled, then its\nresistance will",
+  "question": "If a semiconductor is cooled, then its resistance will",
   "options": {
    "A": "increase",
    "B": "decrease",
@@ -1983,7 +2027,7 @@
   "paper": "Chem-GS-JSO-26-2023",
   "q_no": 72,
   "context": null,
-  "question": "Which one of the following is\nexpected to exhibit diamagnetic\nbehaviour?",
+  "question": "Which one of the following is expected to exhibit diamagnetic behaviour?",
   "options": {
    "A": "O2",
    "B": "N^\\fra2 }$",
@@ -2004,9 +2048,7 @@
   "flags": [
    "symbols"
   ],
-  "images": [
-   "images/APSC-Forensic-Scientific-Officer-2023-Chem-GS-JSO-26-2023/q072.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -2016,12 +2058,12 @@
   "paper": "Chem-GS-JSO-26-2023",
   "q_no": 73,
   "context": null,
-  "question": "The correct basicity order for the\nfollowing compounds is\nNH3\nN\tN\nH\tH\nI\tII\tIII IV",
+  "question": "The correct basicity order for the following compounds is NH3 N N H H I II III IV",
   "options": {
    "A": "IV > II >I >III",
    "B": "BIII > IV > I > I",
    "C": "I > IV > III > II",
-   "D": "DIII > I > II > IV JSOMFL/CHE/24/62-A"
+   "D": "DIII > I > II > IV"
   },
   "answer": "B",
   "answer_text": null,
@@ -2107,11 +2149,11 @@
   "paper": "Chem-GS-JSO-26-2023",
   "q_no": 76,
   "context": null,
-  "question": "Five horses are in a race. Mr. A\nselects two of the horses at random\nand bets on them. The probability\nthat Mr. A selected the winning\nhorse is",
+  "question": "Five horses are in a race. Mr. A\nselects two of the horses at random and bets on them. The probability that Mr. A selected the winning horse is",
   "options": {
    "A": "4150",
    "B": "5",
-   "C": "5",
+   "C": "1",
    "D": "215"
   },
   "answer": "D",
@@ -2126,7 +2168,7 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_repeat"
+   "low_confidence"
   ],
   "images": [
    "images/APSC-Forensic-Scientific-Officer-2023-Chem-GS-JSO-26-2023/q076.webp"
@@ -2140,7 +2182,7 @@
   "paper": "Chem-GS-JSO-26-2023",
   "q_no": 77,
   "context": null,
-  "question": "The dimensional formula of potential\ngradient is",
+  "question": "The dimensional formula of potential gradient is",
   "options": {
    "A": "MLT-2",
    "B": "MLT-3",
@@ -2161,9 +2203,7 @@
   "flags": [
    "symbols"
   ],
-  "images": [
-   "images/APSC-Forensic-Scientific-Officer-2023-Chem-GS-JSO-26-2023/q077.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -2202,12 +2242,12 @@
   "paper": "Chem-GS-JSO-26-2023",
   "q_no": 79,
   "context": null,
-  "question": "Which of the following organisms\nbreathes from skin?",
+  "question": "Which of the following organisms breathes from skin?",
   "options": {
    "A": "Snake",
    "B": "Earthworm",
    "C": "Monkey",
-   "D": "Human"
+   "D": "DHuman"
   },
   "answer": "B",
   "answer_text": null,
@@ -2231,12 +2271,12 @@
   "paper": "Chem-GS-JSO-26-2023",
   "q_no": 80,
   "context": null,
-  "question": "Lysosomes are produced by which of\nthe following cell organelles?",
+  "question": "Lysosomes are produced by which of the following cell organelles?",
   "options": {
    "A": "Golgi complex",
    "B": "Mitochondria",
    "C": "Endoplasmic reticulum",
-   "D": "DNA JSOMFL/CHE/24/62-A 12"
+   "D": "DNA"
   },
   "answer": "A",
   "answer_text": null,
@@ -2260,7 +2300,7 @@
   "paper": "Chem-GS-JSO-26-2023",
   "q_no": 81,
   "context": null,
-  "question": "Which one of the following pairs is\ncorrectly matched?",
+  "question": "Which one of the following pairs is correctly matched?",
   "options": {
    "A": "Scurvy—Thiamine",
    "B": "Tuberculosis—ATS",
@@ -2289,11 +2329,11 @@
   "paper": "Chem-GS-JSO-26-2023",
   "q_no": 82,
   "context": null,
-  "question": "The compressibility factor for a real\ngas at high pressure is\nRT",
+  "question": "The compressibility factor for a real gas at high pressure is",
   "options": {
-   "A": "1+ pb",
-   "B": "1 pb",
-   "C": "1+ RT",
+   "A": "1+ RT pb",
+   "B": "1",
+   "C": "1+ pb RT",
    "D": "1- pb RT"
   },
   "answer": "C",
@@ -2318,7 +2358,7 @@
   "paper": "Chem-GS-JSO-26-2023",
   "q_no": 83,
   "context": null,
-  "question": "Which of the following types of\nmicroorganisms is photosynthetic?",
+  "question": "Which of the following types of microorganisms is photosynthetic?",
   "options": {
    "A": "Yeast",
    "B": "Virus",
@@ -2347,13 +2387,8 @@
   "paper": "Chem-GS-JSO-26-2023",
   "q_no": 84,
   "context": null,
-  "question": "After four cycles of PCR, how many\nDNA duplexes can be produced from\none DNA duplex?\n4\n8\n16",
-  "options": {
-   "A": "",
-   "B": "",
-   "C": "",
-   "D": ""
-  },
+  "question": "After four cycles of PCR, how many DNA duplexes can be produced from one DNA duplex?\n(A) 4\n(B) 8\nC) 16",
+  "options": {},
   "answer": "C",
   "answer_text": null,
   "answer_note": null,
@@ -2366,8 +2401,7 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete",
-   "options_repeat"
+   "options_incomplete"
   ],
   "images": [
    "images/APSC-Forensic-Scientific-Officer-2023-Chem-GS-JSO-26-2023/q084.webp"
@@ -2381,7 +2415,7 @@
   "paper": "Chem-GS-JSO-26-2023",
   "q_no": 85,
   "context": null,
-  "question": "The image formed by concave mirror\nis real, inverted and of the same size\nas that of the object. The position of\nthe object should be",
+  "question": "The image formed by concave mirror is real, inverted and of the same size as that of the object. The position of the object should be",
   "options": {
    "A": "at the focus",
    "B": "at the centre of curvature",
@@ -2410,10 +2444,10 @@
   "paper": "Chem-GS-JSO-26-2023",
   "q_no": 86,
   "context": null,
-  "question": "Which substance is used to\ndetermine the hardness of water\nusing a simple titration?",
+  "question": "Which substance is used to determine the hardness of water using a simple titration?",
   "options": {
    "A": "Mg (EDTA)",
-   "B": "(Na2 (EDTA)",
+   "B": "Na2 (EDTA)",
    "C": "Fe (EDTA)",
    "D": "Co (EDTA)"
   },
@@ -2439,12 +2473,12 @@
   "paper": "Chem-GS-JSO-26-2023",
   "q_no": 87,
   "context": null,
-  "question": "For a reaction 1| A—→ 2B, the rate\nof disappearance of A is related to\nthe rate of appearance of B by\nd[A] 1 d[B]",
+  "question": "For a reaction 1| A—→ 2B, the rate of disappearance of A is related to the rate of appearance of B by d[A] 1 d[B]",
   "options": {
-   "A": "dt 2 dt d[A] 1 d[B]",
-   "B": "7p dt d[A] d[B]",
-   "C": "dt d[A] d[B]",
-   "D": "= 4. dt pp JSOMFL/CHE/24/62-A"
+   "A": "dt 2 dt",
+   "B": "d[A] 1 d[B] dt 7p",
+   "C": "d[A] d[B] dt d[A] d[B]",
+   "D": "dt = 4. pp"
   },
   "answer": "B",
   "answer_text": null,
@@ -2460,9 +2494,7 @@
   "flags": [
    "math"
   ],
-  "images": [
-   "images/APSC-Forensic-Scientific-Officer-2023-Chem-GS-JSO-26-2023/q087.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -2472,7 +2504,7 @@
   "paper": "Chem-GS-JSO-26-2023",
   "q_no": 88,
   "context": null,
-  "question": "Two resistances are in the ratio 1 : 4.\nIf these are connected in parallel,\ntheir total resistance becomes 20 Ω.\nThe values of the resistances are",
+  "question": "Two resistances are in the ratio 1 : 4. If these are connected in parallel, their total resistance becomes 20 Ω. The values of the resistances are",
   "options": {
    "A": "25 ± and 100 Ω",
    "B": "27 ±and 10Ω",
@@ -2504,7 +2536,7 @@
   "question": "Producer gas is a mixture of",
   "options": {
    "A": "CO2 and H2",
-   "B": "CO and H2",
+   "B": "O and H2",
    "C": "CO and N2",
    "D": "CO2 and N2"
   },
@@ -2530,12 +2562,12 @@
   "paper": "Chem-GS-JSO-26-2023",
   "q_no": 90,
   "context": null,
-  "question": "Among the following, which one is\nthe start codon?",
+  "question": "Among the following, which one is the start codon?",
   "options": {
-   "A": "UG",
+   "A": "AUG",
    "B": "UAA",
    "C": "UAG",
-   "D": "UGA"
+   "D": "DUGA"
   },
   "answer": "A",
   "answer_text": null,
@@ -2559,12 +2591,12 @@
   "paper": "Chem-GS-JSO-26-2023",
   "q_no": 91,
   "context": null,
-  "question": "Choose the synonym for the word\n'Sovereign'.\nImmunity\nFeudatory\nSubservient\nIndependent",
+  "question": "Choose the synonym for the word 'Sovereign'.",
   "options": {
-   "A": "",
-   "B": "",
-   "C": "",
-   "D": ""
+   "A": "Immunity",
+   "B": "Feudatory",
+   "C": "Subservient",
+   "D": "Independent"
   },
   "answer": "D",
   "answer_text": null,
@@ -2577,13 +2609,8 @@
   "subject": "",
   "topic": "",
   "subtopic": "",
-  "flags": [
-   "options_incomplete",
-   "options_repeat"
-  ],
-  "images": [
-   "images/APSC-Forensic-Scientific-Officer-2023-Chem-GS-JSO-26-2023/q091.webp"
-  ],
+  "flags": [],
+  "images": [],
   "in_site": true
  },
  {
@@ -2593,7 +2620,7 @@
   "paper": "Chem-GS-JSO-26-2023",
   "q_no": 92,
   "context": null,
-  "question": "Find the suitable antonym for the\nword 'Important'.",
+  "question": "Find the suitable antonym for the word 'Important'.",
   "options": {
    "A": "Meaningful",
    "B": "Irrelevant",
@@ -2622,12 +2649,12 @@
   "paper": "Chem-GS-JSO-26-2023",
   "q_no": 93,
   "context": null,
-  "question": "Fill in the blank :\nI met a patient at the\nstage of his illness.",
+  "question": "Fill in the blank : I met a patient at the stage of his illness.",
   "options": {
    "A": "transmitted",
    "B": "main",
    "C": "terminal",
-   "D": "unstoppable JSOMFL/CHE/24/62-A 14"
+   "D": "unstoppable"
   },
   "answer": "C",
   "answer_text": null,
@@ -2651,7 +2678,7 @@
   "paper": "Chem-GS-JSO-26-2023",
   "q_no": 94,
   "context": null,
-  "question": "Choose the correct passive form of\nthe given sentence :\nShe wrote a letter in verse form\nto her friend.",
+  "question": "Choose the correct passive form of the given sentence : She wrote a letter in verse form to her friend.",
   "options": {
    "A": "A verse in letter form has been written by her to her friend.",
    "B": "A letter in verse form was being written by her to her friend.",
@@ -2680,12 +2707,12 @@
   "paper": "Chem-GS-JSO-26-2023",
   "q_no": 95,
   "context": null,
-  "question": "Select the most appropriate option to\nsubstitute the underlined segment in\nthe given sentence :\nI try to solve this problem at\nleast for two hours.\nhave been trying to solve\nam try to solve\nwas being trying to solve\ntried to be solving",
+  "question": "Select the most appropriate option to substitute the underlined segment in the given sentence : I try to solve this problem at least for two hours.",
   "options": {
-   "A": "",
-   "B": "",
-   "C": "",
-   "D": ""
+   "A": "have been trying to solve",
+   "B": "am try to solve",
+   "C": "was being trying to solve",
+   "D": "tried to be solving"
   },
   "answer": "A",
   "answer_text": null,
@@ -2698,13 +2725,8 @@
   "subject": "",
   "topic": "",
   "subtopic": "",
-  "flags": [
-   "options_incomplete",
-   "options_repeat"
-  ],
-  "images": [
-   "images/APSC-Forensic-Scientific-Officer-2023-Chem-GS-JSO-26-2023/q095.webp"
-  ],
+  "flags": [],
+  "images": [],
   "in_site": true
  },
  {
@@ -2714,7 +2736,7 @@
   "paper": "Chem-GS-JSO-26-2023",
   "q_no": 96,
   "context": null,
-  "question": "Improve the bracketed part of the\nsentence :\nThe Hon'ble Court noted that the\ndriver of the (offend) vehicle did\nnot carry any evidence in rebuttal\nof the claims.",
+  "question": "Improve the bracketed part of the sentence : The Hon'ble Court noted that the driver of the (offend) vehicle did not carry any evidence in rebuttal of the claims.",
   "options": {
    "A": "offended",
    "B": "offencing",
@@ -2772,12 +2794,12 @@
   "paper": "Chem-GS-JSO-26-2023",
   "q_no": 98,
   "context": null,
-  "question": "Identify the sentence with the\ncorrect punctuation.",
+  "question": "Identify the sentence with the correct punctuation.",
   "options": {
    "A": "Can I go home, if I finish my work.",
    "B": "Can I go home if I finish my work?",
    "C": "Can I go home; if I finish my work?",
-   "D": "Can I go home if I finish my work. JSOMFL/CHE/24/62-A"
+   "D": "Can I go home if I finish my work."
   },
   "answer": "B",
   "answer_text": null,
@@ -2801,7 +2823,7 @@
   "paper": "Chem-GS-JSO-26-2023",
   "q_no": 99,
   "context": null,
-  "question": "Which word is a conjunction in\nthe given sentence?\nShe will arrive late, but she will\ncome.",
+  "question": "Which word is a conjunction in the given sentence? She will arrive late, but she will come.",
   "options": {
    "A": "late",
    "B": "come",
@@ -2830,12 +2852,12 @@
   "paper": "Chem-GS-JSO-26-2023",
   "q_no": 100,
   "context": null,
-  "question": "Choose the appropriate indirect\nspeech of the given sentence :\nPriya said, \"I am going to college\njust now.\"",
+  "question": "Choose the appropriate indirect speech of the given sentence : Priya said, \"I am going to college just now.\"",
   "options": {
    "A": "Priya said that she was going to college just now.",
-   "B": "Priya asked that she was going to college just then.",
-   "C": "Priya said that she was going to college just then.",
-   "D": "Priya asked that she was going to college just now. SEAL JSOMFL/CHE/24/62-A 16 24T-155×4"
+   "B": "Priya asked that she was going to college just then. () Priya said that she was going to college just then.",
+   "C": "Priya asked that she was going to college just now.",
+   "D": "JSOMFL/CHE/24/62-A 16 24T-155×4"
   },
   "answer": "C",
   "answer_text": null,
@@ -2848,8 +2870,13 @@
   "subject": "",
   "topic": "",
   "subtopic": "",
-  "flags": [],
-  "images": [],
+  "flags": [
+   "match_unverified"
+  ],
+  "images": [
+   "images/APSC-Forensic-Scientific-Officer-2023-Chem-GS-JSO-26-2023/q100.webp",
+   "images/APSC-Forensic-Scientific-Officer-2023-Chem-GS-JSO-26-2023/q100-1.webp"
+  ],
   "in_site": true
  }
 ]

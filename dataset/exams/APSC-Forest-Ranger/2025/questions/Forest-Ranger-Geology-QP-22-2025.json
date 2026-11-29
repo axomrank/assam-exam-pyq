@@ -1,12 +1,41 @@
 [
  {
+  "id": "APSC-Forest-Ranger-2025-Forest-Ranger-Geology-QP-22-2025-Q001",
+  "exam": "APSC-Forest-Ranger",
+  "cycle": "2025",
+  "paper": "Forest-Ranger-Geology-QP-22-2025",
+  "q_no": 1,
+  "context": null,
+  "question": "Fold axes in cylindrical folds normally run",
+  "options": {
+   "A": "perpendicular",
+   "B": "non-collinear",
+   "C": "collinear and parallel",
+   "D": "orthogonal"
+  },
+  "answer": "C",
+  "answer_text": null,
+  "answer_note": null,
+  "answer_source": "official_provisional_key",
+  "has_visual": false,
+  "text_source": "ocr",
+  "page": 2,
+  "series": "A",
+  "subject": "",
+  "topic": "",
+  "subtopic": "",
+  "flags": [],
+  "images": [],
+  "in_site": true
+ },
+ {
   "id": "APSC-Forest-Ranger-2025-Forest-Ranger-Geology-QP-22-2025-Q002",
   "exam": "APSC-Forest-Ranger",
   "cycle": "2025",
   "paper": "Forest-Ranger-Geology-QP-22-2025",
   "q_no": 2,
   "context": null,
-  "question": "If the Mohr's stress circle intersects\nat two points on the abscissa, that\nwould represent",
+  "question": "If the Mohr's stress circle intersects at two points on the abscissa, that would represent",
   "options": {
    "A": "principal stress directions",
    "B": "maximum compressive stress",
@@ -29,13 +58,42 @@
   "in_site": true
  },
  {
+  "id": "APSC-Forest-Ranger-2025-Forest-Ranger-Geology-QP-22-2025-Q003",
+  "exam": "APSC-Forest-Ranger",
+  "cycle": "2025",
+  "paper": "Forest-Ranger-Geology-QP-22-2025",
+  "q_no": 3,
+  "context": null,
+  "question": "In case of a buckoled multilayer fold, the outer layer shows",
+  "options": {
+   "A": "cleavage",
+   "B": "oudins",
+   "C": "extension fractures",
+   "D": "pressure solution seams"
+  },
+  "answer": "C",
+  "answer_text": null,
+  "answer_note": null,
+  "answer_source": "official_provisional_key",
+  "has_visual": false,
+  "text_source": "ocr",
+  "page": 2,
+  "series": "A",
+  "subject": "",
+  "topic": "",
+  "subtopic": "",
+  "flags": [],
+  "images": [],
+  "in_site": true
+ },
+ {
   "id": "APSC-Forest-Ranger-2025-Forest-Ranger-Geology-QP-22-2025-Q004",
   "exam": "APSC-Forest-Ranger",
   "cycle": "2025",
   "paper": "Forest-Ranger-Geology-QP-22-2025",
   "q_no": 4,
   "context": null,
-  "question": "An S-fold geometry within a large-\nscale fold implies",
+  "question": "An S-fold geometry within a large-scale fold implies",
   "options": {
    "A": "anticline with left-lateral shear",
    "B": "syncline in dextral shear",
@@ -64,12 +122,12 @@
   "paper": "Forest-Ranger-Geology-QP-22-2025",
   "q_no": 5,
   "context": null,
-  "question": "Use of eraser, blade, chemical whitener fluid to rectify any response is prohibited.\nPlease ensure that the Test Booklet has the required number of pages (16) and 100 questions immediately after\nopening the Booklet. In case of any discrepancy, please report the same to the Invigilator.",
+  "question": "If X= Y>Z in a strain ellipsoid, it represents",
   "options": {
-   "A": "",
-   "B": "",
-   "C": "",
-   "D": ""
+   "A": "plane strain",
+   "B": "oblate strain",
+   "C": "prolate strain",
+   "D": "uniaxial compression"
   },
   "answer": "B",
   "answer_text": null,
@@ -77,18 +135,15 @@
   "answer_source": "official_provisional_key",
   "has_visual": false,
   "text_source": "ocr",
-  "page": 1,
+  "page": 2,
   "series": "A",
   "subject": "",
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete",
-   "options_repeat"
+   "math"
   ],
-  "images": [
-   "images/APSC-Forest-Ranger-2025-Forest-Ranger-Geology-QP-22-2025/q005.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -98,7 +153,7 @@
   "paper": "Forest-Ranger-Geology-QP-22-2025",
   "q_no": 6,
   "context": null,
-  "question": "In Ramsay's fold classification, the\ndip isogon represents",
+  "question": "In Ramsay's fold classification, the dip isogon represents",
   "options": {
    "A": "thickness in between two parallel orthogonal planes",
    "B": "thickness in between two parallel curved planes",
@@ -127,12 +182,12 @@
   "paper": "Forest-Ranger-Geology-QP-22-2025",
   "q_no": 7,
   "context": null,
-  "question": "No candidate shall leave the Examination Hall/Room without prior permission of the Supervisor/Invigilator. No\ncandidate shall be permitted to hand over his/her Answer-Sheet and leave the Examination Hall/Room before\nexpiry of the full time allotted for each paper.",
+  "question": "If a fold axis is plunging 90° on its vertical axial-surface trending N-S, the fold is",
   "options": {
-   "A": "",
-   "B": "",
-   "C": "",
-   "D": ""
+   "A": "upright fold",
+   "B": "overturned fold",
+   "C": "inclined fold",
+   "D": "reclined fold"
   },
   "answer": "A",
   "answer_text": null,
@@ -140,18 +195,13 @@
   "answer_source": "official_provisional_key",
   "has_visual": false,
   "text_source": "ocr",
-  "page": 1,
+  "page": 2,
   "series": "A",
   "subject": "",
   "topic": "",
   "subtopic": "",
-  "flags": [
-   "options_incomplete",
-   "options_repeat"
-  ],
-  "images": [
-   "images/APSC-Forest-Ranger-2025-Forest-Ranger-Geology-QP-22-2025/q007.webp"
-  ],
+  "flags": [],
+  "images": [],
   "in_site": true
  },
  {
@@ -161,12 +211,12 @@
   "paper": "Forest-Ranger-Geology-QP-22-2025",
   "q_no": 8,
   "context": null,
-  "question": "No Mobile Phone, Electronic Communication Device, etc., are allowed to be carried inside the Examination\nHall/Room by the candidates. Any Mobile Phone, Electronic Communication Device, etc., found in possession\nof the candidate inside the Examination Hall/Room, even if on off mode, shall be liable for confiscation.",
+  "question": "The tectonites dominantly formed by constrictional regime normally develops",
   "options": {
-   "A": "",
-   "B": "",
-   "C": "",
-   "D": ""
+   "A": "L-tectonite",
+   "B": "S-tectonite",
+   "C": "LS-tectonite",
+   "D": "mylonite"
   },
   "answer": "A",
   "answer_text": null,
@@ -174,18 +224,13 @@
   "answer_source": "official_provisional_key",
   "has_visual": false,
   "text_source": "ocr",
-  "page": 1,
+  "page": 2,
   "series": "A",
   "subject": "",
   "topic": "",
   "subtopic": "",
-  "flags": [
-   "options_incomplete",
-   "options_repeat"
-  ],
-  "images": [
-   "images/APSC-Forest-Ranger-2025-Forest-Ranger-Geology-QP-22-2025/q008.webp"
-  ],
+  "flags": [],
+  "images": [],
   "in_site": true
  },
  {
@@ -195,12 +240,12 @@
   "paper": "Forest-Ranger-Geology-QP-22-2025",
   "q_no": 9,
   "context": null,
-  "question": "No candidate shall have in his/her possession inside the Examination Hall/Room any book, notebook or loose",
+  "question": "Which of the following fault types shows both horizontal and vertical displacements?",
   "options": {
-   "A": "",
-   "B": "",
-   "C": "",
-   "D": ""
+   "A": "Extensional fault",
+   "B": "Thrust fault",
+   "C": "Strike-slip fault",
+   "D": "Oblique-slip fault"
   },
   "answer": "D",
   "answer_text": null,
@@ -208,18 +253,13 @@
   "answer_source": "official_provisional_key",
   "has_visual": false,
   "text_source": "ocr",
-  "page": 1,
+  "page": 2,
   "series": "A",
   "subject": "",
   "topic": "",
   "subtopic": "",
-  "flags": [
-   "options_incomplete",
-   "options_repeat"
-  ],
-  "images": [
-   "images/APSC-Forest-Ranger-2025-Forest-Ranger-Geology-QP-22-2025/q009.webp"
-  ],
+  "flags": [],
+  "images": [],
   "in_site": true
  },
  {
@@ -229,12 +269,12 @@
   "paper": "Forest-Ranger-Geology-QP-22-2025",
   "q_no": 10,
   "context": null,
-  "question": "paper, except his/her Admission Certificate and other connected papers permitted by the Commission.\nComplete silence must be observed in the Examination Hall/Room. No candidate shall copy from the paper of\nto obtain irregular assistance of any kind.",
+  "question": "The Himalayan fold-thrust belt typically formed at",
   "options": {
-   "A": "",
-   "B": "",
-   "C": "",
-   "D": ""
+   "A": "passive continental margins",
+   "B": "mid-oceanic ridges",
+   "C": "ocean-ocean subduction zones",
+   "D": "continent-continent collision zones"
   },
   "answer": "D",
   "answer_text": null,
@@ -242,18 +282,13 @@
   "answer_source": "official_provisional_key",
   "has_visual": false,
   "text_source": "ocr",
-  "page": 1,
+  "page": 3,
   "series": "A",
   "subject": "",
   "topic": "",
   "subtopic": "",
-  "flags": [
-   "options_incomplete",
-   "options_repeat"
-  ],
-  "images": [
-   "images/APSC-Forest-Ranger-2025-Forest-Ranger-Geology-QP-22-2025/q010.webp"
-  ],
+  "flags": [],
+  "images": [],
   "in_site": true
  },
  {
@@ -263,12 +298,12 @@
   "paper": "Forest-Ranger-Geology-QP-22-2025",
   "q_no": 11,
   "context": null,
-  "question": "This Test Booklet can be carried with you after answering the questions in the prescribed Answer-Sheet.",
+  "question": "An unconformity represents a/an",
   "options": {
-   "A": "",
-   "B": "",
-   "C": "",
-   "D": ""
+   "A": "time gap",
+   "B": "structural barrier",
+   "C": "erosional gap",
+   "D": "dip-angle change"
   },
   "answer": "A",
   "answer_text": null,
@@ -276,18 +311,13 @@
   "answer_source": "official_provisional_key",
   "has_visual": false,
   "text_source": "ocr",
-  "page": 1,
+  "page": 3,
   "series": "A",
   "subject": "",
   "topic": "",
   "subtopic": "",
-  "flags": [
-   "options_incomplete",
-   "options_repeat"
-  ],
-  "images": [
-   "images/APSC-Forest-Ranger-2025-Forest-Ranger-Geology-QP-22-2025/q011.webp"
-  ],
+  "flags": [],
+  "images": [],
   "in_site": true
  },
  {
@@ -297,41 +327,7 @@
   "paper": "Forest-Ranger-Geology-QP-22-2025",
   "q_no": 12,
   "context": null,
-  "question": "Noncompliance with any of the above instructions will render a candidate liable to penalty as may be deemed\nfit.",
-  "options": {
-   "A": "",
-   "B": "",
-   "C": "",
-   "D": ""
-  },
-  "answer": "B",
-  "answer_text": null,
-  "answer_note": null,
-  "answer_source": "official_provisional_key",
-  "has_visual": false,
-  "text_source": "ocr",
-  "page": 1,
-  "series": "A",
-  "subject": "",
-  "topic": "",
-  "subtopic": "",
-  "flags": [
-   "options_incomplete",
-   "options_repeat"
-  ],
-  "images": [
-   "images/APSC-Forest-Ranger-2025-Forest-Ranger-Geology-QP-22-2025/q012.webp"
-  ],
-  "in_site": true
- },
- {
-  "id": "APSC-Forest-Ranger-2025-Forest-Ranger-Geology-QP-22-2025-Q013",
-  "exam": "APSC-Forest-Ranger",
-  "cycle": "2025",
-  "paper": "Forest-Ranger-Geology-QP-22-2025",
-  "q_no": 13,
-  "context": null,
-  "question": "No rough work is to be done on the OMR Answer-Sheet. You can do the rough work on the space provided in the\nTest Booklet.\nN.B. : There will be negative marking @ O·25 per 1 (one) mark against each wrong answer.\n/67-A\t[ No.of Questions : 100 (?)\n1. Fold axes in cylindrical folds\nnormally run\n(A) perpendicular\nnon-collinear\n(C) collinear and parallel\nD)orthogonal\n2. If the Mohr's stress circle intersects\nat two points on the abscissa, that\nwould represent\n(A) principal stress directions\n(B) maximum compressive stress\n(C) critical resolved shear stress\n(D) conditions of failure\n3. In case of a buckoled multilayer fold,\nthe outer layer shows\n(?) cleavage\n(boudins\n()extension fractures\n(D) pressure solution seams\n4. An S-fold geometry within a large-\nscale fold implies\n(A) anticline with left-lateral shear\n(B) syncline in dextral shear\n(C) Z-fold in sinistral shear\n(D) S-fold in sinistral shear\n5. If X= Y>Z in a strain ellipsoid, it\nrepresents\n(?) plane strain\noblate strain\nprolate strain\n(D) uniaxial compression\nRF/GEOLY-26/67-A\t2\n6. In Ramsay's fold classification, the\ndip isogon represents\n(A) thickness in between two\nparallel orthogonal planes\n(B) thickness in between two\nparallel curved planes\n(C) length in between two planes of\nequal true-dip amount\n(D) length in between two planes of\napparent-dip amount\n7. If a fold axis is plunging 90° on its\nvertical axial-surface trending N-S,\nthe fold is\nupright fold\n(B) overturned fold\ninclined fold\n(reclined fold\n8. The tectonites dominantly formed\nby constrictional regime normally\ndevelops\n(?) L-tectonite\n(S-tectonite\nLS-tectonite\nmylonite\n9. Which of the following fault types\nshows both horizontal and vertical\ndisplacements?\n(A) Extensional fault\nThrust fault\nStrike-slip fault\n()Oblique-slip fault\n10. The Himalayan fold-thrust belt\ntypically formed at\n(A) passive continental margins\n(B) mid-oceanic ridges\n(C) ocean-ocean subduction zones\n(D) continent-continent collision\nzones\n11. An unconformity represents a/an\n(A) time gap\n(structural barrier\n(?) erosional gap\n(D) dip-angle change\n12. Graded bedding typically forms due to",
+  "question": "Graded bedding typically forms due to",
   "options": {
    "A": "wind action in deserts",
    "B": "deposition from turbidity currents",
@@ -344,21 +340,42 @@
   "answer_source": "official_provisional_key",
   "has_visual": false,
   "text_source": "ocr",
-  "page": 1,
+  "page": 3,
   "series": "A",
   "subject": "",
   "topic": "",
   "subtopic": "",
-  "flags": [
-   "possibly_merged",
-   "math"
-  ],
-  "images": [
-   "images/APSC-Forest-Ranger-2025-Forest-Ranger-Geology-QP-22-2025/q013.webp",
-   "images/APSC-Forest-Ranger-2025-Forest-Ranger-Geology-QP-22-2025/q013-1.webp",
-   "images/APSC-Forest-Ranger-2025-Forest-Ranger-Geology-QP-22-2025/q013-2.webp",
-   "images/APSC-Forest-Ranger-2025-Forest-Ranger-Geology-QP-22-2025/q013-3.webp"
-  ],
+  "flags": [],
+  "images": [],
+  "in_site": true
+ },
+ {
+  "id": "APSC-Forest-Ranger-2025-Forest-Ranger-Geology-QP-22-2025-Q013",
+  "exam": "APSC-Forest-Ranger",
+  "cycle": "2025",
+  "paper": "Forest-Ranger-Geology-QP-22-2025",
+  "q_no": 13,
+  "context": null,
+  "question": "Which of the following sedimentary structures indicates wave action?",
+  "options": {
+   "A": "Trough cross-bedding",
+   "B": "Symmetrical ripple marks",
+   "C": "Flute casts",
+   "D": "Graded bedding"
+  },
+  "answer": "B",
+  "answer_text": null,
+  "answer_note": null,
+  "answer_source": "official_provisional_key",
+  "has_visual": false,
+  "text_source": "ocr",
+  "page": 3,
+  "series": "A",
+  "subject": "",
+  "topic": "",
+  "subtopic": "",
+  "flags": [],
+  "images": [],
   "in_site": true
  },
  {
@@ -368,7 +385,7 @@
   "paper": "Forest-Ranger-Geology-QP-22-2025",
   "q_no": 14,
   "context": null,
-  "question": "Horst and graben structures are\ntypically formed by",
+  "question": "Horst and graben structures are typically formed by",
   "options": {
    "A": "thrust faulting",
    "B": "normal faulting",
@@ -397,7 +414,7 @@
   "paper": "Forest-Ranger-Geology-QP-22-2025",
   "q_no": 15,
   "context": null,
-  "question": "Which of the following mineral\nassemblages characterizes green-\nschist facies metamorphism of a\nmafic rock?",
+  "question": "Which of the following mineral assemblages characterizes green-schist facies metamorphism of a mafic rock?",
   "options": {
    "A": "Omphacite + Garnet",
    "B": "Muscovite + Biotite + Garnet",
@@ -426,7 +443,7 @@
   "paper": "Forest-Ranger-Geology-QP-22-2025",
   "q_no": 16,
   "context": null,
-  "question": "Which of the following is a character-\nistics of a ductile shear zone?",
+  "question": "Which of the following is a character-istics of a ductile shear zone?",
   "options": {
    "A": "Mylonite",
    "B": "Pseudotachylite",
@@ -455,12 +472,12 @@
   "paper": "Forest-Ranger-Geology-QP-22-2025",
   "q_no": 17,
   "context": null,
-  "question": "Match the metamorphic rocks in\nGroup-I with corresponding parent\nrocks in GroupII :\nGroup—I\tGroup—Ⅱ\nP. Quartzite\t. Limestone\nQ. Amphibolite\t2. Sandstone\nR. Garnet-biotite schist 3. Basalt\nS. Marble\t4. Shale",
+  "question": "Match the metamorphic rocks in Group-I with corresponding parent rocks in GroupII : Group—I Group—Ⅱ\nP. Quartzite : . Limestone\nQ. Amphibolite : 2. Sandstone",
   "options": {
-   "A": "P-3 Q-2 R-4 S-1",
-   "B": "B P4 Q-1 R-3 S-2",
-   "C": "P-2 Q-4 R-1 S-3",
-   "D": "C-P 0 O ("
+   "A": "R. Garnet-biotite schist 3. Basalt",
+   "B": "S. Marble 4. Shale",
+   "C": "P-3 Q-2 R-4 S-1 B P4 Q-1 R-3 S-2",
+   "D": "P-2 Q-4 R-1 S-3 C-P 0 O ("
   },
   "answer": "D",
   "answer_text": null,
@@ -474,7 +491,8 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "symbols"
+   "symbols",
+   "low_confidence"
   ],
   "images": [
    "images/APSC-Forest-Ranger-2025-Forest-Ranger-Geology-QP-22-2025/q017.webp"
@@ -488,12 +506,12 @@
   "paper": "Forest-Ranger-Geology-QP-22-2025",
   "q_no": 18,
   "context": null,
-  "question": "Match the economic resources in\nGroup I with corresponding areas of\noccurrence in Group-II :\nGroup—I\tGroup—II\nP. Coal\t1. Malanjkhand,\nMadhya Pradesh\nQ. Petroleum 2. Jaduguda, Jharkhand\nR. Uranium 3. Bokaro, Jharkhand\nS. Copper Digboi, Assam\nP-3 Q-2 R-4 S-1\nP-3 Q4 R-2 S-1\nC P-2 Q4 R-1 S=3\nP-3 Q4 R-1 S-2",
+  "question": "Match the economic resources in Group I with corresponding areas of occurrence in Group-II : Group—I Group—II\nP. Coal 1. Malanjkhand, Madhya Pradesh",
   "options": {
-   "A": "",
-   "B": "",
-   "C": "",
-   "D": ""
+   "A": "Q. Petroleum 2. Jaduguda, Jharkhand",
+   "B": "R. Uranium 3. Bokaro, Jharkhand",
+   "C": "S. Copper Digboi, Assam",
+   "D": "P-3 Q-2 R-4 S-1 P-3 Q4 R-2 S-1 C P-2 Q4 R-1 S=3 () P-3 Q4 R-1 S-2"
   },
   "answer": "B",
   "answer_text": null,
@@ -507,8 +525,6 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete",
-   "options_repeat",
    "math"
   ],
   "images": [
@@ -523,12 +539,12 @@
   "paper": "Forest-Ranger-Geology-QP-22-2025",
   "q_no": 19,
   "context": null,
-  "question": "An ore mineral has the following\nphysical properties :\n1. Metallic lustre\n2. Golden-yellow colour\n3. Cubic crystal form\n4. High specific gravity\nName the ore mineral.\nHematite\nPyrrhotite\nPyrite\nSphalerite",
+  "question": "An ore mineral has the following physical properties :\n1. Metallic lustre\n2. Golden-yellow colour\n3. Cubic crystal form\n4. High specific gravity Name the ore mineral.",
   "options": {
-   "A": "",
-   "B": "",
-   "C": "",
-   "D": ""
+   "A": "Hematite",
+   "B": "Pyrrhotite",
+   "C": "Pyrite",
+   "D": "Sphalerite"
   },
   "answer": "C",
   "answer_text": null,
@@ -541,13 +557,8 @@
   "subject": "",
   "topic": "",
   "subtopic": "",
-  "flags": [
-   "options_incomplete",
-   "options_repeat"
-  ],
-  "images": [
-   "images/APSC-Forest-Ranger-2025-Forest-Ranger-Geology-QP-22-2025/q019.webp"
-  ],
+  "flags": [],
+  "images": [],
   "in_site": true
  },
  {
@@ -557,12 +568,12 @@
   "paper": "Forest-Ranger-Geology-QP-22-2025",
   "q_no": 20,
   "context": null,
-  "question": "Which of the following rock units\nare known for their mammalian\nfossils?\nAriyalur group\nHaimanta group\nLameta formation\nSiwalik group",
+  "question": "Which of the following rock units are known for their mammalian fossils?",
   "options": {
-   "A": "",
-   "B": "",
-   "C": "",
-   "D": ""
+   "A": "Ariyalur group",
+   "B": "Haimanta group",
+   "C": "Lameta formation",
+   "D": "Siwalik group"
   },
   "answer": "D",
   "answer_text": null,
@@ -575,13 +586,8 @@
   "subject": "",
   "topic": "",
   "subtopic": "",
-  "flags": [
-   "options_incomplete",
-   "options_repeat"
-  ],
-  "images": [
-   "images/APSC-Forest-Ranger-2025-Forest-Ranger-Geology-QP-22-2025/q020.webp"
-  ],
+  "flags": [],
+  "images": [],
   "in_site": true
  },
  {
@@ -591,7 +597,7 @@
   "paper": "Forest-Ranger-Geology-QP-22-2025",
   "q_no": 21,
   "context": null,
-  "question": "Identify the typical Gondwana fossil\nfrom the following.",
+  "question": "Identify the typical Gondwana fossil from the following.",
   "options": {
    "A": "Singpuria",
    "B": "Cidaris",
@@ -620,7 +626,7 @@
   "paper": "Forest-Ranger-Geology-QP-22-2025",
   "q_no": 22,
   "context": null,
-  "question": "Which of the following stratigraphic\nunits belongs to Permian?",
+  "question": "Which of the following stratigraphic units belongs to Permian?",
   "options": {
    "A": "Lameta formation",
    "B": "Talchir formation",
@@ -649,7 +655,7 @@
   "paper": "Forest-Ranger-Geology-QP-22-2025",
   "q_no": 23,
   "context": null,
-  "question": "Which of the following is the host\nrock of Pb-Zn deposit at Rampura\nAgucha, Rajasthan?",
+  "question": "Which of the following is the host rock of Pb-Zn deposit at Rampura Agucha, Rajasthan?",
   "options": {
    "A": "Dolomite",
    "B": "Graphite mica-schist",
@@ -660,7 +666,7 @@
   "answer_text": null,
   "answer_note": null,
   "answer_source": "official_provisional_key",
-  "has_visual": false,
+  "has_visual": true,
   "text_source": "ocr",
   "page": 4,
   "series": "A",
@@ -668,7 +674,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [],
-  "images": [],
+  "images": [
+   "images/APSC-Forest-Ranger-2025-Forest-Ranger-Geology-QP-22-2025/q023.webp"
+  ],
   "in_site": true
  },
  {
@@ -678,7 +686,7 @@
   "paper": "Forest-Ranger-Geology-QP-22-2025",
   "q_no": 24,
   "context": null,
-  "question": "A concordant, flat and tabular\nshaped igneous body is known as a",
+  "question": "A concordant, flat and tabular shaped igneous body is known as a",
   "options": {
    "A": "dyke",
    "B": "lopolith",
@@ -707,7 +715,7 @@
   "paper": "Forest-Ranger-Geology-QP-22-2025",
   "q_no": 25,
   "context": null,
-  "question": "A rock contains clinopyroxene,\nplagioclase, quartz and ilmenite. The\nrock is",
+  "question": "A rock contains clinopyroxene, plagioclase, quartz and ilmenite. The rock is",
   "options": {
    "A": "carbonatite",
    "B": "basalt",
@@ -736,12 +744,12 @@
   "paper": "Forest-Ranger-Geology-QP-22-2025",
   "q_no": 26,
   "context": null,
-  "question": "The texture in igneous rocks\ncharacterized by exsolved lamellae of\nalbite in K-feldspar is known as\npoikilitic\n(antiperthite\nperthite\nophitic",
+  "question": "The texture in igneous rocks characterized by exsolved lamellae of albite in K-feldspar is known as",
   "options": {
-   "A": "",
-   "B": "",
-   "C": "",
-   "D": ""
+   "A": "poikilitic",
+   "B": "ntiperthite",
+   "C": "perthite",
+   "D": "ophitic"
   },
   "answer": "C",
   "answer_text": null,
@@ -754,13 +762,8 @@
   "subject": "",
   "topic": "",
   "subtopic": "",
-  "flags": [
-   "options_incomplete",
-   "options_repeat"
-  ],
-  "images": [
-   "images/APSC-Forest-Ranger-2025-Forest-Ranger-Geology-QP-22-2025/q026.webp"
-  ],
+  "flags": [],
+  "images": [],
   "in_site": true
  },
  {
@@ -770,7 +773,7 @@
   "paper": "Forest-Ranger-Geology-QP-22-2025",
   "q_no": 27,
   "context": null,
-  "question": "Which of the following minerals is\nfound in high pressure rocks?",
+  "question": "Which of the following minerals is found in high pressure rocks?",
   "options": {
    "A": "Cordierite",
    "B": "Sillimanite",
@@ -799,12 +802,12 @@
   "paper": "Forest-Ranger-Geology-QP-22-2025",
   "q_no": 28,
   "context": null,
-  "question": "Which of the following is correctly\nmatched with its optical property?",
+  "question": "Which of the following is correctly matched with its optical property?",
   "options": {
    "A": "Garnet—isotropic",
-   "B": "Hornblende—two sets of ortho- gonal cleavage",
+   "B": "Hornblende—two sets of ortho-gonal cleavage",
    "C": "Microcline—isotropic",
-   "D": "Plagioclase-high order inter- ference colour"
+   "D": "Plagioclase-high order inter-ference colour"
   },
   "answer": "A",
   "answer_text": null,
@@ -857,7 +860,7 @@
   "paper": "Forest-Ranger-Geology-QP-22-2025",
   "q_no": 30,
   "context": null,
-  "question": "The mineral assemblage chlorite +\nactinolite + garnet + orthoclase +\nquartz in mafic rock is stable in",
+  "question": "The mineral assemblage chlorite + actinolite + garnet + orthoclase + quartz in mafic rock is stable in",
   "options": {
    "A": "prehnite-pumpellyite facies",
    "B": "greenschist facies",
@@ -915,7 +918,7 @@
   "paper": "Forest-Ranger-Geology-QP-22-2025",
   "q_no": 32,
   "context": null,
-  "question": "Dunite is a basic rock characterized\ndominantly by",
+  "question": "Dunite is a basic rock characterized dominantly by",
   "options": {
    "A": "hornblende",
    "B": "pyroxene",
@@ -944,12 +947,12 @@
   "paper": "Forest-Ranger-Geology-QP-22-2025",
   "q_no": 33,
   "context": null,
-  "question": "The placer diamond-bearing\nconglomerate horizon of Vindhyan\nSupergroup is present within\n(A)Kaimur group\n()Rewa group\nKhenijua formation\n()Rohtas formation",
+  "question": "The placer diamond-bearing conglomerate horizon of Vindhyan Supergroup is present within",
   "options": {
-   "A": "",
-   "B": "",
-   "C": "",
-   "D": ""
+   "A": "Kaimur group",
+   "B": "Rewa group",
+   "C": "Khenijua formation",
+   "D": "Rohtas formation"
   },
   "answer": "B",
   "answer_text": null,
@@ -962,13 +965,8 @@
   "subject": "",
   "topic": "",
   "subtopic": "",
-  "flags": [
-   "options_incomplete",
-   "options_repeat"
-  ],
-  "images": [
-   "images/APSC-Forest-Ranger-2025-Forest-Ranger-Geology-QP-22-2025/q033.webp"
-  ],
+  "flags": [],
+  "images": [],
   "in_site": true
  },
  {
@@ -978,7 +976,7 @@
   "paper": "Forest-Ranger-Geology-QP-22-2025",
   "q_no": 34,
   "context": null,
-  "question": "Arrange the following metamorphic\nfacies in the order of increasing\nmetamorphic grade (low → high).",
+  "question": "Arrange the following metamorphic facies in the order of increasing metamorphic grade (low → high).",
   "options": {
    "A": "Greenschist→ Granulite→ Zeolite → Eclogite",
    "B": "Prehnite→Pumpellyite→ Greenschist→ Amphibolite→ Granulite",
@@ -1007,7 +1005,7 @@
   "paper": "Forest-Ranger-Geology-QP-22-2025",
   "q_no": 35,
   "context": null,
-  "question": "Which mineral among the following\ndoes not have any cleavage plane?",
+  "question": "Which mineral among the following does not have any cleavage plane?",
   "options": {
    "A": "Biotite",
    "B": "Amphibolite",
@@ -1036,7 +1034,7 @@
   "paper": "Forest-Ranger-Geology-QP-22-2025",
   "q_no": 36,
   "context": null,
-  "question": "Which of the following minerals is\ndiagnostic feature of the blueschist\nfacies?",
+  "question": "Which of the following minerals is diagnostic feature of the blueschist facies?",
   "options": {
    "A": "Chlorite",
    "B": "Omphacite",
@@ -1065,7 +1063,7 @@
   "paper": "Forest-Ranger-Geology-QP-22-2025",
   "q_no": 37,
   "context": null,
-  "question": "Which of the following processes\nresults in formation of antiparthite\ntexture?",
+  "question": "Which of the following processes results in formation of antiparthite texture?",
   "options": {
    "A": "Solid-solution",
    "B": "Structural inversion",
@@ -1094,7 +1092,7 @@
   "paper": "Forest-Ranger-Geology-QP-22-2025",
   "q_no": 38,
   "context": null,
-  "question": "According to Bowen's reaction series,\nwhich mineral is least susceptible\nto chemical weathering at Earth's\nsurface?",
+  "question": "According to Bowen's reaction series, which mineral is least susceptible to chemical weathering at Earth's surface?",
   "options": {
    "A": "Olivine",
    "B": "Pyroxene",
@@ -1123,7 +1121,7 @@
   "paper": "Forest-Ranger-Geology-QP-22-2025",
   "q_no": 39,
   "context": null,
-  "question": "Which silicate structure group does\nbiotite belong to?",
+  "question": "Which silicate structure group does biotite belong to?",
   "options": {
    "A": "Phyllosilicates",
    "B": "Sorosilicates",
@@ -1152,12 +1150,12 @@
   "paper": "Forest-Ranger-Geology-QP-22-2025",
   "q_no": 40,
   "context": null,
-  "question": "Which of the following Ramsay fold\nclasses is known as a parallel fold?\nClass 1A\nClass 1B\nClass 2\nClass 3",
+  "question": "Which of the following Ramsay fold classes is known as a parallel fold?",
   "options": {
-   "A": "",
-   "B": "",
-   "C": "",
-   "D": ""
+   "A": "Class 1A",
+   "B": "Class 1B",
+   "C": "Class 2",
+   "D": "Class 3"
   },
   "answer": "B",
   "answer_text": null,
@@ -1170,13 +1168,8 @@
   "subject": "",
   "topic": "",
   "subtopic": "",
-  "flags": [
-   "options_incomplete",
-   "options_repeat"
-  ],
-  "images": [
-   "images/APSC-Forest-Ranger-2025-Forest-Ranger-Geology-QP-22-2025/q040.webp"
-  ],
+  "flags": [],
+  "images": [],
   "in_site": true
  },
  {
@@ -1186,7 +1179,7 @@
   "paper": "Forest-Ranger-Geology-QP-22-2025",
   "q_no": 41,
   "context": null,
-  "question": "The Greater Himalayas is separated\nfrom the Lesser Himalayas by",
+  "question": "The Greater Himalayas is separated from the Lesser Himalayas by",
   "options": {
    "A": "Main Frontal Thrust",
    "B": "Main Boundary Thrust",
@@ -1215,10 +1208,10 @@
   "paper": "Forest-Ranger-Geology-QP-22-2025",
   "q_no": 42,
   "context": null,
-  "question": "Pegmatites are commonly associated\nwith",
+  "question": "Pegmatites are commonly associated with",
   "options": {
    "A": "early crystallization of mafic minerals",
-   "B": "high-pressure ultramafic intru- sions",
+   "B": "high-pressure ultramafic intru-sions",
    "C": "low-temperature metamorphism",
    "D": "late-stage magmatic fluids rich in volatiles"
   },
@@ -1244,12 +1237,12 @@
   "paper": "Forest-Ranger-Geology-QP-22-2025",
   "q_no": 43,
   "context": null,
-  "question": "Identify the plant fossil amongst the\nfollowing.\n(A)Glossopteris\nTrilobite\nCephalopoda\nmmonite",
+  "question": "Identify the plant fossil amongst the following.",
   "options": {
-   "A": "",
-   "B": "",
-   "C": "",
-   "D": ""
+   "A": "Glossopteris",
+   "B": "Trilobite",
+   "C": "Cephalopoda",
+   "D": "mmonite"
   },
   "answer": "A",
   "answer_text": null,
@@ -1262,13 +1255,8 @@
   "subject": "",
   "topic": "",
   "subtopic": "",
-  "flags": [
-   "options_incomplete",
-   "options_repeat"
-  ],
-  "images": [
-   "images/APSC-Forest-Ranger-2025-Forest-Ranger-Geology-QP-22-2025/q043.webp"
-  ],
+  "flags": [],
+  "images": [],
   "in_site": true
  },
  {
@@ -1278,7 +1266,7 @@
   "paper": "Forest-Ranger-Geology-QP-22-2025",
   "q_no": 44,
   "context": null,
-  "question": "Under crossed nicols, anisotropic\nminerals appear",
+  "question": "Under crossed nicols, anisotropic minerals appear",
   "options": {
    "A": "bright with interference colours",
    "B": "pleochroic",
@@ -1307,7 +1295,7 @@
   "paper": "Forest-Ranger-Geology-QP-22-2025",
   "q_no": 45,
   "context": null,
-  "question": "Which of the following types of coal\nattains the highest rank of coal\nmetamorphism?",
+  "question": "Which of the following types of coal attains the highest rank of coal metamorphism?",
   "options": {
    "A": "Bituminous coal",
    "B": "Anthracite coal",
@@ -1318,7 +1306,7 @@
   "answer_text": null,
   "answer_note": null,
   "answer_source": "official_provisional_key",
-  "has_visual": false,
+  "has_visual": true,
   "text_source": "ocr",
   "page": 7,
   "series": "A",
@@ -1326,7 +1314,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [],
-  "images": [],
+  "images": [
+   "images/APSC-Forest-Ranger-2025-Forest-Ranger-Geology-QP-22-2025/q045.webp"
+  ],
   "in_site": true
  },
  {
@@ -1336,12 +1326,12 @@
   "paper": "Forest-Ranger-Geology-QP-22-2025",
   "q_no": 46,
   "context": null,
-  "question": "Which of the following mineral\nassemblages best represents the\ntypical phases found in eclogite\nfacies metamorphism?",
+  "question": "Which of the following mineral assemblages best represents the typical phases found in eclogite facies metamorphism?",
   "options": {
    "A": "Plagioclase + Hornblende + Garnet",
    "B": "Omphacite + Garnet + Kyanite + Quartz",
    "C": "Muscovite + Biotite + Chlorite",
-   "D": "Calcite + Talc + Quartz"
+   "D": "alcite + Talc + Quartz"
   },
   "answer": "B",
   "answer_text": null,
@@ -1365,7 +1355,7 @@
   "paper": "Forest-Ranger-Geology-QP-22-2025",
   "q_no": 47,
   "context": null,
-  "question": "Which of the following is not a\nPurana basin?",
+  "question": "Which of the following is not a Purana basin?",
   "options": {
    "A": "Vindhyan",
    "B": "Chhattisgarh",
@@ -1394,7 +1384,7 @@
   "paper": "Forest-Ranger-Geology-QP-22-2025",
   "q_no": 48,
   "context": null,
-  "question": "When older stratigraphic sequence\ntectonically placed over the younger\nsequence, it is called a",
+  "question": "When older stratigraphic sequence tectonically placed over the younger sequence, it is called a",
   "options": {
    "A": "normal fault",
    "B": "steep fault",
@@ -1423,7 +1413,7 @@
   "paper": "Forest-Ranger-Geology-QP-22-2025",
   "q_no": 49,
   "context": null,
-  "question": "Which is the softest mineral in the\nMohs hardness scale?",
+  "question": "Which is the softest mineral in the Mohs hardness scale?",
   "options": {
    "A": "Apatite",
    "B": "Gypsum",
@@ -1481,7 +1471,7 @@
   "paper": "Forest-Ranger-Geology-QP-22-2025",
   "q_no": 51,
   "context": null,
-  "question": "What is the amount of dip in a\nvertical plane?",
+  "question": "What is the amount of dip in a vertical plane?",
   "options": {
    "A": "25°",
    "B": "45°",
@@ -1510,7 +1500,7 @@
   "paper": "Forest-Ranger-Geology-QP-22-2025",
   "q_no": 52,
   "context": null,
-  "question": "Which type of unconformity is also\ncalled parallel unconformity'?",
+  "question": "Which type of unconformity is also called parallel unconformity'?",
   "options": {
    "A": "Disconformity",
    "B": "Angular unconformity",
@@ -1539,7 +1529,7 @@
   "paper": "Forest-Ranger-Geology-QP-22-2025",
   "q_no": 53,
   "context": null,
-  "question": "What is the volcanic equivalent of\ngranite?",
+  "question": "What is the volcanic equivalent of granite?",
   "options": {
    "A": "Dunite",
    "B": "Rhyolite",
@@ -1571,7 +1561,7 @@
   "question": "Identify the polymorphs of quartz.",
   "options": {
    "A": "Tridymite, coesite, cristobalite",
-   "B": "Tridymite, sillimanite, cristo- balite",
+   "B": "Tridymite, sillimanite, cristo-balite",
    "C": "Kyanite, andalusite, sillimanite",
    "D": "Coesite, monazite, cristobalite"
   },
@@ -1597,7 +1587,7 @@
   "paper": "Forest-Ranger-Geology-QP-22-2025",
   "q_no": 55,
   "context": null,
-  "question": "Which rock forming silicate mineral\nis generally the first to be altered by\nthe process of chemical weathering?",
+  "question": "Which rock forming silicate mineral is generally the first to be altered by the process of chemical weathering?",
   "options": {
    "A": "Muscovite",
    "B": "Biotite",
@@ -1626,7 +1616,7 @@
   "paper": "Forest-Ranger-Geology-QP-22-2025",
   "q_no": 56,
   "context": null,
-  "question": "Fossil remains of which of the\nfollowing has been found on all\nmajor southern continents that\nformed by break-up of the\nGondwana?",
+  "question": "Fossil remains of which of the following has been found on all major southern continents that formed by break-up of the Gondwana?",
   "options": {
    "A": "Glossopteris",
    "B": "Cynognathus",
@@ -1655,7 +1645,7 @@
   "paper": "Forest-Ranger-Geology-QP-22-2025",
   "q_no": 57,
   "context": null,
-  "question": "A decrease in grain sizes lowers\nthe effective permeability of the\naggregate system due to",
+  "question": "A decrease in grain sizes lowers the effective permeability of the aggregate system due to",
   "options": {
    "A": "increase of surface tension",
    "B": "decrease of surface tension",
@@ -1684,7 +1674,7 @@
   "paper": "Forest-Ranger-Geology-QP-22-2025",
   "q_no": 58,
   "context": null,
-  "question": "Which river system is generally\ncharacterized by gentler gradients,\nfiner sediment loads and steady\nwater discharge?",
+  "question": "Which river system is generally characterized by gentler gradients, finer sediment loads and steady water discharge?",
   "options": {
    "A": "Straight",
    "B": "Meandering",
@@ -1713,7 +1703,7 @@
   "paper": "Forest-Ranger-Geology-QP-22-2025",
   "q_no": 59,
   "context": null,
-  "question": "Which of the following tectonic\nconfigurations produces island arcs?",
+  "question": "Which of the following tectonic configurations produces island arcs?",
   "options": {
    "A": "Divergent plate boundaries",
    "B": "Ocean-Ocean convergent plate boundaries",
@@ -1742,7 +1732,7 @@
   "paper": "Forest-Ranger-Geology-QP-22-2025",
   "q_no": 60,
   "context": null,
-  "question": "The layer associated with the\nmaximum velocity of P-waves in the\nEarth's interior is",
+  "question": "The layer associated with the maximum velocity of P-waves in the Earth's interior is",
   "options": {
    "A": "lithosphere",
    "B": "lower mantle",
@@ -1771,12 +1761,12 @@
   "paper": "Forest-Ranger-Geology-QP-22-2025",
   "q_no": 61,
   "context": null,
-  "question": "Which is the main factor that\ndetermines the texture formed in an\nigneous rock?\niffusion rate\nCooling rate\nRate of nucleation of new\ncrystals\nRate of growth of crystals",
+  "question": "Which is the main factor that determines the texture formed in an igneous rock?",
   "options": {
-   "A": "",
-   "B": "",
-   "C": "",
-   "D": ""
+   "A": "iffusion rate",
+   "B": "Cooling rate",
+   "C": "Rate of nucleation of new crystals",
+   "D": "Rate of growth of crystals"
   },
   "answer": "B",
   "answer_text": null,
@@ -1789,13 +1779,8 @@
   "subject": "",
   "topic": "",
   "subtopic": "",
-  "flags": [
-   "options_incomplete",
-   "options_repeat"
-  ],
-  "images": [
-   "images/APSC-Forest-Ranger-2025-Forest-Ranger-Geology-QP-22-2025/q061.webp"
-  ],
+  "flags": [],
+  "images": [],
   "in_site": true
  },
  {
@@ -1805,7 +1790,7 @@
   "paper": "Forest-Ranger-Geology-QP-22-2025",
   "q_no": 62,
   "context": null,
-  "question": "What is the geological age of the\nRaniganj formation of Damuda",
+  "question": "What is the geological age of the Raniganj formation of Damuda",
   "options": {
    "A": "Upper Triassic",
    "B": "LowerTriassic",
@@ -1834,7 +1819,7 @@
   "paper": "Forest-Ranger-Geology-QP-22-2025",
   "q_no": 63,
   "context": null,
-  "question": "Which type of dam is most suitable\nto construct over a river with narrow\nvalleys?",
+  "question": "Which type of dam is most suitable to construct over a river with narrow valleys?",
   "options": {
    "A": "Gravity dam",
    "B": "Embankment dam",
@@ -1863,7 +1848,7 @@
   "paper": "Forest-Ranger-Geology-QP-22-2025",
   "q_no": 64,
   "context": null,
-  "question": "In what type of deformation, even a\nsmall increase in applied stress\nproduces a disproportionally large\nstrain in the material?",
+  "question": "In what type of deformation, even a small increase in applied stress produces a disproportionally large strain in the material?",
   "options": {
    "A": "Elastic",
    "B": "Plastic",
@@ -1892,10 +1877,10 @@
   "paper": "Forest-Ranger-Geology-QP-22-2025",
   "q_no": 65,
   "context": null,
-  "question": "A confining bed made of sandy clay\nis termed as",
+  "question": "A confining bed made of sandy clay is termed as",
   "options": {
    "A": "aquiclude",
-   "B": "aquifuge",
+   "B": "quifuge",
    "C": "aquitard",
    "D": "vadose zone"
   },
@@ -1921,7 +1906,7 @@
   "paper": "Forest-Ranger-Geology-QP-22-2025",
   "q_no": 66,
   "context": null,
-  "question": "The type of drainage pattern\nproduced in a narrow valley flanked\nby steep ranges, where the\ntributaries originating from the steep\nsides join the major river at acute\nangles is called",
+  "question": "The type of drainage pattern produced in a narrow valley flanked by steep ranges, where the tributaries originating from the steep sides join the major river at acute angles is called",
   "options": {
    "A": "pinnate pattern",
    "B": "herringbone pattern",
@@ -1950,11 +1935,11 @@
   "paper": "Forest-Ranger-Geology-QP-22-2025",
   "q_no": 67,
   "context": null,
-  "question": "If the two limbs of a fold dip is in the\nsame direction, the fold is called",
+  "question": "If the two limbs of a fold dip is in the same direction, the fold is called",
   "options": {
    "A": "overturned fold",
    "B": "recumbent fold",
-   "C": "C)reclined fold",
+   "C": "reclined fold",
    "D": "parallel fold"
   },
   "answer": "A",
@@ -1979,12 +1964,12 @@
   "paper": "Forest-Ranger-Geology-QP-22-2025",
   "q_no": 68,
   "context": null,
-  "question": "For what type of seismic waves, the\nparticle motion is horizontal and\nperpendicular to the propagation",
+  "question": "For what type of seismic waves, the particle motion is horizontal and perpendicular to the propagation direction of the waves?",
   "options": {
-   "A": "",
-   "B": "",
-   "C": "",
-   "D": ""
+   "A": "Compressional waves",
+   "B": "Transverse waves",
+   "C": "Rayleigh waves",
+   "D": "Love waves"
   },
   "answer": "D",
   "answer_text": null,
@@ -1997,13 +1982,8 @@
   "subject": "",
   "topic": "",
   "subtopic": "",
-  "flags": [
-   "options_incomplete",
-   "options_repeat"
-  ],
-  "images": [
-   "images/APSC-Forest-Ranger-2025-Forest-Ranger-Geology-QP-22-2025/q068.webp"
-  ],
+  "flags": [],
+  "images": [],
   "in_site": true
  },
  {
@@ -2013,7 +1993,7 @@
   "paper": "Forest-Ranger-Geology-QP-22-2025",
   "q_no": 69,
   "context": "direction of the waves?\n(A) Compressional waves\n(B) (Transverse waves\n(C) Rayleigh waves\n(D) Love waves",
-  "question": "The key factor that controls the\nmechanism of active rifting of\nlithospheric slab is",
+  "question": "The key factor that controls the mechanism of active rifting of lithospheric slab is",
   "options": {
    "A": "differential stresses in the lithosphere",
    "B": "higher viscosity and lower yield strength of the asthenosphere",
@@ -2042,7 +2022,7 @@
   "paper": "Forest-Ranger-Geology-QP-22-2025",
   "q_no": 70,
   "context": null,
-  "question": "Disjunctive foliations in highly\ndeformed rocks are represented by",
+  "question": "Disjunctive foliations in highly deformed rocks are represented by",
   "options": {
    "A": "harmonic wrinkles of the fine cleavage",
    "B": "extreme flattening and elongation of cleavage domains",
@@ -2100,7 +2080,7 @@
   "paper": "Forest-Ranger-Geology-QP-22-2025",
   "q_no": 72,
   "context": null,
-  "question": "What parameters help to held\nmaximum amount of gas/volatile\ncontent in solution in magma?",
+  "question": "What parameters help to held maximum amount of gas/volatile content in solution in magma?",
   "options": {
    "A": "Magma composition and confining pressure",
    "B": "Magma composition and ambient temperature",
@@ -2129,7 +2109,7 @@
   "paper": "Forest-Ranger-Geology-QP-22-2025",
   "q_no": 73,
   "context": null,
-  "question": "The basaltic eruption needs melting\nof mantle rocks below mid-ocean\nridges. Which of the following\nthermodynamic processes is res-\nponsible for such melting?",
+  "question": "The basaltic eruption needs melting of mantle rocks below mid-ocean ridges. Which of the following thermodynamic processes is res-ponsible for such melting?",
   "options": {
    "A": "Addition of rocks with low melting point",
    "B": "Melting due to addition of fluid/ volatiles in the system",
@@ -2158,7 +2138,7 @@
   "paper": "Forest-Ranger-Geology-QP-22-2025",
   "q_no": 74,
   "context": null,
-  "question": "The degree of violence of a volcanic\neruption is primarily determined by",
+  "question": "The degree of violence of a volcanic eruption is primarily determined by",
   "options": {
    "A": "viscosity of the initial magma and the diameter of the volcanic pipe",
    "B": "viscosity of the initial magma and its ascent velocity",
@@ -2187,7 +2167,7 @@
   "paper": "Forest-Ranger-Geology-QP-22-2025",
   "q_no": 75,
   "context": null,
-  "question": "Penecontemporaneous structures\nrestricted to a single sedimentation\nunit that are defined by folds with\nsharp, irregular crests and broad,\nbound troughs are called",
+  "question": "Penecontemporaneous structures restricted to a single sedimentation unit that are defined by folds with sharp, irregular crests and broad, bound troughs are called",
   "options": {
    "A": "convolute bedding",
    "B": "overturned bedding",
@@ -2221,7 +2201,7 @@
    "A": "Quartz grains embedded in large single crystal of feldspar",
    "B": "Pyroxene laths embedded in large single crystal of plagioclase",
    "C": "Plagioclase laths embedded in large single crystal of pyroxene",
-   "D": "Eutectic intergrowth between orthopyroxene and clinopy- roxene"
+   "D": "Eutectic intergrowth between orthopyroxene and clinopy-roxene"
   },
   "answer": "C",
   "answer_text": null,
@@ -2245,7 +2225,7 @@
   "paper": "Forest-Ranger-Geology-QP-22-2025",
   "q_no": 77,
   "context": null,
-  "question": "The middle surface of a layer under-\ngoing folding is characterized by",
+  "question": "The middle surface of a layer under-going folding is characterized by",
   "options": {
    "A": "no longitudinal strain and no shear strain",
    "B": "maximum longitudinal strain and no shear strain",
@@ -2274,7 +2254,7 @@
   "paper": "Forest-Ranger-Geology-QP-22-2025",
   "q_no": 78,
   "context": null,
-  "question": "Slow and nearly constant strain rate\nvolume deforming under a constant\nstress is observed during",
+  "question": "Slow and nearly constant strain rate volume deforming under a constant stress is observed during",
   "options": {
    "A": "primary creep",
    "B": "secondary creep",
@@ -2303,9 +2283,9 @@
   "paper": "Forest-Ranger-Geology-QP-22-2025",
   "q_no": 79,
   "context": null,
-  "question": "Which mass extinction event was\nresponsible for the extinction of\ntrilobites?",
+  "question": "Which mass extinction event was responsible for the extinction of trilobites?",
   "options": {
-   "A": "Cretaceous-Paleogene extinc- tion event",
+   "A": "Cretaceous-Paleogene extinction event",
    "B": "Triassic-Jurassic extinction event",
    "C": "Permian-Triassic extinction event",
    "D": "Late Devonian mass extinction event"
@@ -2332,7 +2312,7 @@
   "paper": "Forest-Ranger-Geology-QP-22-2025",
   "q_no": 80,
   "context": null,
-  "question": "Arrange the following stratigraphic\nunits of the tertiary succession of\nrocks exposed in Assam in order of\ntheir increasing age :\n1. Dihing Series\n2. Surma Series\n3. Tipam Series\n4. Barail Series",
+  "question": "Arrange the following stratigraphic units of the tertiary succession of rocks exposed in Assam in order of their increasing age :\n1. Dihing Series\n2. Surma Series\n3. Tipam Series\n4. Barail Series",
   "options": {
    "A": "1-34-2",
    "B": "B1-4-2-3",
@@ -2361,7 +2341,7 @@
   "paper": "Forest-Ranger-Geology-QP-22-2025",
   "q_no": 81,
   "context": null,
-  "question": "Which of the following is not an ore\nmineral of copper?",
+  "question": "Which of the following is not an ore mineral of copper?",
   "options": {
    "A": "Bornite",
    "B": "Pyrrhotite",
@@ -2390,7 +2370,7 @@
   "paper": "Forest-Ranger-Geology-QP-22-2025",
   "q_no": 82,
   "context": null,
-  "question": "Which of the following provides\ncrucial information about provenance\nof aquifers as well as diagenesis,\nprovenance and the thermal history\nof the host rock?",
+  "question": "Which of the following provides crucial information about provenance of aquifers as well as diagenesis, provenance and the thermal history of the host rock?",
   "options": {
    "A": "Meteoric water",
    "B": "Connate water",
@@ -2419,18 +2399,18 @@
   "paper": "Forest-Ranger-Geology-QP-22-2025",
   "q_no": 83,
   "context": null,
-  "question": "Which is the characteristic feature of\nany index fossil?",
+  "question": "Which is the characteristic feature of any index fossil?",
   "options": {
-   "A": "Limited geological and geo- graphical range",
+   "A": "Limited geological and geo-graphical range",
    "B": "Limited geological range but has a very wide geographical range",
-   "C": "Very wide geological and geo- graphical range",
+   "C": "Very wide geological and geo-graphical range",
    "D": "Very wide geological range but has a very limited geographical range"
   },
   "answer": "B",
   "answer_text": null,
   "answer_note": null,
   "answer_source": "official_provisional_key",
-  "has_visual": false,
+  "has_visual": true,
   "text_source": "ocr",
   "page": 12,
   "series": "A",
@@ -2438,7 +2418,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [],
-  "images": [],
+  "images": [
+   "images/APSC-Forest-Ranger-2025-Forest-Ranger-Geology-QP-22-2025/q083.webp"
+  ],
   "in_site": true
  },
  {
@@ -2448,7 +2430,7 @@
   "paper": "Forest-Ranger-Geology-QP-22-2025",
   "q_no": 84,
   "context": null,
-  "question": "The modern Ganges-Brahmaputra\ndelta is an example of what type of\ndelta?",
+  "question": "The modern Ganges-Brahmaputra delta is an example of what type of delta?",
   "options": {
    "A": "Fluvial-dominated delta",
    "B": "Tide-dominated delta",
@@ -2477,7 +2459,7 @@
   "paper": "Forest-Ranger-Geology-QP-22-2025",
   "q_no": 85,
   "context": null,
-  "question": "Which type of metamorphic facies is\nassociated with low temperature and\nelevated pressure thermodynamic\nregime?",
+  "question": "Which type of metamorphic facies is associated with low temperature and elevated pressure thermodynamic regime?",
   "options": {
    "A": "Blueschist facies",
    "B": "Greenschist facies",
@@ -2506,7 +2488,7 @@
   "paper": "Forest-Ranger-Geology-QP-22-2025",
   "q_no": 86,
   "context": null,
-  "question": "According to Ramsay's fold\nclassification, which of the following\nis a correct condition for a class 1B",
+  "question": "According to Ramsay's fold classification, which of the following is a correct condition for a class 1B",
   "options": {
    "A": "Radius of outer arc is equal to that of inner arc",
    "B": "Radius of outer arc is less than that of inner arc",
@@ -2535,7 +2517,7 @@
   "paper": "Forest-Ranger-Geology-QP-22-2025",
   "q_no": 87,
   "context": null,
-  "question": "The weight of a wet sand mass was\nmeasured as 430 grams and after\ndrying weight was reduced by\n50 grams. What was the percentage\nof water content before drying?",
+  "question": "The weight of a wet sand mass was measured as 430 grams and after drying weight was reduced by 50 grams. What was the percentage of water content before drying?",
   "options": {
    "A": "11·63%",
    "B": "1·16%",
@@ -2564,7 +2546,7 @@
   "paper": "Forest-Ranger-Geology-QP-22-2025",
   "q_no": 88,
   "context": null,
-  "question": "Which geological formation will be\nideal for providing water supply from\na shallow well with large diameter?",
+  "question": "Which geological formation will be ideal for providing water supply from a shallow well with large diameter?",
   "options": {
    "A": "Sandstone",
    "B": "Clay",
@@ -2593,7 +2575,7 @@
   "paper": "Forest-Ranger-Geology-QP-22-2025",
   "q_no": 89,
   "context": null,
-  "question": "Precipitation of calcite crystals\nwithin terrigenous on carbonate\nsands is an example of what type of\nchemical diagenetic process?",
+  "question": "Precipitation of calcite crystals within terrigenous on carbonate sands is an example of what type of chemical diagenetic process?",
   "options": {
    "A": "Authigenesis",
    "B": "Cementation",
@@ -2622,7 +2604,7 @@
   "paper": "Forest-Ranger-Geology-QP-22-2025",
   "q_no": 90,
   "context": null,
-  "question": "The Kopili fault, that experiences\ncompressional stress from the Indo-\nBurma arc to the East and\nHimalayan arc to the North, is a type\nof",
+  "question": "The Kopili fault, that experiences compressional stress from the Indo- Burma arc to the East and Himalayan arc to the North, is a type of",
   "options": {
    "A": "normal fault",
    "B": "thrust fault",
@@ -2651,7 +2633,7 @@
   "paper": "Forest-Ranger-Geology-QP-22-2025",
   "q_no": 91,
   "context": null,
-  "question": "The deltaic structure is seen on a\nsmall scale in",
+  "question": "The deltaic structure is seen on a small scale in",
   "options": {
    "A": "cross-bedding",
    "B": "graded-bedding",
@@ -2680,7 +2662,7 @@
   "paper": "Forest-Ranger-Geology-QP-22-2025",
   "q_no": 92,
   "context": null,
-  "question": "An interlaced network of high\nsinuosity channels is a feature\nexhibited by",
+  "question": "An interlaced network of high sinuosity channels is a feature exhibited by",
   "options": {
    "A": "meandering streams",
    "B": "braided streams",
@@ -2709,7 +2691,7 @@
   "paper": "Forest-Ranger-Geology-QP-22-2025",
   "q_no": 93,
   "context": null,
-  "question": "Which of the following crystal\nsystems has one symmetric class?",
+  "question": "Which of the following crystal systems has one symmetric class?",
   "options": {
    "A": "Isometric",
    "B": "Trigonal",
@@ -2741,9 +2723,9 @@
   "question": "In a three-dimensional network",
   "options": {
    "A": "one oxygen is shared between two tetrahedra",
-   "B": "two oxygens of each tetrahe- dron are shared",
-   "C": "three oxygens of each tetrahe- dron are shared",
-   "D": "all oxygen atoms of each tetra- hedron are shared"
+   "B": "two oxygens of each tetrahe-dron are shared",
+   "C": "three oxygens of each tetrahe-dron are shared",
+   "D": "all oxygen atoms of each tetra-hedron are shared"
   },
   "answer": "D",
   "answer_text": null,
@@ -2767,12 +2749,12 @@
   "paper": "Forest-Ranger-Geology-QP-22-2025",
   "q_no": 95,
   "context": null,
-  "question": "In hornblende, the cleavage",
+  "question": "In hornblende, the cleavage directions are at angles of",
   "options": {
-   "A": "",
-   "B": "",
-   "C": "",
-   "D": ""
+   "A": "56° and 124°",
+   "B": "54° and 126°",
+   "C": "87° and 103°",
+   "D": "70° and 120°"
   },
   "answer": "A",
   "answer_text": null,
@@ -2785,13 +2767,8 @@
   "subject": "",
   "topic": "",
   "subtopic": "",
-  "flags": [
-   "options_incomplete",
-   "options_repeat"
-  ],
-  "images": [
-   "images/APSC-Forest-Ranger-2025-Forest-Ranger-Geology-QP-22-2025/q095.webp"
-  ],
+  "flags": [],
+  "images": [],
   "in_site": true
  },
  {
@@ -2859,7 +2836,7 @@
   "paper": "Forest-Ranger-Geology-QP-22-2025",
   "q_no": 98,
   "context": null,
-  "question": "Which of the following rocks are\nformed under abnormally low geo-\nthermal gradients?",
+  "question": "Which of the following rocks are formed under abnormally low geo-thermal gradients?",
   "options": {
    "A": "Blueschists",
    "B": "Greenschists",
@@ -2888,7 +2865,7 @@
   "paper": "Forest-Ranger-Geology-QP-22-2025",
   "q_no": 99,
   "context": null,
-  "question": "The most extensive dolomitization\nis associated with what type of ore\ndeposit?",
+  "question": "The most extensive dolomitization is associated with what type of ore deposit?",
   "options": {
    "A": "Copper deposits",
    "B": "Magnesite deposits",
@@ -2917,12 +2894,12 @@
   "paper": "Forest-Ranger-Geology-QP-22-2025",
   "q_no": 100,
   "context": null,
-  "question": "Which of the following minerals is\nnot correctly matched with their\noptical properties?",
+  "question": "Which of the following minerals is not correctly matched with their optical properties?\n(A) Albite : Biaxial ()\n(B)Zircon : Uniaxial (+)",
   "options": {
-   "A": "Albite : Biaxial ()",
-   "B": "Zircon : Uniaxial (+)",
-   "C": "Muscovite : Biaxial (—)",
-   "D": "Quartz : Uniaxial (+) RF/GEOLY-26/67-A 15 SEAL RF/GEOLY-26/67-A 16 26T—260×4"
+   "A": "Muscovite : Biaxial (—)",
+   "B": "Quartz : Uniaxial (+)",
+   "C": "RF/GEOLY-26/67-A 15 [ P.T.O.",
+   "D": "RF/GEOLY-26/67-A 16 26T—260×4"
   },
   "answer": "A",
   "answer_text": null,
@@ -2935,8 +2912,14 @@
   "subject": "",
   "topic": "",
   "subtopic": "",
-  "flags": [],
-  "images": [],
+  "flags": [
+   "match_unverified"
+  ],
+  "images": [
+   "images/APSC-Forest-Ranger-2025-Forest-Ranger-Geology-QP-22-2025/q100.webp",
+   "images/APSC-Forest-Ranger-2025-Forest-Ranger-Geology-QP-22-2025/q100-1.webp",
+   "images/APSC-Forest-Ranger-2025-Forest-Ranger-Geology-QP-22-2025/q100-2.webp"
+  ],
   "in_site": true
  }
 ]

@@ -1,17 +1,46 @@
 [
  {
-  "id": "APSC-CDPO-2023-EduPsych-CDPO-33-2023-Q004",
+  "id": "APSC-CDPO-2023-EduPsych-CDPO-33-2023-Q001",
   "exam": "APSC-CDPO",
   "cycle": "2023",
   "paper": "EduPsych-CDPO-33-2023",
-  "q_no": 4,
+  "q_no": 1,
   "context": null,
-  "question": "",
+  "question": "Psychology can be literally defined as the",
   "options": {
-   "A": "",
-   "B": "",
-   "C": "",
-   "D": ""
+   "A": "science of mind",
+   "B": "science of behaviour",
+   "C": "science of soul",
+   "D": "science of consciousness"
+  },
+  "answer": "B",
+  "answer_text": null,
+  "answer_note": null,
+  "answer_source": "official_provisional_key",
+  "has_visual": false,
+  "text_source": "ocr",
+  "page": 2,
+  "series": "A",
+  "subject": "",
+  "topic": "",
+  "subtopic": "",
+  "flags": [],
+  "images": [],
+  "in_site": true
+ },
+ {
+  "id": "APSC-CDPO-2023-EduPsych-CDPO-33-2023-Q002",
+  "exam": "APSC-CDPO",
+  "cycle": "2023",
+  "paper": "EduPsych-CDPO-33-2023",
+  "q_no": 2,
+  "context": null,
+  "question": "Educational psychology is concerned with the study of",
+  "options": {
+   "A": "philosophy of education",
+   "B": "education and learning",
+   "C": "human learning",
+   "D": "teaching methods"
   },
   "answer": "C",
   "answer_text": null,
@@ -19,18 +48,72 @@
   "answer_source": "official_provisional_key",
   "has_visual": false,
   "text_source": "ocr",
-  "page": 1,
+  "page": 2,
   "series": "A",
   "subject": "",
   "topic": "",
   "subtopic": "",
-  "flags": [
-   "options_incomplete",
-   "options_repeat",
-   "question_short"
-  ],
+  "flags": [],
   "images": [],
-  "in_site": false
+  "in_site": true
+ },
+ {
+  "id": "APSC-CDPO-2023-EduPsych-CDPO-33-2023-Q003",
+  "exam": "APSC-CDPO",
+  "cycle": "2023",
+  "paper": "EduPsych-CDPO-33-2023",
+  "q_no": 3,
+  "context": null,
+  "question": "Find the odd one out.",
+  "options": {
+   "A": "Observation",
+   "B": "Standardized tests",
+   "C": "Experimental method",
+   "D": "Introspection"
+  },
+  "answer": "B",
+  "answer_text": null,
+  "answer_note": null,
+  "answer_source": "official_provisional_key",
+  "has_visual": false,
+  "text_source": "ocr",
+  "page": 2,
+  "series": "A",
+  "subject": "",
+  "topic": "",
+  "subtopic": "",
+  "flags": [],
+  "images": [],
+  "in_site": true
+ },
+ {
+  "id": "APSC-CDPO-2023-EduPsych-CDPO-33-2023-Q004",
+  "exam": "APSC-CDPO",
+  "cycle": "2023",
+  "paper": "EduPsych-CDPO-33-2023",
+  "q_no": 4,
+  "context": null,
+  "question": "Cognitive development deals with the development of",
+  "options": {
+   "A": "emotions",
+   "B": "body parts",
+   "C": "brain",
+   "D": "None of the above"
+  },
+  "answer": "C",
+  "answer_text": null,
+  "answer_note": null,
+  "answer_source": "official_provisional_key",
+  "has_visual": false,
+  "text_source": "ocr",
+  "page": 2,
+  "series": "A",
+  "subject": "",
+  "topic": "",
+  "subtopic": "",
+  "flags": [],
+  "images": [],
+  "in_site": true
  },
  {
   "id": "APSC-CDPO-2023-EduPsych-CDPO-33-2023-Q005",
@@ -39,12 +122,12 @@
   "paper": "EduPsych-CDPO-33-2023",
   "q_no": 5,
   "context": null,
-  "question": "Use of eraser, blade, chemical whitener fluid to rectify any response is prohibited.\nPlease ensure that the Test Booklet has the required number of pages (16) and 100 questions immediately after",
+  "question": "Introspection as a method stands rejected by",
   "options": {
-   "A": "",
-   "B": "",
-   "C": "",
-   "D": ""
+   "A": "functional school",
+   "B": "behaviourists",
+   "C": "psychoanalysts",
+   "D": "Gestalt"
   },
   "answer": "B",
   "answer_text": null,
@@ -52,18 +135,13 @@
   "answer_source": "official_provisional_key",
   "has_visual": false,
   "text_source": "ocr",
-  "page": 1,
+  "page": 2,
   "series": "A",
   "subject": "",
   "topic": "",
   "subtopic": "",
-  "flags": [
-   "options_incomplete",
-   "options_repeat"
-  ],
-  "images": [
-   "images/APSC-CDPO-2023-EduPsych-CDPO-33-2023/q005.webp"
-  ],
+  "flags": [],
+  "images": [],
   "in_site": true
  },
  {
@@ -73,12 +151,12 @@
   "paper": "EduPsych-CDPO-33-2023",
   "q_no": 6,
   "context": null,
-  "question": "opening the Booklet. In case of any discrepancy, please report the same to the Invigilator.\nNo candidate shall be admitted to the Examination Hall/Room 20 minutes after the commencement of the",
+  "question": "Emotional experiences are",
   "options": {
-   "A": "",
-   "B": "",
-   "C": "",
-   "D": ""
+   "A": "subjective",
+   "B": "objective",
+   "C": "impersonal",
+   "D": "Dnot known"
   },
   "answer": "A",
   "answer_text": null,
@@ -86,18 +164,13 @@
   "answer_source": "official_provisional_key",
   "has_visual": false,
   "text_source": "ocr",
-  "page": 1,
+  "page": 2,
   "series": "A",
   "subject": "",
   "topic": "",
   "subtopic": "",
-  "flags": [
-   "options_incomplete",
-   "options_repeat"
-  ],
-  "images": [
-   "images/APSC-CDPO-2023-EduPsych-CDPO-33-2023/q006.webp"
-  ],
+  "flags": [],
+  "images": [],
   "in_site": true
  },
  {
@@ -107,12 +180,12 @@
   "paper": "EduPsych-CDPO-33-2023",
   "q_no": 7,
   "context": null,
-  "question": "examination.\nNo candidate shall leave the Examination Hall/Room without prior permission of the Supervisor/Invigilator. No.\ncandidate shall be permitted to hand over his/her Answer-Sheet and leave the Examination Hall/Room before",
+  "question": "The word 'emotion' has been derived from",
   "options": {
-   "A": "",
-   "B": "",
-   "C": "",
-   "D": ""
+   "A": "Greek word",
+   "B": "Latin word",
+   "C": "Spanish word",
+   "D": "English word"
   },
   "answer": "B",
   "answer_text": null,
@@ -120,18 +193,13 @@
   "answer_source": "official_provisional_key",
   "has_visual": false,
   "text_source": "ocr",
-  "page": 1,
+  "page": 2,
   "series": "A",
   "subject": "",
   "topic": "",
   "subtopic": "",
-  "flags": [
-   "options_incomplete",
-   "options_repeat"
-  ],
-  "images": [
-   "images/APSC-CDPO-2023-EduPsych-CDPO-33-2023/q007.webp"
-  ],
+  "flags": [],
+  "images": [],
   "in_site": true
  },
  {
@@ -141,12 +209,12 @@
   "paper": "EduPsych-CDPO-33-2023",
   "q_no": 8,
   "context": null,
-  "question": "expiry of the full time allotted for each paper.\nNo Mobile Phone, Electronic Communication Device, etc., are allowed to be carried inside the Examination\nHall/Room by the candidates. Any Mobile Phone, Electronic Communication Device, etc., found in possession",
+  "question": "Where was the first experimental psychological laboratory set up?",
   "options": {
-   "A": "",
-   "B": "",
-   "C": "",
-   "D": ""
+   "A": "Berlin",
+   "B": "Boston",
+   "C": "Frankfurt",
+   "D": "Leipzig"
   },
   "answer": "D",
   "answer_text": null,
@@ -154,18 +222,13 @@
   "answer_source": "official_provisional_key",
   "has_visual": false,
   "text_source": "ocr",
-  "page": 1,
+  "page": 2,
   "series": "A",
   "subject": "",
   "topic": "",
   "subtopic": "",
-  "flags": [
-   "options_incomplete",
-   "options_repeat"
-  ],
-  "images": [
-   "images/APSC-CDPO-2023-EduPsych-CDPO-33-2023/q008.webp"
-  ],
+  "flags": [],
+  "images": [],
   "in_site": true
  },
  {
@@ -175,7 +238,7 @@
   "paper": "EduPsych-CDPO-33-2023",
   "q_no": 9,
   "context": null,
-  "question": "Which of the following methods has\nmade educational psychology as a\nscience?",
+  "question": "Which of the following methods has made educational psychology as a science?",
   "options": {
    "A": "Observation method",
    "B": "Clinical method",
@@ -204,12 +267,12 @@
   "paper": "EduPsych-CDPO-33-2023",
   "q_no": 10,
   "context": null,
-  "question": "paper, except his/her Admission Certificate and other connected papers permitted by the Commission.\nComplete silence must be observed in the Examination Hall/Room. No candidate shall copy from the paper of\nany other candidate, or permit his/her own paper to be copied, or give, or attempt to give, or obtain, or attempt\nto obtain irregular assistance of any kind.",
+  "question": "is known as the Father of Behaviourism.",
   "options": {
-   "A": "",
-   "B": "",
-   "C": "",
-   "D": ""
+   "A": "J. B. Watson",
+   "B": "Wilhelm Wundt",
+   "C": "William James",
+   "D": "Ivan Pavlov"
   },
   "answer": "A",
   "answer_text": null,
@@ -217,18 +280,13 @@
   "answer_source": "official_provisional_key",
   "has_visual": false,
   "text_source": "ocr",
-  "page": 1,
+  "page": 3,
   "series": "A",
   "subject": "",
   "topic": "",
   "subtopic": "",
-  "flags": [
-   "options_incomplete",
-   "options_repeat"
-  ],
-  "images": [
-   "images/APSC-CDPO-2023-EduPsych-CDPO-33-2023/q010.webp"
-  ],
+  "flags": [],
+  "images": [],
   "in_site": true
  },
  {
@@ -238,12 +296,12 @@
   "paper": "EduPsych-CDPO-33-2023",
   "q_no": 11,
   "context": null,
-  "question": "",
+  "question": "In which method of teaching, 'didactic apparatus' is used?",
   "options": {
-   "A": "",
-   "B": "",
-   "C": "",
-   "D": ""
+   "A": "Observation",
+   "B": "Montessori",
+   "C": "Projective",
+   "D": "Experimental"
   },
   "answer": "B",
   "answer_text": null,
@@ -251,18 +309,14 @@
   "answer_source": "official_provisional_key",
   "has_visual": false,
   "text_source": "ocr",
-  "page": 1,
+  "page": 3,
   "series": "A",
   "subject": "",
   "topic": "",
   "subtopic": "",
-  "flags": [
-   "options_incomplete",
-   "options_repeat",
-   "question_short"
-  ],
+  "flags": [],
   "images": [],
-  "in_site": false
+  "in_site": true
  },
  {
   "id": "APSC-CDPO-2023-EduPsych-CDPO-33-2023-Q012",
@@ -271,12 +325,12 @@
   "paper": "EduPsych-CDPO-33-2023",
   "q_no": 12,
   "context": null,
-  "question": "The psychologist whose name in\nfavour of giving sense training to\nchildren was",
+  "question": "The psychologist whose name in favour of giving sense training to children was",
   "options": {
    "A": "Pestalozzi",
    "B": "Woodworth",
    "C": "Montessori",
-   "D": "Froebel EDP/OPDC/24/13-A"
+   "D": "Froebel"
   },
   "answer": "C",
   "answer_text": null,
@@ -300,12 +354,12 @@
   "paper": "EduPsych-CDPO-33-2023",
   "q_no": 13,
   "context": null,
-  "question": "fit.\nNo rough work is to be done on the OMR Answer-Sheet. You can do the rough work on the space provided in the\nTest Booklet.\nN.B. : There will be negative marking @ O·25 per 1 (one) mark against each wrong answer.\n/13-A\t[ No. of Questions : 100]\n1. Psychology can be literally defined\nas the\n(A) science of mind\n()science of behaviour\nscience of soul\n(D) science of consciousness\n2. Educational psychology is concerned\nwith the study of\n(A) philosophy of education\n(B) education and learning\n()human learning\n(D) teaching methods\n3. Find the odd one out.\n(A) Observation\n(?) Standardized tests\nExperimental method\n(D)Introspection (D)Introspection\n4. Cognitive development deals with the\ndevelopment of\n(?) emotions\nbody parts\nbrain\n(D) None of the above\nEDP/OPDC/24/13-A\t2\n5. Introspection as a method stands\nrejected by\n(A) functional school\n(?) behaviourists\n)psychoanalysts\nGestalt\n6. Emotional experiences are\n(?) subjective\nobjective\nimpersonal\nDnot known\n7. The word 'emotion' has been derived\nfrom\n(?) Greek word\nLatin word\n(?) Spanish word\n(DEnglish word\n8. Where was the first experimental\npsychological laboratory set up?\nBerlin\nBoston\nFrankfurt\nLeipzig\n9. Which of the following methods has\nmade educational psychology as a\nscience?\n(A) Observation method\n(B) Clinical method\n(C) Experimental method\n(D) Introspection method\n10.\tis known as the Father of\nBehaviourism.\n(A) J. B. Watson\n()Wilhelm Wundt\n)William James\nIvan Pavlov\n11. In which method of teaching,\n'didactic apparatus' is used?\n(A) Observation\n(B) Montessori\nProjective\n(?) Experimental\n12. The psychologist whose name in\nfavour of giving sense training to\nchildren was",
+  "question": "Which one is not the characteristic of childhood period?",
   "options": {
-   "A": "Pestalozzi",
-   "B": "Woodworth",
-   "C": "Montessori",
-   "D": "Froebel EDP/OPDC/24/13-A"
+   "A": "The child begins to make clear distinctions between himself and outer world",
+   "B": "The capacity for logical thinking increases at this stage",
+   "C": "Children take interest in group games",
+   "D": "The child is not able to differentiate between different feelings"
   },
   "answer": "D",
   "answer_text": null,
@@ -313,7 +367,7 @@
   "answer_source": "official_provisional_key",
   "has_visual": false,
   "text_source": "ocr",
-  "page": 1,
+  "page": 3,
   "series": "A",
   "subject": "",
   "topic": "",
@@ -329,7 +383,7 @@
   "paper": "EduPsych-CDPO-33-2023",
   "q_no": 14,
   "context": null,
-  "question": "According to Mc Dougall, the\nnumber of instincts is",
+  "question": "According to Mc Dougall, the number of instincts is",
   "options": {
    "A": "18",
    "B": "16",
@@ -358,7 +412,7 @@
   "paper": "EduPsych-CDPO-33-2023",
   "q_no": 15,
   "context": null,
-  "question": "\"Emotion is moved or stirred-up\nstate of individual.\" Who said this?",
+  "question": "\"Emotion is moved or stirred-up state of individual.\" Who said this?",
   "options": {
    "A": "Whitefield",
    "B": "Woodworth",
@@ -387,7 +441,7 @@
   "paper": "EduPsych-CDPO-33-2023",
   "q_no": 16,
   "context": null,
-  "question": "Retroactive inhibition is one of the\ncauses of",
+  "question": "Retroactive inhibition is one of the causes of",
   "options": {
    "A": "learning",
    "B": "memory",
@@ -416,7 +470,7 @@
   "paper": "EduPsych-CDPO-33-2023",
   "q_no": 17,
   "context": null,
-  "question": "Tachistoscope' is the instrument\nused to measure",
+  "question": "Tachistoscope' is the instrument used to measure",
   "options": {
    "A": "fever",
    "B": "memory",
@@ -445,7 +499,7 @@
   "paper": "EduPsych-CDPO-33-2023",
   "q_no": 18,
   "context": null,
-  "question": "The famous book on psychology, A\nMind That Found Itself was written\nby",
+  "question": "The famous book on psychology, A Mind That Found Itself was written by",
   "options": {
    "A": "Sweetzer",
    "B": "Clifford Beers",
@@ -474,12 +528,12 @@
   "paper": "EduPsych-CDPO-33-2023",
   "q_no": 19,
   "context": null,
-  "question": "The manifestation of infantile\nbehaviour in adolescents and youth\nis known as\n)repression\nregression\nprojection\nsublimation\nEDP/OPDC/24/13-A",
+  "question": "The manifestation of infantile behaviour in adolescents and youth is known as",
   "options": {
-   "A": "",
-   "B": "",
-   "C": "",
-   "D": ""
+   "A": "repression",
+   "B": "regression",
+   "C": "projection",
+   "D": "sublimation"
   },
   "answer": "B",
   "answer_text": null,
@@ -492,13 +546,8 @@
   "subject": "",
   "topic": "",
   "subtopic": "",
-  "flags": [
-   "options_incomplete",
-   "options_repeat"
-  ],
-  "images": [
-   "images/APSC-CDPO-2023-EduPsych-CDPO-33-2023/q019.webp"
-  ],
+  "flags": [],
+  "images": [],
   "in_site": true
  },
  {
@@ -508,7 +557,7 @@
   "paper": "EduPsych-CDPO-33-2023",
   "q_no": 20,
   "context": null,
-  "question": "Which one is the subjective factor of\nattention?",
+  "question": "Which one is the subjective factor of attention?",
   "options": {
    "A": "Novelty",
    "B": "Moving object",
@@ -537,7 +586,7 @@
   "paper": "EduPsych-CDPO-33-2023",
   "q_no": 21,
   "context": null,
-  "question": "Which of the following did Carl\nRogers believe encourage a\ncongruent self-concept?",
+  "question": "Which of the following did Carl Rogers believe encourage a congruent self-concept?",
   "options": {
    "A": "Unconditional love",
    "B": "Appropriate role models",
@@ -566,12 +615,12 @@
   "paper": "EduPsych-CDPO-33-2023",
   "q_no": 22,
   "context": null,
-  "question": "The MMPI is used to measure\nleadership potential\nthe big five traits\nBoth\tand\npersonality and psychological\ndisorder",
+  "question": "The MMPI is used to measure",
   "options": {
-   "A": "",
-   "B": "",
-   "C": "",
-   "D": ""
+   "A": "leadership potential",
+   "B": "the big five traits",
+   "C": "Both (A) and (B)",
+   "D": "personality and psychological disorder"
   },
   "answer": "D",
   "answer_text": null,
@@ -584,13 +633,8 @@
   "subject": "",
   "topic": "",
   "subtopic": "",
-  "flags": [
-   "options_incomplete",
-   "options_repeat"
-  ],
-  "images": [
-   "images/APSC-CDPO-2023-EduPsych-CDPO-33-2023/q022.webp"
-  ],
+  "flags": [],
+  "images": [],
   "in_site": true
  },
  {
@@ -600,7 +644,7 @@
   "paper": "EduPsych-CDPO-33-2023",
   "q_no": 23,
   "context": null,
-  "question": "Projective test is taken to reveal\ninformation about",
+  "question": "Projective test is taken to reveal information about",
   "options": {
    "A": "career aptitude",
    "B": "parenting style",
@@ -629,7 +673,7 @@
   "paper": "EduPsych-CDPO-33-2023",
   "q_no": 24,
   "context": null,
-  "question": "Sheldon proposed the traits that\nwould best describe a football player\nwould be",
+  "question": "Sheldon proposed the traits that would best describe a football player would be",
   "options": {
    "A": "ectomorph",
    "B": "endomorph",
@@ -658,7 +702,7 @@
   "paper": "EduPsych-CDPO-33-2023",
   "q_no": 25,
   "context": null,
-  "question": "The link between the nervous system\nand the endocrine system is due to\nthe presence of",
+  "question": "The link between the nervous system and the endocrine system is due to the presence of",
   "options": {
    "A": "corpus callosum",
    "B": "reticular formation",
@@ -687,7 +731,7 @@
   "paper": "EduPsych-CDPO-33-2023",
   "q_no": 26,
   "context": null,
-  "question": "If a child is afraid of school, he\nbecomes",
+  "question": "If a child is afraid of school, he becomes",
   "options": {
    "A": "punctual",
    "B": "regular",
@@ -716,12 +760,12 @@
   "paper": "EduPsych-CDPO-33-2023",
   "q_no": 27,
   "context": null,
-  "question": "means that development\nproceeds in the body from the",
+  "question": "means that development proceeds in the body from the direction of longitudinal axis (head to foot).",
   "options": {
-   "A": "",
-   "B": "",
-   "C": "",
-   "D": ""
+   "A": "Cephalocaudal",
+   "B": "Proximodistal law",
+   "C": "Ontogenetic function",
+   "D": "Phylogenetic function"
   },
   "answer": "A",
   "answer_text": null,
@@ -734,13 +778,8 @@
   "subject": "",
   "topic": "",
   "subtopic": "",
-  "flags": [
-   "options_incomplete",
-   "options_repeat"
-  ],
-  "images": [
-   "images/APSC-CDPO-2023-EduPsych-CDPO-33-2023/q027.webp"
-  ],
+  "flags": [],
+  "images": [],
   "in_site": true
  },
  {
@@ -750,7 +789,7 @@
   "paper": "EduPsych-CDPO-33-2023",
   "q_no": 28,
   "context": "direction of longitudinal axis (head\nto foot).\n(A) Cephalocaudal\n(?) (Proximodistal law\n(C) Ontogenetic function\n(?) (D)Phylogenetic function\nEDP/OPDC/24/13-A",
-  "question": "The process through which learning\nin one situation influences the\nlearning of other situation is called",
+  "question": "The process through which learning in one situation influences the learning of other situation is called",
   "options": {
    "A": "memorization",
    "B": "transfer of learning",
@@ -808,12 +847,12 @@
   "paper": "EduPsych-CDPO-33-2023",
   "q_no": 30,
   "context": null,
-  "question": "A person can reproduce correctly\nwhat he has previously learned by",
+  "question": "A person can reproduce correctly what he has previously learned by\n(A) recall\nreintegration\nrecognition\nrelearning\n31. The name given to a behaviour so often repeated as to be automatic is\n(A)aptitude",
   "options": {
-   "A": "recall",
-   "B": "reintegration",
-   "C": "recognition",
-   "D": "relearning"
+   "A": "interest",
+   "B": "habit",
+   "C": "intelligence",
+   "D": "5 [ P.T.O."
   },
   "answer": "A",
   "answer_text": null,
@@ -826,8 +865,12 @@
   "subject": "",
   "topic": "",
   "subtopic": "",
-  "flags": [],
-  "images": [],
+  "flags": [
+   "match_unverified"
+  ],
+  "images": [
+   "images/APSC-CDPO-2023-EduPsych-CDPO-33-2023/q030.webp"
+  ],
   "in_site": true
  },
  {
@@ -866,12 +909,12 @@
   "paper": "EduPsych-CDPO-33-2023",
   "q_no": 32,
   "context": null,
-  "question": "is the ability to adjust\nsatisfactorily to the various strains\nof the environment we meet in life\nand mental hygiene is the means we\ntake to assure this adjustment.\nMental health\nTrial and error\nAnalogy\nFunctional fixedness",
+  "question": "is the ability to adjust satisfactorily to the various strains of the environment we meet in life and mental hygiene is the means we take to assure this adjustment.",
   "options": {
-   "A": "",
-   "B": "",
-   "C": "",
-   "D": ""
+   "A": "Mental health",
+   "B": "Trial and error",
+   "C": "Analogy",
+   "D": "Functional fixedness"
   },
   "answer": "A",
   "answer_text": null,
@@ -884,13 +927,8 @@
   "subject": "",
   "topic": "",
   "subtopic": "",
-  "flags": [
-   "options_incomplete",
-   "options_repeat"
-  ],
-  "images": [
-   "images/APSC-CDPO-2023-EduPsych-CDPO-33-2023/q032.webp"
-  ],
+  "flags": [],
+  "images": [],
   "in_site": true
  },
  {
@@ -900,12 +938,12 @@
   "paper": "EduPsych-CDPO-33-2023",
   "q_no": 33,
   "context": null,
-  "question": "and learning go hand-in-hand\nin development.\nIntelligence\nMaturation\nMemory\nThinking",
+  "question": "and learning go hand-in-hand in development.",
   "options": {
-   "A": "",
-   "B": "",
-   "C": "",
-   "D": ""
+   "A": "Intelligence",
+   "B": "Maturation",
+   "C": "Memory",
+   "D": "Thinking"
   },
   "answer": "B",
   "answer_text": null,
@@ -918,13 +956,8 @@
   "subject": "",
   "topic": "",
   "subtopic": "",
-  "flags": [
-   "options_incomplete",
-   "options_repeat"
-  ],
-  "images": [
-   "images/APSC-CDPO-2023-EduPsych-CDPO-33-2023/q033.webp"
-  ],
+  "flags": [],
+  "images": [],
   "in_site": true
  },
  {
@@ -934,12 +967,12 @@
   "paper": "EduPsych-CDPO-33-2023",
   "q_no": 34,
   "context": null,
-  "question": "The carrying over the characteristics\nof the parents by the offsprings\nthrough genes in the chromosomes\nis termed as\nheredity\ndevelopment\nevolution\ninvolution",
+  "question": "The carrying over the characteristics of the parents by the offsprings through genes in the chromosomes is termed as",
   "options": {
-   "A": "",
-   "B": "",
-   "C": "",
-   "D": ""
+   "A": "heredity",
+   "B": "development",
+   "C": "evolution",
+   "D": "involution"
   },
   "answer": "A",
   "answer_text": null,
@@ -952,13 +985,8 @@
   "subject": "",
   "topic": "",
   "subtopic": "",
-  "flags": [
-   "options_incomplete",
-   "options_repeat"
-  ],
-  "images": [
-   "images/APSC-CDPO-2023-EduPsych-CDPO-33-2023/q034.webp"
-  ],
+  "flags": [],
+  "images": [],
   "in_site": true
  },
  {
@@ -971,9 +999,9 @@
   "question": "Bond psychology is another name of",
   "options": {
    "A": "connectionism theory",
-   "B": "relationship between matura- tion and learning",
+   "B": "relationship between maturation and learning",
    "C": "learning by insight theory",
-   "D": "associative shifting EDP/OPDC/24/13-A"
+   "D": "associative shifting"
   },
   "answer": "A",
   "answer_text": null,
@@ -1026,7 +1054,7 @@
   "paper": "EduPsych-CDPO-33-2023",
   "q_no": 37,
   "context": null,
-  "question": "The laws of learning is associated\nwith which theory of learning?",
+  "question": "The laws of learning is associated with which theory of learning?",
   "options": {
    "A": "Gestalt theory",
    "B": "Classical conditioning",
@@ -1055,7 +1083,7 @@
   "paper": "EduPsych-CDPO-33-2023",
   "q_no": 38,
   "context": null,
-  "question": "Which one is considered the\nobjective condition of attention?",
+  "question": "Which one is considered the objective condition of attention?",
   "options": {
    "A": "Instinct",
    "B": "Emotion",
@@ -1084,7 +1112,7 @@
   "paper": "EduPsych-CDPO-33-2023",
   "q_no": 39,
   "context": null,
-  "question": "Which one is not the characteristic\nof creative individual?",
+  "question": "Which one is not the characteristic of creative individual?",
   "options": {
    "A": "The creative individual has creativity",
    "B": "The creative individual has independent thinking",
@@ -1113,7 +1141,7 @@
   "paper": "EduPsych-CDPO-33-2023",
   "q_no": 40,
   "context": null,
-  "question": "\"Educational psychology is that\nbranch of psychology which deals\nwith teaching and learning.\" Who\nmade this statement?",
+  "question": "\"Educational psychology is that branch of psychology which deals with teaching and learning.\" Who made this statement?",
   "options": {
    "A": "Stephen",
    "B": "Anderson",
@@ -1142,7 +1170,7 @@
   "paper": "EduPsych-CDPO-33-2023",
   "q_no": 41,
   "context": null,
-  "question": "The beginning of educational\npsychology may be considered from\nthe year",
+  "question": "The beginning of educational psychology may be considered from the year",
   "options": {
    "A": "1800",
    "B": "1880",
@@ -1200,12 +1228,12 @@
   "paper": "EduPsych-CDPO-33-2023",
   "q_no": 43,
   "context": null,
-  "question": "The visible part of external ear is\nknown as",
+  "question": "The visible part of external ear is known as",
   "options": {
    "A": "cochlea",
    "B": "eardrum",
    "C": "pinna",
-   "D": "semicircular canal EDP/OPDC/24/13-A"
+   "D": "semicircular canal"
   },
   "answer": "C",
   "answer_text": null,
@@ -1258,7 +1286,7 @@
   "paper": "EduPsych-CDPO-33-2023",
   "q_no": 45,
   "context": null,
-  "question": "False perception in absence of\nstimuli is known as",
+  "question": "False perception in absence of stimuli is known as",
   "options": {
    "A": "observation",
    "B": "hallucination",
@@ -1287,7 +1315,7 @@
   "paper": "EduPsych-CDPO-33-2023",
   "q_no": 46,
   "context": null,
-  "question": "Homosexuality is the characteristic\nof which stage?",
+  "question": "Homosexuality is the characteristic of which stage?",
   "options": {
    "A": "Infancy",
    "B": "Childhood",
@@ -1316,7 +1344,7 @@
   "paper": "EduPsych-CDPO-33-2023",
   "q_no": 47,
   "context": null,
-  "question": "\"Adolescence is a period of great\nstress and strain, storm and strife.\"\nWho said this?",
+  "question": "\"Adolescence is a period of great stress and strain, storm and strife.\" Who said this?",
   "options": {
    "A": "Freud",
    "B": "Rousseau",
@@ -1345,7 +1373,7 @@
   "paper": "EduPsych-CDPO-33-2023",
   "q_no": 48,
   "context": null,
-  "question": "Who first formulated the hierarchy\nof needs?",
+  "question": "Who first formulated the hierarchy of needs?",
   "options": {
    "A": "Klausmeier",
    "B": "Maslow",
@@ -1374,7 +1402,7 @@
   "paper": "EduPsych-CDPO-33-2023",
   "q_no": 49,
   "context": null,
-  "question": "Reflex action is controlled by which\npart of the body?",
+  "question": "Reflex action is controlled by which part of the body?",
   "options": {
    "A": "Brain",
    "B": "Spinal cord",
@@ -1403,7 +1431,7 @@
   "paper": "EduPsych-CDPO-33-2023",
   "q_no": 50,
   "context": null,
-  "question": "Logical memory depends upon which\nactivity?",
+  "question": "Logical memory depends upon which activity?",
   "options": {
    "A": "Sensation",
    "B": "Understanding",
@@ -1432,12 +1460,12 @@
   "paper": "EduPsych-CDPO-33-2023",
   "q_no": 51,
   "context": null,
-  "question": "Programmed learning is an example\nof application of",
+  "question": "Programmed learning is an example of application of",
   "options": {
    "A": "insightful learning theory",
    "B": "connectionism theory",
    "C": "conditioning theory",
-   "D": "learning by discovery theory EDP/OPDC/24/13-A 8"
+   "D": "learning by discovery theory"
   },
   "answer": "C",
   "answer_text": null,
@@ -1490,12 +1518,12 @@
   "paper": "EduPsych-CDPO-33-2023",
   "q_no": 53,
   "context": null,
-  "question": "Cognitive psychology studies man's\nA)thinking\nmemory\nlanguage development\nll of the above",
+  "question": "Cognitive psychology studies man's",
   "options": {
-   "A": "",
-   "B": "",
-   "C": "",
-   "D": ""
+   "A": "thinking",
+   "B": "memory",
+   "C": "language development",
+   "D": "ll of the above"
   },
   "answer": "D",
   "answer_text": null,
@@ -1508,13 +1536,8 @@
   "subject": "",
   "topic": "",
   "subtopic": "",
-  "flags": [
-   "options_incomplete",
-   "options_repeat"
-  ],
-  "images": [
-   "images/APSC-CDPO-2023-EduPsych-CDPO-33-2023/q053.webp"
-  ],
+  "flags": [],
+  "images": [],
   "in_site": true
  },
  {
@@ -1524,12 +1547,12 @@
   "paper": "EduPsych-CDPO-33-2023",
   "q_no": 54,
   "context": null,
-  "question": "Needs, drives or motives\nare directly observed\ncannot be directly observed\nare always dormant\nare same",
+  "question": "Needs, drives or motives",
   "options": {
-   "A": "",
-   "B": "",
-   "C": "",
-   "D": ""
+   "A": "are directly observed",
+   "B": "cannot be directly observed",
+   "C": "are always dormant",
+   "D": "are same"
   },
   "answer": "B",
   "answer_text": null,
@@ -1542,13 +1565,8 @@
   "subject": "",
   "topic": "",
   "subtopic": "",
-  "flags": [
-   "options_incomplete",
-   "options_repeat"
-  ],
-  "images": [
-   "images/APSC-CDPO-2023-EduPsych-CDPO-33-2023/q054.webp"
-  ],
+  "flags": [],
+  "images": [],
   "in_site": true
  },
  {
@@ -1558,7 +1576,7 @@
   "paper": "EduPsych-CDPO-33-2023",
   "q_no": 55,
   "context": null,
-  "question": "Kabir really enjoys riding motorcycle.\nIt gives him great personal\nsatisfaction. His desire to ride\nmotorcycle connects to which of the\nfollowing?",
+  "question": "Kabir really enjoys riding motorcycle. It gives him great personal satisfaction. His desire to ride motorcycle connects to which of the following?",
   "options": {
    "A": "Extrinsic motivation",
    "B": "Drive",
@@ -1587,7 +1605,7 @@
   "paper": "EduPsych-CDPO-33-2023",
   "q_no": 56,
   "context": null,
-  "question": "Neha takes morning classes even\nthough she never has time for\nbreakfast. Her stomach grumbles\nand feels empty to the point where\nshe feels the need to eat. This is an\nexample of",
+  "question": "Neha takes morning classes even though she never has time for breakfast. Her stomach grumbles and feels empty to the point where she feels the need to eat. This is an example of",
   "options": {
    "A": "motivation",
    "B": "drive",
@@ -1645,7 +1663,7 @@
   "paper": "EduPsych-CDPO-33-2023",
   "q_no": 58,
   "context": null,
-  "question": "Many early childhood educators\nreward their students with stickers\nwhen the child behaves appro-\npriately. This is an example of",
+  "question": "Many early childhood educators reward their students with stickers when the child behaves appro-priately. This is an example of",
   "options": {
    "A": "drive",
    "B": "need",
@@ -1674,12 +1692,12 @@
   "paper": "EduPsych-CDPO-33-2023",
   "q_no": 59,
   "context": null,
-  "question": "Attention which needs no effort or\nwill to sustain is called",
+  "question": "Attention which needs no effort or will to sustain is called",
   "options": {
    "A": "non-volitional attention",
    "B": "volitional attention",
    "C": "habit",
-   "D": "ideational attention EDP/OPDC/24/13-A 9"
+   "D": "ideational attention"
   },
   "answer": "A",
   "answer_text": null,
@@ -1703,7 +1721,7 @@
   "paper": "EduPsych-CDPO-33-2023",
   "q_no": 60,
   "context": null,
-  "question": "\"Interest is latent attention and\nattention is interest in action.\" This\nstatement deals with",
+  "question": "\"Interest is latent attention and attention is interest in action.\" This statement deals with",
   "options": {
    "A": "objective determinants JO attention",
    "B": "span of attention",
@@ -1732,7 +1750,7 @@
   "paper": "EduPsych-CDPO-33-2023",
   "q_no": 61,
   "context": null,
-  "question": "Mother's love for her child is an\nexample of",
+  "question": "Mother's love for her child is an example of",
   "options": {
    "A": "volitional attention",
    "B": "non-volitional attention",
@@ -1790,7 +1808,7 @@
   "paper": "EduPsych-CDPO-33-2023",
   "q_no": 63,
   "context": null,
-  "question": "In group factor theory of intelligence,\ninductive reasoning factor' is the\nability to",
+  "question": "In group factor theory of intelligence, inductive reasoning factor' is the ability to",
   "options": {
    "A": "make use of generalized results",
    "B": "perceive object accurately",
@@ -1819,7 +1837,7 @@
   "paper": "EduPsych-CDPO-33-2023",
   "q_no": 64,
   "context": null,
-  "question": "Gardner's theory of multiple\nintelligence provides description of\nintelligence as",
+  "question": "Gardner's theory of multiple intelligence provides description of intelligence as",
   "options": {
    "A": "a set of individuals' multiple abilities related to multiple domains",
    "B": "group of mental ability with one primary factor",
@@ -1848,12 +1866,12 @@
   "paper": "EduPsych-CDPO-33-2023",
   "q_no": 65,
   "context": null,
-  "question": "Mental age was introduced by\nAbraham Maslow\nStern\nAlfred Binet\nDavid Wechsler",
+  "question": "Mental age was introduced by",
   "options": {
-   "A": "",
-   "B": "",
-   "C": "",
-   "D": ""
+   "A": "Abraham Maslow",
+   "B": "Stern",
+   "C": "Alfred Binet",
+   "D": "David Wechsler"
   },
   "answer": "C",
   "answer_text": null,
@@ -1866,13 +1884,8 @@
   "subject": "",
   "topic": "",
   "subtopic": "",
-  "flags": [
-   "options_incomplete",
-   "options_repeat"
-  ],
-  "images": [
-   "images/APSC-CDPO-2023-EduPsych-CDPO-33-2023/q065.webp"
-  ],
+  "flags": [],
+  "images": [],
   "in_site": true
  },
  {
@@ -1916,7 +1929,7 @@
    "A": "aid to attention",
    "B": "aid to interest",
    "C": "aid to memory",
-   "D": "aid to motivation EDP/OPDC/24/13-A"
+   "D": "aid to motivation"
   },
   "answer": "C",
   "answer_text": null,
@@ -1969,12 +1982,12 @@
   "paper": "EduPsych-CDPO-33-2023",
   "q_no": 69,
   "context": null,
-  "question": "Dorothy and Rima have similar\ngeneral intelligence. Both of them\nlearn music but Dorothy progressed\nmore than Rima after the training is\nover. This can be attributed to\ncreativity\naptitude\nlogical thinking\nreasoning capacity",
+  "question": "Dorothy and Rima have similar general intelligence. Both of them learn music but Dorothy progressed more than Rima after the training is over. This can be attributed to",
   "options": {
-   "A": "",
-   "B": "",
-   "C": "",
-   "D": ""
+   "A": "creativity",
+   "B": "aptitude",
+   "C": "logical thinking",
+   "D": "reasoning capacity"
   },
   "answer": "B",
   "answer_text": null,
@@ -1987,13 +2000,8 @@
   "subject": "",
   "topic": "",
   "subtopic": "",
-  "flags": [
-   "options_incomplete",
-   "options_repeat"
-  ],
-  "images": [
-   "images/APSC-CDPO-2023-EduPsych-CDPO-33-2023/q069.webp"
-  ],
+  "flags": [],
+  "images": [],
   "in_site": true
  },
  {
@@ -2003,7 +2011,7 @@
   "paper": "EduPsych-CDPO-33-2023",
   "q_no": 70,
   "context": null,
-  "question": "Personality type Kapha' as per\nancient Indians is",
+  "question": "Personality type Kapha' as per ancient Indians is",
   "options": {
    "A": "big-boned and overweight",
    "B": "average build",
@@ -2032,7 +2040,7 @@
   "paper": "EduPsych-CDPO-33-2023",
   "q_no": 71,
   "context": null,
-  "question": "Which one of the following is not the\nperformance test of intelligence?",
+  "question": "Which one of the following is not the performance test of intelligence?",
   "options": {
    "A": "Bhatias' battery test",
    "B": "Koh's block design test",
@@ -2061,7 +2069,7 @@
   "paper": "EduPsych-CDPO-33-2023",
   "q_no": 72,
   "context": null,
-  "question": "Which one of the following adjust-\nment mechanisms is associated with\nthe concept of 'blaming others' for\nhis or her own fault?",
+  "question": "Which one of the following adjustment mechanisms is associated with the concept of 'blaming others' for his or her own fault?",
   "options": {
    "A": "Aggression",
    "B": "Compensation",
@@ -2090,7 +2098,7 @@
   "paper": "EduPsych-CDPO-33-2023",
   "q_no": 73,
   "context": null,
-  "question": "Spearman's two-factor theory of\nintelligence contains which of the\nfollowing abilities or factors?",
+  "question": "Spearman's two-factor theory of intelligence contains which of the following abilities or factors?",
   "options": {
    "A": "Language and mathematical",
    "B": "Crystallized and fluid",
@@ -2148,12 +2156,12 @@
   "paper": "EduPsych-CDPO-33-2023",
   "q_no": 75,
   "context": null,
-  "question": "'Cornea' is a part of which sense\norgan?",
+  "question": "'Cornea' is a part of which sense organ?",
   "options": {
    "A": "Eye",
    "B": "Ear",
    "C": "Nose",
-   "D": "Skin EDP/OPDC/24/13-A"
+   "D": "Skin"
   },
   "answer": "A",
   "answer_text": null,
@@ -2206,7 +2214,7 @@
   "paper": "EduPsych-CDPO-33-2023",
   "q_no": 77,
   "context": null,
-  "question": "Find the duct gland from the\nfollowing.",
+  "question": "Find the duct gland from the following.",
   "options": {
    "A": "Pineal gland",
    "B": "Pituitary gland",
@@ -2235,7 +2243,7 @@
   "paper": "EduPsych-CDPO-33-2023",
   "q_no": 78,
   "context": null,
-  "question": "Which of the following is controlled\nby the thyroid gland?",
+  "question": "Which of the following is controlled by the thyroid gland?",
   "options": {
    "A": "Glucose",
    "B": "Emotion",
@@ -2264,12 +2272,12 @@
   "paper": "EduPsych-CDPO-33-2023",
   "q_no": 79,
   "context": null,
-  "question": "The word 'personality' is derived\nfrom the Latin word 'persona' which\nmeans\npersonal\nmask\nself\nhabits",
+  "question": "The word 'personality' is derived from the Latin word 'persona' which means",
   "options": {
-   "A": "",
-   "B": "",
-   "C": "",
-   "D": ""
+   "A": "personal",
+   "B": "mask",
+   "C": "self",
+   "D": "habits"
   },
   "answer": "B",
   "answer_text": null,
@@ -2282,13 +2290,8 @@
   "subject": "",
   "topic": "",
   "subtopic": "",
-  "flags": [
-   "options_incomplete",
-   "options_repeat"
-  ],
-  "images": [
-   "images/APSC-CDPO-2023-EduPsych-CDPO-33-2023/q079.webp"
-  ],
+  "flags": [],
+  "images": [],
   "in_site": true
  },
  {
@@ -2298,12 +2301,12 @@
   "paper": "EduPsych-CDPO-33-2023",
   "q_no": 80,
   "context": null,
-  "question": "Psychologists classify sensation into\nfour types\none type\nfive types\n(three types",
+  "question": "Psychologists classify sensation into",
   "options": {
-   "A": "",
-   "B": "",
-   "C": "",
-   "D": ""
+   "A": "four types",
+   "B": "one type",
+   "C": "five types",
+   "D": "three types"
   },
   "answer": "C",
   "answer_text": null,
@@ -2316,13 +2319,8 @@
   "subject": "",
   "topic": "",
   "subtopic": "",
-  "flags": [
-   "options_incomplete",
-   "options_repeat"
-  ],
-  "images": [
-   "images/APSC-CDPO-2023-EduPsych-CDPO-33-2023/q080.webp"
-  ],
+  "flags": [],
+  "images": [],
   "in_site": true
  },
  {
@@ -2332,7 +2330,7 @@
   "paper": "EduPsych-CDPO-33-2023",
   "q_no": 81,
   "context": null,
-  "question": "Which part of the brain transmits\nsignals 'alert' to the higher centres in\nresponse to incoming messages?",
+  "question": "Which part of the brain transmits signals 'alert' to the higher centres in response to incoming messages?",
   "options": {
    "A": "Reticular formation",
    "B": "Hippocampus",
@@ -2361,7 +2359,7 @@
   "paper": "EduPsych-CDPO-33-2023",
   "q_no": 82,
   "context": null,
-  "question": "Which one of the following is an\nexample of the negative attitude\ntowards people?",
+  "question": "Which one of the following is an example of the negative attitude towards people?",
   "options": {
    "A": "Stereotype",
    "B": "Prototype",
@@ -2390,12 +2388,12 @@
   "paper": "EduPsych-CDPO-33-2023",
   "q_no": 83,
   "context": null,
-  "question": "From the following options, which\ndoes not contribute in memory?",
+  "question": "From the following options, which does not contribute in memory?",
   "options": {
    "A": "Some rest after learning",
    "B": "Gender",
    "C": "Goal behind learning",
-   "D": "None of the above EDP/OPDC/24/13-A 12"
+   "D": "None of the above"
   },
   "answer": "B",
   "answer_text": null,
@@ -2419,7 +2417,7 @@
   "paper": "EduPsych-CDPO-33-2023",
   "q_no": 84,
   "context": null,
-  "question": "Different people give reaction to the\nsame situation in different manner.\nIn psychology, it is called",
+  "question": "Different people give reaction to the same situation in different manner. In psychology, it is called",
   "options": {
    "A": "nativism",
    "B": "individual differences",
@@ -2448,7 +2446,7 @@
   "paper": "EduPsych-CDPO-33-2023",
   "q_no": 85,
   "context": null,
-  "question": "Which of the following is another\nterm for reinforcement?",
+  "question": "Which of the following is another term for reinforcement?",
   "options": {
    "A": "Reward",
    "B": "Condition",
@@ -2477,12 +2475,12 @@
   "paper": "EduPsych-CDPO-33-2023",
   "q_no": 86,
   "context": null,
-  "question": "The term used to refer the first two\nweeks of life is\nperiod of infancy\n(neonatal stage\nearly childhood\npreoperational stage",
+  "question": "The term used to refer the first two weeks of life is",
   "options": {
-   "A": "",
-   "B": "",
-   "C": "",
-   "D": ""
+   "A": "period of infancy",
+   "B": "neonatal stage",
+   "C": "early childhood",
+   "D": "preoperational stage"
   },
   "answer": "B",
   "answer_text": null,
@@ -2495,13 +2493,8 @@
   "subject": "",
   "topic": "",
   "subtopic": "",
-  "flags": [
-   "options_incomplete",
-   "options_repeat"
-  ],
-  "images": [
-   "images/APSC-CDPO-2023-EduPsych-CDPO-33-2023/q086.webp"
-  ],
+  "flags": [],
+  "images": [],
   "in_site": true
  },
  {
@@ -2511,7 +2504,7 @@
   "paper": "EduPsych-CDPO-33-2023",
   "q_no": 87,
   "context": null,
-  "question": "The range of IQ in the people with\nmoderate mental retardness is",
+  "question": "The range of IQ in the people with moderate mental retardness is",
   "options": {
    "A": "35 to 54",
    "B": "10 to 19",
@@ -2540,7 +2533,7 @@
   "paper": "EduPsych-CDPO-33-2023",
   "q_no": 88,
   "context": null,
-  "question": "Handling feelings appropriately,\nability to soothe oneself and ability\nto shake off rampant anxiety are the\ncharacteristics of which of the\ncomponents of emotional intelligence\nas proposed by Goleman?",
+  "question": "Handling feelings appropriately, ability to soothe oneself and ability to shake off rampant anxiety are the characteristics of which of the components of emotional intelligence as proposed by Goleman?",
   "options": {
    "A": "Knowing one's emotions",
    "B": "Managing emotions",
@@ -2569,12 +2562,12 @@
   "paper": "EduPsych-CDPO-33-2023",
   "q_no": 89,
   "context": null,
-  "question": "Read each of the following\nstatements - Assertion\tand\nReason (R), and indicate your\nanswer using code given below :\nAssertion :\nForgetting of everyday events in\nyoung people is not an indication\nof a poor memory.\nReason (R) :\nIneffective encoding due to failure\nto attend an event while it is\nhappening results in failure to\nremember.\nCode :\nBoth and (R) are true, and\n(R) is the correct explanation of\nBoth and (R) are true, but\n(is not the correct\nexplanation of\n)(A) is true, but (R) is false\nis false, but (R) is true\nEDP/OPDC/24/13-A",
+  "question": "Read each of the following statements - Assertion (A) and\nReason (R), and indicate your answer using code given below :\nAssertion (A) : Forgetting of everyday events in young people is not an indication of a poor memory.\nReason (R) : Ineffective encoding due to failure to attend an event while it is happening results in failure to remember.\nCode :\n(A) Both (A) and (R) are true, and\n(R) is the correct explanation of",
   "options": {
    "A": "",
-   "B": "",
-   "C": "",
-   "D": ""
+   "B": "Both (A) and (R) are true, but ( is not the correct explanation of (A)",
+   "C": "(A) is true, but (R) is false",
+   "D": "is false, but (R) is true"
   },
   "answer": "A",
   "answer_text": null,
@@ -2588,8 +2581,7 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete",
-   "options_repeat"
+   "options_incomplete"
   ],
   "images": [
    "images/APSC-CDPO-2023-EduPsych-CDPO-33-2023/q089.webp"
@@ -2603,7 +2595,7 @@
   "paper": "EduPsych-CDPO-33-2023",
   "q_no": 90,
   "context": null,
-  "question": "A mother who bears an unwanted\nchild may react to her feelings of\nguilt for not wanting the child by\nbecoming extremely solicitous and\noverprotective to convince both the\nchild and herself that she is a good\nmother. This is an example of which\nof the following adjustment\nmechanisms?",
+  "question": "A mother who bears an unwanted child may react to her feelings of guilt for not wanting the child by becoming extremely solicitous and overprotective to convince both the child and herself that she is a good mother. This is an example of which of the following adjustment mechanisms?",
   "options": {
    "A": "Sour grapes",
    "B": "Repression",
@@ -2632,7 +2624,7 @@
   "paper": "EduPsych-CDPO-33-2023",
   "q_no": 91,
   "context": null,
-  "question": "Which of the following defence\nmechanisms according to Freud is a\nsign of maturity?",
+  "question": "Which of the following defence mechanisms according to Freud is a sign of maturity?",
   "options": {
    "A": "Repression",
    "B": "Displacement",
@@ -2661,10 +2653,10 @@
   "paper": "EduPsych-CDPO-33-2023",
   "q_no": 92,
   "context": null,
-  "question": "The concept of mental hygiene\nrelates to",
+  "question": "The concept of mental hygiene relates to",
   "options": {
-   "A": "cleaning rituals for mental well- being",
-   "B": "maintaining psychological well- being and preventing mental illness",
+   "A": "cleaning rituals for mental well-being",
+   "B": "maintaining psychological well-being and preventing mental illness",
    "C": "study of mental disorder",
    "D": "treatment methods for mental health conditions"
   },
@@ -2719,12 +2711,12 @@
   "paper": "EduPsych-CDPO-33-2023",
   "q_no": 94,
   "context": null,
-  "question": "Self-care in maintaining mental\nhealth is important, because\nit is irrelevant to mental well-\nbeing\nit promotes self-indulgence\nit fosters resilience and\nprevents burnout\nit leads to self-criticism",
+  "question": "Self-care in maintaining mental health is important, because",
   "options": {
-   "A": "",
-   "B": "",
-   "C": "",
-   "D": ""
+   "A": "it is irrelevant to mental well-being",
+   "B": "it promotes self-indulgence",
+   "C": "it fosters resilience and prevents burnout",
+   "D": "it leads to self-criticism"
   },
   "answer": "C",
   "answer_text": null,
@@ -2737,13 +2729,8 @@
   "subject": "",
   "topic": "",
   "subtopic": "",
-  "flags": [
-   "options_incomplete",
-   "options_repeat"
-  ],
-  "images": [
-   "images/APSC-CDPO-2023-EduPsych-CDPO-33-2023/q094.webp"
-  ],
+  "flags": [],
+  "images": [],
   "in_site": true
  },
  {
@@ -2753,12 +2740,12 @@
   "paper": "EduPsych-CDPO-33-2023",
   "q_no": 95,
   "context": null,
-  "question": "Sublimation is the best method for\nmodification of\nbehaviour\npersonality\ninstinct\nmotive",
+  "question": "Sublimation is the best method for modification of",
   "options": {
-   "A": "",
-   "B": "",
-   "C": "",
-   "D": ""
+   "A": "behaviour",
+   "B": "personality",
+   "C": "instinct",
+   "D": "motive"
   },
   "answer": "C",
   "answer_text": null,
@@ -2771,13 +2758,8 @@
   "subject": "",
   "topic": "",
   "subtopic": "",
-  "flags": [
-   "options_incomplete",
-   "options_repeat"
-  ],
-  "images": [
-   "images/APSC-CDPO-2023-EduPsych-CDPO-33-2023/q095.webp"
-  ],
+  "flags": [],
+  "images": [],
   "in_site": true
  },
  {
@@ -2787,12 +2769,12 @@
   "paper": "EduPsych-CDPO-33-2023",
   "q_no": 96,
   "context": null,
-  "question": "In the normal distribution curve of\nintelligence test scores, the mean IQ\nscore is set at",
+  "question": "In the normal distribution curve of intelligence test scores, the mean IQ score is set at",
   "options": {
    "A": "90",
    "B": "110",
    "C": "100",
-   "D": "what most people score EDP/OPDC/24/13-A 14"
+   "D": "what most people score"
   },
   "answer": "C",
   "answer_text": null,
@@ -2816,12 +2798,12 @@
   "paper": "EduPsych-CDPO-33-2023",
   "q_no": 97,
   "context": null,
-  "question": "Mention the name Jo the\npsychologist whose name is\nassociated with type theory of\npersonality.\nRogers\nllport\nJung\nCattell",
+  "question": "Mention the name Jo the psychologist whose name is associated with type theory of personality.",
   "options": {
-   "A": "",
-   "B": "",
-   "C": "",
-   "D": ""
+   "A": "Rogers",
+   "B": "llport",
+   "C": "Jung",
+   "D": "Cattell"
   },
   "answer": "C",
   "answer_text": null,
@@ -2834,13 +2816,8 @@
   "subject": "",
   "topic": "",
   "subtopic": "",
-  "flags": [
-   "options_incomplete",
-   "options_repeat"
-  ],
-  "images": [
-   "images/APSC-CDPO-2023-EduPsych-CDPO-33-2023/q097.webp"
-  ],
+  "flags": [],
+  "images": [],
   "in_site": true
  },
  {
@@ -2850,7 +2827,7 @@
   "paper": "EduPsych-CDPO-33-2023",
   "q_no": 98,
   "context": null,
-  "question": "Learning disabled children differ\nfrom mentally retarded children in\nthat",
+  "question": "Learning disabled children differ from mentally retarded children in that",
   "options": {
    "A": "they have usually average intelligence",
    "B": "they are able to learn in most areas",
@@ -2879,7 +2856,7 @@
   "paper": "EduPsych-CDPO-33-2023",
   "q_no": 99,
   "context": null,
-  "question": "Which one is not the correct\nstatement?",
+  "question": "Which one is not the correct statement?",
   "options": {
    "A": "The emotion of love and affection develops from infancy.",
    "B": "Fear is an important positive emotion.",
@@ -2926,8 +2903,14 @@
   "subject": "",
   "topic": "",
   "subtopic": "",
-  "flags": [],
-  "images": [],
+  "flags": [
+   "match_unverified"
+  ],
+  "images": [
+   "images/APSC-CDPO-2023-EduPsych-CDPO-33-2023/q100.webp",
+   "images/APSC-CDPO-2023-EduPsych-CDPO-33-2023/q100-1.webp",
+   "images/APSC-CDPO-2023-EduPsych-CDPO-33-2023/q100-2.webp"
+  ],
   "in_site": true
  }
 ]

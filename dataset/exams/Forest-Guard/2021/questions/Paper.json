@@ -6,13 +6,8 @@
   "paper": "Paper",
   "q_no": 1,
   "context": null,
-  "question": "Who coined the slogan 'Delhi Chalo'?\nSubhas Chandra Bose /\nMahatma Gandhi /\nJawaharlal Nehr /",
-  "options": {
-   "A": "",
-   "B": "",
-   "C": "",
-   "D": ""
-  },
+  "question": "Who coined the slogan 'Delhi Chalo'?\n() Subhas Chandra Bose /\n(B) Mahatma Gandhi /\n() Jawaharlal Nehr /",
+  "options": {},
   "answer": null,
   "answer_text": null,
   "answer_note": null,
@@ -25,8 +20,7 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete",
-   "options_repeat"
+   "options_incomplete"
   ],
   "images": [
    "images/Forest-Guard-2021-Paper/q001.webp"
@@ -45,7 +39,7 @@
    "A": "60 Years / 60",
    "B": "62 years / 62",
    "C": "65 years / 65 √",
-   "D": "70 years / 70 www..com"
+   "D": "70 years / 70"
   },
   "answer": "C",
   "answer_text": null,
@@ -62,8 +56,7 @@
    "math"
   ],
   "images": [
-   "images/Forest-Guard-2021-Paper/q002.webp",
-   "images/Forest-Guard-2021-Paper/q002-1.webp"
+   "images/Forest-Guard-2021-Paper/q002.webp"
   ],
   "in_site": true
  },
@@ -74,7 +67,7 @@
   "paper": "Paper",
   "q_no": 3,
   "context": null,
-  "question": "The 'Cannes Award' is given for excellence in which\nfields?\n,",
+  "question": "The 'Cannes Award' is given for excellence in which fields?\n,",
   "options": {
    "A": "Literature /",
    "B": "Film/",
@@ -103,12 +96,12 @@
   "paper": "Paper",
   "q_no": 4,
   "context": null,
-  "question": "Where is the Headquarters of the United\nNations ?\nO?",
+  "question": "Where is the Headquarters of the United Nations ?\nO?",
   "options": {
    "A": "New York /a√",
    "B": "Manila / T",
    "C": "Geneva / (oi(GeT",
-   "D": "Washington,DC www..com"
+   "D": "Washington,DC"
   },
   "answer": "A",
   "answer_text": null,
@@ -125,8 +118,7 @@
    "math"
   ],
   "images": [
-   "images/Forest-Guard-2021-Paper/q004.webp",
-   "images/Forest-Guard-2021-Paper/q004-1.webp"
+   "images/Forest-Guard-2021-Paper/q004.webp"
   ],
   "in_site": true
  },
@@ -137,7 +129,7 @@
   "paper": "Paper",
   "q_no": 5,
   "context": null,
-  "question": "Where is the headquarters of International\nCourt of judge situated ?\nasF0?",
+  "question": "Where is the headquarters of International Court of judge situated ?\nasF0?",
   "options": {
    "A": "Paris / (",
    "B": "Geneva / (oi(GeT",
@@ -156,9 +148,12 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "math"
+   "math",
+   "low_confidence"
   ],
-  "images": [],
+  "images": [
+   "images/Forest-Guard-2021-Paper/q005.webp"
+  ],
   "in_site": true
  },
  {
@@ -168,12 +163,12 @@
   "paper": "Paper",
   "q_no": 6,
   "context": null,
-  "question": "On which date World Environment Day is\nobserved?\n/ un y (∀)\nwww..com\n\n2ndJune / 5\n3rdJune / 31G\n(6thJune /",
+  "question": "On which date World Environment Day is observed?",
   "options": {
-   "A": "",
-   "B": "",
-   "C": "",
-   "D": ""
+   "A": "/ un y (∀)",
+   "B": "2ndJune / 5",
+   "C": "3rdJune / 31G",
+   "D": "6thJune /"
   },
   "answer": null,
   "answer_text": null,
@@ -187,9 +182,8 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete",
-   "options_repeat",
-   "symbols"
+   "symbols",
+   "low_confidence"
   ],
   "images": [
    "images/Forest-Guard-2021-Paper/q006.webp",
@@ -204,10 +198,10 @@
   "paper": "Paper",
   "q_no": 7,
   "context": null,
-  "question": "Who is the first person of Indian origin to\nwin the 'Booker Prize'?\nE\t1\t1\n?",
+  "question": "Who is the first person of Indian origin to win the 'Booker Prize'? E 1 1 ?",
   "options": {
    "A": "Arundhati Roy/",
-   "B": "V.S. Naipaul / f..",
+   "B": "V.S. Naipaul / f. .",
    "C": "Salman Rushie /",
    "D": "Jhumpa Lahiri /"
   },
@@ -233,12 +227,12 @@
   "paper": "Paper",
   "q_no": 8,
   "context": null,
-  "question": "Who was the Chairman of the Drafting\nCommittee of the Constituent Assembly ?\nwww..com",
+  "question": "Who was the Chairman of the Drafting Committee of the Constituent Assembly ?",
   "options": {
    "A": "Jawaharal Neh /",
-   "B": "K.M. Munshi /.JM.",
+   "B": "K.M. Munshi / .JM.",
    "C": "B..Ambedkr /",
-   "D": "Sir B.N. Rau /."
+   "D": "Sir B.N. Rau / ."
   },
   "answer": "C",
   "answer_text": null,
@@ -262,7 +256,7 @@
   "paper": "Paper",
   "q_no": 9,
   "context": null,
-  "question": "Who is the ex-officio chairman of the\nPlanning Commission of India ?",
+  "question": "Who is the ex-officio chairman of the Planning Commission of India ?",
   "options": {
    "A": "President / T",
    "B": "Prime Minister / gT",
@@ -291,7 +285,7 @@
   "paper": "Paper",
   "q_no": 10,
   "context": null,
-  "question": "Who is the Supreme Commander of the\nArmed Forces in India ?\nwww..com",
+  "question": "Who is the Supreme Commander of the Armed Forces in India ?",
   "options": {
    "A": "PrimeMinister / T",
    "B": "Home Minister / T",
@@ -320,12 +314,12 @@
   "paper": "Paper",
   "q_no": 11,
   "context": null,
-  "question": "International Human Rights Day is\ncelebrated on —.\n10th December / So f(6\n()7thApril /\n/u\t(\n(10th July / So 3",
+  "question": "International Human Rights Day is celebrated on —.",
   "options": {
-   "A": "",
-   "B": "",
-   "C": "",
-   "D": ""
+   "A": "10th December / So f(6",
+   "B": "7thApril /",
+   "C": "/u (",
+   "D": "10th July / So 3"
   },
   "answer": null,
   "answer_text": null,
@@ -339,8 +333,7 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete",
-   "options_repeat"
+   "low_confidence"
   ],
   "images": [
    "images/Forest-Guard-2021-Paper/q011.webp"
@@ -354,7 +347,7 @@
   "paper": "Paper",
   "q_no": 12,
   "context": null,
-  "question": "Durand Cup is associated with the game of\nwww..com",
+  "question": "Durand Cup is associated with the game of",
   "options": {
    "A": "Badminton /",
    "B": "Hockey I",
@@ -383,12 +376,12 @@
   "paper": "Paper",
   "q_no": 13,
   "context": null,
-  "question": "The minimum age to qualify for election to\nthe Lok Sabha is _.",
+  "question": "The minimum age to qualify for election to the Lok Sabha is _.",
   "options": {
    "A": "35years / 35",
    "B": "25 years / 25 √",
    "C": "20years / 20",
-   "D": "30years / 30 www..com"
+   "D": "30years / 30"
   },
   "answer": "B",
   "answer_text": null,
@@ -405,8 +398,7 @@
    "math"
   ],
   "images": [
-   "images/Forest-Guard-2021-Paper/q013.webp",
-   "images/Forest-Guard-2021-Paper/q013-1.webp"
+   "images/Forest-Guard-2021-Paper/q013.webp"
   ],
   "in_site": true
  },
@@ -417,7 +409,7 @@
   "paper": "Paper",
   "q_no": 14,
   "context": null,
-  "question": "The hardest substance available on Earth\nis _.\n20\t20\t2\t1",
+  "question": "The hardest substance available on Earth is _.\n20 20 2 1",
   "options": {
    "A": "Iron /",
    "B": "Gold / (STTT",
@@ -435,8 +427,12 @@
   "subject": "",
   "topic": "",
   "subtopic": "",
-  "flags": [],
-  "images": [],
+  "flags": [
+   "low_confidence"
+  ],
+  "images": [
+   "images/Forest-Guard-2021-Paper/q014.webp"
+  ],
   "in_site": true
  },
  {
@@ -446,12 +442,12 @@
   "paper": "Paper",
   "q_no": 15,
   "context": null,
-  "question": "Who was the Prime Minister of Britain\nwhen India got independence ?\nBEEGNNK\tD\tL\tGO\tG\n?\nWinstonChurchill /\nnthonyInden /\nwww..com\n\n(Harold Wilson /\nClement Atlee /a",
+  "question": "Who was the Prime Minister of Britain when India got independence ?\nBEEGNNK D L GO G ?",
   "options": {
-   "A": "",
-   "B": "",
-   "C": "",
-   "D": ""
+   "A": "WinstonChurchill /",
+   "B": "nthonyInden /",
+   "C": "Harold Wilson /",
+   "D": "Clement Atlee /a"
   },
   "answer": null,
   "answer_text": null,
@@ -465,8 +461,7 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete",
-   "options_repeat"
+   "low_confidence"
   ],
   "images": [
    "images/Forest-Guard-2021-Paper/q015.webp",
@@ -481,12 +476,12 @@
   "paper": "Paper",
   "q_no": 16,
   "context": null,
-  "question": "Who was the first Education Minister of\nIndia after independence ?\n?",
+  "question": "Who was the first Education Minister of India after independence ?\n?\n(A) Maulana Abdul Kalam Azad / cATat WG",
   "options": {
-   "A": "Maulana Abdul Kalam Azad / cATat WG",
-   "B": "MIGRW",
-   "C": "Trigua Sen / 3",
-   "D": "Pranab Mukherjee / (Indira Gandhi /3"
+   "A": "MIGRW",
+   "B": "Trigua Sen / 3",
+   "C": "Pranab Mukherjee /",
+   "D": "Indira Gandhi /3"
   },
   "answer": "A",
   "answer_text": null,
@@ -499,8 +494,12 @@
   "subject": "",
   "topic": "",
   "subtopic": "",
-  "flags": [],
-  "images": [],
+  "flags": [
+   "low_confidence"
+  ],
+  "images": [
+   "images/Forest-Guard-2021-Paper/q016.webp"
+  ],
   "in_site": true
  },
  {
@@ -510,12 +509,12 @@
   "paper": "Paper",
   "q_no": 17,
   "context": null,
-  "question": "Which governor general abolished the\npractice of Sati system ?\nS\tS\tTG\tO\tT\t?\nLord Hastings /\nwww..com\n\nCornwallis /a\n(C)WilliamBentck /\n(LorWilliamBentick /",
+  "question": "Which governor general abolished the practice of Sati system ? S S TG O T ?",
   "options": {
-   "A": "",
-   "B": "",
-   "C": "",
-   "D": ""
+   "A": "Lord Hastings /",
+   "B": "Cornwallis /a",
+   "C": "WilliamBentck /",
+   "D": "LorWilliamBentick /"
   },
   "answer": null,
   "answer_text": null,
@@ -529,8 +528,7 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete",
-   "options_repeat"
+   "low_confidence"
   ],
   "images": [
    "images/Forest-Guard-2021-Paper/q017.webp",
@@ -545,10 +543,10 @@
   "paper": "Paper",
   "q_no": 18,
   "context": null,
-  "question": "Jallianwala Bagh tragedy occurred in which\nyear ?\nL\ta\ta\n?",
+  "question": "Jallianwala Bagh tragedy occurred in which year ?\nL a a ?",
   "options": {
    "A": "March 13, 1919 / 13 s€ 1919",
-   "B": "Aprl 13, 1919 / 13, 1919√",
+   "B": "Aprl 13, 1919 / 13 , 1919√",
    "C": "May 13, 1919 / 13 (, 1919",
    "D": "June 13, 1919 / 13 31, 1919"
   },
@@ -565,7 +563,8 @@
   "subtopic": "",
   "flags": [
    "symbols",
-   "math"
+   "math",
+   "low_confidence"
   ],
   "images": [
    "images/Forest-Guard-2021-Paper/q018.webp"
@@ -579,7 +578,7 @@
   "paper": "Paper",
   "q_no": 19,
   "context": null,
-  "question": "Namdapha National Park is situated in\nwhich district of Arunachal Pradesh ?",
+  "question": "Namdapha National Park is situated in which district of Arunachal Pradesh ?",
   "options": {
    "A": "Changlang district / T",
    "B": "East kameng /",
@@ -608,12 +607,12 @@
   "paper": "Paper",
   "q_no": 20,
   "context": null,
-  "question": "Where is the headquarter of the World Health\nOrganisation ?",
+  "question": "Where is the headquarter of the World Health Organisation ?",
   "options": {
    "A": "Tokyo /",
    "B": "London /",
    "C": "Geneva / (oi(GeT",
-   "D": "New York / www..com"
+   "D": "New York /"
   },
   "answer": "C",
   "answer_text": null,
@@ -637,12 +636,12 @@
   "paper": "Paper",
   "q_no": 21,
   "context": null,
-  "question": "Which is the first mobile theatre of Assam ?\n?",
+  "question": "Which is the first mobile theatre of Assam ?\n?\n(A)NatrjTheter / f\n(B)KohinoorTheatre /f\n() Hangul Theatre / ( fA\n()AbahnThet /A\n21.Saliva helps in the digestion of _.",
   "options": {
-   "A": "NatrjTheter / f",
-   "B": "KohinoorTheatre /f",
-   "C": "Hangul Theatre / (fA",
-   "D": "AbahnThet /A"
+   "A": "Starch / rt√",
+   "B": "Fiber /",
+   "C": "Proteins / g",
+   "D": "Fats /"
   },
   "answer": "A",
   "answer_text": null,
@@ -655,8 +654,13 @@
   "subject": "",
   "topic": "",
   "subtopic": "",
-  "flags": [],
-  "images": [],
+  "flags": [
+   "math"
+  ],
+  "images": [
+   "images/Forest-Guard-2021-Paper/q021.webp",
+   "images/Forest-Guard-2021-Paper/q021-1.webp"
+  ],
   "in_site": true
  },
  {
@@ -695,12 +699,12 @@
   "paper": "Paper",
   "q_no": 23,
   "context": null,
-  "question": "Who is authorised to issue coin in India ?\n2\t0\nReserve Bank of India / cla fi\nwww..com\n\n()State Bank of India / TA\nIndian Overseas Bank / 3g eTaf5\nA\nMinistry of Finane /\tT",
+  "question": "Who is authorised to issue coin in India ?\n2 0\n(A) Reserve Bank of India / cla fi",
   "options": {
-   "A": "",
-   "B": "",
-   "C": "",
-   "D": ""
+   "A": "State Bank of India / TA",
+   "B": "Indian Overseas Bank / 3g eTaf5",
+   "C": "A",
+   "D": "Ministry of Finane / T"
   },
   "answer": null,
   "answer_text": null,
@@ -714,8 +718,7 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete",
-   "options_repeat"
+   "low_confidence"
   ],
   "images": [
    "images/Forest-Guard-2021-Paper/q023.webp",
@@ -730,12 +733,12 @@
   "paper": "Paper",
   "q_no": 24,
   "context": null,
-  "question": "According to the Preamble of the\nConstitution India is a _.\nI",
+  "question": "According to the Preamble of the Constitution India is a _.\nI\n(A) Sovereign, Socialist, Secular, Democratic Republic. / , , ,",
   "options": {
-   "A": "Sovereign, Socialist, Secular, Democratic Republic. /,,,",
-   "B": "Sovereign and Democratic Republic / (I",
+   "A": "Sovereign and Democratic Republic /",
+   "B": "I",
    "C": "Only Democratic Republic / S",
-   "D": "None of the above / 3 I www..com"
+   "D": "None of the above / 3 I"
   },
   "answer": "A",
   "answer_text": null,
@@ -759,7 +762,7 @@
   "paper": "Paper",
   "q_no": 25,
   "context": null,
-  "question": "Hiuen Tsang came to India during the reign\nof _.",
+  "question": "Hiuen Tsang came to India during the reign of _.",
   "options": {
    "A": "Ashoka / (T",
    "B": "Harshavardhana /",
@@ -788,10 +791,10 @@
   "paper": "Paper",
   "q_no": 26,
   "context": null,
-  "question": "The stone age people had the first\ndomestic_",
+  "question": "The stone age people had the first domestic_",
   "options": {
-   "A": "Dogs / √ www..com",
-   "B": "Sheep / (KINE",
+   "A": "Dogs / √",
+   "B": "Sheep / ( KINE",
    "C": "Horses / (ET",
    "D": "Asses / STTE"
   },
@@ -822,7 +825,7 @@
   "paper": "Paper",
   "q_no": 27,
   "context": null,
-  "question": "Which city of the Indus valley civilization\nwas famous for its dockyard ?\nEO\tE",
+  "question": "Which city of the Indus valley civilization was famous for its dockyard ?\nEO E",
   "options": {
    "A": "Mohenjo-Dar /N((3T-TT",
    "B": "Dholavira /(TfeT",
@@ -840,8 +843,12 @@
   "subject": "",
   "topic": "",
   "subtopic": "",
-  "flags": [],
-  "images": [],
+  "flags": [
+   "low_confidence"
+  ],
+  "images": [
+   "images/Forest-Guard-2021-Paper/q027.webp"
+  ],
   "in_site": true
  },
  {
@@ -851,7 +858,7 @@
   "paper": "Paper",
   "q_no": 28,
   "context": null,
-  "question": "The great Hindu law giver was _.\nwww..com",
+  "question": "The great Hindu law giver was _.",
   "options": {
    "A": "Manu / HQV",
    "B": "Banabhatta / g",
@@ -880,7 +887,7 @@
   "paper": "Paper",
   "q_no": 29,
   "context": null,
-  "question": "Which of the following is one of the sacred books of\nBuddhism?",
+  "question": "Which of the following is one of the sacred books of Buddhism?",
   "options": {
    "A": "Torah / T",
    "B": "The Avesta / l(",
@@ -909,7 +916,7 @@
   "paper": "Paper",
   "q_no": 30,
   "context": null,
-  "question": "Babur defeated Ibrahim Lodi in the first\nbattle of Panipat in which year ?\nwww..com\n\nR\tDDD",
+  "question": "Babur defeated Ibrahim Lodi in the first battle of Panipat in which year ? R DDD",
   "options": {
    "A": "In 1526√",
    "B": "In 1512",
@@ -948,7 +955,7 @@
    "A": "The English / T",
    "B": "The French / AT",
    "C": "Portuguese/",
-   "D": "The Dutch / www..com"
+   "D": "The Dutch /"
   },
   "answer": "C",
   "answer_text": null,
@@ -972,7 +979,7 @@
   "paper": "Paper",
   "q_no": 32,
   "context": null,
-  "question": "Who was the first Indian to get selected in\nICS ?\n?",
+  "question": "Who was the first Indian to get selected in ICS ?\n?",
   "options": {
    "A": "Dadabhai Naorojee / c d(",
    "B": "Satyendra Nath Tagore /",
@@ -1001,12 +1008,12 @@
   "paper": "Paper",
   "q_no": 33,
   "context": null,
-  "question": "Where was the first cotton mill in India was\nestablished?\nL\t1\tk\t1\tk\tE\t1",
+  "question": "Where was the first cotton mill in India was established? L 1 k 1 k E 1",
   "options": {
    "A": "Delhi / f",
    "B": "Mumbai / FT",
    "C": "kolkata /",
-   "D": "Chennai / (aT www..com"
+   "D": "Chennai / (aT"
   },
   "answer": null,
   "answer_text": null,
@@ -1019,8 +1026,12 @@
   "subject": "",
   "topic": "",
   "subtopic": "",
-  "flags": [],
-  "images": [],
+  "flags": [
+   "low_confidence"
+  ],
+  "images": [
+   "images/Forest-Guard-2021-Paper/q033.webp"
+  ],
   "in_site": true
  },
  {
@@ -1030,7 +1041,7 @@
   "paper": "Paper",
   "q_no": 34,
   "context": null,
-  "question": "Who established the Asiatic Society in\nCalcutta ?",
+  "question": "Who established the Asiatic Society in Calcutta ?",
   "options": {
    "A": "JonathanDuncn /",
    "B": "Warren Hastings / T",
@@ -1048,8 +1059,12 @@
   "subject": "",
   "topic": "",
   "subtopic": "",
-  "flags": [],
-  "images": [],
+  "flags": [
+   "low_confidence"
+  ],
+  "images": [
+   "images/Forest-Guard-2021-Paper/q034.webp"
+  ],
   "in_site": true
  },
  {
@@ -1059,7 +1074,7 @@
   "paper": "Paper",
   "q_no": 35,
   "context": null,
-  "question": "The first Indian woman who become the\nPresident of Indian National Congress in 1925\nKanpur, is _.\nwww..com",
+  "question": "The first Indian woman who become the President of Indian National Congress in 1925 Kanpur, is _.",
   "options": {
    "A": "Annie Besant / AT",
    "B": "Indira Gandhi / 3T TT",
@@ -1088,12 +1103,12 @@
   "paper": "Paper",
   "q_no": 36,
   "context": null,
-  "question": "In which session of the Indian National\nCongress was the national song 'Vande\nMataram' sung for the first time ?\n?",
+  "question": "In which session of the Indian National Congress was the national song 'Vande Mataram' sung for the first time ?\n?",
   "options": {
    "A": "kolkata, 1896 / T 1896√",
    "B": "Mumai, 1889 / T 1889",
    "C": "Lahor, 1909 / lT(T 1909",
-   "D": "Varanas,1905 / TT1905 www..com"
+   "D": "Varanas,1905 / TT1905"
   },
   "answer": "A",
   "answer_text": null,
@@ -1110,8 +1125,7 @@
    "math"
   ],
   "images": [
-   "images/Forest-Guard-2021-Paper/q036.webp",
-   "images/Forest-Guard-2021-Paper/q036-1.webp"
+   "images/Forest-Guard-2021-Paper/q036.webp"
   ],
   "in_site": true
  },
@@ -1151,7 +1165,7 @@
   "paper": "Paper",
   "q_no": 38,
   "context": null,
-  "question": "The first Movement launched against the British in\nIndia was _.\nU\tF\tI",
+  "question": "The first Movement launched against the British in India was _. U F I",
   "options": {
    "A": "Non-cooperationMovement / al(",
    "B": "Quit IndiaMovement /TG ST al(T",
@@ -1169,8 +1183,12 @@
   "subject": "",
   "topic": "",
   "subtopic": "",
-  "flags": [],
-  "images": [],
+  "flags": [
+   "low_confidence"
+  ],
+  "images": [
+   "images/Forest-Guard-2021-Paper/q038.webp"
+  ],
   "in_site": true
  },
  {
@@ -1180,12 +1198,12 @@
   "paper": "Paper",
   "q_no": 39,
   "context": null,
-  "question": "The first women's university in India was founded\nby whom?\nwww..com\n\n()Dhondo keshave karve /\n(SSAh\t/\nhondoKeshabkarve /\n(SrWillia Hunter /",
+  "question": "The first women's university in India was founded by whom?",
   "options": {
-   "A": "",
-   "B": "",
-   "C": "",
-   "D": ""
+   "A": "Dhondo keshave karve /",
+   "B": "SSAh /",
+   "C": "hondoKeshabkarve /",
+   "D": "SrWillia Hunter /"
   },
   "answer": null,
   "answer_text": null,
@@ -1198,14 +1216,8 @@
   "subject": "",
   "topic": "",
   "subtopic": "",
-  "flags": [
-   "options_incomplete",
-   "options_repeat"
-  ],
-  "images": [
-   "images/Forest-Guard-2021-Paper/q039.webp",
-   "images/Forest-Guard-2021-Paper/q039-1.webp"
-  ],
+  "flags": [],
+  "images": [],
   "in_site": true
  },
  {
@@ -1234,7 +1246,8 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "math"
+   "math",
+   "low_confidence"
   ],
   "images": [
    "images/Forest-Guard-2021-Paper/q040.webp"
@@ -1248,12 +1261,12 @@
   "paper": "Paper",
   "q_no": 41,
   "context": null,
-  "question": "Which of the following is the biggest planet ?\n(Pluto / F(GT\nwww..com\n\nVenus / 3\n(Mar/\n(Jupiter/",
+  "question": "Which of the following is the biggest planet ?",
   "options": {
-   "A": "",
-   "B": "",
-   "C": "",
-   "D": ""
+   "A": "Pluto / F(GT",
+   "B": "Venus / 3",
+   "C": "Mar/",
+   "D": "Jupiter/"
   },
   "answer": null,
   "answer_text": null,
@@ -1266,14 +1279,8 @@
   "subject": "",
   "topic": "",
   "subtopic": "",
-  "flags": [
-   "options_incomplete",
-   "options_repeat"
-  ],
-  "images": [
-   "images/Forest-Guard-2021-Paper/q041.webp",
-   "images/Forest-Guard-2021-Paper/q041-1.webp"
-  ],
+  "flags": [],
+  "images": [],
   "in_site": true
  },
  {
@@ -1286,7 +1293,7 @@
   "question": "Which of the following states has smallest land area ?",
   "options": {
    "A": "Goa / (STTET√",
-   "B": "Asam /",
+   "B": "sam /",
    "C": "Bihar / T",
    "D": "Mizam /(T"
   },
@@ -1319,7 +1326,7 @@
   "question": "The highest peak in South India is _.",
   "options": {
    "A": "Anaimudi/",
-   "B": "Doda Betta / (TT (AT www..com",
+   "B": "Doda Betta / (TT (AT",
    "C": "Palni /",
    "D": "GuruShikhar /"
   },
@@ -1345,12 +1352,12 @@
   "paper": "Paper",
   "q_no": 44,
   "context": null,
-  "question": "Nathu La Pass is situated in which state of India ?\n2\t0\n()Assam /\n(Sikkim / f\n()Manipur /\n(D)Mizoram / T",
+  "question": "Nathu La Pass is situated in which state of India ? 2 0",
   "options": {
-   "A": "",
-   "B": "",
-   "C": "",
-   "D": ""
+   "A": "Assam /",
+   "B": "Sikkim / f",
+   "C": "Manipur /",
+   "D": "Mizoram / T"
   },
   "answer": null,
   "answer_text": null,
@@ -1364,8 +1371,7 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete",
-   "options_repeat"
+   "low_confidence"
   ],
   "images": [
    "images/Forest-Guard-2021-Paper/q044.webp"
@@ -1379,12 +1385,12 @@
   "paper": "Paper",
   "q_no": 45,
   "context": null,
-  "question": "By which name the Brahmaputra enters into India ?\nMans /\nhansiri /\nTsangpo / ETTT\nwww..com\n\nDihang / f√",
+  "question": "By which name the Brahmaputra enters into India ?",
   "options": {
-   "A": "",
-   "B": "",
-   "C": "",
-   "D": ""
+   "A": "Mans /",
+   "B": "hansiri /",
+   "C": "Tsangpo / ETTT",
+   "D": "Dihang / f√"
   },
   "answer": null,
   "answer_text": null,
@@ -1398,8 +1404,6 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete",
-   "options_repeat",
    "math"
   ],
   "images": [
@@ -1415,7 +1419,7 @@
   "paper": "Paper",
   "q_no": 46,
   "context": null,
-  "question": "How many seats are there in the Assam Legislative\nAssembly?",
+  "question": "How many seats are there in the Assam Legislative Assembly?",
   "options": {
    "A": "545",
    "B": "126√",
@@ -1448,10 +1452,10 @@
   "paper": "Paper",
   "q_no": 47,
   "context": null,
-  "question": "Economic survey is published by _\nI\t1",
+  "question": "Economic survey is published by _\nI 1",
   "options": {
    "A": "PlanninCmmissio/",
-   "B": "Govt ofIndia /GG ET www..com",
+   "B": "Govt ofIndia /GG ET",
    "C": "Ministry of Finane /",
    "D": "IndianStatisticalInstitute /"
   },
@@ -1466,8 +1470,13 @@
   "subject": "",
   "topic": "",
   "subtopic": "",
-  "flags": [],
-  "images": [],
+  "flags": [
+   "low_confidence"
+  ],
+  "images": [
+   "images/Forest-Guard-2021-Paper/q047.webp",
+   "images/Forest-Guard-2021-Paper/q047-1.webp"
+  ],
   "in_site": true
  },
  {
@@ -1482,7 +1491,7 @@
    "A": "Hockey /",
    "B": "Badminton /",
    "C": "Snooker /",
-   "D": "L/ p"
+   "D": "L/ p (a)"
   },
   "answer": "B",
   "answer_text": null,
@@ -1506,10 +1515,10 @@
   "paper": "Paper",
   "q_no": 49,
   "context": null,
-  "question": "Dada Saheb Phalke award is associated with which\none of the following field ?",
+  "question": "Dada Saheb Phalke award is associated with which one of the following field ?",
   "options": {
    "A": "Movies /",
-   "B": "Politics / www..com",
+   "B": "Politics /",
    "C": "Wild life /",
    "D": "SocalService / FaT(ST"
   },
@@ -1535,7 +1544,7 @@
   "paper": "Paper",
   "q_no": 50,
   "context": null,
-  "question": "By what name the river Brahmaputra is known in\nTibet ?\nL O D\tGYE aG",
+  "question": "By what name the river Brahmaputra is known in Tibet ? L O D GYE aG",
   "options": {
    "A": "Lohit / c",
    "B": "Subansiri / a",
@@ -1554,7 +1563,8 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "math"
+   "math",
+   "low_confidence"
   ],
   "images": [
    "images/Forest-Guard-2021-Paper/q050.webp"
@@ -1568,11 +1578,11 @@
   "paper": "Paper",
   "q_no": 51,
   "context": null,
-  "question": "In which year was the capital of Assam shifted from\nShillong to Dispur ?",
+  "question": "In which year was the capital of Assam shifted from Shillong to Dispur ?",
   "options": {
    "A": "1972",
    "B": "1973√",
-   "C": "1974 www..com",
+   "C": "1974",
    "D": "1975"
   },
   "answer": "B",
@@ -1635,12 +1645,12 @@
   "paper": "Paper",
   "q_no": 53,
   "context": null,
-  "question": "Which one of the following is the Capital city of\nBhutan ?",
+  "question": "Which one of the following is the Capital city of Bhutan ?",
   "options": {
    "A": "Hamilton /",
    "B": "Thimphu /",
    "C": "Dhaka / GTT",
-   "D": "www..com Canberra / (d("
+   "D": "Canberra / (d("
   },
   "answer": "B",
   "answer_text": null,
@@ -1664,7 +1674,7 @@
   "paper": "Paper",
   "q_no": 54,
   "context": null,
-  "question": "Who is the author of the book \"India Wins\nFreedom\"?",
+  "question": "Who is the author of the book \"India Wins Freedom\"?",
   "options": {
    "A": "JawaharalNeh /s",
    "B": "Maulan Abdul KalamAz / (",
@@ -1682,8 +1692,12 @@
   "subject": "",
   "topic": "",
   "subtopic": "",
-  "flags": [],
-  "images": [],
+  "flags": [
+   "low_confidence"
+  ],
+  "images": [
+   "images/Forest-Guard-2021-Paper/q054.webp"
+  ],
   "in_site": true
  },
  {
@@ -1693,7 +1707,7 @@
   "paper": "Paper",
   "q_no": 55,
   "context": null,
-  "question": "Who can initiate impeachment proceedings against\nthe president of India ?\nCO\tTF\tG\nPT?\nwww..com",
+  "question": "Who can initiate impeachment proceedings against the president of India ? CO TF G PT?",
   "options": {
    "A": "OnlyLoksabha /",
    "B": "RajyaSabha / aToiXeT",
@@ -1711,8 +1725,13 @@
   "subject": "",
   "topic": "",
   "subtopic": "",
-  "flags": [],
-  "images": [],
+  "flags": [
+   "low_confidence"
+  ],
+  "images": [
+   "images/Forest-Guard-2021-Paper/q055.webp",
+   "images/Forest-Guard-2021-Paper/q055-1.webp"
+  ],
   "in_site": true
  },
  {
@@ -1722,7 +1741,7 @@
   "paper": "Paper",
   "q_no": 56,
   "context": null,
-  "question": "Total number of United Nations Security Council\nmembers is_.",
+  "question": "Total number of United Nations Security Council members is_.",
   "options": {
    "A": "5",
    "B": "10",
@@ -1755,12 +1774,12 @@
   "paper": "Paper",
   "q_no": 57,
   "context": null,
-  "question": "Which is the lightest Gas ?\nwww..com\n\nXanon / (o\nHelium /\n(C)Hydrogen / zT(\nRadon /",
+  "question": "Which is the lightest Gas ?",
   "options": {
-   "A": "",
-   "B": "",
-   "C": "",
-   "D": ""
+   "A": "Xanon / (o",
+   "B": "Helium /",
+   "C": "Hydrogen / zT(",
+   "D": "Radon /"
   },
   "answer": null,
   "answer_text": null,
@@ -1773,14 +1792,8 @@
   "subject": "",
   "topic": "",
   "subtopic": "",
-  "flags": [
-   "options_incomplete",
-   "options_repeat"
-  ],
-  "images": [
-   "images/Forest-Guard-2021-Paper/q057.webp",
-   "images/Forest-Guard-2021-Paper/q057-1.webp"
-  ],
+  "flags": [],
+  "images": [],
   "in_site": true
  },
  {
@@ -1808,8 +1821,12 @@
   "subject": "",
   "topic": "",
   "subtopic": "",
-  "flags": [],
-  "images": [],
+  "flags": [
+   "low_confidence"
+  ],
+  "images": [
+   "images/Forest-Guard-2021-Paper/q058.webp"
+  ],
   "in_site": true
  },
  {
@@ -1819,12 +1836,12 @@
   "paper": "Paper",
   "q_no": 59,
   "context": null,
-  "question": "When do we observe National Consumers' Day ?\na\t?",
+  "question": "When do we observe National Consumers' Day ?\na ?",
   "options": {
    "A": "28 / 28(",
    "B": "December24 / 24 fu(6",
    "C": "December 31 / 31 f(4",
-   "D": "www..com December 20 / 20"
+   "D": "December 20 / 20"
   },
   "answer": "B",
   "answer_text": null,
@@ -1848,7 +1865,7 @@
   "paper": "Paper",
   "q_no": 60,
   "context": null,
-  "question": "Who is the only Indian recipient of an Oscar Award\nfor lifetime achievement in the field of cinema ?",
+  "question": "Who is the only Indian recipient of an Oscar Award for lifetime achievement in the field of cinema ?",
   "options": {
    "A": "DevAnand / (",
    "B": "Satyajit Roy /",
@@ -1882,7 +1899,7 @@
    "A": "22November /22S",
    "B": "22December / 22 f(",
    "C": "23 January / 23 31TqST2",
-   "D": "21 December / 21 f(√ www..com"
+   "D": "21 December / 21 f(√"
   },
   "answer": "B",
   "answer_text": null,
@@ -1899,8 +1916,7 @@
    "math"
   ],
   "images": [
-   "images/Forest-Guard-2021-Paper/q061.webp",
-   "images/Forest-Guard-2021-Paper/q061-1.webp"
+   "images/Forest-Guard-2021-Paper/q061.webp"
   ],
   "in_site": true
  },
@@ -1944,12 +1960,12 @@
   "paper": "Paper",
   "q_no": 63,
   "context": null,
-  "question": "Which planet has the maximum number of satellites\n?",
+  "question": "Which planet has the maximum number of satellites ?",
   "options": {
    "A": "Neptune /",
    "B": "Venus /",
    "C": "Saturn /",
-   "D": "Earth / www..com"
+   "D": "Earth /"
   },
   "answer": "C",
   "answer_text": null,
@@ -2002,12 +2018,12 @@
   "paper": "Paper",
   "q_no": 65,
   "context": null,
-  "question": "Who introduced the first rupee in India ?\nSher Shah Suri / (T\n(B)Akbar/\nTheBritish Government /\nBabur / T",
+  "question": "Who introduced the first rupee in India ?",
   "options": {
-   "A": "",
-   "B": "",
-   "C": "",
-   "D": ""
+   "A": "Sher Shah Suri / (T",
+   "B": "Akbar/",
+   "C": "TheBritish Government /",
+   "D": "Babur / T"
   },
   "answer": null,
   "answer_text": null,
@@ -2020,13 +2036,8 @@
   "subject": "",
   "topic": "",
   "subtopic": "",
-  "flags": [
-   "options_incomplete",
-   "options_repeat"
-  ],
-  "images": [
-   "images/Forest-Guard-2021-Paper/q065.webp"
-  ],
+  "flags": [],
+  "images": [],
   "in_site": true
  },
  {
@@ -2036,7 +2047,7 @@
   "paper": "Paper",
   "q_no": 66,
   "context": null,
-  "question": "Which river in India is known as 'Bengal's of\nsorrow?",
+  "question": "Which river in India is known as 'Bengal's of sorrow?",
   "options": {
    "A": "Hooghly /",
    "B": "Damodar /TaTA",
@@ -2065,7 +2076,7 @@
   "paper": "Paper",
   "q_no": 67,
   "context": null,
-  "question": "The classical dance form kathak originated in which\nIndian States ?",
+  "question": "The classical dance form kathak originated in which Indian States ?",
   "options": {
    "A": "UttarPradesh /34 (",
    "B": "Rajasthan /TTT",
@@ -2094,12 +2105,12 @@
   "paper": "Paper",
   "q_no": 68,
   "context": null,
-  "question": "Which Sikh Guru compiled Shri Guru Granth Sahib\n?\nwww..com\n\nGuRamas / T\nGuru Arjun Dev / 3 (√\n(C)Guru TegBahadur / 3TT TT\nGuru Nanak Dev / 3T",
+  "question": "Which Sikh Guru compiled Shri Guru Granth Sahib ?",
   "options": {
-   "A": "",
-   "B": "",
-   "C": "",
-   "D": ""
+   "A": "GuRamas / T",
+   "B": "Guru Arjun Dev / 3 (√",
+   "C": "Guru TegBahadur / 3TT TT",
+   "D": "Guru Nanak Dev / 3T"
   },
   "answer": null,
   "answer_text": null,
@@ -2113,9 +2124,8 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete",
-   "options_repeat",
-   "math"
+   "math",
+   "low_confidence"
   ],
   "images": [
    "images/Forest-Guard-2021-Paper/q068.webp",
@@ -2164,7 +2174,7 @@
    "A": "Dehradun /T",
    "B": "Bhopal /",
    "C": "Agartala /",
-   "D": "Lucknow / www..com"
+   "D": "Lucknow /"
   },
   "answer": "A",
   "answer_text": null,
@@ -2188,12 +2198,12 @@
   "paper": "Paper",
   "q_no": 71,
   "context": null,
-  "question": "Choose the number which is different from the other three.\n11\n13\n15√",
+  "question": "Choose the number which is different from the other three.\n(A) 11 (B 13\n(C) 15√\n() 17 72.\n(A) 10\n(B) 11√\n(C) 15\n(D 16\n73.\n(A) 37\n(B) 49√\nD154 74.\n(A) 140 B 240\nC360\n(D 481√\n75.",
   "options": {
-   "A": "",
-   "B": "",
-   "C": "",
-   "D": ""
+   "A": "3",
+   "B": "87",
+   "C": "27",
+   "D": "29√"
   },
   "answer": null,
   "answer_text": null,
@@ -2207,12 +2217,11 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete",
-   "options_repeat",
    "math"
   ],
   "images": [
-   "images/Forest-Guard-2021-Paper/q071.webp"
+   "images/Forest-Guard-2021-Paper/q071.webp",
+   "images/Forest-Guard-2021-Paper/q071-1.webp"
   ],
   "in_site": true
  },
@@ -2313,7 +2322,8 @@
   "subtopic": "",
   "flags": [
    "question_short",
-   "math"
+   "math",
+   "match_unverified"
   ],
   "images": [
    "images/Forest-Guard-2021-Paper/q074.webp"
@@ -2361,7 +2371,7 @@
   "paper": "Paper",
   "q_no": 76,
   "context": null,
-  "question": "If the cost of 10 pens is 100 rupees, then what is the price of\n5 pens ?\n10\t100\t(5\n?\nwww..com",
+  "question": "If the cost of 10 pens is 100 rupees, then what is the price of 5 pens ? 10 100 (5 ?",
   "options": {
    "A": "30",
    "B": "40",
@@ -2395,12 +2405,12 @@
   "paper": "Paper",
   "q_no": 77,
   "context": null,
-  "question": "If the cost of potato in the market is 7 30 per kg, what will be\nthe cost of 5 kg of potato ?\n30\t5",
+  "question": "If the cost of potato in the market is 7 30 per kg, what will be the cost of 5 kg of potato ? 30 5\n(A) 150 rupees / 150\n(B) 140 rupees / 140\n(C) 35 rupees / 35\n(D) 345 rupees / 345 Simply and choose the correct answer from below : :\n78.3+7-3×5+5\n(A) 25\n(B) 10\n(C) 8\n(D) 0√\n79.35-6+15÷5\n(A) 57\n(B) 32√\n(C) 47\n(D) 33 80.5-3×2-(3+4)+17",
   "options": {
-   "A": "150 rupees / 150",
-   "B": "140 rupees / 140",
-   "C": "35 rupees / 35",
-   "D": "345 rupees / 345 Simply and choose the correct answer from below : :"
+   "A": "56",
+   "B": "87",
+   "C": "13",
+   "D": "9√"
   },
   "answer": "A",
   "answer_text": null,
@@ -2413,8 +2423,13 @@
   "subject": "",
   "topic": "",
   "subtopic": "",
-  "flags": [],
-  "images": [],
+  "flags": [
+   "math"
+  ],
+  "images": [
+   "images/Forest-Guard-2021-Paper/q077.webp",
+   "images/Forest-Guard-2021-Paper/q077-1.webp"
+  ],
   "in_site": true
  },
  {
@@ -2560,12 +2575,12 @@
   "paper": "Paper",
   "q_no": 82,
   "context": null,
-  "question": "3, 5, 7, _, 11, 13\n6 (∀\n15\n10\n3\nwww..com",
+  "question": "3, 5, 7, _, 11, 13",
   "options": {
-   "A": "",
-   "B": "",
-   "C": "",
-   "D": ""
+   "A": "6 (∀",
+   "B": "15",
+   "C": "10",
+   "D": "3"
   },
   "answer": null,
   "answer_text": null,
@@ -2579,14 +2594,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete",
-   "options_repeat",
    "symbols"
   ],
-  "images": [
-   "images/Forest-Guard-2021-Paper/q082.webp",
-   "images/Forest-Guard-2021-Paper/q082-1.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -2599,9 +2609,9 @@
   "question": "8, 27, 64, _, 216, 343",
   "options": {
    "A": "78",
-   "B": "B125√",
+   "B": "125√",
    "C": "97",
-   "D": "66"
+   "D": "66 (a)"
   },
   "answer": "B",
   "answer_text": null,
@@ -2629,12 +2639,12 @@
   "paper": "Paper",
   "q_no": 84,
   "context": null,
-  "question": "2, 5, 7, _, 13, 17\n6 (∀)\n10\n11√\n12",
+  "question": "2, 5, 7, _, 13, 17",
   "options": {
-   "A": "",
-   "B": "",
-   "C": "",
-   "D": ""
+   "A": "6 (∀)",
+   "B": "10",
+   "C": "11√",
+   "D": "12"
   },
   "answer": null,
   "answer_text": null,
@@ -2648,10 +2658,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete",
-   "options_repeat",
    "symbols",
-   "math"
+   "math",
+   "low_confidence"
   ],
   "images": [
    "images/Forest-Guard-2021-Paper/q084.webp"
@@ -2665,12 +2674,12 @@
   "paper": "Paper",
   "q_no": 85,
   "context": null,
-  "question": "A, B, D, G,....",
+  "question": "A, B, D, G, ....",
   "options": {
    "A": "M",
    "B": "L",
    "C": "K√",
-   "D": "H www..com"
+   "D": "H"
   },
   "answer": "C",
   "answer_text": null,
@@ -2687,8 +2696,7 @@
    "math"
   ],
   "images": [
-   "images/Forest-Guard-2021-Paper/q085.webp",
-   "images/Forest-Guard-2021-Paper/q085-1.webp"
+   "images/Forest-Guard-2021-Paper/q085.webp"
   ],
   "in_site": true
  },
@@ -2732,7 +2740,7 @@
   "paper": "Paper",
   "q_no": 87,
   "context": null,
-  "question": "If PINK is coded as 1691411, then RED will be coded as _.\n1691411",
+  "question": "If PINK is coded as 1691411, then RED will be coded as _. 1691411",
   "options": {
    "A": "1963",
    "B": "1854√",
@@ -2765,12 +2773,12 @@
   "paper": "Paper",
   "q_no": 88,
   "context": null,
-  "question": "From the given words, select the word which cannot be\nformed using the letters of the given word.\nJAUNTILY\nwww..com\n\nNEATLYV\n(B)AUNTY\nJAUNT\n(DUNITY",
+  "question": "From the given words, select the word which cannot be formed using the letters of the given word.\nJAUNTILY",
   "options": {
-   "A": "",
-   "B": "",
-   "C": "",
-   "D": ""
+   "A": "NEATLYV",
+   "B": "AUNTY",
+   "C": "JAUNT",
+   "D": "UNITY"
   },
   "answer": null,
   "answer_text": null,
@@ -2783,14 +2791,8 @@
   "subject": "",
   "topic": "",
   "subtopic": "",
-  "flags": [
-   "options_incomplete",
-   "options_repeat"
-  ],
-  "images": [
-   "images/Forest-Guard-2021-Paper/q088.webp",
-   "images/Forest-Guard-2021-Paper/q088-1.webp"
-  ],
+  "flags": [],
+  "images": [],
   "in_site": true
  },
  {
@@ -2800,12 +2802,12 @@
   "paper": "Paper",
   "q_no": 89,
   "context": null,
-  "question": "Which one of the following numbers is a perfect\nsquare ?\nOC\t(G\t?",
+  "question": "Which one of the following numbers is a perfect square ?\nOC (G ?",
   "options": {
    "A": "27",
    "B": "64√",
-   "C": "109",
-   "D": "55"
+   "C": "C109",
+   "D": "D55"
   },
   "answer": "B",
   "answer_text": null,
@@ -2819,7 +2821,8 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "math"
+   "math",
+   "low_confidence"
   ],
   "images": [
    "images/Forest-Guard-2021-Paper/q089.webp"
@@ -2833,12 +2836,12 @@
   "paper": "Paper",
   "q_no": 90,
   "context": null,
-  "question": "A train is moving at a uniform speed of 90 km/hour.\nHow far will it travel in 40minutes ?\nwww..com",
+  "question": "A train is moving at a uniform speed of 90 km/hour. How far will it travel in 40minutes ?\n(A)20km / 20",
   "options": {
-   "A": "20km / 20",
-   "B": "30 km / 30",
-   "C": "60km / 60",
-   "D": "120 km / 120 Choose the correct synonyms:"
+   "A": "30 km / 30",
+   "B": "60km / 60",
+   "C": "120 km / 120",
+   "D": "Choose the correct synonyms:"
   },
   "answer": "C",
   "answer_text": null,
@@ -2851,8 +2854,13 @@
   "subject": "",
   "topic": "",
   "subtopic": "",
-  "flags": [],
-  "images": [],
+  "flags": [
+   "match_unverified"
+  ],
+  "images": [
+   "images/Forest-Guard-2021-Paper/q090.webp",
+   "images/Forest-Guard-2021-Paper/q090-1.webp"
+  ],
   "in_site": true
  },
  {
@@ -2896,12 +2904,12 @@
   "paper": "Paper",
   "q_no": 92,
   "context": null,
-  "question": "Fatal\nwww..com\n\n()Terrible\n(BDeadly√\n(C)Poisonous\nDWrong",
+  "question": "Fatal",
   "options": {
-   "A": "",
-   "B": "",
-   "C": "",
-   "D": ""
+   "A": "Terrible",
+   "B": "Deadly√",
+   "C": "Poisonous",
+   "D": "DWrong"
   },
   "answer": null,
   "answer_text": null,
@@ -2915,8 +2923,7 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete",
-   "options_repeat",
+   "question_short",
    "math"
   ],
   "images": [
@@ -2932,12 +2939,12 @@
   "paper": "Paper",
   "q_no": 93,
   "context": null,
-  "question": "Good",
+  "question": "Good\n(A) acceptable√",
   "options": {
-   "A": "acceptable√",
-   "B": "Bbad",
-   "C": "Cpoor",
-   "D": "weak Choose the correct antonyms:"
+   "A": "Bbad",
+   "B": "Cpoor",
+   "C": "weak",
+   "D": "Choose the correct antonyms:"
   },
   "answer": "A",
   "answer_text": null,
@@ -2951,8 +2958,8 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "question_short",
-   "math"
+   "math",
+   "match_unverified"
   ],
   "images": [
    "images/Forest-Guard-2021-Paper/q093.webp"
@@ -2966,12 +2973,12 @@
   "paper": "Paper",
   "q_no": 94,
   "context": null,
-  "question": "Confess\n(A)Deny√\n(BRefuse\nwww..com\n\nContest\nContend",
+  "question": "Confess",
   "options": {
-   "A": "",
-   "B": "",
-   "C": "",
-   "D": ""
+   "A": "Deny√",
+   "B": "Refuse",
+   "C": "Contest",
+   "D": "Contend"
   },
   "answer": null,
   "answer_text": null,
@@ -2985,8 +2992,7 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete",
-   "options_repeat",
+   "question_short",
    "math"
   ],
   "images": [
@@ -3002,12 +3008,12 @@
   "paper": "Paper",
   "q_no": 95,
   "context": null,
-  "question": "Opportunity\nProper time\nHigh time\n(C)Improper time\n(D)Misfortune√\nChoose the correct word :",
+  "question": "Opportunity\n(A) Proper time",
   "options": {
-   "A": "",
-   "B": "",
-   "C": "",
-   "D": ""
+   "A": "High time",
+   "B": "Improper time",
+   "C": "Misfortune√",
+   "D": "Choose the correct word :"
   },
   "answer": null,
   "answer_text": null,
@@ -3021,9 +3027,8 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete",
-   "options_repeat",
-   "math"
+   "math",
+   "match_unverified"
   ],
   "images": [
    "images/Forest-Guard-2021-Paper/q095.webp"
@@ -3040,7 +3045,7 @@
   "question": "We _ love our country.",
   "options": {
    "A": "Must",
-   "B": "Ought to www..com",
+   "B": "Ought to",
    "C": "should√",
    "D": "None of these"
   },
@@ -3071,12 +3076,12 @@
   "paper": "Paper",
   "q_no": 97,
   "context": null,
-  "question": "He is an\tman\npoob (∀)\nbad\nhonest\nDtall",
+  "question": "He is an man",
   "options": {
-   "A": "",
-   "B": "",
-   "C": "",
-   "D": ""
+   "A": "poob (∀)",
+   "B": "bad",
+   "C": "honest",
+   "D": "Dtall"
   },
   "answer": null,
   "answer_text": null,
@@ -3090,13 +3095,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete",
-   "options_repeat",
    "symbols"
   ],
-  "images": [
-   "images/Forest-Guard-2021-Paper/q097.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -3110,7 +3111,7 @@
   "options": {
    "A": "A",
    "B": "An√",
-   "C": "The www..com",
+   "C": "The",
    "D": "None of these"
   },
   "answer": "B",
@@ -3173,12 +3174,12 @@
   "paper": "Paper",
   "q_no": 100,
   "context": null,
-  "question": "Sita __ marry next month.\n()will√\nmight\ncan\nnone of these\nwww..com",
+  "question": "Sita __ marry next month.",
   "options": {
-   "A": "",
-   "B": "",
-   "C": "",
-   "D": ""
+   "A": "will√",
+   "B": "might",
+   "C": "can",
+   "D": "none of these"
   },
   "answer": null,
   "answer_text": null,
@@ -3192,8 +3193,6 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete",
-   "options_repeat",
    "math"
   ],
   "images": [

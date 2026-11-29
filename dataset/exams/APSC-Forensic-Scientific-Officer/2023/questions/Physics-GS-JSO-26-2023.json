@@ -1,17 +1,45 @@
 [
  {
+  "id": "APSC-Forensic-Scientific-Officer-2023-Physics-GS-JSO-26-2023-Q001",
+  "exam": "APSC-Forensic-Scientific-Officer",
+  "cycle": "2023",
+  "paper": "Physics-GS-JSO-26-2023",
+  "q_no": 1,
+  "context": null,
+  "question": "A star A is observed to emit a peak intensity of radiation in the infrared region of the electromagnetic spectrum, while another star B peaks in the ultraviolet region. Based on Wien's displacement law,\nwhich of the following statements is true about their temperatures?\n(A) Star A has higher temperature than star B.\n(B) Star B has higher temperature than star A.\ndetermined from this infor-mation alone. ()The color of the peak radiation is not related to the star's temperature according to Wien's law.",
+  "options": {},
+  "answer": "B",
+  "answer_text": null,
+  "answer_note": null,
+  "answer_source": "official_provisional_key",
+  "has_visual": false,
+  "text_source": "ocr",
+  "page": 2,
+  "series": "A",
+  "subject": "",
+  "topic": "",
+  "subtopic": "",
+  "flags": [
+   "options_incomplete"
+  ],
+  "images": [
+   "images/APSC-Forensic-Scientific-Officer-2023-Physics-GS-JSO-26-2023/q001.webp"
+  ],
+  "in_site": true
+ },
+ {
   "id": "APSC-Forensic-Scientific-Officer-2023-Physics-GS-JSO-26-2023-Q002",
   "exam": "APSC-Forensic-Scientific-Officer",
   "cycle": "2023",
   "paper": "Physics-GS-JSO-26-2023",
   "q_no": 2,
   "context": null,
-  "question": "A paramagnetic material exhibits a\nweak attraction to an external\nmagnetic field. When this material is\nbrought into contact with a heat\nreservoir at a very low temperature\n(Tcold), it undergoes a spontaneous\nmagnetization process. Which of the\nfollowing statements about the\nentropy (S) of the system and the\nsurroundings is true?",
+  "question": "A paramagnetic material exhibits a weak attraction to an external magnetic field. When this material is brought into contact with a heat reservoir at a very low temperature (Tcold), it undergoes a spontaneous magnetization process. Which of the following statements about the entropy (S) of the system and the surroundings is true?\n(A) The entropy (S) of the system decreases and the entropy (S) of the surroundings increases. (Violates the second law)",
   "options": {
-   "A": "The entropy (S) of the system decreases and the entropy (S) of the surroundings increases. (Violates the second law)",
-   "B": "The entropy (S) of the system increases and the entropy (S) of the surroundings remains con- stant. (Entropy can't stay con- stant in irreversible processes)",
-   "C": "The entropy (S) of the system decreases and the entropy (S) of the surroundings decreases. (Violates the second law)",
-   "D": "The entropy (S) of the system increases, and the entropy (S) of the surroundings also increases. (Consistent with the second law) JSOMFL/PHY/24/63-A 2"
+   "A": "The entropy (S) of the system increases and the entropy (S) of the surroundings remains con-stant. (Entropy can't stay con-stant in irreversible processes)",
+   "B": "The entropy (S) of the system decreases and the entropy (S) of the surroundings decreases. (Violates the second law)",
+   "C": "The entropy (S) of the system increases, and the entropy (S) of the surroundings also increases.",
+   "D": "onsistent with the second law)"
   },
   "answer": "D",
   "answer_text": null,
@@ -35,12 +63,12 @@
   "paper": "Physics-GS-JSO-26-2023",
   "q_no": 3,
   "context": null,
-  "question": "All questions carry equal marks.\nThe Answer-Sheet should be submitted to the Invigilator.\nDirections for giving the answers : Directions for answering questions have already been issued to the respective\ncandidates in the Instructions for marking in the OMR Answer-Sheet' along with the Admit Card and Specimen\nCopy of the OMR Answer-Sheet.\nExample:\nSuppose the following question is asked :\nThe capital of Bangladesh is\n(Chennai\n(London\nDhaka\nDhubri\tSEAL\nYou will have four alternatives in the Answer-Sheet for your response corresponding to each question of the\nTest Booklet as below :\nIn the above illustration, if your chosen response is alternative (C), i.e., Dhaka, then the same should be marked\non the Answer-Sheet by blackening the relevant circle with a Black/Blue ballpoint pen only as below :",
+  "question": "A car is travelling at a constant speed of 20 m/s on a circular track with a radius of 100m. What is the magnitude of the centripetal acceleration experienced by the car?",
   "options": {
-   "A": "",
-   "B": "",
-   "C": "",
-   "D": ""
+   "A": "2 m/s2",
+   "B": "4 m/s2",
+   "C": "6 m/s2",
+   "D": "8 m/s2"
   },
   "answer": "B",
   "answer_text": null,
@@ -48,18 +76,13 @@
   "answer_source": "official_provisional_key",
   "has_visual": false,
   "text_source": "ocr",
-  "page": 1,
+  "page": 2,
   "series": "A",
   "subject": "",
   "topic": "",
   "subtopic": "",
-  "flags": [
-   "options_incomplete",
-   "options_repeat"
-  ],
-  "images": [
-   "images/APSC-Forensic-Scientific-Officer-2023-Physics-GS-JSO-26-2023/q003.webp"
-  ],
+  "flags": [],
+  "images": [],
   "in_site": true
  },
  {
@@ -69,7 +92,7 @@
   "paper": "Physics-GS-JSO-26-2023",
   "q_no": 4,
   "context": null,
-  "question": "Which of the following statements is\nfalse about the first law of thermo-\ndynamics?",
+  "question": "Which of the following statements is false about the first law of thermo-dynamics?",
   "options": {
    "A": "It is a statement of conservation of energy.",
    "B": "It implies that the heat and work are equivalent.",
@@ -98,7 +121,7 @@
   "paper": "Physics-GS-JSO-26-2023",
   "q_no": 5,
   "context": null,
-  "question": "A wave packet is composed of\nmultiple waves with slightly different\nfrequencies travelling in the same\ndirection. The group velocity of the\nwave packet is always greater than\nthe phase velocity of the individual\nwaves within the packet. Which of\nthe following is true regarding this\nstatement?",
+  "question": "A wave packet is composed of multiple waves with slightly different frequencies travelling in the same direction. The group velocity of the wave packet is always greater than the phase velocity of the individual waves within the packet. Which of the following is true regarding this statement?",
   "options": {
    "A": "This statement is always true",
    "B": "This statement is only true for dispersive media",
@@ -127,7 +150,7 @@
   "paper": "Physics-GS-JSO-26-2023",
   "q_no": 6,
   "context": null,
-  "question": "Geophysicists use sound waves to\nprobe the Earth's interior. The speed\nof sound waves can vary depending\non the material properties of\ndifferent layers within the Earth.\nHow can analyzing the variations in\nsound speed help us to understand\nthe Earth's internal structure?",
+  "question": "Geophysicists use sound waves to probe the Earth's interior. The speed of sound waves can vary depending on the material properties of different layers within the Earth. How can analyzing the variations in sound speed help us to understand the Earth's internal structure?",
   "options": {
    "A": "Higher sound speed indicates the presence of denser materials like iron",
    "B": "Lower sound speed indicates the presence of less dense materials like the crust",
@@ -156,12 +179,12 @@
   "paper": "Physics-GS-JSO-26-2023",
   "q_no": 7,
   "context": null,
-  "question": "A strong wind is blowing from left to\nright. A boat is anchored in the\nwater and the wind pushes against\nthe boat's sail. The boat remains\nstationary. Which of the following\nbest explains why the boat does not\nmove?",
+  "question": "A strong wind is blowing from left to right. A boat is anchored in the water and the wind pushes against the boat's sail. The boat remains stationary. Which of the following best explains why the boat does not move?",
   "options": {
    "A": "The force of the wind is balanced by the normal force of the water",
    "B": "The force of the wind is cancelled out by the boat's inertia",
    "C": "There is an equal and opposite reaction force from the water on the boat",
-   "D": "Since the boat is anchored, it is not subject to Newton's laws of motion JSOMFL/PHY/24/63-A 3"
+   "D": "Since the boat is anchored, it is not subject to Newton's laws of motion"
   },
   "answer": "C",
   "answer_text": null,
@@ -185,7 +208,7 @@
   "paper": "Physics-GS-JSO-26-2023",
   "q_no": 8,
   "context": null,
-  "question": "In an inelastic collision between two\nparticles of different masses, where\none particle is initially at rest and\nthe other particle is moving toward\nit, which of the following statements\nis true if the particles stick together\nafter the collision?",
+  "question": "In an inelastic collision between two particles of different masses, where one particle is initially at rest and the other particle is moving toward it, which of the following statements is true if the particles stick together after the collision?",
   "options": {
    "A": "The final kinetic energy of the combined system is equal to the initial kinetic energy of the moving particle.",
    "B": "The final kinetic energy of the combined system is greater than the initial kinetic energy of the moving particle.",
@@ -214,12 +237,12 @@
   "paper": "Physics-GS-JSO-26-2023",
   "q_no": 9,
   "context": null,
-  "question": "of the candidate inside the Examination Hall/Room, even if on off mode, shall be liable for confiscation.\nNo candidate shall have in his/her possession inside the Examination Hall/Room any book, notebook or loose",
+  "question": "Which of the following statements is true about Carnot cycle?",
   "options": {
-   "A": "",
-   "B": "",
-   "C": "",
-   "D": ""
+   "A": "It is a reversible cycle operating between two heat reservoirs.",
+   "B": "It is the most efficient cycle for converting heat into work.",
+   "C": "It is the only cycle that can convert heat into work.",
+   "D": "oth (A) and (B)are correct"
   },
   "answer": "D",
   "answer_text": null,
@@ -227,18 +250,13 @@
   "answer_source": "official_provisional_key",
   "has_visual": false,
   "text_source": "ocr",
-  "page": 1,
+  "page": 3,
   "series": "A",
   "subject": "",
   "topic": "",
   "subtopic": "",
-  "flags": [
-   "options_incomplete",
-   "options_repeat"
-  ],
-  "images": [
-   "images/APSC-Forensic-Scientific-Officer-2023-Physics-GS-JSO-26-2023/q009.webp"
-  ],
+  "flags": [],
+  "images": [],
   "in_site": true
  },
  {
@@ -248,7 +266,7 @@
   "paper": "Physics-GS-JSO-26-2023",
   "q_no": 10,
   "context": null,
-  "question": "In a transverse wave, the particles of\nthe medium oscillate in a direction",
+  "question": "In a transverse wave, the particles of the medium oscillate in a direction",
   "options": {
    "A": "parallel to the direction of wave propagation",
    "B": "perpendicular to the direction of wave propagation",
@@ -277,12 +295,12 @@
   "paper": "Physics-GS-JSO-26-2023",
   "q_no": 11,
   "context": null,
-  "question": "to obtain irregular assistance of any kind.",
+  "question": "Name the database which has all the informations related to the tool marks imaging.",
   "options": {
-   "A": "",
-   "B": "",
-   "C": "",
-   "D": ""
+   "A": "TRAX",
+   "B": "GRIM",
+   "C": "SICAR",
+   "D": "CAFSS"
   },
   "answer": "A",
   "answer_text": null,
@@ -290,18 +308,13 @@
   "answer_source": "official_provisional_key",
   "has_visual": false,
   "text_source": "ocr",
-  "page": 1,
+  "page": 4,
   "series": "A",
   "subject": "",
   "topic": "",
   "subtopic": "",
-  "flags": [
-   "options_incomplete",
-   "options_repeat"
-  ],
-  "images": [
-   "images/APSC-Forensic-Scientific-Officer-2023-Physics-GS-JSO-26-2023/q011.webp"
-  ],
+  "flags": [],
+  "images": [],
   "in_site": true
  },
  {
@@ -311,12 +324,12 @@
   "paper": "Physics-GS-JSO-26-2023",
   "q_no": 12,
   "context": null,
-  "question": "In forensic analysis, if the odds\nagainst the crime scene paint\noriginating from another randomly\nchosen vehicle are approximately 1\nto 33000, what is the most accurate\ninterpretation of this statistical\nrelationship?",
+  "question": "In forensic analysis, if the odds against the crime scene paint originating from another randomly chosen vehicle are approximately 1 to 33000, what is the most accurate interpretation of this statistical relationship?",
   "options": {
    "A": "The evidence suggests a weak link between the suspect sample and the reference sample",
    "B": "The statistical information is inconclusive and does not provide meaningful insights",
    "C": "There is a moderate probability that the crime scene paint originated from another randomly chosen vehicle",
-   "D": "A strong link is indicated, suggesting that the crime scene paint is highly likely to originate from the same source as the reference sample JSOMFL/PHY/24/63-A 4"
+   "D": "A strong link is indicated, suggesting that the crime scene paint is highly likely to originate from the same source as the reference sample"
   },
   "answer": "D",
   "answer_text": null,
@@ -339,13 +352,13 @@
   "cycle": "2023",
   "paper": "Physics-GS-JSO-26-2023",
   "q_no": 13,
-  "context": "direction. The group velocity of the\nwave packet is always greater than\nthe phase velocity of the individual\nwaves within the packet. Which of\nthe following is true regarding this\nstatement?\n(A) This statement is always true\n(B) This statement is only true for\ndispersive media\n(C) This statement is never true\n(D) The relationship between group\nand phase velocity depends on\nthe wavelength\n6. Geophysicists use sound waves to\nprobe the Earth's interior. The speed\nof sound waves can vary depending\non the material properties of\ndifferent layers within the Earth.\nHow can analyzing the variations in\nsound speed help us to understand\nthe Earth's internal structure?\n(A) Higher sound speed indicates\nthe presence of denser\nmaterials like iron\n(B) Lower sound speed indicates\nthe presence of less dense\nmaterials like the crust\n(C) Abrupt changes in sound\nspeed can indicate boundaries\nbetween different layers\n(D) All of the above are true\n7. A strong wind is blowing from left to\nright. A boat is anchored in the\nwater and the wind pushes against\nthe boat's sail. The boat remains\nstationary. Which of the following\nbest explains why the boat does not\nmove?\n(A) The force of the wind is\nbalanced by the normal force of\nthe water\n(B) The force of the wind is\ncancelled out by the boat's\ninertia\n(C) There is an equal and opposite\nreaction force from the water on\nthe boat\n(D) Since the boat is anchored, it is\nnot subject to Newton's laws of\nmotion\nJSOMFL/PHY/24/63-A\n8. In an inelastic collision between two\nparticles of different masses, where\none particle is initially at rest and\nthe other particle is moving toward\nit, which of the following statements\nis true if the particles stick together\nafter the collision?\n(A) The final kinetic energy of the\ncombined system is equal to the\ninitial kinetic energy of the\nmoving particle.\n(B) The final kinetic energy of the\ncombined system is greater\nthan the initial kinetic energy of\nthe moving particle.\n(C) The final kinetic energy of the\ncombined system is less than\nthe initial kinetic energy of the\nmoving particle.\n(D) The final kinetic energy of the\ncombined system depends on\nthe ratio of the masses of the\ntwo particles.\n9. Which of the following statements is\ntrue about Carnot cycle?\n(A) It is a reversible cycle operating\nbetween two heat reservoirs.\n(B) It is the most efficient cycle for\nconverting heat into work.\n(C) It is the only cycle that can\nconvert heat into work.\n(B) oth (A) and (B)are correct\n10. In a transverse wave, the particles of\nthe medium oscillate in a direction\n(A) parallel to the direction of wave\npropagation\n(B) perpendicular to the direction of\nwave propagation\n(C) at an angle of 45 degrees to the\ndirection of wave propagation\n(D) randomly in any direction\n11. Name the database which has all\nthe informations related to the tool\nmarks imaging.\n(A) TRAX\n(B) GRIM\n(?) SICAR\nCAFSS\n12. In forensic analysis, if the odds\nagainst the crime scene paint\noriginating from another randomly\nchosen vehicle are approximately 1\nto 33000, what is the most accurate\ninterpretation of this statistical\nrelationship?\n(A) The evidence suggests a weak\nlink between the suspect\nsample and the reference\nsample\n(B) The statistical information is\ninconclusive and does not\nprovide meaningful insights\n(C) There is a moderate probability\nthat the crime scene paint\noriginated from another\nrandomly chosen vehicle\n(D) A strong link is indicated,\nsuggesting that the crime scene\npaint is highly likely to\noriginate from the same source\nas the reference sample\nJSOMFL/PHY/24/63-A",
-  "question": "fit.\nNo rough work is to be done on the OMR Answer-Sheet. You can do the rough work on the space provided in the\nTest Booklet.\nN.B. : There will be negative marking @ O·25 per 1 (one) mark against each wrong answer.\n/63-A\t[ No. of Questions : 100 (?)\n1. A star A is observed to emit a peak\nintensity of radiation in the infrared\nregion of the electromagnetic\nspectrum, while another star B\npeaks in the ultraviolet region.\nBased on Wien's displacement law,\nwhich of the following statements is\ntrue about their temperatures?\n(A) Star A has higher temperature\nthan star B.\n(B) Star B has higher temperature\nthan star A.\ndetermined from this infor-\nmation alone.\n()The color of the peak radiation\nis not related to the star's\ntemperature according to\nWien's law.\n2. A paramagnetic material exhibits a\nweak attraction to an external\nmagnetic field. When this material is\nbrought into contact with a heat\nreservoir at a very low temperature\n(Tcold), it undergoes a spontaneous\nmagnetization process. Which of the\nfollowing statements about the\nentropy (S) of the system and the\nsurroundings is true?\n(A) The entropy (S) of the system\ndecreases and the entropy (S)\nof the surroundings increases.\n(Violates the second law)\n(B) The entropy (S) of the system\nincreases and the entropy (S) of\nthe surroundings remains con-\nstant. (Entropy can't stay con-\nstant in irreversible processes)\n(C) The entropy (S) of the system\ndecreases and the entropy (S)\nof the surroundings decreases.\n(Violates the second law)\n(D) The entropy (S) of the system\nincreases, and the entropy (S) of\nthe surroundings also increases.\n(C) onsistent with the second law)\nJSOMFL/PHY/24/63-A\n3. A car is travelling at a constant\nspeed of 20 m/s on a circular track\nwith a radius of 100m. What is\nthe magnitude of the centripetal\nacceleration experienced by the car?\n(A) 2 m/s2\n(B) 4 m/s2\n(C) 6 m/s2\n()8 m/s2\n4. Which of the following statements is\nfalse about the first law of thermo-\ndynamics?",
+  "context": null,
+  "question": "Which category of features is computed from short frames of about 20 to 30 milliseconds in duration and describe the resonance properties of the supralaryngeal vocal tract?",
   "options": {
-   "A": "It is a statement of conservation of energy.",
-   "B": "It implies that the heat and work are equivalent.",
-   "C": "It states that the internal energy of an isolated system is constant.",
-   "D": "It implies that the perpetual motion machines are possible. 5. A wave packet is composed of multiple waves with slightly different frequencies travelling in the same"
+   "A": "Voice source features",
+   "B": "Spectro-temporal features",
+   "C": "Short-term spectral features",
+   "D": "Prosodic features"
   },
   "answer": "C",
   "answer_text": null,
@@ -353,23 +366,13 @@
   "answer_source": "official_provisional_key",
   "has_visual": false,
   "text_source": "ocr",
-  "page": 1,
+  "page": 4,
   "series": "A",
   "subject": "",
   "topic": "",
   "subtopic": "",
-  "flags": [
-   "possibly_merged"
-  ],
-  "images": [
-   "images/APSC-Forensic-Scientific-Officer-2023-Physics-GS-JSO-26-2023/q013.webp",
-   "images/APSC-Forensic-Scientific-Officer-2023-Physics-GS-JSO-26-2023/q013-1.webp",
-   "images/APSC-Forensic-Scientific-Officer-2023-Physics-GS-JSO-26-2023/q013-2.webp",
-   "images/APSC-Forensic-Scientific-Officer-2023-Physics-GS-JSO-26-2023/q013-3.webp",
-   "images/APSC-Forensic-Scientific-Officer-2023-Physics-GS-JSO-26-2023/q013-4.webp",
-   "images/APSC-Forensic-Scientific-Officer-2023-Physics-GS-JSO-26-2023/q013-5.webp",
-   "images/APSC-Forensic-Scientific-Officer-2023-Physics-GS-JSO-26-2023/q013-6.webp"
-  ],
+  "flags": [],
+  "images": [],
   "in_site": true
  },
  {
@@ -379,7 +382,7 @@
   "paper": "Physics-GS-JSO-26-2023",
   "q_no": 14,
   "context": null,
-  "question": "What is the purpose of a levelogram\nin audio analysis?",
+  "question": "What is the purpose of a levelogram in audio analysis?",
   "options": {
    "A": "To indicate morphed voice",
    "B": "To indicate center dynamics",
@@ -408,7 +411,7 @@
   "paper": "Physics-GS-JSO-26-2023",
   "q_no": 15,
   "context": null,
-  "question": "What is the purpose of shot\nidentification in the analysis of\nvideotape?",
+  "question": "What is the purpose of shot identification in the analysis of videotape?",
   "options": {
    "A": "To identify the location of shots",
    "B": "To observe observable distortions in video content",
@@ -437,12 +440,12 @@
   "paper": "Physics-GS-JSO-26-2023",
   "q_no": 16,
   "context": null,
-  "question": "How are intensity (I), amplitude (A),\nand frequency (F) related in the\ncontext of sound energy?\n$A)$ {2}= A^{2}+F^$\n2 = A{2F2$\n2 $A^2}$\n$F^\\2}$\n(2 =A{2 F2$",
+  "question": "How are intensity (I), amplitude (A), and frequency (F) related in the context of sound energy?",
   "options": {
-   "A": "",
-   "B": "",
-   "C": "",
-   "D": ""
+   "A": "$A)$ {2}= A^{2}+F^$",
+   "B": "2 = A{2F2$",
+   "C": "2 $A^2}$ $F^\\2}$",
+   "D": "2 =A{2 F2$"
   },
   "answer": "B",
   "answer_text": null,
@@ -456,10 +459,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete",
-   "options_repeat",
    "symbols",
-   "math"
+   "math",
+   "low_confidence"
   ],
   "images": [
    "images/APSC-Forensic-Scientific-Officer-2023-Physics-GS-JSO-26-2023/q016.webp"
@@ -473,12 +475,12 @@
   "paper": "Physics-GS-JSO-26-2023",
   "q_no": 17,
   "context": null,
-  "question": "First, complete closure of the\npassage of air at the same point in\nthe vocal tract, then the removal of\nthe closure, causing a sudden\nrelease of the blocked air with some\nexplosive noise is known as\nnasality\n(flow of speech\n()plosives formation\nspeech rate",
+  "question": "First, complete closure of the passage of air at the same point in the vocal tract, then the removal of the closure, causing a sudden release of the blocked air with some explosive noise is known as",
   "options": {
-   "A": "",
-   "B": "",
-   "C": "",
-   "D": ""
+   "A": "nasality",
+   "B": "flow of speech",
+   "C": "plosives formation",
+   "D": "speech rate"
   },
   "answer": "C",
   "answer_text": null,
@@ -491,13 +493,8 @@
   "subject": "",
   "topic": "",
   "subtopic": "",
-  "flags": [
-   "options_incomplete",
-   "options_repeat"
-  ],
-  "images": [
-   "images/APSC-Forensic-Scientific-Officer-2023-Physics-GS-JSO-26-2023/q017.webp"
-  ],
+  "flags": [],
+  "images": [],
   "in_site": true
  },
  {
@@ -507,12 +504,12 @@
   "paper": "Physics-GS-JSO-26-2023",
   "q_no": 18,
   "context": null,
-  "question": "How is the precision of the\nmeasurement expressed in the\nquantization process of digitization?",
+  "question": "How is the precision of the measurement expressed in the quantization process of digitization?",
   "options": {
    "A": "Sampling rate",
    "B": "Digital bits used for each sample",
    "C": "Analog bits used for each sample",
-   "D": "Time duration between samples JSOMFL/PHY/24/63-A"
+   "D": "Time duration between samples"
   },
   "answer": "B",
   "answer_text": null,
@@ -536,7 +533,7 @@
   "paper": "Physics-GS-JSO-26-2023",
   "q_no": 19,
   "context": null,
-  "question": "According to Nyquist theorem what\nshould be the sampling rate of a\nloss-less conversion of analog to\ndigital?",
+  "question": "According to Nyquist theorem what should be the sampling rate of a loss-less conversion of analog to digital?",
   "options": {
    "A": "Equal to the highest frequency of interest",
    "B": "Thrice the highest frequency of interest",
@@ -565,7 +562,7 @@
   "paper": "Physics-GS-JSO-26-2023",
   "q_no": 20,
   "context": null,
-  "question": "Which force, working in conjunction\nwith the Bernoulli effect, helps to\nclose the vocal folds for each cycle of\nvibration during phonation?",
+  "question": "Which force, working in conjunction with the Bernoulli effect, helps to close the vocal folds for each cycle of vibration during phonation?",
   "options": {
    "A": "Subglottal air pressure",
    "B": "Elastic recoil force",
@@ -594,7 +591,7 @@
   "paper": "Physics-GS-JSO-26-2023",
   "q_no": 21,
   "context": null,
-  "question": "Pairs of consonant sounds that differ\nonly with regard to their voicing\nclassification are known as",
+  "question": "Pairs of consonant sounds that differ only with regard to their voicing classification are known as",
   "options": {
    "A": "cognates",
    "B": "anti-resonance",
@@ -623,12 +620,12 @@
   "paper": "Physics-GS-JSO-26-2023",
   "q_no": 22,
   "context": null,
-  "question": "Which of the following is not a\nfeature considered in the quality of\nspeech?\nPronunciation\nRhythm\n. Pitch\nSpeech sounds like vowels and\nconsonants",
+  "question": "Which of the following is not a feature considered in the quality of speech?",
   "options": {
-   "A": "",
-   "B": "",
-   "C": "",
-   "D": ""
+   "A": "Pronunciation",
+   "B": "Rhythm",
+   "C": ". (C) Pitch",
+   "D": "Speech sounds like vowels and consonants"
   },
   "answer": "C",
   "answer_text": null,
@@ -641,13 +638,8 @@
   "subject": "",
   "topic": "",
   "subtopic": "",
-  "flags": [
-   "options_incomplete",
-   "options_repeat"
-  ],
-  "images": [
-   "images/APSC-Forensic-Scientific-Officer-2023-Physics-GS-JSO-26-2023/q022.webp"
-  ],
+  "flags": [],
+  "images": [],
   "in_site": true
  },
  {
@@ -657,12 +649,12 @@
   "paper": "Physics-GS-JSO-26-2023",
   "q_no": 23,
   "context": null,
-  "question": "What is the rule of thumb to\ncalculate the maximum altitude\nthat a bullet will reach when fired\nvertically into the air?",
+  "question": "What is the rule of thumb to calculate the maximum altitude that a bullet will reach when fired vertically into the air?",
   "options": {
    "A": "It will be approximately equal to the maximum horizontal range",
    "B": "It will be approximately half of the maximum horizontal range",
-   "C": "It will be approximately two- thirds of the maximum horizontal range",
-   "D": "It will be approximately three- fourths of the maximum horizontal range JSOMFL/PHY/24/63-A 6"
+   "C": "It will be approximately two-thirds of the maximum horizontal range",
+   "D": "It will be approximately three-fourths of the maximum horizontal range"
   },
   "answer": "C",
   "answer_text": null,
@@ -686,12 +678,12 @@
   "paper": "Physics-GS-JSO-26-2023",
   "q_no": 24,
   "context": null,
-  "question": "Which of the following statements\nabout early priming compounds is\nnot true?",
+  "question": "Which of the following statements about early priming compounds is not true?",
   "options": {
    "A": "Mercury fulminate was used in the Forsyth scent-bottle priming system introduced around 1806, but was highly sensitive and liable to spontaneous explosion.",
    "B": "In 1807, Forsyth introduced a priming compound containing potassium chlorate, sulfur and charcoal, which was more stable than mercury fulminate but corrosive.",
    "C": "The first real percussion cap containing mercury fulminate was introduced by Joshua Shaw in 1814, but it was later replaced by a mixture with potassium chlorate due to unpredictability.",
-   "D": "The 1873 standard US military priming compound was a mixture of mercury fulminate, potassium chlorate, glass dust, and gum arabic, but did not suffer from any major draw- backs."
+   "D": "The 1873 standard US military priming compound was a mixture of mercury fulminate, potassium chlorate, glass dust, and gum arabic, but did not suffer from any major draw-backs."
   },
   "answer": "D",
   "answer_text": null,
@@ -719,7 +711,7 @@
   "paper": "Physics-GS-JSO-26-2023",
   "q_no": 25,
   "context": null,
-  "question": "What was the purpose of using\ncharger clips in firearms?",
+  "question": "What was the purpose of using charger clips in firearms?",
   "options": {
    "A": "To provide a convenient way to load cartridges directly into the chamber of the weapon",
    "B": "To enable soldiers to quickly reload detachable magazines in the field",
@@ -748,7 +740,7 @@
   "paper": "Physics-GS-JSO-26-2023",
   "q_no": 26,
   "context": null,
-  "question": "Which of the following is not one of\nthe criteria set by the US Supreme\nCourt in the Daubert vs. Merrell\nDow Pharmaceuticals case for the\nacceptability of expert evidence?",
+  "question": "Which of the following is not one of the criteria set by the US Supreme Court in the Daubert vs. Merrell Dow Pharmaceuticals case for the acceptability of expert evidence?",
   "options": {
    "A": "Testability of the scientific principle",
    "B": "Known or potential error rate",
@@ -777,12 +769,12 @@
   "paper": "Physics-GS-JSO-26-2023",
   "q_no": 27,
   "context": null,
-  "question": "Which of the following statements\nabout gilding on lead bullets is true?",
+  "question": "Which of the following statements about gilding on lead bullets is true?",
   "options": {
    "A": "Gilding is a thick coating of copper or copper alloy used to completely encase the lead bullet.",
    "B": "Gilding is an extremely thin coating of copper or copper alloy used to harden and lubricate the bullet.",
    "C": "Gilding is a process of adding grooves or cannelures to the lead bullet.",
-   "D": "Gilding is a process of electro- plating the lead bullet with a thick and hard coat of lead. JSOMFL/PHY/24/63-A"
+   "D": "Gilding is a process of electro-plating the lead bullet with a thick and hard coat of lead."
   },
   "answer": "B",
   "answer_text": null,
@@ -806,9 +798,9 @@
   "paper": "Physics-GS-JSO-26-2023",
   "q_no": 28,
   "context": null,
-  "question": "What is the primary function of a\n'gas check' in lead bullets?",
+  "question": "What is the primary function of a 'gas check' in lead bullets?",
   "options": {
-   "A": "To provide additional lubrica- tion for the bullet",
+   "A": "To provide additional lubrication for the bullet",
    "B": "To improve the aerodynamics of the bullet",
    "C": "To prevent the bullet from melting or fragmenting due to high velocity",
    "D": "To increase the weight and hardness of the bullet"
@@ -835,7 +827,7 @@
   "paper": "Physics-GS-JSO-26-2023",
   "q_no": 29,
   "context": null,
-  "question": "Which of the following statements is\ntrue regarding the temporary cavity\nformed by a bullet passing through\ntissue?",
+  "question": "Which of the following statements is true regarding the temporary cavity formed by a bullet passing through tissue?",
   "options": {
    "A": "The size of the temporary cavity is directly related to the muzzle velocity of the bullet.",
    "B": "The size of the temporary cavity is directly related to the amount of kinetic energy absorbed by the tissue.",
@@ -864,7 +856,7 @@
   "paper": "Physics-GS-JSO-26-2023",
   "q_no": 30,
   "context": null,
-  "question": "Which of the following statements is\nnot true regarding bullet emboli?",
+  "question": "Which of the following statements is not true regarding bullet emboli?",
   "options": {
    "A": "Embolization usually occurs immediately after the bullet enters the circulation, but delays up to 26 days have been reported.",
    "B": "Bullet emboli are typically associated with high-caliber and high-velocity missiles.",
@@ -882,8 +874,12 @@
   "subject": "",
   "topic": "",
   "subtopic": "",
-  "flags": [],
-  "images": [],
+  "flags": [
+   "match_unverified"
+  ],
+  "images": [
+   "images/APSC-Forensic-Scientific-Officer-2023-Physics-GS-JSO-26-2023/q030.webp"
+  ],
   "in_site": true
  },
  {
@@ -893,12 +889,12 @@
   "paper": "Physics-GS-JSO-26-2023",
   "q_no": 31,
   "context": null,
-  "question": "Which one of the following methods\nis mentioned for removing blood\nfrom a gunshot wound without\nremoving the shoot pattern?",
+  "question": "Which one of the following methods is mentioned for removing blood from a gunshot wound without removing the shoot pattern?",
   "options": {
    "A": "Using a dry cloth to absorb the blood",
    "B": "Applying a solvent like acetone to dissolve the blood",
    "C": "Pouring hydrogen peroxide on the wound to dissolve the blood",
-   "D": "Scrubbing the area with a brush and soap JSOMFL/PHY/24/63-A 8"
+   "D": "Scrubbing the area with a brush and soap"
   },
   "answer": "C",
   "answer_text": null,
@@ -922,7 +918,7 @@
   "paper": "Physics-GS-JSO-26-2023",
   "q_no": 32,
   "context": null,
-  "question": "What is the main composition of the\nprimer surfacer in automotive paint?",
+  "question": "What is the main composition of the primer surfacer in automotive paint?",
   "options": {
    "A": "Acrylic-based polymer",
    "B": "Epoxy-based resins",
@@ -951,7 +947,7 @@
   "paper": "Physics-GS-JSO-26-2023",
   "q_no": 33,
   "context": null,
-  "question": "When does hardening of non-\nhydraulic cement occur?",
+  "question": "When does hardening of non-hydraulic cement occur?",
   "options": {
    "A": "When lime carbonation occurs with atmospheric carbon dioxide",
    "B": "When soda lime carbonation occurs with atmospheric carbon dioxide",
@@ -980,7 +976,7 @@
   "paper": "Physics-GS-JSO-26-2023",
   "q_no": 34,
   "context": null,
-  "question": "What is the percentage range of\nAl2O3 in ordinary Portland cement?",
+  "question": "What is the percentage range of Al2O3 in ordinary Portland cement?",
   "options": {
    "A": "4-10%",
    "B": "3-8%",
@@ -1009,7 +1005,7 @@
   "paper": "Physics-GS-JSO-26-2023",
   "q_no": 35,
   "context": null,
-  "question": "Pozzolana cement is rich in which\nmineral?",
+  "question": "Pozzolana cement is rich in which mineral?",
   "options": {
    "A": "Silicate",
    "B": "Soda lime",
@@ -1038,12 +1034,12 @@
   "paper": "Physics-GS-JSO-26-2023",
   "q_no": 36,
   "context": null,
-  "question": "Which cement is known as iron-free\ncement?\nWhite cement\nlumina cement\nOPC\nPPO",
+  "question": "Which cement is known as iron-free cement?",
   "options": {
-   "A": "",
-   "B": "",
-   "C": "",
-   "D": ""
+   "A": "White cement",
+   "B": "lumina cement",
+   "C": "OPC",
+   "D": "PPO"
   },
   "answer": "A",
   "answer_text": null,
@@ -1056,13 +1052,8 @@
   "subject": "",
   "topic": "",
   "subtopic": "",
-  "flags": [
-   "options_incomplete",
-   "options_repeat"
-  ],
-  "images": [
-   "images/APSC-Forensic-Scientific-Officer-2023-Physics-GS-JSO-26-2023/q036.webp"
-  ],
+  "flags": [],
+  "images": [],
   "in_site": true
  },
  {
@@ -1077,7 +1068,7 @@
    "A": "Dicalcium silicate, Tricalcium silicate, Dicalcium aluminate, Tricalcium aluminoferrite",
    "B": "Dicalcium silicate, Tricalcium silicate, Tricalcium aluminate, Tetracalcium aluminoferrite",
    "C": "Calcium silicate, Tricalcium silicate, Calcium aluminate, Calcium alumino",
-   "D": "Calcium silicate, Tricalcium silicate, Calcium aluminate, Tetracalcium alumino JSOMFL/PHY/24/63-A"
+   "D": "Calcium silicate, Tricalcium silicate, Calcium aluminate, Tetracalcium alumino"
   },
   "answer": "B",
   "answer_text": null,
@@ -1101,7 +1092,7 @@
   "paper": "Physics-GS-JSO-26-2023",
   "q_no": 38,
   "context": null,
-  "question": "What kind of action results when\ntelephone wire is cut?",
+  "question": "What kind of action results when telephone wire is cut?",
   "options": {
    "A": "Scraping",
    "B": "Pinching",
@@ -1130,7 +1121,7 @@
   "paper": "Physics-GS-JSO-26-2023",
   "q_no": 39,
   "context": null,
-  "question": "Which of the following materials is\napplied on the tool mark casting\nusing an extruder gun?",
+  "question": "Which of the following materials is applied on the tool mark casting using an extruder gun?",
   "options": {
    "A": "AccuTrans automix casting system",
    "B": "Powdered sulphur",
@@ -1217,11 +1208,11 @@
   "paper": "Physics-GS-JSO-26-2023",
   "q_no": 42,
   "context": null,
-  "question": "The tangential parts of rib marks are\nalways in which direction?",
+  "question": "The tangential parts of rib marks are always in which direction?",
   "options": {
    "A": "Direction of force",
    "B": "Direction of radial marks",
-   "C": "Both and",
+   "C": "Both (A) and (B)",
    "D": "None of the above"
   },
   "answer": "C",
@@ -1246,12 +1237,12 @@
   "paper": "Physics-GS-JSO-26-2023",
   "q_no": 43,
   "context": null,
-  "question": "A fiber having circular cross-section\nand longitudinally appear smooth,\nregular and rod-like is which type of\nfiber?",
+  "question": "A fiber having circular cross-section and longitudinally appear smooth, regular and rod-like is which type of fiber?",
   "options": {
    "A": "Hemp",
    "B": "Jute",
    "C": "Silk",
-   "D": "Polyester JSOMFL/PHY/24/63-A 10"
+   "D": "Polyester"
   },
   "answer": "D",
   "answer_text": null,
@@ -1275,12 +1266,12 @@
   "paper": "Physics-GS-JSO-26-2023",
   "q_no": 44,
   "context": null,
-  "question": "In VIN number the first digit\nrepresents which of the following?\nManufacturer name\nountry name\nModel of vehicle\n()Type of vehicle",
+  "question": "In VIN number the first digit represents which of the following?",
   "options": {
-   "A": "",
-   "B": "",
-   "C": "",
-   "D": ""
+   "A": "Manufacturer name",
+   "B": "ountry name",
+   "C": "Model of vehicle",
+   "D": "Type of vehicle"
   },
   "answer": "B",
   "answer_text": null,
@@ -1293,13 +1284,8 @@
   "subject": "",
   "topic": "",
   "subtopic": "",
-  "flags": [
-   "options_incomplete",
-   "options_repeat"
-  ],
-  "images": [
-   "images/APSC-Forensic-Scientific-Officer-2023-Physics-GS-JSO-26-2023/q044.webp"
-  ],
+  "flags": [],
+  "images": [],
   "in_site": true
  },
  {
@@ -1309,7 +1295,7 @@
   "paper": "Physics-GS-JSO-26-2023",
   "q_no": 45,
   "context": null,
-  "question": "If the DOT number on the tyre is\nDOT MF L9 AHJ 2401' then what\ndoes 2401 define?",
+  "question": "If the DOT number on the tyre is DOT MF L9 AHJ 2401' then what does 2401 define?",
   "options": {
    "A": "Tyre was manufactured on 1st week of 2024",
    "B": "Tyre was manufactured on 24th week of 2001",
@@ -1338,7 +1324,7 @@
   "paper": "Physics-GS-JSO-26-2023",
   "q_no": 46,
   "context": null,
-  "question": "What is the purpose of the\ndithiooxamide test?",
+  "question": "What is the purpose of the dithiooxamide test?",
   "options": {
    "A": "To detect the presence of copper residue from a copper-jacketed bullet passing through an object",
    "B": "To determine the range at which a firearm was discharged",
@@ -1367,7 +1353,7 @@
   "paper": "Physics-GS-JSO-26-2023",
   "q_no": 47,
   "context": null,
-  "question": "For restoration of numbers on the\nsurfaces such as engine surface\nof the motorbikes, auto-rickshaw\nengine, vehicle identification plates\netc. which reagent is used?",
+  "question": "For restoration of numbers on the surfaces such as engine surface of the motorbikes, auto-rickshaw engine, vehicle identification plates etc. which reagent is used?",
   "options": {
    "A": "Fry's reagent",
    "B": "Villela's solution",
@@ -1396,12 +1382,12 @@
   "paper": "Physics-GS-JSO-26-2023",
   "q_no": 48,
   "context": null,
-  "question": "The marks produced on the metal\nsurfaces can be collected by using\nwhich technique?",
+  "question": "The marks produced on the metal surfaces can be collected by using which technique?",
   "options": {
    "A": "Wood metal",
-   "B": "Silicon mould Clay",
-   "C": "Plaster of Paris",
-   "D": "JSOMFL/PHY/24/63-A"
+   "B": "Silicon mould",
+   "C": "Clay",
+   "D": "Plaster of Paris"
   },
   "answer": "A",
   "answer_text": null,
@@ -1425,7 +1411,7 @@
   "paper": "Physics-GS-JSO-26-2023",
   "q_no": 49,
   "context": null,
-  "question": "Which of the following best describes\nthe purpose and composition of\n'smokeless powder' used as a\npropellant in modern firearms?",
+  "question": "Which of the following best describes the purpose and composition of 'smokeless powder' used as a propellant in modern firearms?",
   "options": {
    "A": "Smokeless powder is a physical mixture of charcoal, sulfur and potassium nitrate, designed to produce less smoke than traditional black powder",
    "B": "Smokeless powder is a chemical compound of cotton lint or wood pulp nitrated with a mixture of hydrochloric and sulfuric acids, providing a potent propellant with minimal smoke",
@@ -1454,12 +1440,12 @@
   "paper": "Physics-GS-JSO-26-2023",
   "q_no": 50,
   "context": null,
-  "question": "Name the fiber which burns slowly\nwith shiny ash and smell like\nburning hair.\nNylon\nSilk\nAcrylic\nsbestos",
+  "question": "Name the fiber which burns slowly with shiny ash and smell like burning hair.",
   "options": {
-   "A": "",
-   "B": "",
-   "C": "",
-   "D": ""
+   "A": "Nylon",
+   "B": "Silk",
+   "C": "Acrylic",
+   "D": "sbestos"
   },
   "answer": "B",
   "answer_text": null,
@@ -1472,13 +1458,8 @@
   "subject": "",
   "topic": "",
   "subtopic": "",
-  "flags": [
-   "options_incomplete",
-   "options_repeat"
-  ],
-  "images": [
-   "images/APSC-Forensic-Scientific-Officer-2023-Physics-GS-JSO-26-2023/q050.webp"
-  ],
+  "flags": [],
+  "images": [],
   "in_site": true
  },
  {
@@ -1488,7 +1469,7 @@
   "paper": "Physics-GS-JSO-26-2023",
   "q_no": 51,
   "context": null,
-  "question": "The name of the present king of\nBhutan is",
+  "question": "The name of the present king of Bhutan is",
   "options": {
    "A": "Jigme Dorji Wangchuck",
    "B": "Jigme Khesar Namgyel Wangchuck",
@@ -1517,7 +1498,7 @@
   "paper": "Physics-GS-JSO-26-2023",
   "q_no": 52,
   "context": null,
-  "question": "On 17 October, 2023 at the Vigyan\nBhawan, New Delhi, the 69th\nNational Film Awards ceremony was\nheld and the Dadasaheb Phalke\nAward for the year 2021 was given to\nthe veteran actor/actress",
+  "question": "On 17 October, 2023 at the Vigyan Bhawan, New Delhi, the 69th National Film Awards ceremony was held and the Dadasaheb Phalke Award for the year 2021 was given to the veteran actor/actress",
   "options": {
    "A": "Waheeda Rehman",
    "B": "Hema Malini",
@@ -1546,12 +1527,12 @@
   "paper": "Physics-GS-JSO-26-2023",
   "q_no": 53,
   "context": null,
-  "question": "Who won the Wimbledon 2023 Men's\nfinal?\nANovak Djokovic\nRafael Nadal\nCarlos Alcaraz\nNone of them\nJSOMFL/PHY/24/63-A\t12",
+  "question": "Who won the Wimbledon 2023 Men's final?",
   "options": {
-   "A": "",
-   "B": "",
-   "C": "",
-   "D": ""
+   "A": "ANovak Djokovic",
+   "B": "Rafael Nadal",
+   "C": "Carlos Alcaraz",
+   "D": "None of them"
   },
   "answer": "C",
   "answer_text": null,
@@ -1564,13 +1545,8 @@
   "subject": "",
   "topic": "",
   "subtopic": "",
-  "flags": [
-   "options_incomplete",
-   "options_repeat"
-  ],
-  "images": [
-   "images/APSC-Forensic-Scientific-Officer-2023-Physics-GS-JSO-26-2023/q053.webp"
-  ],
+  "flags": [],
+  "images": [],
   "in_site": true
  },
  {
@@ -1580,12 +1556,12 @@
   "paper": "Physics-GS-JSO-26-2023",
   "q_no": 54,
   "context": null,
-  "question": "According to the data of Project\nApproval Board (PAB) meetings held\nunder the Ministry of Education, the\ndropout rate for secondary school in\nAssam in 2021-2022 was",
+  "question": "According to the data of Project Approval Board (PAB) meetings held under the Ministry of Education, the dropout rate for secondary school in Assam in 2021-2022 was",
   "options": {
    "A": "23·0%",
    "B": "21·3%",
    "C": "23·3%",
-   "D": "20. 3%"
+   "D": "20.3%"
   },
   "answer": "D",
   "answer_text": null,
@@ -1609,7 +1585,7 @@
   "paper": "Physics-GS-JSO-26-2023",
   "q_no": 55,
   "context": null,
-  "question": "In Artificial Intelligence, Deepfake is\na tool to create",
+  "question": "In Artificial Intelligence, Deepfake is a tool to create",
   "options": {
    "A": "datasheet creator",
    "B": "underwater simulation",
@@ -1638,7 +1614,7 @@
   "paper": "Physics-GS-JSO-26-2023",
   "q_no": 56,
   "context": null,
-  "question": "ISRO recently tested India's first\nReusable Launched Vehicle (RLV)\nLEX-2 successfully. The winged\nvehicle was released from 4·5 km\naltitude and 4 km away from airport\nand the vehicle landed on the\nrunway successfully. The name of\nthe winged vehicle is",
+  "question": "ISRO recently tested India's first Reusable Launched Vehicle (RLV) LEX-2 successfully. The winged vehicle was released from 4·5 km altitude and 4 km away from airport and the vehicle landed on the runway successfully. The name of the winged vehicle is",
   "options": {
    "A": "Gaganyaan",
    "B": "XPoSat",
@@ -1667,12 +1643,12 @@
   "paper": "Physics-GS-JSO-26-2023",
   "q_no": 57,
   "context": null,
-  "question": "The Indian football team dropped\n15 places to 117th in the FIFA\nrankings, after the recent debacle in\nthe AFC Asian Cup. What is the\nrank of India among the Asian\nnations?",
+  "question": "The Indian football team dropped 15 places to 117th in the FIFA rankings, after the recent debacle in the AFC Asian Cup. What is the rank of India among the Asian nations?",
   "options": {
    "A": "22nd",
    "B": "17th",
    "C": "11th",
-   "D": "23rd JSOMFL/PHY/24/63-A"
+   "D": "23rd"
   },
   "answer": "A",
   "answer_text": null,
@@ -1696,7 +1672,7 @@
   "paper": "Physics-GS-JSO-26-2023",
   "q_no": 58,
   "context": null,
-  "question": "A traditional basketball team has\n12 players. How many players of a\nbasketball team play on court at a\ntime?",
+  "question": "A traditional basketball team has 12 players. How many players of a basketball team play on court at a time?",
   "options": {
    "A": "6",
    "B": "5",
@@ -1725,7 +1701,7 @@
   "paper": "Physics-GS-JSO-26-2023",
   "q_no": 59,
   "context": null,
-  "question": "Who wrote the Assamese book,\nAghari Atmar Kahini (Tale of a\nNomadic Soul)?",
+  "question": "Who wrote the Assamese book, Aghari Atmar Kahini (Tale of a Nomadic Soul)?",
   "options": {
    "A": "Syed Abdul Malik",
    "B": "Lakshminath Bezbarua",
@@ -1754,7 +1730,7 @@
   "paper": "Physics-GS-JSO-26-2023",
   "q_no": 60,
   "context": null,
-  "question": "How many MPs are there in the\nUpper House of India's bicameral\nParliament?",
+  "question": "How many MPs are there in the Upper House of India's bicameral Parliament?",
   "options": {
    "A": "543 elected and 6 nominated",
    "B": "243 elected and 12 nominated",
@@ -1783,7 +1759,7 @@
   "paper": "Physics-GS-JSO-26-2023",
   "q_no": 61,
   "context": null,
-  "question": "Which of the following States of\nIndia has coastline?",
+  "question": "Which of the following States of India has coastline?",
   "options": {
    "A": "Chhattisgarh",
    "B": "Punjab",
@@ -1812,12 +1788,12 @@
   "paper": "Physics-GS-JSO-26-2023",
   "q_no": 62,
   "context": null,
-  "question": "The Parliament passed the North-\nEastern Areas (Reorganisation)\nAct, 1971, which conferred full\nStatehood on the autonomous\nState of Meghalaya. When did\nMeghalaya become a full-fledged\nState under the North-Eastern Areas\n(Reorganisation)Act, 1971?",
+  "question": "The Parliament passed the North- Eastern Areas (Reorganisation) Act, 1971, which conferred full Statehood on the autonomous State of Meghalaya. When did Meghalaya become a full-fledged State under the North-Eastern Areas (Reorganisation)Act, 1971?",
   "options": {
    "A": "21st January, 1972",
    "B": "21st January, 1971",
    "C": "21st January, 1973",
-   "D": "15th August, 1971 JSOMFL/PHY/24/63-A 14"
+   "D": "15th August, 1971"
   },
   "answer": "A",
   "answer_text": null,
@@ -1841,7 +1817,7 @@
   "paper": "Physics-GS-JSO-26-2023",
   "q_no": 63,
   "context": null,
-  "question": "The people belonging to the Khelma\ntribe also known as Sakachep tribe\nlives in the Indian State of",
+  "question": "The people belonging to the Khelma tribe also known as Sakachep tribe lives in the Indian State of",
   "options": {
    "A": "Sikkim",
    "B": "Ladakh",
@@ -1870,12 +1846,12 @@
   "paper": "Physics-GS-JSO-26-2023",
   "q_no": 64,
   "context": null,
-  "question": "The Silk Road (also known as the\nSilk Routes), a road network\nextended approximately 6437 kilo-\nmeters of trade routes, connected\nChina and the Far East with Europe\nand the Middle East from 130 BC to\n1453 AD. The Silk Road earned its\nname from\n(Indian silk\n()European silk\nIranian silk\nChinese silk",
+  "question": "The Silk Road (also known as the Silk Routes), a road network extended approximately 6437 kilo-meters of trade routes, connected China and the Far East with Europe and the Middle East from 130 BC to 1453 AD. The Silk Road earned its name from",
   "options": {
-   "A": "",
-   "B": "",
-   "C": "",
-   "D": ""
+   "A": "Indian silk",
+   "B": "European silk",
+   "C": "Iranian silk",
+   "D": "Chinese silk"
   },
   "answer": "D",
   "answer_text": null,
@@ -1888,13 +1864,8 @@
   "subject": "",
   "topic": "",
   "subtopic": "",
-  "flags": [
-   "options_incomplete",
-   "options_repeat"
-  ],
-  "images": [
-   "images/APSC-Forensic-Scientific-Officer-2023-Physics-GS-JSO-26-2023/q064.webp"
-  ],
+  "flags": [],
+  "images": [],
   "in_site": true
  },
  {
@@ -1904,7 +1875,7 @@
   "paper": "Physics-GS-JSO-26-2023",
   "q_no": 65,
   "context": null,
-  "question": "Which bird among the following is\nmarked as critically endangered?",
+  "question": "Which bird among the following is marked as critically endangered?",
   "options": {
    "A": "Abbott's Babbler",
    "B": "White-bellied Heron",
@@ -1933,7 +1904,7 @@
   "paper": "Physics-GS-JSO-26-2023",
   "q_no": 66,
   "context": null,
-  "question": "What is the name of the only sister\nof 100 Kaurava brothers?",
+  "question": "What is the name of the only sister of 100 Kaurava brothers?",
   "options": {
    "A": "Ulupi",
    "B": "Uttara",
@@ -1967,7 +1938,7 @@
    "A": "Facebook owns and operates WhatsApp, Instagram, Threads and Meta",
    "B": "Meta owns and operates Facebook, WhatsApp, Instagram and Threads",
    "C": "Threads owns and operates Facebook, WhatsApp, Instagram and Meta",
-   "D": "WhatsApp owns and operates Facebook, Meta, Instagram and Threads JSOMFL/PHY/24/63-A"
+   "D": "WhatsApp owns and operates Facebook, Meta, Instagram and Threads"
   },
   "answer": "B",
   "answer_text": null,
@@ -1991,7 +1962,7 @@
   "paper": "Physics-GS-JSO-26-2023",
   "q_no": 68,
   "context": null,
-  "question": "The furthest point on Earth from\nEarth's center is",
+  "question": "The furthest point on Earth from Earth's center is",
   "options": {
    "A": "Mount Everest peak",
    "B": "Mount Chimborazo peak",
@@ -2020,7 +1991,7 @@
   "paper": "Physics-GS-JSO-26-2023",
   "q_no": 69,
   "context": null,
-  "question": "Bum La Pass is a mountain pass\nbetween",
+  "question": "Bum La Pass is a mountain pass between",
   "options": {
    "A": "India and China",
    "B": "India and Myanmar",
@@ -2049,7 +2020,7 @@
   "paper": "Physics-GS-JSO-26-2023",
   "q_no": 70,
   "context": null,
-  "question": "Assam Baibhav is the highest\ncivilian award of the State of Assam,\nIndia. Who was the first recipient of\nAssam Baibhav award?",
+  "question": "Assam Baibhav is the highest civilian award of the State of Assam, India. Who was the first recipient of Assam Baibhav award?",
   "options": {
    "A": "Tapan Saikia",
    "B": "Ranjan Gogoi",
@@ -2078,7 +2049,7 @@
   "paper": "Physics-GS-JSO-26-2023",
   "q_no": 71,
   "context": null,
-  "question": "Find the potential energy stored in a\nball of mass 5 kg placed at a height\nof 3 m above the ground.",
+  "question": "Find the potential energy stored in a ball of mass 5 kg placed at a height of 3 m above the ground.",
   "options": {
    "A": "121·20 J",
    "B": "147·15 J",
@@ -2136,12 +2107,12 @@
   "paper": "Physics-GS-JSO-26-2023",
   "q_no": 73,
   "context": null,
-  "question": "The electric potential inside a\nconducting sphere",
+  "question": "The electric potential inside a conducting sphere",
   "options": {
    "A": "is zero",
    "B": "increases from centre to the surface",
    "C": "decreases from centre to the surface",
-   "D": "remains constant from centre to the surface JSOMFL/PHY/24/63-A 16"
+   "D": "remains constant from centre to the surface"
   },
   "answer": "D",
   "answer_text": null,
@@ -2165,7 +2136,7 @@
   "paper": "Physics-GS-JSO-26-2023",
   "q_no": 74,
   "context": null,
-  "question": "The particle nature of light was\nestablished by",
+  "question": "The particle nature of light was established by",
   "options": {
    "A": "interference of light",
    "B": "photoelectric effect",
@@ -2194,7 +2165,7 @@
   "paper": "Physics-GS-JSO-26-2023",
   "q_no": 75,
   "context": null,
-  "question": "The resistivity of metal lies in the\nrange",
+  "question": "The resistivity of metal lies in the range",
   "options": {
    "A": "10-2-10-8 Ωm",
    "B": "102-10-2 Ωm",
@@ -2223,7 +2194,7 @@
   "paper": "Physics-GS-JSO-26-2023",
   "q_no": 76,
   "context": null,
-  "question": "Which of the following particles is\nemitted during beta decay?",
+  "question": "Which of the following particles is emitted during beta decay?",
   "options": {
    "A": "Alpha particle",
    "B": "Proton",
@@ -2252,7 +2223,7 @@
   "paper": "Physics-GS-JSO-26-2023",
   "q_no": 77,
   "context": null,
-  "question": "Which of the following does not\nbelong in the category of electro-\nchemical cells?",
+  "question": "Which of the following does not belong in the category of electro-chemical cells?",
   "options": {
    "A": "Voltaic cell",
    "B": "Photovoltaic cell",
@@ -2281,12 +2252,12 @@
   "paper": "Physics-GS-JSO-26-2023",
   "q_no": 78,
   "context": null,
-  "question": "At 287 K, which of the following is a\ngas?\nPropanal\ncetaldehyde\nFormaldehyde\ncetone",
+  "question": "At 287 K, which of the following is a gas?",
   "options": {
-   "A": "",
-   "B": "",
-   "C": "",
-   "D": ""
+   "A": "Propanal",
+   "B": "cetaldehyde",
+   "C": "Formaldehyde",
+   "D": "cetone"
   },
   "answer": "C",
   "answer_text": null,
@@ -2299,13 +2270,8 @@
   "subject": "",
   "topic": "",
   "subtopic": "",
-  "flags": [
-   "options_incomplete",
-   "options_repeat"
-  ],
-  "images": [
-   "images/APSC-Forensic-Scientific-Officer-2023-Physics-GS-JSO-26-2023/q078.webp"
-  ],
+  "flags": [],
+  "images": [],
   "in_site": true
  },
  {
@@ -2315,12 +2281,12 @@
   "paper": "Physics-GS-JSO-26-2023",
   "q_no": 79,
   "context": null,
-  "question": "How are different colours used to\nmake gold colloidal solutions?",
+  "question": "How are different colours used to make gold colloidal solutions?",
   "options": {
    "A": "Different diameters of colloidal a gold particles",
    "B": "Variable valency of gold",
    "C": "Different concentrations of gold particles",
-   "D": "Impurities produced by different methods JSOMFL/PHY/24/63-A"
+   "D": "Impurities produced by different methods"
   },
   "answer": "A",
   "answer_text": null,
@@ -2344,7 +2310,7 @@
   "paper": "Physics-GS-JSO-26-2023",
   "q_no": 80,
   "context": null,
-  "question": "The correct bond order in the\nfollowing species is",
+  "question": "The correct bond order in the following species is",
   "options": {
    "A": "o^2+ O^{2- 2+",
    "B": "",
@@ -2378,7 +2344,7 @@
   "paper": "Physics-GS-JSO-26-2023",
   "q_no": 81,
   "context": null,
-  "question": "Hardness of water is due to the pair\nof ions",
+  "question": "Hardness of water is due to the pair of ions",
   "options": {
    "A": "Ca{2+ and K+",
    "B": "Mg2+ and K+",
@@ -2399,9 +2365,7 @@
   "flags": [
    "symbols"
   ],
-  "images": [
-   "images/APSC-Forensic-Scientific-Officer-2023-Physics-GS-JSO-26-2023/q081.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -2411,10 +2375,10 @@
   "paper": "Physics-GS-JSO-26-2023",
   "q_no": 82,
   "context": null,
-  "question": "Benzene reacts with CH3Cl in the\npresence of anhydrous AlCl to form",
+  "question": "Benzene reacts with CH3Cl in the presence of anhydrous AlCl to form",
   "options": {
    "A": "chlorobenzene",
-   "B": "benzyl chloride",
+   "B": "enzyl chloride",
    "C": "xylene",
    "D": "toluene"
   },
@@ -2440,12 +2404,12 @@
   "paper": "Physics-GS-JSO-26-2023",
   "q_no": 83,
   "context": null,
-  "question": "Blue-green algae belong to which\ngroup?\nProtista\nProkaryotes\nFungi\nryophytes",
+  "question": "Blue-green algae belong to which group?",
   "options": {
-   "A": "",
-   "B": "",
-   "C": "",
-   "D": ""
+   "A": "Protista",
+   "B": "Prokaryotes",
+   "C": "Fungi",
+   "D": "ryophytes"
   },
   "answer": "B",
   "answer_text": null,
@@ -2458,13 +2422,8 @@
   "subject": "",
   "topic": "",
   "subtopic": "",
-  "flags": [
-   "options_incomplete",
-   "options_repeat"
-  ],
-  "images": [
-   "images/APSC-Forensic-Scientific-Officer-2023-Physics-GS-JSO-26-2023/q083.webp"
-  ],
+  "flags": [],
+  "images": [],
   "in_site": true
  },
  {
@@ -2474,12 +2433,12 @@
   "paper": "Physics-GS-JSO-26-2023",
   "q_no": 84,
   "context": null,
-  "question": "Cyclin is associated with\nleptospirosis\nglycolysis\ncyclosis\nmitosis",
+  "question": "Cyclin is associated with",
   "options": {
-   "A": "",
-   "B": "",
-   "C": "",
-   "D": ""
+   "A": "leptospirosis",
+   "B": "glycolysis",
+   "C": "cyclosis",
+   "D": "mitosis"
   },
   "answer": "D",
   "answer_text": null,
@@ -2493,8 +2452,7 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete",
-   "options_repeat"
+   "match_unverified"
   ],
   "images": [
    "images/APSC-Forensic-Scientific-Officer-2023-Physics-GS-JSO-26-2023/q084.webp"
@@ -2537,10 +2495,10 @@
   "paper": "Physics-GS-JSO-26-2023",
   "q_no": 86,
   "context": null,
-  "question": "The area on the left hemisphere\nrelated to speech is",
+  "question": "The area on the left hemisphere related to speech is",
   "options": {
    "A": "amygdala",
-   "B": "Broca's area",
+   "B": "roca's area",
    "C": "occipital lobe",
    "D": "None of the above"
   },
@@ -2566,12 +2524,12 @@
   "paper": "Physics-GS-JSO-26-2023",
   "q_no": 87,
   "context": null,
-  "question": "The property of an undifferentiated\ncell that has the potential to develop\ninto an entire plant is called",
+  "question": "The property of an undifferentiated cell that has the potential to develop into an entire plant is called",
   "options": {
    "A": "budding",
    "B": "cloning",
    "C": "subpotency",
-   "D": "totipotency JSOMFL/PHY/24/63-A 18"
+   "D": "totipotency"
   },
   "answer": "D",
   "answer_text": null,
@@ -2595,7 +2553,7 @@
   "paper": "Physics-GS-JSO-26-2023",
   "q_no": 88,
   "context": null,
-  "question": "A man marries a woman and both\ndo not show any apparent traits of\ninherited disease. Five sons and two\ndaughters are born, and three of\ntheir sons suffer from a disease.\nHowever, none of the daughters is\naffected. The following mode of\ninheritance for the disease is",
+  "question": "A man marries a woman and both do not show any apparent traits of inherited disease. Five sons and two daughters are born, and three of their sons suffer from a disease. However, none of the daughters is affected. The following mode of inheritance for the disease is",
   "options": {
    "A": "sex-linked recessive",
    "B": "sex-linked dominant",
@@ -2653,7 +2611,7 @@
   "paper": "Physics-GS-JSO-26-2023",
   "q_no": 90,
   "context": null,
-  "question": "A group of individuals from different\nspecies living in the same habitat\nand exhibiting functional inter-\nactions is called",
+  "question": "A group of individuals from different species living in the same habitat and exhibiting functional inter-actions is called",
   "options": {
    "A": "biotic community",
    "B": "population",
@@ -2682,12 +2640,12 @@
   "paper": "Physics-GS-JSO-26-2023",
   "q_no": 91,
   "context": null,
-  "question": "Pick the correct option :\nBefore I started the car, all of the\npassengers their seat belts.\nwill buckle\n(will have buckled\nhad buckled\nbuckle",
+  "question": "Pick the correct option : Before I started the car, all of the passengers their seat belts.",
   "options": {
-   "A": "",
-   "B": "",
-   "C": "",
-   "D": ""
+   "A": "will buckle",
+   "B": "will have buckled",
+   "C": "had buckled",
+   "D": "buckle"
   },
   "answer": "C",
   "answer_text": null,
@@ -2700,13 +2658,8 @@
   "subject": "",
   "topic": "",
   "subtopic": "",
-  "flags": [
-   "options_incomplete",
-   "options_repeat"
-  ],
-  "images": [
-   "images/APSC-Forensic-Scientific-Officer-2023-Physics-GS-JSO-26-2023/q091.webp"
-  ],
+  "flags": [],
+  "images": [],
   "in_site": true
  },
  {
@@ -2716,12 +2669,12 @@
   "paper": "Physics-GS-JSO-26-2023",
   "q_no": 92,
   "context": null,
-  "question": "Pick the correct option :\nAfter they\tthe race the\ncelebrations began.",
+  "question": "Pick the correct option : After they the race the celebrations began.",
   "options": {
    "A": "won",
-   "B": "a",
-   "C": "have won",
-   "D": "win Dhad won"
+   "B": "a have won",
+   "C": "win",
+   "D": "Dhad won"
   },
   "answer": "D",
   "answer_text": null,
@@ -2745,7 +2698,7 @@
   "paper": "Physics-GS-JSO-26-2023",
   "q_no": 93,
   "context": null,
-  "question": "Pick the correct option :\nwhen he was painting the\nceiling.",
+  "question": "Pick the correct option : when he was painting the ceiling.",
   "options": {
    "A": "He found his passport",
    "B": "He burnt his hand",
@@ -2774,7 +2727,7 @@
   "paper": "Physics-GS-JSO-26-2023",
   "q_no": 94,
   "context": null,
-  "question": "Which word means the same as\nEnigmatic?",
+  "question": "Which word means the same as Enigmatic?",
   "options": {
    "A": "Energetic",
    "B": "Fascinating",
@@ -2803,7 +2756,7 @@
   "paper": "Physics-GS-JSO-26-2023",
   "q_no": 95,
   "context": null,
-  "question": "Which word is the opposite of\nSurreptitious?",
+  "question": "Which word is the opposite of Surreptitious?",
   "options": {
    "A": "Open",
    "B": "Secret",
@@ -2832,7 +2785,7 @@
   "paper": "Physics-GS-JSO-26-2023",
   "q_no": 96,
   "context": null,
-  "question": "In the following sentence, replace the\nitalicized word or phrase with a more\ndescriptive word or phrase that\nmeans the same thing :\nThe front page article reported that\nthe senator suffered a serious injury\nin the car crash.",
+  "question": "In the following sentence, replace the italicized word or phrase with a more descriptive word or phrase that means the same thing :\nThe front page article reported that the senator suffered a serious injury in the car crash.",
   "options": {
    "A": "Sustained",
    "B": "Retained",
@@ -2861,12 +2814,12 @@
   "paper": "Physics-GS-JSO-26-2023",
   "q_no": 97,
   "context": null,
-  "question": "For the following sentence, choose\nthe correct homophone for the\nmissing word :\nShe had to buy a __ of shoes to\nmatch her dress.",
+  "question": "For the following sentence, choose the correct homophone for the missing word : She had to buy a __ of shoes to match her dress.",
   "options": {
    "A": "peer",
    "B": "pear",
    "C": "pair",
-   "D": "None of the above JSOMFL/PHY/24/63-A 20"
+   "D": "None of the above"
   },
   "answer": "C",
   "answer_text": null,
@@ -2890,12 +2843,12 @@
   "paper": "Physics-GS-JSO-26-2023",
   "q_no": 98,
   "context": null,
-  "question": "Fill in the blanks with the most\nappropriate collective noun.\nA of singers were teaching a\nof students.",
+  "question": "Fill in the blanks with the most appropriate collective noun. A of singers were teaching a of students.",
   "options": {
    "A": "pack, nest",
    "B": "host, crowd",
    "C": "troop, bunch",
-   "D": "choir, class"
+   "D": "hoir, class"
   },
   "answer": "D",
   "answer_text": null,
@@ -2919,7 +2872,7 @@
   "paper": "Physics-GS-JSO-26-2023",
   "q_no": 99,
   "context": null,
-  "question": "Identify the adjective mentioned in\nthe following sentence :\nThe room was dimly lit so we could\nmeditate.",
+  "question": "Identify the adjective mentioned in the following sentence :\nThe room was dimly lit so we could meditate.",
   "options": {
    "A": "lit",
    "B": "dimly",
@@ -2948,12 +2901,12 @@
   "paper": "Physics-GS-JSO-26-2023",
   "q_no": 100,
   "context": null,
-  "question": "Choose the most appropriately\npunctuated sentence.",
+  "question": "Choose the most appropriately punctuated sentence.\n(A) How did you come here?\n(B) How did you, come here?",
   "options": {
-   "A": "How did you come here?",
-   "B": "How did you, come here?",
-   "C": "How did you come here.",
-   "D": "How! Did you come here? JSOMFL/PHY/24/63-A 21 JSOMFL/PHY/24/63-A 22 JSOMFL/PHY/24/63-A 23 24T—90×4"
+   "A": "How did you come here.",
+   "B": "How! Did you come here?",
+   "C": "JSOMFL/PHY/24/63-A 21 [ P.T.O.",
+   "D": "JSOMFL/PHY/24/63-A 23 24T—90×4"
   },
   "answer": "A",
   "answer_text": null,
@@ -2966,8 +2919,14 @@
   "subject": "",
   "topic": "",
   "subtopic": "",
-  "flags": [],
-  "images": [],
+  "flags": [
+   "match_unverified"
+  ],
+  "images": [
+   "images/APSC-Forensic-Scientific-Officer-2023-Physics-GS-JSO-26-2023/q100.webp",
+   "images/APSC-Forensic-Scientific-Officer-2023-Physics-GS-JSO-26-2023/q100-1.webp",
+   "images/APSC-Forensic-Scientific-Officer-2023-Physics-GS-JSO-26-2023/q100-2.webp"
+  ],
   "in_site": true
  }
 ]

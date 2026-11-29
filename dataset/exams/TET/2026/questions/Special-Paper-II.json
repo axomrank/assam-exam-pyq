@@ -35,12 +35,12 @@
   "paper": "Special-Paper-II",
   "q_no": 2,
   "context": null,
-  "question": "Piaget’s stages of development and their characteristics are given in Column—I and\nColumn—II respectively. Match them and choose the correct alternative :\nColumn—I\tColumn—II\na. Sensorimotor stage\t1. Symbolic thinking\nb. Preoperational stage\t2. Object permanence\nc. Concrete operational stage\t3. Logical thinking\nd. Formal operational stage\t4. Abstract thinking",
+  "question": "Piaget’s stages of development and their characteristics are given in Column—I and\nColumn—II respectively. Match them and choose the correct alternative :\nColumn—I:\n  a. Sensorimotor stage\n  b. Preoperational stage\n  c. Concrete operational stage\n  d. Formal operational stage\nColumn—II:\n  1. Symbolic thinking\n  2. Object permanence\n  3. Logical thinking\n  4. Abstract thinking",
   "options": {
-   "A": "a b c d 1 2 3 4",
-   "B": "a b c d 2 1 3 4",
-   "C": "a b c d 2 1 4 3",
-   "D": "a b c d 3 2 4 1"
+   "A": "a-1, b-2, c-3, d-4",
+   "B": "a-2, b-1, c-3, d-4",
+   "C": "a-2, b-1, c-4, d-3",
+   "D": "a-3, b-2, c-4, d-1"
   },
   "answer": "B",
   "answer_text": null,
@@ -182,12 +182,12 @@
   "paper": "Special-Paper-II",
   "q_no": 7,
   "context": null,
-  "question": "Match the elements of Column—I with that of Column—II :\nColumn—I\tColumn—II\na. JJ Act, 2015\t1. Monitors implementation of child rights\nb. POCSO Act, 2012 2. Makes education a fundamental right for children of 6–14 years\nc. RTE Act, 2009 3. Protects children in conflict with law or in need of care\nd. CPCR Act, 2005 4. Protects children from sexual abuse and exploitation",
+  "question": "Match the elements of Column—I with that of Column—II :\nColumn—I:\n  a. JJ Act, 2015\n  b. POCSO Act, 2012\n  c. RTE Act, 2009\n  d. CPCR Act, 2005\nColumn—II:\n  1. Monitors implementation of child rights\n  2. Makes education a fundamental right for children of 6–14 years\n  3. Protects children in conflict with law or in need of care\n  4. Protects children from sexual abuse and exploitation",
   "options": {
-   "A": "a b c d 1 2 3 4",
-   "B": "a b c d 2 1 3 4",
-   "C": "a b c d 3 4 2 1",
-   "D": "a b c d 3 1 2 4"
+   "A": "a-1, b-2, c-3, d-4",
+   "B": "a-2, b-1, c-3, d-4",
+   "C": "a-3, b-4, c-2, d-1",
+   "D": "a-3, b-1, c-2, d-4"
   },
   "answer": "C",
   "answer_text": null,
@@ -358,7 +358,7 @@
   "paper": "Special-Paper-II",
   "q_no": 13,
   "context": null,
-  "question": "Match the theorists with their learning theories :\nColumn—I\tColumn—II\na. Pavlov\t1. Cognitivism\nb. Piaget\t2. Constructivism\nc. Vygotsky\t3. Humanism\nd. Maslow\t4. Behaviourism",
+  "question": "Match the theorists with their learning theories :\nColumn—I:\n  a. Pavlov\n  b. Piaget\n  c. Vygotsky\n  d. Maslow\nColumn—II:\n  1. Cognitivism\n  2. Constructivism\n  3. Humanism\n  4. Behaviourism",
   "options": {
    "A": "a b c d 2 4 1 3",
    "B": "a b c d 3 1 4 2",

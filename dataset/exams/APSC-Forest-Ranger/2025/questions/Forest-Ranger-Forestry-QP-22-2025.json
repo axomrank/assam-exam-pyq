@@ -1,17 +1,17 @@
 [
  {
-  "id": "APSC-Forest-Ranger-2025-Forest-Ranger-Forestry-QP-22-2025-Q003",
+  "id": "APSC-Forest-Ranger-2025-Forest-Ranger-Forestry-QP-22-2025-Q001",
   "exam": "APSC-Forest-Ranger",
   "cycle": "2025",
   "paper": "Forest-Ranger-Forestry-QP-22-2025",
-  "q_no": 3,
+  "q_no": 1,
   "context": null,
-  "question": "All questions carry equal marks.\nThe Answer-Sheet should be submitted to the Invigilator.\nDirections for giving the answers : Directions for answering questions have already been issued to the respective\ncandidates in the Instructions for marking in the OMR Answer-Sheet' along with the Admit Card and Specimen\nCopy of the OMR Answer-Sheet.\nExample:\nSuppose the following question is asked :\nThe capital of Bangladesh is",
+  "question": "The International Day of Forests is celebrated on",
   "options": {
-   "A": "Chennai",
-   "B": "London Dhaka",
-   "C": "D Dhubri You will have four alternatives in the Answer-Sheet for your response corresponding to each question of the SEAL, i.e., Dhaka, then the same should be marked on the Answer-Sheet by blackening the relevant circle with a Black/Blue ballpoint pen only as below :",
-   "D": "Test Booklet as below : In the above illustration, if your chosen response is alternative"
+   "A": "March 21st",
+   "B": "February 2nd",
+   "C": "April 22nd",
+   "D": "June 5th"
   },
   "answer": "A",
   "answer_text": null,
@@ -19,17 +19,71 @@
   "answer_source": "official_provisional_key",
   "has_visual": false,
   "text_source": "ocr",
-  "page": 1,
+  "page": 2,
   "series": "A",
   "subject": "",
   "topic": "",
   "subtopic": "",
-  "flags": [
-   "possibly_merged"
-  ],
-  "images": [
-   "images/APSC-Forest-Ranger-2025-Forest-Ranger-Forestry-QP-22-2025/q003.webp"
-  ],
+  "flags": [],
+  "images": [],
+  "in_site": true
+ },
+ {
+  "id": "APSC-Forest-Ranger-2025-Forest-Ranger-Forestry-QP-22-2025-Q002",
+  "exam": "APSC-Forest-Ranger",
+  "cycle": "2025",
+  "paper": "Forest-Ranger-Forestry-QP-22-2025",
+  "q_no": 2,
+  "context": null,
+  "question": "There are two biosphere reserves in Assam. These are",
+  "options": {
+   "A": "Kaziranga and Manas",
+   "B": "Manas and Dibru-Saikhowa",
+   "C": "Orang and Nameri",
+   "D": "Manas and Orang"
+  },
+  "answer": "B",
+  "answer_text": null,
+  "answer_note": null,
+  "answer_source": "official_provisional_key",
+  "has_visual": false,
+  "text_source": "ocr",
+  "page": 2,
+  "series": "A",
+  "subject": "",
+  "topic": "",
+  "subtopic": "",
+  "flags": [],
+  "images": [],
+  "in_site": true
+ },
+ {
+  "id": "APSC-Forest-Ranger-2025-Forest-Ranger-Forestry-QP-22-2025-Q003",
+  "exam": "APSC-Forest-Ranger",
+  "cycle": "2025",
+  "paper": "Forest-Ranger-Forestry-QP-22-2025",
+  "q_no": 3,
+  "context": null,
+  "question": "Out of the following primate species, which one is not found in Assam?",
+  "options": {
+   "A": "Bonnet macaque",
+   "B": "Pig-tailed macaque",
+   "C": "Stump-tailed macaque",
+   "D": "Rhesus macaque"
+  },
+  "answer": "A",
+  "answer_text": null,
+  "answer_note": null,
+  "answer_source": "official_provisional_key",
+  "has_visual": false,
+  "text_source": "ocr",
+  "page": 2,
+  "series": "A",
+  "subject": "",
+  "topic": "",
+  "subtopic": "",
+  "flags": [],
+  "images": [],
   "in_site": true
  },
  {
@@ -39,12 +93,12 @@
   "paper": "Forest-Ranger-Forestry-QP-22-2025",
   "q_no": 4,
   "context": null,
-  "question": "The example shown above is the only correct method of answering.",
+  "question": "Which one is the correct order of IUCN Red List categories used for setting conservation priority?",
   "options": {
-   "A": "",
-   "B": "",
-   "C": "",
-   "D": ""
+   "A": "Least concern—Near threatened —Vulnerable-Endangered— Critically endangered",
+   "B": "Least concern-Vulnerable— Near threatened—Endangered— Critically endangered",
+   "C": "Near threatened-Least concern —Endangered-Vulnerable— Critically endangered",
+   "D": "Least concern—Near threatened —Endangered-Vulnerable— Critically endangered"
   },
   "answer": "A",
   "answer_text": null,
@@ -52,18 +106,13 @@
   "answer_source": "official_provisional_key",
   "has_visual": false,
   "text_source": "ocr",
-  "page": 1,
+  "page": 2,
   "series": "A",
   "subject": "",
   "topic": "",
   "subtopic": "",
-  "flags": [
-   "options_incomplete",
-   "options_repeat"
-  ],
-  "images": [
-   "images/APSC-Forest-Ranger-2025-Forest-Ranger-Forestry-QP-22-2025/q004.webp"
-  ],
+  "flags": [],
+  "images": [],
   "in_site": true
  },
  {
@@ -73,12 +122,12 @@
   "paper": "Forest-Ranger-Forestry-QP-22-2025",
   "q_no": 5,
   "context": null,
-  "question": "Use of eraser, blade, chemical whitener fluid to rectify any response is prohibited.\nPlease ensure that the Test Booklet has the required number of pages (16) and 100 questions immediately after",
+  "question": "Which of the following is/are not an example(s) of ex-situ conservation?",
   "options": {
-   "A": "",
-   "B": "",
-   "C": "",
-   "D": ""
+   "A": "Zoo and botanical garden",
+   "B": "Tissue culture gene bank",
+   "C": "Arboretum",
+   "D": "Biosphere reserve"
   },
   "answer": "D",
   "answer_text": null,
@@ -86,18 +135,13 @@
   "answer_source": "official_provisional_key",
   "has_visual": false,
   "text_source": "ocr",
-  "page": 1,
+  "page": 2,
   "series": "A",
   "subject": "",
   "topic": "",
   "subtopic": "",
-  "flags": [
-   "options_incomplete",
-   "options_repeat"
-  ],
-  "images": [
-   "images/APSC-Forest-Ranger-2025-Forest-Ranger-Forestry-QP-22-2025/q005.webp"
-  ],
+  "flags": [],
+  "images": [],
   "in_site": true
  },
  {
@@ -107,12 +151,12 @@
   "paper": "Forest-Ranger-Forestry-QP-22-2025",
   "q_no": 6,
   "context": null,
-  "question": "opening the Booklet. In case of any discrepancy, please report the same to the Invigilator.\nNo candidate shall be admitted to the Examination Hall/Room 20 minutes after the commencement of the",
+  "question": "Which of the following is not included within the definition of zoo as per the Wildlife (Protection) Amendment Act, 2022?",
   "options": {
-   "A": "",
-   "B": "",
-   "C": "",
-   "D": ""
+   "A": "An establishment where captive animals are kept for exhibiting to the public",
+   "B": "A circus where captive animals are kept for exhibiting to the public",
+   "C": "Off exhibit facilities such as rescue centres and conservation breeding centres",
+   "D": "An establishment of a licensed dealer in captive animals"
   },
   "answer": "D",
   "answer_text": null,
@@ -120,18 +164,13 @@
   "answer_source": "official_provisional_key",
   "has_visual": false,
   "text_source": "ocr",
-  "page": 1,
+  "page": 2,
   "series": "A",
   "subject": "",
   "topic": "",
   "subtopic": "",
-  "flags": [
-   "options_incomplete",
-   "options_repeat"
-  ],
-  "images": [
-   "images/APSC-Forest-Ranger-2025-Forest-Ranger-Forestry-QP-22-2025/q006.webp"
-  ],
+  "flags": [],
+  "images": [],
   "in_site": true
  },
  {
@@ -141,12 +180,12 @@
   "paper": "Forest-Ranger-Forestry-QP-22-2025",
   "q_no": 7,
   "context": null,
-  "question": "examination.\nNo candidate shall leave the Examination Hall/Room without prior permission of the Supervisor/Invigilator. No",
+  "question": "The System of Binomial Nomen-clature was introduced by",
   "options": {
-   "A": "",
-   "B": "",
-   "C": "",
-   "D": ""
+   "A": "Aristotle",
+   "B": "Carolus Linnaeus",
+   "C": "Charles Darwin",
+   "D": "Ernst Haeckel"
   },
   "answer": "B",
   "answer_text": null,
@@ -154,18 +193,13 @@
   "answer_source": "official_provisional_key",
   "has_visual": false,
   "text_source": "ocr",
-  "page": 1,
+  "page": 2,
   "series": "A",
   "subject": "",
   "topic": "",
   "subtopic": "",
-  "flags": [
-   "options_incomplete",
-   "options_repeat"
-  ],
-  "images": [
-   "images/APSC-Forest-Ranger-2025-Forest-Ranger-Forestry-QP-22-2025/q007.webp"
-  ],
+  "flags": [],
+  "images": [],
   "in_site": true
  },
  {
@@ -175,12 +209,12 @@
   "paper": "Forest-Ranger-Forestry-QP-22-2025",
   "q_no": 8,
   "context": null,
-  "question": "expiry of the full time allotted for each paper.\nNo Mobile Phone, Electronic Communication Device, etc., are allowed to be carried inside the Examination\nHall/Room by the candidates. Any Mobile Phone, Electronic Communication Device, etc., found in possession",
+  "question": "The study of fossils is called",
   "options": {
-   "A": "",
-   "B": "",
-   "C": "",
-   "D": ""
+   "A": "ontogeny",
+   "B": "phylogeny",
+   "C": "palaeontology",
+   "D": "anthropology"
   },
   "answer": "C",
   "answer_text": null,
@@ -188,18 +222,13 @@
   "answer_source": "official_provisional_key",
   "has_visual": false,
   "text_source": "ocr",
-  "page": 1,
+  "page": 3,
   "series": "A",
   "subject": "",
   "topic": "",
   "subtopic": "",
-  "flags": [
-   "options_incomplete",
-   "options_repeat"
-  ],
-  "images": [
-   "images/APSC-Forest-Ranger-2025-Forest-Ranger-Forestry-QP-22-2025/q008.webp"
-  ],
+  "flags": [],
+  "images": [],
   "in_site": true
  },
  {
@@ -209,12 +238,12 @@
   "paper": "Forest-Ranger-Forestry-QP-22-2025",
   "q_no": 9,
   "context": null,
-  "question": "of the candidate inside the Examination Hall/Room, even if on off mode, shall be liable for confiscation.\nNo candidate shall have in his/her possession inside the Examination Hall/Room any book, notebook or loose",
+  "question": "Abney's level is used for measuring",
   "options": {
-   "A": "",
-   "B": "",
-   "C": "",
-   "D": ""
+   "A": "height and contouring",
+   "B": "diameter of a tree",
+   "C": "basal area of a tree",
+   "D": "None of the above"
   },
   "answer": "A",
   "answer_text": null,
@@ -222,18 +251,13 @@
   "answer_source": "official_provisional_key",
   "has_visual": false,
   "text_source": "ocr",
-  "page": 1,
+  "page": 3,
   "series": "A",
   "subject": "",
   "topic": "",
   "subtopic": "",
-  "flags": [
-   "options_incomplete",
-   "options_repeat"
-  ],
-  "images": [
-   "images/APSC-Forest-Ranger-2025-Forest-Ranger-Forestry-QP-22-2025/q009.webp"
-  ],
+  "flags": [],
+  "images": [],
   "in_site": true
  },
  {
@@ -243,7 +267,7 @@
   "paper": "Forest-Ranger-Forestry-QP-22-2025",
   "q_no": 10,
   "context": null,
-  "question": "National parks' created under the\nWildlife (Protection) Act, 1972 are\nexamples of",
+  "question": "National parks' created under the Wildlife (Protection) Act, 1972 are examples of",
   "options": {
    "A": "in-situ conservation",
    "B": "ex-situ conservation",
@@ -272,12 +296,12 @@
   "paper": "Forest-Ranger-Forestry-QP-22-2025",
   "q_no": 11,
   "context": null,
-  "question": "to obtain irregular assistance of any kind.",
+  "question": "Gibbon Wildlife Sanctuary has seven different primate species. Out of the following, which primate species is not found in Gibbon Wildlife Sanctuary?",
   "options": {
-   "A": "",
-   "B": "",
-   "C": "",
-   "D": ""
+   "A": "Stump-tailed macaque",
+   "B": "Hoolock gibbon",
+   "C": "Golden langur",
+   "D": "Capped langur"
   },
   "answer": "C",
   "answer_text": null,
@@ -285,18 +309,13 @@
   "answer_source": "official_provisional_key",
   "has_visual": false,
   "text_source": "ocr",
-  "page": 1,
+  "page": 3,
   "series": "A",
   "subject": "",
   "topic": "",
   "subtopic": "",
-  "flags": [
-   "options_incomplete",
-   "options_repeat"
-  ],
-  "images": [
-   "images/APSC-Forest-Ranger-2025-Forest-Ranger-Forestry-QP-22-2025/q011.webp"
-  ],
+  "flags": [],
+  "images": [],
   "in_site": true
  },
  {
@@ -306,41 +325,7 @@
   "paper": "Forest-Ranger-Forestry-QP-22-2025",
   "q_no": 12,
   "context": null,
-  "question": "This Test Booklet can be carried with you after answering the questions in the prescribed Answer-Sheet.\nNoncompliance with any of the above instructions will render a candidate liable to penalty as may be deemed",
-  "options": {
-   "A": "",
-   "B": "",
-   "C": "",
-   "D": ""
-  },
-  "answer": "B",
-  "answer_text": null,
-  "answer_note": null,
-  "answer_source": "official_provisional_key",
-  "has_visual": false,
-  "text_source": "ocr",
-  "page": 1,
-  "series": "A",
-  "subject": "",
-  "topic": "",
-  "subtopic": "",
-  "flags": [
-   "options_incomplete",
-   "options_repeat"
-  ],
-  "images": [
-   "images/APSC-Forest-Ranger-2025-Forest-Ranger-Forestry-QP-22-2025/q012.webp"
-  ],
-  "in_site": true
- },
- {
-  "id": "APSC-Forest-Ranger-2025-Forest-Ranger-Forestry-QP-22-2025-Q013",
-  "exam": "APSC-Forest-Ranger",
-  "cycle": "2025",
-  "paper": "Forest-Ranger-Forestry-QP-22-2025",
-  "q_no": 13,
-  "context": null,
-  "question": "fit.\nNo rough work is to be done on the OMR Answer-Sheet. You can do the rough work on the space provided in the\nTest Booklet.\nN.B. : There will be negative marking @ O·25 per 1 (one) mark against each wrong answer.\n/64-A\t[ No. of Questions : 100]\n1. The International Day of Forests is\ncelebrated on\n(A) March 21st\nFebruary 2nd\nApril 22nd\n(D)June (D)June 5th\n2. There are two biosphere reserves in\nAssam. These are\n(A) Kaziranga and Manas\n()Manas and Dibru-Saikhowa\n(?) Orang and Nameri\n(D) Manas and Orang\n3. Out of the following primate species,\nwhich one is not found in Assam?\n(A) Bonnet macaque\n(B)Pig-tailed (B)Pig-tailed macaque\n(?) Stump-tailed macaque\n(D) Rhesus macaque\n4. Which one is the correct order of\nIUCN Red List categories used for\nsetting conservation priority?\n(A) Least concern—Near threatened\n—Vulnerable-Endangered—\nCritically endangered\n(Least concern-Vulnerable—\nNear threatened—Endangered—\nCritically endangered\n(C) Near threatened-Least concern\n—Endangered-Vulnerable—\nCritically endangered\n(D) Least concern—Near threatened\n—Endangered-Vulnerable—\nCritically endangered\nRF/FORTY-26/64-A\t2\n5. Which of the following is/are not an\nexample(s) of ex-situ conservation?\n(A) Zoo and botanical garden\n(B) Tissue culture gene bank\nArboretum\n(D)Biosphere (D)Biosphere reserve\n6. Which of the following is not\nincluded within the definition of zoo\nas per the Wildlife (Protection)\nAmendment Act, 2022?\n(A) An establishment where captive\nanimals are kept for exhibiting\nto the public\n(B) A circus where captive animals\nare kept for exhibiting to the\npublic\nOff exhibit facilities such\nas rescue centres and\nconservation breeding centres\n(D) An establishment of a licensed\ndealer in captive animals\n7. The System of Binomial Nomen-\nclature was introduced by\n(?) Aristotle\n(B)Carolus (B)Carolus Linnaeus\nCharles Darwin\n(Ernst Haeckel\n8. The study of fossils is called\n(?) ontogeny\nphylogeny\n(?) palaeontology\nanthropology\n9. Abney's level is used for measuring\n(A) height and contouring\ndiameter of a tree\n(?) basal area of a tree\n(D) None of the above\n10. National parks' created under the\nWildlife (Protection) Act, 1972 are\nexamples of\n(A) in-situ conservation\n(B) ex-situ conservation\n(C) rescue centre or zoo\n(D) None of the above\n11. Gibbon Wildlife Sanctuary has seven\ndifferent primate species. Out of the\nfollowing, which primate species is\nnot found in Gibbon Wildlife\nSanctuary?\n(A) Stump-tailed macaque\nHoolock gibbon\n(C) Golden langur\n(?) Capped langur\nRF/FORTY-26/64-A\n12. Which of the following international\nagreements is specifically aimed at\nreducing greenhouse gas emissions?",
+  "question": "Which of the following international agreements is specifically aimed at reducing greenhouse gas emissions?",
   "options": {
    "A": "Ramsar Convention",
    "B": "Kyoto Protocol",
@@ -353,21 +338,42 @@
   "answer_source": "official_provisional_key",
   "has_visual": false,
   "text_source": "ocr",
-  "page": 1,
+  "page": 3,
   "series": "A",
   "subject": "",
   "topic": "",
   "subtopic": "",
-  "flags": [
-   "possibly_merged"
-  ],
-  "images": [
-   "images/APSC-Forest-Ranger-2025-Forest-Ranger-Forestry-QP-22-2025/q013.webp",
-   "images/APSC-Forest-Ranger-2025-Forest-Ranger-Forestry-QP-22-2025/q013-1.webp",
-   "images/APSC-Forest-Ranger-2025-Forest-Ranger-Forestry-QP-22-2025/q013-2.webp",
-   "images/APSC-Forest-Ranger-2025-Forest-Ranger-Forestry-QP-22-2025/q013-3.webp",
-   "images/APSC-Forest-Ranger-2025-Forest-Ranger-Forestry-QP-22-2025/q013-4.webp"
-  ],
+  "flags": [],
+  "images": [],
+  "in_site": true
+ },
+ {
+  "id": "APSC-Forest-Ranger-2025-Forest-Ranger-Forestry-QP-22-2025-Q013",
+  "exam": "APSC-Forest-Ranger",
+  "cycle": "2025",
+  "paper": "Forest-Ranger-Forestry-QP-22-2025",
+  "q_no": 13,
+  "context": null,
+  "question": "Which one is the State Flower of Assam?",
+  "options": {
+   "A": "Rhynchostylis coelestis",
+   "B": "Rhynchostylis retusa",
+   "C": "Rhynchostylis cymifera",
+   "D": "Rhynchostylis gigantea"
+  },
+  "answer": "B",
+  "answer_text": null,
+  "answer_note": null,
+  "answer_source": "official_provisional_key",
+  "has_visual": false,
+  "text_source": "ocr",
+  "page": 3,
+  "series": "A",
+  "subject": "",
+  "topic": "",
+  "subtopic": "",
+  "flags": [],
+  "images": [],
   "in_site": true
  },
  {
@@ -377,7 +383,7 @@
   "paper": "Forest-Ranger-Forestry-QP-22-2025",
   "q_no": 14,
   "context": null,
-  "question": "What does glabrous mean in\nBotany?",
+  "question": "What does glabrous mean in Botany?",
   "options": {
    "A": "A leaf surface devoid of hair",
    "B": "An oval-shaped leaf structure",
@@ -406,12 +412,12 @@
   "paper": "Forest-Ranger-Forestry-QP-22-2025",
   "q_no": 15,
   "context": null,
-  "question": "Pick the right sequence of taxonomic\ncategories.\nDivision-Class-Family—Tribe\n—Order-Genus-Species\nivision—Class—Family-Order\n—Tribe-Genus-Species\n)Division—Class-Order—Family\n—Tribe-Genus-Species\nDivision—Order—Class—Family\n—Genus—Tribe Species",
+  "question": "Pick the right sequence of taxonomic categories.",
   "options": {
-   "A": "",
-   "B": "",
-   "C": "",
-   "D": ""
+   "A": "Division-Class-Family—Tribe —Order-Genus-Species",
+   "B": "ivision—Class—Family-Order —Tribe-Genus-Species",
+   "C": "Division—Class-Order—Family —Tribe-Genus-Species",
+   "D": "Division—Order—Class—Family —Genus—Tribe Species"
   },
   "answer": "C",
   "answer_text": null,
@@ -424,13 +430,8 @@
   "subject": "",
   "topic": "",
   "subtopic": "",
-  "flags": [
-   "options_incomplete",
-   "options_repeat"
-  ],
-  "images": [
-   "images/APSC-Forest-Ranger-2025-Forest-Ranger-Forestry-QP-22-2025/q015.webp"
-  ],
+  "flags": [],
+  "images": [],
   "in_site": true
  },
  {
@@ -440,11 +441,11 @@
   "paper": "Forest-Ranger-Forestry-QP-22-2025",
   "q_no": 16,
   "context": null,
-  "question": "What does the word 'biosphere' refer\nto?",
+  "question": "What does the word 'biosphere' refer to?",
   "options": {
    "A": "A landmass having endangered species",
    "B": "The earth as an ecosystem",
-   "C": "A forest area that requires im- mediate conservation strategy",
+   "C": "A forest area that requires im-mediate conservation strategy",
    "D": "A natural tourist destination"
   },
   "answer": "B",
@@ -469,7 +470,7 @@
   "paper": "Forest-Ranger-Forestry-QP-22-2025",
   "q_no": 17,
   "context": null,
-  "question": "By which Constitutional Amendment\nAct were forests' transferred from\nthe State List to the Concurrent\nList?",
+  "question": "By which Constitutional Amendment Act were forests' transferred from the State List to the Concurrent List?",
   "options": {
    "A": "The 24th Amendment Act, 1971",
    "B": "The 42nd Amendment Act, 1976",
@@ -498,7 +499,7 @@
   "paper": "Forest-Ranger-Forestry-QP-22-2025",
   "q_no": 18,
   "context": null,
-  "question": "The Scheduled Tribes and Other\nTraditional Forest Dwellers\n(Recognition of Forest Rights) Act\nwas enacted in which year?",
+  "question": "The Scheduled Tribes and Other Traditional Forest Dwellers (Recognition of Forest Rights) Act was enacted in which year?",
   "options": {
    "A": "1996",
    "B": "2006",
@@ -527,12 +528,12 @@
   "paper": "Forest-Ranger-Forestry-QP-22-2025",
   "q_no": 19,
   "context": null,
-  "question": "Which of the following are\ngreenhouse gases covered under the\nKyoto Protocol?\nCO2, CH4, N2O, HFCs, PFCSs,\nSF6\n(B)CO2, CO, H2O, SO2, C2H4,\nPFCs\n(CCO, H2O, N2O, HFCs, C2H4,\nSF6\nCO2, CH4, N2O, C2H4, PFCs,\nH20",
+  "question": "Which of the following are greenhouse gases covered under the Kyoto Protocol?",
   "options": {
-   "A": "",
-   "B": "",
-   "C": "",
-   "D": ""
+   "A": "CO2, CH4, N2O, HFCs, PFCSs, SF6",
+   "B": "CO2, CO, H2O, SO2, C2H4, PFCs",
+   "C": "CO, H2O, N2O, HFCs, C2H4, SF6",
+   "D": "CO2, CH4, N2O, C2H4, PFCs, H20"
   },
   "answer": "A",
   "answer_text": null,
@@ -545,13 +546,8 @@
   "subject": "",
   "topic": "",
   "subtopic": "",
-  "flags": [
-   "options_incomplete",
-   "options_repeat"
-  ],
-  "images": [
-   "images/APSC-Forest-Ranger-2025-Forest-Ranger-Forestry-QP-22-2025/q019.webp"
-  ],
+  "flags": [],
+  "images": [],
   "in_site": true
  },
  {
@@ -561,7 +557,7 @@
   "paper": "Forest-Ranger-Forestry-QP-22-2025",
   "q_no": 20,
   "context": null,
-  "question": "Out of the following primate species,\nwhich one is endemic to Assam and\nBhutan?",
+  "question": "Out of the following primate species, which one is endemic to Assam and Bhutan?",
   "options": {
    "A": "Hoolock gibbon",
    "B": "Phayre's leaf monkey",
@@ -619,12 +615,12 @@
   "paper": "Forest-Ranger-Forestry-QP-22-2025",
   "q_no": 22,
   "context": null,
-  "question": "'Van Mahotsav' is celebrated during\nthe period from\n(1st to 7th July\n(1st to 7th June\n5th to 12th June\n21st to 27th March",
+  "question": "'Van Mahotsav' is celebrated during the period from",
   "options": {
-   "A": "",
-   "B": "",
-   "C": "",
-   "D": ""
+   "A": "1st to 7th July",
+   "B": "1st to 7th June",
+   "C": "5th to 12th June",
+   "D": "21st to 27th March"
   },
   "answer": "A",
   "answer_text": null,
@@ -637,13 +633,8 @@
   "subject": "",
   "topic": "",
   "subtopic": "",
-  "flags": [
-   "options_incomplete",
-   "options_repeat"
-  ],
-  "images": [
-   "images/APSC-Forest-Ranger-2025-Forest-Ranger-Forestry-QP-22-2025/q022.webp"
-  ],
+  "flags": [],
+  "images": [],
   "in_site": true
  },
  {
@@ -653,7 +644,7 @@
   "paper": "Forest-Ranger-Forestry-QP-22-2025",
   "q_no": 23,
   "context": null,
-  "question": "Which of the following is a key\ncharacteristic of a riparian forest?",
+  "question": "Which of the following is a key characteristic of a riparian forest?",
   "options": {
    "A": "Located in arid, desert-like regions",
    "B": "Found along the banks of rivers and streams",
@@ -682,7 +673,7 @@
   "paper": "Forest-Ranger-Forestry-QP-22-2025",
   "q_no": 24,
   "context": null,
-  "question": "Which one of the following species\ndoes not belong to the family\nPoaceae?",
+  "question": "Which one of the following species does not belong to the family Poaceae?",
   "options": {
    "A": "Bambusa balcooa",
    "B": "Dendrocalamus hamiltonii",
@@ -711,7 +702,7 @@
   "paper": "Forest-Ranger-Forestry-QP-22-2025",
   "q_no": 25,
   "context": null,
-  "question": "What does an endemic species refer\nto?",
+  "question": "What does an endemic species refer to?",
   "options": {
    "A": "A species with a wide distribution",
    "B": "A species found only in a specific area",
@@ -740,7 +731,7 @@
   "paper": "Forest-Ranger-Forestry-QP-22-2025",
   "q_no": 26,
   "context": null,
-  "question": "In-situ conservation of biodiversity\nincludes",
+  "question": "In-situ conservation of biodiversity includes",
   "options": {
    "A": "botanical gardens",
    "B": "zOos",
@@ -769,7 +760,7 @@
   "paper": "Forest-Ranger-Forestry-QP-22-2025",
   "q_no": 27,
   "context": null,
-  "question": "The arrangement of leaves on a stem\nis called",
+  "question": "The arrangement of leaves on a stem is called",
   "options": {
    "A": "phyllotaxy",
    "B": "vernation",
@@ -798,7 +789,7 @@
   "paper": "Forest-Ranger-Forestry-QP-22-2025",
   "q_no": 28,
   "context": null,
-  "question": "Under FRA, rights can be claimed\nby Scheduled Tribes and other\ntraditional forest dwellers provided,\nthey were residing in forest and\ndepending on it before which cut-off\ndate?",
+  "question": "Under FRA, rights can be claimed by Scheduled Tribes and other traditional forest dwellers provided, they were residing in forest and depending on it before which cut-off date?",
   "options": {
    "A": "1st January, 1950",
    "B": "15th August, 1947",
@@ -827,7 +818,7 @@
   "paper": "Forest-Ranger-Forestry-QP-22-2025",
   "q_no": 29,
   "context": null,
-  "question": "The International Day for Biological\nDiversity is observed on",
+  "question": "The International Day for Biological Diversity is observed on",
   "options": {
    "A": "2nd February",
    "B": "22nd May",
@@ -856,7 +847,7 @@
   "paper": "Forest-Ranger-Forestry-QP-22-2025",
   "q_no": 30,
   "context": null,
-  "question": "In phylogenetic system of\nclassification of plants, which is the\nmost primitive family (among\nangiosperms—dicotyledons)?",
+  "question": "In phylogenetic system of classification of plants, which is the most primitive family (among angiosperms—dicotyledons)?",
   "options": {
    "A": "Magnoliaceae",
    "B": "Orchidaceae",
@@ -885,7 +876,7 @@
   "paper": "Forest-Ranger-Forestry-QP-22-2025",
   "q_no": 31,
   "context": null,
-  "question": "In Botany, which is called an\ninflorescence?",
+  "question": "In Botany, which is called an inflorescence?",
   "options": {
    "A": "A mechanism through which pollination takes place in plants",
    "B": "A type of floricultural practice",
@@ -914,7 +905,7 @@
   "paper": "Forest-Ranger-Forestry-QP-22-2025",
   "q_no": 32,
   "context": null,
-  "question": "The Central Zoo Authority (CZA) was\nestablished under which Act?",
+  "question": "The Central Zoo Authority (CZA) was established under which Act?",
   "options": {
    "A": "The Biological Diversity Act, 2002",
    "B": "The Wildlife (Protection) Act, 1972",
@@ -946,7 +937,7 @@
   "question": "The pH' of soil indicates",
   "options": {
    "A": "salinity of soil only",
-   "B": "acidity or alkalinity of soil",
+   "B": "cidity or alkalinity of soil",
    "C": "organic matter content",
    "D": "soil porosity"
   },
@@ -972,7 +963,7 @@
   "paper": "Forest-Ranger-Forestry-QP-22-2025",
   "q_no": 34,
   "context": null,
-  "question": "How many elephant reserves are\nofficially notified in Assam?",
+  "question": "How many elephant reserves are officially notified in Assam?",
   "options": {
    "A": "",
    "B": "4",
@@ -1005,7 +996,7 @@
   "paper": "Forest-Ranger-Forestry-QP-22-2025",
   "q_no": 35,
   "context": null,
-  "question": "The Indian rhinoceros (Rhinoceros\nunicornis) is listed under which\ncategory of IUCN Red List?",
+  "question": "The Indian rhinoceros (Rhinoceros unicornis) is listed under which category of IUCN Red List?",
   "options": {
    "A": "Vulnerable",
    "B": "Endangered",
@@ -1034,7 +1025,7 @@
   "paper": "Forest-Ranger-Forestry-QP-22-2025",
   "q_no": 36,
   "context": null,
-  "question": "In the Wildlife Protection\nAmendment Act, 2022, the total\nnumber of schedules have been\nrationalized to",
+  "question": "In the Wildlife Protection Amendment Act, 2022, the total number of schedules have been rationalized to",
   "options": {
    "A": "Schedule I to V",
    "B": "Schedule I to VI",
@@ -1121,7 +1112,7 @@
   "paper": "Forest-Ranger-Forestry-QP-22-2025",
   "q_no": 39,
   "context": null,
-  "question": "Which Act provides the legal\nframework for declaring Eco-\nSensitive Zones (ESZs)?",
+  "question": "Which Act provides the legal framework for declaring Eco- Sensitive Zones (ESZs)?",
   "options": {
    "A": "The Air Act, 1981",
    "B": "The Environment (Protection) Act, 1986",
@@ -1150,7 +1141,7 @@
   "paper": "Forest-Ranger-Forestry-QP-22-2025",
   "q_no": 40,
   "context": null,
-  "question": "The Schedule III of the Wildlife\n(Protection) Act, 1972 (as amended\nin 2022) includes",
+  "question": "The Schedule III of the Wildlife (Protection) Act, 1972 (as amended in 2022) includes",
   "options": {
    "A": "specified mammals",
    "B": "specified birds",
@@ -1179,7 +1170,7 @@
   "paper": "Forest-Ranger-Forestry-QP-22-2025",
   "q_no": 41,
   "context": null,
-  "question": "Hoolock gibbon is the only ape found\nin India. The colour of the adult\nHoolock gibbon is black. What is the\ncolour of female adult Hoolock\ngibbon found in Assam?",
+  "question": "Hoolock gibbon is the only ape found in India. The colour of the adult Hoolock gibbon is black. What is the colour of female adult Hoolock gibbon found in Assam?",
   "options": {
    "A": "Grey",
    "B": "Tanned copper",
@@ -1208,12 +1199,12 @@
   "paper": "Forest-Ranger-Forestry-QP-22-2025",
   "q_no": 42,
   "context": null,
-  "question": "Flowering plants having unisexual\n(male or female) flowers on separate\nindividual plant are known as\nmonoecious plant\ndioecious plant\ndeciduous plant\nNone of the above",
+  "question": "Flowering plants having unisexual (male or female) flowers on separate individual plant are known as",
   "options": {
-   "A": "",
-   "B": "",
-   "C": "",
-   "D": ""
+   "A": "monoecious plant",
+   "B": "dioecious plant",
+   "C": "deciduous plant",
+   "D": "None of the above"
   },
   "answer": "B",
   "answer_text": null,
@@ -1226,13 +1217,8 @@
   "subject": "",
   "topic": "",
   "subtopic": "",
-  "flags": [
-   "options_incomplete",
-   "options_repeat"
-  ],
-  "images": [
-   "images/APSC-Forest-Ranger-2025-Forest-Ranger-Forestry-QP-22-2025/q042.webp"
-  ],
+  "flags": [],
+  "images": [],
   "in_site": true
  },
  {
@@ -1242,7 +1228,7 @@
   "paper": "Forest-Ranger-Forestry-QP-22-2025",
   "q_no": 43,
   "context": null,
-  "question": "Primary succession on bare rock is\ntermed as",
+  "question": "Primary succession on bare rock is termed as",
   "options": {
    "A": "xerosere",
    "B": "lithosere",
@@ -1271,12 +1257,12 @@
   "paper": "Forest-Ranger-Forestry-QP-22-2025",
   "q_no": 44,
   "context": null,
-  "question": "Acid rain is mainly caused by the\nemission of\nCO2 and CH4\n(B)SO2 and NOx\nO3 and CFCs\n(CO and CO2",
+  "question": "Acid rain is mainly caused by the emission of",
   "options": {
-   "A": "",
-   "B": "",
-   "C": "",
-   "D": ""
+   "A": "CO2 and CH4",
+   "B": "SO2 and NOx",
+   "C": "O3 and CFCs",
+   "D": "O and CO2"
   },
   "answer": "B",
   "answer_text": null,
@@ -1289,13 +1275,8 @@
   "subject": "",
   "topic": "",
   "subtopic": "",
-  "flags": [
-   "options_incomplete",
-   "options_repeat"
-  ],
-  "images": [
-   "images/APSC-Forest-Ranger-2025-Forest-Ranger-Forestry-QP-22-2025/q044.webp"
-  ],
+  "flags": [],
+  "images": [],
   "in_site": true
  },
  {
@@ -1334,12 +1315,12 @@
   "paper": "Forest-Ranger-Forestry-QP-22-2025",
   "q_no": 46,
   "context": null,
-  "question": "Where does the term 'phyllotaxy'\nThe term is used to describe the\narrangement of flowers in plant\nThe term is used to describe the\narrangement of leaves around\nthe stem\n(C)The term is used to describe the\ndifferent forest types\n()The term is used to describe the\ndifferent stages of succession",
+  "question": "Where does the term 'phyllotaxy'",
   "options": {
-   "A": "",
-   "B": "",
-   "C": "",
-   "D": ""
+   "A": "The term is used to describe the arrangement of flowers in plant",
+   "B": "The term is used to describe the arrangement of leaves around the stem",
+   "C": "The term is used to describe the different forest types",
+   "D": "The term is used to describe the different stages of succession"
   },
   "answer": "B",
   "answer_text": null,
@@ -1352,13 +1333,8 @@
   "subject": "",
   "topic": "",
   "subtopic": "",
-  "flags": [
-   "options_incomplete",
-   "options_repeat"
-  ],
-  "images": [
-   "images/APSC-Forest-Ranger-2025-Forest-Ranger-Forestry-QP-22-2025/q046.webp"
-  ],
+  "flags": [],
+  "images": [],
   "in_site": true
  },
  {
@@ -1368,12 +1344,12 @@
   "paper": "Forest-Ranger-Forestry-QP-22-2025",
   "q_no": 47,
   "context": null,
-  "question": "Which of the following are different\ntypes of aestivation?\nHypanthodium, Head\napitulum), Umbel\n()Valvate, Twisted, Imbricate\nAlternate, Opposite, Whorled\n(D)Marginal, Basal, Free Central",
+  "question": "Which of the following are different types of aestivation?\n(A) Hypanthodium, Head",
   "options": {
-   "A": "",
-   "B": "",
-   "C": "",
-   "D": ""
+   "A": "apitulum), Umbel",
+   "B": "Valvate, Twisted, Imbricate",
+   "C": "Alternate, Opposite, Whorled",
+   "D": "Marginal, Basal, Free Central"
   },
   "answer": "B",
   "answer_text": null,
@@ -1386,13 +1362,8 @@
   "subject": "",
   "topic": "",
   "subtopic": "",
-  "flags": [
-   "options_incomplete",
-   "options_repeat"
-  ],
-  "images": [
-   "images/APSC-Forest-Ranger-2025-Forest-Ranger-Forestry-QP-22-2025/q047.webp"
-  ],
+  "flags": [],
+  "images": [],
   "in_site": true
  },
  {
@@ -1402,7 +1373,7 @@
   "paper": "Forest-Ranger-Forestry-QP-22-2025",
   "q_no": 48,
   "context": null,
-  "question": "The hypogeal germination' of seeds\nmeans",
+  "question": "The hypogeal germination' of seeds means",
   "options": {
    "A": "cotyledons remain below the ground",
    "B": "cotyledons come above the ground",
@@ -1431,7 +1402,7 @@
   "paper": "Forest-Ranger-Forestry-QP-22-2025",
   "q_no": 49,
   "context": null,
-  "question": "The outermost covering of a seed is\ncalled",
+  "question": "The outermost covering of a seed is called",
   "options": {
    "A": "endosperm",
    "B": "cotyledon",
@@ -1460,7 +1431,7 @@
   "paper": "Forest-Ranger-Forestry-QP-22-2025",
   "q_no": 50,
   "context": null,
-  "question": "Which elephant reserve in Assam is\nlinked to Manas Tiger Reserve and\nBhutan's forest landscape?",
+  "question": "Which elephant reserve in Assam is linked to Manas Tiger Reserve and Bhutan's forest landscape?",
   "options": {
    "A": "Sonitpur Elephant Reserve",
    "B": "Kaziranga-Karbi Anglong Elephant Reserve",
@@ -1489,12 +1460,12 @@
   "paper": "Forest-Ranger-Forestry-QP-22-2025",
   "q_no": 51,
   "context": null,
-  "question": "The study of freshwater ecosystem is\ncalled\n)limnology\noceanography\nhydrobiology\naquatic ecology",
+  "question": "The study of freshwater ecosystem is called",
   "options": {
-   "A": "",
-   "B": "",
-   "C": "",
-   "D": ""
+   "A": "limnology",
+   "B": "oceanography",
+   "C": "hydrobiology",
+   "D": "aquatic ecology"
   },
   "answer": "A",
   "answer_text": null,
@@ -1507,13 +1478,8 @@
   "subject": "",
   "topic": "",
   "subtopic": "",
-  "flags": [
-   "options_incomplete",
-   "options_repeat"
-  ],
-  "images": [
-   "images/APSC-Forest-Ranger-2025-Forest-Ranger-Forestry-QP-22-2025/q051.webp"
-  ],
+  "flags": [],
+  "images": [],
   "in_site": true
  },
  {
@@ -1523,12 +1489,12 @@
   "paper": "Forest-Ranger-Forestry-QP-22-2025",
   "q_no": 52,
   "context": null,
-  "question": "Natality refers to\nbirthrate\n(death rate\ngrowth rate\npopulation density",
+  "question": "Natality refers to",
   "options": {
-   "A": "",
-   "B": "",
-   "C": "",
-   "D": ""
+   "A": "birthrate",
+   "B": "eath rate",
+   "C": "growth rate",
+   "D": "population density"
   },
   "answer": "A",
   "answer_text": null,
@@ -1541,13 +1507,8 @@
   "subject": "",
   "topic": "",
   "subtopic": "",
-  "flags": [
-   "options_incomplete",
-   "options_repeat"
-  ],
-  "images": [
-   "images/APSC-Forest-Ranger-2025-Forest-Ranger-Forestry-QP-22-2025/q052.webp"
-  ],
+  "flags": [],
+  "images": [],
   "in_site": true
  },
  {
@@ -1557,10 +1518,10 @@
   "paper": "Forest-Ranger-Forestry-QP-22-2025",
   "q_no": 53,
   "context": null,
-  "question": "Which scientific method is the\nprimary tool for estimating tiger\npopulations in India?",
+  "question": "Which scientific method is the primary tool for estimating tiger populations in India?",
   "options": {
    "A": "Line transect method",
-   "B": "Camera trapping and mark- recapture",
+   "B": "amera trapping and mark-recapture",
    "C": "Direct sighting count",
    "D": "Radio telemetry only"
   },
@@ -1586,7 +1547,7 @@
   "paper": "Forest-Ranger-Forestry-QP-22-2025",
   "q_no": 54,
   "context": null,
-  "question": "Which of the following are the tiger\nreserves in Assam?",
+  "question": "Which of the following are the tiger reserves in Assam?",
   "options": {
    "A": "Manas, Nameri, Kaziranga, Dibru-Saikhowa",
    "B": "Manas, Orang, Raimona, Kaziranga",
@@ -1615,7 +1576,7 @@
   "paper": "Forest-Ranger-Forestry-QP-22-2025",
   "q_no": 55,
   "context": null,
-  "question": "The NGO associated with Assam\nForest Department in managing the\nCentre for Wildlife Rehabilitation\nand Conservation (CWRC) in\nPanbari, Kaziranga is",
+  "question": "The NGO associated with Assam Forest Department in managing the Centre for Wildlife Rehabilitation and Conservation (CWRC) in Panbari, Kaziranga is",
   "options": {
    "A": "WWF",
    "B": "WWT",
@@ -1673,7 +1634,7 @@
   "paper": "Forest-Ranger-Forestry-QP-22-2025",
   "q_no": 57,
   "context": null,
-  "question": "The practice of raising forest crops\nand managing them is called",
+  "question": "The practice of raising forest crops and managing them is called",
   "options": {
    "A": "dendrology",
    "B": "silviculture",
@@ -1702,7 +1663,7 @@
   "paper": "Forest-Ranger-Forestry-QP-22-2025",
   "q_no": 58,
   "context": null,
-  "question": "A species of animal or plant which is\nnot native and whose introduction or\nspread may threaten or adversely\nimpact wildlife or its habitat is called",
+  "question": "A species of animal or plant which is not native and whose introduction or spread may threaten or adversely impact wildlife or its habitat is called",
   "options": {
    "A": "exotic species",
    "B": "invasive alien species",
@@ -1731,7 +1692,7 @@
   "paper": "Forest-Ranger-Forestry-QP-22-2025",
   "q_no": 59,
   "context": null,
-  "question": "As per the Wildlife (Protection) Act,\n1972, wildlife' includes",
+  "question": "As per the Wildlife (Protection) Act, 1972, wildlife' includes",
   "options": {
    "A": "only the animals found in national parks, wildlife sanctuaries and tiger reserves",
    "B": "any animal, aquatic or land vegetation, which forms part of any habitat",
@@ -1760,7 +1721,7 @@
   "paper": "Forest-Ranger-Forestry-QP-22-2025",
   "q_no": 60,
   "context": null,
-  "question": "The author of the book, Flora of\nAssam, Vol-V, which deals with\nGramineae, is",
+  "question": "The author of the book, Flora of Assam, Vol-V, which deals with Gramineae, is",
   "options": {
    "A": "Cap. Kingdon-Ward",
    "B": "V. Narayanaswami",
@@ -1789,12 +1750,12 @@
   "paper": "Forest-Ranger-Forestry-QP-22-2025",
   "q_no": 61,
   "context": null,
-  "question": "The loss or excretion of water in the\nform of liquid droplets from the\nleaves and other parts of an intact\nplant is called\ntranspiration\nguttation\nprecipitation\nevaporation",
+  "question": "The loss or excretion of water in the form of liquid droplets from the leaves and other parts of an intact plant is called",
   "options": {
-   "A": "",
-   "B": "",
-   "C": "",
-   "D": ""
+   "A": "transpiration",
+   "B": "guttation",
+   "C": "precipitation",
+   "D": "evaporation"
   },
   "answer": "B",
   "answer_text": null,
@@ -1807,13 +1768,8 @@
   "subject": "",
   "topic": "",
   "subtopic": "",
-  "flags": [
-   "options_incomplete",
-   "options_repeat"
-  ],
-  "images": [
-   "images/APSC-Forest-Ranger-2025-Forest-Ranger-Forestry-QP-22-2025/q061.webp"
-  ],
+  "flags": [],
+  "images": [],
   "in_site": true
  },
  {
@@ -1823,7 +1779,7 @@
   "paper": "Forest-Ranger-Forestry-QP-22-2025",
   "q_no": 62,
   "context": null,
-  "question": "The upward movement of water from\nthe root towards the top of the plant\nis known as",
+  "question": "The upward movement of water from the root towards the top of the plant is known as",
   "options": {
    "A": "ascent of sap",
    "B": "guttation",
@@ -1852,12 +1808,12 @@
   "paper": "Forest-Ranger-Forestry-QP-22-2025",
   "q_no": 63,
   "context": null,
-  "question": "The study of interactions between\nclimate and vegetation is called\nsynecology\nautecology\nphenology\nclimatology",
+  "question": "The study of interactions between climate and vegetation is called",
   "options": {
-   "A": "",
-   "B": "",
-   "C": "",
-   "D": ""
+   "A": "synecology",
+   "B": "autecology",
+   "C": "phenology",
+   "D": "climatology"
   },
   "answer": "A",
   "answer_text": null,
@@ -1870,13 +1826,8 @@
   "subject": "",
   "topic": "",
   "subtopic": "",
-  "flags": [
-   "options_incomplete",
-   "options_repeat"
-  ],
-  "images": [
-   "images/APSC-Forest-Ranger-2025-Forest-Ranger-Forestry-QP-22-2025/q063.webp"
-  ],
+  "flags": [],
+  "images": [],
   "in_site": true
  },
  {
@@ -1886,7 +1837,7 @@
   "paper": "Forest-Ranger-Forestry-QP-22-2025",
   "q_no": 64,
   "context": null,
-  "question": "Mental illness of captive wild\nanimals caused by the stress of\ncaptivity is known as",
+  "question": "Mental illness of captive wild animals caused by the stress of captivity is known as",
   "options": {
    "A": "zoonosis",
    "B": "zoochosis",
@@ -1915,7 +1866,7 @@
   "paper": "Forest-Ranger-Forestry-QP-22-2025",
   "q_no": 65,
   "context": null,
-  "question": "There are some animals that are\nmainly active in the daytime, some\nare mainly active during night, some\nare primarily active during twilight\nhours, at dawn and dusk and some\nare active during both the day and\nnight. The animals which are mainly\nactive during daytime is called",
+  "question": "There are some animals that are mainly active in the daytime, some are mainly active during night, some are primarily active during twilight hours, at dawn and dusk and some are active during both the day and night. The animals which are mainly active during daytime is called",
   "options": {
    "A": "cathemeral",
    "B": "crepuscular",
@@ -1944,7 +1895,7 @@
   "paper": "Forest-Ranger-Forestry-QP-22-2025",
   "q_no": 66,
   "context": null,
-  "question": "The National Biodiversity Authority'\nis established under the provision of",
+  "question": "The National Biodiversity Authority' is established under the provision of",
   "options": {
    "A": "the Wildlife (Protection) Act, 1972",
    "B": "the Biological Diversity Act, 2002",
@@ -1973,12 +1924,12 @@
   "paper": "Forest-Ranger-Forestry-QP-22-2025",
   "q_no": 67,
   "context": null,
-  "question": "An unseasonable yellowing of foliage,\nsymptomatic of a chlorophyll\ndeficiency in the leaf tissues under\nnormal light conditions is known as\nchlorosis\nnecrosis\netiolation\nmosaic disease",
+  "question": "An unseasonable yellowing of foliage, symptomatic of a chlorophyll deficiency in the leaf tissues under normal light conditions is known as",
   "options": {
-   "A": "",
-   "B": "",
-   "C": "",
-   "D": ""
+   "A": "chlorosis",
+   "B": "necrosis",
+   "C": "etiolation",
+   "D": "mosaic disease"
   },
   "answer": "A",
   "answer_text": null,
@@ -1991,13 +1942,8 @@
   "subject": "",
   "topic": "",
   "subtopic": "",
-  "flags": [
-   "options_incomplete",
-   "options_repeat"
-  ],
-  "images": [
-   "images/APSC-Forest-Ranger-2025-Forest-Ranger-Forestry-QP-22-2025/q067.webp"
-  ],
+  "flags": [],
+  "images": [],
   "in_site": true
  },
  {
@@ -2007,12 +1953,12 @@
   "paper": "Forest-Ranger-Forestry-QP-22-2025",
   "q_no": 68,
   "context": null,
-  "question": "The annual increase in volume of a\ntree or forest is termed as\nrotation\nincrement\nyield\ncoppice",
+  "question": "The annual increase in volume of a tree or forest is termed as",
   "options": {
-   "A": "",
-   "B": "",
-   "C": "",
-   "D": ""
+   "A": "rotation",
+   "B": "increment",
+   "C": "yield",
+   "D": "coppice"
   },
   "answer": "B",
   "answer_text": null,
@@ -2025,13 +1971,8 @@
   "subject": "",
   "topic": "",
   "subtopic": "",
-  "flags": [
-   "options_incomplete",
-   "options_repeat"
-  ],
-  "images": [
-   "images/APSC-Forest-Ranger-2025-Forest-Ranger-Forestry-QP-22-2025/q068.webp"
-  ],
+  "flags": [],
+  "images": [],
   "in_site": true
  },
  {
@@ -2041,7 +1982,7 @@
   "paper": "Forest-Ranger-Forestry-QP-22-2025",
   "q_no": 69,
   "context": null,
-  "question": "The Indian Council of Forestry\nResearch and Education (ICFRE) has\nits headquarters at",
+  "question": "The Indian Council of Forestry Research and Education (ICFRE) has its headquarters at",
   "options": {
    "A": "Dehradun",
    "B": "Jabalpur",
@@ -2070,7 +2011,7 @@
   "paper": "Forest-Ranger-Forestry-QP-22-2025",
   "q_no": 70,
   "context": null,
-  "question": "The Kyoto Protocol was adopted in\nwhich year?",
+  "question": "The Kyoto Protocol was adopted in which year?",
   "options": {
    "A": "1992",
    "B": "1997",
@@ -2099,7 +2040,7 @@
   "paper": "Forest-Ranger-Forestry-QP-22-2025",
   "q_no": 71,
   "context": null,
-  "question": "The Kyoto Protocol is linked to which\ninternational agreement?",
+  "question": "The Kyoto Protocol is linked to which international agreement?",
   "options": {
    "A": "Paris Agreement",
    "B": "Montreal Protocol",
@@ -2128,12 +2069,12 @@
   "paper": "Forest-Ranger-Forestry-QP-22-2025",
   "q_no": 72,
   "context": null,
-  "question": "The process by which communities\nchange in structure and composition\nof vegetation over time is known as\nadaptation\nevolution\necological succession\ncoevolution",
+  "question": "The process by which communities change in structure and composition of vegetation over time is known as",
   "options": {
-   "A": "",
-   "B": "",
-   "C": "",
-   "D": ""
+   "A": "adaptation",
+   "B": "evolution",
+   "C": "ecological succession",
+   "D": "coevolution"
   },
   "answer": "C",
   "answer_text": null,
@@ -2146,13 +2087,8 @@
   "subject": "",
   "topic": "",
   "subtopic": "",
-  "flags": [
-   "options_incomplete",
-   "options_repeat"
-  ],
-  "images": [
-   "images/APSC-Forest-Ranger-2025-Forest-Ranger-Forestry-QP-22-2025/q072.webp"
-  ],
+  "flags": [],
+  "images": [],
   "in_site": true
  },
  {
@@ -2162,7 +2098,7 @@
   "paper": "Forest-Ranger-Forestry-QP-22-2025",
   "q_no": 73,
   "context": null,
-  "question": "The Montreal Protocol (1987) was\ndesigned to address which ecological\nevent?",
+  "question": "The Montreal Protocol (1987) was designed to address which ecological event?",
   "options": {
    "A": "Global warming",
    "B": "Ozone depletion",
@@ -2191,7 +2127,7 @@
   "paper": "Forest-Ranger-Forestry-QP-22-2025",
   "q_no": 74,
   "context": null,
-  "question": "World Wetlands Day' is celebrated\nevery year to mark the date of the\nadoption of the Convention on\nWetlands, 1971, in the Iranian City\nof Ramsar. On which date is the\nWorld Wetlands Day' celebrated?",
+  "question": "World Wetlands Day' is celebrated every year to mark the date of the adoption of the Convention on Wetlands, 1971, in the Iranian City of Ramsar. On which date is the World Wetlands Day' celebrated?",
   "options": {
    "A": "12th January",
    "B": "2nd February",
@@ -2220,7 +2156,7 @@
   "paper": "Forest-Ranger-Forestry-QP-22-2025",
   "q_no": 75,
   "context": null,
-  "question": "Periodic movement of individualor\ngroups of animals and birds between\ntwo geographic regions in response\nto various stimuli is known as",
+  "question": "Periodic movement of individualor groups of animals and birds between two geographic regions in response to various stimuli is known as",
   "options": {
    "A": "tropism",
    "B": "nastic movement",
@@ -2249,7 +2185,7 @@
   "paper": "Forest-Ranger-Forestry-QP-22-2025",
   "q_no": 76,
   "context": null,
-  "question": "As per the International Code of\nNomenclature for algae, fungi, and\nplants, the one specimen or\nillustration indicated as the\nnomenclatural type by the author(s)\nof a name of a new species is called\nholotype. What is the duplicate\nspecimen of the holotype called?",
+  "question": "As per the International Code of Nomenclature for algae, fungi, and plants, the one specimen or illustration indicated as the nomenclatural type by the author(s) of a name of a new species is called holotype. What is the duplicate specimen of the holotype called?",
   "options": {
    "A": "Isotype",
    "B": "Syntype",
@@ -2278,7 +2214,7 @@
   "paper": "Forest-Ranger-Forestry-QP-22-2025",
   "q_no": 77,
   "context": null,
-  "question": "Association between the roots of\nhigher plants and a fungus in the\nnature of symbiosis is known as",
+  "question": "Association between the roots of higher plants and a fungus in the nature of symbiosis is known as",
   "options": {
    "A": "tylosis",
    "B": "mycorrhiza",
@@ -2307,7 +2243,7 @@
   "paper": "Forest-Ranger-Forestry-QP-22-2025",
   "q_no": 78,
   "context": null,
-  "question": "An intense form of soil erosion that\ncreates large, deep channels in the\nlandscape caused by surface water\nrunoff is known as",
+  "question": "An intense form of soil erosion that creates large, deep channels in the landscape caused by surface water runoff is known as",
   "options": {
    "A": "geological erosion",
    "B": "gully erosion",
@@ -2336,7 +2272,7 @@
   "paper": "Forest-Ranger-Forestry-QP-22-2025",
   "q_no": 79,
   "context": null,
-  "question": "The branch of forestry which deals\nwith the determination of\ndimensions (e.g., diameter, height,\nvolume, etc.), form, volume, age and\nincrement of single tree, stand or\nwhole woods, either standing or after\nfelling, is called",
+  "question": "The branch of forestry which deals with the determination of dimensions (e.g., diameter, height, volume, etc.), form, volume, age and increment of single tree, stand or whole woods, either standing or after felling, is called",
   "options": {
    "A": "metrology",
    "B": "forest mensuration",
@@ -2394,7 +2330,7 @@
   "paper": "Forest-Ranger-Forestry-QP-22-2025",
   "q_no": 81,
   "context": null,
-  "question": "Which one is the State tree of\nAssam?",
+  "question": "Which one is the State tree of Assam?",
   "options": {
    "A": "Dipterocarpus turbinatus",
    "B": "Dipterocarpus retusus (synonym : D. macrocarpus)",
@@ -2428,7 +2364,7 @@
    "A": "used for determining the age of a tree",
    "B": "used for calculating the crown cover of a tree from satellite imagery",
    "C": "used for determining the height of standingtrees from observations taken at some distance from the tree",
-   "D": "used for navigating a radio- collared animal"
+   "D": "used for navigating a radio-collared animal"
   },
   "answer": "C",
   "answer_text": null,
@@ -2452,7 +2388,7 @@
   "paper": "Forest-Ranger-Forestry-QP-22-2025",
   "q_no": 83,
   "context": null,
-  "question": "Which of the following endemic\nspecies has been successfully bred\nin captivity in Assam and also\nsuccessfully reintroduced in its\nnatural habitat in Assam?",
+  "question": "Which of the following endemic species has been successfully bred in captivity in Assam and also successfully reintroduced in its natural habitat in Assam?",
   "options": {
    "A": "White-winged wood duck",
    "B": "Elephant",
@@ -2481,12 +2417,12 @@
   "paper": "Forest-Ranger-Forestry-QP-22-2025",
   "q_no": 84,
   "context": null,
-  "question": "A plant whose normal habitat is\nneither very wet nor very dry is\nknown as\nxerophyte\n(hydrophyte\nlithophyte\n)mesophyte",
+  "question": "A plant whose normal habitat is neither very wet nor very dry is known as",
   "options": {
-   "A": "",
-   "B": "",
-   "C": "",
-   "D": ""
+   "A": "xerophyte",
+   "B": "hydrophyte",
+   "C": "lithophyte",
+   "D": "mesophyte"
   },
   "answer": "D",
   "answer_text": null,
@@ -2499,13 +2435,8 @@
   "subject": "",
   "topic": "",
   "subtopic": "",
-  "flags": [
-   "options_incomplete",
-   "options_repeat"
-  ],
-  "images": [
-   "images/APSC-Forest-Ranger-2025-Forest-Ranger-Forestry-QP-22-2025/q084.webp"
-  ],
+  "flags": [],
+  "images": [],
   "in_site": true
  },
  {
@@ -2515,7 +2446,7 @@
   "paper": "Forest-Ranger-Forestry-QP-22-2025",
   "q_no": 85,
   "context": null,
-  "question": "The soil with highest water-holding\ncapacity is",
+  "question": "The soil with highest water-holding capacity is",
   "options": {
    "A": "sandy soil",
    "B": "clay soil",
@@ -2544,7 +2475,7 @@
   "paper": "Forest-Ranger-Forestry-QP-22-2025",
   "q_no": 86,
   "context": null,
-  "question": "The phenomenon of liberation of\nenergy from organic substances in\ncatabolic process is described as",
+  "question": "The phenomenon of liberation of energy from organic substances in catabolic process is described as",
   "options": {
    "A": "photosynthesis",
    "B": "respiration",
@@ -2573,7 +2504,7 @@
   "paper": "Forest-Ranger-Forestry-QP-22-2025",
   "q_no": 87,
   "context": null,
-  "question": "Nambor-Doigrung Wildlife Sanctuary\nis situated in which forest division in\nAssam?",
+  "question": "Nambor-Doigrung Wildlife Sanctuary is situated in which forest division in Assam?",
   "options": {
    "A": "Jorhat Forest Division",
    "B": "Golaghat Forest Division",
@@ -2602,12 +2533,12 @@
   "paper": "Forest-Ranger-Forestry-QP-22-2025",
   "q_no": 88,
   "context": null,
-  "question": "In which of the national parks of\nAssam is the tree species Hollong\n(the State tree of Assam)\npredominantly available?",
+  "question": "In which of the national parks of Assam is the tree species Hollong",
   "options": {
-   "A": "Nameri National Park",
-   "B": "Dehing-Patkai National Park",
-   "C": "Manas National Park",
-   "D": "Orang National Park"
+   "A": "the State tree of Assam) predominantly available?",
+   "B": "Nameri National Park",
+   "C": "Dehing-Patkai National Park",
+   "D": "Manas National Park Orang National Park"
   },
   "answer": "B",
   "answer_text": null,
@@ -2631,7 +2562,7 @@
   "paper": "Forest-Ranger-Forestry-QP-22-2025",
   "q_no": 89,
   "context": null,
-  "question": "In which district of Assam is the\nNameri National Park situated?",
+  "question": "In which district of Assam is the Nameri National Park situated?",
   "options": {
    "A": "Udalguri",
    "B": "Sonitpur",
@@ -2660,7 +2591,7 @@
   "paper": "Forest-Ranger-Forestry-QP-22-2025",
   "q_no": 90,
   "context": null,
-  "question": "The word vernalization' refers to the\nprocess by which",
+  "question": "The word vernalization' refers to the process by which",
   "options": {
    "A": "the diseases of plants are treated",
    "B": "the plants response to the relative lengths of light and darkness to initiate flowering",
@@ -2689,12 +2620,12 @@
   "paper": "Forest-Ranger-Forestry-QP-22-2025",
   "q_no": 91,
   "context": null,
-  "question": "Which of the following is a suitable\nexample of ex-situ conservation?\nNational park\nommunity reserve\nZoo\nSacred groove",
+  "question": "Which of the following is a suitable example of ex-situ conservation?",
   "options": {
-   "A": "",
-   "B": "",
-   "C": "",
-   "D": ""
+   "A": "National park",
+   "B": "ommunity reserve",
+   "C": "Zoo",
+   "D": "Sacred groove"
   },
   "answer": "C",
   "answer_text": null,
@@ -2707,13 +2638,8 @@
   "subject": "",
   "topic": "",
   "subtopic": "",
-  "flags": [
-   "options_incomplete",
-   "options_repeat"
-  ],
-  "images": [
-   "images/APSC-Forest-Ranger-2025-Forest-Ranger-Forestry-QP-22-2025/q091.webp"
-  ],
+  "flags": [],
+  "images": [],
   "in_site": true
  },
  {
@@ -2723,7 +2649,7 @@
   "paper": "Forest-Ranger-Forestry-QP-22-2025",
   "q_no": 92,
   "context": null,
-  "question": "Under the provision of the Wildlife\n(Protection) Act, 1972, the Central\nGovernment constitutes a. body\nknown as the National Tiger\nConservation Authority to exercise\nthe powers conferred on, and to\nperform the functions assigned to it.\nWho is the Chairperson of the\nNational Tiger Conservation\nAuthority as per the Act?",
+  "question": "Under the provision of the Wildlife (Protection) Act, 1972, the Central Government constitutes a . body known as the National Tiger Conservation Authority to exercise the powers conferred on, and to perform the functions assigned to it. Who is the Chairperson of the National Tiger Conservation Authority as per the Act?",
   "options": {
    "A": "The Prime Minister",
    "B": "The Minister in Charge of the Ministry of Environment and Forests",
@@ -2752,7 +2678,7 @@
   "paper": "Forest-Ranger-Forestry-QP-22-2025",
   "q_no": 93,
   "context": null,
-  "question": "The Wildlife (Protection) Act, 1972\nhas been amended in the years\n1982, 1986, 1991, 1993, 2002, 2006\nand 2022. In which amendment of\nthe Wildlife (Protection) Act, 1972\nwas the National Tiger Conservation\nAuthority (NTCA) established?",
+  "question": "The Wildlife (Protection) Act, 1972 has been amended in the years 1982, 1986, 1991, 1993, 2002, 2006 and 2022. In which amendment of the Wildlife (Protection) Act, 1972 was the National Tiger Conservation Authority (NTCA) established?",
   "options": {
    "A": "1993",
    "B": "2002",
@@ -2781,7 +2707,7 @@
   "paper": "Forest-Ranger-Forestry-QP-22-2025",
   "q_no": 94,
   "context": null,
-  "question": "The maximum area of forest land\nthat can be recognized for individual\nrights under FRA is",
+  "question": "The maximum area of forest land that can be recognized for individual rights under FRA is",
   "options": {
    "A": "2 hectares",
    "B": "4 hectares",
@@ -2810,7 +2736,7 @@
   "paper": "Forest-Ranger-Forestry-QP-22-2025",
   "q_no": 95,
   "context": null,
-  "question": "Who is the Chairperson of the\nNational Board for Wildlife as per the\nWildlife (Protection) Act, 1972 (as\namended up to date)?",
+  "question": "Who is the Chairperson of the National Board for Wildlife as per the Wildlife (Protection) Act, 1972 (as amended up to date)?",
   "options": {
    "A": "The Prime Minister",
    "B": "The Minister in Charge of the Ministry of Environment and Forests",
@@ -2839,7 +2765,7 @@
   "paper": "Forest-Ranger-Forestry-QP-22-2025",
   "q_no": 96,
   "context": null,
-  "question": "Which remote sensing technique is\nprimarily used by FSI for assessing\nforest cover?",
+  "question": "Which remote sensing technique is primarily used by FSI for assessing forest cover?",
   "options": {
    "A": "RADAR",
    "B": "LIDAR",
@@ -2868,12 +2794,12 @@
   "paper": "Forest-Ranger-Forestry-QP-22-2025",
   "q_no": 97,
   "context": null,
-  "question": "Which of the following is not a\nProtected Area' within the framework\nof the Wildlife (Protection) Act, 1972?\nNational park\nSanctuary\nElephant reserve\nommunity reserve",
+  "question": "Which of the following is not a Protected Area' within the framework of the Wildlife (Protection) Act, 1972?",
   "options": {
-   "A": "",
-   "B": "",
-   "C": "",
-   "D": ""
+   "A": "National park",
+   "B": "Sanctuary",
+   "C": "Elephant reserve",
+   "D": "ommunity reserve"
   },
   "answer": "C",
   "answer_text": null,
@@ -2886,13 +2812,8 @@
   "subject": "",
   "topic": "",
   "subtopic": "",
-  "flags": [
-   "options_incomplete",
-   "options_repeat"
-  ],
-  "images": [
-   "images/APSC-Forest-Ranger-2025-Forest-Ranger-Forestry-QP-22-2025/q097.webp"
-  ],
+  "flags": [],
+  "images": [],
   "in_site": true
  },
  {
@@ -2902,7 +2823,7 @@
   "paper": "Forest-Ranger-Forestry-QP-22-2025",
   "q_no": 98,
   "context": null,
-  "question": "Which of the following is not a\nprinciple which forms the very basis\nof the system of nomenclature as\nper the International Code of\nNomenclature for algae, fungi and\nplants?",
+  "question": "Which of the following is not a principle which forms the very basis of the system of nomenclature as per the International Code of Nomenclature for algae, fungi and plants?",
   "options": {
    "A": "The application of names of taxonomic groups is determined by means of nomenclatural types",
    "B": "The nomenclature of taxonomic group is based upon priority of publication",
@@ -2931,7 +2852,7 @@
   "paper": "Forest-Ranger-Forestry-QP-22-2025",
   "q_no": 99,
   "context": null,
-  "question": "Which is not a seasoning defect in\ncpoom",
+  "question": "Which is not a seasoning defect in cpoom",
   "options": {
    "A": "Knot",
    "B": "Split",
@@ -2949,8 +2870,12 @@
   "subject": "",
   "topic": "",
   "subtopic": "",
-  "flags": [],
-  "images": [],
+  "flags": [
+   "low_confidence"
+  ],
+  "images": [
+   "images/APSC-Forest-Ranger-2025-Forest-Ranger-Forestry-QP-22-2025/q099.webp"
+  ],
   "in_site": true
  },
  {

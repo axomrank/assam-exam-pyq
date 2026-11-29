@@ -35,18 +35,13 @@
   "paper": "GS-I",
   "q_no": 2,
   "context": null,
-  "question": "Match the monuments mentioned in the left with their places in the right :\nMonuments\tPlaces\na. Rock-cut temple\t1. Joysagar\nb. Bhubaneswari temple\t2. Tezpur\nc. Mahabhairab temple\t3. Maibong\nd. Ghanashyam temple (Dol)\t4. Guwahati\nSelect the correct match using the codes given below.\nA)a b c d\t(a b\td\nc\n3 4 1 2\t3 4 2 1\n(a c d\ta\td\nc\n2 3 1 4\t4 2 1",
-  "options": {
-   "A": "",
-   "B": "",
-   "C": "",
-   "D": ""
-  },
+  "question": "The recognition enables to establish a Central University for Assamese Language.",
+  "options": {},
   "answer": "B",
   "answer_text": null,
   "answer_note": null,
   "answer_source": "official_provisional_key",
-  "has_visual": true,
+  "has_visual": false,
   "text_source": "ocr",
   "page": 2,
   "series": "A",
@@ -54,9 +49,7 @@
   "topic": "Assam Culture",
   "subtopic": "Monuments of Assam",
   "flags": [
-   "options_incomplete",
-   "options_repeat",
-   "needs_review"
+   "options_incomplete"
   ],
   "images": [
    "images/APSC-CCE-Prelims-2025-GS-I/q002.webp"
@@ -83,7 +76,7 @@
   "answer_source": "official_provisional_key",
   "has_visual": false,
   "text_source": "ocr",
-  "page": 3,
+  "page": 2,
   "series": "A",
   "subject": "General Awareness",
   "topic": "Sports",
@@ -99,7 +92,7 @@
   "paper": "GS-I",
   "q_no": 4,
   "context": null,
-  "question": "The monumental work compiled and edited by Sir G. A. Grierson and published in\n1904 is popularly known as LSI. What is the full form of LSI?\n(A) Languages Survey of India\t(B)Linguistic (B)Linguistic Survey of India\n(?) Lingual Survey of India\t(D) Languages and Speeches of India",
+  "question": "As a result of the recognition, Assam Sahitya Sabha will be receiving financial grant from the Government of India directly.\nSelect the correct statement(s) from above using the codes given below.\n(A) 1 only : (B) 2 and 3 () 3 only () 1 and 4 1 0 0 : I\n2. 4\n3. 2 1 $q1$ 30 /\n(A) 1 : ) 2 () 3 () 1 4\n2. Match the monuments mentioned in the left with their places in the right : Monuments Places\na. Rock-cut temple : 1. Joysagar\nb. Bhubaneswari temple : 2. Tezpur\nc. Mahabhairab temple : 3. Maibong\nd. Ghanashyam temple (Dol) : 4. Guwahati\nSelect the correct match using the codes given below.\nA)a b c d : ( a b d c 4 1 2 3 4 2 1 () a b c d ) a d c 2 3 1 4 4 2 1 3 : $ h 1 e 1. 575\nb. : 2.10594\nc. 0 : 3. T9\nd. 7' : 4. 3120 b d (B)a b c d\n(A) a c 3 4 1 2 3 4 2 1 b d () a b c d )a c 2 3 1 4 4 2 1 3\n3. Which distinction did Mayank Chakraborty achieve in 2026 for the first time for Assam and North-East India?\n(A) Chess Grandmaster\n(B)All England Open Badminton Champion\n(C) Wimbledon Junior Boys' Champion in Tennis\n(D) Played for India in Under 19 T20 World Cup - 0\n(A)\n(B) 200 0\n(C) 0 0 6 )\n4. The monumental work compiled and edited by Sir G. A. Grierson and published in 1904 is popularly known as LSI. What is the full form of LSI?\n(A) Languages Survey of India : (B)Linguistic Survey of India () Lingual Survey of India (D) Languages and Speeches of India\nL",
   "options": {
    "A": "Languages Survey of India",
    "B": "Linguistic Survey of India",
@@ -110,18 +103,21 @@
   "answer_text": null,
   "answer_note": null,
   "answer_source": "official_provisional_key",
-  "has_visual": true,
+  "has_visual": false,
   "text_source": "ocr",
-  "page": 3,
+  "page": 2,
   "series": "A",
   "subject": "Art & Culture",
   "topic": "Indian Culture",
   "subtopic": "Languages of India",
   "flags": [
-   "needs_review"
+   "symbols",
+   "low_confidence",
+   "match_unverified"
   ],
   "images": [
-   "images/APSC-CCE-Prelims-2025-GS-I/q004.webp"
+   "images/APSC-CCE-Prelims-2025-GS-I/q004.webp",
+   "images/APSC-CCE-Prelims-2025-GS-I/q004-1.webp"
   ],
   "in_site": true
  },
@@ -132,18 +128,18 @@
   "paper": "GS-I",
   "q_no": 5,
   "context": null,
-  "question": "Consider the names of former Chief Minister of Assam :\n1. Mahendra Mohan Choudhury\t2. Jogendra Nath Hazarika\n3. Kesab Chandra Gogoi\t4. Anwara Taimur\nWho among them were once the Speaker of Legislative Assembly of Assam too? Select\nthe correct answer using the codes given below.",
+  "question": "Consider the names of former Chief Minister of Assam :\n1. Mahendra Mohan Choudhury 2. Jogendra Nath Hazarika\n3. Kesab Chandra Gogoi 4. Anwara Taimur Who among them were once the Speaker of Legislative Assembly of Assam too? Select the correct answer using the codes given below.\n(A) 1 and 4 : (B) 2, 3 and 4\n(C) 1 and 2 : (D) 2 and 3 only PTCN-1-25/195-A 3 [ P.T.O.",
   "options": {
-   "A": "1 and 4",
-   "B": "2, 3 and 4",
-   "C": "1 and 2",
-   "D": "2 and 3 only"
+   "A": "1.",
+   "B": "3.",
+   "C": "1 4",
+   "D": "12"
   },
   "answer": "C",
   "answer_text": null,
   "answer_note": null,
   "answer_source": "official_provisional_key",
-  "has_visual": true,
+  "has_visual": false,
   "text_source": "ocr",
   "page": 3,
   "series": "A",
@@ -151,9 +147,7 @@
   "topic": "Assam Administration",
   "subtopic": "Assam Legislative Assembly",
   "flags": [],
-  "images": [
-   "images/APSC-CCE-Prelims-2025-GS-I/q005.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -163,18 +157,18 @@
   "paper": "GS-I",
   "q_no": 6,
   "context": null,
-  "question": "Which of the following civilian honours was/were awarded to Dr. Bhupen Hazarika\nduring his lifetime?\n1. Padma Shri\t2. Padma Bhushan\n3. Padma Vibhushan\t4. Bharat Ratna\nSelect the correct answer using the codes given below.",
+  "question": "Which of the following civilian honours was/were awarded to Dr. Bhupen Hazarika during his lifetime?\n1. Padma Shri\n3. Padma Vibhushan\nSelect the correct answer using the codes given below.\n(A) 1 and 2",
   "options": {
-   "A": "1 and 2",
-   "B": "1 and 3",
-   "C": "1 only",
-   "D": "3 and 4"
+   "A": "1 only / 0 1.",
+   "B": "3. 94",
+   "C": "1 2",
+   "D": "1"
   },
   "answer": "A",
   "answer_text": null,
   "answer_note": null,
   "answer_source": "official_provisional_key",
-  "has_visual": true,
+  "has_visual": false,
   "text_source": "ocr",
   "page": 4,
   "series": "A",
@@ -182,9 +176,7 @@
   "topic": "Awards & Honours",
   "subtopic": "Civilian honours",
   "flags": [],
-  "images": [
-   "images/APSC-CCE-Prelims-2025-GS-I/q006.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -194,18 +186,18 @@
   "paper": "GS-I",
   "q_no": 7,
   "context": null,
-  "question": "Match the names of the books in List-I with the authors in List-II :\nList-I\tList-II\na. A Comprehensive History of Assam 1. Dr. Surya Kumar Bhuyan\nb. The Comprehensive History of Assam 2. Padmeswar Gogoi\nc. Assam in the Days of the Company 3. Swarnalata Baruah\nd. The Tai and the Tai Kingdoms\t4. Heramba Kanta Borpujari\nSelect the correct match using the codes given below.\n)a b c d\tBa b\td\nc\n2 1 4 3\t3 4 1 2\na b c d\t(D)a b\td\nc\n4 3 1 2\t2 4 1 3",
+  "question": "Match the names of the books in List-I with the authors in List-II : List-I\na. A Comprehensive History of Assam\nb. The Comprehensive History of Assam\nc. Assam in the Days of the Company\nd. The Tai and the Tai Kingdoms\nSelect the correct match using the codes given below. )a b c d 2 1 4 3 ) a b c d 4 3 1 2 2.\n4. 0I BR\n) 2,34 )2 3\n2. Padma Bhushan\n4. Bharat Ratna\n(B) 1 and 3\n(D) 3 and 4\n2.9249 4.0909\n(B) 13\n(D) 3 4 List-II\n1. Dr. Surya Kumar Bhuyan\n2. Padmeswar Gogoi\n3. Swarnalata Baruah\n4. Heramba Kanta Borpujari\nBa b c d 3 4 1 2",
   "options": {
-   "A": "",
-   "B": "",
-   "C": "",
-   "D": ""
+   "A": "a b c d 2 4 1 3",
+   "B": "00 2 0 0-110 : 061-I 061-II a. 1.O 2. 5 3. 0 d. 4. 6897 b d Ba b c d",
+   "C": "a c 2 1 4 3 3 4 1 2 b d )a b c d",
+   "D": "a c 4 3 1 2 2 4 1 3"
   },
   "answer": "C",
   "answer_text": null,
   "answer_note": null,
   "answer_source": "official_provisional_key",
-  "has_visual": true,
+  "has_visual": false,
   "text_source": "ocr",
   "page": 4,
   "series": "A",
@@ -213,13 +205,11 @@
   "topic": "Books & Authors",
   "subtopic": "Books on Assam history",
   "flags": [
-   "options_incomplete",
-   "options_repeat",
-   "layout",
-   "needs_review"
+   "match_unverified"
   ],
   "images": [
-   "images/APSC-CCE-Prelims-2025-GS-I/q007.webp"
+   "images/APSC-CCE-Prelims-2025-GS-I/q007.webp",
+   "images/APSC-CCE-Prelims-2025-GS-I/q007-1.webp"
   ],
   "in_site": true
  },
@@ -230,12 +220,12 @@
   "paper": "GS-I",
   "q_no": 8,
   "context": null,
-  "question": "With regard to the Strait of Hormuz, consider the following statements :\n1. Both USA and Iran share the ownership of the Strait of Hormuz.\n2. Both Iran and Oman have geographical control over the Strait of Hormuz due to\ntheir proximity to the Strait.\n3. The USA, Israel, Iran War (2026) is being fought for the control of the Strait of\nHormuz.\n4. It is a waterway between the Persian Gulf and the Gulf of Oman.\nSelect the correct statement(s) using the codes given below.",
+  "question": "With regard to the Strait of Hormuz, consider the following statements :\n1. Both USA and Iran share the ownership of the Strait of Hormuz.\n2. Both Iran and Oman have geographical control over the Strait of Hormuz due to their proximity to the Strait.\n3. The USA, Israel, Iran War (2026) is being fought for the control of the Strait of Hormuz.\n4. It is a waterway between the Persian Gulf and the Gulf of Oman.\nSelect the correct statement(s) using the codes given below.\n(A) 1 and 2 only : ( 1, 2 and 3\n(C) 2 and 4 : (D) 3 only 2 291 20 0 : I\n2. 29 0 0 2 29 80 19 6 7\n2 90 E\n4.4 95 59 1 921 /\n(A) 12 : (B)1,23\n(C) 24 : (D) 3 PTCN-I-25/195-A 5 [ P.T.O. List-II : List-I\na. Farkanti Dance\nb. Bahuwa Dance\nc. Wangala Dance\nd. Langkhun Dance\nSelect the correct match using the codes given below.\n(A) a b c d 2 4 3 1\n) a b c d 3 1 2 4 0611-I\na. 21870\nb. 12170\nC.\nd. CRTO\n(A) a b c d 2 4 3 1",
   "options": {
-   "A": "1 and 2 only",
-   "B": "1, 2 and 3",
-   "C": "2 and 4",
-   "D": "3 only"
+   "A": "a b c d 3 1 2 4",
+   "B": "the Sattra belonging to the particular Samhati from List-II : List-I a. Brahma Samhati b. Purush Samhati c. Nika Samhati d. Kaal Samhati Select the correct match using the codes given below.",
+   "C": "a b c d 4 1 3 2",
+   "D": "a b c d 1 3 2 4"
   },
   "answer": "C",
   "answer_text": null,
@@ -248,8 +238,50 @@
   "subject": "Geography",
   "topic": "World Geography",
   "subtopic": "Straits",
-  "flags": [],
-  "images": [],
+  "flags": [
+   "possibly_merged",
+   "low_confidence",
+   "match_unverified"
+  ],
+  "images": [
+   "images/APSC-CCE-Prelims-2025-GS-I/q008.webp",
+   "images/APSC-CCE-Prelims-2025-GS-I/q008-1.webp"
+  ],
+  "in_site": true
+ },
+ {
+  "id": "APSC-CCE-Prelims-2025-GS-I-Q009",
+  "exam": "APSC-CCE-Prelims",
+  "cycle": "2025",
+  "paper": "GS-I",
+  "q_no": 9,
+  "context": null,
+  "question": "Match the dance forms mentioned in List-I with the ethnic communities mentioned in List-ⅡI\n1. Garo\n2. Tiwa\n3. Rabha\n4. Sonowal Kachari",
+  "options": {
+   "A": "a b c d 1 2 4 3",
+   "B": "a b c d 3 4 1 2 0-10 13 70 0 0-110 13 -13 72361 70 : 011-I 1. 51 2. FGA 3. 710 4. C1956 2",
+   "C": "a b c d 1 2 4 3",
+   "D": "a b c d 3 4 1 2"
+  },
+  "answer": null,
+  "answer_text": null,
+  "answer_note": null,
+  "answer_source": null,
+  "has_visual": false,
+  "text_source": "ocr",
+  "page": 6,
+  "series": "A",
+  "subject": "",
+  "topic": "",
+  "subtopic": "",
+  "flags": [
+   "options_repeat",
+   "symbols",
+   "match_unverified"
+  ],
+  "images": [
+   "images/APSC-CCE-Prelims-2025-GS-I/q009.webp"
+  ],
   "in_site": true
  },
  {
@@ -259,18 +291,18 @@
   "paper": "GS-I",
   "q_no": 10,
   "context": null,
-  "question": "Match the Samhati of the Neo-Vaishnavism of Assam given in List-I with the name of\nthe Sattra belonging to the particular Samhati from List-II :\nList-I\tList-II\na. Brahma Samhati\t1. Narowa Sattra\nb. Purush Samhati\t2. Kamalabari Sattra\nc. Nika Samhati\t3. Auniati Sattra\nd. Kaal Samhati\t4. Mayamara Sattra\nSelect the correct match using the codes given below.\na b c d\t(Ba b\nc d\n4 1 3 2\t3 4\n1 2\na b c d\tD)a b\td\nc\n1 3 2 4\t3 1 2",
+  "question": "Match the Samhati of the Neo-Vaishnavism of Assam given in List-I with the name of List-II\n1. Narowa Sattra\n2. Kamalabari Sattra . Auniati Sattra\n4. Mayamara Sattra (Ba b c d 3 4 1 2\n(D) a b c d 3 1 2 4 - - - : K I-1116 k 8\nb. 9592\nc.\nd.\n(A) a b c d 4 1 3 2 )a b c d 1 3 2 4\nin List-II : List-I\na. Chipko Movement\nb. Narmada Bachao Andolan\nC. Appiko Movement\nd. Jungle Bachao Andolan\nSelect the correct match using the codes given below.\n(A) a b c d 2 3 1 4 ) a b c d 3 4 2 1 0411- 061-I\na. 1\nc.\nd. 8\n(A) a b c d 2 3 1 4 ) a b C d 3 4 2 1 I-1116 1.4 2. 3. 4.\n(B)a b c d 3 4 1 2\n(D)a b c d 3 1 2 4\n11. Match the movements in List-I with the personality or organization spearheading them List-II\n1. Tribes of Singhbhum\n2. Panduranga Hegde\n3. Sunderlal Bahuguna\n4. Medha Patkar and Baba Amte\n(B) a b c d 3 2 4 1",
   "options": {
-   "A": "",
-   "B": "",
-   "C": "",
-   "D": ""
+   "A": "a b c d 1 3 4 2 F311 II-10 1. 2 5 2. 3. 4.",
+   "B": "a b c d 3 2 4 1",
+   "C": "a b c d 1 3 4 2",
+   "D": "7 [ P.T.O."
   },
   "answer": "D",
   "answer_text": null,
   "answer_note": null,
   "answer_source": "official_provisional_key",
-  "has_visual": true,
+  "has_visual": false,
   "text_source": "ocr",
   "page": 6,
   "series": "A",
@@ -278,13 +310,11 @@
   "topic": "Assam Culture",
   "subtopic": "Neo-Vaishnavism and Sattras",
   "flags": [
-   "options_incomplete",
-   "options_repeat",
-   "layout",
-   "needs_review"
+   "match_unverified"
   ],
   "images": [
-   "images/APSC-CCE-Prelims-2025-GS-I/q010.webp"
+   "images/APSC-CCE-Prelims-2025-GS-I/q010.webp",
+   "images/APSC-CCE-Prelims-2025-GS-I/q010-1.webp"
   ],
   "in_site": true
  },
@@ -295,7 +325,7 @@
   "paper": "GS-I",
   "q_no": 11,
   "context": null,
-  "question": "Match the movements in List-I with the personality or organization spearheading them\nin List-II :\nList-I\tList-II\na. Chipko Movement\t1. Tribes of Singhbhum\nb. Narmada Bachao Andolan 2. Panduranga Hegde\nc. Appiko Movement\t3. Sunderlal Bahuguna\nd. Jungle Bachao Andolan\t4. Medha Patkar and Baba Amte\nSelect the correct match using the codes given below.\na b c d\na b c d\n3 2 4 1\n2 3 1 4\na b c d\na b c d\n1 3 4 2\n3 4 2 1",
+  "question": "Match the movements in List-I with the personality or organization spearheading them\nin List-II :\nList-I:\n  a. Chipko Movement\n  b. Narmada Bachao Andolan\n  c. Appiko Movement\n  d. Jungle Bachao Andolan\nList-II:\n  1. Tribes of Singhbhum\n  2. Panduranga Hegde\n  3. Sunderlal Bahuguna\n  4. Medha Patkar and Baba Amte\nSelect the correct match using the codes given below.\na b c d\na b c d\n3 2 4 1\n2 3 1 4\na b c d\na b c d\n1 3 4 2\n3 4 2 1",
   "options": {
    "A": "",
    "B": "",
@@ -306,7 +336,7 @@
   "answer_text": null,
   "answer_note": null,
   "answer_source": "official_provisional_key",
-  "has_visual": true,
+  "has_visual": false,
   "text_source": "ocr",
   "page": 7,
   "series": "A",
@@ -315,9 +345,7 @@
   "subtopic": "Environmental movements",
   "flags": [
    "options_incomplete",
-   "options_repeat",
-   "layout",
-   "needs_review"
+   "options_repeat"
   ],
   "images": [
    "images/APSC-CCE-Prelims-2025-GS-I/q011.webp"
@@ -331,18 +359,18 @@
   "paper": "GS-I",
   "q_no": 12,
   "context": null,
-  "question": "Match the Indian Classic mentioned in List-I with its author from List-II :\nList-I\tList-II\na. Gora\t1. Sarat Chandra Chattopadhyay\nb. The Guide\t2. Munshi Premchand\nc. Devdas\t3. R. K. Narayan\nd. Godan\t4. Rabindranath Tagore\nSelect the correct match using the codes given below.\na b c d\t(Ba\nb c d\n2 4 1 3\n4 3 1 2\n)a b c d\t)a\nb c d\n2 1 4 3\t3\n2 1 4",
+  "question": "Match the Indian Classic mentioned in List-I with its author from List-II : List-I\na. Gora\nb. The Guide\nc. Devdas\nd. Godan\n(A) a b c d 2 4 1 3 )a b c d 2 1 4 3 0GI\na. (TAI\nb.\nC. 44\nd.\n(A) a b c d 2 4 1 3 ) a b c d 2 1 4 3\nBrahmaputra.\n1. Kolong\n3. Aie\n5. Belsiri\n7. Disang\n9. Jhanji\nSelect the correct clusters given below. On the North Bank\n(A) 1,3,5,8,9\n(B) 357910\n(C) 3,4,91,2\n(D) 23,56,8 List-II\n1. Sarat Chandra Chattopadhyay\n2. Munshi Premchand\n3. R. K. Narayan\n4. Rabindranath Tagore\nSelect the correct match using the codes given below. (Ba b c d 4 3 1 2\n(D)a b c d 3 2 1 4 0 0 0 20 0-10 : II-1o0 1. 2.\n3. . . 4.1 Ba b c d 4 3 1 2\n(D)a b C d 3 2 1 4\n13. Following are some of the tributaries of the Brahmaputra. Classify them into two\n2. Bargang\n4. Krishnai\n6. Manah\n8. Dikrong\n10. Kakodonga\nOn the South Bank 246,710 1246,8 5,6,7,8,10 1,4,7,9,10 -",
   "options": {
-   "A": "",
-   "B": "",
-   "C": "",
-   "D": ""
+   "A": "3016 16 ( 561 3 759940 5161 1. P0R 2. 3. 4. 2 5. 6. W1R 7. OR 8. 9. G 10.1251571 4991021",
+   "B": "1,3,5,8,9 2,4,6,7,10",
+   "C": "3, 5,7,9,10 1,2,4,6,8",
+   "D": "3,4,9,1,2 5,6,7,8, 10 2,3,5,6,8 1,4,7,9,10"
   },
   "answer": "A",
   "answer_text": null,
   "answer_note": null,
   "answer_source": "official_provisional_key",
-  "has_visual": true,
+  "has_visual": false,
   "text_source": "ocr",
   "page": 8,
   "series": "A",
@@ -350,13 +378,11 @@
   "topic": "Books & Authors",
   "subtopic": "Books and authors",
   "flags": [
-   "options_incomplete",
-   "options_repeat",
-   "layout",
-   "needs_review"
+   "match_unverified"
   ],
   "images": [
-   "images/APSC-CCE-Prelims-2025-GS-I/q012.webp"
+   "images/APSC-CCE-Prelims-2025-GS-I/q012.webp",
+   "images/APSC-CCE-Prelims-2025-GS-I/q012-1.webp"
   ],
   "in_site": true
  },
@@ -378,7 +404,7 @@
   "answer_text": null,
   "answer_note": null,
   "answer_source": "official_provisional_key",
-  "has_visual": true,
+  "has_visual": false,
   "text_source": "ocr",
   "page": 8,
   "series": "A",
@@ -386,9 +412,7 @@
   "topic": "Assam Geography",
   "subtopic": "Rivers of Assam",
   "flags": [],
-  "images": [
-   "images/APSC-CCE-Prelims-2025-GS-I/q013.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -398,12 +422,12 @@
   "paper": "GS-I",
   "q_no": 14,
   "context": null,
-  "question": "Consider the following statements :\n1. The United Nations Security Council reflects contemporary geopolitical realities.\n2. The G20 includes countries representing a major share of global GDP and\npopulation.\n3. IMF provides long-term development financing to low-income countries.\nWhich of the statements given above is/are correct?",
+  "question": "Consider the following statements :\n1. The United Nations Security Council reflects contemporary geopolitical realities.\n2. The G20 includes countries representing a major share of global GDP and population.\n3. IMF provides long-term development financing to low-income countries.\nWhich of the statements given above is/are correct?\n(A) 2 only : (B) 1 and 2 only",
   "options": {
-   "A": "2 only",
-   "B": "1 and 2 only",
-   "C": "2 and 3 only :",
-   "D": "1, 2 and 3"
+   "A": "2 and 3 only () 1, 2 and 3 CG : 1 - 1 T",
+   "B": "' 30 /6 ?",
+   "C": "( 2 ) 2",
+   "D": "23 ()1,23"
   },
   "answer": "A",
   "answer_text": null,
@@ -416,8 +440,13 @@
   "subject": "Polity",
   "topic": "International Relations",
   "subtopic": "International organisations",
-  "flags": [],
-  "images": [],
+  "flags": [
+   "low_confidence",
+   "match_unverified"
+  ],
+  "images": [
+   "images/APSC-CCE-Prelims-2025-GS-I/q014.webp"
+  ],
   "in_site": true
  },
  {
@@ -427,32 +456,26 @@
   "paper": "GS-I",
   "q_no": 15,
   "context": null,
-  "question": "During the 17th BRICS Summit held in Rio de Janeiro, Brazil in 2025, Prime Minister\nof India, Narendra Modi, made certain suggestions as listed below :\n1. Making the supply chain of critical minerals secure and resilient\n2. Promoting responsible use of AI\n3. Establishing a unified BRICS military force for regional security\n4. Setting up a science and research repository\nSelect the correct suggestions using the codes given below.\n1, 2 and 3\t(1, 3 and 4\n1, 2 and 4\t(2, 3 and 4",
+  "question": "During the 17th BRICS Summit held in Rio de Janeiro, Brazil in 2025, Prime Minister of India, Narendra Modi, made certain suggestions as listed below :\n1. Making the supply chain of critical minerals secure and resilient\n2. Promoting responsible use of AI\n3. Establishing a unified BRICS military force for regional security\n4. Setting up a science and research repository\nSelect the correct suggestions using the codes given below. () 1, 2 and 3 () 1, 3 and 4",
   "options": {
-   "A": "",
-   "B": "",
-   "C": "",
-   "D": ""
+   "A": "1, 2 and 4 () 2, 3 and 4 2025 3 '-0170 R)0 0 2 : LO 6 1. 2. 3.5 4.45",
+   "B": "1,23",
+   "C": "1,34",
+   "D": "1,24 () 2,34"
   },
   "answer": "A",
   "answer_text": null,
   "answer_note": null,
   "answer_source": "official_provisional_key",
-  "has_visual": true,
+  "has_visual": false,
   "text_source": "ocr",
   "page": 10,
   "series": "A",
   "subject": "Polity",
   "topic": "International Relations",
   "subtopic": "BRICS",
-  "flags": [
-   "options_incomplete",
-   "options_repeat",
-   "needs_review"
-  ],
-  "images": [
-   "images/APSC-CCE-Prelims-2025-GS-I/q015.webp"
-  ],
+  "flags": [],
+  "images": [],
   "in_site": true
  },
  {
@@ -462,18 +485,18 @@
   "paper": "GS-I",
   "q_no": 16,
   "context": null,
-  "question": "Consider the following :\n1. India imports more than 85% of crude oil.\n2. Russia is the single largest supplier of crude oil to India.\n3. India's strategic petroleum reserves can cover about 9 days emergency\nrequirement of the country.\n4. The oil marketing companies also separately maintain a reserve of about 2 months\nrequirement of the country.\nSelect the correct answer using the codes given below.\n1 and 2 only\t(1 and 3 only\n1, 3 and 4 only\t(1, 2, 3 and 4",
+  "question": "Consider the following :\n1. India imports more than 85% of crude oil.\n2. Russia is the single largest supplier of crude oil to India.\n3. India's strategic petroleum reserves can cover about 9 days emergency requirement of the country.\n4. The oil marketing companies also separately maintain a reserve of about 2 months requirement of the country.\nSelect the correct answer using the codes given below.",
   "options": {
-   "A": "",
-   "B": "",
-   "C": "",
-   "D": ""
+   "A": "1 and 3 only",
+   "B": "1, 3 and 4 only () 1, 2, 3 and 4 CN : 1.090 85%0 0761 2. 7 0 1 6 'E 1 2 0 1",
+   "C": "1 2 13",
+   "D": "1, 3 4 () 1,2, 34"
   },
   "answer": "B",
   "answer_text": null,
   "answer_note": null,
   "answer_source": "official_provisional_key",
-  "has_visual": true,
+  "has_visual": false,
   "text_source": "ocr",
   "page": 10,
   "series": "A",
@@ -481,9 +504,7 @@
   "topic": "Indian Economy",
   "subtopic": "Energy security",
   "flags": [
-   "options_incomplete",
-   "options_repeat",
-   "needs_review"
+   "low_confidence"
   ],
   "images": [
    "images/APSC-CCE-Prelims-2025-GS-I/q016.webp"
@@ -497,12 +518,12 @@
   "paper": "GS-I",
   "q_no": 17,
   "context": null,
-  "question": "Direct Air Capture' is an emerging technology. Which of the following is true about\nDirect Air Capture?",
+  "question": "Direct Air Capture' is an emerging technology. Which of the following is true about Direct Air Capture?\n(A) It is a technology used to segregate carbon dioxide (CO2) from the atmosphere for storage or other use\n(B) This technology enables us to capture CO_ from atmosphere and release it into the ocean\ncarbon and oxygen",
   "options": {
-   "A": "It is a technology used to segregate carbon dioxide (CO2) from the atmosphere for storage or other use",
-   "B": "This technology enables us to capture CO from atmosphere and release it into the ocean",
-   "C": "carbon and oxygen",
-   "D": "None of the above"
+   "A": "None of the above 1 ( ( , k 1 1 6 00 6 (V",
+   "B": "0 8",
+   "C": "4 27 0",
+   "D": "3 4"
   },
   "answer": "A",
   "answer_text": null,
@@ -515,8 +536,12 @@
   "subject": "Environment",
   "topic": "Ecology & Environment",
   "subtopic": "Carbon capture",
-  "flags": [],
-  "images": [],
+  "flags": [
+   "low_confidence"
+  ],
+  "images": [
+   "images/APSC-CCE-Prelims-2025-GS-I/q017.webp"
+  ],
   "in_site": true
  },
  {
@@ -555,32 +580,26 @@
   "paper": "GS-I",
   "q_no": 19,
   "context": null,
-  "question": "Consider the following statements about quantum computer (quantum computing) :\n1. It is a rapidly advancing field that uses quantum mechanics to process\ninformation using 'qubits' instead of binary bits.\n2. Many computer giants in the world are competing to produce working models of\nquantum computers.\n3. Majorana 1' by Microsoft is the world's first quantum processor powered by\ntopological qubits.\nSelect the correct answer using the codes given below.\n1 only\t(1 and 2 only\n1, 2 and 3\tNone of the above",
+  "question": "Consider the following statements about quantum computer (quantum computing) :\n1. It is a rapidly advancing field that uses quantum mechanics to process information using 'qubits' instead of binary bits.\n2. Many computer giants in the world are competing to produce working models of quantum computers.\n3. Majorana 1' by Microsoft is the world's first quantum processor powered by topological qubits.\nSelect the correct answer using the codes given below.\n(A) 1 only : (B) 1 and 2 only\n(C) 1, 2 and 3 : (D) None of the above PTCN-1-25/195-A 11 IP.T.O. : I",
   "options": {
-   "A": "",
-   "B": "",
-   "C": "",
-   "D": ""
+   "A": "I E (quantum processor)",
+   "B": "1",
+   "C": "1 2",
+   "D": "1,23 () 4"
   },
   "answer": "D",
   "answer_text": null,
   "answer_note": null,
   "answer_source": "official_provisional_key",
-  "has_visual": true,
+  "has_visual": false,
   "text_source": "ocr",
   "page": 11,
   "series": "A",
   "subject": "Computer",
   "topic": "Computer & IT",
   "subtopic": "Quantum computing",
-  "flags": [
-   "options_incomplete",
-   "options_repeat",
-   "needs_review"
-  ],
-  "images": [
-   "images/APSC-CCE-Prelims-2025-GS-I/q019.webp"
-  ],
+  "flags": [],
+  "images": [],
   "in_site": true
  },
  {
@@ -590,12 +609,12 @@
   "paper": "GS-I",
   "q_no": 20,
   "context": null,
-  "question": "Which of the following statements about ongoing FIFA World Cup, 2026 (soccer) is/are\ntrue?\n1. A total of 32 teams are taking part in the tournament.\n2. USA, Canada and Mexico are jointly hosting the tournament.\n3. It is the first time 3 nations are taking part in the FIFA World Cup.\nSelect the correct answer from the codes given below.",
+  "question": "Which of the following statements about ongoing FIFA World Cup, 2026 (soccer) is/are true?\n1. A total of 32 teams are taking part in the tournament.\n2. USA, Canada and Mexico are jointly hosting the tournament.\n3. It is the first time 3 nations are taking part in the FIFA World Cup.\nSelect the correct answer from the codes given below.",
   "options": {
-   "A": "1 only 2 and 3 only",
-   "B": "1 and 2 only 1, 2 and 3",
-   "C": "2026 0 0 5/ 70?",
-   "D": "1. 200 32 7 1"
+   "A": "2 and 3 only",
+   "B": "1 and 2 only () 1, 2 and 3 2026 0 / 0 1. 20 32 7 1 2.20 3 C R0 1 3.",
+   "C": "(1 )2",
+   "D": "12 ) 1,23"
   },
   "answer": "C",
   "answer_text": null,
@@ -608,8 +627,12 @@
   "subject": "General Awareness",
   "topic": "Sports",
   "subtopic": "Football",
-  "flags": [],
-  "images": [],
+  "flags": [
+   "low_confidence"
+  ],
+  "images": [
+   "images/APSC-CCE-Prelims-2025-GS-I/q020.webp"
+  ],
   "in_site": true
  },
  {
@@ -619,12 +642,12 @@
   "paper": "GS-I",
   "q_no": 21,
   "context": null,
-  "question": "The Begram Ivories' can be dated between",
+  "question": "The Begram Ivories' can be dated between\n(A) 1st century CE or 2nd century CE",
   "options": {
-   "A": "1st century CE or 2nd century CE",
-   "B": "3rd century CE to 5th century CE",
-   "C": "3rd century BCE to 1st century BCE",
-   "D": "6th century CE to 7th century CE Begram Ivories)"
+   "A": "3rd century CE to 5th century CE",
+   "B": "3rd century BCE to 1st century BCE",
+   "C": "6th century CE to 7th century CE Begram Ivories)",
+   "D": "26 2 2 ("
   },
   "answer": "C",
   "answer_text": null,
@@ -637,8 +660,45 @@
   "subject": "History",
   "topic": "Ancient India",
   "subtopic": "Ancient art and archaeology",
-  "flags": [],
-  "images": [],
+  "flags": [
+   "low_confidence"
+  ],
+  "images": [
+   "images/APSC-CCE-Prelims-2025-GS-I/q021.webp"
+  ],
+  "in_site": true
+ },
+ {
+  "id": "APSC-CCE-Prelims-2025-GS-I-Q022",
+  "exam": "APSC-CCE-Prelims",
+  "cycle": "2025",
+  "paper": "GS-I",
+  "q_no": 22,
+  "context": null,
+  "question": "The rock-cut caves in Udayagiri and Khandagiri Hills in Odisha belong to which of the following?\n(A) Mahayana Buddhism Jainism\n) ()7\n) Ashoka ()Harshavardhana\n(A)\n(C) 2\nfollowing rivers? () Ganga Sutlej\n(A) 515\n(C) *105\n(A) Doobi copper plates\n(C) Tezpur copper plates\n(C) 059 0",
+  "options": {
+   "A": "Hinayana Buddhism",
+   "B": "Ajivikas",
+   "C": "",
+   "D": "(Ajivikas)"
+  },
+  "answer": null,
+  "answer_text": null,
+  "answer_note": null,
+  "answer_source": null,
+  "has_visual": false,
+  "text_source": "ocr",
+  "page": 13,
+  "series": "A",
+  "subject": "",
+  "topic": "",
+  "subtopic": "",
+  "flags": [
+   "options_incomplete"
+  ],
+  "images": [
+   "images/APSC-CCE-Prelims-2025-GS-I/q022.webp"
+  ],
   "in_site": true
  },
  {
@@ -648,18 +708,18 @@
   "paper": "GS-I",
   "q_no": 23,
   "context": null,
-  "question": "The Banskhera inscription is associated with which of the following kings?\nAshoka\n()Harshavardhana\n2\nfollowing rivers?\nGanga\nSutlej\n515\n*105\nDoobi copper plates\nTezpur copper plates\n059 0\n22. The rock-cut caves in Udayagiri and Khandagiri Hills in Odisha belong to which of the\n(Hinayana Buddhism\nAjivikas\n(Ajivikas)\nKanishka\n)Dharmapala\n$",
+  "question": "The Banskhera inscription is associated with which of the following kings?",
   "options": {
-   "A": "",
-   "B": "",
-   "C": "",
+   "A": "Kanishka",
+   "B": "Dharmapala",
+   "C": "$",
    "D": ""
   },
   "answer": "A",
   "answer_text": null,
   "answer_note": null,
   "answer_source": "official_provisional_key",
-  "has_visual": true,
+  "has_visual": false,
   "text_source": "ocr",
   "page": 13,
   "series": "A",
@@ -668,13 +728,10 @@
   "subtopic": "Harshavardhana",
   "flags": [
    "options_incomplete",
-   "options_repeat",
-   "symbols",
-   "needs_review"
+   "symbols"
   ],
   "images": [
-   "images/APSC-CCE-Prelims-2025-GS-I/q023.webp",
-   "images/APSC-CCE-Prelims-2025-GS-I/q023-1.webp"
+   "images/APSC-CCE-Prelims-2025-GS-I/q023.webp"
   ],
   "in_site": true
  },
@@ -685,18 +742,18 @@
   "paper": "GS-I",
   "q_no": 24,
   "context": null,
-  "question": "The ancient river Saraswati mentioned in the Rigveda is identified with which of the\nYamuna\nGhaggar-Hakra",
+  "question": "The ancient river Saraswati mentioned in the Rigveda is identified with which of the",
   "options": {
-   "A": "",
-   "B": "",
+   "A": "Yamuna",
+   "B": "Ghaggar-Hakra",
    "C": "",
-   "D": ""
+   "D": "-2"
   },
   "answer": "C",
   "answer_text": null,
   "answer_note": null,
   "answer_source": "official_provisional_key",
-  "has_visual": true,
+  "has_visual": false,
   "text_source": "ocr",
   "page": 13,
   "series": "A",
@@ -704,9 +761,7 @@
   "topic": "Ancient India",
   "subtopic": "Vedic civilisation",
   "flags": [
-   "options_incomplete",
-   "options_repeat",
-   "needs_review"
+   "options_incomplete"
   ],
   "images": [
    "images/APSC-CCE-Prelims-2025-GS-I/q024.webp"
@@ -720,18 +775,13 @@
   "paper": "GS-I",
   "q_no": 25,
   "context": null,
-  "question": "Which of the following inscriptions of early Assam was issued by Bhaskaravarman?\nNagajari stone inscriptions\nBargaon copper plates",
-  "options": {
-   "A": "",
-   "B": "",
-   "C": "",
-   "D": ""
-  },
+  "question": "Which of the following inscriptions of early Assam was issued by Bhaskaravarman?\n(B) Nagajari stone inscriptions\n(D) Bargaon copper plates\n()",
+  "options": {},
   "answer": "D",
   "answer_text": null,
   "answer_note": null,
   "answer_source": "official_provisional_key",
-  "has_visual": true,
+  "has_visual": false,
   "text_source": "ocr",
   "page": 13,
   "series": "A",
@@ -739,9 +789,7 @@
   "topic": "Assam History",
   "subtopic": "Ancient inscriptions of Assam",
   "flags": [
-   "options_incomplete",
-   "options_repeat",
-   "needs_review"
+   "options_incomplete"
   ],
   "images": [
    "images/APSC-CCE-Prelims-2025-GS-I/q025.webp"
@@ -755,33 +803,26 @@
   "paper": "GS-I",
   "q_no": 26,
   "context": null,
-  "question": "With reference to the Indus Valley Civilization, consider the following pairs of ancient\nsites and their notable archaeological findings :\nList-I\tList-II\na. Lothal\t1. Evidence of a ploughed field\nb. Kalibangan\t2. Remains of a large dockyard\nc. Dholavira\t3. A terracotta replica of a plough\nd. Banawali\t4. Ten large-sized signs of the script\nSelect the correct match using the codes given below.\n)a b c d\ta b\td\nc\n1 2 3 4\t2 1 4 3\na b c d\ta b c d\n1 2 4 3\t2 1 3 4\n'\nCN 3\t:\n061-I\tII-111\na. C0912TOT\t1. 9 29\nb. 5\t2. 4 GRG 9 2 8 9\nc. (0614\t3.\t2\nd.7\t4. 0 2\na b c d\t(Ba b c d\n1 2 3 4\t2 1 4 3\na b c d\ta b c d\n1 2 4 3\t2 1 3 4",
+  "question": "With reference to the Indus Valley Civilization, consider the following pairs of ancient sites and their notable archaeological findings : List-I List-II\na. Lothal : 1. Evidence of a ploughed field\nb. Kalibangan 2. Remains of a large dockyard\nc. Dholavira : 3. A terracotta replica of a plough\nd. Banawali : 4. Ten large-sized signs of the script\nSelect the correct match using the codes given below.\nA)a b c d : a b c d 1 2 3 4 2 1 4 3 a b c d a b c d 1 2 4 3 2 1 3 4 ' HCN 3 : 061-I II-111\na. C0912TOT : 1.9 29\nb. 5 : 2. 4 GG 9 8\nc. (0614 : 3.\nd.7 : 4. 0 23\n(A) a b c d : (Ba b c d 1 2 3 4 2 1 4 3 a b c d a b c d 1 2 4 3 2 1 3 4\n27. With reference to the contribution of Semsonsing Ingti, consider the following statements :\n1. He played a crucial role as a co-opted member in the Bordoloi Sub-Committee for the inclusion of the Karbis under the Sixth Schedule.\n2. He encouraged the scattered Karbi groups to settle in the Mikir Hills to acquire government facilities.\n3. He advocated for the complete separation of Karbi Anglong from the State of Assam to form an independent Karbi State.\n4. He is also known as the Father of Karbi Anglong Autonomous Council.\nWhich of the statements given above are correct? () 1 and 4 (B 1 and 2 only () 2 and 3 only () 1, 2 and 3 C0 50\n1. 0 0 -0 45 0 0 0 4",
   "options": {
-   "A": "",
-   "B": "",
-   "C": "",
-   "D": ""
+   "A": "2 1",
+   "B": "3.5 0 01 -",
+   "C": "14 ) 1 2",
+   "D": "23 () 1,23"
   },
   "answer": "B",
   "answer_text": null,
   "answer_note": null,
   "answer_source": "official_provisional_key",
-  "has_visual": true,
+  "has_visual": false,
   "text_source": "ocr",
   "page": 14,
   "series": "A",
   "subject": "History",
   "topic": "Ancient India",
   "subtopic": "Indus Valley Civilisation",
-  "flags": [
-   "options_incomplete",
-   "options_repeat",
-   "layout",
-   "needs_review"
-  ],
-  "images": [
-   "images/APSC-CCE-Prelims-2025-GS-I/q026.webp"
-  ],
+  "flags": [],
+  "images": [],
   "in_site": true
  },
  {
@@ -820,11 +861,11 @@
   "paper": "GS-I",
   "q_no": 28,
   "context": null,
-  "question": "King Rudra Singha wanted to conquer Bengal and extend his territory because\n1. he wanted to form a Hindu confederacy\n2. he wanted to be the all-powerful supreme ruler in India\n3. he wanted to include a part of the River Ganga in his kingdom\n4. he wanted to take revenge upon the Mughals\nSelect the correct answer using the codes given below.",
+  "question": "King Rudra Singha wanted to conquer Bengal and extend his territory because\n1. he wanted to form a Hindu confederacy\n2. he wanted to be the all-powerful supreme ruler in India\n3. he wanted to include a part of the River Ganga in his kingdom\n4. he wanted to take revenge upon the Mughals\nSelect the correct answer using the codes given below.\n(A) 1 and 3 only : (B 3 only () 1, 2 and 3 (D) 4",
   "options": {
-   "A": "1 and 3 only",
-   "B": "3 only",
-   "C": "1, 2 and 3",
+   "A": "1. 5 2. 0 00 00 3.0 0 770 577 4 40 0 4. 2",
+   "B": "1 3 ) 3",
+   "C": "1,23",
    "D": "4"
   },
   "answer": "A",
@@ -843,13 +884,48 @@
   "in_site": true
  },
  {
+  "id": "APSC-CCE-Prelims-2025-GS-I-Q029",
+  "exam": "APSC-CCE-Prelims",
+  "cycle": "2025",
+  "paper": "GS-I",
+  "q_no": 29,
+  "context": null,
+  "question": "Given below are two statements labelled as Assertion (A) and Reason (R) :\nAssertion (A) : Ralph Fitch visited Koch Bihar in 1585 and met benevolent King Naranarayan as a benevolent monarch.\nReason (R) : Because according to him, Naranarayan established hospitals even for animals and birds and they did not kill any living creatures.\nWhich of the following options is correct?\n(A) Both the statements are true and (R) is the correct explanation of (A)\n(B) Both the statements are false\n(A) is true but (R) is false )(R) is true but (A) is false PTCN-1-25/195-A 15 [ P.T.O. (\n(A): 1 98 ' *1\n(R): P9 0 0 9 - 010 20 016 5 0 2 201 0 O ? 2( ( $ ()\n(B) 7 0 )A)\nR))\n30. Match the following names in List-I with the Ahom rulers in List-II : List-I List-II\na. Supatpha : 1. Rudra Singha\nb. Sukhrungpha : 2. Gadadhar Singha\nc. Sutanpha : 3. Gaurinath Singha\nd. Suhitpongpha : 4. Siva Singha\nSelect the correct match using the codes given below.\n(A) a b c d : (Ba b c d 2 1 4 3 3 2 4 1 a b c d () a b c d 1 4 3 2 4 3 1 2 : - - I-1o1 Ⅱ1-1\na. 59112 : 1. 2\nb. : 2.\nC. D0192PT : .\nd. 9192 : 4.",
+  "options": {
+   "A": "a-2, b-1, c-4, d-3",
+   "B": "a-3, b-2, c-4, d-1",
+   "C": "a-1, b-4, c-3, d-2",
+   "D": "a-4, b-3, c-1, d-2"
+  },
+  "answer": null,
+  "answer_text": null,
+  "answer_note": null,
+  "answer_source": null,
+  "has_visual": false,
+  "text_source": "ocr",
+  "page": 15,
+  "series": "A",
+  "subject": "",
+  "topic": "",
+  "subtopic": "",
+  "flags": [
+   "symbols",
+   "match_unverified"
+  ],
+  "images": [
+   "images/APSC-CCE-Prelims-2025-GS-I/q029.webp",
+   "images/APSC-CCE-Prelims-2025-GS-I/q029-1.webp"
+  ],
+  "in_site": true
+ },
+ {
   "id": "APSC-CCE-Prelims-2025-GS-I-Q030",
   "exam": "APSC-CCE-Prelims",
   "cycle": "2025",
   "paper": "GS-I",
   "q_no": 30,
   "context": null,
-  "question": "Match the following names in List-I with the Ahom rulers in List-II :\nList-I\tList-II\na. Supatpha\t1. Rudra Singha\nb. Sukhrungpha\t2. Gadadhar Singha\nc. Sutanpha\t3. Gaurinath Singha\nd. Suhitpongpha\t4. Siva Singha\nSelect the correct match using the codes given below.\na b c d\t(Ba b\td\nc\n2 1 4 3\t3 2 4 1\na b c d\ta b\td\nc\n1 4 3 2\t4 3 1 2",
+  "question": "Match the following names in List-I with the Ahom rulers in List-II :\nList-I:\n  a. Supatpha\n  b. Sukhrungpha\n  c. Sutanpha\n  d. Suhitpongpha\nList-II:\n  1. Rudra Singha\n  2. Gadadhar Singha\n  3. Gaurinath Singha\n  4. Siva Singha\nSelect the correct match using the codes given below.\na b c d\t(Ba b\td\nc\n2 1 4 3\t3 2 4 1\na b c d\ta b\td\nc\n1 4 3 2\t4 3 1 2",
   "options": {
    "A": "",
    "B": "",
@@ -860,7 +936,7 @@
   "answer_text": null,
   "answer_note": null,
   "answer_source": "official_provisional_key",
-  "has_visual": true,
+  "has_visual": false,
   "text_source": "ocr",
   "page": 16,
   "series": "A",
@@ -869,9 +945,7 @@
   "subtopic": "Ahom rulers",
   "flags": [
    "options_incomplete",
-   "options_repeat",
-   "layout",
-   "needs_review"
+   "options_repeat"
   ],
   "images": [
    "images/APSC-CCE-Prelims-2025-GS-I/q030.webp"
@@ -885,18 +959,18 @@
   "paper": "GS-I",
   "q_no": 31,
   "context": null,
-  "question": "Which of the following statements about the play, Nil Darpan are true?\n1. It was written in 1860.\n2. Its author is Munshi Premchand.\n3. Its author is Dinabandhu Mitra.\nSelect the correct answer using the codes given below.\n1, 2 and 4\n1 and 2 only\n1. 1860 0 1",
+  "question": "Which of the following statements about the play, Nil Darpan are true?\n1. It was written in 1860.\n2. Its author is Munshi Premchand.\n3. Its author is Dinabandhu Mitra.\nSelect the correct answer using the codes given below. ) 1, 2 and 4 1 and 2 only\n1.1860 01",
   "options": {
-   "A": "",
-   "B": "",
-   "C": "",
-   "D": ""
+   "A": "2. 071",
+   "B": "3.4 771 4.3 0 1",
+   "C": "1,24",
+   "D": "1 2"
   },
   "answer": "D",
   "answer_text": null,
   "answer_note": null,
   "answer_source": "official_provisional_key",
-  "has_visual": true,
+  "has_visual": false,
   "text_source": "ocr",
   "page": 17,
   "series": "A",
@@ -904,9 +978,7 @@
   "topic": "Modern India & Freedom Struggle",
   "subtopic": "Indigo Revolt and Nil Darpan",
   "flags": [
-   "options_incomplete",
-   "options_repeat",
-   "needs_review"
+   "low_confidence"
   ],
   "images": [
    "images/APSC-CCE-Prelims-2025-GS-I/q031.webp"
@@ -920,10 +992,10 @@
   "paper": "GS-I",
   "q_no": 32,
   "context": null,
-  "question": "Who was the first propounder of the doctrine of 'passive resistance?\nBal Gangadhar Tilak\nGopal Krishna Gokhale",
+  "question": "Who was the first propounder of the doctrine of 'passive resistance?",
   "options": {
-   "A": "",
-   "B": "",
+   "A": "Bal Gangadhar Tilak",
+   "B": "Gopal Krishna Gokhale",
    "C": "",
    "D": ""
   },
@@ -931,7 +1003,7 @@
   "answer_text": null,
   "answer_note": null,
   "answer_source": "official_provisional_key",
-  "has_visual": true,
+  "has_visual": false,
   "text_source": "ocr",
   "page": 17,
   "series": "A",
@@ -940,8 +1012,7 @@
   "subtopic": "Nationalist ideologies",
   "flags": [
    "options_incomplete",
-   "options_repeat",
-   "needs_review"
+   "options_repeat"
   ],
   "images": [
    "images/APSC-CCE-Prelims-2025-GS-I/q032.webp"
@@ -955,18 +1026,18 @@
   "paper": "GS-I",
   "q_no": 33,
   "context": null,
-  "question": "Mahavira was considered to be the\n21st\t(22nd\n2107\t220\n4. It portrayed the oppression of Bengal peasants by the European indigo planters.\n1 and 3 only\n1, 3 and 4",
+  "question": "Mahavira was considered to be the\n(A) 21st : (22nd\n(A) 210 : 220\n4. It portrayed the oppression of Bengal peasants by the European indigo planters.\n(B) 1 and 3 only () 1, 3 and 4\n) 1, 3 4\n(BAurobindo Ghosh\n(D) Mohandas Karamchand Gandhi\nB)",
   "options": {
-   "A": "",
-   "B": "",
-   "C": "",
-   "D": ""
+   "A": "7 0",
+   "B": "Tirthankara. 23rd ()24th",
+   "C": "230",
+   "D": "2407"
   },
   "answer": "D",
   "answer_text": null,
   "answer_note": null,
   "answer_source": "official_provisional_key",
-  "has_visual": true,
+  "has_visual": false,
   "text_source": "ocr",
   "page": 17,
   "series": "A",
@@ -974,13 +1045,10 @@
   "topic": "Ancient India",
   "subtopic": "Jainism",
   "flags": [
-   "options_incomplete",
-   "options_repeat",
-   "needs_review"
+   "low_confidence"
   ],
   "images": [
-   "images/APSC-CCE-Prelims-2025-GS-I/q033.webp",
-   "images/APSC-CCE-Prelims-2025-GS-I/q033-1.webp"
+   "images/APSC-CCE-Prelims-2025-GS-I/q033.webp"
   ],
   "in_site": true
  },
@@ -991,18 +1059,18 @@
   "paper": "GS-I",
   "q_no": 34,
   "context": null,
-  "question": "Match the authors of List-I with their works in List-II :\nList-I\tList-II\na. Hema Saraswati\t1. Kali Bharat Buranji\nb. Bakul Kayastha\t2. Prahlada Charita\nc. Kaviraj Chakraborty\t3. Kitabat Manjari\nd. Dutiram Hazarika\t4. Sankhachuda Vadha\nSelect the correct match using the codes given below.\na b c d\tBa b\nc d\n2 3 4 1\t1 2 3\n)a b c d\t)a b\td\nc\n3 1 2 4\t4 3 1",
+  "question": "Match the authors of List-I with their works in List-lI : List-I\na. Hema Saraswati\nb. Bakul Kayastha\nc. Kaviraj Chakraborty\nd. Dutiram Hazarika\nSelect the correct match using the codes given below.\n(A) a b c d 2 3 4 1 )a b c d 3 1 2 4 I-l116\na.\nb.\nc.\nd. 702 N\n(A) a b c d 2 3 4 1 ) a b c d 3 1 2 4\ntrade.\n(A) Rajeswar Singha ) Pratap Singha\n(A) 7",
   "options": {
-   "A": "",
-   "B": "",
-   "C": "",
-   "D": ""
+   "A": "2092 List-II 1. Kali Bharat Buranji 2. Prahlada Charita 3. Kitabat Manjari 4. Sankhachuda Vadha",
+   "B": "a b c d 1 2 3 4 )a b c d 4 3 1 2 : - I- II-1110 1. -00 2.27 3. 00 4.274",
+   "C": "a b c d 1 2 3 4",
+   "D": "a b c d 4 3 1 2"
   },
   "answer": "A",
   "answer_text": null,
   "answer_note": null,
   "answer_source": "official_provisional_key",
-  "has_visual": true,
+  "has_visual": false,
   "text_source": "ocr",
   "page": 18,
   "series": "A",
@@ -1010,10 +1078,8 @@
   "topic": "Assam Culture",
   "subtopic": "Assamese literature",
   "flags": [
-   "options_incomplete",
-   "options_repeat",
-   "layout",
-   "needs_review"
+   "low_confidence",
+   "match_unverified"
   ],
   "images": [
    "images/APSC-CCE-Prelims-2025-GS-I/q034.webp"
@@ -1027,18 +1093,13 @@
   "paper": "GS-I",
   "q_no": 35,
   "context": null,
-  "question": "The French traveller, Jean-Baptiste Chevalier visited ancient Assam during the reign\nof which Ahom ruler in mid-18th century? He visited the Ahom capital to establish\ntrade.\nRajeswar Singha\tRudra Singha\nPratap Singha\tJayadhwaj Singha",
-  "options": {
-   "A": "",
-   "B": "",
-   "C": "",
-   "D": ""
-  },
+  "question": "The French traveller, Jean-Baptiste Chevalier visited ancient Assam during the reign of which Ahom ruler in mid-18th century? He visited the Ahom capital to establish Rudra Singha\n(D) Jayadhwaj Singha 9 5 00551 30 000 2 ) )",
+  "options": {},
   "answer": "A",
   "answer_text": null,
   "answer_note": null,
   "answer_source": "official_provisional_key",
-  "has_visual": true,
+  "has_visual": false,
   "text_source": "ocr",
   "page": 18,
   "series": "A",
@@ -1046,9 +1107,7 @@
   "topic": "Assam History",
   "subtopic": "Ahom foreign relations",
   "flags": [
-   "options_incomplete",
-   "options_repeat",
-   "needs_review"
+   "options_incomplete"
   ],
   "images": [
    "images/APSC-CCE-Prelims-2025-GS-I/q035.webp"
@@ -1062,32 +1121,26 @@
   "paper": "GS-I",
   "q_no": 36,
   "context": null,
-  "question": "Arrange the following rock systems of India in chronological order of formation :\n1. Dharwar Rock System\t2. Vindhyan Rock System\n3. Archaean Rock System\t4. Gondwana Rock System\nSelect the correct answer using the codes given below.\n1 → 3 → 2 → 4\t3 → 2 → 1 → 4\n1 → 2 → 3 → 4\t(3 → 1 → 2→ 4",
+  "question": "Arrange the following rock systems of India in chronological order of formation :\n1. Dharwar Rock System 2. Vindhyan Rock System\n3. Archaean Rock System 4. Gondwana Rock System\nSelect the correct answer using the codes given below.\n(A) 1 → 3 → 2 → 4 : (B) 3 → 2 → 1 → 4",
   "options": {
-   "A": "",
-   "B": "",
-   "C": "",
-   "D": ""
+   "A": "1 → 2 → 3 → 4 () 3 → 1 → 2 → 4 : 1. 2. 3. 291 L t",
+   "B": "1 → 3 → 2 → 4",
+   "C": "3 → 2 → 1 → 4",
+   "D": "1 → 2 → 3 → 4 ) 3 → 1 → 2 → 4"
   },
   "answer": "D",
   "answer_text": null,
   "answer_note": null,
   "answer_source": "official_provisional_key",
-  "has_visual": true,
+  "has_visual": false,
   "text_source": "ocr",
   "page": 19,
   "series": "A",
   "subject": "Geography",
   "topic": "Indian Geography",
   "subtopic": "Rock systems",
-  "flags": [
-   "options_incomplete",
-   "options_repeat",
-   "needs_review"
-  ],
-  "images": [
-   "images/APSC-CCE-Prelims-2025-GS-I/q036.webp"
-  ],
+  "flags": [],
+  "images": [],
   "in_site": true
  },
  {
@@ -1097,18 +1150,18 @@
   "paper": "GS-I",
   "q_no": 37,
   "context": null,
-  "question": "Consider the following pairs :\n1. Alluvial Soil : Brahmaputra and Barak Valleys\n2. Red Soil : Karbi Anglong and North Cachar Hills\n3. Laterite Soil : Meghalaya Plateau fringe areas\n4. Sandy Soil : River Islands (Chars) and riverbeds\nSelect the correct answer using the codes given below.\n1, 3 and 4 only\t(2 and 3 only\n1, 2 and 4 only\t()1,2, 3 and 4",
+  "question": "Consider the following pairs :\n1. Alluvial Soil : Brahmaputra and Barak Valleys\n2. Red Soil : Karbi Anglong and North Cachar Hills\n3. Laterite Soil : Meghalaya Plateau fringe areas\n4. Sandy Soil : River Islands (Chars) and riverbeds\nSelect the correct answer using the codes given below.",
   "options": {
-   "A": "",
-   "B": "",
-   "C": "",
-   "D": ""
+   "A": "1, 3 and 4 only (2 and 3 only",
+   "B": "1, 2 and 4 only ()1,2, 3 and 4 C0 3 : 1.9 : 3 0 2.7 : 01 3. : 4.:",
+   "C": "1, 3 4 23",
+   "D": "1,2 4 ) 1,2,34"
   },
   "answer": "D",
   "answer_text": null,
   "answer_note": null,
   "answer_source": "official_provisional_key",
-  "has_visual": true,
+  "has_visual": false,
   "text_source": "ocr",
   "page": 19,
   "series": "A",
@@ -1116,9 +1169,7 @@
   "topic": "Assam Geography",
   "subtopic": "Soils of Assam",
   "flags": [
-   "options_incomplete",
-   "options_repeat",
-   "needs_review"
+   "low_confidence"
   ],
   "images": [
    "images/APSC-CCE-Prelims-2025-GS-I/q037.webp"
@@ -1132,33 +1183,26 @@
   "paper": "GS-I",
   "q_no": 38,
   "context": null,
-  "question": "Which of the following pairs regarding the festivals of North-East India are incorrectly\nmatched?\n1. Moatsu Festival : Nagaland\n2. Bwisagu Festival : Meghalaya\n3. Sangai Festival : Manipur\n4. Thabal Chongba : Mizoram\nSelect the correct answer using the codes given below.\n1 and 3\t(2 and 4\n2 and 3\t3 and 4\nM\tO -",
+  "question": "Which of the following pairs regarding the festivals of North-East India are incorrectly matched?\n1. Moatsu Festival : Nagaland\n2. Bwisagu Festival : Meghalaya\n3. Sangai Festival : Manipur\n4. Thabal Chongba : Mizoram\nSelect the correct answer using the codes given below.\n(A) 1 and 3 : () 2 and 4\n(C) 2 and 3 : (D) 3 and 4 PTCN-I-25/195-A 19 [ P.T.O.",
   "options": {
-   "A": "",
-   "B": "",
-   "C": "",
-   "D": ""
+   "A": "M O -",
+   "B": "1.oat): 2. (Bwisagu) : 3. (Sangai) : 4. Thabal Chongba):",
+   "C": "1 ) 24",
+   "D": "23 ) 34"
   },
   "answer": "B",
   "answer_text": null,
   "answer_note": null,
   "answer_source": "official_provisional_key",
-  "has_visual": true,
+  "has_visual": false,
   "text_source": "ocr",
   "page": 19,
   "series": "A",
   "subject": "Art & Culture",
   "topic": "Indian Culture",
   "subtopic": "Festivals of Northeast India",
-  "flags": [
-   "options_incomplete",
-   "options_repeat",
-   "needs_review"
-  ],
-  "images": [
-   "images/APSC-CCE-Prelims-2025-GS-I/q038.webp",
-   "images/APSC-CCE-Prelims-2025-GS-I/q038-1.webp"
-  ],
+  "flags": [],
+  "images": [],
   "in_site": true
  },
  {
@@ -1168,18 +1212,18 @@
   "paper": "GS-I",
   "q_no": 39,
   "context": null,
-  "question": "Which of the following statements about the languages of India are correct?\n1. India has 22 languages listed in the Eighth Schedule.\n2. Tamil is the oldest surviving classical language in India.\n3. Hindi is the mother tongue for over 50% of India's population.\n4. Sanskrit is recognized as a classical language but is spoken as a mother tongue by\nless than 0·1% of the population.\nSelect the correct answer using the codes given below.\n1 and 4 only\t(1, 2 and 4 only\n2, 3 and 4 only\t()1, 2, 3 and 4",
+  "question": "Which of the following statements about the languages of India are correct?\n1. India has 22 languages listed in the Eighth Schedule.\n2. Tamil is the oldest surviving classical language in India.\n3. Hindi is the mother tongue for over 50% of India's population. less than 0·1% of the population.\nSelect the correct answer using the codes given below.\n(A) 1 and 4 only : (B) 1, 2 and 4 only",
   "options": {
-   "A": "",
-   "B": "",
-   "C": "",
-   "D": ""
+   "A": "2, 3 and 4 only () 1,2, 3 and 4 0O ER NC 5I E? 1. 487 400 22 00 0 00 21 2. 0 22 0016 2060 257 012 00 20-071 3. 50% 1 %.",
+   "B": "1 4 1,2 4",
+   "C": "2, 3 4",
+   "D": "1,2,34"
   },
   "answer": "B",
   "answer_text": null,
   "answer_note": null,
   "answer_source": "official_provisional_key",
-  "has_visual": true,
+  "has_visual": false,
   "text_source": "ocr",
   "page": 20,
   "series": "A",
@@ -1187,9 +1231,8 @@
   "topic": "Indian Culture",
   "subtopic": "Languages of India",
   "flags": [
-   "options_incomplete",
-   "options_repeat",
-   "needs_review"
+   "low_confidence",
+   "match_unverified"
   ],
   "images": [
    "images/APSC-CCE-Prelims-2025-GS-I/q039.webp"
@@ -1203,12 +1246,12 @@
   "paper": "GS-I",
   "q_no": 40,
   "context": null,
-  "question": "Arrange the following tribes of Assam in descending order of population (2011 census) :",
+  "question": "Arrange the following tribes of Assam in descending order of population (2011 census) :\n1. Mishing 2. Rabha 3 Bodo 4. Karbi\nSelect the correct answer using the codes given below.\n(A) 2 → 3 → 4 → 1 : B) 3 → 1 → 4 → 2 () 4 → 1 → 2 → 3 (D) 1 → 2 → 3 → 4 :\n1. 2. 7107 3 4.",
   "options": {
-   "A": "1. Mishing 2. Rabha 3 Bodo 4. Karbi",
-   "B": "Select the correct answer using the codes given below.",
-   "C": "2 → 3 → 4 → 1 3 → 1 → 4 → 2",
-   "D": "4 → 1 → 2 → 3 1 → 2 → 3 → 4"
+   "A": "2 → 3 → 4 → 1",
+   "B": "3 → 1 → 4 → 2",
+   "C": "4 → 1 → 2 → 3",
+   "D": "1 → 2 → 3 → 4"
   },
   "answer": "B",
   "answer_text": null,
@@ -1232,18 +1275,18 @@
   "paper": "GS-I",
   "q_no": 41,
   "context": null,
-  "question": "Which of the following statements concerning location of countries in relation to the\nequator is/are not correct?\n1. The equator passes through Gabon, Congo, Uganda and Kenya.\n2. Malaysia, Singapore, Philippines and Brunei are located on the north of equator.\n3. The equator passes through Ecuador, Colombia, Venezuela and Guyana.\n4. The equator does not pass through Maldives and Indonesia.\nSelect the correct answer using the codes given below.\n1 only\t(2 and 4\n1 and 2\t3 and 4",
+  "question": "Which of the following statements concerning location of countries in relation to the equator is/are not correct?\n1. The equator passes through Gabon, Congo, Uganda and Kenya.\n2. Malaysia, Singapore, Philippines and Brunei are located on the north of equator.\n3. The equator passes through Ecuador, Colombia, Venezuela and Guyana.\n4. The equator does not pass through Maldives and Indonesia.\nSelect the correct answer using the codes given below.\n(A) 1 only : (2 and 4",
   "options": {
-   "A": "",
-   "B": "",
-   "C": "",
-   "D": ""
+   "A": "3 and 4",
+   "B": "1. 5 1 2. 13 7 3 6 300 01 3. 25, 3 01 1 7 251 4. 51",
+   "C": "1 ) 24",
+   "D": "1 2 () 3 4"
   },
   "answer": "D",
   "answer_text": null,
   "answer_note": null,
   "answer_source": "official_provisional_key",
-  "has_visual": true,
+  "has_visual": false,
   "text_source": "ocr",
   "page": 21,
   "series": "A",
@@ -1251,9 +1294,8 @@
   "topic": "World Geography",
   "subtopic": "Equatorial countries",
   "flags": [
-   "options_incomplete",
-   "options_repeat",
-   "needs_review"
+   "low_confidence",
+   "match_unverified"
   ],
   "images": [
    "images/APSC-CCE-Prelims-2025-GS-I/q041.webp"
@@ -1278,7 +1320,7 @@
   "answer_text": null,
   "answer_note": null,
   "answer_source": "official_provisional_key",
-  "has_visual": true,
+  "has_visual": false,
   "text_source": "ocr",
   "page": 21,
   "series": "A",
@@ -1286,9 +1328,7 @@
   "topic": "Assam Geography",
   "subtopic": "Rivers of Assam",
   "flags": [],
-  "images": [
-   "images/APSC-CCE-Prelims-2025-GS-I/q042.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -1298,18 +1338,18 @@
   "paper": "GS-I",
   "q_no": 43,
   "context": null,
-  "question": "Consider the following statements :\n1. Marat Longri Wildlife Sanctuary is situated in Dima Hasao district of Assam.\n2. Dehing Patkai National Park is known as the Amazon of the East.\n3. Sikhna Jwhwlao National Park is the 8th National Park of Assam.\n4. Manas is the only biosphere reserve of Assam.\nSelect the correct answer using the codes given below.\n1 and 2 only\t(1, 2 and 4\n2 and 3 only\t2, 3 and 4",
+  "question": "Consider the following statements :\n1. Marat Longri Wildlife Sanctuary is situated in Dima Hasao district of Assam.\n2. Dehing Patkai National Park is known as the Amazon of the East.\n3. Sikhna Jwhwlao National Park is the 8th National Park of Assam.\n4. Manas is the only biosphere reserve of Assam.\nSelect the correct answer using the codes given below.\n(A) 1 and 2 only : (1, 2 and 4\n(C) 2 and 3 only : () 2, 3 and 4 PTCN-I-25/195-A 21 [ P.T.O. C 3 : 1.1-039138010 01 2.\n3. G8 7 9 9 7 31 4.9 414 0 7071\n) 2 ) 23\nAssam (in List-I) : List—I (Community)\na. Karbi\nb. Dimasa\nc. Bodo.\nd. Rabha\nSelect the correct match using the codes given below.\n(A) a b c d 2 1 3 4 )a b c d 1 2 3 4\n7930 : (k) I-\na.\nb. 11\nC.\nd.",
   "options": {
-   "A": "",
-   "B": "",
-   "C": "",
-   "D": ""
+   "A": "a b c d 2 1 3 4 a b c d 1 2 3 4",
+   "B": "in List-II) : List-I a. Pobitora b. Hollongapar c. Deepor Beel d. Chakrashila",
+   "C": "1,24",
+   "D": "2,3 4"
   },
   "answer": "C",
   "answer_text": null,
   "answer_note": null,
   "answer_source": "official_provisional_key",
-  "has_visual": true,
+  "has_visual": false,
   "text_source": "ocr",
   "page": 21,
   "series": "A",
@@ -1317,12 +1357,12 @@
   "topic": "Assam Geography",
   "subtopic": "National parks of Assam",
   "flags": [
-   "options_incomplete",
-   "options_repeat",
-   "needs_review"
+   "low_confidence",
+   "match_unverified"
   ],
   "images": [
-   "images/APSC-CCE-Prelims-2025-GS-I/q043.webp"
+   "images/APSC-CCE-Prelims-2025-GS-I/q043.webp",
+   "images/APSC-CCE-Prelims-2025-GS-I/q043-1.webp"
   ],
   "in_site": true
  },
@@ -1333,18 +1373,18 @@
   "paper": "GS-I",
   "q_no": 44,
   "context": null,
-  "question": "Match the following dress forms (in List-II) with their corresponding communities of\nAssam (in List-I) :\nList-I (Community)\tList-II (Dress form)\na. Karbi\t1. Kambang\n·b. Dimasa\t2. Pokok\nc. Bodo.\t3. Dokhona\nd. Rabha\t4. Rijamphain\nSelect the correct match using the codes given below.",
+  "question": "Match the following dress forms (in List-II) with their corresponding communities of List-II (Dress form)\n1. Kambang\n2. Pokok\n3. Dokhona\n4. Rijamphain\n(B)a b c d 2 4 3 1 )a b c d 1 3 2 4 2 (1- -1 GP-II (12)\n1. PAR",
   "options": {
-   "A": "a b c d (Ba b c d",
-   "B": "2 1 3 4 2 4 3 1",
-   "C": ")a b c d",
-   "D": "a b c d 1 2 3 4 1 3 2 4"
+   "A": "2. 9",
+   "B": "3.71",
+   "C": "4.G72",
+   "D": "a b c d 2 4 3 1 )a b c d 1 3 2 4"
   },
   "answer": "B",
   "answer_text": null,
   "answer_note": null,
   "answer_source": "official_provisional_key",
-  "has_visual": true,
+  "has_visual": false,
   "text_source": "ocr",
   "page": 22,
   "series": "A",
@@ -1352,7 +1392,7 @@
   "topic": "Assam Culture",
   "subtopic": "Traditional dress",
   "flags": [
-   "layout"
+   "match_unverified"
   ],
   "images": [
    "images/APSC-CCE-Prelims-2025-GS-I/q044.webp"
@@ -1366,18 +1406,18 @@
   "paper": "GS-I",
   "q_no": 45,
   "context": null,
-  "question": "Match the following wildlife sanctuaries (in List-I) with their corresponding features\n(in List-II) :\nList-I\tList-II\na. Pobitora\t1. Golden langur\nb. Hollongapar\t2. High rhino density\nc. Deepor Beel\t3. Ramsar Site\nd. Chakrashila\t4. Gibbon habitat\nSelect the correct match using the codes given below.\na b c d\t(B)a b c d\n3 1 2 4\t2 1 3 4\n)a q c d\t(D)a b c d\n2 4 3 1\t1 2 3 4",
+  "question": "Match the following wildlife sanctuaries (in List-I) with their corresponding features List-II\n1. Golden langur\n2. High rhino density\n3. Ramsar Site\n4. Gibbon habitat\nSelect the correct match using the codes given below.\n(A) a b c d : (B)a b c d 3 1 2 4 2 1 3 4 )a b c d (D)a b c d 2 4 3 1 1 2 3 4 0 2- - 061-I II-1\na. 90 : 1. 19774\nb. : 2.5\nc. : 3. 1p 4.26077794772 O",
   "options": {
-   "A": "",
-   "B": "",
-   "C": "",
-   "D": ""
+   "A": "a-3, b-1, c-2, d-4",
+   "B": "a-2, b-1, c-3, d-4",
+   "C": "a-2, b-4, c-3, d-1",
+   "D": "a-1, b-2, c-3, d-4"
   },
   "answer": "C",
   "answer_text": null,
   "answer_note": null,
   "answer_source": "official_provisional_key",
-  "has_visual": true,
+  "has_visual": false,
   "text_source": "ocr",
   "page": 22,
   "series": "A",
@@ -1385,10 +1425,8 @@
   "topic": "Ecology & Environment",
   "subtopic": "Wildlife sanctuaries of Assam",
   "flags": [
-   "options_incomplete",
-   "options_repeat",
-   "layout",
-   "needs_review"
+   "low_confidence",
+   "match_unverified"
   ],
   "images": [
    "images/APSC-CCE-Prelims-2025-GS-I/q045.webp",
@@ -1403,18 +1441,18 @@
   "paper": "GS-I",
   "q_no": 46,
   "context": null,
-  "question": "Which of the following pairs are incorrectly matched?\nIsland/ Volcano\n1. Hawaii\tUSA\n2. Mount Fuji\tPhilippines\n3. Barren Island\tIndia\n4. Mayon\tIndonesia\nSelect the correct answer using the codes given below.\n1 and 2\t1 and 3\n2 and 4\t2 and 3",
+  "question": "Which of the following pairs are incorrectly matched? Island/Volcano un\n1. Hawaii USA\n2. Mount Fuji Philippines\n3. Barren Island India\n4. Mayon Indonesia\nSelect the correct answer using the codes given below.\n(A) 1 and 2 : (B) 1 and 3 ) 2 and 4 () 2 and 3\n1.2\n2. 912-12\n3. DG 4.C 2201231",
   "options": {
-   "A": "",
-   "B": "",
-   "C": "",
-   "D": ""
+   "A": "12 () 1",
+   "B": "24",
+   "C": "23",
+   "D": "PTCN-I-25/195-A 23 [ P.T.O."
   },
   "answer": "C",
   "answer_text": null,
   "answer_note": null,
   "answer_source": "official_provisional_key",
-  "has_visual": true,
+  "has_visual": false,
   "text_source": "ocr",
   "page": 23,
   "series": "A",
@@ -1422,9 +1460,8 @@
   "topic": "World Geography",
   "subtopic": "Volcanoes and islands",
   "flags": [
-   "options_incomplete",
-   "options_repeat",
-   "needs_review"
+   "low_confidence",
+   "match_unverified"
   ],
   "images": [
    "images/APSC-CCE-Prelims-2025-GS-I/q046.webp"
@@ -1438,18 +1475,18 @@
   "paper": "GS-I",
   "q_no": 47,
   "context": null,
-  "question": "Consider the following statements :\n1. The Strait of Hormuz is a waterway connecting the Persian Gulf and the Gulf of\nOman.\n2. The Panama Canal connects the Atlantic Ocean (via the Caribbean Sea) to the\nPacific Ocean.\n3. The Karakum Canal is a major irrigation and water supply canal located in Iran.\n4. The Indira Gandhi Canal originates from the Harike Barrage in Punjab and flows\nthrough Rajasthan supplying water to the Thar Desert.\nSelect the correct answer using the codes given below.\n1, 2 and 4 only\t1, 2 and 3 only\n1, 3 and 4 only\t1, 2, 3 and 4",
+  "question": "Consider the following statements :\n1. The Strait of Hormuz is a waterway connecting the Persian Gulf and the Gulf of Oman.\n2. The Panama Canal connects the Atlantic Ocean (via the Caribbean Sea) to the Pacific Ocean.\n3. The Karakum Canal is a major irrigation and water supply canal located in Iran.\n4. The Indira Gandhi Canal originates from the Harike Barrage in Punjab and flows through Rajasthan supplying water to the Thar Desert.\nSelect the correct answer using the codes given below.",
   "options": {
-   "A": "",
-   "B": "",
-   "C": "",
-   "D": ""
+   "A": "1, 2 and 4 only (1, 2 and 3 only 1, 3 and 4 only (D) 1, 2, 3 and 4 FC0 : 1. 29 8 21",
+   "B": "0 E 4.3 9 0 9",
+   "C": "1,2 4 ) 1,23",
+   "D": "1,3 4 () 1,2,34"
   },
   "answer": "A",
   "answer_text": null,
   "answer_note": null,
   "answer_source": "official_provisional_key",
-  "has_visual": true,
+  "has_visual": false,
   "text_source": "ocr",
   "page": 24,
   "series": "A",
@@ -1457,9 +1494,7 @@
   "topic": "World Geography",
   "subtopic": "Straits and canals",
   "flags": [
-   "options_incomplete",
-   "options_repeat",
-   "needs_review"
+   "low_confidence"
   ],
   "images": [
    "images/APSC-CCE-Prelims-2025-GS-I/q047.webp"
@@ -1473,18 +1508,18 @@
   "paper": "GS-I",
   "q_no": 48,
   "context": null,
-  "question": "Consider the following statements :\n1. The monsoon winds always blow from land to sea during summer.\n2. The Bay of Bengal branch brings ranifall to North-East India.\n3. El Niño leads to weaker monsoon rainfall in India.\n4. Tamil Nadu receives most of its rainfall during the North-East monsoon.\nSelect the correct answer using the codes given below.\n1, 2, 3 and 4\t(1, 3 and 4 only\n2 and 3 only\t2, 3 and 4 only",
+  "question": "Consider the following statements :\n1. The monsoon winds always blow from land to sea during summer.\n2. The Bay of Bengal branch brings ranifall to North-East India.\n3. El Niño leads to weaker monsoon rainfall in India.\n4. Tamil Nadu receives most of its rainfall during the North-East monsoon.\nSelect the correct answer using the codes given below.",
   "options": {
-   "A": "",
-   "B": "",
-   "C": "",
-   "D": ""
+   "A": "1, 2, 3 and 4 () 1, 3 and 4 only 2 and 3 only (D) 2, 3 and 4 only",
+   "B": "I 2.3-0 0 01 1 E 4.07 30- 7 30 510641",
+   "C": "1,2,34 1,3 4",
+   "D": "23 ) 2, 3 4"
   },
   "answer": "D",
   "answer_text": null,
   "answer_note": null,
   "answer_source": "official_provisional_key",
-  "has_visual": true,
+  "has_visual": false,
   "text_source": "ocr",
   "page": 24,
   "series": "A",
@@ -1492,10 +1527,7 @@
   "topic": "Indian Geography",
   "subtopic": "Monsoon",
   "flags": [
-   "options_incomplete",
-   "options_repeat",
-   "symbols",
-   "needs_review"
+   "low_confidence"
   ],
   "images": [
    "images/APSC-CCE-Prelims-2025-GS-I/q048.webp"
@@ -1509,12 +1541,12 @@
   "paper": "GS-I",
   "q_no": 49,
   "context": null,
-  "question": "With reference to the forest cover of India, consider the following statements :\n2. Mizoram has more than 80% forest cover.\n3. India State of Forest Report (ISFR), 2023 reports that India's total forest cover is\nabout 21·76% of the country's total geographical area.\n4. India's forest cover is unevenly distributed across States.\nSelect the correct answer using the codes given below.",
+  "question": "With reference to the forest cover of India, consider the following statements :\n1. Madhya Pradesh has the largest forest cover in terms of area.\n2. Mizoram has more than 80% forest cover.\n3. India State of Forest Report (ISFR), 2023 reports that India's total forest cover is about 21·76% of the country's total geographical area.\n4. India's forest cover is unevenly distributed across States.\nSelect the correct answer using the codes given below. () 1, 2, 3 and 4 (B) 1, 3 and 4 only",
   "options": {
-   "A": "1, 2, 3 and 4",
-   "B": "1, 3 and 4 only",
-   "C": "2 and 4 only",
-   "D": "2, 3 and 4 only"
+   "A": "2 and 4 only 00 3 49 20 6 : I 2.70 80% 401 0 E 1 % 4.00 3 0 41 776 10 606 01",
+   "B": "2, 3 and 4 only",
+   "C": "1,2,34 ) 1,3 4",
+   "D": "2 4 () 2,3 4"
   },
   "answer": "A",
   "answer_text": null,
@@ -1527,8 +1559,12 @@
   "subject": "Environment",
   "topic": "Ecology & Environment",
   "subtopic": "Forest cover",
-  "flags": [],
-  "images": [],
+  "flags": [
+   "low_confidence"
+  ],
+  "images": [
+   "images/APSC-CCE-Prelims-2025-GS-I/q049.webp"
+  ],
   "in_site": true
  },
  {
@@ -1538,18 +1574,18 @@
   "paper": "GS-I",
   "q_no": 50,
   "context": null,
-  "question": "Which of the following pairs are correctly matched?\nOcean Current\tOcean Name\n1. Gulf Stream\tAtlantic Ocean\n2. Kuroshio\tPacific Ocean\n3. Benguela\tIndian Ocean\n4. Peru\tSouthern Ocean\nSelect the correct answer using the codes given below.\n1 and 2 only\t2 and 4 only\n2 and 3 only\t(1, 2, 3 and 4",
+  "question": "Which of the following pairs are correctly matched? Ocean Current Ocean Name\n1. Gulf Stream Atlantic Ocean\n2. Kuroshio Pacific Ocean\n3. Benguela Indian Ocean\n4. Peru Southern Ocean\nSelect the correct answer using the codes given below.\n(A) 1 and 2 only : (B) 2 and 4 only",
   "options": {
-   "A": "",
-   "B": "",
-   "C": "",
-   "D": ""
+   "A": "2 and 3 only () 1, 2, 3 and 4",
+   "B": "1. Dilkiak logle 2. 3. R 4. 9 iki b",
+   "C": "1 2 ) 2 4",
+   "D": "23 ) 1,2,34"
   },
   "answer": "A",
   "answer_text": null,
   "answer_note": null,
   "answer_source": "official_provisional_key",
-  "has_visual": true,
+  "has_visual": false,
   "text_source": "ocr",
   "page": 25,
   "series": "A",
@@ -1557,9 +1593,7 @@
   "topic": "Physical Geography",
   "subtopic": "Ocean currents",
   "flags": [
-   "options_incomplete",
-   "options_repeat",
-   "needs_review"
+   "low_confidence"
   ],
   "images": [
    "images/APSC-CCE-Prelims-2025-GS-I/q050.webp"
@@ -1573,12 +1607,12 @@
   "paper": "GS-I",
   "q_no": 51,
   "context": null,
-  "question": "The Chief Minister's Green Fellowship was launched in Assam in 2024-25. What are\nsome of the objectives of the programme?\n1. Creating skilled and environmentally conscious youth\n2. Providing internship on 'Environmental Sustainability and Innovative Solution' for\nselect youth in a reputed foreign institution/university\n3. Facilitating legislative policy training for select youth\npolicy making\nSelect the correct answer using the codes given below.",
+  "question": "The Chief Minister's Green Fellowship was launched in Assam in 2024-25. What are some of the objectives of the programme?\n1. Creating skilled and environmentally conscious youth\n2. Providing internship on 'Environmental Sustainability and Innovative Solution' for\nselect youth in a reputed foreign institution/university\n3. Facilitating legislative policy training for select youth\n4. Enabling entry of youths from marginalized communities into environmental policy making\nSelect the correct answer using the codes given below.\n(A) 1, 2 and 3 only : (B) 1, 3 and 4 only",
   "options": {
-   "A": "1, 2 and 3 only",
-   "B": "1, 3 and 4 only",
-   "C": "1 and 2 only",
-   "D": "1, 2, 3 and 4"
+   "A": "1 and 2 only () 1, 2, 3 and 4 1 -0 ? 1. 2. 20/10 03-00",
+   "B": "3. - 4. 280 21 73 327 40 24",
+   "C": "1,23 1,34",
+   "D": "1 2 1,2,34"
   },
   "answer": "A",
   "answer_text": null,
@@ -1591,8 +1625,12 @@
   "subject": "Polity",
   "topic": "Assam Administration",
   "subtopic": "State schemes of Assam",
-  "flags": [],
-  "images": [],
+  "flags": [
+   "low_confidence"
+  ],
+  "images": [
+   "images/APSC-CCE-Prelims-2025-GS-I/q051.webp"
+  ],
   "in_site": true
  },
  {
@@ -1602,12 +1640,12 @@
   "paper": "GS-I",
   "q_no": 52,
   "context": null,
-  "question": "Which of the following statements are correct about the Transgender Persons\n(Protection of Rights) Amendment Bill, 2026?\n1. The Bill has made some changes in the definition of a transgender person.\n2. The Bill makes the recommendation of a designated medical board mandatory for\nthe District Magistrate to issue a certificate of identity to a transgender person.\n3. The Bill provides for reservation of transgender person into educational\ninstitutions.\n4. The Bill expands the ambit of offences against transgender persons and increases\nthe quantum of punishment too.\nSelect the correct answer using the codes given below.",
+  "question": "Which of the following statements are correct about the Transgender Persons (Protection of Rights) Amendment Bill, 2026?\n1. The Bill has made some changes in the definition of a transgender person.\n2. The Bill makes the recommendation of a designated medical board mandatory for the District Magistrate to issue a certificate of identity to a transgender person.\n3. The Bill provides for reservation of transgender person into educational institutions.\n4. The Bill expands the ambit of offences against transgender persons and increases the quantum of punishment too.\nSelect the correct answer using the codes given below.\n(A) 1 and 2 only : (B) 1, 2 and 4 only",
   "options": {
-   "A": "1 and 2 only",
-   "B": "1, 2 and 4 only",
-   "C": "2, 3 and 4 only",
-   "D": "1, 2, 3 and 4"
+   "A": "1, 2, 3 and 4",
+   "B": "3. 2 4.",
+   "C": "1 2 1,24",
+   "D": "2,3 4 () 1,2,34"
   },
   "answer": "B",
   "answer_text": null,
@@ -1620,8 +1658,14 @@
   "subject": "Polity",
   "topic": "Governance & Institutions",
   "subtopic": "Transgender rights legislation",
-  "flags": [],
-  "images": [],
+  "flags": [
+   "low_confidence",
+   "match_unverified"
+  ],
+  "images": [
+   "images/APSC-CCE-Prelims-2025-GS-I/q052.webp",
+   "images/APSC-CCE-Prelims-2025-GS-I/q052-1.webp"
+  ],
   "in_site": true
  },
  {
@@ -1631,12 +1675,12 @@
   "paper": "GS-I",
   "q_no": 53,
   "context": null,
-  "question": "Identify the false statements about the provision of lateral entry into the Civil Services\nin India :\n1. Individuals with domain expertise and a proven track record in relevant fields from\nthe private sector, autonomous bodies, or public sector undertakings are eligible\nto apply for these positions.\n2. Lateral entry must follow the existing norms and criteria of reservation policies\nbeing practised.\nextended to a maximum of 5 years.\n4. Women are given special emphasis under the system of lateral entries.\nSelect the correct answer using the codes given below.",
+  "question": "Identify the false statements about the provision of lateral entry into the Civil Services in India :\n1. Individuals with domain expertise and a proven track record in relevant fields from the private sector, autonomous bodies, or public sector undertakings are eligible to apply for these positions.\n2. Lateral entry must follow the existing norms and criteria of reservation policies being practised.\nextended to a maximum of 5 years.\n4. Women are given special emphasis under the system of lateral entries.\nSelect the correct answer using the codes given below.\n(A) 2 and 3 : () 2 and 4 ) 3 and 4 (D) 1 and 4\nP: 1.70 7205",
   "options": {
-   "A": "2 and 3",
-   "B": "2 and 4",
-   "C": "3 and 4",
-   "D": "1 and 4"
+   "A": "2. 2 4 200 1 3. 2",
+   "B": "4.2",
+   "C": "2 3 ) 2 4",
+   "D": "3 4 () 1 4"
   },
   "answer": "B",
   "answer_text": null,
@@ -1649,8 +1693,13 @@
   "subject": "Polity",
   "topic": "Governance & Institutions",
   "subtopic": "Civil services recruitment",
-  "flags": [],
-  "images": [],
+  "flags": [
+   "low_confidence",
+   "match_unverified"
+  ],
+  "images": [
+   "images/APSC-CCE-Prelims-2025-GS-I/q053.webp"
+  ],
   "in_site": true
  },
  {
@@ -1660,12 +1709,12 @@
   "paper": "GS-I",
   "q_no": 54,
   "context": null,
-  "question": "Which of the following statements is correct about NITI Aayog?",
+  "question": "Which of the following statements is correct about NITI Aayog?\n(B) NITI Aayog looks after the allocation of resources to the States, specially from the point of view of infrastructural needs.",
   "options": {
-   "A": "NITI Aayog looks after the allocation of resources to the States, specially from the",
-   "B": "point of view of infrastructural needs.",
-   "C": "Atal Innovative Mission (AIM) is a flagship initiative launched by NITI Aayog.",
-   "D": "and special invitees also."
+   "A": "Atal Innovative Mission (AIM) is a flagship initiative launched by NITI Aayog.",
+   "B": "The Governing Council of NITI Aayog comprises full-time members of NITI Aayog and special invitees also.",
+   "C": "1 () 7 0 61 IM L ()",
+   "D": "1 1 50"
   },
   "answer": "B",
   "answer_text": null,
@@ -1678,8 +1727,13 @@
   "subject": "Polity",
   "topic": "Governance & Institutions",
   "subtopic": "NITI Aayog",
-  "flags": [],
-  "images": [],
+  "flags": [
+   "low_confidence"
+  ],
+  "images": [
+   "images/APSC-CCE-Prelims-2025-GS-I/q054.webp",
+   "images/APSC-CCE-Prelims-2025-GS-I/q054-1.webp"
+  ],
   "in_site": true
  },
  {
@@ -1689,29 +1743,28 @@
   "paper": "GS-I",
   "q_no": 55,
   "context": null,
-  "question": "1\t1\t01\nMatch the following schemes (in List-I) with the key focus areas (in List-II) :\nList-I\tList-II\na. Guru Dakshina Scheme\t1. Poverty alleviation\nb. Mukhyamantri Jibon Prerana Scheme 2. Financial assistance to non-provincial\nteachers\nc. Governor Assam's Pratibha Protsahan 3. Graduate students\nYojana\nd. Ornnodoi Scheme\t4. Civil Service aspirants\nSelect the correct match using the codes given below.\na b c d\t(B)a\nb c d\n3 2 4 1",
+  "question": "Match the following schemes (in List-I) with the key focus areas (in List-II) :\nList-I:\n  a. Guru Dakshina Scheme\n  b. Mukhyamantri Jibon Prerana Scheme 2. Financial assistance to non-provincial\n  c. Governor Assam's Pratibha Protsahan 3. Graduate students Yojana\n  d. Ornnodoi Scheme Select the correct match using the codes given below.\n  (A) a b c d 3 2 4 1\nList-II:\n  1. Poverty alleviation teachers\n  4. Civil Service aspirants (B)a b c d\n  3 1p 4 1\n) a b 2 c d a b 3 c d 4 1 1 4 3 : 1- - 0161I II-11110",
   "options": {
-   "A": "",
-   "B": "",
-   "C": "",
-   "D": ""
+   "A": "a. 1. 70",
+   "B": "c. 7 200 2. 0@ 2 3. 0",
+   "C": "p 4. 20 O R",
+   "D": "a b c d Ba b c d 3 2 4 1 3 4 1 2 a b c d ) a 2 3 c d 4 1 1 4 3"
   },
   "answer": "C",
   "answer_text": null,
   "answer_note": null,
   "answer_source": "official_provisional_key",
-  "has_visual": true,
+  "has_visual": false,
   "text_source": "ocr",
   "page": 28,
   "series": "A",
   "subject": "Polity",
   "topic": "Assam Administration",
   "subtopic": "State schemes of Assam",
+  "match": true,
   "flags": [
-   "options_incomplete",
-   "options_repeat",
-   "layout",
-   "needs_review"
+   "low_confidence",
+   "match_unverified"
   ],
   "images": [
    "images/APSC-CCE-Prelims-2025-GS-I/q055.webp"
@@ -1725,12 +1778,12 @@
   "paper": "GS-I",
   "q_no": 56,
   "context": null,
-  "question": "2 3 4 1\t1 4\n3 2\nWhich of the following facts about the National Action Plan on Climate Change\n(NAPCC) of India are not true?\n1. The original plan comprised of nine key missions.\n2. National Rainwater Harvesting Mission is one of the initiatives under NAPCC.\n3. Sustaining the Himalayan ecosystem is one of the core missions under the plan.\n4. NAPCC goals are in alignment with the United Nations Framework Convention on\nClimate Change (UNFCCC).\nSelect the correct answer using the codes given below.",
+  "question": "Which of the following facts about the National Action Plan on Climate Change (NAPCC) of India are not true?\n1. The original plan comprised of nine key missions.\n2. National Rainwater Harvesting Mission is one of the initiatives under NAPCC.\n3. Sustaining the Himalayan ecosystem is one of the core missions under the plan.\n4. NAPCC goals are in alignment with the United Nations Framework Convention on Climate Change (UNFCCC).\nSelect the correct answer using the codes given below.\n(A) 1 and 3 : (B) 1 and 2\n(C) 2 and 3 : () 2 and 4",
   "options": {
-   "A": "1 and 3",
-   "B": "1 and 2",
-   "C": "2 and 3",
-   "D": "2 and 4"
+   "A": "1.7 2. 9 904.4..7 300 4 151 3.1 0 02 4. 787 50413 96 01 9 0 47.4..0..7 1",
+   "B": "13",
+   "C": "1 2",
+   "D": "2 3 () 2 4"
   },
   "answer": "B",
   "answer_text": null,
@@ -1743,8 +1796,14 @@
   "subject": "Environment",
   "topic": "Ecology & Environment",
   "subtopic": "National Action Plan on Climate Change",
-  "flags": [],
-  "images": [],
+  "flags": [
+   "low_confidence",
+   "match_unverified"
+  ],
+  "images": [
+   "images/APSC-CCE-Prelims-2025-GS-I/q056.webp",
+   "images/APSC-CCE-Prelims-2025-GS-I/q056-1.webp"
+  ],
   "in_site": true
  },
  {
@@ -1754,12 +1813,12 @@
   "paper": "GS-I",
   "q_no": 57,
   "context": null,
-  "question": "Consider the following statements about the institutional mechanisms under India's\nAct East Policy :\n1. East Asia Summit (EAS) serves as the premier forum for strategic dialogue in the\nAsia-Pacific region.\n2. Kaladan Multi-Modal Transit Transport Project (KMTTP) involves sea, river, and\nNorth-East.\n3. Forum for India-Pacific Islands Cooperation (FIPIC) extends India's reach to the\nPacific Island nations.\n4. Mekong-Ganga Cooperation connects India with islands of South-East Asian\ncountries.\nSelect the correct answer using the codes given below.",
+  "question": "Consider the following statements about the institutional mechanisms under India's Act East Policy :\n1. East Asia Summit (EAS) serves as the premier forum for strategic dialogue in the Asia-Pacific region.\n2. Kaladan Multi-Modal Transit Transport Project (KMTTP) involves sea, river, and North-East.\n3. Forum for India-Pacific Islands Cooperation (FIPIC) extends India's reach to the Pacific Island nations.\n4. Mekong-Ganga Cooperation connects India with islands of South-East Asian countries.\nSelect the correct answer using the codes given below.\n(A) 1 and 4 : () 2, 3 and 4",
   "options": {
-   "A": "1 and 4",
-   "B": "2, 3 and 4",
-   "C": "2 and 3 only",
-   "D": "1, 2 and 3"
+   "A": "1, 2 and 3",
+   "B": "- -",
+   "C": "14 ) 2,3 4",
+   "D": "23 () 1, 2"
   },
   "answer": "D",
   "answer_text": null,
@@ -1772,8 +1831,12 @@
   "subject": "Polity",
   "topic": "International Relations",
   "subtopic": "Act East Policy",
-  "flags": [],
-  "images": [],
+  "flags": [
+   "low_confidence"
+  ],
+  "images": [
+   "images/APSC-CCE-Prelims-2025-GS-I/q057.webp"
+  ],
   "in_site": true
  },
  {
@@ -1812,18 +1875,18 @@
   "paper": "GS-I",
   "q_no": 59,
   "context": null,
-  "question": "Which of the following statements regarding the rules and provisions of the Assam\nPanchayat Act, 1994 are correct?\n1. The Act establishes a three-tier system.\n2. The Act provides reservation of seats and offices for the President/Vice President\nof Zila Parishad and Anchalik Panchayat for Scheduled Castes, Scheduled Tribes\nand women.\n3. The Act outlines specific, mandatory revenue sharing from Haat (market) sales.\n4. The latest amendment to the Assam Panchayat Act, 1994 has taken place in the\nform of the Assam Panchayat (Amendment) Act, 2025.\nSelect the correct answer using the codes given below.\n1, 2 and 4 only\t(1 and 2 only\n3 and 4 only\t()1,2, 3 and 4",
+  "question": "Which of the following statements regarding the rules and provisions of the Assam Panchayat Act, 1994 are correct?\n1. The Act establishes a three-tier system.\n2. The Act provides reservation of seats and offices for the President/Vice President of Zila Parishad and Anchalik Panchayat for Scheduled Castes, Scheduled Tribes and women.\n3. The Act outlines specific, mandatory revenue sharing from Haat (market) sales.\n4. The latest amendment to the Assam Panchayat Act, 1994 has taken place in the form of the Assam Panchayat (Amendment) Act, 2025.\nSelect the correct answer using the codes given below.\n(A) 1, 2 and 4 only : ( 1 and 2 only ( 3 and 4 only (D) 1, 2, 3 and 4 00 1994 4760 3 00 5 1.\n3. 50 Q 0 5 0151992621\n4. 400 1994 6 4 , 2025 0 21\nA) 1,2 4 : 1 2\n(C) 34 : () 1,2,3 4\n60. Match List-I with List-II : List-I\na. Justice Soumitra Saikia Commission\nb. Justice Anima Hazarika Commission\nc. Justice K. N. Saikia Commission\nd. Hari Shankar Brahma Committee\nSelect the correct match using the codes given below.\n(A) a b c d 3 2 4 1 a b c d 1 3 2 4 : - -1 I-111\na. 1\nc.\nd.\n(A) a b c d 3 2 4 1 )a b c d 1 3 2 4\nvisual effects, gaming and comics, as part of the country's\n(A) skill industry ) gig economy\n-\n(A) 7 0 () () List-II\n1. Coal mining tragedy in Dima Hasao district\n2. Death of Zubeen Garg\n3. Protection of land rights of indigenous people\n4. Extra-judicial investigation (Ba b c d 2 1 4 3 ()a b c d 2 4 3 1 ⅡI-1110 1.208 31 2 7 2. 3.\n4. O 07 (Ba b c d 2 1 4 3 )a b c d 2 4 3 1",
   "options": {
-   "A": "",
-   "B": "",
-   "C": "",
-   "D": ""
+   "A": "61. In the 202526 Budget, the Indian Government sought to promote AVGC—animation, ()orange economy",
+   "B": "new skill economy 202526 70,00 9 4..., 3 ) 0",
+   "C": "7 0",
+   "D": "31 [ P.T.O."
   },
   "answer": "D",
   "answer_text": null,
   "answer_note": null,
   "answer_source": "official_provisional_key",
-  "has_visual": true,
+  "has_visual": false,
   "text_source": "ocr",
   "page": 30,
   "series": "A",
@@ -1831,12 +1894,12 @@
   "topic": "Assam Administration",
   "subtopic": "Panchayati Raj in Assam",
   "flags": [
-   "options_incomplete",
-   "options_repeat",
-   "needs_review"
+   "symbols",
+   "match_unverified"
   ],
   "images": [
-   "images/APSC-CCE-Prelims-2025-GS-I/q059.webp"
+   "images/APSC-CCE-Prelims-2025-GS-I/q059.webp",
+   "images/APSC-CCE-Prelims-2025-GS-I/q059-1.webp"
   ],
   "in_site": true
  },
@@ -1866,8 +1929,7 @@
   "topic": "Assam Administration",
   "subtopic": "Commissions and committees of Assam",
   "flags": [
-   "options_repeat",
-   "layout"
+   "options_repeat"
   ],
   "images": [
    "images/APSC-CCE-Prelims-2025-GS-I/q060.webp"
@@ -1892,7 +1954,7 @@
   "answer_text": null,
   "answer_note": null,
   "answer_source": "official_provisional_key",
-  "has_visual": true,
+  "has_visual": false,
   "text_source": "ocr",
   "page": 31,
   "series": "A",
@@ -1901,8 +1963,7 @@
   "subtopic": "Creative economy",
   "flags": [
    "options_incomplete",
-   "options_repeat",
-   "needs_review"
+   "options_repeat"
   ],
   "images": [
    "images/APSC-CCE-Prelims-2025-GS-I/q061.webp"
@@ -1945,18 +2006,18 @@
   "paper": "GS-I",
   "q_no": 63,
   "context": null,
-  "question": "According to the Tenth Schedule of the Constitution of India, as amended by the\nConstitution (Ninety-First Amendment) Act, 2003, a merger between political parties\nshall be exempted from disqualification on the ground of defection only if\nat least rd of the members of the legislative party opts to form a new fraction\na simple majority of the members of the legislative party approves the merger\nnot less than 2rds of the members of the legislative party agree to such a merger",
+  "question": "According to the Tenth Schedule of the Constitution of India, as amended by the Constitution (Ninety-First Amendment) Act, 2003, a merger between political parties shall be exempted from disqualification on the ground of defection only if\n(A) at least rd of the members of the legislative party opts to form a new fraction\n(B) a simple majority of the members of the legislative party approves the merger not less than 2rds of the members of the legislative party agree to such a merger",
   "options": {
-   "A": "",
-   "B": "",
-   "C": "",
+   "A": "20030",
+   "B": "O L - (",
+   "C": "M - ON h ()",
    "D": ""
   },
   "answer": "C",
   "answer_text": null,
   "answer_note": null,
   "answer_source": "official_provisional_key",
-  "has_visual": true,
+  "has_visual": false,
   "text_source": "ocr",
   "page": 32,
   "series": "A",
@@ -1964,9 +2025,7 @@
   "topic": "Indian Constitution",
   "subtopic": "Anti-defection law",
   "flags": [
-   "options_incomplete",
-   "options_repeat",
-   "needs_review"
+   "options_incomplete"
   ],
   "images": [
    "images/APSC-CCE-Prelims-2025-GS-I/q063.webp"
@@ -2020,7 +2079,7 @@
   "answer_text": null,
   "answer_note": null,
   "answer_source": "official_provisional_key",
-  "has_visual": true,
+  "has_visual": false,
   "text_source": "ocr",
   "page": 33,
   "series": "A",
@@ -2029,8 +2088,7 @@
   "subtopic": "Digital privacy and consent",
   "flags": [
    "options_incomplete",
-   "options_repeat",
-   "needs_review"
+   "options_repeat"
   ],
   "images": [
    "images/APSC-CCE-Prelims-2025-GS-I/q065.webp"
@@ -2044,12 +2102,12 @@
   "paper": "GS-I",
   "q_no": 66,
   "context": null,
-  "question": "According to the Bharatiya Nagarik Suraksha Sanhita, 2023, besides the High Court\nand Courts constituted under other laws, which of the following is not classified as\none of the Criminal Courts in the States?",
+  "question": "According to the Bharatiya Nagarik Suraksha Sanhita, 2023, besides the High Court and Courts constituted under other laws, which of the following is not classified as one of the Criminal Courts in the States?",
   "options": {
    "A": "Courts of Session",
-   "B": "Judicial Magistrates of the First Class",
-   "C": "Lok Adalats",
-   "D": "Executive Magistrates"
+   "B": "Judicial Magistrates of the First Class Lok Adalats",
+   "C": "Executive Magistrates 00 02023 1 0 0",
+   "D": "0"
   },
   "answer": "C",
   "answer_text": null,
@@ -2062,8 +2120,12 @@
   "subject": "Polity",
   "topic": "Governance & Institutions",
   "subtopic": "Criminal courts",
-  "flags": [],
-  "images": [],
+  "flags": [
+   "low_confidence"
+  ],
+  "images": [
+   "images/APSC-CCE-Prelims-2025-GS-I/q066.webp"
+  ],
   "in_site": true
  },
  {
@@ -2073,18 +2135,18 @@
   "paper": "GS-I",
   "q_no": 67,
   "context": null,
-  "question": "A land customs station is a designated place on an international land border where\ncustoms and immigration formalities for movement of goods and people are carried\nout. North-East India shares boundaries with Bhutan, China, Myanmar and\nBangladesh, and has a number of such land customs stations. Indicate the correct\nmatching from the Lists given below :\nList-I\tList-II\n(Name of Land\t(State where\nCustoms Station)\tlocated)\n1. Hatisar\tAssam\n2. Sutarkandi\tAssam\n3. Moreh\tNagaland\n4. Borsora\tManipur\nSelect the correct answer using the codes given below.\n1, 2 and 3 only\t(1 and 2 only\n2, 3 and 4 only\t1, 2, 3 and 4",
+  "question": "A land customs station is a designated place on an international land border where customs and immigration formalities for movement of goods and people are carried out. North-East India shares boundaries with Bhutan, China, Myanmar and Bangladesh, and has a number of such land customs stations. Indicate the correct matching from the Lists given below : List-I List-II (Name of Land (State where Customs Station) located)\n1. Hatisar Assam\n2. Sutarkandi Assam\n3. Moreh Nagaland\n4. Borsora Manipur\nSelect the correct answer using the codes given below.\n(A) 1, 2 and 3 only : ( 1 and 2 only",
   "options": {
-   "A": "",
-   "B": "",
-   "C": "",
-   "D": ""
+   "A": "2, 3 and 4 only () 1, 2, 3 and 4 5 ' -1 6 -",
+   "B": ": 0GP1-I II- () 1. 200 rk 2. 70117 777 3. 4.9091 $99",
+   "C": "1,23 1 2",
+   "D": "2,3 4 () 1,2, 3 4"
   },
   "answer": "B",
   "answer_text": null,
   "answer_note": null,
   "answer_source": "official_provisional_key",
-  "has_visual": true,
+  "has_visual": false,
   "text_source": "ocr",
   "page": 34,
   "series": "A",
@@ -2092,10 +2154,8 @@
   "topic": "Indian Economy",
   "subtopic": "Border trade",
   "flags": [
-   "options_incomplete",
-   "options_repeat",
-   "layout",
-   "needs_review"
+   "symbols",
+   "low_confidence"
   ],
   "images": [
    "images/APSC-CCE-Prelims-2025-GS-I/q067.webp"
@@ -2109,18 +2169,18 @@
   "paper": "GS-I",
   "q_no": 68,
   "context": null,
-  "question": "The criteria for identifying Particularly Vulnerable Tribal Groups (PVTGs) are\n1. pre-agricultural level of technology\n2. low level of literacy\n3. economic backwardness\n4. a declining or stagnant population\nSelect the correct answer using the codes given below.\n1 and 2 only\t3 and 4 only\n2, 3 and 4 only\t()1, 2, 3 and 4",
+  "question": "The criteria for identifying Particularly Vulnerable Tribal Groups (PVTGs) are\n1. pre-agricultural level of technology 2.low level of literacy\n3. economic backwardness\n4. a declining or stagnant population\nSelect the correct answer using the codes given below.\n(A) 1 and 2 only : (B) 3 and 4 only\n(C) 2, 3 and 4 only : (1, 2, 3 and 4 ( [q e D $2^$ 1.- 2.",
   "options": {
-   "A": "",
-   "B": "",
-   "C": "",
-   "D": ""
+   "A": "3. uO O",
+   "B": "4.2752 5",
+   "C": "12 ) 4",
+   "D": "2,3 4 () 1,2,34"
   },
   "answer": "D",
   "answer_text": null,
   "answer_note": null,
   "answer_source": "official_provisional_key",
-  "has_visual": true,
+  "has_visual": false,
   "text_source": "ocr",
   "page": 35,
   "series": "A",
@@ -2128,9 +2188,8 @@
   "topic": "Governance & Institutions",
   "subtopic": "Particularly Vulnerable Tribal Groups",
   "flags": [
-   "options_incomplete",
-   "options_repeat",
-   "needs_review"
+   "symbols",
+   "low_confidence"
   ],
   "images": [
    "images/APSC-CCE-Prelims-2025-GS-I/q068.webp"
@@ -2144,18 +2203,18 @@
   "paper": "GS-I",
   "q_no": 69,
   "context": null,
-  "question": "The Indian Constitution includes special provisions under Part XXI, Articles 371A to\n371H to safeguard the unique cultural, social and customary practices of certain\nNorth-Eastern States. Match the Articles in List-I which apply to specific\nNorth-Eastern States in List-II :\nList-I\tList-II\na. Article 371A\t1. Assam\nb. Article 371B\t2. Manipur\nc. Article 371C\t3. Mizoram\nd. Article 371G\t4. Nagaland\nSelect the correct match using the codes given below.\nd\tBa b c d\na q c\n1 2. 3 4\t4 3 2 1\nb\td\t(D)a b c d\n)a\tc\n2 3\t1 4 2 3\n4 1",
+  "question": "The Indian Constitution includes special provisions under Part XXI, Articles 371A to 371H to safeguard the unique cultural, social and customary practices of certain North-Eastern States. Match the Articles in List-I which apply to specific North-Eastern States in List-II : List-I List-II\na. Article 371A : 1. Assam\nb. Article 371B : 2. Manipur\nc. Article 371C : 3. Mizoram\nd. Article 371G : 4. Nagaland\nSelect the correct match using the codes given below. b d Ba b c d\n(A) a c 1 2. 3 4 4 3 2 1 ) a b c d (D)a b c d 4 1 2 3 1 4 2 3 PTCN-I-25/195-A 35 [P.T.O. - HI -I IX - 0 - 1 1- 0 1 - 1 : 06I\na. 6027371A\nb. 6027 371B\nc. 027 371C\nd. 027 371G\n(A) a b c d 1 2 3 4\n)a b c d 4 1 2 3 List-I\na. Orunodoi Scheme Scheme\nc. Swahid Kushal Sarbajanin Briddha Pension Achoni\nYojana\nSelect the correct match using the codes given below.\n(A) a b c d 3 4 1 2\n) a b c d 3 1 2 4 0611-I 1.7\n2. 99 3. 4. (Ba b c d 4 3 2 1\n)a b c d 1 4 2 3\n70. Match the schemes pertaining to Assam in List-I with their provisions in List-II : List-II\n1. A pension scheme for senior citizens covering all eligible individuals in the State\nb. Assam Arogya Nidhi (AAN) 2. A flagship scheme under the Assam State Rural Livelihoods Mission aiming to generate sustainable livelihood for women in rural areas by forming Self-Help Groups (SHGs) Konwar 3. A major poverty alleviation programme that provides monthly financial assistance to poor households through Direct Benefit Transfer (DBT)\nd. Kanaklata Mahila Sabalikaran 4. Provides financial assistance for the treatment of serious diseases and injuries, including those caused by natural or man-made disasters for families with an annual income of less than 5 lakh\n(B)a b c d 4 3 2 1",
   "options": {
-   "A": "",
-   "B": "",
-   "C": "",
-   "D": ""
+   "A": "a b c d 1 4 2 3 0 10 06I I-a. 9173 1.7",
+   "B": "b. N) 2. 9 2 5 G 4 7 c. 3. 2 6 d.P00 2911 4. 5 -",
+   "C": "a b c d 3 4 1 2 a b c d 3 1 2 4",
+   "D": "b c d 4 3 2 1 )a b c d 1 4 2 3"
   },
   "answer": "C",
   "answer_text": null,
   "answer_note": null,
   "answer_source": "official_provisional_key",
-  "has_visual": true,
+  "has_visual": false,
   "text_source": "ocr",
   "page": 35,
   "series": "A",
@@ -2163,13 +2222,13 @@
   "topic": "Indian Constitution",
   "subtopic": "Special provisions for states",
   "flags": [
-   "options_incomplete",
-   "options_repeat",
-   "layout",
-   "needs_review"
+   "math",
+   "match_unverified"
   ],
   "images": [
-   "images/APSC-CCE-Prelims-2025-GS-I/q069.webp"
+   "images/APSC-CCE-Prelims-2025-GS-I/q069.webp",
+   "images/APSC-CCE-Prelims-2025-GS-I/q069-1.webp",
+   "images/APSC-CCE-Prelims-2025-GS-I/q069-2.webp"
   ],
   "in_site": true
  },
@@ -2180,7 +2239,7 @@
   "paper": "GS-I",
   "q_no": 70,
   "context": null,
-  "question": "Match the schemes pertaining to Assam in List-I with their provisions in List-II :\nList-I\tList-II\na. Orunodoi Scheme\t1. A pension scheme for senior citizens covering all\neligible individuals in the State\nb. Assam Arogya Nidhi (AAN) 2. A flagship scheme under the Assam State Rural\nScheme\tLivelihoods Mission aiming to generate\nsustainable livelihood for women in rural areas\nby forming Self-Help Groups (SHGs)\nc. Swahid Kushal Konwar 3. A major poverty alleviation programme that\nSarbajanin Briddha Pension provides monthly financial assistance to poor\nAchoni\thouseholds through Direct Benefit Transfer\n(DBT)\nd. Kanaklata Mahila Sabalikaran 4. Provides financial assistance for the treatment\nYojana\tof serious diseases and injuries, including those\ncaused by natural or man-made disasters\nfor families with an annual income of less than\n5 lakh\nSelect the correct match using the codes given below.\na b c d\t(Ba\nb c d\n3 4 1 2\n4 3 2 1\na b c d\t(D)a\nb c d\n3 1 2 4\n1 4 2 3",
+  "question": "Match the schemes pertaining to Assam in List-I with their provisions in List-II :\nList-I:\n  a. Orunodoi Scheme\n  b. Assam Arogya Nidhi (AAN) Scheme\n  c. Swahid Kushal Konwar Achoni\n  d. Kanaklata Mahila Sabalikaran\nList-II:\n  1. A pension scheme for senior citizens covering all eligible individuals in the State\n  2. A flagship scheme under the Assam State Rural Livelihoods Mission aiming to generate sustainable livelihood for women in rural areas by forming Self-Help Groups (SHGs)\n  3. A major poverty alleviation programme that Sarbajanin Briddha Pension provides monthly financial assistance to poor households through Direct Benefit Transfer (DBT)\n  4. Provides financial assistance for the treatment\nYojana\tof serious diseases and injuries, including those\ncaused by natural or man-made disasters\nfor families with an annual income of less than\n5 lakh\nSelect the correct match using the codes given below.\na b c d\t(Ba\nb c d\n3 4 1 2\n4 3 2 1\na b c d\t(D)a\nb c d\n3 1 2 4\n1 4 2 3",
   "options": {
    "A": "",
    "B": "",
@@ -2191,7 +2250,7 @@
   "answer_text": null,
   "answer_note": null,
   "answer_source": "official_provisional_key",
-  "has_visual": true,
+  "has_visual": false,
   "text_source": "ocr",
   "page": 36,
   "series": "A",
@@ -2200,9 +2259,7 @@
   "subtopic": "State schemes of Assam",
   "flags": [
    "options_incomplete",
-   "options_repeat",
-   "layout",
-   "needs_review"
+   "options_repeat"
   ],
   "images": [
    "images/APSC-CCE-Prelims-2025-GS-I/q070.webp"
@@ -2245,27 +2302,30 @@
   "paper": "GS-I",
   "q_no": 72,
   "context": null,
-  "question": "Which of the following Ramsar Sites are located in North-East India?\n1. Tampara Lake\t2. Pala Wetland\n3. Ansupa Lake\t4. Rudrasagar Lake\nSelect the correct answer using the codes given below.",
+  "question": "Which of the following Ramsar Sites are located in North-East India?\n1. Tampara Lake 2. Pala Wetland\n3. Ansupa Lake 4. Rudrasagar Lake\nSelect the correct answer using the codes given below.\n(A) 1 and 2 only : (B) 2 and 3 only\n(C) 2 and 4 only : (D) 1, 2, 3 and 4 PTCN-I-25/195-A 37 [ P.T.O.",
   "options": {
-   "A": "1 and 2 only",
-   "B": "2 and 3 only",
-   "C": "2 and 4 only",
-   "D": "1, 2, 3 and 4"
+   "A": "O -O D D 1. 93 2. 9101 503 3.593 h t",
+   "B": "1 2",
+   "C": "23",
+   "D": "24 () 1,2,34"
   },
   "answer": "C",
   "answer_text": null,
   "answer_note": null,
   "answer_source": "official_provisional_key",
-  "has_visual": true,
+  "has_visual": false,
   "text_source": "ocr",
   "page": 37,
   "series": "A",
   "subject": "Environment",
   "topic": "Ecology & Environment",
   "subtopic": "Ramsar sites",
-  "flags": [],
+  "flags": [
+   "low_confidence"
+  ],
   "images": [
-   "images/APSC-CCE-Prelims-2025-GS-I/q072.webp"
+   "images/APSC-CCE-Prelims-2025-GS-I/q072.webp",
+   "images/APSC-CCE-Prelims-2025-GS-I/q072-1.webp"
   ],
   "in_site": true
  },
@@ -2276,12 +2336,12 @@
   "paper": "GS-I",
   "q_no": 73,
   "context": null,
-  "question": "The concept of sustainable development was popularized by",
+  "question": "The concept of sustainable development was popularized by\n(A) the Brundtland Commission\n(B)the World Trade Organization\n(C) the Club of Rome\n(D) the UN Environment Programme",
   "options": {
-   "A": "the Brundtland Commission 3 W (The Brundtland Commission)",
-   "B": "the World Trade Organization (The World Trade Organization) (The Club of Rome)",
-   "C": "the Club of Rome he Environment Programme)",
-   "D": "the UN Environment Programme"
+   "A": "3 W (The Brundtland Commission)",
+   "B": "(The World Trade Organization)",
+   "C": "The Clu of Rome)",
+   "D": "The Environment Programme)"
   },
   "answer": "A",
   "answer_text": null,
@@ -2305,18 +2365,18 @@
   "paper": "GS-I",
   "q_no": 74,
   "context": null,
-  "question": "Which of the following statements is/are correct?\n1. Many economists argue that it is weak institutional structures that are\nfundamental cause of underdevelopment.\n2. Institutions are the humanly devised constraints that shape human interactions.\n3. Economic institutions influence the structure of economic incentives in the\nsociety.\n4. Extractive institutions create vicious circles' where poor governance, property\nrights violations, and rent-seeking hinder long-term economic development and\ninvestor confidence.\nSelect the correct answer using the codes given below.\n1 only\t(1 and 2 only\n1, 2 and 3 only\t1, 2, 3 and 4",
+  "question": "Which of the following statements is/are correct?\n1. Many economists argue that it is weak institutional structures that are fundamental cause of underdevelopment.\n2. Institutions are the humanly devised constraints that shape human interactions.\n3. Economic institutions influence the structure of economic incentives in the society.\n4. Extractive institutions create vicious circles' where poor governance, property rights violations, and rent-seeking hinder long-term economic development and investor confidence.\nSelect the correct answer using the codes given below.\n(A) 1 only : ( 1 and 2 only () 1, 2 and 3 only (D) 1, 2, 3 and 4 N /?\n1. 37 2 1 2.21 00 200 321 1 E (",
   "options": {
-   "A": "",
-   "B": "",
-   "C": "",
-   "D": ""
+   "A": "R",
+   "B": "1 ) 12",
+   "C": "1, 2 3",
+   "D": "1,2,34"
   },
   "answer": "D",
   "answer_text": null,
   "answer_note": null,
   "answer_source": "official_provisional_key",
-  "has_visual": true,
+  "has_visual": false,
   "text_source": "ocr",
   "page": 38,
   "series": "A",
@@ -2324,9 +2384,8 @@
   "topic": "Economic Concepts",
   "subtopic": "Institutions and development",
   "flags": [
-   "options_incomplete",
-   "options_repeat",
-   "needs_review"
+   "low_confidence",
+   "match_unverified"
   ],
   "images": [
    "images/APSC-CCE-Prelims-2025-GS-I/q074.webp"
@@ -2340,18 +2399,18 @@
   "paper": "GS-I",
   "q_no": 75,
   "context": null,
-  "question": "Which of the following pairs is/are incorrectly matched?\n1. Basic Needs Approach : International Labour Organization\n2. Capability Approach : Amartya Sen\n3. Human Capital Approach : Gary Becker and Theodore Schultz\n4. Human Development Approach : International Monetary Fund\nSelect the correct answer using the codes given below.\n1 and 3\t1 and 2 only\n1, 2 and 4\t()4 only",
+  "question": "Which of the following pairs is/are incorrectly matched?\n1. Basic Needs Approach : International Labour Organization\n2. Capability Approach : Amartya Sen\n3. Human Capital Approach : Gary Becker and Theodore Schultz\n4. Human Development Approach : International Monetary Fund\nSelect the correct answer using the codes given below.",
   "options": {
-   "A": "",
-   "B": "",
-   "C": "",
-   "D": ""
+   "A": "1 and 2 only ()4 only",
+   "B": "1 )12",
+   "C": "1,24",
+   "D": "6 4"
   },
   "answer": "D",
   "answer_text": null,
   "answer_note": null,
   "answer_source": "official_provisional_key",
-  "has_visual": true,
+  "has_visual": false,
   "text_source": "ocr",
   "page": 39,
   "series": "A",
@@ -2359,9 +2418,7 @@
   "topic": "Economic Concepts",
   "subtopic": "Development theories",
   "flags": [
-   "options_incomplete",
-   "options_repeat",
-   "needs_review"
+   "low_confidence"
   ],
   "images": [
    "images/APSC-CCE-Prelims-2025-GS-I/q075.webp"
@@ -2375,18 +2432,18 @@
   "paper": "GS-I",
   "q_no": 76,
   "context": null,
-  "question": "Swarna Jayanti Shahari Rozgar Yojana aims at creating what opportunity in urban\nareas?\n1. Self-employment\t2. Skill training\n3. Livelihood\t4. Wage employment\nSelect the correct answer using the codes given below.\n1 only\t1, 2 and 4\n2 and 3\t3 and 4",
+  "question": "Swarna Jayanti Shahari Rozgar Yojana aims at creating what opportunity in urban areas?\n1. Self-employment 2. Skill training\n3. Livelihood 4. Wage employment\nSelect the correct answer using the codes given below.\n(A) 1 only : 1, 2 and 4 () 2 and 3 () 3 and 4\n1.-6157 2. 70\n3. 4.",
   "options": {
-   "A": "",
-   "B": "",
-   "C": "",
-   "D": ""
+   "A": "1",
+   "B": "1,24",
+   "C": "23 () 3 4",
+   "D": "PTCN-I-25/195-A 39 [P.T.O."
   },
   "answer": "B",
   "answer_text": null,
   "answer_note": null,
   "answer_source": "official_provisional_key",
-  "has_visual": true,
+  "has_visual": false,
   "text_source": "ocr",
   "page": 39,
   "series": "A",
@@ -2394,9 +2451,7 @@
   "topic": "Governance & Institutions",
   "subtopic": "Urban employment schemes",
   "flags": [
-   "options_incomplete",
-   "options_repeat",
-   "needs_review"
+   "match_unverified"
   ],
   "images": [
    "images/APSC-CCE-Prelims-2025-GS-I/q076.webp"
@@ -2410,10 +2465,10 @@
   "paper": "GS-I",
   "q_no": 77,
   "context": null,
-  "question": "Arrange the following in chronological order of their constitution by the Government of\nIndia to define poverty line :\n1. Alagh Committee\t2. Tendulkar Committee\n3. Lakdawala Committee\t4. Rangarajan Committee\nSelect the correct answer using the codes given below.",
+  "question": "Arrange the following in chronological order of their constitution by the Government of India to define poverty line :\n1. Alagh Committee 2. Tendulkar Committee\n3. Lakdawala Committee 4. Rangarajan Committee\nSelect the correct answer using the codes given below.\n(A) 1 → 3→ 2→ 4 : (B) 1 → 2 → 4 → 3 () 1 → 2 → 3 → 4 (D) 4 → 1 → 2 → 3 00 0 6 : 2.\n3. 101 P0 4.757",
   "options": {
-   "A": "1→ 3→ 2→ 4",
-   "B": "1 → 2 → 4→3",
+   "A": "1 → 3→ 2 → 4",
+   "B": "1 → 2 → 4 → 3",
    "C": "1 → 2 → 3 → 4",
    "D": "4 → 1 → 2 → 3"
   },
@@ -2421,14 +2476,16 @@
   "answer_text": null,
   "answer_note": null,
   "answer_source": "official_provisional_key",
-  "has_visual": true,
+  "has_visual": false,
   "text_source": "ocr",
   "page": 40,
   "series": "A",
   "subject": "Economy",
   "topic": "Indian Economy",
   "subtopic": "Poverty measurement",
-  "flags": [],
+  "flags": [
+   "low_confidence"
+  ],
   "images": [
    "images/APSC-CCE-Prelims-2025-GS-I/q077.webp"
   ],
@@ -2441,12 +2498,12 @@
   "paper": "GS-I",
   "q_no": 78,
   "context": null,
-  "question": "Assam State Rural Livelihoods Mission Society (ASRLMS) is implementing the\nDAY-NRLM in the State since",
+  "question": "Assam State Rural Livelihoods Mission Society (ASRLMS) is implementing the DAY-NRLM in the State since\n(A) 11th November, 2011 : (B) 11th December, 2011",
   "options": {
-   "A": "11th November, 2011",
-   "B": "11th December, 2011",
-   "C": "11th November, 2013",
-   "D": "11th November, 2014."
+   "A": "11th November, 2013 SRLMSY-NR",
+   "B": "11th November, 2014.",
+   "C": "201111 () 2011 11",
+   "D": "2013 11 2014 11"
   },
   "answer": "A",
   "answer_text": null,
@@ -2528,10 +2585,10 @@
   "paper": "GS-I",
   "q_no": 81,
   "context": null,
-  "question": "A critical challenge faced by social sector situations like PM-KISAN and PMAY in\nachieving complete inclusive coverage is\na lack of political will to implement the schemes\ndifficulties in accurately identifying and targetting eligible beneficiaries due to land\nrecord complexities, exclusion errors, and a lack of digital literacy\na lack of trained administrative staff in rural areas",
+  "question": "A critical challenge faced by social sector situations like PM-KISAN and PMAY in achieving complete inclusive coverage is\n(A) a lack of political will to implement the schemes",
   "options": {
-   "A": "",
-   "B": "",
+   "A": "difficulties in accurately identifying and targetting eligible beneficiaries due to land record complexities, exclusion errors, and a lack of digital literacy",
+   "B": "a lack of trained administrative staff in rural areas . (-)... (A)",
    "C": "",
    "D": ""
   },
@@ -2539,7 +2596,7 @@
   "answer_text": null,
   "answer_note": null,
   "answer_source": "official_provisional_key",
-  "has_visual": true,
+  "has_visual": false,
   "text_source": "ocr",
   "page": 41,
   "series": "A",
@@ -2548,8 +2605,7 @@
   "subtopic": "Welfare delivery and inclusion",
   "flags": [
    "options_incomplete",
-   "options_repeat",
-   "needs_review"
+   "options_repeat"
   ],
   "images": [
    "images/APSC-CCE-Prelims-2025-GS-I/q081.webp"
@@ -2563,12 +2619,12 @@
   "paper": "GS-I",
   "q_no": 82,
   "context": null,
-  "question": "Choose the correct choice of scientist and the related discovery.",
+  "question": "Choose the correct choice of scientist and the related discovery.\n(A) Charles Robert Darwin : Taxonomy\n(B) Edward Osborne Wilson : Natural Selection\n(C) Carolus Linnaeus : Biodiversity\n(D) Norman Myers : Biodiversity Hot spots",
   "options": {
-   "A": "Charles Robert Darwin : Taxonomy",
-   "B": "Edward Osborne Wilson : Natural Selection",
-   "C": "Carolus Linnaeus : Biodiversity",
-   "D": "Norman Myers : Biodiversity Hot spots 0105: 79"
+   "A": "00 5: 799",
+   "B": ": (",
+   "C": "6 :",
+   "D": "PTCN-I-25/195-A 41 [ P.T.O."
   },
   "answer": "D",
   "answer_text": null,
@@ -2581,8 +2637,13 @@
   "subject": "Science",
   "topic": "Science & Technology",
   "subtopic": "Scientists and discoveries",
-  "flags": [],
-  "images": [],
+  "flags": [
+   "low_confidence",
+   "match_unverified"
+  ],
+  "images": [
+   "images/APSC-CCE-Prelims-2025-GS-I/q082.webp"
+  ],
   "in_site": true
  },
  {
@@ -2594,9 +2655,9 @@
   "context": null,
   "question": "The most critical pathway of industrial pollution badly affecting ecosystem is\n(A) direct emission of gases\n(B) noise pollution from machinery\n(C) secondary deposition into soil and waterbodies\n(D) visual landscape alteration",
   "options": {
-   "A": "CR 20 5",
+   "A": "C 20 5",
    "B": "29",
-   "C": "30 Q",
+   "C": "Q 9",
    "D": "-"
   },
   "answer": "C",
@@ -2610,8 +2671,13 @@
   "subject": "Environment",
   "topic": "Ecology & Environment",
   "subtopic": "Industrial pollution",
-  "flags": [],
-  "images": [],
+  "flags": [
+   "low_confidence",
+   "match_unverified"
+  ],
+  "images": [
+   "images/APSC-CCE-Prelims-2025-GS-I/q083.webp"
+  ],
   "in_site": true
  },
  {
@@ -2650,12 +2716,12 @@
   "paper": "GS-I",
   "q_no": 85,
   "context": null,
-  "question": "Why is species diversity on the Earth highest in the tropical region?",
+  "question": "Why is species diversity on the Earth highest in the tropical region?\n(A) Very few predators\n(B) There is no inter- and intra-specific competition in the tropical region",
   "options": {
-   "A": "Very few predators",
-   "B": "There is no inter- and intra-specific competition in the tropical region",
-   "C": "Stable climatic conditions and receiving high solar energy which contributes to greater diversity and productivity",
-   "D": "High variation in environmental conditions exhibiting extreme cold and extreme hot conditions which provide favourable ecosystem for high species diversity"
+   "A": "Stable climatic conditions and receiving high solar energy which contributes to greater diversity and productivity",
+   "B": "High variation in environmental conditions exhibiting extreme cold and extreme hot conditions which provide favourable ecosystem for high species diversity",
+   "C": "00",
+   "D": "8 27 0 :60 6 :G760 250 50K"
   },
   "answer": "C",
   "answer_text": null,
@@ -2668,8 +2734,12 @@
   "subject": "Environment",
   "topic": "Ecology & Environment",
   "subtopic": "Biodiversity patterns",
-  "flags": [],
-  "images": [],
+  "flags": [
+   "low_confidence"
+  ],
+  "images": [
+   "images/APSC-CCE-Prelims-2025-GS-I/q085.webp"
+  ],
   "in_site": true
  },
  {
@@ -2679,18 +2749,18 @@
   "paper": "GS-I",
   "q_no": 86,
   "context": null,
-  "question": "Match the following species (in List-I) with their correct conservation status (in ListII) :\nList-I (Species)\tList-II (IUCN Conservation Status)\na. One-horned rhinoceros (Rhinoceros unicornis) 1. Endangered\nb. White-winged duck (Asarcornis scutulata)\t2. Least concern\nc. Golden langur (Trachypithecus geei)\t3. Critically endangered\nd. Rhesus macaque (Macaca mulatta)\t4. Vulnerable\nSelect the correct match using the codes given below.",
+  "question": "Match the following species (in List-I) with their correct conservation status (in ListII) : ListI (Species) List-II (IUCN Conservation Status)\na. One-horned rhinoceros (Rhinoceros unicornis) 1. Endangered\nb. White-winged duck (Asarcornis scutulata) 2. Least concern\nc. Golden langur (Trachypithecus geei) : 3. Critically endangered\nd. Rhesus macaque (Macaca mulatta) : 4. Vulnerable\nSelect the correct match using the codes given below.\n(A) a b c d : (a b c d 1 4 2 3 2 1 3 4\nC) a b c d : )a b c d 4 3 1 2 3 1 4 2 : 0 7 - (N B o\na.(Rhinoceros unicornis) : 1.9",
   "options": {
-   "A": "a b c d (Ba b c d",
-   "B": "1 4 2 3 2 1 3 4",
-   "C": "a b c d a b c d",
-   "D": "4 1 2 3 1 4 2"
+   "A": "b. - (Asarcornis scutulata) 2. 0",
+   "B": "c. (Trachypithecus geei) 3.",
+   "C": "d. (Macaca mulatta) 4. 37909 O",
+   "D": "a b c d Ba b c d 1 4 2 3 2 1 3 4 a b c d )a b c d 4 3 1 2 3 1 4 2"
   },
   "answer": "C",
   "answer_text": null,
   "answer_note": null,
   "answer_source": "official_provisional_key",
-  "has_visual": true,
+  "has_visual": false,
   "text_source": "ocr",
   "page": 43,
   "series": "A",
@@ -2698,7 +2768,7 @@
   "topic": "Ecology & Environment",
   "subtopic": "IUCN conservation status",
   "flags": [
-   "layout"
+   "match_unverified"
   ],
   "images": [
    "images/APSC-CCE-Prelims-2025-GS-I/q086.webp"
@@ -2741,12 +2811,12 @@
   "paper": "GS-I",
   "q_no": 88,
   "context": null,
-  "question": "How many biogeographic zones and provinces are there in India?",
+  "question": "How many biogeographic zones and provinces are there in India?\n(A) 10 biogeographic zones and 26 provinces\n(B) 10 biogeographic zones and 22 provinces\n(C) 12 biogeographic zones and 24 provinces\n(D) 26 biogeographic zones and 10 provinces",
   "options": {
-   "A": "10 biogeographic zones and 26 provinces",
-   "B": "10 biogeographic zones and 22 provinces",
-   "C": "12 biogeographic zones and 24 provinces",
-   "D": "26 biogeographic zones and 10 provinces 97 190"
+   "A": "PTCN-1-25/195-A 43 [ P.T.O.",
+   "B": "97 10 ()",
+   "C": "10 22 1 (",
+   "D": "26102"
   },
   "answer": "A",
   "answer_text": null,
@@ -2759,8 +2829,13 @@
   "subject": "Environment",
   "topic": "Ecology & Environment",
   "subtopic": "Biogeographic classification",
-  "flags": [],
-  "images": [],
+  "flags": [
+   "match_unverified"
+  ],
+  "images": [
+   "images/APSC-CCE-Prelims-2025-GS-I/q088.webp",
+   "images/APSC-CCE-Prelims-2025-GS-I/q088-1.webp"
+  ],
   "in_site": true
  },
  {
@@ -2799,18 +2874,18 @@
   "paper": "GS-I",
   "q_no": 90,
   "context": null,
-  "question": "What is Indian Knowledge Systems (IKS)?\nDeep understanding of human evolution, anthropocene and infrastructure\ndevelopment\nConserving an ecological balance by avoiding depletion of natural resources of\nIndia\nis transmitted orally through cultural transmission\nTraditional and holistic wisdom, practices and knowledge developed in India\n(Indian Knowledge Systems)\n- :\t5\n2\t2 G0\tQ 0",
+  "question": "What is Indian Knowledge Systems (IKS)?\n(A) Deep understanding of human evolution, anthropocene and infrastructure development\n(B) Conserving an ecological balance by avoiding depletion of natural resources of India\n(C) Body of knowledge and spiritual belief that evolves through adaptive process and is transmitted orally through cultural transmission\n(D) Traditional and holistic wisdom, practices and knowledge developed in India",
   "options": {
-   "A": "",
-   "B": "",
-   "C": "",
-   "D": ""
+   "A": "Indian Knowledge Systems)?",
+   "B": "- : 5",
+   "C": "2 G Q",
+   "D": "' ("
   },
   "answer": "D",
   "answer_text": null,
   "answer_note": null,
   "answer_source": "official_provisional_key",
-  "has_visual": true,
+  "has_visual": false,
   "text_source": "ocr",
   "page": 44,
   "series": "A",
@@ -2818,9 +2893,7 @@
   "topic": "Indian Culture",
   "subtopic": "Indian Knowledge Systems",
   "flags": [
-   "options_incomplete",
-   "options_repeat",
-   "needs_review"
+   "low_confidence"
   ],
   "images": [
    "images/APSC-CCE-Prelims-2025-GS-I/q090.webp"
@@ -2834,32 +2907,26 @@
   "paper": "GS-I",
   "q_no": 91,
   "context": null,
-  "question": "According to the India State of Forest Report, 2023, which North-Eastern State has the\nhighest percentage of forest cover in relation to its total geographical area?\n)Manipur\t(Assam\nMizoram\tArunachal Pradesh",
+  "question": "According to the India State of Forest Report, 2023, which North-Eastern State has the highest percentage of forest cover in relation to its total geographical area? )Manipur (BAssam Mizoram (D) Arunachal Pradesh",
   "options": {
-   "A": "",
-   "B": "",
-   "C": "",
-   "D": ""
+   "A": "- 0",
+   "B": "999",
+   "C": "5777",
+   "D": "()"
   },
   "answer": "C",
   "answer_text": null,
   "answer_note": null,
   "answer_source": "official_provisional_key",
-  "has_visual": true,
+  "has_visual": false,
   "text_source": "ocr",
   "page": 44,
   "series": "A",
   "subject": "Environment",
   "topic": "Ecology & Environment",
   "subtopic": "Forest cover",
-  "flags": [
-   "options_incomplete",
-   "options_repeat",
-   "needs_review"
-  ],
-  "images": [
-   "images/APSC-CCE-Prelims-2025-GS-I/q091.webp"
-  ],
+  "flags": [],
+  "images": [],
   "in_site": true
  },
  {
@@ -2869,32 +2936,26 @@
   "paper": "GS-I",
   "q_no": 92,
   "context": null,
-  "question": "Consider the following statements about LPG (Liquefied Petroleum Gas) :\n1. It consists mainly of methane.\n2. Ethyl mercaptan is added to it for leak detection.\n3.. It burns with a blue flame.\nSelect the correct answer using the codes given below.\n1 and 2 only\t(B2 and 3 only\n1 and 3 only\t1, 2 and 3\n(Liquified Petroleu Gas)\t:",
+  "question": "Consider the following statements about LPG (Liquefied Petroleum Gas) :\n1. It consists mainly of methane.\n2. Ethyl mercaptan is added to it for leak detection.\n3. . It burns with a blue flame.\nSelect the correct answer using the codes given below.\n(A) 1 and 2 only : (B) 2 and 3 only",
   "options": {
-   "A": "",
-   "B": "",
-   "C": "",
-   "D": ""
+   "A": "1 and 3 only () 1, 2 and 3",
+   "B": "Liquified Petroleu Gas) : 1. 4 T0 01 I 7 3. 4",
+   "C": "1 2 ) 2 3",
+   "D": "1 3 ) 1,2"
   },
   "answer": "B",
   "answer_text": null,
   "answer_note": null,
   "answer_source": "official_provisional_key",
-  "has_visual": true,
+  "has_visual": false,
   "text_source": "ocr",
   "page": 45,
   "series": "A",
   "subject": "Science",
   "topic": "Chemistry",
   "subtopic": "LPG composition and properties",
-  "flags": [
-   "options_incomplete",
-   "options_repeat",
-   "needs_review"
-  ],
-  "images": [
-   "images/APSC-CCE-Prelims-2025-GS-I/q092.webp"
-  ],
+  "flags": [],
+  "images": [],
   "in_site": true
  },
  {
@@ -2904,12 +2965,12 @@
   "paper": "GS-I",
   "q_no": 93,
   "context": null,
-  "question": "Which of the following are the applications of 'Ultrasonic waves?\n1. Cleaning parts located in hard-to-reach places\n2. Detecting cracks and flaws in metal blocks\n3. Echocardiography\nSelect the correct answer using the codes given below.",
+  "question": "Which of the following are the applications of Ultrasonic waves?\n1. Cleaning parts located in hard-to-reach places\n2. Detecting cracks and flaws in metal blocks\n3. Echocardiography\nSelect the correct answer using the codes given below.\n(A) 1 and 2 only : (B) 2 and 3 only",
   "options": {
-   "A": "1 and 2 only",
-   "B": "2 and 3 only",
-   "C": "1 and 3 only",
-   "D": "1, 2 and 3"
+   "A": "1 and 3 only 5510 WO 0R5 2 23? 1. 2.10 3. (echocardiography)",
+   "B": "1, 2 and 3",
+   "C": "1 2 23",
+   "D": "13 () 1,23"
   },
   "answer": "D",
   "answer_text": null,
@@ -2922,8 +2983,12 @@
   "subject": "Science",
   "topic": "Physics",
   "subtopic": "Ultrasonic waves",
-  "flags": [],
-  "images": [],
+  "flags": [
+   "low_confidence"
+  ],
+  "images": [
+   "images/APSC-CCE-Prelims-2025-GS-I/q093.webp"
+  ],
   "in_site": true
  },
  {
@@ -2933,32 +2998,26 @@
   "paper": "GS-I",
   "q_no": 94,
   "context": null,
-  "question": "Which of the following is/are the reason(s) for using 'mercury' in thermometers?\n1. It does not stick to the glass tube.\n2. It is a good conductor of heat.\n3. It is opaque and shining.\n4. It has a high boiling point.\nSelect the correct answer using the codes given below.\n1 and 2 only\t2 and 3 only\n1, 2, 3 and 4\t()4 only",
+  "question": "Which of the following is/are the reason(s) for using 'mercury' in thermometers?\n1. It does not stick to the glass tube.\n2. It is a good conductor of heat.\n3. It is opaque and shining.\n4. It has a high boiling point.\nSelect the correct answer using the codes given below.\n(A) 1 and 2 only : (B 2 and 3 only C 1, 2, 3 and 4 ()4 only PTCN-I-25/195-A 45 [P.T.O.",
   "options": {
-   "A": "",
-   "B": "",
-   "C": "",
-   "D": ""
+   "A": "1.2060001 2. 3 3.3 01 4. 3 tw 3001",
+   "B": "1 2 23",
+   "C": "1,2,34",
+   "D": "(4"
   },
   "answer": "C",
   "answer_text": null,
   "answer_note": null,
   "answer_source": "official_provisional_key",
-  "has_visual": true,
+  "has_visual": false,
   "text_source": "ocr",
   "page": 45,
   "series": "A",
   "subject": "Science",
   "topic": "Physics",
   "subtopic": "Thermometers",
-  "flags": [
-   "options_incomplete",
-   "options_repeat",
-   "needs_review"
-  ],
-  "images": [
-   "images/APSC-CCE-Prelims-2025-GS-I/q094.webp"
-  ],
+  "flags": [],
+  "images": [],
   "in_site": true
  },
  {
@@ -2968,12 +3027,12 @@
   "paper": "GS-I",
   "q_no": 95,
   "context": null,
-  "question": "Semiconductors are the foundation of",
+  "question": "Semiconductors are the foundation of\n(A) computers and smartphones, integrated circuits (chips), electric bulbs, torch batteries\n(B) computers and smartphones, integrated circuits (chips), transistors, solar bulbs, LEDs\n(C) computer and smartphones, gramophone records, water filter candles\n(D) integrated circuits (chips), corrugated roof panels, metal detectors",
   "options": {
-   "A": "computers and smartphones, integrated circuits (chips), electric bulbs, torch batteries",
-   "B": "computers and smartphones, integrated circuits (chips), transistors, solar bulbs, LEDs",
-   "C": "computer and smartphones, gramophone records, water filter candles",
-   "D": "integrated circuits (chips), corrugated roof panels, metal detectors (semiconductors) ' p M"
+   "A": "semiconductors) p ' ()",
+   "B": ", (integrated circuit chip,, ..L",
+   "C": "(watr filt cane)",
+   "D": "(integrated circuit chi, (metaldetectors)"
   },
   "answer": "B",
   "answer_text": null,
@@ -2997,18 +3056,18 @@
   "paper": "GS-I",
   "q_no": 96,
   "context": null,
-  "question": "The refractive index of ice is 1·31 and that of water is 1·33.\nWhich of the following statements is in agreement of the above data?\n1. The speed of light is greater in ice than in water.\n2. The speed of light is same in ice and water.\n3. The ratio of speed of light in air and that in water is equal to 1·33.\n4. The speed of light in air is 1·31 times the speed of light in ice.\nSelect the correct answer using the codes given below.'\n1 and 3 only\t(2 and 3\n1, 3 and 4 only\t3 and 4 only\n9 1. 31 9 1. 33.",
+  "question": "The refractive index of ice is 1·31 and that of water is 1·33.\nWhich of the following statements is in agreement of the above data?\n1. The speed of light is greater in ice than in water.\n2. The speed of light is same in ice and water.\n3. The ratio of speed of light in air and that in water is equal to 1·33.\n4. The speed of light in air is 1·31 times the speed of light in ice.\nSelect the correct answer using the codes given below.\n(A) 1 and 3 only : (B2 and 3",
   "options": {
-   "A": "",
-   "B": "",
-   "C": "",
-   "D": ""
+   "A": "1, 3 and 4 only 1.31 1.33. 5 C0 RO WE? 1.9 10 55 2.0 51 3. 46 3065 910 133 1 4. 73 776 99 565 69 Q51 565 1.31 391",
+   "B": "3 and 4 only",
+   "C": "13 23",
+   "D": "1,34 ) 3 4"
   },
   "answer": "C",
   "answer_text": null,
   "answer_note": null,
   "answer_source": "official_provisional_key",
-  "has_visual": true,
+  "has_visual": false,
   "text_source": "ocr",
   "page": 46,
   "series": "A",
@@ -3016,12 +3075,12 @@
   "topic": "Physics",
   "subtopic": "Refraction of light",
   "flags": [
-   "options_incomplete",
-   "options_repeat",
-   "needs_review"
+   "low_confidence",
+   "match_unverified"
   ],
   "images": [
-   "images/APSC-CCE-Prelims-2025-GS-I/q096.webp"
+   "images/APSC-CCE-Prelims-2025-GS-I/q096.webp",
+   "images/APSC-CCE-Prelims-2025-GS-I/q096-1.webp"
   ],
   "in_site": true
  },
@@ -3032,18 +3091,18 @@
   "paper": "GS-I",
   "q_no": 97,
   "context": null,
-  "question": "Which day is celebrated annually on 23rd October from 6:02 a.m. to 6:02 p.m.?\nMole Day\tPi Day\nTau Day\tBicycle Day",
+  "question": "Which day is celebrated annually on 23rd October from 6:02 a.m. to 6:02 p.m.? ) Mole Day Pi Day Tau Day Bicycle Day",
   "options": {
-   "A": "",
-   "B": "",
-   "C": "",
-   "D": ""
+   "A": "20 20",
+   "B": "23?",
+   "C": "' (Mole Day) () P Day)",
+   "D": "(TaDay) () (Bicycle Day)"
   },
   "answer": "A",
   "answer_text": null,
   "answer_note": null,
   "answer_source": "official_provisional_key",
-  "has_visual": true,
+  "has_visual": false,
   "text_source": "ocr",
   "page": 47,
   "series": "A",
@@ -3051,9 +3110,7 @@
   "topic": "Chemistry",
   "subtopic": "Mole concept",
   "flags": [
-   "options_incomplete",
-   "options_repeat",
-   "needs_review"
+   "low_confidence"
   ],
   "images": [
    "images/APSC-CCE-Prelims-2025-GS-I/q097.webp"
@@ -3067,18 +3124,18 @@
   "paper": "GS-I",
   "q_no": 98,
   "context": null,
-  "question": "The mass of an object is 6 kg. What would be its weight when measured on the surface\nof the Moon?\n9. 8 N\t(B6N\n58·8 N\t()15·8 N",
+  "question": "The mass of an object is 6 kg. What would be its weight when measured on the surface of the Moon?\n(A) 9.8 N : (B6N",
   "options": {
-   "A": "",
-   "B": "",
-   "C": "",
-   "D": ""
+   "A": "15·8 N",
+   "B": "9·8 N",
+   "C": "6N",
+   "D": "58.8 N ()15·8 N"
   },
   "answer": "A",
   "answer_text": null,
   "answer_note": null,
   "answer_source": "official_provisional_key",
-  "has_visual": true,
+  "has_visual": false,
   "text_source": "ocr",
   "page": 47,
   "series": "A",
@@ -3086,9 +3143,7 @@
   "topic": "Physics",
   "subtopic": "Gravitation",
   "flags": [
-   "options_incomplete",
-   "options_repeat",
-   "needs_review"
+   "low_confidence"
   ],
   "images": [
    "images/APSC-CCE-Prelims-2025-GS-I/q098.webp"
@@ -3102,18 +3157,18 @@
   "paper": "GS-I",
   "q_no": 99,
   "context": null,
-  "question": "Oozing of water droplets from tips or edges of leaves, usually at night, is called\n(A) transpiration\tguttation\ndiffusion\tevaporation\n(?) (Transpiration)\t(?) Guttation)\n(?) (iffusion)\t(?) (Evaporation)\n1. It is an AI-based drone interceptor.\n2. It was a satellite launched abroad PSLV-C62 mission.\n3. It was a student-developed experimental satellite built in Assam.\n4. It is a supercomputer installed in IIT, Guwahati.\nSelect the correct answer using the codes given below.",
+  "question": "Oozing of water droplets from tips or edges of leaves, usually at night, is called",
   "options": {
-   "A": "1 and 2",
-   "B": "1 and 3",
-   "C": "2 and 3 LACHIT- 1. ()-Drone Interceptor).",
-   "D": "3 and 4 O ?"
+   "A": "transpiration guttation",
+   "B": "diffusion evaporation",
+   "C": "(Transpiration) () (Guttation)",
+   "D": "(Diffusion) () (Evaporation)"
   },
   "answer": "B",
   "answer_text": null,
   "answer_note": null,
   "answer_source": "official_provisional_key",
-  "has_visual": true,
+  "has_visual": false,
   "text_source": "ocr",
   "page": 47,
   "series": "A",
@@ -3121,8 +3176,41 @@
   "topic": "Biology",
   "subtopic": "Guttation",
   "flags": [],
+  "images": [],
+  "in_site": true
+ },
+ {
+  "id": "APSC-CCE-Prelims-2025-GS-I-Q100",
+  "exam": "APSC-CCE-Prelims",
+  "cycle": "2025",
+  "paper": "GS-I",
+  "q_no": 100,
+  "context": null,
+  "question": "Which of the following statements are best related to LACHIT-1?\n1. It is an AI-based drone interceptor.\n2. It was a satellite launched abroad PSLV-C62 mission.\n3. It was a student-developed experimental satellite built in Assam.\n4. It is a supercomputer installed in IIT, Guwahati.\nSelect the correct answer using the codes given below.",
+  "options": {
+   "A": "1 and 3 (D) 3 and 4",
+   "B": "1 ( 1",
+   "C": "23 () 3 4 PTCN-I-25/195-A 47 [ P.T.O.",
+   "D": "PTCN-I-25/195-A 48 26T-10850×4"
+  },
+  "answer": null,
+  "answer_text": null,
+  "answer_note": null,
+  "answer_source": null,
+  "has_visual": false,
+  "text_source": "ocr",
+  "page": 47,
+  "series": "A",
+  "subject": "",
+  "topic": "",
+  "subtopic": "",
+  "flags": [
+   "low_confidence",
+   "match_unverified"
+  ],
   "images": [
-   "images/APSC-CCE-Prelims-2025-GS-I/q099.webp"
+   "images/APSC-CCE-Prelims-2025-GS-I/q100.webp",
+   "images/APSC-CCE-Prelims-2025-GS-I/q100-1.webp"
   ],
   "in_site": true
  }

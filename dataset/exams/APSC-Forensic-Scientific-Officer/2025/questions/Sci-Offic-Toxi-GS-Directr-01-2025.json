@@ -29,18 +29,76 @@
   "in_site": true
  },
  {
+  "id": "APSC-Forensic-Scientific-Officer-2025-Sci-Offic-Toxi-GS-Directr-01-2025-Q002",
+  "exam": "APSC-Forensic-Scientific-Officer",
+  "cycle": "2025",
+  "paper": "Sci-Offic-Toxi-GS-Directr-01-2025",
+  "q_no": 2,
+  "context": null,
+  "question": "Which of the following is not a principal ion m/z of oxazepam?",
+  "options": {
+   "A": "257",
+   "B": "77",
+   "C": "C322",
+   "D": "259"
+  },
+  "answer": null,
+  "answer_text": null,
+  "answer_note": null,
+  "answer_source": null,
+  "has_visual": false,
+  "text_source": "ocr",
+  "page": 2,
+  "series": null,
+  "subject": "",
+  "topic": "",
+  "subtopic": "",
+  "flags": [],
+  "images": [],
+  "in_site": true
+ },
+ {
+  "id": "APSC-Forensic-Scientific-Officer-2025-Sci-Offic-Toxi-GS-Directr-01-2025-Q003",
+  "exam": "APSC-Forensic-Scientific-Officer",
+  "cycle": "2025",
+  "paper": "Sci-Offic-Toxi-GS-Directr-01-2025",
+  "q_no": 3,
+  "context": null,
+  "question": "The term 'narcotic' is derived from\nwhich of the following languages?",
+  "options": {
+   "A": "Latin",
+   "B": "Greek",
+   "C": "Mandarin",
+   "D": "French"
+  },
+  "answer": null,
+  "answer_text": null,
+  "answer_note": null,
+  "answer_source": null,
+  "has_visual": false,
+  "text_source": "ocr",
+  "page": 2,
+  "series": null,
+  "subject": "",
+  "topic": "",
+  "subtopic": "",
+  "flags": [],
+  "images": [],
+  "in_site": true
+ },
+ {
   "id": "APSC-Forensic-Scientific-Officer-2025-Sci-Offic-Toxi-GS-Directr-01-2025-Q004",
   "exam": "APSC-Forensic-Scientific-Officer",
   "cycle": "2025",
   "paper": "Sci-Offic-Toxi-GS-Directr-01-2025",
   "q_no": 4,
   "context": null,
-  "question": "",
+  "question": "Narcotic Commissioner is appointed under which Section of NDPS Act?",
   "options": {
-   "A": "",
-   "B": "",
-   "C": "",
-   "D": ""
+   "A": "Section 10",
+   "B": "Section 3",
+   "C": "Section 5",
+   "D": "Section 8"
   },
   "answer": "C",
   "answer_text": null,
@@ -48,18 +106,14 @@
   "answer_source": "official_provisional_key",
   "has_visual": false,
   "text_source": "ocr",
-  "page": 1,
+  "page": 2,
   "series": null,
   "subject": "",
   "topic": "",
   "subtopic": "",
-  "flags": [
-   "options_incomplete",
-   "options_repeat",
-   "question_short"
-  ],
+  "flags": [],
   "images": [],
-  "in_site": false
+  "in_site": true
  },
  {
   "id": "APSC-Forensic-Scientific-Officer-2025-Sci-Offic-Toxi-GS-Directr-01-2025-Q005",
@@ -68,12 +122,12 @@
   "paper": "Sci-Offic-Toxi-GS-Directr-01-2025",
   "q_no": 5,
   "context": null,
-  "question": "Which of the following chemical\ntests is used for the identification\nof LSD?",
+  "question": "Which of the following chemical tests is used for the identification of LSD?",
   "options": {
    "A": "Zimmermann test",
    "B": "Scott test",
    "C": "Hoffmann reagent test",
-   "D": "Ehrlich reagent test SO/DFS/TOXI/25/9/31-B 2"
+   "D": "Ehrlich reagent test"
   },
   "answer": "D",
   "answer_text": null,
@@ -97,12 +151,12 @@
   "paper": "Sci-Offic-Toxi-GS-Directr-01-2025",
   "q_no": 6,
   "context": null,
-  "question": "No candidate shall be admitted to the Examination Hall/Room 20 minutes after the commencement of the\nexamination.",
+  "question": "Which of the following is a synthetic opioid?",
   "options": {
-   "A": "",
-   "B": "",
-   "C": "",
-   "D": ""
+   "A": "Morphine",
+   "B": "Thebaine",
+   "C": "Codeine",
+   "D": "Fentanyl"
   },
   "answer": "D",
   "answer_text": null,
@@ -110,18 +164,13 @@
   "answer_source": "official_provisional_key",
   "has_visual": false,
   "text_source": "ocr",
-  "page": 1,
+  "page": 2,
   "series": null,
   "subject": "",
   "topic": "",
   "subtopic": "",
-  "flags": [
-   "options_incomplete",
-   "options_repeat"
-  ],
-  "images": [
-   "images/APSC-Forensic-Scientific-Officer-2025-Sci-Offic-Toxi-GS-Directr-01-2025/q006.webp"
-  ],
+  "flags": [],
+  "images": [],
   "in_site": true
  },
  {
@@ -131,31 +180,26 @@
   "paper": "Sci-Offic-Toxi-GS-Directr-01-2025",
   "q_no": 7,
   "context": null,
-  "question": "No candidate shall leave the Examination Hall/Room without prior permission of the Supervisor/Invigilator. No\ncandidate shall be permitted to hand over his/her Answer-Sheet and leave the Examination Hall/Room before\nexpiry of the full time allotted for each paper.",
+  "question": "Which of the following branches of toxicology is also known as critical care toxicology?",
   "options": {
-   "A": "",
-   "B": "",
-   "C": "",
-   "D": ""
+   "A": "Regulatorytoxicology",
+   "B": "Post-mortem toxicology",
+   "C": "Clinical toxicology",
+   "D": "Descriptive toxicology"
   },
-  "answer": "C",
+  "answer": null,
   "answer_text": null,
   "answer_note": null,
-  "answer_source": "official_provisional_key",
+  "answer_source": null,
   "has_visual": false,
   "text_source": "ocr",
-  "page": 1,
+  "page": 2,
   "series": null,
   "subject": "",
   "topic": "",
   "subtopic": "",
-  "flags": [
-   "options_incomplete",
-   "options_repeat"
-  ],
-  "images": [
-   "images/APSC-Forensic-Scientific-Officer-2025-Sci-Offic-Toxi-GS-Directr-01-2025/q007.webp"
-  ],
+  "flags": [],
+  "images": [],
   "in_site": true
  },
  {
@@ -165,12 +209,12 @@
   "paper": "Sci-Offic-Toxi-GS-Directr-01-2025",
   "q_no": 8,
   "context": null,
-  "question": "No Mobile Phone, Electronic Communication Device, etc., are allowed to be carried inside the Examination Hall/\nRoom by the candidates. Any Mobile Phone, Electronic Communication Device, etc., found in possession of the\ncandidate inside the Examination Hall/Room, even if on off mode, shall be liable for confiscation.",
+  "question": "Which of the following is an example of cholinergic toxic syndrome?",
   "options": {
-   "A": "",
-   "B": "",
-   "C": "",
-   "D": ""
+   "A": "Datura",
+   "B": "Cocaine",
+   "C": "Ethanol",
+   "D": "Carbamates"
   },
   "answer": "D",
   "answer_text": null,
@@ -178,18 +222,13 @@
   "answer_source": "official_provisional_key",
   "has_visual": false,
   "text_source": "ocr",
-  "page": 1,
+  "page": 2,
   "series": null,
   "subject": "",
   "topic": "",
   "subtopic": "",
-  "flags": [
-   "options_incomplete",
-   "options_repeat"
-  ],
-  "images": [
-   "images/APSC-Forensic-Scientific-Officer-2025-Sci-Offic-Toxi-GS-Directr-01-2025/q008.webp"
-  ],
+  "flags": [],
+  "images": [],
   "in_site": true
  },
  {
@@ -199,12 +238,12 @@
   "paper": "Sci-Offic-Toxi-GS-Directr-01-2025",
   "q_no": 9,
   "context": null,
-  "question": "No candidate shall have in his/her possession inside the Examination Hall/Room any book, notebook or loose\npaper, except his/her Admission Certificate and other connected papers permitted by the Commission.",
+  "question": "What is the approximate acute LD50 of chlorpyrifos?",
   "options": {
-   "A": "",
-   "B": "",
-   "C": "",
-   "D": ""
+   "A": "5 mg/kg",
+   "B": "10 mg/kg",
+   "C": "18 mg/kg",
+   "D": "150 mg/kg"
   },
   "answer": "C",
   "answer_text": null,
@@ -212,18 +251,13 @@
   "answer_source": "official_provisional_key",
   "has_visual": false,
   "text_source": "ocr",
-  "page": 1,
+  "page": 2,
   "series": null,
   "subject": "",
   "topic": "",
   "subtopic": "",
-  "flags": [
-   "options_incomplete",
-   "options_repeat"
-  ],
-  "images": [
-   "images/APSC-Forensic-Scientific-Officer-2025-Sci-Offic-Toxi-GS-Directr-01-2025/q009.webp"
-  ],
+  "flags": [],
+  "images": [],
   "in_site": true
  },
  {
@@ -233,12 +267,12 @@
   "paper": "Sci-Offic-Toxi-GS-Directr-01-2025",
   "q_no": 10,
   "context": null,
-  "question": "Complete silence must be observed in the Examination Hall/Room. No candidate shall copy from the paper of\nany other candidate, or permit his/her own paper to be copied, or give, or attempt to give, or obtain, or attempt\nto obtain irregular assistance of any kind.",
+  "question": "All-or-none effect is associated with which type of dose response?",
   "options": {
-   "A": "",
-   "B": "",
-   "C": "",
-   "D": ""
+   "A": "Graded response",
+   "B": "Quantal response",
+   "C": "Cohort response",
+   "D": "None response"
   },
   "answer": "B",
   "answer_text": null,
@@ -246,18 +280,13 @@
   "answer_source": "official_provisional_key",
   "has_visual": false,
   "text_source": "ocr",
-  "page": 1,
+  "page": 3,
   "series": null,
   "subject": "",
   "topic": "",
   "subtopic": "",
-  "flags": [
-   "options_incomplete",
-   "options_repeat"
-  ],
-  "images": [
-   "images/APSC-Forensic-Scientific-Officer-2025-Sci-Offic-Toxi-GS-Directr-01-2025/q010.webp"
-  ],
+  "flags": [],
+  "images": [],
   "in_site": true
  },
  {
@@ -267,12 +296,12 @@
   "paper": "Sci-Offic-Toxi-GS-Directr-01-2025",
   "q_no": 11,
   "context": null,
-  "question": "",
+  "question": "Causing hurt by means of poison is described under which Section of Bharatiya Nyaya Sanhita?",
   "options": {
-   "A": "",
-   "B": "",
-   "C": "",
-   "D": ""
+   "A": "BNS 284",
+   "B": "NS 123",
+   "C": "BNS 384",
+   "D": "NS 321"
   },
   "answer": "B",
   "answer_text": null,
@@ -280,18 +309,14 @@
   "answer_source": "official_provisional_key",
   "has_visual": false,
   "text_source": "ocr",
-  "page": 1,
+  "page": 3,
   "series": null,
   "subject": "",
   "topic": "",
   "subtopic": "",
-  "flags": [
-   "options_incomplete",
-   "options_repeat",
-   "question_short"
-  ],
+  "flags": [],
   "images": [],
-  "in_site": false
+  "in_site": true
  },
  {
   "id": "APSC-Forensic-Scientific-Officer-2025-Sci-Offic-Toxi-GS-Directr-01-2025-Q012",
@@ -300,7 +325,7 @@
   "paper": "Sci-Offic-Toxi-GS-Directr-01-2025",
   "q_no": 12,
   "context": null,
-  "question": "What is the confirmatory TLC\nspraying reagent for organophos-\nphorus insecticides?",
+  "question": "What is the confirmatory TLC spraying reagent for organophos-phorus insecticides?",
   "options": {
    "A": "Mercurous nitrate reagent",
    "B": "Dragendorff's reagent",
@@ -329,20 +354,20 @@
   "paper": "Sci-Offic-Toxi-GS-Directr-01-2025",
   "q_no": 13,
   "context": null,
-  "question": "No rough work is to be done on the OMR Answer-Sheet. You can do the rough work on the space provided in the\nTest Booklet.\nN.B. : There will be negative marking @ O·25 per 1 (one) mark against each wrong answer.\n/31-B\t[ No. of Questions :100 (?)\n1. Which of the following is not an\nalkaloid obtained from opium?\n(A) Morphine (B) Heroine\n(C) Thebaine (D) Codeine\n2. Which of the following is not a\nprincipal ion m/z of oxazepam?\n(A) 257\t(B) 77\nC322\t259\n3. The term 'narcotic' is derived from\nwhich of the following languages?\n(A) Latin\nGreek\nMandarin\nFrench\n4. Narcotic Commissioner is appointed\nunder which Section of NDPS Act?\n(A) Section 10\n(B) Section 3\n)Section 5\n(D) Section 8\n5. Which of the following chemical\ntests is used for the identification\nof LSD?\n(A) Zimmermann test\n(B) Scott test\n(C) Hoffmann reagent test\n(D) Ehrlich reagent test\nSO/DFS/TOXI/25/9/31-B\t2\n6. Which of the following is a synthetic\nopioid?\n(?) Morphine\nThebaine\n)Codeine\nFentanyl\n7. Which of the following branches of\ntoxicology is also known as critical\ncare toxicology?\n(A) Regulatorytoxicology\n(B) Post-mortem toxicology\nClinical toxicology\n(DDescriptive toxicology\n8. Which of the following is an example\nof cholinergic toxic syndrome?\n(A) Datura\nCocaine\n)Ethanol\n(D)Carbamates (D)Carbamates\n9. What is the approximate acute LD50\nof chlorpyrifos?\n(A) 5 mg/kg\n(10 mg/kg\n18 mg/kg\n(D150 mg/kg\n10. All-or-none effect is associated with\nwhich type of dose response?\n(A) Graded response\n(BQuantal response\n(C) Cohort response\n(D) None response\n11. Causing hurt by means of poison is\ndescribed under which Section of\nBharatiya Nyaya Sanhita?\n(A) BNS 284\n(BNS 123\n)BNS 384\n(BNS 321\n12. What is the confirmatory TLC\nspraying reagent for organophos-\nphorus insecticides?",
+  "question": "Which of the following chemical tests is used for the detection of barbiturates?",
   "options": {
-   "A": "Mercurous nitrate reagent",
-   "B": "Dragendorff's reagent",
-   "C": "Liebermann's reagent",
-   "D": "Ehrlich's reagent"
+   "A": "Scott test",
+   "B": "ille-Koppanyi test",
+   "C": "Reinsch test",
+   "D": "Duquenois-Levine test"
   },
-  "answer": "B",
+  "answer": null,
   "answer_text": null,
   "answer_note": null,
-  "answer_source": "official_provisional_key",
+  "answer_source": null,
   "has_visual": false,
   "text_source": "ocr",
-  "page": 1,
+  "page": 3,
   "series": null,
   "subject": "",
   "topic": "",
@@ -358,7 +383,7 @@
   "paper": "Sci-Offic-Toxi-GS-Directr-01-2025",
   "q_no": 14,
   "context": null,
-  "question": "Formic acid is a metabolite of which\nof the following poisons?",
+  "question": "Formic acid is a metabolite of which of the following poisons?",
   "options": {
    "A": "Ethanol",
    "B": "Methanol",
@@ -387,7 +412,7 @@
   "paper": "Sci-Offic-Toxi-GS-Directr-01-2025",
   "q_no": 15,
   "context": null,
-  "question": "Which of the following is a\nmetabolite of paracetamol?",
+  "question": "Which of the following is a metabolite of paracetamol?",
   "options": {
    "A": "N-acetyl-p-benzoquinoneimine",
    "B": "P-acetyl-o-benzoquinoneimine",
@@ -416,7 +441,7 @@
   "paper": "Sci-Offic-Toxi-GS-Directr-01-2025",
   "q_no": 16,
   "context": null,
-  "question": "Phosphine gas is liberated by which\nof the following poisons?",
+  "question": "Phosphine gas is liberated by which of the following poisons?",
   "options": {
    "A": "Arsenic trioxide",
    "B": "Aluminium phosphide",
@@ -445,7 +470,7 @@
   "paper": "Sci-Offic-Toxi-GS-Directr-01-2025",
   "q_no": 17,
   "context": null,
-  "question": "Which of the following poisons is a\nmetalloid?",
+  "question": "Which of the following poisons is a metalloid?",
   "options": {
    "A": "Copper",
    "B": "Zinc",
@@ -474,7 +499,7 @@
   "paper": "Sci-Offic-Toxi-GS-Directr-01-2025",
   "q_no": 18,
   "context": null,
-  "question": "Which of the following elements is\nnot an actinide?",
+  "question": "Which of the following elements is not an actinide?",
   "options": {
    "A": "Thorium",
    "B": "Cerium",
@@ -503,7 +528,7 @@
   "paper": "Sci-Offic-Toxi-GS-Directr-01-2025",
   "q_no": 19,
   "context": null,
-  "question": "Which of the following is a\ncoordination compound?",
+  "question": "Which of the following is a coordination compound?",
   "options": {
    "A": "Ni(CO)4",
    "B": "FeSO4",
@@ -532,12 +557,12 @@
   "paper": "Sci-Offic-Toxi-GS-Directr-01-2025",
   "q_no": 20,
   "context": null,
-  "question": "Which of the following coordination\ncompounds can have cis- and trans-\nisomers?\n[Ni(NH3)4]2+\n([PtCl2(NH3)2]\n(C)[(CoC13)(NH3)3]\n([Fe(CN)6]4-",
+  "question": "Which of the following coordination compounds can have cis- and trans-isomers?",
   "options": {
-   "A": "",
-   "B": "",
-   "C": "",
-   "D": ""
+   "A": "[Ni(NH3)4]2+",
+   "B": "[PtCl2(NH3)2]",
+   "C": "[(CoC13)(NH3)3]",
+   "D": "[Fe(CN)6]4-"
   },
   "answer": "B",
   "answer_text": null,
@@ -550,13 +575,8 @@
   "subject": "",
   "topic": "",
   "subtopic": "",
-  "flags": [
-   "options_incomplete",
-   "options_repeat"
-  ],
-  "images": [
-   "images/APSC-Forensic-Scientific-Officer-2025-Sci-Offic-Toxi-GS-Directr-01-2025/q020.webp"
-  ],
+  "flags": [],
+  "images": [],
   "in_site": true
  },
  {
@@ -566,12 +586,12 @@
   "paper": "Sci-Offic-Toxi-GS-Directr-01-2025",
   "q_no": 21,
   "context": null,
-  "question": "What is the normality of a 100 mL\naqueous solution containing\n50 mM KCl?",
+  "question": "What is the normality of a 100 mL aqueous solution containing 50 mM KCl?",
   "options": {
    "A": "0·005 N",
    "B": "5 N",
-   "C": "0. 5 N",
-   "D": "0. 05 N SO/DFS/TOXI/25/9/31-B 4"
+   "C": "0.5 N",
+   "D": "0.05 N"
   },
   "answer": "D",
   "answer_text": null,
@@ -624,13 +644,8 @@
   "paper": "Sci-Offic-Toxi-GS-Directr-01-2025",
   "q_no": 23,
   "context": null,
-  "question": "What is the pH of a 0·077 M NaOH\naqueous solution at 25 °C?\n2·11\t7·00\n12·89 D9.35",
-  "options": {
-   "A": "",
-   "B": "",
-   "C": "",
-   "D": ""
-  },
+  "question": "What is the pH of a 0·077 M NaOH aqueous solution at 25 °C?\n(A) 2·11 (B) 7·00\n(C) 12·89 D9.35",
+  "options": {},
   "answer": "C",
   "answer_text": null,
   "answer_note": null,
@@ -643,8 +658,7 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete",
-   "options_repeat"
+   "options_incomplete"
   ],
   "images": [
    "images/APSC-Forensic-Scientific-Officer-2025-Sci-Offic-Toxi-GS-Directr-01-2025/q023.webp"
@@ -658,7 +672,7 @@
   "paper": "Sci-Offic-Toxi-GS-Directr-01-2025",
   "q_no": 24,
   "context": null,
-  "question": "What is the overall order of the\nreaction\n2NO(g) + O2(g) → 2NO2(g)\nwhen doubling the concentration of\nNO increases the rate by a factor of\n4 and doubling both NO and O2\nincreases the rate by a factor of 8?",
+  "question": "What is the overall order of the reaction 2NO(g) + O2(g) → 2NO2(g) when doubling the concentration of NO increases the rate by a factor of 4 and doubling both NO and O2 increases the rate by a factor of 8?",
   "options": {
    "A": "Zero-order",
    "B": "First-order",
@@ -687,7 +701,7 @@
   "paper": "Sci-Offic-Toxi-GS-Directr-01-2025",
   "q_no": 25,
   "context": null,
-  "question": "Consider the decomposition of\nhydrogen peroxide\n2 H2 O2(aq) → 2 H2 O(l)+O2(g)\ncatalyzed by Br2. Which of the\nfollowing types of catalysis is correct\nfor this reaction?",
+  "question": "Consider the decomposition of hydrogen peroxide 2 H2 O2(aq) → 2 H2 O(l)+O2(g) catalyzed by Br2. Which of the following types of catalysis is correct for this reaction?",
   "options": {
    "A": "Homogeneous catalysis",
    "B": "Heterogeneous catalysis",
@@ -716,7 +730,7 @@
   "paper": "Sci-Offic-Toxi-GS-Directr-01-2025",
   "q_no": 26,
   "context": null,
-  "question": "Michaelis-Menten mechanism is\napplicable to which of the following\ntypes of reaction?",
+  "question": "Michaelis-Menten mechanism is applicable to which of the following types of reaction?",
   "options": {
    "A": "Autocatalysis",
    "B": "Heterogeneous catalysis",
@@ -745,7 +759,7 @@
   "paper": "Sci-Offic-Toxi-GS-Directr-01-2025",
   "q_no": 27,
   "context": null,
-  "question": "Which of the following is not a type\nof aldol condensation?",
+  "question": "Which of the following is not a type of aldol condensation?",
   "options": {
    "A": "Crossed aldol condensation",
    "B": "Intramolecular aldol condensation",
@@ -774,7 +788,7 @@
   "paper": "Sci-Offic-Toxi-GS-Directr-01-2025",
   "q_no": 28,
   "context": null,
-  "question": "What is the molecular effect of\nX-ray radiation on the matter?",
+  "question": "What is the molecular effect of X-ray radiation on the matter?",
   "options": {
    "A": "Electronic transition",
    "B": "Molecular vibration",
@@ -803,12 +817,12 @@
   "paper": "Sci-Offic-Toxi-GS-Directr-01-2025",
   "q_no": 29,
   "context": null,
-  "question": "Which of the following is not a GC\ncolumn?",
+  "question": "Which of the following is not a GC column?",
   "options": {
    "A": "FSWC",
    "B": "WCOT",
    "C": "C-18",
-   "D": "DB-5 SO/DFS/TOXI/25/9/31-B"
+   "D": "DB-5"
   },
   "answer": "C",
   "answer_text": null,
@@ -832,7 +846,7 @@
   "paper": "Sci-Offic-Toxi-GS-Directr-01-2025",
   "q_no": 30,
   "context": null,
-  "question": "Pump is a part of which of the\nfollowing instrumental techniques?",
+  "question": "Pump is a part of which of the following instrumental techniques?",
   "options": {
    "A": "GC",
    "B": "HPLC",
@@ -861,7 +875,7 @@
   "paper": "Sci-Offic-Toxi-GS-Directr-01-2025",
   "q_no": 31,
   "context": null,
-  "question": "Which of the following is not\na detector used in Gas Chromato-\ngraphy?",
+  "question": "Which of the following is not a detector used in Gas Chromatography?",
   "options": {
    "A": "MS",
    "B": "FID",
@@ -890,7 +904,7 @@
   "paper": "Sci-Offic-Toxi-GS-Directr-01-2025",
   "q_no": 32,
   "context": null,
-  "question": "Which of the following techniques is\nalso known as vibrational spectro-\nscopy?",
+  "question": "Which of the following techniques is also known as vibrational spectro-scopy?",
   "options": {
    "A": "UV-Vis spectroscopy",
    "B": "Surface resonance spectroscopy",
@@ -919,7 +933,7 @@
   "paper": "Sci-Offic-Toxi-GS-Directr-01-2025",
   "q_no": 33,
   "context": null,
-  "question": "Which light source is typically used\nin the infrared spectroscopy?",
+  "question": "Which light source is typically used in the infrared spectroscopy?",
   "options": {
    "A": "Deuterium lamp",
    "B": "Xenon lamp",
@@ -948,7 +962,7 @@
   "paper": "Sci-Offic-Toxi-GS-Directr-01-2025",
   "q_no": 34,
   "context": null,
-  "question": "For determining arrangements and\nspacing of atoms in crystalline\nmaterials, which of the following\ntechniques is used?",
+  "question": "For determining arrangements and spacing of atoms in crystalline materials, which of the following techniques is used?",
   "options": {
    "A": "X-raydiffraction",
    "B": "UV-Vis spectroscopy",
@@ -977,13 +991,8 @@
   "paper": "Sci-Offic-Toxi-GS-Directr-01-2025",
   "q_no": 35,
   "context": null,
-  "question": "Furnace is an important component\nof which of the following instruments?\nGC-MS TGA\n)XRD\tNMR",
-  "options": {
-   "A": "",
-   "B": "",
-   "C": "",
-   "D": ""
-  },
+  "question": "Furnace is an important component of which of the following instruments?\n(A) GC-MS TGA\n)XRD (D) NMR",
+  "options": {},
   "answer": "B",
   "answer_text": null,
   "answer_note": null,
@@ -996,8 +1005,7 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete",
-   "options_repeat"
+   "options_incomplete"
   ],
   "images": [
    "images/APSC-Forensic-Scientific-Officer-2025-Sci-Offic-Toxi-GS-Directr-01-2025/q035.webp"
@@ -1011,7 +1019,7 @@
   "paper": "Sci-Offic-Toxi-GS-Directr-01-2025",
   "q_no": 36,
   "context": null,
-  "question": "Which of the following statements is\nincorrect about electrophoresis?",
+  "question": "Which of the following statements is incorrect about electrophoresis?",
   "options": {
    "A": "Electrophoresis is a separation technique based on the migration of charged species.",
    "B": "This technique was developed by Arne Tiselius in 1930.",
@@ -1058,8 +1066,12 @@
   "subject": "",
   "topic": "",
   "subtopic": "",
-  "flags": [],
-  "images": [],
+  "flags": [
+   "match_unverified"
+  ],
+  "images": [
+   "images/APSC-Forensic-Scientific-Officer-2025-Sci-Offic-Toxi-GS-Directr-01-2025/q037.webp"
+  ],
   "in_site": true
  },
  {
@@ -1069,13 +1081,8 @@
   "paper": "Sci-Offic-Toxi-GS-Directr-01-2025",
   "q_no": 38,
   "context": null,
-  "question": "'Sake', a type of alcoholic beverage,\noriginates from which country?\nChina Taiwan\nIndonesia\tJapan",
-  "options": {
-   "A": "",
-   "B": "",
-   "C": "",
-   "D": ""
-  },
+  "question": "'Sake', a type of alcoholic beverage, originates from which country? ) China Taiwan\n(C) Indonesia (D) Japan",
+  "options": {},
   "answer": "D",
   "answer_text": null,
   "answer_note": null,
@@ -1088,8 +1095,7 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete",
-   "options_repeat"
+   "options_incomplete"
   ],
   "images": [
    "images/APSC-Forensic-Scientific-Officer-2025-Sci-Offic-Toxi-GS-Directr-01-2025/q038.webp"
@@ -1103,10 +1109,10 @@
   "paper": "Sci-Offic-Toxi-GS-Directr-01-2025",
   "q_no": 39,
   "context": null,
-  "question": "What is the fatal dose in case of\nalcohol intoxication?",
+  "question": "What is the fatal dose in case of alcohol intoxication?",
   "options": {
    "A": "200300 mg/dL",
-   "B": "100-200 mg/dL",
+   "B": "B100-200 mg/dL",
    "C": "400-500 mg/dL",
    "D": "50-100 mg/dL"
   },
@@ -1132,7 +1138,7 @@
   "paper": "Sci-Offic-Toxi-GS-Directr-01-2025",
   "q_no": 40,
   "context": null,
-  "question": "What is the density of a typical\nstandard petrol?",
+  "question": "What is the density of a typical standard petrol?",
   "options": {
    "A": "410470 kg/m3",
    "B": "510-770 kg/m3",
@@ -1161,13 +1167,8 @@
   "paper": "Sci-Offic-Toxi-GS-Directr-01-2025",
   "q_no": 41,
   "context": null,
-  "question": "Cetane number is generally used for\nwhich of the following petroleum\nproducts' ignition quality?\nPetrol Diesel\nKerosene(D) LPG",
-  "options": {
-   "A": "",
-   "B": "",
-   "C": "",
-   "D": ""
-  },
+  "question": "Cetane number is generally used for\nwhich of the following petroleum products' ignition quality?\nA) Petrol Diesel Kerosene(D) LPG",
+  "options": {},
   "answer": "B",
   "answer_text": null,
   "answer_note": null,
@@ -1180,8 +1181,7 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete",
-   "options_repeat"
+   "options_incomplete"
   ],
   "images": [
    "images/APSC-Forensic-Scientific-Officer-2025-Sci-Offic-Toxi-GS-Directr-01-2025/q041.webp"
@@ -1195,12 +1195,12 @@
   "paper": "Sci-Offic-Toxi-GS-Directr-01-2025",
   "q_no": 42,
   "context": null,
-  "question": "Which of the following fluorescent\ndyes is used in the bribe trap cases?\nPhenolphthalein\nAnthracene\nCongo red\nMethylene blue",
+  "question": "Which of the following fluorescent dyes is used in the bribe trap cases?",
   "options": {
-   "A": "",
-   "B": "",
-   "C": "",
-   "D": ""
+   "A": "Phenolphthalein",
+   "B": "Anthracene",
+   "C": "Congo red",
+   "D": "Methylene blue"
   },
   "answer": "B",
   "answer_text": null,
@@ -1213,13 +1213,8 @@
   "subject": "",
   "topic": "",
   "subtopic": "",
-  "flags": [
-   "options_incomplete",
-   "options_repeat"
-  ],
-  "images": [
-   "images/APSC-Forensic-Scientific-Officer-2025-Sci-Offic-Toxi-GS-Directr-01-2025/q042.webp"
-  ],
+  "flags": [],
+  "images": [],
   "in_site": true
  },
  {
@@ -1229,7 +1224,7 @@
   "paper": "Sci-Offic-Toxi-GS-Directr-01-2025",
   "q_no": 43,
   "context": null,
-  "question": "Which of the following is not a part\nof explosive train?",
+  "question": "Which of the following is not a part of explosive train?",
   "options": {
    "A": "Primer",
    "B": "Detonator",
@@ -1258,7 +1253,7 @@
   "paper": "Sci-Offic-Toxi-GS-Directr-01-2025",
   "q_no": 44,
   "context": null,
-  "question": "Picratol explosive is a mixture of\nwhich two explosives?",
+  "question": "Picratol explosive is a mixture of which two explosives?",
   "options": {
    "A": "RDX + TNT",
    "B": "TNT + Picric acid",
@@ -1287,7 +1282,7 @@
   "paper": "Sci-Offic-Toxi-GS-Directr-01-2025",
   "q_no": 45,
   "context": null,
-  "question": "In the black powder, what is the\nratio of potassium nitrate, charcoal\nand sulphur?",
+  "question": "In the black powder, what is the ratio of potassium nitrate, charcoal and sulphur?",
   "options": {
    "A": "65:25:10",
    "B": "45:35:20",
@@ -1316,12 +1311,12 @@
   "paper": "Sci-Offic-Toxi-GS-Directr-01-2025",
   "q_no": 46,
   "context": null,
-  "question": "Which of the following is an example\nof mineral fibre?",
+  "question": "Which of the following is an example of mineral fibre?",
   "options": {
    "A": "Asbestos",
    "B": "Polyester",
    "C": "Nylon",
-   "D": "Silk SO/DFS/TOXI/25/9/31-B"
+   "D": "Silk"
   },
   "answer": "A",
   "answer_text": null,
@@ -1345,12 +1340,12 @@
   "paper": "Sci-Offic-Toxi-GS-Directr-01-2025",
   "q_no": 47,
   "context": null,
-  "question": "Which of the following explosives is\nalso known as plastic explosive?",
+  "question": "Which of the following explosives is also known as plastic explosive?",
   "options": {
    "A": "TNT",
    "B": "PETN",
    "C": "Tetryl",
-   "D": "RDX"
+   "D": "DRDX"
   },
   "answer": "D",
   "answer_text": null,
@@ -1374,7 +1369,7 @@
   "paper": "Sci-Offic-Toxi-GS-Directr-01-2025",
   "q_no": 48,
   "context": null,
-  "question": "Which of the following Acts was\nrepealed by the NDPS Act, 1985?",
+  "question": "Which of the following Acts was repealed by the NDPS Act, 1985?",
   "options": {
    "A": "The Drugs and Cosmetics Act, 1940",
    "B": "The Drugs and Magic Remedies Act, 1954",
@@ -1403,7 +1398,7 @@
   "paper": "Sci-Offic-Toxi-GS-Directr-01-2025",
   "q_no": 49,
   "context": null,
-  "question": "How much quantity of opium\nseizure (in repeat offence) would\nattract imposition of death penalty?",
+  "question": "How much quantity of opium seizure (in repeat offence) would attract imposition of death penalty?",
   "options": {
    "A": "1 kg",
    "B": "5 kg",
@@ -1432,7 +1427,7 @@
   "paper": "Sci-Offic-Toxi-GS-Directr-01-2025",
   "q_no": 50,
   "context": null,
-  "question": "Which of the following chemicals is\nused for the manufacturing of\nmethaqualone?",
+  "question": "Which of the following chemicals is used for the manufacturing of methaqualone?",
   "options": {
    "A": "Acetic anhydride",
    "B": "N-acetylanthranilic acid",
@@ -1461,7 +1456,7 @@
   "paper": "Sci-Offic-Toxi-GS-Directr-01-2025",
   "q_no": 51,
   "context": null,
-  "question": "Choose the correct alternative from\nthe options provided below to\ncomplete the following sentence :\n'The elephant in the room'\nmeans",
+  "question": "Choose the correct alternative from the options provided below to complete the following sentence : 'The elephant in the room' means",
   "options": {
    "A": "someone who is noticeable",
    "B": "someone who looks like an elephant",
@@ -1548,12 +1543,12 @@
   "paper": "Sci-Offic-Toxi-GS-Directr-01-2025",
   "q_no": 54,
   "context": null,
-  "question": "Select the correct sentence from the\nfollowing options.",
+  "question": "Select the correct sentence from the following options.",
   "options": {
    "A": "Ten pounds is a lot of money.",
    "B": "Ten pounds have a lot of money.",
    "C": "Ten pounds were a lot of money.",
-   "D": "Ten pound are a lot of money. SO/DFS/TOXI/25/9/31-B 8"
+   "D": "Ten pound are a lot of money."
   },
   "answer": "A",
   "answer_text": null,
@@ -1577,12 +1572,12 @@
   "paper": "Sci-Offic-Toxi-GS-Directr-01-2025",
   "q_no": 55,
   "context": null,
-  "question": "Find the odd one out from the\nfollowing.\nALess gifted\nMore amazing\nHappier\n(DChewiest",
+  "question": "Find the odd one out from the following.",
   "options": {
-   "A": "",
-   "B": "",
-   "C": "",
-   "D": ""
+   "A": "ALess gifted",
+   "B": "More amazing",
+   "C": "Happier",
+   "D": "Chewiest"
   },
   "answer": "D",
   "answer_text": null,
@@ -1595,13 +1590,8 @@
   "subject": "",
   "topic": "",
   "subtopic": "",
-  "flags": [
-   "options_incomplete",
-   "options_repeat"
-  ],
-  "images": [
-   "images/APSC-Forensic-Scientific-Officer-2025-Sci-Offic-Toxi-GS-Directr-01-2025/q055.webp"
-  ],
+  "flags": [],
+  "images": [],
   "in_site": true
  },
  {
@@ -1611,7 +1601,7 @@
   "paper": "Sci-Offic-Toxi-GS-Directr-01-2025",
   "q_no": 56,
   "context": null,
-  "question": "Pick out the compound sentence\nfrom the following options.",
+  "question": "Pick out the compound sentence from the following options.",
   "options": {
    "A": "They asked him how he received the wound, but he refused to answer.",
    "B": "Whenever he heard the question, the old man who lived in that house, answered that the earth is flat.",
@@ -1640,13 +1630,8 @@
   "paper": "Sci-Offic-Toxi-GS-Directr-01-2025",
   "q_no": 57,
   "context": null,
-  "question": "Select the proper preposition that\nbest complements the sentence.\nWhich flight is the General travelling\n?\nupon Bin\non\tD by",
-  "options": {
-   "A": "",
-   "B": "",
-   "C": "",
-   "D": ""
-  },
+  "question": "Select the proper preposition that best complements the sentence. Which flight is the General travelling ?\n(A) upon Bin ) on D by",
+  "options": {},
   "answer": "C",
   "answer_text": null,
   "answer_note": null,
@@ -1659,8 +1644,7 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete",
-   "options_repeat"
+   "options_incomplete"
   ],
   "images": [
    "images/APSC-Forensic-Scientific-Officer-2025-Sci-Offic-Toxi-GS-Directr-01-2025/q057.webp"
@@ -1674,13 +1658,8 @@
   "paper": "Sci-Offic-Toxi-GS-Directr-01-2025",
   "q_no": 58,
   "context": null,
-  "question": "Identify the feminine form of Hart'.\nRoe\tBEwe\nHartana(Hartess",
-  "options": {
-   "A": "",
-   "B": "",
-   "C": "",
-   "D": ""
-  },
+  "question": "Identify the feminine form of Hart'.\nA) Roe BEwe Hartana( Hartess",
+  "options": {},
   "answer": "A",
   "answer_text": null,
   "answer_note": null,
@@ -1693,8 +1672,7 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete",
-   "options_repeat"
+   "options_incomplete"
   ],
   "images": [
    "images/APSC-Forensic-Scientific-Officer-2025-Sci-Offic-Toxi-GS-Directr-01-2025/q058.webp"
@@ -1737,7 +1715,7 @@
   "paper": "Sci-Offic-Toxi-GS-Directr-01-2025",
   "q_no": 60,
   "context": null,
-  "question": "Select the correct form of the verb to\ncomplete the sentence.\nIf I had known he was in hospital,\nI __(go) to visit him.",
+  "question": "Select the correct form of the verb to complete the sentence. If I had known he was in hospital, I __(go) to visit him.",
   "options": {
    "A": "would go",
    "B": "went",
@@ -1766,7 +1744,7 @@
   "paper": "Sci-Offic-Toxi-GS-Directr-01-2025",
   "q_no": 61,
   "context": null,
-  "question": "One of the following sentences is\ngrammatically wrong. Identify it.",
+  "question": "One of the following sentences is grammatically wrong. Identify it.",
   "options": {
    "A": "Those scissors belong to me.",
    "B": "A lot of work has still to be done.",
@@ -1795,12 +1773,12 @@
   "paper": "Sci-Offic-Toxi-GS-Directr-01-2025",
   "q_no": 62,
   "context": null,
-  "question": "Pick out the correct passive form of\nthe following sentence.\nThe Romans expected to conquer\nCarthage.",
+  "question": "Pick out the correct passive form of the following sentence. The Romans expected to conquer Carthage.",
   "options": {
    "A": "They expect the Romans to conquer Carthage.",
    "B": "To conquer Carthage the Romans expected.",
    "C": "They were expected by the Romans to conquer Carthage.",
-   "D": "It was expected by the Romans Carthage. SO/DFS/TOXI/25/9/31-B"
+   "D": "It was expected by the Romans Carthage."
   },
   "answer": "D",
   "answer_text": null,
@@ -1824,12 +1802,12 @@
   "paper": "Sci-Offic-Toxi-GS-Directr-01-2025",
   "q_no": 63,
   "context": null,
-  "question": "Identify the correct preposition\nwhich complements the sentence\ngiven below.\nmy opinion all those sites\nshould be made green-field sites.\nAccording to\nBIn\nAbout\nDOver",
+  "question": "Identify the correct preposition which complements the sentence given below. my opinion all those sites should be made green-field sites.",
   "options": {
-   "A": "",
-   "B": "",
-   "C": "",
-   "D": ""
+   "A": "According to",
+   "B": "BIn",
+   "C": "About",
+   "D": "DOver"
   },
   "answer": "B",
   "answer_text": null,
@@ -1842,13 +1820,8 @@
   "subject": "",
   "topic": "",
   "subtopic": "",
-  "flags": [
-   "options_incomplete",
-   "options_repeat"
-  ],
-  "images": [
-   "images/APSC-Forensic-Scientific-Officer-2025-Sci-Offic-Toxi-GS-Directr-01-2025/q063.webp"
-  ],
+  "flags": [],
+  "images": [],
   "in_site": true
  },
  {
@@ -1858,12 +1831,12 @@
   "paper": "Sci-Offic-Toxi-GS-Directr-01-2025",
   "q_no": 64,
   "context": null,
-  "question": "Pick out the word which is\nsynonymous with novelty'\nA)Fiction\nPathetic\nNew\n(DHonest",
+  "question": "Pick out the word which is synonymous with novelty'",
   "options": {
-   "A": "",
-   "B": "",
-   "C": "",
-   "D": ""
+   "A": "Fiction",
+   "B": "Pathetic",
+   "C": "New",
+   "D": "Honest"
   },
   "answer": "C",
   "answer_text": null,
@@ -1876,13 +1849,8 @@
   "subject": "",
   "topic": "",
   "subtopic": "",
-  "flags": [
-   "options_incomplete",
-   "options_repeat"
-  ],
-  "images": [
-   "images/APSC-Forensic-Scientific-Officer-2025-Sci-Offic-Toxi-GS-Directr-01-2025/q064.webp"
-  ],
+  "flags": [],
+  "images": [],
   "in_site": true
  },
  {
@@ -1892,12 +1860,12 @@
   "paper": "Sci-Offic-Toxi-GS-Directr-01-2025",
   "q_no": 65,
   "context": null,
-  "question": "Fill in the blank with the correct",
+  "question": "Fill in the blank with the correct determiner.",
   "options": {
-   "A": "determiner.",
-   "B": "She plays tennis __ mornings.",
-   "C": "most any",
-   "D": "each on"
+   "A": "She plays tennis __ mornings.",
+   "B": "most any",
+   "C": "each",
+   "D": "on"
   },
   "answer": "A",
   "answer_text": null,
@@ -1921,7 +1889,7 @@
   "paper": "Sci-Offic-Toxi-GS-Directr-01-2025",
   "q_no": 66,
   "context": null,
-  "question": "Choose the correct option that\ncomplements the comparison.\nContended : Joy : Imperceptible :",
+  "question": "Choose the correct option that complements the comparison.\nContended : Joy : Imperceptible :",
   "options": {
    "A": "Subtleness",
    "B": "Noticeable",
@@ -1950,7 +1918,7 @@
   "paper": "Sci-Offic-Toxi-GS-Directr-01-2025",
   "q_no": 67,
   "context": null,
-  "question": "Which of the following is not a\ncomponent of the fiscal deficit?",
+  "question": "Which of the following is not a component of the fiscal deficit?",
   "options": {
    "A": "Capital expenditure",
    "B": "Revenue expenditure",
@@ -1979,11 +1947,11 @@
   "paper": "Sci-Offic-Toxi-GS-Directr-01-2025",
   "q_no": 68,
   "context": null,
-  "question": "Consider the following pairs :\n(i) Chinook : USA\n(ii) Foehn : Switzerland\n(iiiSirocco : Italy\nivBora : Canada\nWhich of the above pairs are\ncorrectly matched?",
+  "question": "Consider the following pairs :\n(i) Chinook : USA\n(ii) Foehn : Switzerland\n(iiiSirocco : Italy\nivBora : Canada\nWhich of the above pairs are correctly matched?",
   "options": {
-   "A": "(i) and (iv) only",
-   "B": "(i),(ii)ad(ivonly",
-   "C": "(i),ii) and iii) only",
+   "A": "i) and (iv) only",
+   "B": "i),(ii)ad(ivonly",
+   "C": "i),ii) and iii) only",
    "D": "(i), (ii), (iii) and (iv)"
   },
   "answer": "C",
@@ -2008,12 +1976,12 @@
   "paper": "Sci-Offic-Toxi-GS-Directr-01-2025",
   "q_no": 69,
   "context": null,
-  "question": "Consider the following rivers in\nAssam :\n(i) Manas\nii) Beki\n(ii) Sankosh\niJia Bharali\nSO/DFS/TOXI/25/9/31-B\t10\nWhich of the above rivers flow into\nAssam from Bhutan?",
+  "question": "Consider the following rivers in Assam :\n(i) Manas\nii) Beki\n(ii) Sankosh\niJia Bharali\nWhich of the above rivers flow into Assam from Bhutan?",
   "options": {
-   "A": "(i) and (ii) only",
-   "B": "(i)(ii)andiii)only",
-   "C": "(ii and v) only",
-   "D": "(i),(ii), (iii) and (iv)"
+   "A": "i) and (ii) only",
+   "B": "i)(ii)andiii)only",
+   "C": "ii and v) only",
+   "D": "i),(ii), (iii) and (iv)"
   },
   "answer": "B",
   "answer_text": null,
@@ -2037,12 +2005,12 @@
   "paper": "Sci-Offic-Toxi-GS-Directr-01-2025",
   "q_no": 70,
   "context": null,
-  "question": "Cultural eutrophication is which\ntype of pollution?\nNoise pollution\nir pollution\nSoil pollution\nAquatic ecosystem pollution",
+  "question": "Cultural eutrophication is which type of pollution?",
   "options": {
-   "A": "",
-   "B": "",
-   "C": "",
-   "D": ""
+   "A": "Noise pollution",
+   "B": "ir pollution",
+   "C": "Soil pollution",
+   "D": "Aquatic ecosystem pollution"
   },
   "answer": "D",
   "answer_text": null,
@@ -2055,13 +2023,8 @@
   "subject": "",
   "topic": "",
   "subtopic": "",
-  "flags": [
-   "options_incomplete",
-   "options_repeat"
-  ],
-  "images": [
-   "images/APSC-Forensic-Scientific-Officer-2025-Sci-Offic-Toxi-GS-Directr-01-2025/q070.webp"
-  ],
+  "flags": [],
+  "images": [],
   "in_site": true
  },
  {
@@ -2071,7 +2034,7 @@
   "paper": "Sci-Offic-Toxi-GS-Directr-01-2025",
   "q_no": 71,
   "context": null,
-  "question": "Which among the following is one of\nthe primary purposes of introducing\n'Robotic Mules' in the Indian Army?",
+  "question": "Which among the following is one of the primary purposes of introducing 'Robotic Mules' in the Indian Army?",
   "options": {
    "A": "For medical evacuation",
    "B": "To enhance surveillance and reconnaissance",
@@ -2100,7 +2063,7 @@
   "paper": "Sci-Offic-Toxi-GS-Directr-01-2025",
   "q_no": 72,
   "context": null,
-  "question": "The application of machine learning\nmethods to large databases is called",
+  "question": "The application of machine learning methods to large databases is called",
   "options": {
    "A": "data mining",
    "B": "artificial intelligence",
@@ -2129,11 +2092,11 @@
   "paper": "Sci-Offic-Toxi-GS-Directr-01-2025",
   "q_no": 73,
   "context": null,
-  "question": "The State Cabinet of Assam has\nrecently approved Sikhna Jwhwlao\nNational Park as Assam's eighth\nNational Park. Consider the\nfollowing statements regarding the\nPark :\n(i) It spreads over Kokrajhar and\nChirang.\n(ii) It spreads over Kokrajhar,\nUdalguri and Baksa.\n(iii) No land allowed under the\nScheduled Tribes and Other\nTraditional Forest Dwellers\n(Recognition of Forest Rights)\nAct, 2006 (FRA) shall be\nincluded in the proposed\nNational Park.\n(iv) The western boundary of the\npark shall share boundary with\nRaimona National Park.\nWhich of the above statements are\ncorrect?",
+  "question": "The State Cabinet of Assam has recently approved Sikhna Jwhwlao National Park as Assam's eighth National Park. Consider the following statements regarding the Park :\n(i) It spreads over Kokrajhar and Chirang.\n(ii) It spreads over Kokrajhar, Udalguri and Baksa.\n(iii) No land allowed under the Scheduled Tribes and Other Traditional Forest Dwellers (Recognition of Forest Rights) Act, 2006 (FRA) shall be included in the proposed National Park.\n(iv) The western boundary of the park shall share boundary with Raimona National Park.\nWhich of the above statements are correct?",
   "options": {
-   "A": "(i) and (ii) only",
-   "B": "(i),(iii) and v) only",
-   "C": "(ii),(ii) and (iv) only",
+   "A": "i) and (ii) only",
+   "B": "i),(iii) and v) only",
+   "C": "ii),(ii) and (iv) only",
    "D": "All the statements are correct"
   },
   "answer": "B",
@@ -2158,12 +2121,12 @@
   "paper": "Sci-Offic-Toxi-GS-Directr-01-2025",
   "q_no": 74,
   "context": null,
-  "question": "Which of the following are not\nincluded in the Assam Budget 2025-\n26 as Flagship Schemes under\nAstadash Mukutar Unnoyonee\nMala?\n(i) Provincialization of colleges\n(ii) Orunodoi 3·0\n(iii) Creating growth corridors\n(iv) Implementation of the Clause 6\nof Assam Accord\nSO/DFS/TOXI/25/9/31-B\nSelect the correct answer using the\ncodes given below :",
+  "question": "Which of the following are not included in the Assam Budget 2025- 26 as Flagship Schemes under Astadash Mukutar Unnoyonee Mala?\n(i) Provincialization of colleges\n(ii) Orunodoi 3·0\n(iii) Creating growth corridors\n(iv) Implementation of the Clause 6 of Assam Accord\nSelect the correct answer using the\ncodes given below :",
   "options": {
    "A": "(i) and (iii) only",
-   "B": "(i), (ii) and (iii) only",
-   "C": "(iii) and iv) only",
-   "D": "(i), (ii), (iii) and (iv)"
+   "B": "i), (ii) and (iii) only",
+   "C": "iii) and iv) only",
+   "D": "i), (ii), (iii) and (iv)"
   },
   "answer": "A",
   "answer_text": null,
@@ -2187,11 +2150,11 @@
   "paper": "Sci-Offic-Toxi-GS-Directr-01-2025",
   "q_no": 75,
   "context": null,
-  "question": "Consider the following statements\nregarding the Unified Payments\nInterface (UPI) :\n(i) UPI allows both online and\noffline money transfer between\ntwo bank accounts.\n(ii) Currently, UPI is operational in\neight countries, viz., UAE,\nSingapore, Bhutan, Nepal,\nSri Lanka, France, Mauritius\nand Russia.\n(iii)The National Payments Corpora-\ntion of India (NPCI) was establi-\nshed under the Payment and\nSettlement Systems Act, 2007.\n(iv) The Fintech companies involved\nin UPI-based services in India\ngenerally require direct authori-\nzation and licensing from the\nReserve Bank of India (RBI).\nWhich of the above statements is/\nare not correct?",
+  "question": "Consider the following statements regarding the Unified Payments Interface (UPI) :\n(i) UPI allows both online and offline money transfer between two bank accounts.\n(ii) Currently, UPI is operational in eight countries, viz., UAE, Singapore, Bhutan, Nepal, Sri Lanka, France, Mauritius and Russia.\n(iii)The National Payments Corporation of India (NPCI) was establi-shed under the Payment and Settlement Systems Act, 2007.\n(iv) The Fintech companies involved in UPI-based services in India generally require direct authori-zation and licensing from the Reserve Bank of India (RBI).\nWhich of the above statements is/ are not correct?",
   "options": {
    "A": "(i)",
    "B": "iionly",
-   "C": "(ii) and (iii)",
+   "C": "ii) and (iii)",
    "D": "(iii) and (iv)"
   },
   "answer": "B",
@@ -2216,12 +2179,12 @@
   "paper": "Sci-Offic-Toxi-GS-Directr-01-2025",
   "q_no": 76,
   "context": null,
-  "question": "A number of iconic items of Assam\nwere awarded the Geographical\nIndication (GI) tag. Which of the\nfollowing items are included in\nthe list?\n(i) Assam Japi and Bihu Dhol\n(ii) Sarthebari Metal Craft and\nAsharikandi Terracotta Craft\n(ii) Traditional items like Bodo\nDokhona, Bodo Eri silk and\nBodo Jwmgra\n(iv) Mishing Handloom Products\nSelect the correct answer using the\ncodes given below.",
+  "question": "A number of iconic items of Assam were awarded the Geographical Indication (GI) tag. Which of the following items are included in the list?\n(i) Assam Japi and Bihu Dhol\n(ii) Sarthebari Metal Craft and Asharikandi Terracotta Craft\n(ii) Traditional items like Bodo Dokhona, Bodo Eri silk and Bodo Jwmgra\n(iv) Mishing Handloom Products\nSelect the correct answer using the\ncodes given below.",
   "options": {
-   "A": "(i) andii) only",
-   "B": "(ii) and (iii only",
-   "C": "(i) and (ii) only",
-   "D": "(i)(ii),(iii and v)"
+   "A": "i) andii) only",
+   "B": "ii) and (iii only",
+   "C": "i) and (ii) only",
+   "D": "i)(ii),(iii and v)"
   },
   "answer": "D",
   "answer_text": null,
@@ -2245,7 +2208,7 @@
   "paper": "Sci-Offic-Toxi-GS-Directr-01-2025",
   "q_no": 77,
   "context": null,
-  "question": "Which one of the following\nterritories was not affected by the\nRevolt of 1857?",
+  "question": "Which one of the following territories was not affected by the Revolt of 1857?",
   "options": {
    "A": "Jhansi",
    "B": "Chittor",
@@ -2274,12 +2237,12 @@
   "paper": "Sci-Offic-Toxi-GS-Directr-01-2025",
   "q_no": 78,
   "context": null,
-  "question": "As per the Indian Independence Act\nof 1947, the Constituent Assembly\nwas also made a legislative body.\nWhenever the Assembly met as the\nconstituent body, it was chaired by\nDr. Rajendra Prasad and when the\nlegislative body met, it was chaired by",
+  "question": "As per the Indian Independence Act of 1947, the Constituent Assembly was also made a legislative body. Whenever the Assembly met as the constituent body, it was chaired by Dr. Rajendra Prasad and when the legislative body met, it was chaired by",
   "options": {
    "A": "Dr. B. R. Ambedkar",
    "B": "J. B. Kripalani",
    "C": "G. V. Mavalankar",
-   "D": "DA. V. Thakkar SO/DFS/TOXI/25/9/31-B 12"
+   "D": "DA. V. Thakkar"
   },
   "answer": "A",
   "answer_text": null,
@@ -2303,11 +2266,11 @@
   "paper": "Sci-Offic-Toxi-GS-Directr-01-2025",
   "q_no": 79,
   "context": null,
-  "question": "Consider the following statements in\nrespect of the book, Rajatarangini:\n(i) The author of the book is\nKalhana.\n(ii) The book was written in\nSanskrit.\n(iii) The book gives an account of\nthe History of Kashmir.\n(iv) The book was written in the\n12th Century AD.\nIdentify the correct statement(s)\nusing the codes given below.",
+  "question": "Consider the following statements in respect of the book, Rajatarangini:\n(i) The author of the book is Kalhana.\n(ii) The book was written in Sanskrit.\n(iii) The book gives an account of the History of Kashmir.\n(iv) The book was written in the 12th Century AD. Identify the correct statement(s) using the codes given below.",
   "options": {
-   "A": "(i) only",
-   "B": "(i) and (ii)",
-   "C": "(i),(ii) and (iii",
+   "A": "i) only",
+   "B": "i) and (ii)",
+   "C": "i),(ii) and (iii",
    "D": "All the statements are correct"
   },
   "answer": "D",
@@ -2332,12 +2295,12 @@
   "paper": "Sci-Offic-Toxi-GS-Directr-01-2025",
   "q_no": 80,
   "context": null,
-  "question": "Which of the following sites of India\nis inscribed as India's 43rd entry\ninto UNESCO World Heritage list?\nKakatiya Rudreshwara\n(Ramappa) Temple\nSacred ensembles of the\nHoysalas\nMudumal Megalithic Menhirs\nCharaideo\tMoidams—the\nMound-Burial System of the\nAhom Dynasty",
+  "question": "Which of the following sites of India is inscribed as India's 43rd entry into UNESCO World Heritage list?",
   "options": {
-   "A": "",
-   "B": "",
-   "C": "",
-   "D": ""
+   "A": "Kakatiya Rudreshwara (Ramappa) Temple",
+   "B": "Sacred ensembles of the Hoysalas",
+   "C": "Mudumal Megalithic Menhirs",
+   "D": "Charaideo Moidams—the Mound-Burial System of the Ahom Dynasty"
   },
   "answer": "D",
   "answer_text": null,
@@ -2350,13 +2313,8 @@
   "subject": "",
   "topic": "",
   "subtopic": "",
-  "flags": [
-   "options_incomplete",
-   "options_repeat"
-  ],
-  "images": [
-   "images/APSC-Forensic-Scientific-Officer-2025-Sci-Offic-Toxi-GS-Directr-01-2025/q080.webp"
-  ],
+  "flags": [],
+  "images": [],
   "in_site": true
  },
  {
@@ -2366,7 +2324,7 @@
   "paper": "Sci-Offic-Toxi-GS-Directr-01-2025",
   "q_no": 81,
   "context": null,
-  "question": "Recently a Neolithic Habitation site\nhas been found in Assam, which\ndates back over 2700 years. It is\nknown for the discovery of double-\nshouldered celts and cord-marked\npottery which indicate Eastern\nAsiatic Neolithic cultural affinities, a\nfirst for India. The site is located at",
+  "question": "Recently a Neolithic Habitation site has been found in Assam, which dates back over 2700 years. It is known for the discovery of double-shouldered celts and cord-marked pottery which indicate Eastern Asiatic Neolithic cultural affinities, a first for India. The site is located at",
   "options": {
    "A": "Harlongkururti village of Boragoan near Kamrup, Nagaon",
    "B": "Daojali Hading, Dima Hasao",
@@ -2395,7 +2353,7 @@
   "paper": "Sci-Offic-Toxi-GS-Directr-01-2025",
   "q_no": 82,
   "context": null,
-  "question": "Which State of the Union of India\nhas implemented the first-ever\nsatellite tagging of Ganges River\nDolphins?",
+  "question": "Which State of the Union of India has implemented the first-ever satellite tagging of Ganges River Dolphins?",
   "options": {
    "A": "Uttar Pradesh",
    "B": "West Bengal",
@@ -2424,11 +2382,11 @@
   "paper": "Sci-Offic-Toxi-GS-Directr-01-2025",
   "q_no": 83,
   "context": null,
-  "question": "With reference to the Tea Board\nin India, consider the following\no$\tstatements :\n(i) The Tea Board is a non-\nstatutory body.\n(ii) It is a regulatory body attached\nto the Ministry of Agriculture.\n(iii)The head office of the Tea Board\nis situated in Guwahati.\n(iv) The Board has five overseas\noffices at London, Dubai,\nMoscow, Hamburg and New\nYork.\nIdentify the incorrect statements\nusing the codes given below.",
+  "question": "With reference to the Tea Board in India, consider the following o$ statements :\n(i) The Tea Board is a non-statutory body.\n(ii) It is a regulatory body attached to the Ministry of Agriculture.\n(iii)The head office of the Tea Board is situated in Guwahati.",
   "options": {
-   "A": "(i) and (ii)",
-   "B": "(ii and (iv)",
-   "C": "iii) and (iv)",
+   "A": "iv) The Board has five overseas offices at London, Dubai, Moscow, Hamburg and New York. Identify the incorrect statements using the codes given below.",
+   "B": "(i) and (ii)",
+   "C": "ii and (iv) iii) and (iv)",
    "D": "All the statements are incorrect"
   },
   "answer": "D",
@@ -2443,7 +2401,8 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "symbols"
+   "symbols",
+   "match_unverified"
   ],
   "images": [
    "images/APSC-Forensic-Scientific-Officer-2025-Sci-Offic-Toxi-GS-Directr-01-2025/q083.webp"
@@ -2457,12 +2416,12 @@
   "paper": "Sci-Offic-Toxi-GS-Directr-01-2025",
   "q_no": 84,
   "context": null,
-  "question": "A solenoid has a self-inductance of\nL henry. If the number of turns are\ndoubled (keeping other parameters\nunchanged), its self-inductance",
+  "question": "A solenoid has a self-inductance of L henry. If the number of turns are doubled (keeping other parameters unchanged), its self-inductance",
   "options": {
    "A": "becomes 4L henry L",
    "B": "becomes $\\sqrt2 }$ henry",
    "C": "becomes √2L henry",
-   "D": "remains the same SO/DFS/TOXI/25/9/31-B"
+   "D": "remains the same"
   },
   "answer": "A",
   "answer_text": null,
@@ -2491,11 +2450,11 @@
   "paper": "Sci-Offic-Toxi-GS-Directr-01-2025",
   "q_no": 85,
   "context": null,
-  "question": "In an electromagnetic wave, the\nelectric and the magnetic fields\nare 100V/m and 0·365A/m. The\nmaximum rate of energy flow is",
+  "question": "In an electromagnetic wave, the electric and the magnetic fields are 100V/m and 0·365A/m. The maximum rate of energy flow is",
   "options": {
    "A": "3·65 W/m2",
    "B": "18·25 W/m2",
-   "C": "36. 5 W/m2",
+   "C": "36.5 W/m2",
    "D": "73·0 W/m2"
   },
   "answer": "C",
@@ -2520,7 +2479,7 @@
   "paper": "Sci-Offic-Toxi-GS-Directr-01-2025",
   "q_no": 86,
   "context": null,
-  "question": "Stars S1 and S2 emit maximum\nenergy at wavelengths 5000 Å and\n50 µm respectively. If the surface\ntemperature of S1 is 6000 K, then\nthe surface temperature of S2 is",
+  "question": "Stars S1 and S2 emit maximum energy at wavelengths 5000 Å and 50 µm respectively. If the surface temperature of S1 is 6000 K, then the surface temperature of S2 is",
   "options": {
    "A": "100 K",
    "B": "60 K",
@@ -2541,9 +2500,7 @@
   "flags": [
    "symbols"
   ],
-  "images": [
-   "images/APSC-Forensic-Scientific-Officer-2025-Sci-Offic-Toxi-GS-Directr-01-2025/q086.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -2553,12 +2510,12 @@
   "paper": "Sci-Offic-Toxi-GS-Directr-01-2025",
   "q_no": 87,
   "context": null,
-  "question": "A system consists of 3 particles\neach of mass m located at (1, 1),\n(,) and (3,3) respectively. The\ncoordinates of their centre of mass\nare\n(2,1)\t(1,2)\n(2,2)\t(3, 2)",
+  "question": "A system consists of 3 particles each of mass m located at (1, 1), (,) and (3,3) respectively. The",
   "options": {
-   "A": "",
-   "B": "",
-   "C": "",
-   "D": ""
+   "A": "coordinates of their centre of mass",
+   "B": "are",
+   "C": "(2,1) (1,2)",
+   "D": "2,2) (3, 2)"
   },
   "answer": "C",
   "answer_text": null,
@@ -2571,13 +2528,8 @@
   "subject": "",
   "topic": "",
   "subtopic": "",
-  "flags": [
-   "options_incomplete",
-   "options_repeat"
-  ],
-  "images": [
-   "images/APSC-Forensic-Scientific-Officer-2025-Sci-Offic-Toxi-GS-Directr-01-2025/q087.webp"
-  ],
+  "flags": [],
+  "images": [],
   "in_site": true
  },
  {
@@ -2587,12 +2539,12 @@
   "paper": "Sci-Offic-Toxi-GS-Directr-01-2025",
   "q_no": 88,
   "context": null,
-  "question": "For a given reaction,\nZnO + X +heat−→ Zn + XO\nthe element represented by X is\nused industrially to reduce ZnO to\nZn. The element is\nAg\tB Cu\nH\tC",
+  "question": "For a given reaction, ZnO + X +heat−→ Zn + XO the element represented by X is used industrially to reduce ZnO to",
   "options": {
-   "A": "",
-   "B": "",
-   "C": "",
-   "D": ""
+   "A": "Zn. The element is",
+   "B": "Ag B Cu",
+   "C": "H",
+   "D": "C"
   },
   "answer": "D",
   "answer_text": null,
@@ -2606,13 +2558,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete",
-   "options_repeat",
    "symbols"
   ],
-  "images": [
-   "images/APSC-Forensic-Scientific-Officer-2025-Sci-Offic-Toxi-GS-Directr-01-2025/q088.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -2622,9 +2570,9 @@
   "paper": "Sci-Offic-Toxi-GS-Directr-01-2025",
   "q_no": 89,
   "context": null,
-  "question": "Which hormone regulates the water\nbalance in the human body?",
+  "question": "Which hormone regulates the water balance in the human body?",
   "options": {
-   "A": "DH",
+   "A": "ADH",
    "B": "Thyroid",
    "C": "Oxytocin",
    "D": "Insulin"
@@ -2651,7 +2599,7 @@
   "paper": "Sci-Offic-Toxi-GS-Directr-01-2025",
   "q_no": 90,
   "context": null,
-  "question": "The angle between the lines x = 2\nand y = -x + 4 is",
+  "question": "The angle between the lines x = 2 and y = -x + 4 is",
   "options": {
    "A": "45°",
    "B": "60°",
@@ -2672,9 +2620,7 @@
   "flags": [
    "math"
   ],
-  "images": [
-   "images/APSC-Forensic-Scientific-Officer-2025-Sci-Offic-Toxi-GS-Directr-01-2025/q090.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -2684,13 +2630,8 @@
   "paper": "Sci-Offic-Toxi-GS-Directr-01-2025",
   "q_no": 91,
   "context": null,
-  "question": "A bag contains 5 red, 3 white and\n2 black balls. If a ball is picked at\nrandom, then the probability that it\nis red, is\n1\t1",
-  "options": {
-   "A": "",
-   "B": "5",
-   "C": "10",
-   "D": ""
-  },
+  "question": "A bag contains 5 red, 3 white and 2 black balls. If a ball is picked at random, then the probability that it is red, is 1 1\n(A) 8 : (B) 5 3 (D)\n(C) 10",
+  "options": {},
   "answer": "D",
   "answer_text": null,
   "answer_note": null,
@@ -2703,8 +2644,7 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete",
-   "options_repeat"
+   "options_incomplete"
   ],
   "images": [
    "images/APSC-Forensic-Scientific-Officer-2025-Sci-Offic-Toxi-GS-Directr-01-2025/q091.webp"
@@ -2723,7 +2663,7 @@
    "A": "single-stranded RNA as their genetic material",
    "B": "single-stranded DNA as their genetic material",
    "C": "double-stranded RNA as their genetic material",
-   "D": "double-stranded DNA as their genetic material SO/DFS/TOXI/25/9/31-B 14"
+   "D": "double-stranded DNA as their genetic material"
   },
   "answer": "D",
   "answer_text": null,
@@ -2747,7 +2687,7 @@
   "paper": "Sci-Offic-Toxi-GS-Directr-01-2025",
   "q_no": 93,
   "context": null,
-  "question": "Which of the following organs and\nstructures is/are differentiated\nduring the first month of human\npregnancy?",
+  "question": "Which of the following organs and structures is/are differentiated during the first month of human pregnancy?",
   "options": {
    "A": "Heart",
    "B": "Neural tube",
@@ -2776,7 +2716,7 @@
   "paper": "Sci-Offic-Toxi-GS-Directr-01-2025",
   "q_no": 94,
   "context": null,
-  "question": "The normal range of pH value of\nhuman blood is",
+  "question": "The normal range of pH value of human blood is",
   "options": {
    "A": "4·15 to 4·35",
    "B": "4·85 to 4·95",
@@ -2805,7 +2745,7 @@
   "paper": "Sci-Offic-Toxi-GS-Directr-01-2025",
   "q_no": 95,
   "context": null,
-  "question": "Which acid is commonly used to\nremove ink stains?",
+  "question": "Which acid is commonly used to remove ink stains?",
   "options": {
    "A": "Lactic acid",
    "B": "Ascorbic acid",
@@ -2863,10 +2803,10 @@
   "paper": "Sci-Offic-Toxi-GS-Directr-01-2025",
   "q_no": 97,
   "context": null,
-  "question": "Consider the substances in the list\nbelow :\nParticulate matter (like PM 2. 5\nand PM 10), ground level ozone (O3),\nnitrogen dioxide (NO2) and sulfur\ndioxide (SO2)\nWhich among the following may be\nput in the same list?\n(i) Nitrogen (N2)\n(ii) Oxygen (O2)\n(iii) Carbon monoxide (CO)\nvLead (Pb)\nChoose the correct answer using the\ncodes given below.",
+  "question": "Consider the substances in the list below : Particulate matter (like PM 2.5 and PM 10), ground level ozone (O3), nitrogen dioxide (NO2) and sulfur dioxide (SO2)\nWhich among the following may be put in the same list?\n(i) Nitrogen (N2)\n(ii) Oxygen (O2)\n(iii) Carbon monoxide (CO)\nvLead (Pb)\nChoose the correct answer using the\ncodes given below.",
   "options": {
    "A": "(i) and (ii)",
-   "B": "((ii) and (iii)",
+   "B": "(ii) and (iii)",
    "C": "iii) and (iv)",
    "D": "Only (iv)"
   },
@@ -2892,12 +2832,12 @@
   "paper": "Sci-Offic-Toxi-GS-Directr-01-2025",
   "q_no": 98,
   "context": null,
-  "question": "Find the odd one out of the\nfollowing.",
+  "question": "Find the odd one out of the following.",
   "options": {
    "A": "Mustard",
    "B": "Gram (Chickpea)",
    "C": "Potato",
-   "D": "Groundnut SO/DFS/TOXI/25/9/31-B"
+   "D": "Groundnut"
   },
   "answer": "D",
   "answer_text": null,
@@ -2921,11 +2861,11 @@
   "paper": "Sci-Offic-Toxi-GS-Directr-01-2025",
   "q_no": 99,
   "context": null,
-  "question": "Consider the following statements\nregarding earthquakes :\n(i) The main cause of earthquake\nis the movement of tectonic\nplates of the earth.\n(ii) Minor earthquakes can also\nresult from human activities\nlike dam construction\nmining.\n(iii) Prior to the invention of Richter\nScale, Rossi-Forel Scale and\nModified Mercalli Intensity\n(MMI) Scale were used to gauge\nthe intensity of an earthquake.\n(iv) Presently, Moment Magnitude\n(Mw) Scale is more widely used\nthan the Richter Scale to gauge\nthe intensity of an earthquake.\nIdentify the correct statements\nusing the codes given below.",
+  "question": "Consider the following statements regarding earthquakes :\n(i) The main cause of earthquake is the movement of tectonic plates of the earth.\n(ii) Minor earthquakes can also result from human activities like dam construction mining.\n(iii) Prior to the invention of Richter Scale, Rossi-Forel Scale and Modified Mercalli Intensity (MMI) Scale were used to gauge the intensity of an earthquake.\n(iv) Presently, Moment Magnitude (Mw) Scale is more widely used than the Richter Scale to gauge the intensity of an earthquake.\nIdentify the correct statements using the codes given below.",
   "options": {
-   "A": "(i) only",
-   "B": "(i) and (ii)",
-   "C": "(i), (ii) and (iii)",
+   "A": "i) only",
+   "B": "i) and (ii)",
+   "C": "i), (ii) and (iii)",
    "D": "All the statements are correct"
   },
   "answer": "D",
@@ -2950,12 +2890,12 @@
   "paper": "Sci-Offic-Toxi-GS-Directr-01-2025",
   "q_no": 100,
   "context": null,
-  "question": "Which chromosome in the human\ngenome has the highest number of\ngenes?",
+  "question": "Which chromosome in the human genome has the highest number of genes?\n(A) Chromosome X",
   "options": {
-   "A": "Chromosome X",
-   "B": "Chromosome Y",
-   "C": "Chromosome 1",
-   "D": "Chromosome 10 SEAL SO/DFS/TOXI/25/9/31-B 16 26T-20×4"
+   "A": "Chromosome Y",
+   "B": "Chromosome 1",
+   "C": "Chromosome 10",
+   "D": "SO/DFS/TOXI/25/9/31-B 16 26T-20×4"
   },
   "answer": "C",
   "answer_text": null,
@@ -2968,8 +2908,13 @@
   "subject": "",
   "topic": "",
   "subtopic": "",
-  "flags": [],
-  "images": [],
+  "flags": [
+   "match_unverified"
+  ],
+  "images": [
+   "images/APSC-Forensic-Scientific-Officer-2025-Sci-Offic-Toxi-GS-Directr-01-2025/q100.webp",
+   "images/APSC-Forensic-Scientific-Officer-2025-Sci-Offic-Toxi-GS-Directr-01-2025/q100-1.webp"
+  ],
   "in_site": true
  }
 ]

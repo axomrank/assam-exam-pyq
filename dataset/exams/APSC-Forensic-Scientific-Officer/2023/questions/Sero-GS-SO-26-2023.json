@@ -1,17 +1,75 @@
 [
  {
+  "id": "APSC-Forensic-Scientific-Officer-2023-Sero-GS-SO-26-2023-Q001",
+  "exam": "APSC-Forensic-Scientific-Officer",
+  "cycle": "2023",
+  "paper": "Sero-GS-SO-26-2023",
+  "q_no": 1,
+  "context": null,
+  "question": "Which checkpoint in the cell cycle ensures DNA replication is complete before mitosis begins?",
+  "options": {
+   "A": "G1 checkpoint",
+   "B": "G2 checkpoint",
+   "C": "M checkpoint",
+   "D": "There are no checkpoints"
+  },
+  "answer": "B",
+  "answer_text": null,
+  "answer_note": null,
+  "answer_source": "official_provisional_key",
+  "has_visual": false,
+  "text_source": "ocr",
+  "page": 2,
+  "series": "A",
+  "subject": "",
+  "topic": "",
+  "subtopic": "",
+  "flags": [],
+  "images": [],
+  "in_site": true
+ },
+ {
   "id": "APSC-Forensic-Scientific-Officer-2023-Sero-GS-SO-26-2023-Q002",
   "exam": "APSC-Forensic-Scientific-Officer",
   "cycle": "2023",
   "paper": "Sero-GS-SO-26-2023",
   "q_no": 2,
   "context": null,
-  "question": "In dark-field microscopy, light is\nscattered by the specimen, resulting\nin",
+  "question": "In dark-field microscopy, light is scattered by the specimen, resulting in",
   "options": {
    "A": "a bright background with dark objects",
    "B": "a dark background with bright objects",
    "C": "colored images of the specimen",
    "D": "increased magnification compared to bright field"
+  },
+  "answer": "B",
+  "answer_text": null,
+  "answer_note": null,
+  "answer_source": "official_provisional_key",
+  "has_visual": false,
+  "text_source": "ocr",
+  "page": 2,
+  "series": "A",
+  "subject": "",
+  "topic": "",
+  "subtopic": "",
+  "flags": [],
+  "images": [],
+  "in_site": true
+ },
+ {
+  "id": "APSC-Forensic-Scientific-Officer-2023-Sero-GS-SO-26-2023-Q003",
+  "exam": "APSC-Forensic-Scientific-Officer",
+  "cycle": "2023",
+  "paper": "Sero-GS-SO-26-2023",
+  "q_no": 3,
+  "context": null,
+  "question": "The human leukocyte antigen (HLA) system is a group of genes that code for cell surface proteins that play a vital role in",
+  "options": {
+   "A": "nutrient transport",
+   "B": "immune response and self-recognition",
+   "C": "muscle contraction",
+   "D": "blood clotting"
   },
   "answer": "B",
   "answer_text": null,
@@ -35,12 +93,12 @@
   "paper": "Sero-GS-SO-26-2023",
   "q_no": 4,
   "context": null,
-  "question": "",
+  "question": "The acrosome of the sperm is formed from the",
   "options": {
-   "A": "",
-   "B": "",
-   "C": "",
-   "D": ""
+   "A": "mitochondria",
+   "B": "centrosome",
+   "C": "lysosome",
+   "D": "Golgi bodies"
   },
   "answer": "D",
   "answer_text": null,
@@ -48,18 +106,14 @@
   "answer_source": "official_provisional_key",
   "has_visual": false,
   "text_source": "ocr",
-  "page": 1,
+  "page": 2,
   "series": "A",
   "subject": "",
   "topic": "",
   "subtopic": "",
-  "flags": [
-   "options_incomplete",
-   "options_repeat",
-   "question_short"
-  ],
+  "flags": [],
   "images": [],
-  "in_site": false
+  "in_site": true
  },
  {
   "id": "APSC-Forensic-Scientific-Officer-2023-Sero-GS-SO-26-2023-Q005",
@@ -68,7 +122,7 @@
   "paper": "Sero-GS-SO-26-2023",
   "q_no": 5,
   "context": null,
-  "question": "By which of the following processes\nis the genome of bacteria prevented\nby its endonucleases?",
+  "question": "By which of the following processes is the genome of bacteria prevented by its endonucleases?",
   "options": {
    "A": "Methylation at restriction sites",
    "B": "Immune mechanism",
@@ -97,12 +151,12 @@
   "paper": "Sero-GS-SO-26-2023",
   "q_no": 6,
   "context": null,
-  "question": "No candidate shall be admitted to the Examination Hall/Room 20 minutes after the commencement of the\nexamination.",
+  "question": "Which test is considered as presumptive test for semen?",
   "options": {
-   "A": "",
-   "B": "",
-   "C": "",
-   "D": ""
+   "A": "Lipase",
+   "B": "mylase",
+   "C": "Acid phosphatase (AP)",
+   "D": "Lactate dehydrogenase (LDH)"
   },
   "answer": "C",
   "answer_text": null,
@@ -110,18 +164,13 @@
   "answer_source": "official_provisional_key",
   "has_visual": false,
   "text_source": "ocr",
-  "page": 1,
+  "page": 2,
   "series": "A",
   "subject": "",
   "topic": "",
   "subtopic": "",
-  "flags": [
-   "options_incomplete",
-   "options_repeat"
-  ],
-  "images": [
-   "images/APSC-Forensic-Scientific-Officer-2023-Sero-GS-SO-26-2023/q006.webp"
-  ],
+  "flags": [],
+  "images": [],
   "in_site": true
  },
  {
@@ -131,12 +180,12 @@
   "paper": "Sero-GS-SO-26-2023",
   "q_no": 7,
   "context": null,
-  "question": "No candidate shall leave the Examination Hall/Room without prior permission of the Supervisor/Invigilator. No\ncandidate shall be permitted to hand over his/her Answer-Sheet and leave the Examination Hall/Room before\nexpiry of the full time allotted for each paper.",
+  "question": "Which part of the translational modification of proteins does not occur in the lumen of ER?",
   "options": {
-   "A": "",
-   "B": "",
-   "C": "",
-   "D": ""
+   "A": "Glycosylation",
+   "B": "Ubiquitination",
+   "C": "Conformation folding and formation of quaternary structure",
+   "D": "Formation of disulphide bonds"
   },
   "answer": "B",
   "answer_text": null,
@@ -144,18 +193,13 @@
   "answer_source": "official_provisional_key",
   "has_visual": false,
   "text_source": "ocr",
-  "page": 1,
+  "page": 2,
   "series": "A",
   "subject": "",
   "topic": "",
   "subtopic": "",
-  "flags": [
-   "options_incomplete",
-   "options_repeat"
-  ],
-  "images": [
-   "images/APSC-Forensic-Scientific-Officer-2023-Sero-GS-SO-26-2023/q007.webp"
-  ],
+  "flags": [],
+  "images": [],
   "in_site": true
  },
  {
@@ -165,12 +209,12 @@
   "paper": "Sero-GS-SO-26-2023",
   "q_no": 8,
   "context": null,
-  "question": "No Mobile Phone, Electronic Communication Device, etc., are allowed to be carried inside the Examination\nHall/Room by the candidates. Any Mobile Phone, Electronic Communication Device, etc., found in possession\nof the candidate inside the Examination Hall/Room, even if on off mode, shall be liable for confiscation.",
+  "question": "In a zwitterion, the overall charge of the molecule is",
   "options": {
-   "A": "",
-   "B": "",
-   "C": "",
-   "D": ""
+   "A": "positively charged",
+   "B": "negatively charged",
+   "C": "neutrally charged",
+   "D": "It is not relevant to charge on molecule"
   },
   "answer": "C",
   "answer_text": null,
@@ -178,18 +222,13 @@
   "answer_source": "official_provisional_key",
   "has_visual": false,
   "text_source": "ocr",
-  "page": 1,
+  "page": 3,
   "series": "A",
   "subject": "",
   "topic": "",
   "subtopic": "",
-  "flags": [
-   "options_incomplete",
-   "options_repeat"
-  ],
-  "images": [
-   "images/APSC-Forensic-Scientific-Officer-2023-Sero-GS-SO-26-2023/q008.webp"
-  ],
+  "flags": [],
+  "images": [],
   "in_site": true
  },
  {
@@ -199,12 +238,12 @@
   "paper": "Sero-GS-SO-26-2023",
   "q_no": 9,
   "context": null,
-  "question": "No candidate shall have in his/her possession inside the Examination Hall/Room any book, notebook or loose\npaper, except his/her Admission Certificate and other connected papers permitted by the Commission.",
+  "question": "The Bombay blood group is also known as",
   "options": {
-   "A": "",
-   "B": "",
-   "C": "",
-   "D": ""
+   "A": "hh phenotype",
+   "B": "universal recipient",
+   "C": "positive",
+   "D": "AB positive"
   },
   "answer": "A",
   "answer_text": null,
@@ -212,18 +251,13 @@
   "answer_source": "official_provisional_key",
   "has_visual": false,
   "text_source": "ocr",
-  "page": 1,
+  "page": 3,
   "series": "A",
   "subject": "",
   "topic": "",
   "subtopic": "",
-  "flags": [
-   "options_incomplete",
-   "options_repeat"
-  ],
-  "images": [
-   "images/APSC-Forensic-Scientific-Officer-2023-Sero-GS-SO-26-2023/q009.webp"
-  ],
+  "flags": [],
+  "images": [],
   "in_site": true
  },
  {
@@ -233,12 +267,12 @@
   "paper": "Sero-GS-SO-26-2023",
   "q_no": 10,
   "context": null,
-  "question": "Complete silence must be observed in the Examination Hall/Room. No candidate shall copy from the paper of\nany other candidate, or permit his/her own paper to be copied, or give, or attempt to give, or obtain, or attempt\nto obtain irregular assistance of any kind.",
+  "question": "Adjuvants are added to vaccines to",
   "options": {
-   "A": "",
-   "B": "",
-   "C": "",
-   "D": ""
+   "A": "weaken the antigen",
+   "B": "neutralize toxins",
+   "C": "enhance the immune response to the antigen",
+   "D": "deliver the antigen directly to B lymphocytes"
   },
   "answer": "C",
   "answer_text": null,
@@ -246,18 +280,13 @@
   "answer_source": "official_provisional_key",
   "has_visual": false,
   "text_source": "ocr",
-  "page": 1,
+  "page": 3,
   "series": "A",
   "subject": "",
   "topic": "",
   "subtopic": "",
-  "flags": [
-   "options_incomplete",
-   "options_repeat"
-  ],
-  "images": [
-   "images/APSC-Forensic-Scientific-Officer-2023-Sero-GS-SO-26-2023/q010.webp"
-  ],
+  "flags": [],
+  "images": [],
   "in_site": true
  },
  {
@@ -267,12 +296,12 @@
   "paper": "Sero-GS-SO-26-2023",
   "q_no": 11,
   "context": null,
-  "question": "This Test Booklet can be carried with you after answering the questions in the prescribed Answer-Sheet.",
+  "question": "The ability to differentiate blood group in forensics was established by",
   "options": {
-   "A": "",
-   "B": "",
-   "C": "",
-   "D": ""
+   "A": "Alec Jeffreys",
+   "B": "Karl Landsteiner",
+   "C": "James Marsh",
+   "D": "DMathieu Orfila"
   },
   "answer": "B",
   "answer_text": null,
@@ -280,18 +309,13 @@
   "answer_source": "official_provisional_key",
   "has_visual": false,
   "text_source": "ocr",
-  "page": 1,
+  "page": 3,
   "series": "A",
   "subject": "",
   "topic": "",
   "subtopic": "",
-  "flags": [
-   "options_incomplete",
-   "options_repeat"
-  ],
-  "images": [
-   "images/APSC-Forensic-Scientific-Officer-2023-Sero-GS-SO-26-2023/q011.webp"
-  ],
+  "flags": [],
+  "images": [],
   "in_site": true
  },
  {
@@ -301,7 +325,7 @@
   "paper": "Sero-GS-SO-26-2023",
   "q_no": 12,
   "context": null,
-  "question": "The scope of forensic biology has\nexpanded to include the analysis of",
+  "question": "The scope of forensic biology has expanded to include the analysis of",
   "options": {
    "A": "only blood and hair",
    "B": "fingerprints and fibers",
@@ -330,12 +354,12 @@
   "paper": "Sero-GS-SO-26-2023",
   "q_no": 13,
   "context": null,
-  "question": "No rough work is to be done on the OMR Answer-Sheet. You can do the rough work on the space provided in the\nTest Booklet.\nN.B. : There will be negative marking @ O·25 per 1 (one) mark against each wrong answer.\n/60-A\t[ No. of Questions : 100 (?)\n1. Which checkpoint in the cell cycle\nensures DNA replication is complete\nbefore mitosis begins?\n(A) G1 checkpoint\nG2 checkpoint\n(?) M checkpoint\n(D) There are no checkpoints\n2. In dark-field microscopy, light is\nscattered by the specimen, resulting\nin\n(A) a bright background with dark\nobjects\n(B) a dark background with bright\nobjects\n(C) colored images of the specimen\n(D) increased magnification\ncompared to bright field\n3. The human leukocyte antigen (HLA)\nsystem is a group of genes that code\nfor cell surface proteins that play a\nvital role in\n(?) nutrient transport\n(B) immune response and self-\nrecognition\n(C) muscle contraction\nblood clotting\nSORFSL/SER/24/60-A\t2\n4. The acrosome of the sperm is formed\nfrom the\n(A) mitochondria\ncentrosome\n)lysosome\n(?) Golgi bodies\n5. By which of the following processes\nis the genome of bacteria prevented\nby its endonucleases?\n(A) Methylation at restriction sites\n(B) Immune mechanism\n(C) Nuclease resistant genome\n(D) Are not very effective on\nbacterial genome\n6. Which test is considered as\npresumptive test for semen?\nLipase\n(Amylase\n(C) Acid phosphatase (AP)\n(D)Lactate (D)Lactate dehydrogenase (LDH)\n7. Which part of the translational\nmodification of proteins does not\noccur in the lumen of ER?\n(A) Glycosylation\nUbiquitination\n(C) Conformation folding and\nformation of quaternary\nstructure\n(D) Formation of disulphide bonds\n8. In a zwitterion, the overall charge of\nthe molecule is\n(A) positively charged\n(negatively charged\n(?) neutrally charged\n(D) It is not relevant to charge on\nmolecule\n9. The Bombay blood group is also\nknown as\n(A) hh phenotype\n(B) universal recipient\nB positive\nAB positive\n10. Adjuvants are added to vaccines to\n(A) weaken the antigen\n(neutralize toxins\n(C) enhance the immune response\nto the antigen\n(D) deliver the antigen directly to\nB lymphocytes\n11. The ability to differentiate blood\ngroup in forensics was established\nby\n(A) Alec Jeffreys\nKarl Landsteiner\n(C) James Marsh\nDMathieu Orfila\nSORFSL/SER/24/60-A\n12. The scope of forensic biology has\nexpanded to include the analysis of",
+  "question": "Glycophorin A (GPA) can be used as an antigen for the detection of which body fluid?",
   "options": {
-   "A": "only blood and hair",
-   "B": "fingerprints and fibers",
-   "C": "ballistics and trace evidence",
-   "D": "all biological evidence (DNA, body fluids, tissues)"
+   "A": "Blood",
+   "B": "Semen",
+   "C": "Urine",
+   "D": "Saliva"
   },
   "answer": "A",
   "answer_text": null,
@@ -343,21 +367,13 @@
   "answer_source": "official_provisional_key",
   "has_visual": false,
   "text_source": "ocr",
-  "page": 1,
+  "page": 3,
   "series": "A",
   "subject": "",
   "topic": "",
   "subtopic": "",
-  "flags": [
-   "possibly_merged"
-  ],
-  "images": [
-   "images/APSC-Forensic-Scientific-Officer-2023-Sero-GS-SO-26-2023/q013.webp",
-   "images/APSC-Forensic-Scientific-Officer-2023-Sero-GS-SO-26-2023/q013-1.webp",
-   "images/APSC-Forensic-Scientific-Officer-2023-Sero-GS-SO-26-2023/q013-2.webp",
-   "images/APSC-Forensic-Scientific-Officer-2023-Sero-GS-SO-26-2023/q013-3.webp",
-   "images/APSC-Forensic-Scientific-Officer-2023-Sero-GS-SO-26-2023/q013-4.webp"
-  ],
+  "flags": [],
+  "images": [],
   "in_site": true
  },
  {
@@ -367,7 +383,7 @@
   "paper": "Sero-GS-SO-26-2023",
   "q_no": 14,
   "context": null,
-  "question": "What type of samples can be\ncollected for prostate-specific\nantigen (PSA) testing in forensic\ninvestigations?",
+  "question": "What type of samples can be collected for prostate-specific antigen (PSA) testing in forensic investigations?",
   "options": {
    "A": "Only fresh blood samples",
    "B": "Only saliva samples",
@@ -396,7 +412,7 @@
   "paper": "Sero-GS-SO-26-2023",
   "q_no": 15,
   "context": null,
-  "question": "The active ingredient in cannabis is\nfound in high concentrations in\nwhich part of the plant?",
+  "question": "The active ingredient in cannabis is found in high concentrations in which part of the plant?",
   "options": {
    "A": "Roots",
    "B": "Leaves and flowers",
@@ -425,12 +441,12 @@
   "paper": "Sero-GS-SO-26-2023",
   "q_no": 16,
   "context": null,
-  "question": "The principle behind sterilization in\nan autoclave involves\nchemical denaturation of\nproteins\ndesiccation (drying) of micro-\norganisms\ncoagulation of proteins by high\ntemperature steam\ndisruption of cell walls by\npressure",
+  "question": "The principle behind sterilization in an autoclave involves",
   "options": {
-   "A": "",
-   "B": "",
-   "C": "",
-   "D": ""
+   "A": "chemical denaturation of proteins",
+   "B": "desiccation (drying) of micro-organisms",
+   "C": "coagulation of proteins by high temperature steam",
+   "D": "disruption of cell walls by pressure"
   },
   "answer": "C",
   "answer_text": null,
@@ -443,13 +459,8 @@
   "subject": "",
   "topic": "",
   "subtopic": "",
-  "flags": [
-   "options_incomplete",
-   "options_repeat"
-  ],
-  "images": [
-   "images/APSC-Forensic-Scientific-Officer-2023-Sero-GS-SO-26-2023/q016.webp"
-  ],
+  "flags": [],
+  "images": [],
   "in_site": true
  },
  {
@@ -488,12 +499,12 @@
   "paper": "Sero-GS-SO-26-2023",
   "q_no": 18,
   "context": null,
-  "question": "A body buried deep underground will\nlikely experience",
+  "question": "A body buried deep underground will likely experience",
   "options": {
    "A": "a rapid succession of insect colonization",
    "B": "a slower and delayed insect succession",
    "C": "a unique set of insect species not found above ground",
-   "D": "k ke to c succession SORFSL/SER/24/60-A 4"
+   "D": "k ke to c () succession"
   },
   "answer": "B",
   "answer_text": null,
@@ -506,8 +517,12 @@
   "subject": "",
   "topic": "",
   "subtopic": "",
-  "flags": [],
-  "images": [],
+  "flags": [
+   "low_confidence"
+  ],
+  "images": [
+   "images/APSC-Forensic-Scientific-Officer-2023-Sero-GS-SO-26-2023/q018.webp"
+  ],
   "in_site": true
  },
  {
@@ -517,7 +532,7 @@
   "paper": "Sero-GS-SO-26-2023",
   "q_no": 19,
   "context": null,
-  "question": "Jaffe color test using picric acid\nto convert creatinine to colored\ncreatinine picrate is used for the\ndetection of",
+  "question": "Jaffe color test using picric acid to convert creatinine to colored creatinine picrate is used for the detection of",
   "options": {
    "A": "vaginal secretion",
    "B": "menstrual blood",
@@ -546,7 +561,7 @@
   "paper": "Sero-GS-SO-26-2023",
   "q_no": 20,
   "context": null,
-  "question": "Which group of insects is most\ncommonly associated with dead\nbodies in the early stages of\ndecomposition?",
+  "question": "Which group of insects is most commonly associated with dead bodies in the early stages of decomposition?",
   "options": {
    "A": "Beetles",
    "B": "Butterflies",
@@ -575,7 +590,7 @@
   "paper": "Sero-GS-SO-26-2023",
   "q_no": 21,
   "context": null,
-  "question": "The title of first transgenic insect' is\nattributed to which insect species?",
+  "question": "The title of first transgenic insect' is attributed to which insect species?",
   "options": {
    "A": "Honeybee (Apis mellifera)",
    "B": "Housefly (Musca domestica)",
@@ -604,7 +619,7 @@
   "paper": "Sero-GS-SO-26-2023",
   "q_no": 22,
   "context": null,
-  "question": "The discovery of Ti-plasmids played\na significant role in the development\nof",
+  "question": "The discovery of Ti-plasmids played a significant role in the development of",
   "options": {
    "A": "antibiotics production",
    "B": "Genetically Modified Organisms (GMOs)",
@@ -633,12 +648,12 @@
   "paper": "Sero-GS-SO-26-2023",
   "q_no": 23,
   "context": null,
-  "question": "Southern blotting is a technique\nused to detect specific\nproteins\ncarbohydrates\nDNA sequences\nlipids",
+  "question": "Southern blotting is a technique used to detect specific",
   "options": {
-   "A": "",
-   "B": "",
-   "C": "",
-   "D": ""
+   "A": "proteins",
+   "B": "carbohydrates",
+   "C": "DNA sequences",
+   "D": "lipids"
   },
   "answer": "C",
   "answer_text": null,
@@ -651,13 +666,8 @@
   "subject": "",
   "topic": "",
   "subtopic": "",
-  "flags": [
-   "options_incomplete",
-   "options_repeat"
-  ],
-  "images": [
-   "images/APSC-Forensic-Scientific-Officer-2023-Sero-GS-SO-26-2023/q023.webp"
-  ],
+  "flags": [],
+  "images": [],
   "in_site": true
  },
  {
@@ -696,7 +706,7 @@
   "paper": "Sero-GS-SO-26-2023",
   "q_no": 25,
   "context": null,
-  "question": "The technique used to create Dolly\nSheep (first transgenic mammal) is\ncalled",
+  "question": "The technique used to create Dolly Sheep (first transgenic mammal) is called",
   "options": {
    "A": "parthenogenesis",
    "B": "nuclear transfer",
@@ -725,12 +735,12 @@
   "paper": "Sero-GS-SO-26-2023",
   "q_no": 26,
   "context": null,
-  "question": "The T-DNA region of a bacterial\nplasmid codes for the production of",
+  "question": "The T-DNA region of a bacterial plasmid codes for the production of",
   "options": {
    "A": "proteins involved in bacterial replication",
    "B": "genes beneficial to the plant host",
    "C": "viral replication machinery",
-   "D": "toxins SORFSL/SER/24/60-A"
+   "D": "toxins"
   },
   "answer": "B",
   "answer_text": null,
@@ -754,7 +764,7 @@
   "paper": "Sero-GS-SO-26-2023",
   "q_no": 27,
   "context": null,
-  "question": "Stem cells are characterized by their\nability to",
+  "question": "Stem cells are characterized by their ability to",
   "options": {
    "A": "perform specialized functions",
    "B": "self-renew and differentiate into other cell types",
@@ -783,7 +793,7 @@
   "paper": "Sero-GS-SO-26-2023",
   "q_no": 28,
   "context": null,
-  "question": "Which is the correct order from the\nstrongest to weakest bond?",
+  "question": "Which is the correct order from the strongest to weakest bond?",
   "options": {
    "A": "Ionic bond > Covalent bond > Hydrogen bond > Van der Waals interaction",
    "B": "Ionic bond > Hydrogen bond > Covalent bond > Van der Waals interaction",
@@ -812,7 +822,7 @@
   "paper": "Sero-GS-SO-26-2023",
   "q_no": 29,
   "context": null,
-  "question": "Gametoclonal variation originates\nfrom",
+  "question": "Gametoclonal variation originates from",
   "options": {
    "A": "mutations in somatic cells during plant growth",
    "B": "mutations in gametes (sperm or egg cells)",
@@ -841,7 +851,7 @@
   "paper": "Sero-GS-SO-26-2023",
   "q_no": 30,
   "context": null,
-  "question": "During IEF, a pH gradient is\nestablished within the gel. This\ngradient allows proteins to migrate\ntowards",
+  "question": "During IEF, a pH gradient is established within the gel. This gradient allows proteins to migrate towards",
   "options": {
    "A": "the anode (positive electrode) if they are positively charged",
    "B": "the cathode (negative electrode) if they are negatively charged",
@@ -870,7 +880,7 @@
   "paper": "Sero-GS-SO-26-2023",
   "q_no": 31,
   "context": null,
-  "question": "Confirmation of menstrual blood\nstain is done by which method?",
+  "question": "Confirmation of menstrual blood stain is done by which method?",
   "options": {
    "A": "Isoenzyme marker",
    "B": "Protein marker",
@@ -899,12 +909,12 @@
   "paper": "Sero-GS-SO-26-2023",
   "q_no": 32,
   "context": null,
-  "question": "The nitrogenous bases in DNA are\ndivided into two categories—purines\nand pyrimidines. Examples of\npurines include\n(A) adenine (A) and thymine (T)\n(?) (adenine",
+  "question": "The nitrogenous bases in DNA are divided into two categories—purines and pyrimidines. Examples of purines include",
   "options": {
-   "A": "and guanine (G)",
-   "B": "cytosine",
-   "C": "and uracil (U)",
-   "D": "guanine (G) and thymine (T) SORFSL/SER/24/60-A 6"
+   "A": "adenine (A) and thymine (T)",
+   "B": "denine (A) and guanine (G)",
+   "C": "cytosine (C) and uracil (U)",
+   "D": "guanine (G) and thymine (T)"
   },
   "answer": "B",
   "answer_text": null,
@@ -928,7 +938,7 @@
   "paper": "Sero-GS-SO-26-2023",
   "q_no": 33,
   "context": null,
-  "question": "Towards which electrode is DNA\nmigrated in gel electrophoresis?",
+  "question": "Towards which electrode is DNA migrated in gel electrophoresis?",
   "options": {
    "A": "Cathode electrode",
    "B": "Anode electrode",
@@ -957,7 +967,7 @@
   "paper": "Sero-GS-SO-26-2023",
   "q_no": 34,
   "context": null,
-  "question": "Who is widely recognized as the\nfather of DNA profiling?",
+  "question": "Who is widely recognized as the father of DNA profiling?",
   "options": {
    "A": "H. G. Khorana",
    "B": "Alec Jeffreys",
@@ -986,7 +996,7 @@
   "paper": "Sero-GS-SO-26-2023",
   "q_no": 35,
   "context": null,
-  "question": "The length of amelogenin locus in\nX-chromosome is",
+  "question": "The length of amelogenin locus in X-chromosome is",
   "options": {
    "A": "114 bp",
    "B": "106 bp",
@@ -1015,12 +1025,12 @@
   "paper": "Sero-GS-SO-26-2023",
   "q_no": 36,
   "context": null,
-  "question": "What is the full form of IUCN?\nIndian Union and Committee of\nNature\n(BInternational Union for Conser-\nvation of Nature and Natural\nResources\n(C)International United Convention\non Nature\n(DInternational Union for\nConserving Natural Environ-\nment",
+  "question": "What is the full form of IUCN?",
   "options": {
-   "A": "",
-   "B": "",
-   "C": "",
-   "D": ""
+   "A": "Indian Union and Committee of Nature",
+   "B": "International Union for Conser-vation of Nature and Natural Resources",
+   "C": "International United Convention on Nature",
+   "D": "International Union for Conserving Natural Environment"
   },
   "answer": "B",
   "answer_text": null,
@@ -1033,13 +1043,8 @@
   "subject": "",
   "topic": "",
   "subtopic": "",
-  "flags": [
-   "options_incomplete",
-   "options_repeat"
-  ],
-  "images": [
-   "images/APSC-Forensic-Scientific-Officer-2023-Sero-GS-SO-26-2023/q036.webp"
-  ],
+  "flags": [],
+  "images": [],
   "in_site": true
  },
  {
@@ -1049,7 +1054,7 @@
   "paper": "Sero-GS-SO-26-2023",
   "q_no": 37,
   "context": null,
-  "question": "Short tandem repeat (STR) analysis\nis a commonly used technique for",
+  "question": "Short tandem repeat (STR) analysis is a commonly used technique for",
   "options": {
    "A": "sequencing entire genomes",
    "B": "identifying individuals based on specific DNA markers",
@@ -1078,7 +1083,7 @@
   "paper": "Sero-GS-SO-26-2023",
   "q_no": 38,
   "context": null,
-  "question": "Limitations of DNA typing techniques\ninclude",
+  "question": "Limitations of DNA typing techniques include",
   "options": {
    "A": "the possibility of contamination of the sample",
    "B": "the inability to differentiate between identical twins",
@@ -1107,12 +1112,12 @@
   "paper": "Sero-GS-SO-26-2023",
   "q_no": 39,
   "context": null,
-  "question": "The value _of A260/A280 ratio\nfor UV-visible spectrophotometry\nknown to have pure DNA in sample.",
+  "question": "The value _of A260/A280 ratio for UV-visible spectrophotometry known to have pure DNA in sample.",
   "options": {
    "A": "1·8",
    "B": "> 1·8",
    "C": "2",
-   "D": "D)>2"
+   "D": ">2"
   },
   "answer": "A",
   "answer_text": null,
@@ -1136,12 +1141,12 @@
   "paper": "Sero-GS-SO-26-2023",
   "q_no": 40,
   "context": null,
-  "question": "The Wildlife Institute of India (WII)\nplays a significant role in",
+  "question": "The Wildlife Institute of India (WII) plays a significant role in",
   "options": {
    "A": "developing and managing national parks",
    "B": "enforcing wildlife protection laws",
    "C": "contributing to the development of wildlife management policies in India",
-   "D": "issuing hunting licenses SORFSL/SER/24/60-A"
+   "D": "issuing hunting licenses"
   },
   "answer": "C",
   "answer_text": null,
@@ -1165,7 +1170,7 @@
   "paper": "Sero-GS-SO-26-2023",
   "q_no": 41,
   "context": null,
-  "question": "Which of the following sequencing\nmethods is best suited for long read\nsequencing?",
+  "question": "Which of the following sequencing methods is best suited for long read sequencing?",
   "options": {
    "A": "Nanopore sequencing",
    "B": "Sanger sequencing",
@@ -1252,7 +1257,7 @@
   "paper": "Sero-GS-SO-26-2023",
   "q_no": 44,
   "context": null,
-  "question": "Which organism is the source of taq\npolymerase?",
+  "question": "Which organism is the source of taq polymerase?",
   "options": {
    "A": "Escherichia coli",
    "B": "Saccharomyces cerevisiae",
@@ -1281,10 +1286,10 @@
   "paper": "Sero-GS-SO-26-2023",
   "q_no": 45,
   "context": null,
-  "question": "Why is it important to maintain a\nsterile environment during DNA\nisolation in forensics?",
+  "question": "Why is it important to maintain a sterile environment during DNA isolation in forensics?",
   "options": {
    "A": "To prevent DNA degradation",
-   "B": "To ensure accurate quanti- fication of DNA",
+   "B": "To ensure accurate quanti-fication of DNA",
    "C": "To avoid contamination with foreign DNA",
    "D": "All of the above"
   },
@@ -1310,7 +1315,7 @@
   "paper": "Sero-GS-SO-26-2023",
   "q_no": 46,
   "context": null,
-  "question": "The National IPR Policy aims to\ncreate an ecosystem for",
+  "question": "The National IPR Policy aims to create an ecosystem for",
   "options": {
    "A": "faster government approvals only",
    "B": "increased innovation and creativity",
@@ -1339,12 +1344,12 @@
   "paper": "Sero-GS-SO-26-2023",
   "q_no": 47,
   "context": null,
-  "question": "What was the primary purpose of\nthe DNA Bill in India?",
+  "question": "What was the primary purpose of the DNA Bill in India?",
   "options": {
    "A": "To regulate genetic modification of crops",
    "B": "To establish a DNA data bank for identification purposes",
    "C": "To provide funding for DNA research projects",
-   "D": "To ban the use of DNA testing in paternity suits SORFSL/SER/24/60-A 8"
+   "D": "To ban the use of DNA testing in paternity suits"
   },
   "answer": "B",
   "answer_text": null,
@@ -1368,7 +1373,7 @@
   "paper": "Sero-GS-SO-26-2023",
   "q_no": 48,
   "context": null,
-  "question": "Which Ministry is responsible for the\nNational IPR Policy?",
+  "question": "Which Ministry is responsible for the National IPR Policy?",
   "options": {
    "A": "Ministry of Education",
    "B": "Ministry of Commerce",
@@ -1397,7 +1402,7 @@
   "paper": "Sero-GS-SO-26-2023",
   "q_no": 49,
   "context": null,
-  "question": "Blind testing, where analysts don't\nknow the origin of a control sample,\nis an example of which principle of\nquality control?",
+  "question": "Blind testing, where analysts don't know the origin of a control sample, is an example of which principle of quality control?",
   "options": {
    "A": "Calibration of equipment",
    "B": "Proficiency testing with external samples",
@@ -1426,7 +1431,7 @@
   "paper": "Sero-GS-SO-26-2023",
   "q_no": 50,
   "context": null,
-  "question": "Messenger RNA (mRNA) is used in\nsome forensic tissue identification\napproaches. Why is this approach\nchallenging for routine forensic\nlaboratories?",
+  "question": "Messenger RNA (mRNA) is used in some forensic tissue identification approaches. Why is this approach challenging for routine forensic laboratories?",
   "options": {
    "A": "mRNA is less abundant than DNA in biological samples",
    "B": "mRNA is more susceptible to degradation than DNA",
@@ -1455,7 +1460,7 @@
   "paper": "Sero-GS-SO-26-2023",
   "q_no": 51,
   "context": null,
-  "question": "What is the length of river\nBrahmaputra in Assam?",
+  "question": "What is the length of river Brahmaputra in Assam?",
   "options": {
    "A": "1020 kms",
    "B": "532 kms",
@@ -1484,7 +1489,7 @@
   "paper": "Sero-GS-SO-26-2023",
   "q_no": 52,
   "context": null,
-  "question": "The Northbrook Gate is known as\nGateway of Assam was build near\nSukreswar Ghat, Guwahati in the\nyear",
+  "question": "The Northbrook Gate is known as Gateway of Assam was build near Sukreswar Ghat, Guwahati in the year",
   "options": {
    "A": "1850",
    "B": "1893",
@@ -1513,7 +1518,7 @@
   "paper": "Sero-GS-SO-26-2023",
   "q_no": 53,
   "context": null,
-  "question": "Rang Ghar situated at Sivasagar was\nbuilt by",
+  "question": "Rang Ghar situated at Sivasagar was built by",
   "options": {
    "A": "Swargadeo Pramatta Singha",
    "B": "Purandar Singha",
@@ -1542,12 +1547,12 @@
   "paper": "Sero-GS-SO-26-2023",
   "q_no": 54,
   "context": null,
-  "question": "World's wettest place Mawsynram is\nlocated in Meghalaya's",
+  "question": "World's wettest place Mawsynram is located in Meghalaya's",
   "options": {
    "A": "West Khasi Hills district",
    "B": "East Khasi Hills district",
    "C": "East Garo Hills district",
-   "D": "Ri Bhoi district"
+   "D": "DRi Bhoi district"
   },
   "answer": "B",
   "answer_text": null,
@@ -1576,7 +1581,7 @@
    "A": "Chandubi Lake of Kamrup",
    "B": "Deepor Beel of Kamrup",
    "C": "Charan Beel of Morigaon",
-   "D": "Kapla Beel of Barpeta SORFSL/SER/24/60-A"
+   "D": "Kapla Beel of Barpeta"
   },
   "answer": "B",
   "answer_text": null,
@@ -1600,7 +1605,7 @@
   "paper": "Sero-GS-SO-26-2023",
   "q_no": 56,
   "context": null,
-  "question": "Which of the following is the State\nbird of Assam?",
+  "question": "Which of the following is the State bird of Assam?",
   "options": {
    "A": "Red-vented bulbul",
    "B": "Lesser adjutant",
@@ -1629,7 +1634,7 @@
   "paper": "Sero-GS-SO-26-2023",
   "q_no": 57,
   "context": null,
-  "question": "In which North-East State of India is\nuranium available?",
+  "question": "In which North-East State of India is uranium available?",
   "options": {
    "A": "Meghalaya",
    "B": "Nagaland",
@@ -1658,7 +1663,7 @@
   "paper": "Sero-GS-SO-26-2023",
   "q_no": 58,
   "context": null,
-  "question": "The States of India having border\nwith Myanmar are",
+  "question": "The States of India having border with Myanmar are",
   "options": {
    "A": "Mizoram, Manipur, Nagaland and Assam",
    "B": "Mizoram, Tripura, Meghalaya and Assam",
@@ -1687,12 +1692,12 @@
   "paper": "Sero-GS-SO-26-2023",
   "q_no": 59,
   "context": null,
-  "question": "Who was the first Speaker of the\nLok Sabha?\nG. S. Dhillon\nHukum Singh\nAnanthasayanam Ayyangar\nG. V. Mavalankar",
+  "question": "Who was the first Speaker of the Lok Sabha?",
   "options": {
-   "A": "",
-   "B": "",
-   "C": "",
-   "D": ""
+   "A": "G. S. Dhillon",
+   "B": "Hukum Singh",
+   "C": "Ananthasayanam Ayyangar",
+   "D": "G. V. Mavalankar"
   },
   "answer": "D",
   "answer_text": null,
@@ -1705,13 +1710,8 @@
   "subject": "",
   "topic": "",
   "subtopic": "",
-  "flags": [
-   "options_incomplete",
-   "options_repeat"
-  ],
-  "images": [
-   "images/APSC-Forensic-Scientific-Officer-2023-Sero-GS-SO-26-2023/q059.webp"
-  ],
+  "flags": [],
+  "images": [],
   "in_site": true
  },
  {
@@ -1721,7 +1721,7 @@
   "paper": "Sero-GS-SO-26-2023",
   "q_no": 60,
   "context": null,
-  "question": "The Part IV of the Indian Constitution\ndeals with which of the following?",
+  "question": "The Part IV of the Indian Constitution deals with which of the following?",
   "options": {
    "A": "Directive Principles of State Policy",
    "B": "Fundamental Rights",
@@ -1750,7 +1750,7 @@
   "paper": "Sero-GS-SO-26-2023",
   "q_no": 61,
   "context": null,
-  "question": "In India, which of the following\norganizations computes national\nincome?",
+  "question": "In India, which of the following organizations computes national income?",
   "options": {
    "A": "Finance Commission",
    "B": "Ministry of Finance",
@@ -1779,7 +1779,7 @@
   "paper": "Sero-GS-SO-26-2023",
   "q_no": 62,
   "context": null,
-  "question": "The headquarters of the Reserve\nBank of India is situated in",
+  "question": "The headquarters of the Reserve Bank of India is situated in",
   "options": {
    "A": "New Delhi",
    "B": "Mumbai",
@@ -1808,7 +1808,7 @@
   "paper": "Sero-GS-SO-26-2023",
   "q_no": 63,
   "context": null,
-  "question": "Which of the following lines\ndemarcates the boundary between\nIndia and Pakistan?",
+  "question": "Which of the following lines demarcates the boundary between India and Pakistan?",
   "options": {
    "A": "Durand Line",
    "B": "Maginot Line",
@@ -1837,7 +1837,7 @@
   "paper": "Sero-GS-SO-26-2023",
   "q_no": 64,
   "context": null,
-  "question": "The State of India which produces\nmaximum wind energy is",
+  "question": "The State of India which produces maximum wind energy is",
   "options": {
    "A": "Tamil Nadu",
    "B": "Gujarat",
@@ -1866,12 +1866,12 @@
   "paper": "Sero-GS-SO-26-2023",
   "q_no": 65,
   "context": null,
-  "question": "How many States are there in the\nNorth-Eastern Region of India?",
+  "question": "How many States are there in the North-Eastern Region of India?",
   "options": {
    "A": "8 States",
    "B": "7 States",
    "C": "10 States",
-   "D": "6 States SORFSL/SER/24/60-A 10"
+   "D": "6 States"
   },
   "answer": "A",
   "answer_text": null,
@@ -1895,7 +1895,7 @@
   "paper": "Sero-GS-SO-26-2023",
   "q_no": 66,
   "context": null,
-  "question": "The title Mahatma' to M. K. Gandhi\nwas given by",
+  "question": "The title Mahatma' to M. K. Gandhi was given by",
   "options": {
    "A": "Jawaharlal Nehru",
    "B": "Subhas Chandra Bose",
@@ -1924,7 +1924,7 @@
   "paper": "Sero-GS-SO-26-2023",
   "q_no": 67,
   "context": null,
-  "question": "Which of the following was the first\ndrama of Mahapurush Srimanta\nSankardev?",
+  "question": "Which of the following was the first drama of Mahapurush Srimanta Sankardev?",
   "options": {
    "A": "Patni Prasada",
    "B": "Keli Gopal",
@@ -1953,7 +1953,7 @@
   "paper": "Sero-GS-SO-26-2023",
   "q_no": 68,
   "context": null,
-  "question": "The first Assamese film, Joymoti\nproduced and directed by Jyoti\nPrasad Agarwala was released in the\nyear",
+  "question": "The first Assamese film, Joymoti produced and directed by Jyoti Prasad Agarwala was released in the year",
   "options": {
    "A": "1930",
    "B": "1932",
@@ -1982,7 +1982,7 @@
   "paper": "Sero-GS-SO-26-2023",
   "q_no": 69,
   "context": null,
-  "question": "DoNER (Development of North-\nEastern Region) Ministry was\nconstituted in the year",
+  "question": "DoNER (Development of North- Eastern Region) Ministry was constituted in the year",
   "options": {
    "A": "2001",
    "B": "2000",
@@ -2011,7 +2011,7 @@
   "paper": "Sero-GS-SO-26-2023",
   "q_no": 70,
   "context": null,
-  "question": "Which of the following States of\nIndia has more than 90% of its area\nunder forest?",
+  "question": "Which of the following States of India has more than 90% of its area under forest?",
   "options": {
    "A": "Madhya Pradesh",
    "B": "Chhattisgarh",
@@ -2040,7 +2040,7 @@
   "paper": "Sero-GS-SO-26-2023",
   "q_no": 71,
   "context": null,
-  "question": "The part of the earth which is a\nrelatively thin layer of earth's\nsurface that supports life, reaching\nfrom a few kilometers into the\natmosphere to deep sea vents is\nknown as",
+  "question": "The part of the earth which is a relatively thin layer of earth's surface that supports life, reaching from a few kilometers into the atmosphere to deep sea vents is known as",
   "options": {
    "A": "lithosphere",
    "B": "biosphere",
@@ -2069,7 +2069,7 @@
   "paper": "Sero-GS-SO-26-2023",
   "q_no": 72,
   "context": null,
-  "question": "When a moving vehicle suddenly\nstops, passengers sitting inside lean\nforward because of",
+  "question": "When a moving vehicle suddenly stops, passengers sitting inside lean forward because of",
   "options": {
    "A": "inertia of motion",
    "B": "inertia of rest",
@@ -2098,13 +2098,8 @@
   "paper": "Sero-GS-SO-26-2023",
   "q_no": 73,
   "context": null,
-  "question": "In an adult human body, total\nnumber of bones found is\n270\n306\nSORFSL/SER/24/60-A",
-  "options": {
-   "A": "",
-   "B": "",
-   "C": "",
-   "D": ""
-  },
+  "question": "In an adult human body, total number of bones found is\nA) 270\n) 306",
+  "options": {},
   "answer": "B",
   "answer_text": null,
   "answer_note": null,
@@ -2117,8 +2112,7 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete",
-   "options_repeat"
+   "options_incomplete"
   ],
   "images": [
    "images/APSC-Forensic-Scientific-Officer-2023-Sero-GS-SO-26-2023/q073.webp"
@@ -2132,7 +2126,7 @@
   "paper": "Sero-GS-SO-26-2023",
   "q_no": 74,
   "context": null,
-  "question": "When water is added to quicklime,\nthe reaction that occurs is called",
+  "question": "When water is added to quicklime, the reaction that occurs is called",
   "options": {
    "A": "explosive",
    "B": "endothermic",
@@ -2190,7 +2184,7 @@
   "paper": "Sero-GS-SO-26-2023",
   "q_no": 76,
   "context": null,
-  "question": "A miscible mixture of benzene and\nchloroform can be separated by",
+  "question": "A miscible mixture of benzene and chloroform can be separated by",
   "options": {
    "A": "sublimation",
    "B": "distillation",
@@ -2219,7 +2213,7 @@
   "paper": "Sero-GS-SO-26-2023",
   "q_no": 77,
   "context": null,
-  "question": "The crop improvement techniques\nbased on the concept of cellular\ntotipotency is",
+  "question": "The crop improvement techniques based on the concept of cellular totipotency is",
   "options": {
    "A": "tissue culture",
    "B": "grafting",
@@ -2248,7 +2242,7 @@
   "paper": "Sero-GS-SO-26-2023",
   "q_no": 78,
   "context": null,
-  "question": "The seed bearing plants where seeds\ndevelop inside tissues that get\nmodified to form the fruit of the\nplant belong to group",
+  "question": "The seed bearing plants where seeds develop inside tissues that get modified to form the fruit of the plant belong to group",
   "options": {
    "A": "thallophyta",
    "B": "bryophyta",
@@ -2277,7 +2271,7 @@
   "paper": "Sero-GS-SO-26-2023",
   "q_no": 79,
   "context": null,
-  "question": "Saliva contains an enzyme called\nsalivary lipase that breaks down",
+  "question": "Saliva contains an enzyme called salivary lipase that breaks down",
   "options": {
    "A": "starches into sugars",
    "B": "protein into amino acids",
@@ -2306,12 +2300,12 @@
   "paper": "Sero-GS-SO-26-2023",
   "q_no": 80,
   "context": null,
-  "question": "The vitamin exclusively of animal\norigin is",
+  "question": "The vitamin exclusively of animal origin is",
   "options": {
    "A": "vitamin B12",
    "B": "vitamin B1",
    "C": "vitamin B6",
-   "D": "vitamin B2 SORFSL/SER/24/60-A 12"
+   "D": "vitamin B2"
   },
   "answer": "A",
   "answer_text": null,
@@ -2335,7 +2329,7 @@
   "paper": "Sero-GS-SO-26-2023",
   "q_no": 81,
   "context": null,
-  "question": "A carbon sink is any reservoir,\nnatural, that accumulates and stores\nsome carbon containing compounds.\nThe main natural carbon sinks are",
+  "question": "A carbon sink is any reservoir, natural, that accumulates and stores some carbon containing compounds. The main natural carbon sinks are",
   "options": {
    "A": "plants, animals and soil",
    "B": "plants, the ocean and soil",
@@ -2364,7 +2358,7 @@
   "paper": "Sero-GS-SO-26-2023",
   "q_no": 82,
   "context": null,
-  "question": "In a uniform magnetic field, the lines\nof force must be",
+  "question": "In a uniform magnetic field, the lines of force must be",
   "options": {
    "A": "convergent",
    "B": "parallel to each other",
@@ -2393,7 +2387,7 @@
   "paper": "Sero-GS-SO-26-2023",
   "q_no": 83,
   "context": null,
-  "question": "Which of the following instruments\nis used for detecting electric\ncurrent?",
+  "question": "Which of the following instruments is used for detecting electric current?",
   "options": {
    "A": "Altimeter",
    "B": "Fathometer",
@@ -2422,7 +2416,7 @@
   "paper": "Sero-GS-SO-26-2023",
   "q_no": 84,
   "context": null,
-  "question": "The type of nuclear reaction which is\nresponsible for liberation of energy\nin a nuclear reactor is",
+  "question": "The type of nuclear reaction which is responsible for liberation of energy in a nuclear reactor is",
   "options": {
    "A": "nuclear fission",
    "B": "nuclear fusion",
@@ -2451,7 +2445,7 @@
   "paper": "Sero-GS-SO-26-2023",
   "q_no": 85,
   "context": null,
-  "question": "Building, historic monuments which\nare made up of rocks like limestone\nand marble are damaged due to acid\nrain. Which of the following is the\nend product of the reaction?",
+  "question": "Building, historic monuments which are made up of rocks like limestone and marble are damaged due to acid rain. Which of the following is the end product of the reaction?",
   "options": {
    "A": "Calcium hydroxide",
    "B": "Calcium carbonate",
@@ -2480,12 +2474,12 @@
   "paper": "Sero-GS-SO-26-2023",
   "q_no": 86,
   "context": null,
-  "question": "The chemical formula of sulphuric\nacid is",
+  "question": "The chemical formula of sulphuric acid is",
   "options": {
    "A": "H2SO4",
    "B": "CaCO3",
    "C": "HCO3",
-   "D": "DCH3COOH"
+   "D": "CH3COOH"
   },
   "answer": "A",
   "answer_text": null,
@@ -2511,10 +2505,10 @@
   "context": null,
   "question": "Bacteria are",
   "options": {
-   "A": "single-celled, prokaryotic micro- organism with absence of the nucleus and other cell organelles",
-   "B": "single-celled, eukaryotic micro- organism with absence of the nucleus and other cell organelles",
-   "C": "single-celled, eukaryotic micro- organism with nucleus and other cell organelles",
-   "D": "multiple-celled, prokaryotic microorganism with nucleus and other cell organelles SORFSL/SER/24/60-A"
+   "A": "single-celled, prokaryotic micro-organism with absence of the nucleus and other cell organelles",
+   "B": "single-celled, eukaryotic micro-organism with absence of the nucleus and other cell organelles",
+   "C": "single-celled, eukaryotic micro-organism with nucleus and other cell organelles",
+   "D": "multiple-celled, prokaryotic microorganism with nucleus and other cell organelles"
   },
   "answer": "A",
   "answer_text": null,
@@ -2538,7 +2532,7 @@
   "paper": "Sero-GS-SO-26-2023",
   "q_no": 88,
   "context": null,
-  "question": "The group of invertebrate animals\nhaving an exoskeleton, a segmented\nbody and jointed legs are called",
+  "question": "The group of invertebrate animals having an exoskeleton, a segmented body and jointed legs are called",
   "options": {
    "A": "annelids",
    "B": "arthropods",
@@ -2567,9 +2561,9 @@
   "paper": "Sero-GS-SO-26-2023",
   "q_no": 89,
   "context": null,
-  "question": "An excellent fuel which burns\nwithout smoke is the biogas. What is\nthe main constituent of it?",
+  "question": "An excellent fuel which burns without smoke is the biogas. What is the main constituent of it?",
   "options": {
-   "A": "Hydrogen",
+   "A": "AHydrogen",
    "B": "Carbon dioxide",
    "C": "Methane",
    "D": "Oxygen"
@@ -2596,7 +2590,7 @@
   "paper": "Sero-GS-SO-26-2023",
   "q_no": 90,
   "context": null,
-  "question": "The energy which is the result of\nthe movement of tiny particles like\natoms, molecules or ions in solids,\nliquids and gases is called",
+  "question": "The energy which is the result of the movement of tiny particles like atoms, molecules or ions in solids, liquids and gases is called",
   "options": {
    "A": "light energy",
    "B": "electrical energy",
@@ -2625,7 +2619,7 @@
   "paper": "Sero-GS-SO-26-2023",
   "q_no": 91,
   "context": null,
-  "question": "Put the verb into the correct form :\nWhy _(you/look) at me like\nthat? Did I say something wrong?",
+  "question": "Put the verb into the correct form : Why _(you/look) at me like that? Did I say something wrong?",
   "options": {
    "A": "are you looking",
    "B": "did you look",
@@ -2654,7 +2648,7 @@
   "paper": "Sero-GS-SO-26-2023",
   "q_no": 92,
   "context": null,
-  "question": "Arrange the words in the correct\norder to form a meaningful sentence :\nhave they farmhouse bought a old\nfabulous just.",
+  "question": "Arrange the words in the correct order to form a meaningful sentence : have they farmhouse bought a old fabulous just.",
   "options": {
    "A": "They have bought a fabulous old farmhouse just.",
    "B": "They have just bought a fabulous old farmhouse.",
@@ -2683,12 +2677,12 @@
   "paper": "Sero-GS-SO-26-2023",
   "q_no": 93,
   "context": null,
-  "question": "Pick the correct option :\nThey say that it is _ storm in\nten years.\n(by far worse\nmost worst\nthe worse\nthe worst",
+  "question": "Pick the correct option : They say that it is _ storm in ten years.",
   "options": {
-   "A": "",
-   "B": "",
-   "C": "",
-   "D": ""
+   "A": "y far worse",
+   "B": "most worst",
+   "C": "the worse",
+   "D": "the worst"
   },
   "answer": "D",
   "answer_text": null,
@@ -2701,13 +2695,8 @@
   "subject": "",
   "topic": "",
   "subtopic": "",
-  "flags": [
-   "options_incomplete",
-   "options_repeat"
-  ],
-  "images": [
-   "images/APSC-Forensic-Scientific-Officer-2023-Sero-GS-SO-26-2023/q093.webp"
-  ],
+  "flags": [],
+  "images": [],
   "in_site": true
  },
  {
@@ -2717,7 +2706,7 @@
   "paper": "Sero-GS-SO-26-2023",
   "q_no": 94,
   "context": null,
-  "question": "Pick the correct option :\nThis chair looks the sofa.",
+  "question": "Pick the correct option : This chair looks the sofa.",
   "options": {
    "A": "very comfortable than",
    "B": "the most comfortable than",
@@ -2746,12 +2735,12 @@
   "paper": "Sero-GS-SO-26-2023",
   "q_no": 95,
   "context": null,
-  "question": "Pick the correct option :\nof you should attend the\nconference.",
+  "question": "Pick the correct option : of you should attend the conference.",
   "options": {
    "A": "Any",
    "B": "Each",
    "C": "Every",
-   "D": "Many SORFSL/SER/24/60-A 14"
+   "D": "Many"
   },
   "answer": "B",
   "answer_text": null,
@@ -2775,13 +2764,8 @@
   "paper": "Sero-GS-SO-26-2023",
   "q_no": 96,
   "context": null,
-  "question": "Identify the type of the sentence :\nMany brave soldiers fought in the\nwar, and they received medals.\nSimple\nCompound\nComplex\nNone of the above",
-  "options": {
-   "A": "",
-   "B": "",
-   "C": "",
-   "D": ""
-  },
+  "question": "Identify the type of the sentence : Many brave soldiers fought in the war, and they received medals. Simple Compound Complex\n(D) None of the above",
+  "options": {},
   "answer": "B",
   "answer_text": null,
   "answer_note": null,
@@ -2794,8 +2778,7 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete",
-   "options_repeat"
+   "options_incomplete"
   ],
   "images": [
    "images/APSC-Forensic-Scientific-Officer-2023-Sero-GS-SO-26-2023/q096.webp"
@@ -2809,7 +2792,7 @@
   "paper": "Sero-GS-SO-26-2023",
   "q_no": 97,
   "context": null,
-  "question": "Which word means the same as\n'distinct'?",
+  "question": "Which word means the same as 'distinct'?",
   "options": {
    "A": "Satisfied",
    "B": "Imprecise",
@@ -2867,7 +2850,7 @@
   "paper": "Sero-GS-SO-26-2023",
   "q_no": 99,
   "context": null,
-  "question": "Choose the answer that best\ncompletes the comparison :\nPolite : Gracious :: Cordial :",
+  "question": "Choose the answer that best completes the comparison : Polite : Gracious :: Cordial :",
   "options": {
    "A": "Courteous",
    "B": "Confident",
@@ -2896,12 +2879,12 @@
   "paper": "Sero-GS-SO-26-2023",
   "q_no": 100,
   "context": null,
-  "question": "Complete the sentence with the\ncorrect option :\nLena asked,",
+  "question": "Complete the sentence with the correct option : Lena asked,",
   "options": {
-   "A": "\"Where had I been yesterday?\"",
-   "B": "\"Where she had been yesterday?\"",
-   "C": "\"Where she was the day before?\"",
-   "D": "\"Where she could be the day before?\" SORFSL/SER/24/60-A 15 SEAL * SORFSL/SER/24/60-A 16 24T-90×4"
+   "A": "\"Where had I been yesterday?\" \"Where she had been yesterday?\"",
+   "B": "\"Where she was the day before?\"",
+   "C": "\"Where she could be the day before?\" SORFSL/SER/24/60-A 15 [ P.T.O. *",
+   "D": "SORFSL/SER/24/60-A 16 24T-90×4"
   },
   "answer": "A",
   "answer_text": null,
@@ -2914,8 +2897,14 @@
   "subject": "",
   "topic": "",
   "subtopic": "",
-  "flags": [],
-  "images": [],
+  "flags": [
+   "match_unverified"
+  ],
+  "images": [
+   "images/APSC-Forensic-Scientific-Officer-2023-Sero-GS-SO-26-2023/q100.webp",
+   "images/APSC-Forensic-Scientific-Officer-2023-Sero-GS-SO-26-2023/q100-1.webp",
+   "images/APSC-Forensic-Scientific-Officer-2023-Sero-GS-SO-26-2023/q100-2.webp"
+  ],
   "in_site": true
  }
 ]

@@ -6,7 +6,7 @@
   "paper": "Sci-Offic-Bio-GS-RegiLab-01-2025",
   "q_no": 1,
   "context": null,
-  "question": "RNA-based forensic analysis is\nmainly applied in",
+  "question": "RNA-based forensic analysis is mainly applied in",
   "options": {
    "A": "STR genotyping",
    "B": "body fluid/tissue identification",
@@ -35,7 +35,7 @@
   "paper": "Sci-Offic-Bio-GS-RegiLab-01-2025",
   "q_no": 2,
   "context": null,
-  "question": "How can microbiome analysis help\nin forensic investigations?",
+  "question": "How can microbiome analysis help in forensic investigations?",
   "options": {
    "A": "By predicting eye color from DNA",
    "B": "By linking individuals to objects or places based on microbial signatures",
@@ -58,18 +58,47 @@
   "in_site": true
  },
  {
+  "id": "APSC-Forensic-Scientific-Officer-2025-Sci-Offic-Bio-GS-RegiLab-01-2025-Q003",
+  "exam": "APSC-Forensic-Scientific-Officer",
+  "cycle": "2025",
+  "paper": "Sci-Offic-Bio-GS-RegiLab-01-2025",
+  "q_no": 3,
+  "context": null,
+  "question": "Which of the following is a major challenge in wildlife DNA forensic analysis?",
+  "options": {
+   "A": "Lack of universal primer",
+   "B": "High degradation of DNA in seized material",
+   "C": "Limited curated reference database",
+   "D": "All of the above"
+  },
+  "answer": "D",
+  "answer_text": null,
+  "answer_note": null,
+  "answer_source": "official_provisional_key",
+  "has_visual": false,
+  "text_source": "ocr",
+  "page": 2,
+  "series": "B",
+  "subject": "",
+  "topic": "",
+  "subtopic": "",
+  "flags": [],
+  "images": [],
+  "in_site": true
+ },
+ {
   "id": "APSC-Forensic-Scientific-Officer-2025-Sci-Offic-Bio-GS-RegiLab-01-2025-Q004",
   "exam": "APSC-Forensic-Scientific-Officer",
   "cycle": "2025",
   "paper": "Sci-Offic-Bio-GS-RegiLab-01-2025",
   "q_no": 4,
   "context": null,
-  "question": "",
+  "question": "Which international standard is commonly used for forensic laboratory accreditation?",
   "options": {
-   "A": "",
-   "B": "",
-   "C": "",
-   "D": ""
+   "A": "ISO 9001",
+   "B": "ISO/IEC 17025",
+   "C": "GLP (Good Laboratory Practice)",
+   "D": "GMP (Good Manufacturing Practice)"
   },
   "answer": "B",
   "answer_text": null,
@@ -77,18 +106,14 @@
   "answer_source": "official_provisional_key",
   "has_visual": false,
   "text_source": "ocr",
-  "page": 1,
+  "page": 2,
   "series": "B",
   "subject": "",
   "topic": "",
   "subtopic": "",
-  "flags": [
-   "options_incomplete",
-   "options_repeat",
-   "question_short"
-  ],
+  "flags": [],
   "images": [],
-  "in_site": false
+  "in_site": true
  },
  {
   "id": "APSC-Forensic-Scientific-Officer-2025-Sci-Offic-Bio-GS-RegiLab-01-2025-Q005",
@@ -97,7 +122,7 @@
   "paper": "Sci-Offic-Bio-GS-RegiLab-01-2025",
   "q_no": 5,
   "context": null,
-  "question": "Who is responsible for publishing\nthe Indian Pharmacopoeia (IP)?",
+  "question": "Who is responsible for publishing the Indian Pharmacopoeia (IP)?",
   "options": {
    "A": "The Ministry of AYUSH",
    "B": "The Indian Pharmacopoeia Commission (IPC) under the Ministry of Health and Family Welfare",
@@ -126,12 +151,12 @@
   "paper": "Sci-Offic-Bio-GS-RegiLab-01-2025",
   "q_no": 6,
   "context": null,
-  "question": "opening the Booklet. In case of any discrepancy, please report the same to the Invigilator.\nNo candidate shall be admitted to the Examination Hall/Room 20 minutes after the commencement of the",
+  "question": "The TRIPS Agreement sets minimum standards for protection of which of the following?",
   "options": {
-   "A": "",
-   "B": "",
-   "C": "",
-   "D": ""
+   "A": "Patents",
+   "B": "Trademarks",
+   "C": "Copyrights",
+   "D": "All of the above"
   },
   "answer": "D",
   "answer_text": null,
@@ -139,18 +164,13 @@
   "answer_source": "official_provisional_key",
   "has_visual": false,
   "text_source": "ocr",
-  "page": 1,
+  "page": 2,
   "series": "B",
   "subject": "",
   "topic": "",
   "subtopic": "",
-  "flags": [
-   "options_incomplete",
-   "options_repeat"
-  ],
-  "images": [
-   "images/APSC-Forensic-Scientific-Officer-2025-Sci-Offic-Bio-GS-RegiLab-01-2025/q006.webp"
-  ],
+  "flags": [],
+  "images": [],
   "in_site": true
  },
  {
@@ -160,7 +180,7 @@
   "paper": "Sci-Offic-Bio-GS-RegiLab-01-2025",
   "q_no": 7,
   "context": null,
-  "question": "In India, a patent application can be\nfiled",
+  "question": "In India, a patent application can be filed",
   "options": {
    "A": "only at the WIPO Headquarters, Geneva",
    "B": "at the Indian Patent Office (IPO)",
@@ -189,12 +209,12 @@
   "paper": "Sci-Offic-Bio-GS-RegiLab-01-2025",
   "q_no": 8,
   "context": null,
-  "question": "expiry of the full time allotted for each paper.\nNo Mobile Phone, Electronic Communication Device, etc., are allowed to be carried inside the Examination Hall/\nRoom by the candidates. Any Mobile Phone, Electronic Communication Device, etc., found in possession of the",
+  "question": "The NABH standards become relevant to forensic science mainly in the area of",
   "options": {
-   "A": "",
-   "B": "",
-   "C": "",
-   "D": ""
+   "A": "autopsy and medicolegal services in hospitals",
+   "B": "crime scene management by police",
+   "C": "DNA typing in wildlife crime cases",
+   "D": "evidence collection from traffic accidents"
   },
   "answer": "A",
   "answer_text": null,
@@ -202,18 +222,13 @@
   "answer_source": "official_provisional_key",
   "has_visual": false,
   "text_source": "ocr",
-  "page": 1,
+  "page": 2,
   "series": "B",
   "subject": "",
   "topic": "",
   "subtopic": "",
-  "flags": [
-   "options_incomplete",
-   "options_repeat"
-  ],
-  "images": [
-   "images/APSC-Forensic-Scientific-Officer-2025-Sci-Offic-Bio-GS-RegiLab-01-2025/q008.webp"
-  ],
+  "flags": [],
+  "images": [],
   "in_site": true
  },
  {
@@ -223,11 +238,11 @@
   "paper": "Sci-Offic-Bio-GS-RegiLab-01-2025",
   "q_no": 9,
   "context": null,
-  "question": "candidate inside the Examination Hall/Room, even if on off mode, shall be liable for confiscation.\nNo candidate shall have in his/her possession inside the Examination Hall/Room any book, notebook or loose",
+  "question": "Which blood group is known as the universal donor?",
   "options": {
-   "A": "",
-   "B": "",
-   "C": "",
+   "A": "A",
+   "B": "AB",
+   "C": "B",
    "D": ""
   },
   "answer": "D",
@@ -236,14 +251,13 @@
   "answer_source": "official_provisional_key",
   "has_visual": false,
   "text_source": "ocr",
-  "page": 1,
+  "page": 3,
   "series": "B",
   "subject": "",
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete",
-   "options_repeat"
+   "options_incomplete"
   ],
   "images": [
    "images/APSC-Forensic-Scientific-Officer-2025-Sci-Offic-Bio-GS-RegiLab-01-2025/q009.webp"
@@ -257,7 +271,7 @@
   "paper": "Sci-Offic-Bio-GS-RegiLab-01-2025",
   "q_no": 10,
   "context": null,
-  "question": "An amino acid contains which two\nfunctional groups?",
+  "question": "An amino acid contains which two functional groups?",
   "options": {
    "A": "Hydroxyl and methyl",
    "B": "Carboxyl (-COOH) and amino (—NH2)",
@@ -286,12 +300,12 @@
   "paper": "Sci-Offic-Bio-GS-RegiLab-01-2025",
   "q_no": 11,
   "context": null,
-  "question": "to obtain irregular assistance of any kind.",
+  "question": "Which enzyme catalyzes the synthesis of DNA during the S phase?",
   "options": {
-   "A": "",
-   "B": "",
-   "C": "",
-   "D": ""
+   "A": "DNA polymerase",
+   "B": "RNA polymerase",
+   "C": "Ligase",
+   "D": "Restriction enzyme"
   },
   "answer": "A",
   "answer_text": null,
@@ -299,18 +313,13 @@
   "answer_source": "official_provisional_key",
   "has_visual": false,
   "text_source": "ocr",
-  "page": 1,
+  "page": 3,
   "series": "B",
   "subject": "",
   "topic": "",
   "subtopic": "",
-  "flags": [
-   "options_incomplete",
-   "options_repeat"
-  ],
-  "images": [
-   "images/APSC-Forensic-Scientific-Officer-2025-Sci-Offic-Bio-GS-RegiLab-01-2025/q011.webp"
-  ],
+  "flags": [],
+  "images": [],
   "in_site": true
  },
  {
@@ -320,12 +329,12 @@
   "paper": "Sci-Offic-Bio-GS-RegiLab-01-2025",
   "q_no": 12,
   "context": null,
-  "question": "This Test Booklet can be carried with you after answering the questions in the prescribed Answer-Sheet.",
+  "question": "Which technique is commonly used in forensic labs for ABO grouping from dried blood stains?",
   "options": {
-   "A": "",
-   "B": "",
-   "C": "",
-   "D": ""
+   "A": "Gel electrophoresis",
+   "B": "Absorption-elution method",
+   "C": "PCR and sequencing",
+   "D": "ELISA only"
   },
   "answer": "B",
   "answer_text": null,
@@ -333,18 +342,13 @@
   "answer_source": "official_provisional_key",
   "has_visual": false,
   "text_source": "ocr",
-  "page": 1,
+  "page": 3,
   "series": "B",
   "subject": "",
   "topic": "",
   "subtopic": "",
-  "flags": [
-   "options_incomplete",
-   "options_repeat"
-  ],
-  "images": [
-   "images/APSC-Forensic-Scientific-Officer-2025-Sci-Offic-Bio-GS-RegiLab-01-2025/q012.webp"
-  ],
+  "flags": [],
+  "images": [],
   "in_site": true
  },
  {
@@ -354,12 +358,12 @@
   "paper": "Sci-Offic-Bio-GS-RegiLab-01-2025",
   "q_no": 13,
   "context": null,
-  "question": "Noncompliance with any of the above instructions will render a candidate liable to penalty as may be deemed fit.\nNo rough work is to be done on the OMR Answer-Sheet. You can do the rough work on the space provided in the\nTest Booklet.\nN.B. : There will be negative marking @ O·25 per 1 (one) mark against each wrong answer.\n/33-B\t[ No. of Questions : 100 (?)\n1. RNA-based forensic analysis is\nmainly applied in\n(A) STR genotyping\n(B) body fluid/tissue identification\n(C) predicting ancestry\n(D) estimating mutation rates\n2. How can microbiome analysis help\nin forensic investigations?\n(A) By predicting eye color from\nDNA\n(B) By linking individuals to\nobjects or places based on\nmicrobial signatures\n(C) By determining age from bone\nmarrow\n(D) By analyzing protein structures\n3. Which of the following is a major\nchallenge in wildlife DNA forensic\nanalysis?\n(A) Lack of universal primer\n(B) High degradation of DNA in\nseized material\nLimited curated reference\ndatabase\n(D) All of the above\n4. Which international standard is\ncommonly used for forensic\nlaboratory accreditation?\n(A) ISO 9001\nISO/IEC 17025\n(?) GLP (Good Laboratory Practice)\n(?) GMP (Good Manufacturing\nPractice)\nSO/RFSL/BIO/25/9/33-B\n5. Who is responsible for publishing\nthe Indian Pharmacopoeia (IP)?\n(A) The Ministry of AYUSH\n(B) The Indian Pharmacopoeia\nCommission (IPC) under the\nMinistry of Health and Family\nWelfare\n(C) The World Health Organization\n(WHO)\n(D) The Indian Council of Medical\nResearch (ICMR)\n6. The TRIPS Agreement sets minimum\nstandards for protection of which of\nthe following?\n(A) Patents\nTrademarks\nCopyrights\n(D) All of the above\n7. In India, a patent application can be\nfiled\n(A) only at the WIPO Headquarters,\nGeneva\n(B) at the Indian Patent Office\n(IPO)\n(C) at any court of law\n(D) at the CSIR laboratories\n8. The NABH standards become relevant\nto forensic science mainly in the\narea of\n(?) autopsy and medicolegal\nservices in hospitals\n(B) crime scene management by\npolice\n(C) DNA typing in wildlife crime\ncases\n(D) evidence collection from traffic\naccidents\n9. Which blood group is known as the\nuniversal donor?\n(A) A\nAB\n(?) B\n(D)\n10. An amino acid contains which two\nfunctional groups?",
+  "question": "The normal adult haemoglobin (HbA) consists of which chains?",
   "options": {
-   "A": "Hydroxyl and methyl DNA polymerase (RNA polymerase Ligase (DRestriction enzyme 12. Which technique is commonly used in forensic labs for ABO grouping from dried blood stains? Gel electrophoresis",
-   "B": "Carboxyl (-COOH) and amino (—NH2) Absorption-elution method",
-   "C": "Phosphate and sulfhydryl PCR and sequencing (ELISA only",
-   "D": "Carbonyl and ether 11. Which enzyme catalyzes the synthesis of DNA during the S phase?"
+   "A": "α2β2",
+   "B": "α2δ2",
+   "C": "α2Y2",
+   "D": "α4"
   },
   "answer": "A",
   "answer_text": null,
@@ -367,20 +371,13 @@
   "answer_source": "official_provisional_key",
   "has_visual": false,
   "text_source": "ocr",
-  "page": 1,
+  "page": 3,
   "series": "B",
   "subject": "",
   "topic": "",
   "subtopic": "",
-  "flags": [
-   "possibly_merged"
-  ],
-  "images": [
-   "images/APSC-Forensic-Scientific-Officer-2025-Sci-Offic-Bio-GS-RegiLab-01-2025/q013.webp",
-   "images/APSC-Forensic-Scientific-Officer-2025-Sci-Offic-Bio-GS-RegiLab-01-2025/q013-1.webp",
-   "images/APSC-Forensic-Scientific-Officer-2025-Sci-Offic-Bio-GS-RegiLab-01-2025/q013-2.webp",
-   "images/APSC-Forensic-Scientific-Officer-2025-Sci-Offic-Bio-GS-RegiLab-01-2025/q013-3.webp"
-  ],
+  "flags": [],
+  "images": [],
   "in_site": true
  },
  {
@@ -390,7 +387,7 @@
   "paper": "Sci-Offic-Bio-GS-RegiLab-01-2025",
   "q_no": 14,
   "context": null,
-  "question": "Which of the following is the\nmain application of hybridoma\ntechnology?",
+  "question": "Which of the following is the main application of hybridoma technology?",
   "options": {
    "A": "Production of vaccines",
    "B": "Production of monoclonal antibodies",
@@ -419,7 +416,7 @@
   "paper": "Sci-Offic-Bio-GS-RegiLab-01-2025",
   "q_no": 15,
   "context": null,
-  "question": "The protein part of a conjugated\nenzyme is called",
+  "question": "The protein part of a conjugated enzyme is called",
   "options": {
    "A": "holoenzyme",
    "B": "coenzyme",
@@ -448,7 +445,7 @@
   "paper": "Sci-Offic-Bio-GS-RegiLab-01-2025",
   "q_no": 16,
   "context": null,
-  "question": "Which phase of the cell cycle is\nknown as the DNA synthesis phase?",
+  "question": "Which phase of the cell cycle is known as the DNA synthesis phase?",
   "options": {
    "A": "G1 phase",
    "B": "S phase",
@@ -477,10 +474,10 @@
   "paper": "Sci-Offic-Bio-GS-RegiLab-01-2025",
   "q_no": 17,
   "context": null,
-  "question": "Which of the following statements\nabout Transmission Electron\nMicroscope (TEM) is correct?",
+  "question": "Which of the following statements about Transmission Electron Microscope (TEM) is correct?",
   "options": {
    "A": "TEM provides 3D surface images of specimens.",
-   "B": "TEM uses electrons trans- mitted through the specimen to form an image.",
+   "B": "TEM uses electrons trans-mitted through the specimen to form an image.",
    "C": "TEM has lower resolution compared to light microscopy.",
    "D": "TEM is primarily used for surface morphology."
   },
@@ -506,7 +503,7 @@
   "paper": "Sci-Offic-Bio-GS-RegiLab-01-2025",
   "q_no": 18,
   "context": null,
-  "question": "The prozone effect in antigen-\nantibody reactions occurs due to",
+  "question": "The prozone effect in antigen-antibody reactions occurs due to",
   "options": {
    "A": "excess antigen",
    "B": "excess antibody",
@@ -535,7 +532,7 @@
   "paper": "Sci-Offic-Bio-GS-RegiLab-01-2025",
   "q_no": 19,
   "context": null,
-  "question": "Which forensic pioneer introduced\nthe concept of poroscopy for\nfingerprint analysis?",
+  "question": "Which forensic pioneer introduced the concept of poroscopy for fingerprint analysis?",
   "options": {
    "A": "Francis Galton",
    "B": "Edmond Locard",
@@ -564,7 +561,7 @@
   "paper": "Sci-Offic-Bio-GS-RegiLab-01-2025",
   "q_no": 20,
   "context": null,
-  "question": "Which of the following biological\nmaterials can yield mitochondrial\nDNA but not nuclear DNA?",
+  "question": "Which of the following biological materials can yield mitochondrial DNA but not nuclear DNA?",
   "options": {
    "A": "Blood",
    "B": "Hair shaft",
@@ -593,7 +590,7 @@
   "paper": "Sci-Offic-Bio-GS-RegiLab-01-2025",
   "q_no": 21,
   "context": null,
-  "question": "Which enzyme is commonly used in\npresumptive testing for semen?",
+  "question": "Which enzyme is commonly used in presumptive testing for semen?",
   "options": {
    "A": "Amylase",
    "B": "Acid phosphatase",
@@ -622,12 +619,12 @@
   "paper": "Sci-Offic-Bio-GS-RegiLab-01-2025",
   "q_no": 22,
   "context": null,
-  "question": "Which method is used to visualize\nhair scale patterns?",
+  "question": "Which method is used to visualize hair scale patterns?",
   "options": {
    "A": "Acid phosphatase test",
    "B": "Cellulose acetate casting",
    "C": "UV fluorescence",
-   "D": "PCR SO/RFSL/BIO/25/9/33-B 4"
+   "D": "PCR"
   },
   "answer": "B",
   "answer_text": null,
@@ -651,7 +648,7 @@
   "paper": "Sci-Offic-Bio-GS-RegiLab-01-2025",
   "q_no": 23,
   "context": null,
-  "question": "Which plant yields morphine and is\nclassified under Papaveraceae?",
+  "question": "Which plant yields morphine and is classified under Papaveraceae?",
   "options": {
    "A": "Cannabis sativa",
    "B": "Nicotiana tabacum",
@@ -680,7 +677,7 @@
   "paper": "Sci-Offic-Bio-GS-RegiLab-01-2025",
   "q_no": 24,
   "context": null,
-  "question": "Which alkaloid is considered\nthe primary marker for opium\nidentification?",
+  "question": "Which alkaloid is considered the primary marker for opium identification?",
   "options": {
    "A": "Codeine",
    "B": "Morphine",
@@ -709,7 +706,7 @@
   "paper": "Sci-Offic-Bio-GS-RegiLab-01-2025",
   "q_no": 25,
   "context": null,
-  "question": "Which antibiotic inhibits bacterial\ncell wall synthesis?",
+  "question": "Which antibiotic inhibits bacterial cell wall synthesis?",
   "options": {
    "A": "Tetracycline",
    "B": "Penicillin",
@@ -738,7 +735,7 @@
   "paper": "Sci-Offic-Bio-GS-RegiLab-01-2025",
   "q_no": 26,
   "context": null,
-  "question": "Which insect group typically arrives\nfirst on a decomposing body?",
+  "question": "Which insect group typically arrives first on a decomposing body?",
   "options": {
    "A": "Beetles",
    "B": "Wasps",
@@ -767,7 +764,7 @@
   "paper": "Sci-Offic-Bio-GS-RegiLab-01-2025",
   "q_no": 27,
   "context": null,
-  "question": "Which organ is typically sampled for\ndiatom testing?",
+  "question": "Which organ is typically sampled for diatom testing?",
   "options": {
    "A": "Liver",
    "B": "Heart",
@@ -796,7 +793,7 @@
   "paper": "Sci-Offic-Bio-GS-RegiLab-01-2025",
   "q_no": 28,
   "context": null,
-  "question": "Which method is most accurate\nfor identifying endangered wood\nspecies?",
+  "question": "Which method is most accurate for identifying endangered wood species?",
   "options": {
    "A": "Visual inspection",
    "B": "DNA barcoding",
@@ -854,12 +851,12 @@
   "paper": "Sci-Offic-Bio-GS-RegiLab-01-2025",
   "q_no": 30,
   "context": null,
-  "question": "Which technique is used to create\ntransgenic animals?",
+  "question": "Which technique is used to create transgenic animals?",
   "options": {
    "A": "PCR",
    "B": "Microinjection",
    "C": "ELISA",
-   "D": "Gram staining SO/RFSL/BIO/25/9/33-B"
+   "D": "Gram staining"
   },
   "answer": "B",
   "answer_text": null,
@@ -912,10 +909,10 @@
   "paper": "Sci-Offic-Bio-GS-RegiLab-01-2025",
   "q_no": 32,
   "context": null,
-  "question": "The protein produced by the Bt gene\nis toxic to",
+  "question": "The protein produced by the Bt gene is toxic to",
   "options": {
    "A": "all insects indiscriminately",
-   "B": "specific insect pests, particu- larly lepidopteran larvae",
+   "B": "specific insect pests, particu-larly lepidopteran larvae",
    "C": "mammals and birds",
    "D": "plant cells"
   },
@@ -941,7 +938,7 @@
   "paper": "Sci-Offic-Bio-GS-RegiLab-01-2025",
   "q_no": 33,
   "context": null,
-  "question": "Drought-tolerant transgenic plants\nare often engineered with genes that",
+  "question": "Drought-tolerant transgenic plants are often engineered with genes that",
   "options": {
    "A": "increase water uptake from the soil",
    "B": "reduce water loss through transpiration",
@@ -970,12 +967,12 @@
   "paper": "Sci-Offic-Bio-GS-RegiLab-01-2025",
   "q_no": 34,
   "context": null,
-  "question": "Which disease was first treated\nusing gene therapy?\nHemophilia\nystic fibrosis\nSevere combined\nimmunodeficiency (SCID)\n(DThalassemia",
+  "question": "Which disease was first treated using gene therapy?",
   "options": {
-   "A": "",
-   "B": "",
-   "C": "",
-   "D": ""
+   "A": "Hemophilia",
+   "B": "ystic fibrosis",
+   "C": "Severe combined immunodeficiency (SCID)",
+   "D": "Thalassemia"
   },
   "answer": "C",
   "answer_text": null,
@@ -988,13 +985,8 @@
   "subject": "",
   "topic": "",
   "subtopic": "",
-  "flags": [
-   "options_incomplete",
-   "options_repeat"
-  ],
-  "images": [
-   "images/APSC-Forensic-Scientific-Officer-2025-Sci-Offic-Bio-GS-RegiLab-01-2025/q034.webp"
-  ],
+  "flags": [],
+  "images": [],
   "in_site": true
  },
  {
@@ -1004,7 +996,7 @@
   "paper": "Sci-Offic-Bio-GS-RegiLab-01-2025",
   "q_no": 35,
   "context": null,
-  "question": "The probe in Northern blotting is\n(A) complementary DNA or RNA\nsequence\nantibody\n(C) enzyme\nlipid\n3\t36. The isoelectric point (pl) of a protein is",
+  "question": "The probe in Northern blotting is\n(A) complementary DNA or RNA sequence\nantibody\nC) enzyme lipid\n3 36. The isoelectric point (pl) of a protein is",
   "options": {
    "A": "the pH at which the protein is most soluble",
    "B": "the pH at which the protein has no net charge",
@@ -1033,7 +1025,7 @@
   "paper": "Sci-Offic-Bio-GS-RegiLab-01-2025",
   "q_no": 37,
   "context": null,
-  "question": "Which type of stem cell can\ndifferentiate into all cell types\nincluding extraembryonic tissues?",
+  "question": "Which type of stem cell can differentiate into all cell types including extraembryonic tissues?",
   "options": {
    "A": "Pluripotent",
    "B": "Multipotent",
@@ -1062,12 +1054,12 @@
   "paper": "Sci-Offic-Bio-GS-RegiLab-01-2025",
   "q_no": 38,
   "context": null,
-  "question": "A solution is prepared by dissolving\n2 g of NaOH in 500 mL water. What\nis its molarity? (Molar mass of NaOH\n= 40 g/mol)",
+  "question": "A solution is prepared by dissolving 2 g of NaOH in 500 mL water. What is its molarity? (Molar mass of NaOH = 40 g/mol)",
   "options": {
-   "A": "0. 05 M",
-   "B": "B0·1M",
+   "A": "0.05 M",
+   "B": "0·1M",
    "C": "0·2 M",
-   "D": "0·4 M SO/RFSL/BIO/25/9/33-B 6"
+   "D": "0·4 M"
   },
   "answer": "B",
   "answer_text": null,
@@ -1083,9 +1075,7 @@
   "flags": [
    "math"
   ],
-  "images": [
-   "images/APSC-Forensic-Scientific-Officer-2025-Sci-Offic-Bio-GS-RegiLab-01-2025/q038.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -1124,7 +1114,7 @@
   "paper": "Sci-Offic-Bio-GS-RegiLab-01-2025",
   "q_no": 40,
   "context": null,
-  "question": "Which of the following is commonly\nused to lyse bacterial cells during\nDNA isolation?",
+  "question": "Which of the following is commonly used to lyse bacterial cells during DNA isolation?",
   "options": {
    "A": "SDS",
    "B": "EDTA",
@@ -1153,7 +1143,7 @@
   "paper": "Sci-Offic-Bio-GS-RegiLab-01-2025",
   "q_no": 41,
   "context": null,
-  "question": "Which marker is used in mitochon-\ndrial DNA analysis for forensic\nidentification?",
+  "question": "Which marker is used in mitochon-drial DNA analysis for forensic identification?",
   "options": {
    "A": "D-loop region",
    "B": "STRs",
@@ -1182,7 +1172,7 @@
   "paper": "Sci-Offic-Bio-GS-RegiLab-01-2025",
   "q_no": 42,
   "context": null,
-  "question": "The human mitochondrial genome\nis approximately",
+  "question": "The human mitochondrial genome is approximately",
   "options": {
    "A": "3 million base pairs",
    "B": "16569 base pairs",
@@ -1211,7 +1201,7 @@
   "paper": "Sci-Offic-Bio-GS-RegiLab-01-2025",
   "q_no": 43,
   "context": null,
-  "question": "In STR genotyping, alleles are\ntypically reported as",
+  "question": "In STR genotyping, alleles are typically reported as",
   "options": {
    "A": "DNA sequences",
    "B": "protein isoforms",
@@ -1240,7 +1230,7 @@
   "paper": "Sci-Offic-Bio-GS-RegiLab-01-2025",
   "q_no": 44,
   "context": null,
-  "question": "Which genetic marker is most\ncommonly used for species identi-\nfication in nonhuman DNA ana-\nlysis?",
+  "question": "Which genetic marker is most commonly used for species identi-fication in nonhuman DNA ana-lysis?",
   "options": {
    "A": "STRs",
    "B": "SNPs",
@@ -1269,7 +1259,7 @@
   "paper": "Sci-Offic-Bio-GS-RegiLab-01-2025",
   "q_no": 45,
   "context": null,
-  "question": "Which category in the IUCN Red List\nindicates a species is facing an\nextremely high risk of extinction in\nthe wild?",
+  "question": "Which category in the IUCN Red List indicates a species is facing an extremely high risk of extinction in the wild?",
   "options": {
    "A": "Vulnerable (VU)",
    "B": "Near Threatened (NT)",
@@ -1298,12 +1288,12 @@
   "paper": "Sci-Offic-Bio-GS-RegiLab-01-2025",
   "q_no": 46,
   "context": null,
-  "question": "The CBD (Convention on Biological\nDiversity) was adopted during",
+  "question": "The CBD (Convention on Biological Diversity) was adopted during",
   "options": {
    "A": "Stockholm Conference, 1972",
    "B": "Rio Earth Summit, 1992",
    "C": "Kyoto Protocol, 1997",
-   "D": "Paris Agreement, 2015 SO/RFSL/BIO/25/9/33-B"
+   "D": "Paris Agreement, 2015"
   },
   "answer": "B",
   "answer_text": null,
@@ -1327,7 +1317,7 @@
   "paper": "Sci-Offic-Bio-GS-RegiLab-01-2025",
   "q_no": 47,
   "context": null,
-  "question": "Which of the following DNA techno-\nlogies helps in determining the\ngeographical origin of wildlife\nspecies?",
+  "question": "Which of the following DNA techno-logies helps in determining the geographical origin of wildlife species?",
   "options": {
    "A": "Microsatellite analysis",
    "B": "SNP analysis",
@@ -1385,7 +1375,7 @@
   "paper": "Sci-Offic-Bio-GS-RegiLab-01-2025",
   "q_no": 49,
   "context": null,
-  "question": "Which of the following is a\ndisadvantage of nanopore sequen-\ncing?",
+  "question": "Which of the following is a disadvantage of nanopore sequen-cing?",
   "options": {
    "A": "Short read length",
    "B": "High error rate compared to Illumina",
@@ -1414,7 +1404,7 @@
   "paper": "Sci-Offic-Bio-GS-RegiLab-01-2025",
   "q_no": 50,
   "context": null,
-  "question": "What is the main advantage of using\nSNP-based testing in genetic genea-\nlogy compared to STRs?",
+  "question": "What is the main advantage of using SNP-based testing in genetic genealogy compared to STRs?",
   "options": {
    "A": "Higher resolution in determining distant relationships",
    "B": "Faster PCR amplification",
@@ -1443,7 +1433,7 @@
   "paper": "Sci-Offic-Bio-GS-RegiLab-01-2025",
   "q_no": 51,
   "context": null,
-  "question": "Which one of the following is a\ncorrect statement?",
+  "question": "Which one of the following is a correct statement?",
   "options": {
    "A": "Electric field is always conservative.",
    "B": "Electric field is conservative due to electrostatic charges while non-conservative due to a time varying magnetic field.",
@@ -1472,12 +1462,12 @@
   "paper": "Sci-Offic-Bio-GS-RegiLab-01-2025",
   "q_no": 52,
   "context": null,
-  "question": "Match Column-I with Column-II\nand select the correct answer using\nthe codes given below the lists :\nColumn—I\tColumn—II\na. Mass percentage 1. Medicine and\npharmacy\nb. Mass by volume 2. Concentration\npercentage\tof pollutants\nin water\nc. rpm\t3. Industrial\nchemical\napplications\nd. Volume percentage 4. Solution containing\nliquids",
+  "question": "Match Column-I with Column-II and select the correct answer using the codes given below the lists :\nList-I (Column—I):\n  a. Mass percentage\n  b. Mass by volume percentage\n  c. rpm\n  d. Volume percentage 4. Solution containing\nList-II (Column—II):\n  1. Medicine and pharmacy\n  2.Concentration of pollutants in water\n  3. Industrial chemical applications liquids",
   "options": {
-   "A": "a b c d 2 1 4 3",
-   "B": "a b c d 4 3 1 2",
-   "C": "a b c d 3 2 4 1",
-   "D": "a b c d 3 1 2 4 SO/RFSL/BIO/25/9/33-B 8"
+   "A": "a-2, b-1, c-4, d-3",
+   "B": "a-4, b-3, c-1, d-2",
+   "C": "a-3, b-2, c-4, d-1",
+   "D": "a-3, b-1, c-2, d-4"
   },
   "answer": "D",
   "answer_text": null,
@@ -1490,8 +1480,9 @@
   "subject": "",
   "topic": "",
   "subtopic": "",
+  "match": true,
   "flags": [
-   "layout"
+   "match_unverified"
   ],
   "images": [
    "images/APSC-Forensic-Scientific-Officer-2025-Sci-Offic-Bio-GS-RegiLab-01-2025/q052.webp"
@@ -1505,12 +1496,12 @@
   "paper": "Sci-Offic-Bio-GS-RegiLab-01-2025",
   "q_no": 53,
   "context": null,
-  "question": "The difference between the electrode\npotentials of two electrodes when no\ncurrent is drawn through the cell is\ncalled\n(cell potential\ncell emf\npotential difference\ncell voltage",
+  "question": "The difference between the electrode potentials of two electrodes when no current is drawn through the cell is called",
   "options": {
-   "A": "",
-   "B": "",
-   "C": "",
-   "D": ""
+   "A": "ell potential",
+   "B": "cell emf",
+   "C": "potential difference",
+   "D": "cell voltage"
   },
   "answer": "B",
   "answer_text": null,
@@ -1523,13 +1514,8 @@
   "subject": "",
   "topic": "",
   "subtopic": "",
-  "flags": [
-   "options_incomplete",
-   "options_repeat"
-  ],
-  "images": [
-   "images/APSC-Forensic-Scientific-Officer-2025-Sci-Offic-Bio-GS-RegiLab-01-2025/q053.webp"
-  ],
+  "flags": [],
+  "images": [],
   "in_site": true
  },
  {
@@ -1539,13 +1525,8 @@
   "paper": "Sci-Offic-Bio-GS-RegiLab-01-2025",
   "q_no": 54,
   "context": null,
-  "question": "Calculate the overall order of the\nreaction which has the rate\nexpression, Rate = k[NH3]2 [O2]2.\n0\n1\n2",
-  "options": {
-   "A": "",
-   "B": "",
-   "C": "",
-   "D": ""
-  },
+  "question": "Calculate the overall order of the reaction which has the rate expression, Rate = k[NH3]2 [O2]2 .\n(A) 0\n(B) 1 ) 2",
+  "options": {},
   "answer": "D",
   "answer_text": null,
   "answer_note": null,
@@ -1559,7 +1540,6 @@
   "subtopic": "",
   "flags": [
    "options_incomplete",
-   "options_repeat",
    "math"
   ],
   "images": [
@@ -1574,12 +1554,12 @@
   "paper": "Sci-Offic-Bio-GS-RegiLab-01-2025",
   "q_no": 55,
   "context": null,
-  "question": "Which of the following is not a\nproperty of transition elements?\nFixed oxidation states\nCatalytic property\nParamagnetic behaviour\nColour",
+  "question": "Which of the following is not a property of transition elements?",
   "options": {
-   "A": "",
-   "B": "",
-   "C": "",
-   "D": ""
+   "A": "Fixed oxidation states",
+   "B": "Catalytic property",
+   "C": "Paramagnetic behaviour",
+   "D": "Colour"
   },
   "answer": "A",
   "answer_text": null,
@@ -1592,13 +1572,8 @@
   "subject": "",
   "topic": "",
   "subtopic": "",
-  "flags": [
-   "options_incomplete",
-   "options_repeat"
-  ],
-  "images": [
-   "images/APSC-Forensic-Scientific-Officer-2025-Sci-Offic-Bio-GS-RegiLab-01-2025/q055.webp"
-  ],
+  "flags": [],
+  "images": [],
   "in_site": true
  },
  {
@@ -1608,7 +1583,7 @@
   "paper": "Sci-Offic-Bio-GS-RegiLab-01-2025",
   "q_no": 56,
   "context": null,
-  "question": "The Wurtz-Fittig reaction is the\nchemical reaction involving",
+  "question": "The Wurtz-Fittig reaction is the chemical reaction involving",
   "options": {
    "A": "two molecules of aryl halide",
    "B": "one molecule of aryl halide and alkyl halide",
@@ -1637,7 +1612,7 @@
   "paper": "Sci-Offic-Bio-GS-RegiLab-01-2025",
   "q_no": 57,
   "context": null,
-  "question": "Chlorobenzene on reaction with\nNaOH at 623 K followed by acidic\nhydrolysis produces",
+  "question": "Chlorobenzene on reaction with NaOH at 623 K followed by acidic hydrolysis produces",
   "options": {
    "A": "Sodium phenoxide",
    "B": "enzaldehyde",
@@ -1666,7 +1641,7 @@
   "paper": "Sci-Offic-Bio-GS-RegiLab-01-2025",
   "q_no": 58,
   "context": null,
-  "question": "Patients with osteomalacia (joint\npain in adults) have a deficiency of",
+  "question": "Patients with osteomalacia (joint pain in adults) have a deficiency of",
   "options": {
    "A": "vitamin K",
    "B": "vitamin B2",
@@ -1724,12 +1699,12 @@
   "paper": "Sci-Offic-Bio-GS-RegiLab-01-2025",
   "q_no": 60,
   "context": null,
-  "question": "Which one of the following has the\nlargest population in food chain?\n)Producer\n(Primary consumer\nSecondary consumer\nDecomposer\nSO/RFSL/BIO/25/9/33-B",
+  "question": "Which one of the following has the largest population in food chain?",
   "options": {
-   "A": "",
-   "B": "",
-   "C": "",
-   "D": ""
+   "A": "Producer",
+   "B": "Primary consumer",
+   "C": "Secondary consumer",
+   "D": "Decomposer"
   },
   "answer": "D",
   "answer_text": null,
@@ -1742,13 +1717,8 @@
   "subject": "",
   "topic": "",
   "subtopic": "",
-  "flags": [
-   "options_incomplete",
-   "options_repeat"
-  ],
-  "images": [
-   "images/APSC-Forensic-Scientific-Officer-2025-Sci-Offic-Bio-GS-RegiLab-01-2025/q060.webp"
-  ],
+  "flags": [],
+  "images": [],
   "in_site": true
  },
  {
@@ -1758,7 +1728,7 @@
   "paper": "Sci-Offic-Bio-GS-RegiLab-01-2025",
   "q_no": 61,
   "context": null,
-  "question": "The dough, which is used to make\nbread, is fermented by yeast called",
+  "question": "The dough, which is used to make bread, is fermented by yeast called",
   "options": {
    "A": "Candida stellata",
    "B": "Brettanomyces bruxellensis",
@@ -1787,7 +1757,7 @@
   "paper": "Sci-Offic-Bio-GS-RegiLab-01-2025",
   "q_no": 62,
   "context": null,
-  "question": "is a waste disposal method\nwhere solid organic wastes are\nconverted to the residues and\ngaseous products through\ncombustion.",
+  "question": "is a waste disposal method where solid organic wastes are converted to the residues and gaseous products through combustion.",
   "options": {
    "A": "Incarnation",
    "B": "Incineration",
@@ -1816,12 +1786,12 @@
   "paper": "Sci-Offic-Bio-GS-RegiLab-01-2025",
   "q_no": 63,
   "context": null,
-  "question": "Which one of the following endan-\ngered mammalian species is con-\nfined to Assam only?\nPigmy hog\nOne-horned rhinoceros\nHoolock gibbon\nGolden langur",
+  "question": "Which one of the following endan-gered mammalian species is con-fined to Assam only?",
   "options": {
-   "A": "",
-   "B": "",
-   "C": "",
-   "D": ""
+   "A": "Pigmy hog",
+   "B": "One-horned rhinoceros",
+   "C": "Hoolock gibbon",
+   "D": "Golden langur"
   },
   "answer": "A",
   "answer_text": null,
@@ -1834,13 +1804,8 @@
   "subject": "",
   "topic": "",
   "subtopic": "",
-  "flags": [
-   "options_incomplete",
-   "options_repeat"
-  ],
-  "images": [
-   "images/APSC-Forensic-Scientific-Officer-2025-Sci-Offic-Bio-GS-RegiLab-01-2025/q063.webp"
-  ],
+  "flags": [],
+  "images": [],
   "in_site": true
  },
  {
@@ -1850,7 +1815,7 @@
   "paper": "Sci-Offic-Bio-GS-RegiLab-01-2025",
   "q_no": 64,
   "context": null,
-  "question": "The following are the four Ahom\nkings. In which chronological order\nthey ruled?",
+  "question": "The following are the four Ahom kings. In which chronological order they ruled?",
   "options": {
    "A": "Sudangphaa, Susenphaa, Suklengmung, Sutanphaa",
    "B": "Sudangphaa, Suklengmung, Susenphaa, Sutanphaa",
@@ -1879,7 +1844,7 @@
   "paper": "Sci-Offic-Bio-GS-RegiLab-01-2025",
   "q_no": 65,
   "context": null,
-  "question": "Which of the following are correctly\nmatched?\n1. SAARC-Kathmandu\n2. Act East Policy—Narasimha Rao\n3. Asian Infrastructure\nInvestment Bank-Kuala Lumpur\n4. Neighbourhood First Policy—\nNarendra Modi\nChoose the correct answer from the\noptions given below.",
+  "question": "Which of the following are correctly matched?\n1. SAARC-Kathmandu\n2. Act East Policy—Narasimha Rao\n3. Asian Infrastructure Investment Bank-Kuala Lumpur\n4. Neighbourhood First Policy— Narendra Modi\nChoose the correct answer from the options given below.",
   "options": {
    "A": "2 and 3 only",
    "B": "3 and 4 only",
@@ -1908,12 +1873,12 @@
   "paper": "Sci-Offic-Bio-GS-RegiLab-01-2025",
   "q_no": 66,
   "context": null,
-  "question": "If a company declares a 100%\ndividend, the shareholder will get an\namount equal to the",
+  "question": "If a company declares a 100% dividend, the shareholder will get an amount equal to the",
   "options": {
    "A": "face value of the share",
    "B": "market value of the share",
    "C": "previous dividend announced",
-   "D": "face value or market value, whichever is higher SO/RFSL/BIO/25/9/33-B 10"
+   "D": "face value or market value, whichever is higher"
   },
   "answer": "A",
   "answer_text": null,
@@ -1937,7 +1902,7 @@
   "paper": "Sci-Offic-Bio-GS-RegiLab-01-2025",
   "q_no": 67,
   "context": null,
-  "question": "Which among the following are raw\nmaterials used for paper industry in\nIndia?\n1. Bamboo\n2. Recycled fibre\n3. Softwood\n4. Rice husk\nChoose the correct option from the\nchoices given below.",
+  "question": "Which among the following are raw materials used for paper industry in India?\n1. Bamboo\n2. Recycled fibre\n3. Softwood\n4. Rice husk\nChoose the correct option from the choices given below.",
   "options": {
    "A": "1 and 3 only",
    "B": "1, 2 and 4 only",
@@ -1966,7 +1931,7 @@
   "paper": "Sci-Offic-Bio-GS-RegiLab-01-2025",
   "q_no": 68,
   "context": null,
-  "question": "Identify the correctly matched pair\nrelated to locations of various\nprojects in India.",
+  "question": "Identify the correctly matched pair related to locations of various projects in India.",
   "options": {
    "A": "Baira Siul : Himachal Project Pradesh",
    "B": "Salal Project : Haryana",
@@ -1995,7 +1960,7 @@
   "paper": "Sci-Offic-Bio-GS-RegiLab-01-2025",
   "q_no": 69,
   "context": null,
-  "question": "The Tropic of Cancer passes through\nwhich of the following groups of\nIndian States?",
+  "question": "The Tropic of Cancer passes through\nwhich of the following groups of Indian States?",
   "options": {
    "A": "Rajasthan, Jharkhand, West Bengal, Mizoram",
    "B": "Uttar Pradesh, Madhya Pradesh, Bihar, Jharkhand",
@@ -2024,12 +1989,12 @@
   "paper": "Sci-Offic-Bio-GS-RegiLab-01-2025",
   "q_no": 70,
   "context": null,
-  "question": "Comets are celestial bodies moving\nabout the solar system in",
+  "question": "Comets are celestial bodies moving about the solar system in",
   "options": {
    "A": "elliptical or hyperbolic orbits, usually accompanied by a shining tail",
-   "B": "hyperbolic orbit always accom- panied by shining head",
-   "C": "elliptical orbits usually accom- panied by a long shining tail",
-   "D": "hyperbolic orbit without projec- ting any tail or head"
+   "B": "hyperbolic orbit always accom-panied by shining head",
+   "C": "elliptical orbits usually accom-panied by a long shining tail",
+   "D": "hyperbolic orbit without projec-ting any tail or head"
   },
   "answer": "C",
   "answer_text": null,
@@ -2053,12 +2018,12 @@
   "paper": "Sci-Offic-Bio-GS-RegiLab-01-2025",
   "q_no": 71,
   "context": null,
-  "question": "An amendment to the Constitution\nof India can be initiated by the\n1. Lok Sabha\n2. Rajya Sabha\n3. State Legislatures\n4. President\nSelect the correct answer from the\noptions given below.",
+  "question": "An amendment to the Constitution of India can be initiated by the\n1. Lok Sabha\n2. Rajya Sabha\n3. State Legislatures\n4. President\nSelect the correct answer from the options given below.",
   "options": {
    "A": "1 alone",
    "B": "1 and 2",
    "C": "1, 2 and 3",
-   "D": "2, 3 and 4"
+   "D": "D2, 3 and 4"
   },
   "answer": "B",
   "answer_text": null,
@@ -2082,12 +2047,12 @@
   "paper": "Sci-Offic-Bio-GS-RegiLab-01-2025",
   "q_no": 72,
   "context": null,
-  "question": "Which of the following are the\nmatters on which a constitutional\namendment is possible only with\nthe ratification of the legislatures of\nnot less than one-half of the States?\n1. Election of the President\n2. Representation of the States in\nthe Parliament\n3. Any of the lists in the 7th\nSchedule\n4. Abolition of the Legislature\nCouncil of a State\nSelect the correct answer from the\noptions given below.",
+  "question": "Which of the following are the matters on which a constitutional amendment is possible only with the ratification of the legislatures of not less than one-half of the States?\n1. Election of the President\n2. Representation of the States in the Parliament\n3. Any of the lists in the 7th Schedule\n4. Abolition of the Legislature Council of a State\nSelect the correct answer from the options given below.",
   "options": {
    "A": "1, 2 and 3",
    "B": "1, 2 and 4",
    "C": "1, 3 and 4",
-   "D": "2, 3 and 4 SO/RFSL/BIO/25/9/33-B"
+   "D": "2, 3 and 4"
   },
   "answer": "A",
   "answer_text": null,
@@ -2111,7 +2076,7 @@
   "paper": "Sci-Offic-Bio-GS-RegiLab-01-2025",
   "q_no": 73,
   "context": null,
-  "question": "Which one of the following depicts\nthe correct chronological order in\nwhich the four major Lawn\nTennis Tournaments are conducted\nannually?",
+  "question": "Which one of the following depicts the correct chronological order in which the four major Lawn Tennis Tournaments are conducted annually?",
   "options": {
    "A": "Australian Open→French Open →US Open→Wimbledon",
    "B": "Wimbledon→Australian Open→French Open→US Open",
@@ -2140,7 +2105,7 @@
   "paper": "Sci-Offic-Bio-GS-RegiLab-01-2025",
   "q_no": 74,
   "context": null,
-  "question": "Which of the following are not\nassociated with football?\n1. Confederations Cup\n2. Deodhar Trophy\n3. Rothmans Cup\n4. Kalinga Cup\nChoose the correct answer from the\nfollowing options.",
+  "question": "Which of the following are not associated with football?\n1. Confederations Cup\n2. Deodhar Trophy\n3. Rothmans Cup\n4. Kalinga Cup\nChoose the correct answer from the following options.",
   "options": {
    "A": "2 and 3",
    "B": "1 and 2",
@@ -2169,12 +2134,12 @@
   "paper": "Sci-Offic-Bio-GS-RegiLab-01-2025",
   "q_no": 75,
   "context": null,
-  "question": "If ROAD is written as URDG, then\nSWAN should be written as",
+  "question": "If ROAD is written as URDG, then SWAN should be written as",
   "options": {
    "A": "VXDQ",
    "B": "VZDQ",
    "C": "VZDP",
-   "D": "DUXDQ"
+   "D": "UXDQ"
   },
   "answer": "B",
   "answer_text": null,
@@ -2198,7 +2163,7 @@
   "paper": "Sci-Offic-Bio-GS-RegiLab-01-2025",
   "q_no": 76,
   "context": null,
-  "question": "5 skilled workers can build a wall in\n20 days, 8 semiskilled workers can\nbuild the wall in 25 days,\n10 unskilled workers can build the\nwall in 30 days. If a team has\n2 skilled, 6 semiskilled and\n5 unskilled workers, how long will it\ntake to build the wall?",
+  "question": "5 skilled workers can build a wall in 20 days, 8 semiskilled workers can build the wall in 25 days, 10 unskilled workers can build the wall in 30 days. If a team has 2 skilled, 6 semiskilled and 5 unskilled workers, how long will it take to build the wall?",
   "options": {
    "A": "20 days",
    "B": "18 days",
@@ -2227,11 +2192,11 @@
   "paper": "Sci-Offic-Bio-GS-RegiLab-01-2025",
   "q_no": 77,
   "context": null,
-  "question": "The difference in interests received\nfrom two different banks on 1,000\nfor 2 years is 20. Thus the\ndifference in their rate is",
+  "question": "The difference in interests received from two different banks on 1,000 for 2 years is 20. Thus the difference in their rate is",
   "options": {
    "A": "1%",
    "B": "1·5%",
-   "C": "0. 50%",
+   "C": "0.50%",
    "D": "2%"
   },
   "answer": "A",
@@ -2256,12 +2221,12 @@
   "paper": "Sci-Offic-Bio-GS-RegiLab-01-2025",
   "q_no": 78,
   "context": null,
-  "question": "A is two years older than B who is\ntwice as old as C. If the total of the\nages of A, B and C be 27 years, then\nhow old is B?",
+  "question": "A is two years older than B who is twice as old as C. If the total of the ages of A, B and C be 27 years, then how old is B?",
   "options": {
    "A": "8 years",
    "B": "9 years",
    "C": "10 years",
-   "D": "11 years SO/RFSL/BIO/25/9/33-B 12"
+   "D": "11 years"
   },
   "answer": "C",
   "answer_text": null,
@@ -2285,7 +2250,7 @@
   "paper": "Sci-Offic-Bio-GS-RegiLab-01-2025",
   "q_no": 79,
   "context": null,
-  "question": "Which of the following dramas\nwas/were not written by Srimanta\nSankardeva?\n1. Keli Gopal\n2. Arjun Bhanjan\n3. Ram Vijay\n4. Rukmini Haran\nChoose the correct answer from the\nfollowing options.",
+  "question": "Which of the following dramas was/were not written by Srimanta Sankardeva?\n1. Keli Gopal\n2. Arjun Bhanjan\n3. Ram Vijay\n4. Rukmini Haran\nChoose the correct answer from the following options.",
   "options": {
    "A": "1 only",
    "B": "2 only",
@@ -2314,7 +2279,7 @@
   "paper": "Sci-Offic-Bio-GS-RegiLab-01-2025",
   "q_no": 80,
   "context": null,
-  "question": "Which of the following persons did\nnot receive the Sahitya Akademi\nAward?\n1. Jatindra Nath Duwara\n2. Manikuntala Bhattacharya\n3. Jyoti Prasad Agarwala\n4. Anuradha Sharma Pujari\nSelect the correct answer from the\nfollowing options.",
+  "question": "Which of the following persons did not receive the Sahitya Akademi Award?\n1. Jatindra Nath Duwara\n2. Manikuntala Bhattacharya\n3. Jyoti Prasad Agarwala\n4. Anuradha Sharma Pujari\nSelect the correct answer from the following options.",
   "options": {
    "A": "1 and 2",
    "B": "2 and 3",
@@ -2343,7 +2308,7 @@
   "paper": "Sci-Offic-Bio-GS-RegiLab-01-2025",
   "q_no": 81,
   "context": null,
-  "question": "Consider the following matches :\n1. Bt Cotton : Cry1Ab\n2. Bt Brinjal : CP4 EPSPS\n3. HTBt cotton : Cry1Ac\nSelect the option from the following\nshowing correct matching pair.",
+  "question": "Consider the following matches :\n1. Bt Cotton : Cry1Ab\n2. Bt Brinjal : CP4 EPSPS\n3. HTBt cotton : Cry1Ac\nSelect the option from the following showing correct matching pair.",
   "options": {
    "A": "1 and 2",
    "B": "1 only",
@@ -2372,7 +2337,7 @@
   "paper": "Sci-Offic-Bio-GS-RegiLab-01-2025",
   "q_no": 82,
   "context": null,
-  "question": "Choose the correct option.\nTrees : Forest :: Grass :",
+  "question": "Choose the correct option. Trees : Forest :: Grass :",
   "options": {
    "A": "Farm",
    "B": "Garden",
@@ -2401,12 +2366,12 @@
   "paper": "Sci-Offic-Bio-GS-RegiLab-01-2025",
   "q_no": 83,
   "context": null,
-  "question": "Choose the correct substitute of the\nunderlined idiom.\nFor the first week, the assistant\nfelt like a fish out of water.",
+  "question": "Choose the correct substitute of the underlined idiom. For the first week, the assistant felt like a fish out of water.",
   "options": {
    "A": "Frustrated",
    "B": "Disappointed",
    "C": "Uncomfortable",
-   "D": "Homeless SO/RFSL/BIO/25/9/33-B"
+   "D": "Homeless"
   },
   "answer": "C",
   "answer_text": null,
@@ -2430,7 +2395,7 @@
   "paper": "Sci-Offic-Bio-GS-RegiLab-01-2025",
   "q_no": 84,
   "context": null,
-  "question": "Identify the correct meaning of\nitalicized idiom.\nThe company has been handed\nover to the new owners, lock,\nstock and barrel.",
+  "question": "Identify the correct meaning of italicized idiom. The company has been handed over to the new owners, lock, stock and barrel.",
   "options": {
    "A": "Completely",
    "B": "Financially",
@@ -2459,12 +2424,12 @@
   "paper": "Sci-Offic-Bio-GS-RegiLab-01-2025",
   "q_no": 85,
   "context": null,
-  "question": "He is the friend\tI trust the\nmost.\nThe correct word to fill in the blank\nis\nthat\nwhom\nwhich\nDwho",
+  "question": "He is the friend I trust the most. The correct word to fill in the blank is",
   "options": {
-   "A": "",
-   "B": "",
-   "C": "",
-   "D": ""
+   "A": "that",
+   "B": "whom",
+   "C": "which",
+   "D": "Dwho"
   },
   "answer": "B",
   "answer_text": null,
@@ -2477,13 +2442,8 @@
   "subject": "",
   "topic": "",
   "subtopic": "",
-  "flags": [
-   "options_incomplete",
-   "options_repeat"
-  ],
-  "images": [
-   "images/APSC-Forensic-Scientific-Officer-2025-Sci-Offic-Bio-GS-RegiLab-01-2025/q085.webp"
-  ],
+  "flags": [],
+  "images": [],
   "in_site": true
  },
  {
@@ -2493,7 +2453,7 @@
   "paper": "Sci-Offic-Bio-GS-RegiLab-01-2025",
   "q_no": 86,
   "context": null,
-  "question": "Arrange the following words as per\nthe order in the English dictionary.\n1. Brisk\n2. Bren\n3. Brief\n4. Bridge\nChoose the correct option using the\ncodes given below.",
+  "question": "Arrange the following words as per the order in the English dictionary.\n1. Brisk\n2. Bren\n3. Brief\n4. Bridge\nChoose the correct option using the\ncodes given below.",
   "options": {
    "A": "1,2, 3, 4",
    "B": "4,3,21",
@@ -2522,7 +2482,7 @@
   "paper": "Sci-Offic-Bio-GS-RegiLab-01-2025",
   "q_no": 87,
   "context": null,
-  "question": "They caught the fugitive the\ncorner of the street.\nThe correct preposition to fill in the\nblank is",
+  "question": "They caught the fugitive the corner of the street. The correct preposition to fill in the blank is",
   "options": {
    "A": "at",
    "B": "on",
@@ -2551,7 +2511,7 @@
   "paper": "Sci-Offic-Bio-GS-RegiLab-01-2025",
   "q_no": 88,
   "context": null,
-  "question": "Complete the sentence by selecting\nthe correct option.\nYour house is very beautiful.\nHow long__here.",
+  "question": "Complete the sentence by selecting the correct option. Your house is very beautiful. How long__here.",
   "options": {
    "A": "have you lived",
    "B": "have you been living",
@@ -2580,10 +2540,10 @@
   "paper": "Sci-Offic-Bio-GS-RegiLab-01-2025",
   "q_no": 89,
   "context": null,
-  "question": "Of the following comparisons,\nidentify the irregular comparison.",
+  "question": "Of the following comparisons, identify the irregular comparison.",
   "options": {
    "A": "Small-Smaller-—Smallest",
-   "B": "Bold-Bolder—Boldest",
+   "B": "BBold-Bolder—Boldest",
    "C": "Little-Lesser-—Least",
    "D": "Big-Bigger-Biggest"
   },
@@ -2614,7 +2574,7 @@
    "A": "He behaves as if he was a king.",
    "B": "He behaves as if he were a king.",
    "C": "He behaves like a king.",
-   "D": "He behaves as if he is a king. SO/RFSL/BIO/25/9/33-B"
+   "D": "He behaves as if he is a king."
   },
   "answer": "B",
   "answer_text": null,
@@ -2638,7 +2598,7 @@
   "paper": "Sci-Offic-Bio-GS-RegiLab-01-2025",
   "q_no": 91,
   "context": null,
-  "question": "Choose the correct passive voice of\nthe following sentence :\nPost this letter.\"",
+  "question": "Choose the correct passive voice of the following sentence : Post this letter.\"",
   "options": {
    "A": "This letter has to post.",
    "B": "You should post this letter.",
@@ -2667,7 +2627,7 @@
   "paper": "Sci-Offic-Bio-GS-RegiLab-01-2025",
   "q_no": 92,
   "context": null,
-  "question": "The proverb, \"all that glitters is not\ngold\", suggests that we should not\nbe fooled by",
+  "question": "The proverb, \"all that glitters is not gold\", suggests that we should not be fooled by",
   "options": {
    "A": "vision",
    "B": "site",
@@ -2725,12 +2685,12 @@
   "paper": "Sci-Offic-Bio-GS-RegiLab-01-2025",
   "q_no": 94,
   "context": null,
-  "question": "Select the correct plural form of\nerratum.",
+  "question": "Select the correct plural form of erratum.",
   "options": {
    "A": "Erratia",
    "B": "Erratums",
    "C": "Erratiums",
-   "D": "D Errata"
+   "D": "Errata"
   },
   "answer": "D",
   "answer_text": null,
@@ -2754,12 +2714,12 @@
   "paper": "Sci-Offic-Bio-GS-RegiLab-01-2025",
   "q_no": 95,
   "context": null,
-  "question": "Pick up the word that does not take\n-ves' in its plural form.\nThief\nShelf\nProof\nWolf",
+  "question": "Pick up the word that does not take -ves' in its plural form.",
   "options": {
-   "A": "",
-   "B": "",
-   "C": "",
-   "D": ""
+   "A": "Thief",
+   "B": "Shelf",
+   "C": "Proof",
+   "D": "Wolf"
   },
   "answer": "C",
   "answer_text": null,
@@ -2772,13 +2732,8 @@
   "subject": "",
   "topic": "",
   "subtopic": "",
-  "flags": [
-   "options_incomplete",
-   "options_repeat"
-  ],
-  "images": [
-   "images/APSC-Forensic-Scientific-Officer-2025-Sci-Offic-Bio-GS-RegiLab-01-2025/q095.webp"
-  ],
+  "flags": [],
+  "images": [],
   "in_site": true
  },
  {
@@ -2788,7 +2743,7 @@
   "paper": "Sci-Offic-Bio-GS-RegiLab-01-2025",
   "q_no": 96,
   "context": null,
-  "question": "Pressure cooker reduces cooking\ntime because",
+  "question": "Pressure cooker reduces cooking time because",
   "options": {
    "A": "the heat is more easily distributed",
    "B": "the higher pressure tenderizes the food",
@@ -2817,12 +2772,12 @@
   "paper": "Sci-Offic-Bio-GS-RegiLab-01-2025",
   "q_no": 97,
   "context": null,
-  "question": "An AC source is connected to a\nresistive circuit. Which of the\nfollowing is true?\n8$\nCurrent leads to voltage\nVoltage leads to current\nEither or depending on\nthe value of resistance\nCurrent and voltage are in\nphase\nSO/RFSL/BIO/25/9/33-B",
+  "question": "An AC source is connected to a resistive circuit. Which of the following is true? 8$",
   "options": {
-   "A": "",
-   "B": "",
-   "C": "",
-   "D": ""
+   "A": "Current leads to voltage",
+   "B": "Voltage leads to current",
+   "C": "Either (A) or (B) depending on the value of resistance",
+   "D": "Current and voltage are in phase"
   },
   "answer": "D",
   "answer_text": null,
@@ -2836,13 +2791,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete",
-   "options_repeat",
    "symbols"
   ],
-  "images": [
-   "images/APSC-Forensic-Scientific-Officer-2025-Sci-Offic-Bio-GS-RegiLab-01-2025/q097.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -2852,7 +2803,7 @@
   "paper": "Sci-Offic-Bio-GS-RegiLab-01-2025",
   "q_no": 98,
   "context": null,
-  "question": "The focal length of a convex lens in\nair is 10 cm. Find its focal length in\nwater. Given that µg (refractive\nindex of glass with respect to air) =\nand µw (refractive index of water\nwith respect to air) =",
+  "question": "The focal length of a convex lens in air is 10 cm. Find its focal length in water. Given that µg (refractive index of glass with respect to air) = 3 and µw (refractive index of water 2 4 with respect to air) = 3",
   "options": {
    "A": "40 cm",
    "B": "2·5 cm",
@@ -2874,9 +2825,7 @@
    "symbols",
    "math"
   ],
-  "images": [
-   "images/APSC-Forensic-Scientific-Officer-2025-Sci-Offic-Bio-GS-RegiLab-01-2025/q098.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -2886,7 +2835,7 @@
   "paper": "Sci-Offic-Bio-GS-RegiLab-01-2025",
   "q_no": 99,
   "context": null,
-  "question": "During the propagation of electro-\nmagnetic waves in a medium",
+  "question": "During the propagation of electro-magnetic waves in a medium",
   "options": {
    "A": "electric energy density is double of the magnetic energy density",
    "B": "electric energy density is half of the magnetic energy density",
@@ -2915,12 +2864,12 @@
   "paper": "Sci-Offic-Bio-GS-RegiLab-01-2025",
   "q_no": 100,
   "context": null,
-  "question": "The electric potential V is given as a\nfunction of distance x (meter) by\nV = (5x2 +10 -9) volt. The value of\nelectric field at x = 1 is",
+  "question": "The electric potential V is given as a function of distance x (meter) by V = (5x2 +10 -9) volt. The value of electric field at x = 1 is",
   "options": {
    "A": "-20 V/m",
-   "B": "B6 V/m",
-   "C": "11 V/m",
-   "D": "23 V/m SEAL SO/RFSL/BIO/25/9/33-B 16 26T-130×4"
+   "B": "6 V/m",
+   "C": "11 V/m 23 V/m",
+   "D": "SO/RFSL/BIO/25/9/33-B 16 26T-130×4"
   },
   "answer": "A",
   "answer_text": null,
@@ -2934,7 +2883,8 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "math"
+   "math",
+   "match_unverified"
   ],
   "images": [
    "images/APSC-Forensic-Scientific-Officer-2025-Sci-Offic-Bio-GS-RegiLab-01-2025/q100.webp",

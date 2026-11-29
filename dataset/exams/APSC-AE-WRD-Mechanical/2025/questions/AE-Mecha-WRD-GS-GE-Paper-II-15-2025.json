@@ -1,32 +1,112 @@
 [
  {
-  "id": "APSC-AE-WRD-Mechanical-2025-AE-Mecha-WRD-GS-GE-Paper-II-15-2025-Q004",
+  "id": "APSC-AE-WRD-Mechanical-2025-AE-Mecha-WRD-GS-GE-Paper-II-15-2025-Q001",
   "exam": "APSC-AE-WRD-Mechanical",
   "cycle": "2025",
   "paper": "AE-Mecha-WRD-GS-GE-Paper-II-15-2025",
-  "q_no": 4,
+  "q_no": 1,
   "context": null,
-  "question": "The example shown above is the only correct method of answering.",
-  "options": {
-   "A": "",
-   "B": "",
-   "C": "",
-   "D": ""
-  },
+  "question": "Jain philosophy is known as () Pudgala (B) Samkhya ) Samachari (D) Syadvada",
+  "options": {},
   "answer": "D",
   "answer_text": null,
   "answer_note": null,
   "answer_source": "official_provisional_key",
   "has_visual": false,
   "text_source": "ocr",
-  "page": 1,
+  "page": 2,
   "series": "A",
   "subject": "",
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete",
-   "options_repeat"
+   "options_incomplete"
+  ],
+  "images": [
+   "images/APSC-AE-WRD-Mechanical-2025-AE-Mecha-WRD-GS-GE-Paper-II-15-2025/q001.webp"
+  ],
+  "in_site": true
+ },
+ {
+  "id": "APSC-AE-WRD-Mechanical-2025-AE-Mecha-WRD-GS-GE-Paper-II-15-2025-Q002",
+  "exam": "APSC-AE-WRD-Mechanical",
+  "cycle": "2025",
+  "paper": "AE-Mecha-WRD-GS-GE-Paper-II-15-2025",
+  "q_no": 2,
+  "context": null,
+  "question": "Match the following :\nList-I:\n  a. Buddhacharita\n  b. Sutralankara\n  c. Milinda Panha\n  d. Madhyamika Karika\nList-II:\n  1. Nagasena\n  2. Ashvaghosha\n  3. Nagarjuna\n  4. Asanga\nSelect the correct answer using the codes given below.",
+  "options": {
+   "A": "a-1, b-2, c-4, d-3",
+   "B": "a-3, b-1, c-2, d-4",
+   "C": "a-2, b-4, c-1, d-3",
+   "D": "a-4, b-3, c-2, d-1"
+  },
+  "answer": "C",
+  "answer_text": null,
+  "answer_note": null,
+  "answer_source": "official_provisional_key",
+  "has_visual": false,
+  "text_source": "ocr",
+  "page": 2,
+  "series": "A",
+  "subject": "",
+  "topic": "",
+  "subtopic": "",
+  "match": true,
+  "flags": [],
+  "images": [],
+  "in_site": true
+ },
+ {
+  "id": "APSC-AE-WRD-Mechanical-2025-AE-Mecha-WRD-GS-GE-Paper-II-15-2025-Q003",
+  "exam": "APSC-AE-WRD-Mechanical",
+  "cycle": "2025",
+  "paper": "AE-Mecha-WRD-GS-GE-Paper-II-15-2025",
+  "q_no": 3,
+  "context": null,
+  "question": "Rummindei Pillar of Ashoka is put up to mark Buddha's birth place Benlightenment first sermon death",
+  "options": {},
+  "answer": "A",
+  "answer_text": null,
+  "answer_note": null,
+  "answer_source": "official_provisional_key",
+  "has_visual": false,
+  "text_source": "ocr",
+  "page": 2,
+  "series": "A",
+  "subject": "",
+  "topic": "",
+  "subtopic": "",
+  "flags": [
+   "options_incomplete"
+  ],
+  "images": [
+   "images/APSC-AE-WRD-Mechanical-2025-AE-Mecha-WRD-GS-GE-Paper-II-15-2025/q003.webp"
+  ],
+  "in_site": true
+ },
+ {
+  "id": "APSC-AE-WRD-Mechanical-2025-AE-Mecha-WRD-GS-GE-Paper-II-15-2025-Q004",
+  "exam": "APSC-AE-WRD-Mechanical",
+  "cycle": "2025",
+  "paper": "AE-Mecha-WRD-GS-GE-Paper-II-15-2025",
+  "q_no": 4,
+  "context": null,
+  "question": "Harshacharita was written by Kautilya () Hiuen Tsang Aryabhata(Banabhatta",
+  "options": {},
+  "answer": "D",
+  "answer_text": null,
+  "answer_note": null,
+  "answer_source": "official_provisional_key",
+  "has_visual": false,
+  "text_source": "ocr",
+  "page": 2,
+  "series": "A",
+  "subject": "",
+  "topic": "",
+  "subtopic": "",
+  "flags": [
+   "options_incomplete"
   ],
   "images": [
    "images/APSC-AE-WRD-Mechanical-2025-AE-Mecha-WRD-GS-GE-Paper-II-15-2025/q004.webp"
@@ -40,12 +120,12 @@
   "paper": "AE-Mecha-WRD-GS-GE-Paper-II-15-2025",
   "q_no": 5,
   "context": null,
-  "question": "Use of eraser, blade, chemical whitener fluid to rectify any response is prohibited.\nPlease ensure that the Test Booklet has the required number of pages (16) and 100 questions immediately after",
+  "question": "In 1838, the Government appointed a Law Commission to codify Indian Law. The Commission was headed by",
   "options": {
-   "A": "",
-   "B": "",
-   "C": "",
-   "D": ""
+   "A": "Lord Macaulay",
+   "B": "Warren Hastings",
+   "C": "Lord Ripon",
+   "D": "Lord Cornwallis"
   },
   "answer": "A",
   "answer_text": null,
@@ -53,18 +133,13 @@
   "answer_source": "official_provisional_key",
   "has_visual": false,
   "text_source": "ocr",
-  "page": 1,
+  "page": 2,
   "series": "A",
   "subject": "",
   "topic": "",
   "subtopic": "",
-  "flags": [
-   "options_incomplete",
-   "options_repeat"
-  ],
-  "images": [
-   "images/APSC-AE-WRD-Mechanical-2025-AE-Mecha-WRD-GS-GE-Paper-II-15-2025/q005.webp"
-  ],
+  "flags": [],
+  "images": [],
   "in_site": true
  },
  {
@@ -74,12 +149,12 @@
   "paper": "AE-Mecha-WRD-GS-GE-Paper-II-15-2025",
   "q_no": 6,
   "context": null,
-  "question": "opening the Booklet. In case of any discrepancy, please report the same to the Invigilator.\nNo candidate shall be admitted to the Examination Hall/Room 20 minutes after the commencement of the",
+  "question": "\"One religion, one caste, one God for mankind\" was the famous slogan of",
   "options": {
-   "A": "",
-   "B": "",
-   "C": "",
-   "D": ""
+   "A": "Swami Vivekananda",
+   "B": ". R. Ambedkar",
+   "C": "Sree Narayana Guru",
+   "D": "Rabindranath Tagore"
   },
   "answer": "C",
   "answer_text": null,
@@ -87,18 +162,13 @@
   "answer_source": "official_provisional_key",
   "has_visual": false,
   "text_source": "ocr",
-  "page": 1,
+  "page": 2,
   "series": "A",
   "subject": "",
   "topic": "",
   "subtopic": "",
-  "flags": [
-   "options_incomplete",
-   "options_repeat"
-  ],
-  "images": [
-   "images/APSC-AE-WRD-Mechanical-2025-AE-Mecha-WRD-GS-GE-Paper-II-15-2025/q006.webp"
-  ],
+  "flags": [],
+  "images": [],
   "in_site": true
  },
  {
@@ -108,12 +178,12 @@
   "paper": "AE-Mecha-WRD-GS-GE-Paper-II-15-2025",
   "q_no": 7,
   "context": null,
-  "question": "examination.\nNo candidate shall leave the Examination Hall/Room without prior permission of the Supervisor/Invigilator. No\ncandidate shall be permitted to hand over his/her Answer-Sheet and leave the Examination Hall/Room before",
+  "question": "The illustration work of the medieval Assamese text, Hastividyarnava was done by",
   "options": {
-   "A": "",
-   "B": "",
-   "C": "",
-   "D": ""
+   "A": "Dibar and Dosai",
+   "B": "Rama Saraswati",
+   "C": "Sukumar Barkaith",
+   "D": "Suryakhan Daibegya"
   },
   "answer": "C",
   "answer_text": null,
@@ -121,18 +191,13 @@
   "answer_source": "official_provisional_key",
   "has_visual": false,
   "text_source": "ocr",
-  "page": 1,
+  "page": 2,
   "series": "A",
   "subject": "",
   "topic": "",
   "subtopic": "",
-  "flags": [
-   "options_incomplete",
-   "options_repeat"
-  ],
-  "images": [
-   "images/APSC-AE-WRD-Mechanical-2025-AE-Mecha-WRD-GS-GE-Paper-II-15-2025/q007.webp"
-  ],
+  "flags": [],
+  "images": [],
   "in_site": true
  },
  {
@@ -142,27 +207,21 @@
   "paper": "AE-Mecha-WRD-GS-GE-Paper-II-15-2025",
   "q_no": 8,
   "context": null,
-  "question": "expiry of the full time allotted for each paper.\nNo Mobile Phone, Electronic Communication Device, etc., are allowed to be carried inside the Examination\nHall/Room by the candidates. Any Mobile Phone, Electronic Communication Device, etc., found in possession",
-  "options": {
-   "A": "",
-   "B": "",
-   "C": "",
-   "D": ""
-  },
+  "question": "Brihadeshwara Temple at Tanjore was built by Rajaraja I Rajaraja II Chandragupta Maurya Rajendra Chola",
+  "options": {},
   "answer": "A",
   "answer_text": null,
   "answer_note": null,
   "answer_source": "official_provisional_key",
   "has_visual": false,
   "text_source": "ocr",
-  "page": 1,
+  "page": 2,
   "series": "A",
   "subject": "",
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete",
-   "options_repeat"
+   "options_incomplete"
   ],
   "images": [
    "images/APSC-AE-WRD-Mechanical-2025-AE-Mecha-WRD-GS-GE-Paper-II-15-2025/q008.webp"
@@ -176,12 +235,12 @@
   "paper": "AE-Mecha-WRD-GS-GE-Paper-II-15-2025",
   "q_no": 9,
   "context": null,
-  "question": "of the candidate inside the Examination Hall/Room, even if on off mode, shall be liable for confiscation.\nNo candidate shall have in his/her possession inside the Examination Hall/Room any book, notebook or loose",
+  "question": "Arrange the following Ahom rulers in chronological order :\n(i) Sukapha (ii) Subinpha (ii Suteupha (iv) Sukhangpha\nSelect the correct answer from the following.",
   "options": {
-   "A": "",
-   "B": "",
-   "C": "",
-   "D": ""
+   "A": "i),(ii), (ii), iv)",
+   "B": "i),(iii),ii),iv)",
+   "C": "iii),(i), (ii), iv)",
+   "D": "ii),(iii),(i)iv)"
   },
   "answer": "B",
   "answer_text": null,
@@ -189,18 +248,13 @@
   "answer_source": "official_provisional_key",
   "has_visual": false,
   "text_source": "ocr",
-  "page": 1,
+  "page": 2,
   "series": "A",
   "subject": "",
   "topic": "",
   "subtopic": "",
-  "flags": [
-   "options_incomplete",
-   "options_repeat"
-  ],
-  "images": [
-   "images/APSC-AE-WRD-Mechanical-2025-AE-Mecha-WRD-GS-GE-Paper-II-15-2025/q009.webp"
-  ],
+  "flags": [],
+  "images": [],
   "in_site": true
  },
  {
@@ -210,152 +264,14 @@
   "paper": "AE-Mecha-WRD-GS-GE-Paper-II-15-2025",
   "q_no": 10,
   "context": null,
-  "question": "paper, except his/her Admission Certificate and other connected papers permitted by the Commission.\nany other candidate, or permit his/her own paper to be copied, or give, or attempt to give, or obtain, or attempt",
+  "question": "Arrange the following in chrono-logical order :\n(i) Conquest of Orissa by Akbar\n(ii) Introduction of Dagh system (iii Creation of the twelve Subahs (Provinces)\n(iv) Introduction of the dual rank (Zat and Sawar)\nSelect the correct answer from the following.",
   "options": {
-   "A": "",
-   "B": "",
-   "C": "",
-   "D": ""
+   "A": "iii), (i)(ii)iv)",
+   "B": "i)(iii),(iv)ii)",
+   "C": "ii),(ii)),iv)",
+   "D": "iii),(iv),()(ii)"
   },
   "answer": "A",
-  "answer_text": null,
-  "answer_note": null,
-  "answer_source": "official_provisional_key",
-  "has_visual": false,
-  "text_source": "ocr",
-  "page": 1,
-  "series": "A",
-  "subject": "",
-  "topic": "",
-  "subtopic": "",
-  "flags": [
-   "options_incomplete",
-   "options_repeat"
-  ],
-  "images": [
-   "images/APSC-AE-WRD-Mechanical-2025-AE-Mecha-WRD-GS-GE-Paper-II-15-2025/q010.webp"
-  ],
-  "in_site": true
- },
- {
-  "id": "APSC-AE-WRD-Mechanical-2025-AE-Mecha-WRD-GS-GE-Paper-II-15-2025-Q011",
-  "exam": "APSC-AE-WRD-Mechanical",
-  "cycle": "2025",
-  "paper": "AE-Mecha-WRD-GS-GE-Paper-II-15-2025",
-  "q_no": 11,
-  "context": null,
-  "question": "to obtain irregular assistance of any kind.",
-  "options": {
-   "A": "",
-   "B": "",
-   "C": "",
-   "D": ""
-  },
-  "answer": "A",
-  "answer_text": null,
-  "answer_note": null,
-  "answer_source": "official_provisional_key",
-  "has_visual": false,
-  "text_source": "ocr",
-  "page": 1,
-  "series": "A",
-  "subject": "",
-  "topic": "",
-  "subtopic": "",
-  "flags": [
-   "options_incomplete",
-   "options_repeat"
-  ],
-  "images": [
-   "images/APSC-AE-WRD-Mechanical-2025-AE-Mecha-WRD-GS-GE-Paper-II-15-2025/q011.webp"
-  ],
-  "in_site": true
- },
- {
-  "id": "APSC-AE-WRD-Mechanical-2025-AE-Mecha-WRD-GS-GE-Paper-II-15-2025-Q012",
-  "exam": "APSC-AE-WRD-Mechanical",
-  "cycle": "2025",
-  "paper": "AE-Mecha-WRD-GS-GE-Paper-II-15-2025",
-  "q_no": 12,
-  "context": null,
-  "question": "This Test Booklet can be carried with you after answering the questions in the prescribed Answer-Sheet.\nNoncompliance with any of the above instructions will render a candidate liable to penalty as may be",
-  "options": {
-   "A": "",
-   "B": "",
-   "C": "",
-   "D": ""
-  },
-  "answer": "D",
-  "answer_text": null,
-  "answer_note": null,
-  "answer_source": "official_provisional_key",
-  "has_visual": false,
-  "text_source": "ocr",
-  "page": 1,
-  "series": "A",
-  "subject": "",
-  "topic": "",
-  "subtopic": "",
-  "flags": [
-   "options_incomplete",
-   "options_repeat"
-  ],
-  "images": [
-   "images/APSC-AE-WRD-Mechanical-2025-AE-Mecha-WRD-GS-GE-Paper-II-15-2025/q012.webp"
-  ],
-  "in_site": true
- },
- {
-  "id": "APSC-AE-WRD-Mechanical-2025-AE-Mecha-WRD-GS-GE-Paper-II-15-2025-Q013",
-  "exam": "APSC-AE-WRD-Mechanical",
-  "cycle": "2025",
-  "paper": "AE-Mecha-WRD-GS-GE-Paper-II-15-2025",
-  "q_no": 13,
-  "context": null,
-  "question": "deemed fit.\nNo rough work is to be done on the OMR Answer-Sheet. You can do the rough work on the space provided in the\nTest Booklet.\nN.B. : There will be negative marking @ O·25 per 1 (one) mark against each wrong answer.\n/43-A\t[ No. of Questions : 100]\n1. Jain philosophy is known as\n(?) Pudgala (B) Samkhya\n(?) Samachari (D) Syadvada\n2Match the following :\na. Buddhacharita 1. Nagasena\nb. Sutralankara 2. Ashvaghosha\nc. Milinda Panha 3. Nagarjuna\nd. Madhyamika 4. Asanga\nKarika\nSelect the correct answer using the\ncodes given below.\n(A) a b c d\n1 2 4 3\n(B) a b c d\n3 1 2 4\n(C) a b c d\n2 4 1 3\n(D) a b c d\n4 3 2 1\n3. Rummindei Pillar of Ashoka is put\nup to mark Buddha's\nbirth place\nBenlightenment\nfirst sermon\ndeath\n4. Harshacharita was written by\nKautilya (?) Hiuen Tsang\nAryabhata(Banabhatta\n5. In 1838, the Government appointed\na Law Commission to codify Indian\nLaw. The Commission was headed\nby\n(?) Lord Macaulay\nWarren Hastings\nLord Ripon\nLord Cornwallis\nEAM/DWR/II/25/11/43-A\t2\n6. \"One religion, one caste, one God for\nmankind\" was the famous slogan of\n(A) Swami Vivekananda\n(?) (B. R. Ambedkar\n)Sree Narayana Guru\n(D) Rabindranath Tagore\n7. The illustration work of the medieval\nAssamese text, Hastividyarnava was\ndone by\n(?) Dibar and Dosai\nRama Saraswati\nSukumar Barkaith\nSuryakhan Daibegya\n8. Brihadeshwara Temple at Tanjore\nwas built by\nRajaraja I\nRajaraja II\nChandragupta Maurya\nRajendra Chola\n9. Arrange the following Ahom rulers in\nchronological order :\n(i) Sukapha (ii) Subinpha\n(ii Suteupha (iv) Sukhangpha\nSelect the correct answer from the\nfollowing.\n(i),(ii), (ii), iv)\n(i),(iii),ii),iv)\n(iii),(i), (ii), iv)\n(ii),(iii),(i)iv)\n10. Arrange the following in chrono-\nlogical order :\n(i) Conquest of Orissa by Akbar\n(ii) Introduction of Dagh system\n(iii Creation of the twelve Subahs\n(Provinces)\n(iv) Introduction of the dual rank\n(Zat and Sawar)\nSelect the correct answer from the\nfollowing.\n(iii), (i)(ii)iv)\n(i)(iii),(iv)ii)\n(ii),(ii)),iv)\n(iii),(iv),()(ii)\n11. Ramakrishna Mission was founded\nin 1897 by",
-  "options": {
-   "A": "Swami Vivekananda",
-   "B": "Raja Ram Mohan Roy",
-   "C": "Dayanand Saraswati",
-   "D": "Sree Narayana Guru 12. The style of temple architecture that came into vogue during the Cholas was Nagara Vesara Hoysala Dravidian"
-  },
-  "answer": "A",
-  "answer_text": null,
-  "answer_note": null,
-  "answer_source": "official_provisional_key",
-  "has_visual": false,
-  "text_source": "ocr",
-  "page": 1,
-  "series": "A",
-  "subject": "",
-  "topic": "",
-  "subtopic": "",
-  "flags": [
-   "possibly_merged"
-  ],
-  "images": [
-   "images/APSC-AE-WRD-Mechanical-2025-AE-Mecha-WRD-GS-GE-Paper-II-15-2025/q013.webp",
-   "images/APSC-AE-WRD-Mechanical-2025-AE-Mecha-WRD-GS-GE-Paper-II-15-2025/q013-1.webp",
-   "images/APSC-AE-WRD-Mechanical-2025-AE-Mecha-WRD-GS-GE-Paper-II-15-2025/q013-2.webp",
-   "images/APSC-AE-WRD-Mechanical-2025-AE-Mecha-WRD-GS-GE-Paper-II-15-2025/q013-3.webp"
-  ],
-  "in_site": true
- },
- {
-  "id": "APSC-AE-WRD-Mechanical-2025-AE-Mecha-WRD-GS-GE-Paper-II-15-2025-Q014",
-  "exam": "APSC-AE-WRD-Mechanical",
-  "cycle": "2025",
-  "paper": "AE-Mecha-WRD-GS-GE-Paper-II-15-2025",
-  "q_no": 14,
-  "context": null,
-  "question": "Ain-i-Akbari was written by",
-  "options": {
-   "A": "Akbar",
-   "B": "Abul Fazl",
-   "C": "Amir Khusrow",
-   "D": "Ziauddin Barani"
-  },
-  "answer": "B",
   "answer_text": null,
   "answer_note": null,
   "answer_source": "official_provisional_key",
@@ -371,6 +287,125 @@
   "in_site": true
  },
  {
+  "id": "APSC-AE-WRD-Mechanical-2025-AE-Mecha-WRD-GS-GE-Paper-II-15-2025-Q011",
+  "exam": "APSC-AE-WRD-Mechanical",
+  "cycle": "2025",
+  "paper": "AE-Mecha-WRD-GS-GE-Paper-II-15-2025",
+  "q_no": 11,
+  "context": null,
+  "question": "Ramakrishna Mission was founded in 1897 by",
+  "options": {
+   "A": "Swami Vivekananda",
+   "B": "Raja Ram Mohan Roy",
+   "C": "Dayanand Saraswati",
+   "D": "Sree Narayana Guru"
+  },
+  "answer": "A",
+  "answer_text": null,
+  "answer_note": null,
+  "answer_source": "official_provisional_key",
+  "has_visual": false,
+  "text_source": "ocr",
+  "page": 3,
+  "series": "A",
+  "subject": "",
+  "topic": "",
+  "subtopic": "",
+  "flags": [],
+  "images": [],
+  "in_site": true
+ },
+ {
+  "id": "APSC-AE-WRD-Mechanical-2025-AE-Mecha-WRD-GS-GE-Paper-II-15-2025-Q012",
+  "exam": "APSC-AE-WRD-Mechanical",
+  "cycle": "2025",
+  "paper": "AE-Mecha-WRD-GS-GE-Paper-II-15-2025",
+  "q_no": 12,
+  "context": null,
+  "question": "The style of temple architecture that came into vogue during the Cholas was Nagara Vesara Hoysala Dravidian",
+  "options": {},
+  "answer": "D",
+  "answer_text": null,
+  "answer_note": null,
+  "answer_source": "official_provisional_key",
+  "has_visual": false,
+  "text_source": "ocr",
+  "page": 3,
+  "series": "A",
+  "subject": "",
+  "topic": "",
+  "subtopic": "",
+  "flags": [
+   "options_incomplete"
+  ],
+  "images": [
+   "images/APSC-AE-WRD-Mechanical-2025-AE-Mecha-WRD-GS-GE-Paper-II-15-2025/q012.webp"
+  ],
+  "in_site": true
+ },
+ {
+  "id": "APSC-AE-WRD-Mechanical-2025-AE-Mecha-WRD-GS-GE-Paper-II-15-2025-Q013",
+  "exam": "APSC-AE-WRD-Mechanical",
+  "cycle": "2025",
+  "paper": "AE-Mecha-WRD-GS-GE-Paper-II-15-2025",
+  "q_no": 13,
+  "context": null,
+  "question": "Abhinav Bharat, a secret society of revolutionaries was organized by",
+  "options": {
+   "A": "V. D. Savarkar",
+   "B": "Motilal Nehru",
+   "C": "B. R. Ambedkar",
+   "D": "Mahatma Gandhi"
+  },
+  "answer": "A",
+  "answer_text": null,
+  "answer_note": null,
+  "answer_source": "official_provisional_key",
+  "has_visual": false,
+  "text_source": "ocr",
+  "page": 3,
+  "series": "A",
+  "subject": "",
+  "topic": "",
+  "subtopic": "",
+  "flags": [],
+  "images": [],
+  "in_site": true
+ },
+ {
+  "id": "APSC-AE-WRD-Mechanical-2025-AE-Mecha-WRD-GS-GE-Paper-II-15-2025-Q014",
+  "exam": "APSC-AE-WRD-Mechanical",
+  "cycle": "2025",
+  "paper": "AE-Mecha-WRD-GS-GE-Paper-II-15-2025",
+  "q_no": 14,
+  "context": null,
+  "question": "Ain-i-Akbari was written by ) Akbar Abul Fazl Amir Khusrow Ziauddin Barani\n15. Match the following Universities with their years of establishment :\na. Gauhati University 1.1994\nb. Dibrugarh University 2.1948\nc. Assam University .1965\nd. Rajiv Gandhi University 4. 1984\nSelect the correct answer using the\ncodes given below.\n(A) a b c d 1 2 3 4\nB) a b c d 2 3 1 4 ) a b c d 3 2 4 1\n(D) a b c d 2 1 4 3",
+  "options": {
+   "A": "16. The world's first institute for research on tea was established in",
+   "B": "Jorhat Sibsagar Golaghat Dibrugarh",
+   "C": "17. The author of Pre-Ahom Assam is () S. L. Baruah (S. K. Bhuyan Nayanjot Lahiri Edward Gait",
+   "D": "3 [P.T.O."
+  },
+  "answer": "B",
+  "answer_text": null,
+  "answer_note": null,
+  "answer_source": "official_provisional_key",
+  "has_visual": false,
+  "text_source": "ocr",
+  "page": 3,
+  "series": "A",
+  "subject": "",
+  "topic": "",
+  "subtopic": "",
+  "flags": [
+   "match_unverified"
+  ],
+  "images": [
+   "images/APSC-AE-WRD-Mechanical-2025-AE-Mecha-WRD-GS-GE-Paper-II-15-2025/q014.webp"
+  ],
+  "in_site": true
+ },
+ {
   "id": "APSC-AE-WRD-Mechanical-2025-AE-Mecha-WRD-GS-GE-Paper-II-15-2025-Q015",
   "exam": "APSC-AE-WRD-Mechanical",
   "cycle": "2025",
@@ -379,10 +414,10 @@
   "context": null,
   "question": "Match the following Universities with\ntheir years of establishment :\na. Gauhati University\t1. 1994\nb. Dibrugarh University 2. 1948\nc. Assam University\t.1965\nd. Rajiv Gandhi University 4. 1984\nSelect the correct answer using the\ncodes given below.",
   "options": {
-   "A": "a b c d 1 2 3 4",
-   "B": "a b c d 2 3 1 4",
-   "C": "a b c d 3 2 4 1",
-   "D": "a b c d 2 1 4 3"
+   "A": "a-1, b-2, c-3, d-4",
+   "B": "a-2, b-3, c-1, d-4",
+   "C": "a-3, b-2, c-4, d-1",
+   "D": "a-2, b-1, c-4, d-3"
   },
   "answer": "B",
   "answer_text": null,
@@ -469,7 +504,7 @@
   "paper": "AE-Mecha-WRD-GS-GE-Paper-II-15-2025",
   "q_no": 18,
   "context": null,
-  "question": "The earliest dated inscription of\nAncient Assam is",
+  "question": "The earliest dated inscription of Ancient Assam is",
   "options": {
    "A": "Badaganga Epigraph",
    "B": "Gachtal Copper Plate",
@@ -498,12 +533,12 @@
   "paper": "AE-Mecha-WRD-GS-GE-Paper-II-15-2025",
   "q_no": 19,
   "context": null,
-  "question": "The historic Assam Accord was\nsigned on",
+  "question": "The historic Assam Accord was signed on",
   "options": {
    "A": "26th January, 1985",
    "B": "18th September, 1985",
    "C": "2nd October, 1985",
-   "D": "D15th August, 1985"
+   "D": "15th August, 1985"
   },
   "answer": "D",
   "answer_text": null,
@@ -527,12 +562,12 @@
   "paper": "AE-Mecha-WRD-GS-GE-Paper-II-15-2025",
   "q_no": 20,
   "context": null,
-  "question": "Choose the correct statement(s)\nabout Hara-Gauri Sambada :\n(i) It contains the genealogy of\nAhom Rulers of Assam.\n(ii) It contains the genealogy of the\nRulers of Ancient Assam.\n(iii) It contains the religious rituals\nof the Varman Rulers.\n(iv) It contains the accounts of the\nforeign travellers who visited\nAssam.\n(i) and (ii)\n((ii) and (iv)\nonly (ii)\n(DAll of the above",
+  "question": "Choose the correct statement(s) about Hara-Gauri Sambada :\n(i) It contains the genealogy of Ahom Rulers of Assam.\n(ii) It contains the genealogy of the Rulers of Ancient Assam.\n(iii) It contains the religious rituals of the Varman Rulers.",
   "options": {
-   "A": "",
-   "B": "",
-   "C": "",
-   "D": ""
+   "A": "iv) It contains the accounts of the foreign travellers who visited Assam.",
+   "B": "(i) and (ii)",
+   "C": "(ii) and (iv) only (ii)",
+   "D": "All of the above"
   },
   "answer": "C",
   "answer_text": null,
@@ -545,13 +580,8 @@
   "subject": "",
   "topic": "",
   "subtopic": "",
-  "flags": [
-   "options_incomplete",
-   "options_repeat"
-  ],
-  "images": [
-   "images/APSC-AE-WRD-Mechanical-2025-AE-Mecha-WRD-GS-GE-Paper-II-15-2025/q020.webp"
-  ],
+  "flags": [],
+  "images": [],
   "in_site": true
  },
  {
@@ -561,13 +591,8 @@
   "paper": "AE-Mecha-WRD-GS-GE-Paper-II-15-2025",
   "q_no": 21,
   "context": null,
-  "question": "The Assam Railways and Trading\nCompany was formed in the year\n1880\t1826\n1884\t1881\nEAM/DWR/II/25/11/43-A\t4",
-  "options": {
-   "A": "",
-   "B": "",
-   "C": "",
-   "D": ""
-  },
+  "question": "The Assam Railways and Trading Company was formed in the year\n(A) 1880 1826\nC) 1884 (D) 1881",
+  "options": {},
   "answer": "A",
   "answer_text": null,
   "answer_note": null,
@@ -580,8 +605,7 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete",
-   "options_repeat"
+   "options_incomplete"
   ],
   "images": [
    "images/APSC-AE-WRD-Mechanical-2025-AE-Mecha-WRD-GS-GE-Paper-II-15-2025/q021.webp"
@@ -595,7 +619,7 @@
   "paper": "AE-Mecha-WRD-GS-GE-Paper-II-15-2025",
   "q_no": 22,
   "context": null,
-  "question": "The Plantations Labour Act was\npassed in the year",
+  "question": "The Plantations Labour Act was passed in the year",
   "options": {
    "A": "1950",
    "B": "1951",
@@ -624,7 +648,7 @@
   "paper": "AE-Mecha-WRD-GS-GE-Paper-II-15-2025",
   "q_no": 23,
   "context": null,
-  "question": "The Pandu Session of Indian\nNational Congress was presided over\nby",
+  "question": "The Pandu Session of Indian National Congress was presided over by",
   "options": {
    "A": "Motilal Nehru",
    "B": "Subhas Chandra Bose",
@@ -653,13 +677,8 @@
   "paper": "AE-Mecha-WRD-GS-GE-Paper-II-15-2025",
   "q_no": 24,
   "context": null,
-  "question": "'Du Aspa, Sih Aspa' was introduced\nby\nJahangir\tShah Jahan\nAkbar ()Aurangzeb",
-  "options": {
-   "A": "",
-   "B": "",
-   "C": "",
-   "D": ""
-  },
+  "question": "'Du Aspa, Sih Aspa' was introduced by\n(A) Jahangir (B) Shah Jahan Akbar ()Aurangzeb",
+  "options": {},
   "answer": "A",
   "answer_text": null,
   "answer_note": null,
@@ -672,8 +691,7 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete",
-   "options_repeat"
+   "options_incomplete"
   ],
   "images": [
    "images/APSC-AE-WRD-Mechanical-2025-AE-Mecha-WRD-GS-GE-Paper-II-15-2025/q024.webp"
@@ -687,12 +705,12 @@
   "paper": "AE-Mecha-WRD-GS-GE-Paper-II-15-2025",
   "q_no": 25,
   "context": null,
-  "question": "Choose the incorrect statement(s)\nabout Jonbeel Mela :\n(i) It was organized by the Koch\nRulers.\n(ii) The Jonbeel Mela stands\nunique till date where Barter\nsystem still prevails.\n(ii The Jonbeel i.e., Jon and Beel\nare Assamese expressions\nfor the moon and wetland\nrespectively.\n(iv) It is a three day annual fair of\nthe indigenous Tiwa çommunity.\nOnly (iv)\n(ii) and (ii)\nOnly (i)\n((i) and (iv)",
+  "question": "Choose the incorrect statement(s) about Jonbeel Mela :\n(i) It was organized by the Koch Rulers.\n(ii) The Jonbeel Mela stands unique till date where Barter system still prevails. (ii The Jonbeel i.e., Jon and Beel are Assamese expressions for the moon and wetland respectively.",
   "options": {
-   "A": "",
-   "B": "",
-   "C": "",
-   "D": ""
+   "A": "iv) It is a three day annual fair of the indigenous Tiwa çommunity.",
+   "B": "Only (iv)",
+   "C": "ii) and (ii) Only (i)",
+   "D": "(i) and (iv)"
   },
   "answer": "C",
   "answer_text": null,
@@ -705,14 +723,8 @@
   "subject": "",
   "topic": "",
   "subtopic": "",
-  "flags": [
-   "options_incomplete",
-   "options_repeat",
-   "symbols"
-  ],
-  "images": [
-   "images/APSC-AE-WRD-Mechanical-2025-AE-Mecha-WRD-GS-GE-Paper-II-15-2025/q025.webp"
-  ],
+  "flags": [],
+  "images": [],
   "in_site": true
  },
  {
@@ -722,7 +734,7 @@
   "paper": "AE-Mecha-WRD-GS-GE-Paper-II-15-2025",
   "q_no": 26,
   "context": null,
-  "question": "Hastyayurveda, a work on\nVeterinary Science was authored by",
+  "question": "Hastyayurveda, a work on Veterinary Science was authored by",
   "options": {
    "A": "Varahamihira",
    "B": "Kautilya",
@@ -751,12 +763,12 @@
   "paper": "AE-Mecha-WRD-GS-GE-Paper-II-15-2025",
   "q_no": 27,
   "context": null,
-  "question": "Choose the correct statement(s)\nfrom the options given below :\n(i) The Dehing Patkai Festival was\nintroduced by the Assam\nGovernment in the year 2002.\n(ii) The Hornbill Festival is\ncelebrated every year from 1st\nto 10th December in Mizoram.\n(iii) The Manipur Sangai Festival is\ncelebrated every year in the\nmonth of January.\n(iv) The Ambubachi Mela is\ncelebrated every year in Assam\nin the month of December.\n((iii) and (iv)\n(i) only\n(ii) only\n(i),(ii),(iiand iv)",
+  "question": "Choose the correct statement(s) from the options given below :\n(i) The Dehing Patkai Festival was introduced by the Assam Government in the year 2002.\n(ii) The Hornbill Festival is celebrated every year from 1st to 10th December in Mizoram.\n(iii) The Manipur Sangai Festival is celebrated every year in the month of January.\n(iv) The Ambubachi Mela is celebrated every year in Assam in the month of December.",
   "options": {
-   "A": "",
-   "B": "",
-   "C": "",
-   "D": ""
+   "A": "(iii) and (iv)",
+   "B": "i) only",
+   "C": "ii) only",
+   "D": "i),(ii),(iiand iv)"
   },
   "answer": "B",
   "answer_text": null,
@@ -769,13 +781,8 @@
   "subject": "",
   "topic": "",
   "subtopic": "",
-  "flags": [
-   "options_incomplete",
-   "options_repeat"
-  ],
-  "images": [
-   "images/APSC-AE-WRD-Mechanical-2025-AE-Mecha-WRD-GS-GE-Paper-II-15-2025/q027.webp"
-  ],
+  "flags": [],
+  "images": [],
   "in_site": true
  },
  {
@@ -785,12 +792,12 @@
   "paper": "AE-Mecha-WRD-GS-GE-Paper-II-15-2025",
   "q_no": 28,
   "context": null,
-  "question": "The President of Swaraj Party (1923)\nin Assam was\nGopinath Bordoloi\n(Rohini Kumar Choudhary\nTarun Ram Phukan\n(Nabin Chandra Bordoloi\nEAM/DWR/II/25/11/43-A",
+  "question": "The President of Swaraj Party (1923) in Assam was",
   "options": {
-   "A": "",
-   "B": "",
-   "C": "",
-   "D": ""
+   "A": "Gopinath Bordoloi",
+   "B": "Rohini Kumar Choudhary",
+   "C": "Tarun Ram Phukan",
+   "D": "Nabin Chandra Bordoloi"
   },
   "answer": "C",
   "answer_text": null,
@@ -803,13 +810,8 @@
   "subject": "",
   "topic": "",
   "subtopic": "",
-  "flags": [
-   "options_incomplete",
-   "options_repeat"
-  ],
-  "images": [
-   "images/APSC-AE-WRD-Mechanical-2025-AE-Mecha-WRD-GS-GE-Paper-II-15-2025/q028.webp"
-  ],
+  "flags": [],
+  "images": [],
   "in_site": true
  },
  {
@@ -819,7 +821,7 @@
   "paper": "AE-Mecha-WRD-GS-GE-Paper-II-15-2025",
   "q_no": 29,
   "context": null,
-  "question": "Choose the incorrect statement(s)\nregarding Sher Shah's contribution\nfrom the options given below :\nSher Shah laid emphasis on the\nlaw and order, the length and\nbreadth of his empire.\n(ii) He built many roads and took\nstern actions against robbers\nand dacoits.\n(iii) He built Sarais on the highway\nat a distance of two Karohs\n(4 miles).\n(iv) He appointed revenue collectors\nto maintain road safety.",
+  "question": "Choose the incorrect statement(s) regarding Sher Shah's contribution from the options given below : Sher Shah laid emphasis on the law and order, the length and breadth of his empire.\n(ii) He built many roads and took stern actions against robbers and dacoits.\n(iii) He built Sarais on the highway at a distance of two Karohs (4 miles).\n(iv) He appointed revenue collectors to maintain road safety.",
   "options": {
    "A": "(i) and (ii)",
    "B": "ivonly",
@@ -848,12 +850,12 @@
   "paper": "AE-Mecha-WRD-GS-GE-Paper-II-15-2025",
   "q_no": 30,
   "context": null,
-  "question": "Match the following :\na. Jorhat Sarbajanik Sabha 1. 1903\nb. Assam Association\t2. 1916\nc. Assam Chatra Sanmilan 3. 1884\nd. Tezpur Ryot Sabha\t4. 1933\nSelect the correct answer using the\ncodes given below.",
+  "question": "Match the following :\nList-I:\n  a. Jorhat Sarbajanik Sabha\n  b. Assam Association\n  c. Assam Chatra Sanmilan\n  d. Tezpur Ryot Sabha\nList-II:\n  1. 1903\n  2. 1916\n  3. 1884\n  4. 1933\nSelect the correct answer using the\ncodes given below.",
   "options": {
-   "A": "a b c d 3 1 2 4",
-   "B": "Ba b c d 3 2 4 1",
-   "C": "a b c d 1 2 3 4",
-   "D": "a b c d 2 1 4 3"
+   "A": "a-3, b-1, c-2, d-4",
+   "B": "a-3, b-2, c-4, d-1",
+   "C": "a-1, b-2, c-3, d-4",
+   "D": "a-2, b-1, c-4, d-3"
   },
   "answer": "A",
   "answer_text": null,
@@ -877,13 +879,8 @@
   "paper": "AE-Mecha-WRD-GS-GE-Paper-II-15-2025",
   "q_no": 31,
   "context": null,
-  "question": "The best known musical work of\nRaja Man Singh of Gwalior was\n()Sangitasiromoni\nBaburnama\n)Man Kautuhal\nFatwa-e-Alamgiri",
-  "options": {
-   "A": "",
-   "B": "",
-   "C": "",
-   "D": ""
-  },
+  "question": "The best known musical work of Raja Man Singh of Gwalior was ()Sangitasiromoni Baburnama )Man Kautuhal",
+  "options": {},
   "answer": "C",
   "answer_text": null,
   "answer_note": null,
@@ -896,8 +893,7 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete",
-   "options_repeat"
+   "options_incomplete"
   ],
   "images": [
    "images/APSC-AE-WRD-Mechanical-2025-AE-Mecha-WRD-GS-GE-Paper-II-15-2025/q031.webp"
@@ -911,12 +907,12 @@
   "paper": "AE-Mecha-WRD-GS-GE-Paper-II-15-2025",
   "q_no": 32,
   "context": null,
-  "question": "Match the following :\na. Madhabdev\t1. Hojai\nUniversity\nb. Bhattadev\t2. Guwahati\nUniversity\nc. Cotton\t3. Bajali\nUniversity\nd. Rabindranath\t4. Narayanpur\nTagore University\nSelect the correct answer using the\ncodes given below.",
+  "question": "Match the following :\nList-I:\n  a. Madhabdev University\n  b. Bhattadev University\n  c. Cotton University\n  d. Rabindranath Tagore University\nList-II:\n  1. Hojai\n  2. Guwahati\n  3. Bajali\n  4.Narayanpur\nSelect the correct answer using the codes given below.",
   "options": {
-   "A": "a b c d 1 2 3 4",
-   "B": "a b c d 2 3 4 1",
-   "C": "a b c d 3 1 2 4",
-   "D": "a b c d 4 3 2 1"
+   "A": "a-1, b-2, c-3, d-4",
+   "B": "a-2, b-3, c-4, d-1",
+   "C": "a-3, b-1, c-2, d-4",
+   "D": "a-4, b-3, c-2, d-1"
   },
   "answer": "D",
   "answer_text": null,
@@ -929,6 +925,7 @@
   "subject": "",
   "topic": "",
   "subtopic": "",
+  "match": true,
   "flags": [],
   "images": [],
   "in_site": true
@@ -969,12 +966,12 @@
   "paper": "AE-Mecha-WRD-GS-GE-Paper-II-15-2025",
   "q_no": 34,
   "context": null,
-  "question": "The Wonder That Was India was\nwritten by",
+  "question": "The Wonder That Was India was written by",
   "options": {
    "A": "A. P. J. Abdul Kalam",
    "B": "Sekhar Bandyopadhyay",
-   "C": "A. L. Basham",
-   "D": "Ruskin Bond EAM/DWR/II/25/11/43-A 6"
+   "C": "L. Basham",
+   "D": "Ruskin Bond"
   },
   "answer": "C",
   "answer_text": null,
@@ -998,12 +995,12 @@
   "paper": "AE-Mecha-WRD-GS-GE-Paper-II-15-2025",
   "q_no": 35,
   "context": null,
-  "question": "The acknowledged propounder of\n'Drain Theory' was\nR. C. Dutt\n()Sachchidananda Sinha\nMahatma Gandhi\nDadabhai Naoroji",
+  "question": "The acknowledged propounder of 'Drain Theory' was",
   "options": {
-   "A": "",
-   "B": "",
-   "C": "",
-   "D": ""
+   "A": "R. C. Dutt",
+   "B": "Sachchidananda Sinha",
+   "C": "Mahatma Gandhi",
+   "D": "Dadabhai Naoroji"
   },
   "answer": "D",
   "answer_text": null,
@@ -1016,13 +1013,8 @@
   "subject": "",
   "topic": "",
   "subtopic": "",
-  "flags": [
-   "options_incomplete",
-   "options_repeat"
-  ],
-  "images": [
-   "images/APSC-AE-WRD-Mechanical-2025-AE-Mecha-WRD-GS-GE-Paper-II-15-2025/q035.webp"
-  ],
+  "flags": [],
+  "images": [],
   "in_site": true
  },
  {
@@ -1032,12 +1024,12 @@
   "paper": "AE-Mecha-WRD-GS-GE-Paper-II-15-2025",
   "q_no": 36,
   "context": null,
-  "question": "The first to come and last to leave\nIndia were\nthe British\nthe Portuguese\t$fra }$\nthe Dutch\nthe French",
+  "question": "The first to come and last to leave India were",
   "options": {
-   "A": "",
-   "B": "",
-   "C": "",
-   "D": ""
+   "A": "the British",
+   "B": "the Portuguese $fra }$",
+   "C": "the Dutch",
+   "D": "the French"
   },
   "answer": "B",
   "answer_text": null,
@@ -1051,13 +1043,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete",
-   "options_repeat",
    "symbols"
   ],
-  "images": [
-   "images/APSC-AE-WRD-Mechanical-2025-AE-Mecha-WRD-GS-GE-Paper-II-15-2025/q036.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -1067,7 +1055,7 @@
   "paper": "AE-Mecha-WRD-GS-GE-Paper-II-15-2025",
   "q_no": 37,
   "context": null,
-  "question": "In which year J.E.D. Bethune\nfounded the Bethune School in\nCalcutta?",
+  "question": "In which year J.E.D. Bethune founded the Bethune School in Calcutta?",
   "options": {
    "A": "1849",
    "B": "1850",
@@ -1096,12 +1084,12 @@
   "paper": "AE-Mecha-WRD-GS-GE-Paper-II-15-2025",
   "q_no": 38,
   "context": null,
-  "question": "The Goddess of learning of the Ahom\nis known as\n)Phrak-engniurg\nPhai\nJasingpha\nLengdon",
+  "question": "The Goddess of learning of the Ahom is known as",
   "options": {
-   "A": "",
-   "B": "",
-   "C": "",
-   "D": ""
+   "A": "Phrak-engniurg",
+   "B": "Phai",
+   "C": "Jasingpha",
+   "D": "Lengdon"
   },
   "answer": "C",
   "answer_text": null,
@@ -1114,13 +1102,8 @@
   "subject": "",
   "topic": "",
   "subtopic": "",
-  "flags": [
-   "options_incomplete",
-   "options_repeat"
-  ],
-  "images": [
-   "images/APSC-AE-WRD-Mechanical-2025-AE-Mecha-WRD-GS-GE-Paper-II-15-2025/q038.webp"
-  ],
+  "flags": [],
+  "images": [],
   "in_site": true
  },
  {
@@ -1130,12 +1113,12 @@
   "paper": "AE-Mecha-WRD-GS-GE-Paper-II-15-2025",
   "q_no": 39,
   "context": null,
-  "question": "The first peasant uprising against\nthe British in Assam was\nBattle of Itakhuli\nPhulaguri Dhawa\nPatharughat Raijmel\nNone of the above",
+  "question": "The first peasant uprising against the British in Assam was",
   "options": {
-   "A": "",
-   "B": "",
-   "C": "",
-   "D": ""
+   "A": "Battle of Itakhuli",
+   "B": "Phulaguri Dhawa",
+   "C": "Patharughat Raijmel",
+   "D": "None of the above"
   },
   "answer": "B",
   "answer_text": null,
@@ -1148,13 +1131,8 @@
   "subject": "",
   "topic": "",
   "subtopic": "",
-  "flags": [
-   "options_incomplete",
-   "options_repeat"
-  ],
-  "images": [
-   "images/APSC-AE-WRD-Mechanical-2025-AE-Mecha-WRD-GS-GE-Paper-II-15-2025/q039.webp"
-  ],
+  "flags": [],
+  "images": [],
   "in_site": true
  },
  {
@@ -1164,12 +1142,12 @@
   "paper": "AE-Mecha-WRD-GS-GE-Paper-II-15-2025",
   "q_no": 40,
   "context": null,
-  "question": "Match the following :\na. A Comprehensive 1. Padmeswar\nHistory of Assam\tGogoi\nb. The Ahoms : A 2. Swarna\nReimagined History Lata Barua\nc. A History of Assam 3. Arup Kumar\nDutta\nd. Tai-Ahom Religion 4. Sir Edward\nand Customs\tGait\nSelect the correct answer using the\ncodes given below.",
+  "question": "Match the following :\nList-I:\n  a. A Comprehensive History of Assam\n  b. The Ahoms : A Reimagined History\n  c. A History of Assam 3. Arup Kumar\n  d. Tai-Ahom Religion and Customs\nList-II:\n  1. Padmeswar Gogoi\n  2. Swarna Lata Barua Dutta\n  4. Sir Edward Gait\nSelect the correct answer using the codes given below.",
   "options": {
-   "A": "a b c d 1 2 3 4",
-   "B": "a b c d 3 1 2 4",
-   "C": "a b c d 2 1 4 3",
-   "D": "a b c d 2 3 4 1"
+   "A": "a-1, b-2, c-3, d-4",
+   "B": "a-3, b-1, c-2, d-4",
+   "C": "a-2, b-1, c-4, d-3",
+   "D": "a-2, b-3, c-4, d-1"
   },
   "answer": "D",
   "answer_text": null,
@@ -1182,8 +1160,13 @@
   "subject": "",
   "topic": "",
   "subtopic": "",
-  "flags": [],
-  "images": [],
+  "match": true,
+  "flags": [
+   "match_unverified"
+  ],
+  "images": [
+   "images/APSC-AE-WRD-Mechanical-2025-AE-Mecha-WRD-GS-GE-Paper-II-15-2025/q040.webp"
+  ],
   "in_site": true
  },
  {
@@ -1193,7 +1176,7 @@
   "paper": "AE-Mecha-WRD-GS-GE-Paper-II-15-2025",
   "q_no": 41,
   "context": null,
-  "question": "The Federation of Indian Chambers\nof Commerce and Industry (FICCI)\nwas formed in the year",
+  "question": "The Federation of Indian Chambers of Commerce and Industry (FICCI) was formed in the year",
   "options": {
    "A": "1927",
    "B": "1920",
@@ -1222,11 +1205,11 @@
   "paper": "AE-Mecha-WRD-GS-GE-Paper-II-15-2025",
   "q_no": 42,
   "context": null,
-  "question": "With reference to the Charaideo\nMaidam, consider the following\nstatements :\n(i) Charaideo Maidam is now a\nUNESCO World Heritage Site.\n(ii) The first king to be buried here\nwas Suhungmung.\n(ii) These are located along the\nfoothills of the Patkai range.\n(iv) These Maidams contain the\nremains of the royalty of Pala\nDynasty.\nEAM/DWR/II/25/11/43-A\nChoose the correct statements from\nthe options given below.",
+  "question": "With reference to the Charaideo Maidam, consider the following statements :\n(i) Charaideo Maidam is now a UNESCO World Heritage Site.\n(ii) The first king to be buried here was Suhungmung.\n(ii) These are located along the foothills of the Patkai range.\n(iv) These Maidams contain the remains of the royalty of Pala Dynasty.\nChoose the correct statements from the options given below.",
   "options": {
    "A": "(ii) and (iv)",
-   "B": "(i)and (iii)",
-   "C": "(i) and (iv)",
+   "B": "i)and (iii)",
+   "C": "i) and (iv)",
    "D": "All of the above"
   },
   "answer": "B",
@@ -1251,12 +1234,12 @@
   "paper": "AE-Mecha-WRD-GS-GE-Paper-II-15-2025",
   "q_no": 43,
   "context": null,
-  "question": "Match the following :\na. Dhenukhana copper 1. Dharma-\nplate\tnarayana\nb. Barmurtiya Bil\t2. Dhirnarayana\ncopper plate\nc. Ghilamara copper 3. Satya-\nplate\tnarayana\nd. Dhamuakhana\t4. Lakshmi-\ncopper plate\tnarayana\nSelect the correct answer using the\ncodes given below.",
+  "question": "Match the following :\nList-I:\n  a. Dhenukhana copper plate\n  b. Barmurtiya Bil copper plate\n  c. Ghilamara copper plate\n  d. Dhamuakhana copper plate\nList-II:\n  1. Dharma-narayana\n  2. Dhirnarayana\n  3. Satya-narayana\n  4. Lakshmi-narayana\nSelect the correct answer using the codes given below.",
   "options": {
-   "A": "a b c d 3 1 4 2",
-   "B": "a b c d 2 1 3 4",
-   "C": "a b c d 1 2 3 4",
-   "D": "a b c d 4 1 2 3"
+   "A": "a-3, b-1, c-4, d-2",
+   "B": "a-2, b-1, c-3, d-4",
+   "C": "a-1, b-2, c-3, d-4",
+   "D": "a-4, b-1, c-2, d-3"
   },
   "answer": "A",
   "answer_text": null,
@@ -1269,6 +1252,7 @@
   "subject": "",
   "topic": "",
   "subtopic": "",
+  "match": true,
   "flags": [],
   "images": [],
   "in_site": true
@@ -1280,7 +1264,7 @@
   "paper": "AE-Mecha-WRD-GS-GE-Paper-II-15-2025",
   "q_no": 44,
   "context": null,
-  "question": "Habiyal Barua and Kathkatiya\nBarua were appointed by Ahom\nrulers to supervise",
+  "question": "Habiyal Barua and Kathkatiya Barua were appointed by Ahom rulers to supervise",
   "options": {
    "A": "revenue",
    "B": "judicial administration",
@@ -1338,12 +1322,12 @@
   "paper": "AE-Mecha-WRD-GS-GE-Paper-II-15-2025",
   "q_no": 46,
   "context": null,
-  "question": "Match the following :\na. The Brahmaputra 1. Udayon\nMisra\nb. Burden of History : 2. Sanjib\nAssam and the\tBaruah\nPartition-Unresolved\nIssues\nc. Confronting the\t3. Arup Kumar\nState : ULFA's Quest\tDutta\nfor Sovereignty\nd. India Against Itself : 4. Nani Gopal\nAssam and the\tMahanta\nPolitics of Nationality\nSelect the correct answer using the\ncodes given below.",
+  "question": "Match the following :\nList-I:\n  a. The Brahmaputra\n  b. Burden of History : Assam and the Partition-Unresolved Issues\n  c. Confronting the State : ULFA's Quest for Sovereignty\n  d. India Against Itself : 4. Nani Gopal Assam and the Politics of Nationality\nList-II:\n  1. Udayon Misra\n  2. Sanjib Baruah\n  3. Arup Kumar Dutta Mahanta\nSelect the correct answer using the codes given below.",
   "options": {
-   "A": "a b c d 1 2 3 4",
-   "B": "a b c d 1 3 4 2",
-   "C": "a b c d 3 4 1 2",
-   "D": "a b c d 3 1 4 2"
+   "A": "a-1, b-2, c-3, d-4",
+   "B": "a-1, b-3, c-4, d-2",
+   "C": "a-3, b-4, c-1, d-2",
+   "D": "a-3, b-1, c-4, d-2"
   },
   "answer": "D",
   "answer_text": null,
@@ -1356,8 +1340,13 @@
   "subject": "",
   "topic": "",
   "subtopic": "",
-  "flags": [],
-  "images": [],
+  "match": true,
+  "flags": [
+   "match_unverified"
+  ],
+  "images": [
+   "images/APSC-AE-WRD-Mechanical-2025-AE-Mecha-WRD-GS-GE-Paper-II-15-2025/q046.webp"
+  ],
   "in_site": true
  },
  {
@@ -1367,12 +1356,12 @@
   "paper": "AE-Mecha-WRD-GS-GE-Paper-II-15-2025",
   "q_no": 47,
   "context": null,
-  "question": "Which of the following Committees\nrecommended on the design of the\nexamination cycle of UPSC in 1976?",
+  "question": "Which of the following Committees recommended on the design of the examination cycle of UPSC in 1976?",
   "options": {
    "A": "Bhagwati Committee",
-   "B": "BD. S. Kothari Committee",
-   "C": "A. D. Gorwala Committee",
-   "D": "Santhanam Committee EAM/DWR/II/25/11/43-A 8"
+   "B": "D. S. Kothari Committee",
+   "C": "D. Gorwala Committee",
+   "D": "Santhanam Committee"
   },
   "answer": "B",
   "answer_text": null,
@@ -1396,7 +1385,7 @@
   "paper": "AE-Mecha-WRD-GS-GE-Paper-II-15-2025",
   "q_no": 48,
   "context": null,
-  "question": "The setting up of the High Courts of\nCalcutta, Madras, and Bombay in\n1865 is associated with\n(A) Lord John Lawrence\nLord Mayo\nLord Canning\nLord Ripon\n4. ATOM:MOLECULE::WORD:\nFill up the gap by choosing from\noptions given below :",
+  "question": "The setting up of the High Courts of Calcutta, Madras, and Bombay in 1865 is associated with\n(A) Lord John Lawrence Lord Mayo Lord Canning Lord Ripon\n4. ATOM:MOLECULE::WORD: Fill up the gap by choosing from options given below :",
   "options": {
    "A": "LETTER",
    "B": "PARAGRAPH",
@@ -1425,7 +1414,7 @@
   "paper": "AE-Mecha-WRD-GS-GE-Paper-II-15-2025",
   "q_no": 50,
   "context": null,
-  "question": "A man is facing North. He turns 45°\nclockwise, then 315° anti-clockwise,\nand then 135° clockwise. Which\ndirection is he facing now?",
+  "question": "A man is facing North. He turns 45° clockwise, then 315° anti-clockwise, and then 135° clockwise. Which direction is he facing now?",
   "options": {
    "A": "South-West",
    "B": "South-East",
@@ -1454,13 +1443,8 @@
   "paper": "AE-Mecha-WRD-GS-GE-Paper-II-15-2025",
   "q_no": 51,
   "context": null,
-  "question": "In a Ludo game, a token needs\n2 steps to reach home. A fair dice\nwith six faces is rolled. What is the\nchance in percentage that the token\nreaches home in this turn?\n16·66% 33·33%\n50%\t0%",
-  "options": {
-   "A": "",
-   "B": "",
-   "C": "",
-   "D": ""
-  },
+  "question": "In a Ludo game, a token needs 2 steps to reach home. A fair dice with six faces is rolled. What is the chance in percentage that the token reaches home in this turn?\n(A) 16·66% 33·33%\n(C) 50% () 0%",
+  "options": {},
   "answer": "A",
   "answer_text": null,
   "answer_note": null,
@@ -1473,8 +1457,7 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete",
-   "options_repeat"
+   "options_incomplete"
   ],
   "images": [
    "images/APSC-AE-WRD-Mechanical-2025-AE-Mecha-WRD-GS-GE-Paper-II-15-2025/q051.webp"
@@ -1488,7 +1471,7 @@
   "paper": "AE-Mecha-WRD-GS-GE-Paper-II-15-2025",
   "q_no": 52,
   "context": null,
-  "question": "Find the next number in the\nsequence :\n2,6, 12,20, 30,?",
+  "question": "Find the next number in the sequence : 2,6, 12,20, 30,?",
   "options": {
    "A": "36",
    "B": "40",
@@ -1517,10 +1500,10 @@
   "paper": "AE-Mecha-WRD-GS-GE-Paper-II-15-2025",
   "q_no": 53,
   "context": null,
-  "question": "A is twice as old as B. After 6 years,\nthe sum of their ages will be 30.\nWhat are their current ages?",
+  "question": "A is twice as old as B. After 6 years, the sum of their ages will be 30. What are their current ages?",
   "options": {
    "A": "A is 20 years old, B is 10 years PIo",
-   "B": "BA is 18 years old, B is 9 years PIo",
+   "B": "A is 18 years old, B is 9 years PIo",
    "C": "CA is 10 years old, B is 5 years old",
    "D": "A is 12 years old, B is 6 years PIo"
   },
@@ -1546,12 +1529,12 @@
   "paper": "AE-Mecha-WRD-GS-GE-Paper-II-15-2025",
   "q_no": 54,
   "context": null,
-  "question": "The Earth rotates 360° in 24 hours.\nIf the time is 11:00 a.m. at\nGreenwich, what will be the local\ntime at 90° East longitude?\n6 a.m. (B6 p.m.\n(5 a.m.\t5 p.m.",
+  "question": "The Earth rotates 360° in 24 hours. If the time is 11:00 a.m. at Greenwich, what will be the local time at 90° East longitude?",
   "options": {
-   "A": "",
-   "B": "",
-   "C": "",
-   "D": ""
+   "A": "6 a.m.",
+   "B": "6 p.m.",
+   "C": "5 a.m.",
+   "D": "5 p.m."
   },
   "answer": "D",
   "answer_text": null,
@@ -1564,13 +1547,8 @@
   "subject": "",
   "topic": "",
   "subtopic": "",
-  "flags": [
-   "options_incomplete",
-   "options_repeat"
-  ],
-  "images": [
-   "images/APSC-AE-WRD-Mechanical-2025-AE-Mecha-WRD-GS-GE-Paper-II-15-2025/q054.webp"
-  ],
+  "flags": [],
+  "images": [],
   "in_site": true
  },
  {
@@ -1580,12 +1558,12 @@
   "paper": "AE-Mecha-WRD-GS-GE-Paper-II-15-2025",
   "q_no": 55,
   "context": null,
-  "question": "Choose the correct form of the verb\ngiven in the bracket to complete the\ngiven sentence.\nI entered the room when my aunt\n(talk) on the phone.",
+  "question": "Choose the correct form of the verb given in the bracket to complete the given sentence. I entered the room when my aunt (talk) on the phone.",
   "options": {
    "A": "talked",
    "B": "talks",
    "C": "was talking",
-   "D": "is talking EAM/DWR/II/25/11/43-A 9"
+   "D": "is talking"
   },
   "answer": "C",
   "answer_text": null,
@@ -1609,12 +1587,12 @@
   "paper": "AE-Mecha-WRD-GS-GE-Paper-II-15-2025",
   "q_no": 56,
   "context": null,
-  "question": "Identify the part(s) of the sentence\nthat has an error in it.\nOne of my friend have gone\n(i)\t(ii)\nabroad recently for higher studies.\n(iii)\t(iv)",
+  "question": "Identify the part(s) of the sentence that has an error in it.\nOne of my friend have gone\n(i) : (ii)\nabroad recently for higher studies.\n(iii) : (iv)",
   "options": {
    "A": "(i)",
-   "B": "(i) and (ii)",
-   "C": "(iii)",
-   "D": "((iv)"
+   "B": "i) and (ii)",
+   "C": "iii)",
+   "D": "(iv)"
   },
   "answer": "B",
   "answer_text": null,
@@ -1638,7 +1616,7 @@
   "paper": "AE-Mecha-WRD-GS-GE-Paper-II-15-2025",
   "q_no": 57,
   "context": null,
-  "question": "Choose the correct pair of antonym\nfrom the following :",
+  "question": "Choose the correct pair of antonym from the following :",
   "options": {
    "A": "Boring : Stimulating",
    "B": "omfort: Comfortable",
@@ -1667,7 +1645,7 @@
   "paper": "AE-Mecha-WRD-GS-GE-Paper-II-15-2025",
   "q_no": 58,
   "context": null,
-  "question": "Choose the correct option to fill in\nthe blank in the given sentence :\nTake a pen with you _ you need\nto sign documents.",
+  "question": "Choose the correct option to fill in the blank in the given sentence : Take a pen with you _ you need to sign documents.",
   "options": {
    "A": "so as not to",
    "B": "when",
@@ -1696,7 +1674,7 @@
   "paper": "AE-Mecha-WRD-GS-GE-Paper-II-15-2025",
   "q_no": 59,
   "context": null,
-  "question": "Choose the correct meaning of the\nunderlined idiom in the given\nsentence :\nAfter being pestered by his friend\nabout information for a long time, Ali\nfinally decided to let the cat out of\nthe bag.",
+  "question": "Choose the correct meaning of the underlined idiom in the given sentence : After being pestered by his friend about information for a long time, Ali finally decided to let the cat out of the bag.",
   "options": {
    "A": "To be quiet",
    "B": "To release a cat from captivity",
@@ -1725,12 +1703,12 @@
   "paper": "AE-Mecha-WRD-GS-GE-Paper-II-15-2025",
   "q_no": 60,
   "context": null,
-  "question": "Choose the appropriate modal verb\nto fill in the blank in the given\nsentence :\nI\tcall my mother. I haven't\nspoken to her in a while and she\ndoesn't like it.\nmay\tmight\ncould)should",
+  "question": "Choose the appropriate modal verb to fill in the blank in the given sentence : I call my mother. I haven't",
   "options": {
-   "A": "",
-   "B": "",
-   "C": "",
-   "D": ""
+   "A": "spoken to her in a while and she",
+   "B": "doesn't like it.",
+   "C": "may might",
+   "D": "could )should"
   },
   "answer": "D",
   "answer_text": null,
@@ -1743,13 +1721,8 @@
   "subject": "",
   "topic": "",
   "subtopic": "",
-  "flags": [
-   "options_incomplete",
-   "options_repeat"
-  ],
-  "images": [
-   "images/APSC-AE-WRD-Mechanical-2025-AE-Mecha-WRD-GS-GE-Paper-II-15-2025/q060.webp"
-  ],
+  "flags": [],
+  "images": [],
   "in_site": true
  },
  {
@@ -1759,12 +1732,12 @@
   "paper": "AE-Mecha-WRD-GS-GE-Paper-II-15-2025",
   "q_no": 61,
   "context": null,
-  "question": "Choose the correct article to fill in\nthe blank in the given sentence :\nI had a strange dream last night; in\ndream, I left my studies\nmidway and became a musician.",
+  "question": "Choose the correct article to fill in the blank in the given sentence : I had a strange dream last night; in dream, I left my studies midway and became a musician.",
   "options": {
    "A": "a",
    "B": "the",
    "C": "an",
-   "D": "No article needed EAM/DWR/II/25/11/43-A"
+   "D": "No article needed"
   },
   "answer": "B",
   "answer_text": null,
@@ -1788,7 +1761,7 @@
   "paper": "AE-Mecha-WRD-GS-GE-Paper-II-15-2025",
   "q_no": 62,
   "context": null,
-  "question": "Choose the correct reported form of\nthe given instance of direct speech :\n\"Stay in bed for a few days\", the\ndoctor said to me.",
+  "question": "Choose the correct reported form of the given instance of direct speech : \"Stay in bed for a few days\", the doctor said to me.",
   "options": {
    "A": "The doctor wanted me to stay in bed for a few days.",
    "B": "The doctor told me to stay in bed for a few days.",
@@ -1817,12 +1790,12 @@
   "paper": "AE-Mecha-WRD-GS-GE-Paper-II-15-2025",
   "q_no": 63,
   "context": null,
-  "question": "At present, how many Articles are\nthere in the Indian Constitution?\n470\t448\n395\t277",
+  "question": "At present, how many Articles are there in the Indian Constitution?",
   "options": {
-   "A": "",
-   "B": "",
-   "C": "",
-   "D": ""
+   "A": "470",
+   "B": "448",
+   "C": "395",
+   "D": "277"
   },
   "answer": "B",
   "answer_text": null,
@@ -1835,13 +1808,8 @@
   "subject": "",
   "topic": "",
   "subtopic": "",
-  "flags": [
-   "options_incomplete",
-   "options_repeat"
-  ],
-  "images": [
-   "images/APSC-AE-WRD-Mechanical-2025-AE-Mecha-WRD-GS-GE-Paper-II-15-2025/q063.webp"
-  ],
+  "flags": [],
+  "images": [],
   "in_site": true
  },
  {
@@ -1851,7 +1819,7 @@
   "paper": "AE-Mecha-WRD-GS-GE-Paper-II-15-2025",
   "q_no": 64,
   "context": null,
-  "question": "Which of the following is matched\nincorrectly?",
+  "question": "Which of the following is matched incorrectly?",
   "options": {
    "A": "Srutimala Duara—Travelling with Dreams",
    "B": "Mamang Dai—The Blackhill",
@@ -1880,12 +1848,12 @@
   "paper": "AE-Mecha-WRD-GS-GE-Paper-II-15-2025",
   "q_no": 65,
   "context": null,
-  "question": "Chronologically arrange the books\nthat won Sahitya Akademi Awards :\n(i) Aghari Atmar Kahini\n(ii) Kokadeutar Har\n(iii) Golam\niv Srinkhal\nSelect the correct answer from the\nfollowing.",
+  "question": "Chronologically arrange the books that won Sahitya Akademi Awards :\n(i) Aghari Atmar Kahini\n(ii) Kokadeutar Har\n(iii) Golam iv Srinkhal\nSelect the correct answer from the following.",
   "options": {
    "A": "(i)-(iii)-(ii)-(iv)",
-   "B": "((i)(ii)-(iii)(iv)",
-   "C": "(i)(iv)(ii)-(ii)",
-   "D": "((iv)(iii)-(ii)-(i)"
+   "B": "(i)(ii)-(iii)(iv)",
+   "C": "i)(iv)(ii)-(ii)",
+   "D": "(iv)(iii)-(ii)-(i)"
   },
   "answer": "A",
   "answer_text": null,
@@ -1909,13 +1877,8 @@
   "paper": "AE-Mecha-WRD-GS-GE-Paper-II-15-2025",
   "q_no": 66,
   "context": null,
-  "question": "The game of Sagol Kangjei originated\nin\nTripura Mizoram\nManipur Nagaland",
-  "options": {
-   "A": "",
-   "B": "",
-   "C": "",
-   "D": ""
-  },
+  "question": "The game of Sagol Kangjei originated in\n) Tripura Mizoram\nManipur Nagaland",
+  "options": {},
   "answer": "C",
   "answer_text": null,
   "answer_note": null,
@@ -1928,8 +1891,7 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete",
-   "options_repeat"
+   "options_incomplete"
   ],
   "images": [
    "images/APSC-AE-WRD-Mechanical-2025-AE-Mecha-WRD-GS-GE-Paper-II-15-2025/q066.webp"
@@ -1943,7 +1905,7 @@
   "paper": "AE-Mecha-WRD-GS-GE-Paper-II-15-2025",
   "q_no": 67,
   "context": null,
-  "question": "The Apatanis, one of the major\nethnic groups of the Eastern\nHimalayas (Arunachal Pradesh)\npractice a distinctive form of\nagriculture, where",
+  "question": "The Apatanis, one of the major ethnic groups of the Eastern Himalayas (Arunachal Pradesh) practice a distinctive form of agriculture, where",
   "options": {
    "A": "rice and fish grow together",
    "B": "rice and wheat grow together",
@@ -1972,7 +1934,7 @@
   "paper": "AE-Mecha-WRD-GS-GE-Paper-II-15-2025",
   "q_no": 68,
   "context": null,
-  "question": "Following the death of the last ruling\nking Bir Bikram Kishore Manikya,\nTripura, acceded to the Indian Union\nin 1949 through a merger agreement\nsigned by the Queen",
+  "question": "Following the death of the last ruling king Bir Bikram Kishore Manikya, Tripura, acceded to the Indian Union in 1949 through a merger agreement signed by the Queen",
   "options": {
    "A": "Kutilakha",
    "B": "Hariseswari",
@@ -2019,8 +1981,12 @@
   "subject": "",
   "topic": "",
   "subtopic": "",
-  "flags": [],
-  "images": [],
+  "flags": [
+   "match_unverified"
+  ],
+  "images": [
+   "images/APSC-AE-WRD-Mechanical-2025-AE-Mecha-WRD-GS-GE-Paper-II-15-2025/q069.webp"
+  ],
   "in_site": true
  },
  {
@@ -2030,12 +1996,12 @@
   "paper": "AE-Mecha-WRD-GS-GE-Paper-II-15-2025",
   "q_no": 70,
   "context": null,
-  "question": "How many Schedules are there in\nthe Indian Constitution?\n10\t12\n15\t20",
+  "question": "How many Schedules are there in the Indian Constitution?",
   "options": {
-   "A": "",
-   "B": "",
-   "C": "",
-   "D": ""
+   "A": "10",
+   "B": "12",
+   "C": "15",
+   "D": "20"
   },
   "answer": "B",
   "answer_text": null,
@@ -2048,13 +2014,8 @@
   "subject": "",
   "topic": "",
   "subtopic": "",
-  "flags": [
-   "options_incomplete",
-   "options_repeat"
-  ],
-  "images": [
-   "images/APSC-AE-WRD-Mechanical-2025-AE-Mecha-WRD-GS-GE-Paper-II-15-2025/q070.webp"
-  ],
+  "flags": [],
+  "images": [],
   "in_site": true
  },
  {
@@ -2064,7 +2025,7 @@
   "paper": "AE-Mecha-WRD-GS-GE-Paper-II-15-2025",
   "q_no": 71,
   "context": null,
-  "question": "What does the Article 352 of the\nIndian Constitution deal with?",
+  "question": "What does the Article 352 of the Indian Constitution deal with?",
   "options": {
    "A": "National Emergency",
    "B": "President's Rule",
@@ -2093,7 +2054,7 @@
   "paper": "AE-Mecha-WRD-GS-GE-Paper-II-15-2025",
   "q_no": 72,
   "context": null,
-  "question": "I2U2 is a strategic grouping\ncomprising which of the following?",
+  "question": "I2U2 is a strategic grouping comprising which of the following?",
   "options": {
    "A": "India, Iran, UAE and USA",
    "B": "India, Indonesia, Uganda and USA",
@@ -2122,7 +2083,7 @@
   "paper": "AE-Mecha-WRD-GS-GE-Paper-II-15-2025",
   "q_no": 73,
   "context": null,
-  "question": "Which Body will handle disputes\ninvolving the BCCI under the\nNational Sports Governance Bill,\n2025?",
+  "question": "Which Body will handle disputes involving the BCCI under the National Sports Governance Bill, 2025?",
   "options": {
    "A": "High Court",
    "B": "National Sports Tribunal",
@@ -2151,7 +2112,7 @@
   "paper": "AE-Mecha-WRD-GS-GE-Paper-II-15-2025",
   "q_no": 74,
   "context": null,
-  "question": "Who won the FIDE Women's World\nCup in July 2025?",
+  "question": "Who won the FIDE Women's World Cup in July 2025?",
   "options": {
    "A": "Divya Deshmukh",
    "B": "Nandhidhaa PV",
@@ -2180,7 +2141,7 @@
   "paper": "AE-Mecha-WRD-GS-GE-Paper-II-15-2025",
   "q_no": 75,
   "context": null,
-  "question": "Anil Kumar Boro was awarded with\nwhich of the following in the year\n2025?",
+  "question": "Anil Kumar Boro was awarded with\nwhich of the following in the year 2025?",
   "options": {
    "A": "Padma Bhushan Award",
    "B": "Padma Shri Award",
@@ -2209,7 +2170,7 @@
   "paper": "AE-Mecha-WRD-GS-GE-Paper-II-15-2025",
   "q_no": 76,
   "context": null,
-  "question": "Who appoints the Chief Election\nCommissioner of India?",
+  "question": "Who appoints the Chief Election Commissioner of India?",
   "options": {
    "A": "The Prime Minister of India",
    "B": "The President of India",
@@ -2238,12 +2199,12 @@
   "paper": "AE-Mecha-WRD-GS-GE-Paper-II-15-2025",
   "q_no": 77,
   "context": null,
-  "question": "The disaster relief operation\nconducted by India in Myanmar in\nresponse to the earthquake in 2025\nwas named as",
+  "question": "The disaster relief operation conducted by India in Myanmar in response to the earthquake in 2025 was named as",
   "options": {
    "A": "Operation Brahma",
    "B": "Operation Vishnu",
    "C": "Operation Burma",
-   "D": "Operation Myanmar EAM/DWR/II/25/11/43-A"
+   "D": "Operation Myanmar"
   },
   "answer": "A",
   "answer_text": null,
@@ -2267,7 +2228,7 @@
   "paper": "AE-Mecha-WRD-GS-GE-Paper-II-15-2025",
   "q_no": 78,
   "context": null,
-  "question": "Who is the captain of the Indian\nWomen's Cricket team in ODI\nmatches?",
+  "question": "Who is the captain of the Indian Women's Cricket team in ODI matches?",
   "options": {
    "A": "Smriti Mandhana",
    "B": "Harmanpreet Kaur",
@@ -2296,7 +2257,7 @@
   "paper": "AE-Mecha-WRD-GS-GE-Paper-II-15-2025",
   "q_no": 79,
   "context": null,
-  "question": "Who wrote the song Aane Juwa Bate\nsung by Zubeen Garg?",
+  "question": "Who wrote the song Aane Juwa Bate sung by Zubeen Garg?",
   "options": {
    "A": "Zubeen Garg",
    "B": "Keshab Mahanta",
@@ -2325,12 +2286,12 @@
   "paper": "AE-Mecha-WRD-GS-GE-Paper-II-15-2025",
   "q_no": 80,
   "context": null,
-  "question": "The Assam Government Scheme that\nprovides complete assistance for\ndignified transportation of the mortal\nremains of people from Assam who\nlose their lives anywhere outside the\nState is named as\n(A)Sahanubhuti Scheme\n(B)Bhumiputra Scheme\nShraddhanjali Scheme\nshrunjali Scheme",
+  "question": "The Assam Government Scheme that provides complete assistance for dignified transportation of the mortal remains of people from Assam who lose their lives anywhere outside the State is named as",
   "options": {
-   "A": "",
-   "B": "",
-   "C": "",
-   "D": ""
+   "A": "Sahanubhuti Scheme",
+   "B": "Bhumiputra Scheme",
+   "C": "Shraddhanjali Scheme",
+   "D": "shrunjali Scheme"
   },
   "answer": "C",
   "answer_text": null,
@@ -2343,13 +2304,8 @@
   "subject": "",
   "topic": "",
   "subtopic": "",
-  "flags": [
-   "options_incomplete",
-   "options_repeat"
-  ],
-  "images": [
-   "images/APSC-AE-WRD-Mechanical-2025-AE-Mecha-WRD-GS-GE-Paper-II-15-2025/q080.webp"
-  ],
+  "flags": [],
+  "images": [],
   "in_site": true
  },
  {
@@ -2359,7 +2315,7 @@
   "paper": "AE-Mecha-WRD-GS-GE-Paper-II-15-2025",
   "q_no": 81,
   "context": null,
-  "question": "Which waterbody of Assam is\nbelieved to be formed by an earth-\nquake in 1897?",
+  "question": "Which waterbody of Assam is believed to be formed by an earth-quake in 1897?",
   "options": {
    "A": "Deepor Beel",
    "B": "Chandubi Lake",
@@ -2388,7 +2344,7 @@
   "paper": "AE-Mecha-WRD-GS-GE-Paper-II-15-2025",
   "q_no": 82,
   "context": null,
-  "question": "According to Spring 2025 Poverty\nand Equity Brief of the World Bank,\nIndia has lifted 171 million people\nout of extreme poverty during the\nperiod",
+  "question": "According to Spring 2025 Poverty and Equity Brief of the World Bank, India has lifted 171 million people out of extreme poverty during the period",
   "options": {
    "A": "1990-91 to 2000-01",
    "B": "2001-02 to 2011-12",
@@ -2417,7 +2373,7 @@
   "paper": "AE-Mecha-WRD-GS-GE-Paper-II-15-2025",
   "q_no": 83,
   "context": null,
-  "question": "Who was the wicket-keeper of the\nIndian team that defeated South\nAfrica in the final of Women's World\nCup on 2nd November, 2025?",
+  "question": "Who was the wicket-keeper of the Indian team that defeated South Africa in the final of Women's World Cup on 2nd November, 2025?",
   "options": {
    "A": "Richa Ghosh",
    "B": "Uma Chetry",
@@ -2446,12 +2402,12 @@
   "paper": "AE-Mecha-WRD-GS-GE-Paper-II-15-2025",
   "q_no": 84,
   "context": null,
-  "question": "The tropical cyclone that devastated\nparts of Philippines and Vietnam in\nNovember 2025 is named as\nyclone Nisha\nCyclone Remal\nTyphoon Ragasa\nTyphoon Kalmaegi\nEAM/DWR/II/25/11/43-A\t13",
+  "question": "The tropical cyclone that devastated parts of Philippines and Vietnam in November 2025 is named as",
   "options": {
-   "A": "",
-   "B": "",
-   "C": "",
-   "D": ""
+   "A": "yclone Nisha",
+   "B": "Cyclone Remal",
+   "C": "Typhoon Ragasa",
+   "D": "Typhoon Kalmaegi"
   },
   "answer": "D",
   "answer_text": null,
@@ -2464,13 +2420,8 @@
   "subject": "",
   "topic": "",
   "subtopic": "",
-  "flags": [
-   "options_incomplete",
-   "options_repeat"
-  ],
-  "images": [
-   "images/APSC-AE-WRD-Mechanical-2025-AE-Mecha-WRD-GS-GE-Paper-II-15-2025/q084.webp"
-  ],
+  "flags": [],
+  "images": [],
   "in_site": true
  },
  {
@@ -2480,7 +2431,7 @@
   "paper": "AE-Mecha-WRD-GS-GE-Paper-II-15-2025",
   "q_no": 85,
   "context": null,
-  "question": "Who among the following was\nawarded the 2025 Nobel Prize in\nLiterature?",
+  "question": "Who among the following was awarded the 2025 Nobel Prize in Literature?",
   "options": {
    "A": "Michel Devoret",
    "B": "Laszlo Krasznahorkai",
@@ -2509,7 +2460,7 @@
   "paper": "AE-Mecha-WRD-GS-GE-Paper-II-15-2025",
   "q_no": 86,
   "context": null,
-  "question": "The USA tariff on India was\nincreased to 50% on August 27,\n2025 that has impacted over half of\nIndia's exports to the USA. Which of\nthe following has been exempted\nfrom this tariff?",
+  "question": "The USA tariff on India was increased to 50% on August 27, 2025 that has impacted over half of India's exports to the USA. Which of the following has been exempted from this tariff?",
   "options": {
    "A": "Chemicals",
    "B": "Marine products",
@@ -2538,7 +2489,7 @@
   "paper": "AE-Mecha-WRD-GS-GE-Paper-II-15-2025",
   "q_no": 87,
   "context": null,
-  "question": "The most ideal conditions for\nchemical weathering are found in",
+  "question": "The most ideal conditions for chemical weathering are found in",
   "options": {
    "A": "cold and dry regions",
    "B": "cold and humid regions",
@@ -2567,7 +2518,7 @@
   "paper": "AE-Mecha-WRD-GS-GE-Paper-II-15-2025",
   "q_no": 88,
   "context": null,
-  "question": "Which of the following is emitted\nfrom soil and is a major indoor\npollutant?",
+  "question": "Which of the following is emitted from soil and is a major indoor pollutant?",
   "options": {
    "A": "Po-218",
    "B": "Pb-214",
@@ -2596,7 +2547,7 @@
   "paper": "AE-Mecha-WRD-GS-GE-Paper-II-15-2025",
   "q_no": 89,
   "context": null,
-  "question": "The Joint Forest Management\nProgramme allows forest dwellers for\nthe collection of",
+  "question": "The Joint Forest Management Programme allows forest dwellers for the collection of",
   "options": {
    "A": "timber",
    "B": "non-timber-based forest products",
@@ -2625,7 +2576,7 @@
   "paper": "AE-Mecha-WRD-GS-GE-Paper-II-15-2025",
   "q_no": 90,
   "context": null,
-  "question": "Biogeographic regions are defined on\nthe basis of",
+  "question": "Biogeographic regions are defined on the basis of",
   "options": {
    "A": "uniform climatic conditions",
    "B": "uniform geographical characters",
@@ -2654,12 +2605,12 @@
   "paper": "AE-Mecha-WRD-GS-GE-Paper-II-15-2025",
   "q_no": 91,
   "context": null,
-  "question": "Which of the following is not an\nexample of in-situ conservation?",
+  "question": "Which of the following is not an example of in-situ conservation?",
   "options": {
    "A": "National Parks",
    "B": "Wildlife Sanctuaries",
    "C": "Biosphere Reserves",
-   "D": "Botanical Gardens EAM/DWR/II/25/11/43-A"
+   "D": "Botanical Gardens"
   },
   "answer": "D",
   "answer_text": null,
@@ -2683,12 +2634,12 @@
   "paper": "AE-Mecha-WRD-GS-GE-Paper-II-15-2025",
   "q_no": 92,
   "context": null,
-  "question": "Match the following Parks/Wildlife\nSanctuaries with their correct river\nsystems :\nI—n\na. Kaziranga\t1. Brahmaputra-\nNational Park\tDisang\nb. Raimona National 2. Brahmaputra-\nPark\tLohit-Dibru\nc. Dibru-Saikhowa 3. Sankosh\nNational Park\nd. Pani Dihing Wild- 4. Brahmaputra\nlife Sanctuary\nSelect the correct answer using the\ncodes given below.",
+  "question": "Match the following Parks/Wildlife Sanctuaries with their correct river systems : I—n\nList-I:\n  a. Kaziranga :\n  b. Raimona National\n  c. Dibru-Saikhowa\n  d. Pani Dihing Wild-\nList-II:\n  1. Brahmaputra- National Park Disang\n  2. Brahmaputra- Park Lohit-Dibru\n  3. Sankosh National Park\n  4. Brahmaputra life Sanctuary\nSelect the correct answer using the\ncodes given below.",
   "options": {
-   "A": "a b c d 1 2 3 4",
-   "B": "a b c d 4 3 2 1",
-   "C": "a b c d 4 3 1 2",
-   "D": "a b c d 2 3 4 1"
+   "A": "a-1, b-2, c-3, d-4",
+   "B": "a-4, b-3, c-2, d-1",
+   "C": "a-4, b-3, c-1, d-2",
+   "D": "a-2, b-3, c-4, d-1"
   },
   "answer": "B",
   "answer_text": null,
@@ -2701,8 +2652,12 @@
   "subject": "",
   "topic": "",
   "subtopic": "",
-  "flags": [],
-  "images": [],
+  "flags": [
+   "match_unverified"
+  ],
+  "images": [
+   "images/APSC-AE-WRD-Mechanical-2025-AE-Mecha-WRD-GS-GE-Paper-II-15-2025/q092.webp"
+  ],
   "in_site": true
  },
  {
@@ -2712,13 +2667,8 @@
   "paper": "AE-Mecha-WRD-GS-GE-Paper-II-15-2025",
   "q_no": 93,
   "context": null,
-  "question": "Assam has numbers of Wildlife\nSanctuaries and\tnumbers of\nNational Parks as of August, 2025.\n18, 3\t20, 3\n17, 8\t18, 2",
-  "options": {
-   "A": "",
-   "B": "",
-   "C": "",
-   "D": ""
-  },
+  "question": "Assam has numbers of Wildlife Sanctuaries and numbers of National Parks as of August, 2025.\n(A) 18, 3 20, 3 ) 17, 8 (D) 18, 2",
+  "options": {},
   "answer": "C",
   "answer_text": null,
   "answer_note": null,
@@ -2731,8 +2681,7 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete",
-   "options_repeat"
+   "options_incomplete"
   ],
   "images": [
    "images/APSC-AE-WRD-Mechanical-2025-AE-Mecha-WRD-GS-GE-Paper-II-15-2025/q093.webp"
@@ -2746,7 +2695,7 @@
   "paper": "AE-Mecha-WRD-GS-GE-Paper-II-15-2025",
   "q_no": 94,
   "context": null,
-  "question": "Which of the following statements is\nincorrect regarding the Great\nAssam Earthquake of 1950?",
+  "question": "Which of the following statements is incorrect regarding the Great Assam Earthquake of 1950?",
   "options": {
    "A": "The epicentre of the earthquake was located in the Mishmi Hills.",
    "B": "It was the sixth largest recorded earthquake in the 20th Century.",
@@ -2775,7 +2724,7 @@
   "paper": "AE-Mecha-WRD-GS-GE-Paper-II-15-2025",
   "q_no": 95,
   "context": null,
-  "question": "The largest coal reserves in Assam\nestimated to be around 316 million\ntonnes is located in",
+  "question": "The largest coal reserves in Assam estimated to be around 316 million tonnes is located in",
   "options": {
    "A": "Makum Coalfield",
    "B": "Saraipung Tarajan Coal Deposit",
@@ -2804,10 +2753,10 @@
   "paper": "AE-Mecha-WRD-GS-GE-Paper-II-15-2025",
   "q_no": 96,
   "context": null,
-  "question": "Which of the following is false in\ncase of Majuli Island?",
+  "question": "Which of the following is false in case of Majuli Island?",
   "options": {
    "A": "1950 earthquake caused uplifting of the island",
-   "B": "The island has a distinctive spindle shape, oriented North- east-South-west",
+   "B": "The island has a distinctive spindle shape, oriented North-",
    "C": "It is primarily composed of flat, alluvial plains with low relief",
    "D": "It is a deltaic island formed by the deposition of sediments from the Brahmaputra river and its tributaries"
   },
@@ -2833,12 +2782,12 @@
   "paper": "AE-Mecha-WRD-GS-GE-Paper-II-15-2025",
   "q_no": 97,
   "context": null,
-  "question": "As a river overflows its banks during\nflood, it drops much of its coarser-\ngrained load immediately, forming\nlandforms called",
+  "question": "As a river overflows its banks during flood, it drops much of its coarser-grained load immediately, forming landforms called",
   "options": {
    "A": "deltas",
-   "B": "alluvial fans",
+   "B": "lluvial fans",
    "C": "natural levees",
-   "D": "point bars EAM/DWR/II/25/11/43-A 15"
+   "D": "point bars"
   },
   "answer": "C",
   "answer_text": null,
@@ -2862,7 +2811,7 @@
   "paper": "AE-Mecha-WRD-GS-GE-Paper-II-15-2025",
   "q_no": 98,
   "context": null,
-  "question": "Assam and the rest of North-East\nIndia experiences frequent earth-\nquakes because",
+  "question": "Assam and the rest of North-East India experiences frequent earth-quakes because",
   "options": {
    "A": "it is geologically weak",
    "B": "of excessive precipitation",
@@ -2891,7 +2840,7 @@
   "paper": "AE-Mecha-WRD-GS-GE-Paper-II-15-2025",
   "q_no": 99,
   "context": null,
-  "question": "In absence of greenhouse gases, the\naverage temperature of earth would\ndecline to approximately",
+  "question": "In absence of greenhouse gases, the average temperature of earth would decline to approximately",
   "options": {
    "A": "15 °",
    "B": "17 °",
@@ -2920,12 +2869,12 @@
   "paper": "AE-Mecha-WRD-GS-GE-Paper-II-15-2025",
   "q_no": 100,
   "context": null,
-  "question": "At COP26 India's decarbonization\ntarget includes",
+  "question": "At COP26 India's decarbonization target includes\n(A) decarbonizing energy to 50% and achieving 500 GW of fossil fuel-free generating capacity by 2030",
   "options": {
-   "A": "decarbonizing energy to 50% and achieving 500 GW of fossil fuel-free generating capacity by 2030",
-   "B": "decarbonizing energy to 50% and achieving 700 GW of fossil fuel-free generating capacity by 2050",
-   "C": "decarbonizing energy to 80% and achieving 500 GW of fossil fuel-free generating capacity by 2030",
-   "D": "decarbonizing energy to 60% and achieving 700 GW of fossil fuel-free generating capacity by 2050 SEAL EAM/DWR/II/25/11/43-A 16 26T-500×4"
+   "A": "decarbonizing energy to 50% and achieving 700 GW of fossil fuel-free generating capacity by 2050",
+   "B": "decarbonizing energy to 80% and achieving 500 GW of fossil fuel-free generating capacity by 2030",
+   "C": "decarbonizing energy to 60% and achieving 700 GW of fossil fuel-free generating capacity by 2050",
+   "D": "EAM/DWR/II/25/11/43-A 16 26T-500×4"
   },
   "answer": "A",
   "answer_text": null,
@@ -2938,8 +2887,13 @@
   "subject": "",
   "topic": "",
   "subtopic": "",
-  "flags": [],
-  "images": [],
+  "flags": [
+   "match_unverified"
+  ],
+  "images": [
+   "images/APSC-AE-WRD-Mechanical-2025-AE-Mecha-WRD-GS-GE-Paper-II-15-2025/q100.webp",
+   "images/APSC-AE-WRD-Mechanical-2025-AE-Mecha-WRD-GS-GE-Paper-II-15-2025/q100-1.webp"
+  ],
   "in_site": true
  }
 ]

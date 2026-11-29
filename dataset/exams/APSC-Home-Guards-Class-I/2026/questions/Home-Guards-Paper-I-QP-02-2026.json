@@ -1,12 +1,41 @@
 [
  {
+  "id": "APSC-Home-Guards-Class-I-2026-Home-Guards-Paper-I-QP-02-2026-Q001",
+  "exam": "APSC-Home-Guards-Class-I",
+  "cycle": "2026",
+  "paper": "Home-Guards-Paper-I-QP-02-2026",
+  "q_no": 1,
+  "context": null,
+  "question": "Identify the series that is different from the rest.",
+  "options": {
+   "A": "0·0016, 0·04, 0·2",
+   "B": "243, 81, 7",
+   "C": "2401, 49, 7",
+   "D": "1/16, 1/4, 1/2"
+  },
+  "answer": "B",
+  "answer_text": null,
+  "answer_note": null,
+  "answer_source": "official_provisional_key",
+  "has_visual": false,
+  "text_source": "ocr",
+  "page": 2,
+  "series": "A",
+  "subject": "",
+  "topic": "",
+  "subtopic": "",
+  "flags": [],
+  "images": [],
+  "in_site": true
+ },
+ {
   "id": "APSC-Home-Guards-Class-I-2026-Home-Guards-Paper-I-QP-02-2026-Q002",
   "exam": "APSC-Home-Guards-Class-I",
   "cycle": "2026",
   "paper": "Home-Guards-Paper-I-QP-02-2026",
   "q_no": 2,
   "context": null,
-  "question": "If 'APPLE' is coded as '25' and\n'JUNIOR' is coded as '36', how is\n'PACKAGE' coded?",
+  "question": "If 'APPLE' is coded as '25' and 'JUNIOR' is coded as '36', how is 'PACKAGE' coded?",
   "options": {
    "A": "81",
    "B": "36",
@@ -29,18 +58,49 @@
   "in_site": true
  },
  {
+  "id": "APSC-Home-Guards-Class-I-2026-Home-Guards-Paper-I-QP-02-2026-Q003",
+  "exam": "APSC-Home-Guards-Class-I",
+  "cycle": "2026",
+  "paper": "Home-Guards-Paper-I-QP-02-2026",
+  "q_no": 3,
+  "context": null,
+  "question": "s R 10 1\n9 7 2 8 6 4 5 3 P Q\nIn the above figure, circle P represents students with Physics and Q represents students with Chemistry; circle R represents students with Biology and S represents students with Mathematics. Which region represents the students who have Physics, Chemistry and Biology?\n(A) 6",
+  "options": {
+   "A": "7",
+   "B": "8",
+   "C": "5",
+   "D": "G-66/IL-HA"
+  },
+  "answer": "A",
+  "answer_text": null,
+  "answer_note": null,
+  "answer_source": "official_provisional_key",
+  "has_visual": true,
+  "text_source": "ocr",
+  "page": 2,
+  "series": "A",
+  "subject": "",
+  "topic": "",
+  "subtopic": "",
+  "flags": [],
+  "images": [
+   "images/APSC-Home-Guards-Class-I-2026-Home-Guards-Paper-I-QP-02-2026/q003.webp"
+  ],
+  "in_site": true
+ },
+ {
   "id": "APSC-Home-Guards-Class-I-2026-Home-Guards-Paper-I-QP-02-2026-Q004",
   "exam": "APSC-Home-Guards-Class-I",
   "cycle": "2026",
   "paper": "Home-Guards-Paper-I-QP-02-2026",
   "q_no": 4,
   "context": null,
-  "question": "The example shown above is the only correct method of answering.",
+  "question": "In a given coding system, 'red is bright' is coded as 'p3 pl p2' and blue is dark' is coded as 'p5 p4 p2'.\nWhich of the following statements is/are required to code 'red blue shiny?\n(i) 'red bright' is coded as 'pl p3'.\n(ii) 'bright blue shiny' is coded as 'p3 p4 p6'.\n(ii) 'dark shiny' is coded as 'p5 p6'.\nChoose the correct option.",
   "options": {
-   "A": "",
-   "B": "",
-   "C": "",
-   "D": ""
+   "A": "(i) only",
+   "B": "ii) only",
+   "C": "(ii) only",
+   "D": "All of (i), (ii) and (ii)"
   },
   "answer": "B",
   "answer_text": null,
@@ -48,18 +108,13 @@
   "answer_source": "official_provisional_key",
   "has_visual": false,
   "text_source": "ocr",
-  "page": 1,
+  "page": 2,
   "series": "A",
   "subject": "",
   "topic": "",
   "subtopic": "",
-  "flags": [
-   "options_incomplete",
-   "options_repeat"
-  ],
-  "images": [
-   "images/APSC-Home-Guards-Class-I-2026-Home-Guards-Paper-I-QP-02-2026/q004.webp"
-  ],
+  "flags": [],
+  "images": [],
   "in_site": true
  },
  {
@@ -69,27 +124,22 @@
   "paper": "Home-Guards-Paper-I-QP-02-2026",
   "q_no": 5,
   "context": null,
-  "question": "Use of eraser, blade, chemical whitener fluid to rectify any response is prohibited.\nPlease ensure that the Test Booklet has the required number of pages (20) and 100 questions immediately after",
-  "options": {
-   "A": "",
-   "B": "",
-   "C": "",
-   "D": ""
-  },
+  "question": "Six people are seated around a circular table. P is opposite to Q. R is to the immediate of P. S is between Q and T. U is to the immediate of Q. Who is sitting opposite to R? S (∀)\n(B) () U\n(D) Cannot be determined",
+  "options": {},
   "answer": "A",
   "answer_text": null,
   "answer_note": null,
   "answer_source": "official_provisional_key",
   "has_visual": false,
   "text_source": "ocr",
-  "page": 1,
+  "page": 2,
   "series": "A",
   "subject": "",
   "topic": "",
   "subtopic": "",
   "flags": [
    "options_incomplete",
-   "options_repeat"
+   "symbols"
   ],
   "images": [
    "images/APSC-Home-Guards-Class-I-2026-Home-Guards-Paper-I-QP-02-2026/q005.webp"
@@ -103,12 +153,12 @@
   "paper": "Home-Guards-Paper-I-QP-02-2026",
   "q_no": 6,
   "context": null,
-  "question": "opening the Booklet. In case of any discrepancy, please report the same to the Invigilator.\nNo candidate shall be admitted to the Examination Hall/Room 20 minutes after the commencement of the",
+  "question": "There are six persons L, M, N, P, Q and R, each having different heights. N is taller than Q and P, but shorter than M. P is taller only to Q, while R is shorter only from L. From the given options, choose the one that shows the pair of tallest and shortest persons in the group.",
   "options": {
-   "A": "",
-   "B": "",
-   "C": "",
-   "D": ""
+   "A": "M and P",
+   "B": "Pand Q",
+   "C": "M and L",
+   "D": "Land Q"
   },
   "answer": "D",
   "answer_text": null,
@@ -116,18 +166,13 @@
   "answer_source": "official_provisional_key",
   "has_visual": false,
   "text_source": "ocr",
-  "page": 1,
+  "page": 2,
   "series": "A",
   "subject": "",
   "topic": "",
   "subtopic": "",
-  "flags": [
-   "options_incomplete",
-   "options_repeat"
-  ],
-  "images": [
-   "images/APSC-Home-Guards-Class-I-2026-Home-Guards-Paper-I-QP-02-2026/q006.webp"
-  ],
+  "flags": [],
+  "images": [],
   "in_site": true
  },
  {
@@ -137,12 +182,12 @@
   "paper": "Home-Guards-Paper-I-QP-02-2026",
   "q_no": 7,
   "context": null,
-  "question": "examination.\nNo candidate shall leave the Examination Hall/Room without prior permission of the Supervisor/Invigilator. No\ncandidate shall be permitted to hand over his/her Answer-Sheet and leave the Examination Hall/Room before",
+  "question": "'CIRCLE' is related to 'RICELC'. In the same way, 'SQUARE' is related to",
   "options": {
-   "A": "",
-   "B": "",
-   "C": "",
-   "D": ""
+   "A": "QSUERA",
+   "B": "QUSERA",
+   "C": "UQSAER",
+   "D": "UQSERA"
   },
   "answer": "D",
   "answer_text": null,
@@ -150,18 +195,13 @@
   "answer_source": "official_provisional_key",
   "has_visual": false,
   "text_source": "ocr",
-  "page": 1,
+  "page": 3,
   "series": "A",
   "subject": "",
   "topic": "",
   "subtopic": "",
-  "flags": [
-   "options_incomplete",
-   "options_repeat"
-  ],
-  "images": [
-   "images/APSC-Home-Guards-Class-I-2026-Home-Guards-Paper-I-QP-02-2026/q007.webp"
-  ],
+  "flags": [],
+  "images": [],
   "in_site": true
  },
  {
@@ -171,12 +211,12 @@
   "paper": "Home-Guards-Paper-I-QP-02-2026",
   "q_no": 8,
   "context": null,
-  "question": "expiry of the full time allotted for each paper.\nNo Mobile Phone, Electronic Communication Device, etc., are allowed to be carried inside the Examination\nHall/Room by the candidates. Any Mobile Phone, Electronic Communication Device, etc., found in possession",
+  "question": "What degree of angle is made by the hands of a clock at 9:30?",
   "options": {
-   "A": "",
-   "B": "",
-   "C": "",
-   "D": ""
+   "A": "75°",
+   "B": "90°",
+   "C": "105°",
+   "D": "120°"
   },
   "answer": "C",
   "answer_text": null,
@@ -184,18 +224,13 @@
   "answer_source": "official_provisional_key",
   "has_visual": false,
   "text_source": "ocr",
-  "page": 1,
+  "page": 3,
   "series": "A",
   "subject": "",
   "topic": "",
   "subtopic": "",
-  "flags": [
-   "options_incomplete",
-   "options_repeat"
-  ],
-  "images": [
-   "images/APSC-Home-Guards-Class-I-2026-Home-Guards-Paper-I-QP-02-2026/q008.webp"
-  ],
+  "flags": [],
+  "images": [],
   "in_site": true
  },
  {
@@ -205,12 +240,12 @@
   "paper": "Home-Guards-Paper-I-QP-02-2026",
   "q_no": 9,
   "context": null,
-  "question": "of the candidate inside the Examination Hall/Room, even if on off mode, shall be liable for confiscation.\nNo candidate shall have in his/her possession inside the Examination Hall/Room any book, notebook or loose",
+  "question": "Consider two districts X and Y. In district X, the literacy rates of males (80%) and females (75%) improved by 10 percentage points to 90% and 85% respectively over a period of 10 years. In district Y, the literacy rates of males (50%) and females (45%) also improved by 10 percentage points to 60% and 55% respectively over 10 years. Based on the relative reduction in the gender gap in literacy rates, the reduction in gender disparity is\n(A) more in district X",
   "options": {
-   "A": "",
-   "B": "",
-   "C": "",
-   "D": ""
+   "A": "more in district Y",
+   "B": "equal in both the districts",
+   "C": "not reduced in either district",
+   "D": "G-66/IL-HA"
   },
   "answer": "B",
   "answer_text": null,
@@ -218,18 +253,13 @@
   "answer_source": "official_provisional_key",
   "has_visual": false,
   "text_source": "ocr",
-  "page": 1,
+  "page": 3,
   "series": "A",
   "subject": "",
   "topic": "",
   "subtopic": "",
-  "flags": [
-   "options_incomplete",
-   "options_repeat"
-  ],
-  "images": [
-   "images/APSC-Home-Guards-Class-I-2026-Home-Guards-Paper-I-QP-02-2026/q009.webp"
-  ],
+  "flags": [],
+  "images": [],
   "in_site": true
  },
  {
@@ -239,12 +269,12 @@
   "paper": "Home-Guards-Paper-I-QP-02-2026",
   "q_no": 10,
   "context": null,
-  "question": "years. Based on the relative\nreduction in the gender gap in\nliteracy rates, the reduction in\ngender disparity is",
+  "question": "Pointing to a photo, a volunteer says, \"He is son of my father's only son\". Who is in the photo?",
   "options": {
-   "A": "more in district X",
-   "B": "more in district Y",
-   "C": "equal in both the districts",
-   "D": "not reduced in either district G-66/IL-HA 3 10. Pointing to a photo, a volunteer says, \"He is son of my father's only son\". Who is in the photo? (A) His father (His grandson ) Himself ()His son"
+   "A": "His father",
+   "B": "His grandson",
+   "C": "Himself",
+   "D": "His son"
   },
   "answer": "A",
   "answer_text": null,
@@ -257,11 +287,9 @@
   "subject": "",
   "topic": "",
   "subtopic": "",
-  "flags": [
-   "possibly_merged"
-  ],
+  "flags": [],
   "images": [],
-  "in_site": false
+  "in_site": true
  },
  {
   "id": "APSC-Home-Guards-Class-I-2026-Home-Guards-Paper-I-QP-02-2026-Q011",
@@ -270,12 +298,12 @@
   "paper": "Home-Guards-Paper-I-QP-02-2026",
   "q_no": 11,
   "context": null,
-  "question": "to obtain irregular assistance of any kind.",
+  "question": "The sum of the current ages of Bidisha and Binita is 50 years. Ten years ago, Binita was twice as old as Bidisha. What is Binita's current age?",
   "options": {
-   "A": "",
-   "B": "",
-   "C": "",
-   "D": ""
+   "A": "25 years",
+   "B": "20 years",
+   "C": "30 years",
+   "D": "35 years"
   },
   "answer": "C",
   "answer_text": null,
@@ -283,18 +311,13 @@
   "answer_source": "official_provisional_key",
   "has_visual": false,
   "text_source": "ocr",
-  "page": 1,
+  "page": 3,
   "series": "A",
   "subject": "",
   "topic": "",
   "subtopic": "",
-  "flags": [
-   "options_incomplete",
-   "options_repeat"
-  ],
-  "images": [
-   "images/APSC-Home-Guards-Class-I-2026-Home-Guards-Paper-I-QP-02-2026/q011.webp"
-  ],
+  "flags": [],
+  "images": [],
   "in_site": true
  },
  {
@@ -304,12 +327,12 @@
   "paper": "Home-Guards-Paper-I-QP-02-2026",
   "q_no": 12,
   "context": null,
-  "question": "This Test Booklet can be carried with you after answering the questions in the prescribed Answer-Sheet.\nNoncompliance with any of the above instructions will render a candidate liable to penalty as may be deemed",
+  "question": "A + B means \"A is the mother of B\", A- B means \"A is the brother of B\", A× B means \"A is the father of B\", A÷B means \"A is the sister of B\". In the expression P+ Q× R-S÷T, how is Q related to T?",
   "options": {
-   "A": "",
-   "B": "",
-   "C": "",
-   "D": ""
+   "A": "Father",
+   "B": "Mother",
+   "C": "Uncle",
+   "D": "Grandfather"
   },
   "answer": "A",
   "answer_text": null,
@@ -317,18 +340,13 @@
   "answer_source": "official_provisional_key",
   "has_visual": false,
   "text_source": "ocr",
-  "page": 1,
+  "page": 3,
   "series": "A",
   "subject": "",
   "topic": "",
   "subtopic": "",
-  "flags": [
-   "options_incomplete",
-   "options_repeat"
-  ],
-  "images": [
-   "images/APSC-Home-Guards-Class-I-2026-Home-Guards-Paper-I-QP-02-2026/q012.webp"
-  ],
+  "flags": [],
+  "images": [],
   "in_site": true
  },
  {
@@ -338,12 +356,12 @@
   "paper": "Home-Guards-Paper-I-QP-02-2026",
   "q_no": 13,
   "context": null,
-  "question": "fit.\nNo rough work is to be done on the OMR Answer-Sheet. You can do the rough work on the space provided in the\nTest Booklet.\nN.B. : There will be negative marking @ O·50 for each wrong answer.\n/99-A\t[ No. of Questions : 100]\n1. Identify the series that is different\nfrom the rest.\n(A) 0·0016, 0·04, 0·2\n(B) 243, 81, 7\n(C) 2401, 49, 7\n(1/16, 1/4, 1/2\n2. If 'APPLE' is coded as '25' and\n'JUNIOR' is coded as '36', how is\n'PACKAGE' coded?\n(A) 81\n(B) 36\n(C) 49\n(D) 64\n3.\ts\tR\n10\t1\n9 7 2\n8 6\n4 5 3\nP\tQ\nIn the above figure, circle P\nrepresents students with Physics\nand Q represents students with\nChemistry; circle R represents\nstudents with Biology and S\nrepresents students with\nMathematics. Which region\nrepresents the students who have\nPhysics, Chemistry and Biology?\n(A) 6\n(B) 7\n(C) 8\n(?) 5\nG-66/IL-HA\t2\n4. In a given coding system, 'red is\nbright' is coded as 'p3 pl p2' and\nblue is dark' is coded as 'p5 p4 p2'.\nWhich of the following statements\nis/are required to code 'red blue\nshiny?\n(i) 'red bright' is coded as 'pl p3'.\n(ii) 'bright blue shiny' is coded as\n'p3 p4 p6'.\n(ii) 'dark shiny' is coded as 'p5 p6'.\nChoose the correct option.\n(A) (i) only\n(ii) only\n(?) (ii) only\n()All of (i), (ii) and (ii)\n5. Six people are seated around a\ncircular table. P is opposite to Q. R is\nto the immediate of P. S is between\nQ and T. U is to the immediate of Q.\nWho is sitting opposite to R?\nS (∀)\n(B)\n(?) U\n(D) Cannot be determined\n6. There are six persons L, M, N, P, Q\nand R, each having different heights.\nN is taller than Q and P, but shorter\nthan M. P is taller only to Q, while R\nis shorter only from L. From the\ngiven options, choose the one that\nshows the pair of tallest and shortest\npersons in the group.\n(?) M and P\n(Pand Q\nM and L\n(?) Land Q\n7. 'CIRCLE' is related to 'RICELC'. In\nthe same way, 'SQUARE' is related to\n(A) QSUERA\n(BQUSERA\n(?) UQSAER\n(D) UQSERA\n8. What degree of angle is made by the\nhands of a clock at 9:30?\n(A) 75°\n(B) 90°\n(C) 105°\n120°\n9. Consider two districts X and Y. In\ndistrict X, the literacy rates of\nmales (80%) and females (75%)\nimproved by 10 percentage points\nto 90% and 85% respectively over\na period of 10 years. In district Y,\nthe literacy rates of males (50%)\nand females (45%) also improved\nby 10 percentage points to\n60% and 55% respectively over\n10 years. Based on the relative\nreduction in the gender gap in\nliteracy rates, the reduction in\ngender disparity is",
+  "question": "Identify the next term in the following sequence : 2, 6, 12, 20, 30, _?",
   "options": {
-   "A": "more in district X His father (His grandson 25 years Father",
-   "B": "more in district Y Himself ()His son 11. The sum of the current ages of Bidisha and Binita is 50 years. Ten years ago, Binita was twice as old as Bidisha. What is Binita's current age? 20 years)30 years 35 years 12. A + B means \"A is the mother of B\", A- B means \"A is the brother of B\", A× B means \"A is the father of B\", A÷B means \"A is the sister of B\". In the expression P+ Q× R-S÷T, how is Q related to T? Mother",
-   "C": "equal in both the districts Uncle (Grandfather",
-   "D": "not reduced in either district G-66/IL-HA 3 10. Pointing to a photo, a volunteer says, \"He is son of my father's only son\". Who is in the photo?"
+   "A": "36",
+   "B": "40",
+   "C": "42",
+   "D": "56"
   },
   "answer": "C",
   "answer_text": null,
@@ -351,22 +369,13 @@
   "answer_source": "official_provisional_key",
   "has_visual": false,
   "text_source": "ocr",
-  "page": 1,
+  "page": 4,
   "series": "A",
   "subject": "",
   "topic": "",
   "subtopic": "",
-  "flags": [
-   "symbols",
-   "possibly_merged"
-  ],
-  "images": [
-   "images/APSC-Home-Guards-Class-I-2026-Home-Guards-Paper-I-QP-02-2026/q013.webp",
-   "images/APSC-Home-Guards-Class-I-2026-Home-Guards-Paper-I-QP-02-2026/q013-1.webp",
-   "images/APSC-Home-Guards-Class-I-2026-Home-Guards-Paper-I-QP-02-2026/q013-2.webp",
-   "images/APSC-Home-Guards-Class-I-2026-Home-Guards-Paper-I-QP-02-2026/q013-3.webp",
-   "images/APSC-Home-Guards-Class-I-2026-Home-Guards-Paper-I-QP-02-2026/q013-4.webp"
-  ],
+  "flags": [],
+  "images": [],
   "in_site": true
  },
  {
@@ -376,7 +385,7 @@
   "paper": "Home-Guards-Paper-I-QP-02-2026",
   "q_no": 14,
   "context": null,
-  "question": "A cube is painted red on all faces\nand then cut into 27 small cubes of\nequal size. How many cubes have\nexactly two faces painted?",
+  "question": "A cube is painted red on all faces and then cut into 27 small cubes of equal size. How many cubes have exactly two faces painted?",
   "options": {
    "A": "6",
    "B": "12",
@@ -405,7 +414,7 @@
   "paper": "Home-Guards-Paper-I-QP-02-2026",
   "q_no": 15,
   "context": null,
-  "question": "If January 1st of a non-leap year is\na Monday, then what day of the\nweek is December 3lst of the same\nyear?",
+  "question": "If January 1st of a non-leap year is a Monday, then what day of the week is December 3lst of the same year?",
   "options": {
    "A": "Monday",
    "B": "Friday",
@@ -434,12 +443,12 @@
   "paper": "Home-Guards-Paper-I-QP-02-2026",
   "q_no": 16,
   "context": null,
-  "question": "In a group of cows and chickens, the\nnumber of legs is 14 more than twice\nthe number of heads. How many\ncows are there?\n5\n7\n14\nC-66/IL-HA",
+  "question": "In a group of cows and chickens, the number of legs is 14 more than twice the number of heads. How many cows are there?",
   "options": {
-   "A": "",
-   "B": "",
-   "C": "",
-   "D": ""
+   "A": "5",
+   "B": "7",
+   "C": "14",
+   "D": "C-66/IL-HA"
   },
   "answer": "B",
   "answer_text": null,
@@ -452,13 +461,8 @@
   "subject": "",
   "topic": "",
   "subtopic": "",
-  "flags": [
-   "options_incomplete",
-   "options_repeat"
-  ],
-  "images": [
-   "images/APSC-Home-Guards-Class-I-2026-Home-Guards-Paper-I-QP-02-2026/q016.webp"
-  ],
+  "flags": [],
+  "images": [],
   "in_site": true
  },
  {
@@ -468,7 +472,7 @@
   "paper": "Home-Guards-Paper-I-QP-02-2026",
   "q_no": 17,
   "context": null,
-  "question": "If you cut a cube into 8 smaller\nequal cubes, how many cuts are\nneeded at minimum?",
+  "question": "If you cut a cube into 8 smaller equal cubes, how many cuts are needed at minimum?",
   "options": {
    "A": "3",
    "B": "4",
@@ -501,7 +505,7 @@
   "paper": "Home-Guards-Paper-I-QP-02-2026",
   "q_no": 18,
   "context": null,
-  "question": "Find the next term in the following\nalphanumeric sequence :\nZ1A, X4D, V9G, T16J, ?",
+  "question": "Find the next term in the following alphanumeric sequence : Z1A, X4D, V9G, T16J, ?",
   "options": {
    "A": "S25M",
    "B": "R25N",
@@ -530,13 +534,8 @@
   "paper": "Home-Guards-Paper-I-QP-02-2026",
   "q_no": 19,
   "context": null,
-  "question": "In a class of 50 students, 30 play\ncricket, 25 play football, and 10 play\nboth. How many students play\nneither?\n15",
-  "options": {
-   "A": "",
-   "B": "",
-   "C": "",
-   "D": ""
-  },
+  "question": "In a class of 50 students, 30 play cricket, 25 play football, and 10 play both. How many students play neither?\n(A)\n(B)\nC) 15",
+  "options": {},
   "answer": "A",
   "answer_text": null,
   "answer_note": null,
@@ -549,8 +548,7 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete",
-   "options_repeat"
+   "options_incomplete"
   ],
   "images": [
    "images/APSC-Home-Guards-Class-I-2026-Home-Guards-Paper-I-QP-02-2026/q019.webp"
@@ -564,7 +562,7 @@
   "paper": "Home-Guards-Paper-I-QP-02-2026",
   "q_no": 20,
   "context": null,
-  "question": "A bag contains 5 red, 4 blue and\n3 green marbles. What is the\nminimum number of marbles you\nmust draw blindly to guarantee\ngetting at least one marble of each\ncolour?",
+  "question": "A bag contains 5 red, 4 blue and 3 green marbles. What is the minimum number of marbles you must draw blindly to guarantee getting at least one marble of each colour?",
   "options": {
    "A": "12",
    "B": "10",
@@ -622,12 +620,12 @@
   "paper": "Home-Guards-Paper-I-QP-02-2026",
   "q_no": 22,
   "context": null,
-  "question": "Manufacturing CFL lamp is now\nobsolete compared to LED lamp\nbecause\n(i) of higher energy use intensity\n(ii it is hazardous due to mercury\ncontent\n(iii) it has lower lifespan\nChoose the correct option.",
+  "question": "Manufacturing CFL lamp is now obsolete compared to LED lamp because\n(i) of higher energy use intensity (ii it is hazardous due to mercury content\n(iii) it has lower lifespan\nChoose the correct option.\n(A) Only (i) is correct",
   "options": {
-   "A": "Only (i) is correct",
-   "B": "Only (i) and (ii) are correct",
-   "C": "Only (iii) is correct",
-   "D": "All are correct G-66/IL-HA 5"
+   "A": "Only (i) and (ii) are correct",
+   "B": "Only (iii) is correct",
+   "C": "All are correct",
+   "D": "G-66/IL-HA"
   },
   "answer": "D",
   "answer_text": null,
@@ -640,8 +638,12 @@
   "subject": "",
   "topic": "",
   "subtopic": "",
-  "flags": [],
-  "images": [],
+  "flags": [
+   "low_confidence"
+  ],
+  "images": [
+   "images/APSC-Home-Guards-Class-I-2026-Home-Guards-Paper-I-QP-02-2026/q022.webp"
+  ],
   "in_site": true
  },
  {
@@ -651,7 +653,7 @@
   "paper": "Home-Guards-Paper-I-QP-02-2026",
   "q_no": 23,
   "context": null,
-  "question": "Two statements are given below. One\nis labeled Assertion (A) and the other\nis labeled Reason (R).\nAssertion (A) :\nAn LED bulb can glow on both AC\nand DC supply of the same\nvoltage.\nReason (R) :\nLEDs are purely resistive devices\nand do not distinguish between\nthe directions of current flow.\nChoose the correct option.",
+  "question": "Two statements are given below. One is labeled Assertion (A) and the other is labeled Reason (R).\nAssertion (A) : An LED bulb can glow on both AC and DC supply of the same voltage.\nReason (R) : LEDs are purely resistive devices and do not distinguish between the directions of current flow.\nChoose the correct option.",
   "options": {
    "A": "Both A and R are true, and R is the correct explanation of A",
    "B": "Both A and R are true, but R is not the correct explanation V JO",
@@ -680,7 +682,7 @@
   "paper": "Home-Guards-Paper-I-QP-02-2026",
   "q_no": 24,
   "context": null,
-  "question": "Two statements are given below. One\nis labeled Assertion (A) and the other\nis labeled Reason (R).\nAssertion (A) :\nBile is essential for the digestion\nof fats.\nReason (R) :\nBile contains digestive enzymes\nthat chemically break down fat\nmolecules into fatty acids and\nglycerol.\nChoose the correct option.",
+  "question": "Two statements are given below. One is labeled Assertion (A) and the other is labeled Reason (R).\nAssertion (A) : Bile is essential for the digestion of fats.\nReason (R) : Bile contains digestive enzymes that chemically break down fat molecules into fatty acids and glycerol.\nChoose the correct option.",
   "options": {
    "A": "Both A and R are true, and R is the correct explanation of A",
    "B": "Both A and R are true, but R is not the correct explanation of A",
@@ -709,7 +711,7 @@
   "paper": "Home-Guards-Paper-I-QP-02-2026",
   "q_no": 25,
   "context": null,
-  "question": "Which of the following correctly\ndescribes why safety matches are\nconsidered safer than strike-\nanywhere matches?",
+  "question": "Which of the following correctly describes why safety matches are considered safer than strike-anywhere matches?",
   "options": {
    "A": "Safety matches use white phosphorus in the match head, which requires higher activation energy",
    "B": "Safety matches separate the oxidizer and the trigger into two different surfaces",
@@ -738,12 +740,12 @@
   "paper": "Home-Guards-Paper-I-QP-02-2026",
   "q_no": 26,
   "context": null,
-  "question": "Which of the following statements\nabout honey is not true?",
+  "question": "Which of the following statements about honey is not true?\n(A) Honey is approximately 80% sugars and 17%20% water.",
   "options": {
-   "A": "Honey is approximately 80% sugars and 17%20% water.",
-   "B": "The high sugar concentration in honey elevates its boiling point above that of water.",
-   "C": "Honey begins to degrade and caramelize before it fully vaporizes.",
-   "D": "Honey boils at exactly 120 ° under standard atmospheric pressure. C-66/IL-HA"
+   "A": "The high sugar concentration in honey elevates its boiling point above that of water.",
+   "B": "Honey begins to degrade and caramelize before it fully vaporizes.",
+   "C": "Honey boils at exactly 120 ° under standard atmospheric pressure.",
+   "D": "C-66/IL-HA"
   },
   "answer": "D",
   "answer_text": null,
@@ -767,7 +769,7 @@
   "paper": "Home-Guards-Paper-I-QP-02-2026",
   "q_no": 27,
   "context": null,
-  "question": "Which of the following statements\nregarding trophic levels is correct?",
+  "question": "Which of the following statements regarding trophic levels is correct?",
   "options": {
    "A": "Organisms can occupy only one trophic level.",
    "B": "Detritivores always occupy the highest trophic level.",
@@ -796,7 +798,7 @@
   "paper": "Home-Guards-Paper-I-QP-02-2026",
   "q_no": 28,
   "context": null,
-  "question": "Which of the following micro-\norganisms is correctly matched with\nits role in the nitrogen cycle?",
+  "question": "Which of the following micro-organisms is correctly matched with its role in the nitrogen cycle?",
   "options": {
    "A": "Rhizobium : Denitrification",
    "B": "Nitrosomonas :Ammonification",
@@ -825,12 +827,12 @@
   "paper": "Home-Guards-Paper-I-QP-02-2026",
   "q_no": 29,
   "context": null,
-  "question": "Consider the following statements\nabout human DNA :\n(i) More than 50% of human DNA\ncodes for proteins.\n(ii) Any two humans are about\n99. 9% genetically identical.\n(iii) DNA is organized into 23 pairs\nof chromosomes.\n(iv) Every human cell contains\nabout 2 metres of DNA.\nWhich of the statements given above\nis/are incorrect?",
+  "question": "Consider the following statements about human DNA :\n(i) More than 50% of human DNA\ncodes for proteins.\n(ii) Any two humans are about 99.9% genetically identical.\n(iii) DNA is organized into 23 pairs of chromosomes.\n(iv) Every human cell contains about 2 metres of DNA.\nWhich of the statements given above is/are incorrect?",
   "options": {
    "A": "(i) only",
-   "B": "(ii) and (iii) only",
+   "B": "ii) and (iii) only",
    "C": "ii)and v) only",
-   "D": "(iv) only"
+   "D": "iv) only"
   },
   "answer": "A",
   "answer_text": null,
@@ -854,12 +856,12 @@
   "paper": "Home-Guards-Paper-I-QP-02-2026",
   "q_no": 30,
   "context": null,
-  "question": "Why is the sky often seen as deep\nblue from high-altitude aircraft or\nthe stratosphere compared to the\npale blue seen from the ground?\nTyndall effect\nReduced Mie scattering\ntmospheric refraction\nIncreased Rayleigh scattering",
+  "question": "Why is the sky often seen as deep blue from high-altitude aircraft or the stratosphere compared to the pale blue seen from the ground?",
   "options": {
-   "A": "",
-   "B": "",
-   "C": "",
-   "D": ""
+   "A": "Tyndall effect",
+   "B": "Reduced Mie scattering",
+   "C": "tmospheric refraction",
+   "D": "Increased Rayleigh scattering"
   },
   "answer": "B",
   "answer_text": null,
@@ -872,13 +874,8 @@
   "subject": "",
   "topic": "",
   "subtopic": "",
-  "flags": [
-   "options_incomplete",
-   "options_repeat"
-  ],
-  "images": [
-   "images/APSC-Home-Guards-Class-I-2026-Home-Guards-Paper-I-QP-02-2026/q030.webp"
-  ],
+  "flags": [],
+  "images": [],
   "in_site": true
  },
  {
@@ -888,7 +885,7 @@
   "paper": "Home-Guards-Paper-I-QP-02-2026",
   "q_no": 31,
   "context": null,
-  "question": "The 'Golden Rice' variety was\ngenetically engineered to combat the\ndeficiency of which nutrient?",
+  "question": "The 'Golden Rice' variety was genetically engineered to combat the deficiency of which nutrient?",
   "options": {
    "A": "Magnesium",
    "B": "Iron",
@@ -917,7 +914,7 @@
   "paper": "Home-Guards-Paper-I-QP-02-2026",
   "q_no": 32,
   "context": null,
-  "question": "What is the function of tapetum\nlucidum' in the eyes of many\nnocturnal animals?",
+  "question": "What is the function of tapetum lucidum' in the eyes of many nocturnal animals?",
   "options": {
    "A": "Lubrication of the cornea",
    "B": "Colour perception enhancement",
@@ -946,12 +943,12 @@
   "paper": "Home-Guards-Paper-I-QP-02-2026",
   "q_no": 33,
   "context": null,
-  "question": "Which organic compound\ncommonly used as a 'ripening agent'\nfor the fruits like mangoes and\nbananas?",
+  "question": "Which organic compound commonly used as a 'ripening agent' for the fruits like mangoes and bananas?\n(A) Ethylene",
   "options": {
-   "A": "Ethylene",
-   "B": "Formaldehyde",
-   "C": "Methane",
-   "D": "Acetone G-66/IL-H 7"
+   "A": "Formaldehyde",
+   "B": "Methane",
+   "C": "Acetone",
+   "D": "G-66/IL-H"
   },
   "answer": "A",
   "answer_text": null,
@@ -975,7 +972,7 @@
   "paper": "Home-Guards-Paper-I-QP-02-2026",
   "q_no": 34,
   "context": null,
-  "question": "The blue baby syndrome' is caused\nby the presence of which pollutant in\ndrinking water?",
+  "question": "The blue baby syndrome' is caused by the presence of which pollutant in drinking water?",
   "options": {
    "A": "Fluoride",
    "B": "Mercury",
@@ -1004,7 +1001,7 @@
   "paper": "Home-Guards-Paper-I-QP-02-2026",
   "q_no": 35,
   "context": null,
-  "question": "Which among the following is the\nfastest' way of heat transfer through\nvacuum?",
+  "question": "Which among the following is the fastest' way of heat transfer through vacuum?",
   "options": {
    "A": "Advection",
    "B": "Convection",
@@ -1033,11 +1030,11 @@
   "paper": "Home-Guards-Paper-I-QP-02-2026",
   "q_no": 36,
   "context": null,
-  "question": "Cape Verde or Cabo Verde, an\nAfrican country consisting of several\nvolcanic islands, came into fame in\nrecent times. Consider the following\nreasons :\n(i) Intense conflict between Portugal\nand Spain over political control\nof their erstwhile colony\n(ii) High casualties because of\nvolcanic eruptions\n(iii) Performance in the FIFA 2026\nWorld Cup\nWhich of the reasons given above\nis/are correct?",
+  "question": "Cape Verde or Cabo Verde, an African country consisting of several volcanic islands, came into fame in recent times. Consider the following\nreasons :\n(i) Intense conflict between Portugal and Spain over political control of their erstwhile colony\n(ii) High casualties because of volcanic eruptions\n(iii) Performance in the FIFA 2026 World Cup\nWhich of the reasons given above is/are correct?",
   "options": {
    "A": "(i) only",
-   "B": "(i) and (ii) only",
-   "C": "(iii) only",
+   "B": "i) and (ii) only",
+   "C": "iii) only",
    "D": "All of the reasons"
   },
   "answer": "C",
@@ -1062,18 +1059,18 @@
   "paper": "Home-Guards-Paper-I-QP-02-2026",
   "q_no": 37,
   "context": null,
-  "question": "The data shows that the gross\nenrollment ratio (GER) for primary\nschools in Assam according to the\ndata of UDISE 202324 was 110·5%.\nConsider the following reasons for\nthis figure that crosses cent\npercent:\n(i) The data was wrongly printed.\n(ii) GER estimates follow an\nassumption or approach.\n(iii) The State at present focuses on\nthe enrollment of all children.\nWhich of the reasons given above\nis/are correct?",
+  "question": "The data shows that the gross enrollment ratio (GER) for primary schools in Assam according to the data of UDISE 202324 was 110·5%. Consider the following reasons for this figure that crosses cent percent:\n(i) The data was wrongly printed.\n(ii) GER estimates follow an assumption or approach.\n(iii) The State at present focuses on the enrollment of all children.\nWhich of the reasons given above is/are correct?",
   "options": {
    "A": "(i) only",
    "B": "and (ii) only",
-   "C": "(ii) and ii) only",
+   "C": "ii) and ii) only",
    "D": "All reasons are correct"
   },
   "answer": "C",
   "answer_text": null,
   "answer_note": null,
   "answer_source": "official_provisional_key",
-  "has_visual": false,
+  "has_visual": true,
   "text_source": "ocr",
   "page": 8,
   "series": "A",
@@ -1081,7 +1078,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [],
-  "images": [],
+  "images": [
+   "images/APSC-Home-Guards-Class-I-2026-Home-Guards-Paper-I-QP-02-2026/q037.webp"
+  ],
   "in_site": true
  },
  {
@@ -1091,12 +1090,12 @@
   "paper": "Home-Guards-Paper-I-QP-02-2026",
   "q_no": 38,
   "context": null,
-  "question": "Which of the following pairs is not\ncorrectly matched?",
+  "question": "Which of the following pairs is not correctly matched?\n) Vienna : Protection of Convention ozone layer",
   "options": {
-   "A": "Vienna : Protection of Convention ozone layer",
-   "B": "Stockholm : Release of Convention greenhouse gases",
-   "C": "Rotterdam : Hazardous Convention chemicals",
-   "D": "Basel : Hazardous wastes Convention and their disposal G-66/IL-HA"
+   "A": "Stockholm : Release of Convention greenhouse gases",
+   "B": "Rotterdam : Hazardous Convention chemicals",
+   "C": "Basel : Hazardous wastes Convention and their disposal",
+   "D": "G-66/IL-HA"
   },
   "answer": "B",
   "answer_text": null,
@@ -1120,7 +1119,7 @@
   "paper": "Home-Guards-Paper-I-QP-02-2026",
   "q_no": 39,
   "context": null,
-  "question": "Which of the following is the largest\nlake of the Great Lakes region of\nNorth America?",
+  "question": "Which of the following is the largest lake of the Great Lakes region of North America?",
   "options": {
    "A": "Lake Michigan",
    "B": "Lake Superior",
@@ -1149,7 +1148,7 @@
   "paper": "Home-Guards-Paper-I-QP-02-2026",
   "q_no": 40,
   "context": null,
-  "question": "Which of the following is regarded as\nthe largest navigable strait in the",
+  "question": "Which of the following is regarded as the largest navigable strait in the",
   "options": {
    "A": "Bering Strait",
    "B": "Strait of Gibraltar",
@@ -1178,7 +1177,7 @@
   "paper": "Home-Guards-Paper-I-QP-02-2026",
   "q_no": 41,
   "context": null,
-  "question": "In wireless communication, Roger'\nmeans",
+  "question": "In wireless communication, Roger' means",
   "options": {
    "A": "message received and understood",
    "B": "message not received",
@@ -1207,12 +1206,12 @@
   "paper": "Home-Guards-Paper-I-QP-02-2026",
   "q_no": 42,
   "context": null,
-  "question": "Which of the following is/are\ndistinctive feature(s) of the Eastern\nGhats?\nThey form a continuous\nmountain wall along India's\neast coast\nThey are the youngest\nmountain system in India\nThey are dissected by major\nrivers such as the Godavari and\nKrishna\nll of the above",
+  "question": "Which of the following is/are distinctive feature(s) of the Eastern Ghats?",
   "options": {
-   "A": "",
-   "B": "",
-   "C": "",
-   "D": ""
+   "A": "They form a continuous mountain wall along India's east coast",
+   "B": "They are the youngest mountain system in India",
+   "C": "They are dissected by major rivers such as the Godavari and Krishna",
+   "D": "ll of the above"
   },
   "answer": "C",
   "answer_text": null,
@@ -1225,13 +1224,8 @@
   "subject": "",
   "topic": "",
   "subtopic": "",
-  "flags": [
-   "options_incomplete",
-   "options_repeat"
-  ],
-  "images": [
-   "images/APSC-Home-Guards-Class-I-2026-Home-Guards-Paper-I-QP-02-2026/q042.webp"
-  ],
+  "flags": [],
+  "images": [],
   "in_site": true
  },
  {
@@ -1241,7 +1235,7 @@
   "paper": "Home-Guards-Paper-I-QP-02-2026",
   "q_no": 43,
   "context": null,
-  "question": "Which of the following is the largest\nlandlocked country in the world by\nland area?",
+  "question": "Which of the following is the largest landlocked country in the world by land area?",
   "options": {
    "A": "Mongolia",
    "B": "Kazakhstan",
@@ -1270,12 +1264,12 @@
   "paper": "Home-Guards-Paper-I-QP-02-2026",
   "q_no": 44,
   "context": null,
-  "question": "Which strait or channel separates\nthe United Kingdom from Mainland\nFrance?",
+  "question": "Which strait or channel separates the United Kingdom from Mainland France?\n(A) Strait of Gibraltar",
   "options": {
-   "A": "Strait of Gibraltar",
-   "B": "English Channel",
-   "C": "Bering Strait",
-   "D": "Cook Strait C-66/IL-HA"
+   "A": "English Channel",
+   "B": "Bering Strait",
+   "C": "ook Strait",
+   "D": "C-66/IL-HA"
   },
   "answer": "B",
   "answer_text": null,
@@ -1299,7 +1293,7 @@
   "paper": "Home-Guards-Paper-I-QP-02-2026",
   "q_no": 45,
   "context": null,
-  "question": "Mount Ibu, an active volcano in\nIndonesia, is a",
+  "question": "Mount Ibu, an active volcano in Indonesia, is a",
   "options": {
    "A": "shield volcano",
    "B": "composite volcano",
@@ -1328,7 +1322,7 @@
   "paper": "Home-Guards-Paper-I-QP-02-2026",
   "q_no": 46,
   "context": null,
-  "question": "Which of the following statements is\nnot true for the Satpura Range?",
+  "question": "Which of the following statements is not true for the Satpura Range?",
   "options": {
    "A": "The Satpura is a part of the Deccan Plateau.",
    "B": "Its seven folds form the watershed between the Narmada to the south and the Tapti to the north.",
@@ -1357,7 +1351,7 @@
   "paper": "Home-Guards-Paper-I-QP-02-2026",
   "q_no": 47,
   "context": null,
-  "question": "Which one of the following rivers is\nthe longest tributary of the River\nBrahmaputra in India?",
+  "question": "Which one of the following rivers is the longest tributary of the River Brahmaputra in India?",
   "options": {
    "A": "Subansiri",
    "B": "Jiabharali",
@@ -1386,7 +1380,7 @@
   "paper": "Home-Guards-Paper-I-QP-02-2026",
   "q_no": 48,
   "context": null,
-  "question": "Which one of the following countries\nis not traversed by the Alps?",
+  "question": "Which one of the following countries is not traversed by the Alps?",
   "options": {
    "A": "Switzerland",
    "B": "Slovenia",
@@ -1415,7 +1409,7 @@
   "paper": "Home-Guards-Paper-I-QP-02-2026",
   "q_no": 49,
   "context": null,
-  "question": "Which one of the following\nprehistoric archaeological remains is\nidentified as a UNESCO World\nHeritage Site in India?",
+  "question": "Which one of the following prehistoric archaeological remains is identified as a UNESCO World Heritage Site in India?",
   "options": {
    "A": "Bhimbetka Rock Shelters",
    "B": "Rakhigarhi",
@@ -1444,12 +1438,12 @@
   "paper": "Home-Guards-Paper-I-QP-02-2026",
   "q_no": 50,
   "context": null,
-  "question": "Which of the following is the best\nplace to observe the Northern Lights\nor the Aurora Borealis?\nSweden\nScotland\nTibet\nntarctica\nG-66/IL-HA\t10",
+  "question": "Which of the following is the best place to observe the Northern Lights or the Aurora Borealis?\n(A) Sweden",
   "options": {
-   "A": "",
-   "B": "",
-   "C": "",
-   "D": ""
+   "A": "Scotland",
+   "B": "Tibet",
+   "C": "ntarctica",
+   "D": "G-66/IL-HA"
   },
   "answer": "A",
   "answer_text": null,
@@ -1462,13 +1456,8 @@
   "subject": "",
   "topic": "",
   "subtopic": "",
-  "flags": [
-   "options_incomplete",
-   "options_repeat"
-  ],
-  "images": [
-   "images/APSC-Home-Guards-Class-I-2026-Home-Guards-Paper-I-QP-02-2026/q050.webp"
-  ],
+  "flags": [],
+  "images": [],
   "in_site": true
  },
  {
@@ -1478,7 +1467,7 @@
   "paper": "Home-Guards-Paper-I-QP-02-2026",
   "q_no": 51,
   "context": null,
-  "question": "Which of the following is not a\nmascot of the 2026 FIFA World Cup?",
+  "question": "Which of the following is not a mascot of the 2026 FIFA World Cup?",
   "options": {
    "A": "Clutch",
    "B": "Maple",
@@ -1507,12 +1496,12 @@
   "paper": "Home-Guards-Paper-I-QP-02-2026",
   "q_no": 52,
   "context": null,
-  "question": "Which of the following sports is/are\nmaking its/their debut in the 2028\nLos Angeles Olympics?\nSquash\nCricket\nBaseball\nll of the above",
+  "question": "Which of the following sports is/are making its/their debut in the 2028 Los Angeles Olympics?",
   "options": {
-   "A": "",
-   "B": "",
-   "C": "",
-   "D": ""
+   "A": "Squash",
+   "B": "Cricket",
+   "C": "Baseball",
+   "D": "ll of the above"
   },
   "answer": "A",
   "answer_text": null,
@@ -1525,13 +1514,8 @@
   "subject": "",
   "topic": "",
   "subtopic": "",
-  "flags": [
-   "options_incomplete",
-   "options_repeat"
-  ],
-  "images": [
-   "images/APSC-Home-Guards-Class-I-2026-Home-Guards-Paper-I-QP-02-2026/q052.webp"
-  ],
+  "flags": [],
+  "images": [],
   "in_site": true
  },
  {
@@ -1541,7 +1525,7 @@
   "paper": "Home-Guards-Paper-I-QP-02-2026",
   "q_no": 53,
   "context": null,
-  "question": "Which 20-year-old Indian prodigy\nmade history in June 2026 by\nwinning the prestigious Norway\nChess Tournament?",
+  "question": "Which 20-year-old Indian prodigy made history in June 2026 by winning the prestigious Norway Chess Tournament?",
   "options": {
    "A": "R. Praggnanandhaa",
    "B": "Nihal Sarin",
@@ -1570,82 +1554,14 @@
   "paper": "Home-Guards-Paper-I-QP-02-2026",
   "q_no": 54,
   "context": null,
-  "question": "Which country became the newest\nmember of NATO in 2024?\nFinland\nSweden\nUkraine\nustria",
+  "question": "Which country became the newest member of NATO in 2024?",
   "options": {
-   "A": "",
-   "B": "",
-   "C": "",
-   "D": ""
+   "A": "Finland",
+   "B": "Sweden",
+   "C": "Ukraine",
+   "D": "ustria"
   },
   "answer": "B",
-  "answer_text": null,
-  "answer_note": null,
-  "answer_source": "official_provisional_key",
-  "has_visual": false,
-  "text_source": "ocr",
-  "page": 11,
-  "series": "A",
-  "subject": "",
-  "topic": "",
-  "subtopic": "",
-  "flags": [
-   "options_incomplete",
-   "options_repeat"
-  ],
-  "images": [
-   "images/APSC-Home-Guards-Class-I-2026-Home-Guards-Paper-I-QP-02-2026/q054.webp"
-  ],
-  "in_site": true
- },
- {
-  "id": "APSC-Home-Guards-Class-I-2026-Home-Guards-Paper-I-QP-02-2026-Q055",
-  "exam": "APSC-Home-Guards-Class-I",
-  "cycle": "2026",
-  "paper": "Home-Guards-Paper-I-QP-02-2026",
-  "q_no": 55,
-  "context": null,
-  "question": "The 2026 Global Inequality Research\nAward was conferred upon\nAbhijit Banerjee\n(Amartya Sen\nJean Drèze\n()Raghuram Rajan",
-  "options": {
-   "A": "",
-   "B": "",
-   "C": "",
-   "D": ""
-  },
-  "answer": "C",
-  "answer_text": null,
-  "answer_note": null,
-  "answer_source": "official_provisional_key",
-  "has_visual": false,
-  "text_source": "ocr",
-  "page": 11,
-  "series": "A",
-  "subject": "",
-  "topic": "",
-  "subtopic": "",
-  "flags": [
-   "options_incomplete",
-   "options_repeat"
-  ],
-  "images": [
-   "images/APSC-Home-Guards-Class-I-2026-Home-Guards-Paper-I-QP-02-2026/q055.webp"
-  ],
-  "in_site": true
- },
- {
-  "id": "APSC-Home-Guards-Class-I-2026-Home-Guards-Paper-I-QP-02-2026-Q056",
-  "exam": "APSC-Home-Guards-Class-I",
-  "cycle": "2026",
-  "paper": "Home-Guards-Paper-I-QP-02-2026",
-  "q_no": 56,
-  "context": null,
-  "question": "Which country hosted COP30 (the\nUnited Nations Climate Change\nConference)in 2025?",
-  "options": {
-   "A": "Brazil",
-   "B": "Azerbaijan",
-   "C": "The UAE",
-   "D": "Egypt G-66/L-HA 11"
-  },
-  "answer": "A",
   "answer_text": null,
   "answer_note": null,
   "answer_source": "official_provisional_key",
@@ -1661,16 +1577,78 @@
   "in_site": true
  },
  {
+  "id": "APSC-Home-Guards-Class-I-2026-Home-Guards-Paper-I-QP-02-2026-Q055",
+  "exam": "APSC-Home-Guards-Class-I",
+  "cycle": "2026",
+  "paper": "Home-Guards-Paper-I-QP-02-2026",
+  "q_no": 55,
+  "context": null,
+  "question": "The 2026 Global Inequality Research Award was conferred upon",
+  "options": {
+   "A": "Abhijit Banerjee",
+   "B": "martya Sen",
+   "C": "Jean Drèze",
+   "D": "Raghuram Rajan"
+  },
+  "answer": "C",
+  "answer_text": null,
+  "answer_note": null,
+  "answer_source": "official_provisional_key",
+  "has_visual": false,
+  "text_source": "ocr",
+  "page": 11,
+  "series": "A",
+  "subject": "",
+  "topic": "",
+  "subtopic": "",
+  "flags": [],
+  "images": [],
+  "in_site": true
+ },
+ {
+  "id": "APSC-Home-Guards-Class-I-2026-Home-Guards-Paper-I-QP-02-2026-Q056",
+  "exam": "APSC-Home-Guards-Class-I",
+  "cycle": "2026",
+  "paper": "Home-Guards-Paper-I-QP-02-2026",
+  "q_no": 56,
+  "context": null,
+  "question": "Which country hosted COP30 (the United Nations Climate Change Conference)in 2025?\n(A) Brazil",
+  "options": {
+   "A": "Azerbaijan",
+   "B": "The UAE",
+   "C": "Egypt",
+   "D": "G-66/L-HA"
+  },
+  "answer": "A",
+  "answer_text": null,
+  "answer_note": null,
+  "answer_source": "official_provisional_key",
+  "has_visual": false,
+  "text_source": "ocr",
+  "page": 11,
+  "series": "A",
+  "subject": "",
+  "topic": "",
+  "subtopic": "",
+  "flags": [
+   "low_confidence"
+  ],
+  "images": [
+   "images/APSC-Home-Guards-Class-I-2026-Home-Guards-Paper-I-QP-02-2026/q056.webp"
+  ],
+  "in_site": true
+ },
+ {
   "id": "APSC-Home-Guards-Class-I-2026-Home-Guards-Paper-I-QP-02-2026-Q057",
   "exam": "APSC-Home-Guards-Class-I",
   "cycle": "2026",
   "paper": "Home-Guards-Paper-I-QP-02-2026",
   "q_no": 57,
   "context": null,
-  "question": "Consider the following statements :\n(i) The Indo-Pacific concept\nhighlights the strategic linkage\nbetween the Indian and Pacific\nOceans.\n(ii) India considers ASEAN\ncentrality important in the\nIndo-Pacific.\nWhich of the statements given above\nis/are correct?",
+  "question": "Consider the following statements :\n(i) The Indo-Pacific concept highlights the strategic linkage between the Indian and Pacific Oceans.\n(ii) India considers ASEAN centrality important in the Indo-Pacific.\nWhich of the statements given above is/are correct?",
   "options": {
    "A": "(i) only",
-   "B": "(ii) only",
+   "B": "ii) only",
    "C": "Both (i) and (ii)",
    "D": "Neither (i) nor (ii)"
   },
@@ -1696,11 +1674,11 @@
   "paper": "Home-Guards-Paper-I-QP-02-2026",
   "q_no": 58,
   "context": null,
-  "question": "According to the latest Economic\nOutlook report by the Organization\nfor Economic Cooperation and\nDevelopment (OECD), what is the\nrevised GDP growth projection for\nIndia for the financial year 202627?",
+  "question": "According to the latest Economic Outlook report by the Organization for Economic Cooperation and Development (OECD), what is the revised GDP growth projection for India for the financial year 202627?",
   "options": {
    "A": "6·1%",
    "B": "6·3%",
-   "C": "7. 6%",
+   "C": "7.6%",
    "D": "6.4%"
   },
   "answer": "B",
@@ -1725,7 +1703,7 @@
   "paper": "Home-Guards-Paper-I-QP-02-2026",
   "q_no": 59,
   "context": null,
-  "question": "Which State Government in India\nhas launched Majhi Vasundhara\nCampaign 6·0 to strengthen\nenvironmental conservation efforts?",
+  "question": "Which State Government in India has launched Majhi Vasundhara Campaign 6·0 to strengthen environmental conservation efforts?",
   "options": {
    "A": "Telangana",
    "B": "Maharashtra",
@@ -1754,7 +1732,7 @@
   "paper": "Home-Guards-Paper-I-QP-02-2026",
   "q_no": 60,
   "context": null,
-  "question": "How many Namo Oxygen Parks'\nwere inaugurated across Delhi by\nthe Union Minister for Environment,\nForest and Climate Change on the\nWorld Environment Day 2026?",
+  "question": "How many Namo Oxygen Parks' were inaugurated across Delhi by the Union Minister for Environment, Forest and Climate Change on the World Environment Day 2026?",
   "options": {
    "A": "12",
    "B": "18",
@@ -1783,7 +1761,7 @@
   "paper": "Home-Guards-Paper-I-QP-02-2026",
   "q_no": 61,
   "context": null,
-  "question": "Which Indian State recently\nlaunched the 'Green Hydrogen\nPolicy' to promote clean energy?",
+  "question": "Which Indian State recently launched the 'Green Hydrogen Policy' to promote clean energy?",
   "options": {
    "A": "Uttar Pradesh",
    "B": "Maharashtra",
@@ -1812,12 +1790,12 @@
   "paper": "Home-Guards-Paper-I-QP-02-2026",
   "q_no": 62,
   "context": null,
-  "question": "What is the name of the Russian\nmilitary doctrine that justifies the\nuse of force to prevent the expansion\nof NATO?",
+  "question": "What is the name of the Russian military doctrine that justifies the use of force to prevent the expansion of NATO?\n(A) The Brezhnev Doctrine",
   "options": {
-   "A": "The Brezhnev Doctrine",
-   "B": "The Yalta Agreement",
-   "C": "The Helsinki Accords",
-   "D": "The Budapest Memorandum C-66/IL-A"
+   "A": "The Yalta Agreement",
+   "B": "The Helsinki Accords",
+   "C": "The Budapest Memorandum",
+   "D": "C-66/IL-A 12"
   },
   "answer": "A",
   "answer_text": null,
@@ -1830,8 +1808,12 @@
   "subject": "",
   "topic": "",
   "subtopic": "",
-  "flags": [],
-  "images": [],
+  "flags": [
+   "low_confidence"
+  ],
+  "images": [
+   "images/APSC-Home-Guards-Class-I-2026-Home-Guards-Paper-I-QP-02-2026/q062.webp"
+  ],
   "in_site": true
  },
  {
@@ -1841,7 +1823,7 @@
   "paper": "Home-Guards-Paper-I-QP-02-2026",
   "q_no": 63,
   "context": null,
-  "question": "What is the name of the operation\nlaunched by Iran in retaliation\nagainst Israel's Operation Rising\nLion?",
+  "question": "What is the name of the operation launched by Iran in retaliation against Israel's Operation Rising Lion?",
   "options": {
    "A": "Operation Desert Storm",
    "B": "Operation Silent Thunder",
@@ -1870,12 +1852,12 @@
   "paper": "Home-Guards-Paper-I-QP-02-2026",
   "q_no": 64,
   "context": null,
-  "question": "Which of the following is the theme\nof the World Environment Day\n2026?\nInspired by Nature. For\nClimate. For Our Future\n(B)Ecosystem Restoration\nLand Restoration, Desertifica-\ntion and Drought Resilience\n()Ending Plastic Pollution",
+  "question": "Which of the following is the theme of the World Environment Day 2026?",
   "options": {
-   "A": "",
-   "B": "",
-   "C": "",
-   "D": ""
+   "A": "Inspired by Nature. For Climate. For Our Future",
+   "B": "Ecosystem Restoration",
+   "C": "Land Restoration, Desertification and Drought Resilience",
+   "D": "Ending Plastic Pollution"
   },
   "answer": "A",
   "answer_text": null,
@@ -1888,13 +1870,8 @@
   "subject": "",
   "topic": "",
   "subtopic": "",
-  "flags": [
-   "options_incomplete",
-   "options_repeat"
-  ],
-  "images": [
-   "images/APSC-Home-Guards-Class-I-2026-Home-Guards-Paper-I-QP-02-2026/q064.webp"
-  ],
+  "flags": [],
+  "images": [],
   "in_site": true
  },
  {
@@ -1933,7 +1910,7 @@
   "paper": "Home-Guards-Paper-I-QP-02-2026",
   "q_no": 66,
   "context": null,
-  "question": "How many startups have been\ninducted into the Third Cohort of the\nORBIT SpaceTech Accelerator\nProgramme launched by T-Hub in\nIndia?",
+  "question": "How many startups have been inducted into the Third Cohort of the ORBIT SpaceTech Accelerator Programme launched by T-Hub in India?",
   "options": {
    "A": "36",
    "B": "13",
@@ -1962,7 +1939,7 @@
   "paper": "Home-Guards-Paper-I-QP-02-2026",
   "q_no": 67,
   "context": null,
-  "question": "Where was the last ship HMS\nEndeavour of Captain James Cook\nrecently discovered?",
+  "question": "Where was the last ship HMS Endeavour of Captain James Cook recently discovered?",
   "options": {
    "A": "Rhode Island",
    "B": "Fitzroy Island",
@@ -1991,7 +1968,7 @@
   "paper": "Home-Guards-Paper-I-QP-02-2026",
   "q_no": 68,
   "context": null,
-  "question": "What is the name assigned to the\nlanding site of the Chandrayaan-3\nlander Vikram' on the lunar\nsurface?",
+  "question": "What is the name assigned to the landing site of the Chandrayaan-3 lander Vikram' on the lunar surface?",
   "options": {
    "A": "Tiranga Point",
    "B": "Shakti Sthalam",
@@ -2020,12 +1997,12 @@
   "paper": "Home-Guards-Paper-I-QP-02-2026",
   "q_no": 69,
   "context": null,
-  "question": "Which of the following statements is\ncorrect?",
+  "question": "Which of the following statements is correct?",
   "options": {
    "A": "The Fundamental Duties were part of the original Constitution.",
    "B": "The Fundamental Duties were borrowed from the Constitution of the UK.",
    "C": "The Fundamental Duties were added by the 42nd Constitutional Amendment Act, 1976.",
-   "D": "The Fundamental Duties are contained in Part III of the Constitution. GH-TI/99-A 13"
+   "D": "The Fundamental Duties are contained in Part III of the Constitution."
   },
   "answer": "C",
   "answer_text": null,
@@ -2049,7 +2026,7 @@
   "paper": "Home-Guards-Paper-I-QP-02-2026",
   "q_no": 70,
   "context": null,
-  "question": "The idea of the Directive Principles\nof State Policy' in the Indian\nConstitution was borrowed from the\nConstitution of which country?",
+  "question": "The idea of the Directive Principles of State Policy' in the Indian Constitution was borrowed from the Constitution of which country?",
   "options": {
    "A": "The USA",
    "B": "Ireland",
@@ -2078,7 +2055,7 @@
   "paper": "Home-Guards-Paper-I-QP-02-2026",
   "q_no": 71,
   "context": null,
-  "question": "To elect the President of India, which\none of the following election\nprocedures is used?",
+  "question": "To elect the President of India, which one of the following election procedures is used?",
   "options": {
    "A": "The system of proportional representation by means of the single transferable vote",
    "B": "Secondary voting system",
@@ -2107,12 +2084,12 @@
   "paper": "Home-Guards-Paper-I-QP-02-2026",
   "q_no": 72,
   "context": null,
-  "question": "Which Constitutional Amendment\nAct added the words 'Socialist' and\n'Secular' to the Preamble to the\nConstitution of India?",
+  "question": "Which Constitutional Amendment Act added the words 'Socialist' and 'Secular' to the Preamble to the Constitution of India?",
   "options": {
    "A": "The 24th Constitutional Amendment Act, 1971",
    "B": "The 42nd Constitutional Amendment Act, 1976",
    "C": "The 44th Constitutional Amendment Act, 1978",
-   "D": "The 52nd Constitutional Amendment Act, 1985"
+   "D": "DThe 52nd Constitutional Amendment Act, 1985"
   },
   "answer": "B",
   "answer_text": null,
@@ -2136,10 +2113,10 @@
   "paper": "Home-Guards-Paper-I-QP-02-2026",
   "q_no": 73,
   "context": null,
-  "question": "Consider the following statements :\n(i) The Rajya Sabha is a\npermanent House.\n(ii) One-third of its members retire\nevery two years.\nWhich of the statements given above\nis/are correct?",
+  "question": "Consider the following statements :\n(i) The Rajya Sabha is a permanent House.\n(ii) One-third of its members retire every two years.\nWhich of the statements given above is/are correct?",
   "options": {
    "A": "(i) only",
-   "B": "((ii) only",
+   "B": "(ii) only",
    "C": "Both (i) and (ii)",
    "D": "Neither (i) nor (ii)"
   },
@@ -2165,12 +2142,12 @@
   "paper": "Home-Guards-Paper-I-QP-02-2026",
   "q_no": 74,
   "context": null,
-  "question": "Match List-I and List-—II :\nList-I\tList—ⅡI\na.Article 32 1. Financial Emergency\nb. Article 356 2. Constitutional Remedies\nc. Article 360 3. President's Rule\nSelect the correct answer using the\ncodes given below.",
+  "question": "Match List-I and List-—II : List-I List—ⅡI\na.Article 32 1. Financial Emergency\nb. Article 356 2. Constitutional Remedies",
   "options": {
-   "A": "a b c 2 3 1",
-   "B": "a b c 3 2 1",
-   "C": "a b c 1 3 2",
-   "D": "Da b c 2 1 3 C-66/L-H"
+   "A": "c. Article 360 3. President's Rule Select the correct answer using the codes given below.",
+   "B": "a b c 2 3 1",
+   "C": "a b c 3 2 1 )a b c 1 3 2 Da b c 2 1 3",
+   "D": "C-66/L-H 14"
   },
   "answer": "A",
   "answer_text": null,
@@ -2185,7 +2162,7 @@
   "subtopic": "",
   "flags": [
    "symbols",
-   "layout"
+   "match_unverified"
   ],
   "images": [
    "images/APSC-Home-Guards-Class-I-2026-Home-Guards-Paper-I-QP-02-2026/q074.webp"
@@ -2199,7 +2176,7 @@
   "paper": "Home-Guards-Paper-I-QP-02-2026",
   "q_no": 75,
   "context": null,
-  "question": "The concept of the basic structure\ndoctrine' was first explicitly\npropounded by the Supreme Court\nin which of the following cases?",
+  "question": "The concept of the basic structure doctrine' was first explicitly propounded by the Supreme Court in which of the following cases?",
   "options": {
    "A": "Golaknath vs. State of Punjab (1967)",
    "B": "Kesavananda Bharati vs. State of Kerala (1973)",
@@ -2228,7 +2205,7 @@
   "paper": "Home-Guards-Paper-I-QP-02-2026",
   "q_no": 76,
   "context": null,
-  "question": "The total number of members\nnominated by the President to the\nRajya Sabha is",
+  "question": "The total number of members nominated by the President to the Rajya Sabha is",
   "options": {
    "A": "16",
    "B": "18",
@@ -2257,12 +2234,12 @@
   "paper": "Home-Guards-Paper-I-QP-02-2026",
   "q_no": 77,
   "context": null,
-  "question": "Which of the following are\nconstitutional bodies?\n(i) The Election Commission of\nIndia\n(ii) The Finance Commission\n(ii) The National Human Rights\nCommission\n(iv) The Union Public Service\nCommission\nChoose the correct option.\n(i), (ii) and (iv) only\n()and iv) only\n(ii) and (iii) only\n(i), (ii), (iii) and (iv)",
+  "question": "Which of the following are constitutional bodies?\n(i) The Election Commission of India\n(ii) The Finance Commission\n(ii) The National Human Rights Commission\n(iv) The Union Public Service Commission\nChoose the correct option.",
   "options": {
-   "A": "",
-   "B": "",
-   "C": "",
-   "D": ""
+   "A": "i), (ii) and (iv) only",
+   "B": "and iv) only",
+   "C": "ii) and (iii) only",
+   "D": "i), (ii), (iii) and (iv)"
   },
   "answer": "A",
   "answer_text": null,
@@ -2275,13 +2252,8 @@
   "subject": "",
   "topic": "",
   "subtopic": "",
-  "flags": [
-   "options_incomplete",
-   "options_repeat"
-  ],
-  "images": [
-   "images/APSC-Home-Guards-Class-I-2026-Home-Guards-Paper-I-QP-02-2026/q077.webp"
-  ],
+  "flags": [],
+  "images": [],
   "in_site": true
  },
  {
@@ -2291,9 +2263,9 @@
   "paper": "Home-Guards-Paper-I-QP-02-2026",
   "q_no": 78,
   "context": null,
-  "question": "Which of the following Articles\nempowers the President to\npromulgate Ordinances?",
+  "question": "Which of the following Articles empowers the President to promulgate Ordinances?",
   "options": {
-   "A": "Article 123",
+   "A": "rticle 123",
    "B": "Article 143",
    "C": "Article 356",
    "D": "Article 360"
@@ -2320,7 +2292,7 @@
   "paper": "Home-Guards-Paper-I-QP-02-2026",
   "q_no": 79,
   "context": null,
-  "question": "How many members are there in the\nMonetary Policy Committee (MPC) of\nthe Reserve Bank of India (RBI)?",
+  "question": "How many members are there in the Monetary Policy Committee (MPC) of the Reserve Bank of India (RBI)?",
   "options": {
    "A": "4",
    "B": "3",
@@ -2353,12 +2325,12 @@
   "paper": "Home-Guards-Paper-I-QP-02-2026",
   "q_no": 80,
   "context": null,
-  "question": "Which of the following sectors is/are\ncovered under the Production Linked\nIncentive (PLI) Scheme?\n(i) Electronics\n(ii) Pharmaceuticals\n(iii) Solar PV modules\nChoose the correct option.",
+  "question": "Which of the following sectors is/are covered under the Production Linked Incentive (PLI) Scheme?\n(i) Electronics\n(ii) Pharmaceuticals\n(iii) Solar PV modules\nChoose the correct option.\n(A) (i) only",
   "options": {
-   "A": "(i) only",
-   "B": "(i) and (ii) only",
-   "C": "(ii) and (iii) only",
-   "D": "(i),(ii) and (iii) G-66/IL-HA 15"
+   "A": "i) and (ii) only",
+   "B": "ii) and (iii) only",
+   "C": "i),(ii) and (iii)",
+   "D": "G-66/IL-HA"
   },
   "answer": "D",
   "answer_text": null,
@@ -2382,12 +2354,12 @@
   "paper": "Home-Guards-Paper-I-QP-02-2026",
   "q_no": 81,
   "context": null,
-  "question": "Consider the following statements\nregarding Finance Commission :\n(i) It is a constitutional body.\n(ii) It is constituted every five years\nby the President of India.\n(iii) It determines the share of\nStates in the proceeds of GST.\nWhich of the statements given above\nare correct?",
+  "question": "Consider the following statements regarding Finance Commission :\n(i) It is a constitutional body.\n(ii) It is constituted every five years by the President of India.\n(iii) It determines the share of States in the proceeds of GST.\nWhich of the statements given above are correct?",
   "options": {
-   "A": "(i) and (ii) only",
-   "B": "(ii) and iii) only",
-   "C": "(i) and (iii) only",
-   "D": "((i) (ii) and (ii)"
+   "A": "i) and (ii) only",
+   "B": "ii) and iii) only",
+   "C": "i) and (iii) only",
+   "D": "(i) (ii) and (ii)"
   },
   "answer": "A",
   "answer_text": null,
@@ -2411,7 +2383,7 @@
   "paper": "Home-Guards-Paper-I-QP-02-2026",
   "q_no": 82,
   "context": null,
-  "question": "Which of the following best describes\nthe K-shaped recovery' observed in\nthe Indian economy post-pandemic?",
+  "question": "Which of the following best describes the K-shaped recovery' observed in the Indian economy post-pandemic?",
   "options": {
    "A": "Rapid fall and rapid rise",
    "B": "A permanent drop in GDP",
@@ -2440,7 +2412,7 @@
   "paper": "Home-Guards-Paper-I-QP-02-2026",
   "q_no": 83,
   "context": null,
-  "question": "What does the 'Laffer curve'\nrepresent in the context of Indian\nfiscal reforms?",
+  "question": "What does the 'Laffer curve' represent in the context of Indian fiscal reforms?",
   "options": {
    "A": "Relationship between poverty and population",
    "B": "Relationship between tax rates and revenue",
@@ -2469,10 +2441,10 @@
   "paper": "Home-Guards-Paper-I-QP-02-2026",
   "q_no": 84,
   "context": null,
-  "question": "The SHE-Marts initiative was\nprimarily launched under which\noverarching government scheme?",
+  "question": "The SHE-Marts initiative was primarily launched under which overarching government scheme?",
   "options": {
    "A": "Pradhan Mantri Mudra Yojana",
-   "B": "(Deendayal Antyodaya Yojana- National RuralLivelihoods Mission (DAY-NRLM)",
+   "B": "eendayal Antyodaya Yojana- National RuralLivelihoods Mission (DAY-NRLM)",
    "C": "Mission Shakti",
    "D": "Startup India"
   },
@@ -2498,12 +2470,12 @@
   "paper": "Home-Guards-Paper-I-QP-02-2026",
   "q_no": 85,
   "context": null,
-  "question": "What is the first priority in first\naid?\nGiving food and water\n(B)ABC—Airway, Breathing, Circu-\nlation\nShifting to hospital immediately\nGiving medicine",
+  "question": "What is the first priority in first aid?",
   "options": {
-   "A": "",
-   "B": "",
-   "C": "",
-   "D": ""
+   "A": "Giving food and water",
+   "B": "ABC—Airway, Breathing, Circu-lation",
+   "C": "Shifting to hospital immediately",
+   "D": "Giving medicine"
   },
   "answer": "B",
   "answer_text": null,
@@ -2516,13 +2488,8 @@
   "subject": "",
   "topic": "",
   "subtopic": "",
-  "flags": [
-   "options_incomplete",
-   "options_repeat"
-  ],
-  "images": [
-   "images/APSC-Home-Guards-Class-I-2026-Home-Guards-Paper-I-QP-02-2026/q085.webp"
-  ],
+  "flags": [],
+  "images": [],
   "in_site": true
  },
  {
@@ -2532,12 +2499,12 @@
   "paper": "Home-Guards-Paper-I-QP-02-2026",
   "q_no": 86,
   "context": null,
-  "question": "Which Ministry is the nodal ministry\nfor the PM SVANidhi Scheme?",
+  "question": "Which Ministry is the nodal ministry for the PM SVANidhi Scheme?\n(A) The Ministry : Rural Development",
   "options": {
-   "A": "The Ministry Rural Development",
-   "B": "The Ministry of Micro, Small and Medium Enterprises",
-   "C": "The Ministry of Housing and Urban Affairs",
-   "D": "The Ministry of Finance G-66/IL-HA"
+   "A": "The Ministry of Micro, Small and Medium Enterprises",
+   "B": "The Ministry of Housing and Urban Affairs",
+   "C": "The Ministry of Finance",
+   "D": "G-66/IL-HA"
   },
   "answer": "C",
   "answer_text": null,
@@ -2561,7 +2528,7 @@
   "paper": "Home-Guards-Paper-I-QP-02-2026",
   "q_no": 87,
   "context": null,
-  "question": "Which of the following is not a\nfeature of the New Economic Policy\n(NEP)' of 1991?",
+  "question": "Which of the following is not a feature of the New Economic Policy (NEP)' of 1991?",
   "options": {
    "A": "Reduction in import tariffs",
    "B": "Devaluation of the Indian rupee",
@@ -2590,7 +2557,7 @@
   "paper": "Home-Guards-Paper-I-QP-02-2026",
   "q_no": 88,
   "context": null,
-  "question": "Match the following Indian Economic\nReforms (List-I) with their\nassociated Committees (List—II) :\nList—I\tList-Ⅱ\na. Financial sector 1. Narasimham\nreforms\tCommittee\nb. Tax reforms\t2. Raja J. Chelliah\nCommittee\nc. Insurance reforms 3. Malhotra\nCommittee\nd. Poverty estimation 4. Tendulkar\nreforms\tCommittee\nSelect the correct answer using the\ncodes given below.",
+  "question": "Match the following Indian Economic Reforms (List-I) with their associated Committees (List—II) : List—I List-Ⅱ\na. Financial sector 1. Narasimham reforms Committee\nb. Tax reforms 2.Raja J. Chelliah Committee\nc. Insurance reforms 3. Malhotra Committee\nd. Poverty estimation 4. Tendulkar reforms Committee\nSelect the correct answer using the\ncodes given below.",
   "options": {
    "A": "a b c d 1 2 3 4",
    "B": "a b c d 3 4 1 2",
@@ -2609,12 +2576,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "symbols",
-   "layout"
+   "symbols"
   ],
-  "images": [
-   "images/APSC-Home-Guards-Class-I-2026-Home-Guards-Paper-I-QP-02-2026/q088.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -2624,7 +2588,7 @@
   "paper": "Home-Guards-Paper-I-QP-02-2026",
   "q_no": 89,
   "context": null,
-  "question": "The Mesopotamian tablets in\ncuneiform script mentioned about\nHarappan Civilization as",
+  "question": "The Mesopotamian tablets in cuneiform script mentioned about Harappan Civilization as",
   "options": {
    "A": "Makran",
    "B": "Meluhha",
@@ -2653,7 +2617,7 @@
   "paper": "Home-Guards-Paper-I-QP-02-2026",
   "q_no": 90,
   "context": null,
-  "question": "The Jain monk from whom King\nChandragupta Maurya of Maurya\nDynasty took invitation was",
+  "question": "The Jain monk from whom King Chandragupta Maurya of Maurya Dynasty took invitation was",
   "options": {
    "A": "Acharya Bhadrabahu",
    "B": "Mahavira",
@@ -2682,12 +2646,12 @@
   "paper": "Home-Guards-Paper-I-QP-02-2026",
   "q_no": 91,
   "context": null,
-  "question": "Excavation at which site on the\nCoromandel Coast revealed a major\nIndo-Roman trading station\ncomplete with Roman pottery\n(amphorae) and glass?",
+  "question": "Excavation at which site on the Coromandel Coast revealed a major Indo-Roman trading station complete with Roman pottery (amphorae) and glass?\n(A) Lothal",
   "options": {
-   "A": "Lothal",
-   "B": "Arikamedu",
-   "C": "Sopara",
-   "D": "Kalyan C-66/IL-HA 17"
+   "A": "Arikamedu",
+   "B": "Sopara",
+   "C": "Kalyan",
+   "D": "C-66/IL-HA"
   },
   "answer": "B",
   "answer_text": null,
@@ -2711,12 +2675,12 @@
   "paper": "Home-Guards-Paper-I-QP-02-2026",
   "q_no": 92,
   "context": null,
-  "question": "The Pancha Rathas of Mahabali-\npuram are unique because they are\nmonolithic structures. What does\n'monolithic' mean in this context?\nBuilt using thousands of small\nbricks\nonstructed from imported\nwhite marbles\nCarved entirely out of a single,\nmassive rock boulder\nMade by assembling inter-\nlocking wooden blocks",
+  "question": "The Pancha Rathas of Mahabali-puram are unique because they are monolithic structures. What does 'monolithic' mean in this context?",
   "options": {
-   "A": "",
-   "B": "",
-   "C": "",
-   "D": ""
+   "A": "Built using thousands of small bricks",
+   "B": "onstructed from imported white marbles",
+   "C": "Carved entirely out of a single, massive rock boulder",
+   "D": "Made by assembling inter-locking wooden blocks"
   },
   "answer": "C",
   "answer_text": null,
@@ -2729,13 +2693,8 @@
   "subject": "",
   "topic": "",
   "subtopic": "",
-  "flags": [
-   "options_incomplete",
-   "options_repeat"
-  ],
-  "images": [
-   "images/APSC-Home-Guards-Class-I-2026-Home-Guards-Paper-I-QP-02-2026/q092.webp"
-  ],
+  "flags": [],
+  "images": [],
   "in_site": true
  },
  {
@@ -2745,7 +2704,7 @@
   "paper": "Home-Guards-Paper-I-QP-02-2026",
   "q_no": 93,
   "context": null,
-  "question": "Who was the surgeon of English\nEast India Company who cured\nMughal Emperor Farrukhsiyar of an\nillness which resulted granting of\nFarman or trading privileges to\nEnglish East India Company in\nBengal?",
+  "question": "Who was the surgeon of English East India Company who cured Mughal Emperor Farrukhsiyar of an illness which resulted granting of Farman or trading privileges to English East India Company in Bengal?",
   "options": {
    "A": "Captain Hawkins",
    "B": "William Hamilton",
@@ -2774,7 +2733,7 @@
   "paper": "Home-Guards-Paper-I-QP-02-2026",
   "q_no": 94,
   "context": null,
-  "question": "The invisible hand' concept is\nassociated with",
+  "question": "The invisible hand' concept is associated with",
   "options": {
    "A": "J. M. Keynes",
    "B": "Adam Smith",
@@ -2803,7 +2762,7 @@
   "paper": "Home-Guards-Paper-I-QP-02-2026",
   "q_no": 95,
   "context": null,
-  "question": "Which of the following Harappan\nsites is located in present-day\nGujarat?",
+  "question": "Which of the following Harappan sites is located in present-day Gujarat?",
   "options": {
    "A": "Rakhigarhi",
    "B": "Banawali",
@@ -2832,7 +2791,7 @@
   "paper": "Home-Guards-Paper-I-QP-02-2026",
   "q_no": 96,
   "context": null,
-  "question": "Which ruler adopted the title\n'Devanampiya Piyadassi?",
+  "question": "Which ruler adopted the title 'Devanampiya Piyadassi?",
   "options": {
    "A": "Chandragupta Maurya",
    "B": "Bindusara",
@@ -2861,12 +2820,12 @@
   "paper": "Home-Guards-Paper-I-QP-02-2026",
   "q_no": 97,
   "context": null,
-  "question": "The four Purusharthas in Indian\nthought are",
+  "question": "The four Purusharthas in Indian thought are",
   "options": {
    "A": "Dharma, Artha, Kama and Moksha",
    "B": "Dharma, Karma, Yoga and Bhakti",
    "C": "Artha, Shastra, Nyaya and Moksha",
-   "D": "Veda, Vedanga, Smriti and Purana GH-TI/99-A"
+   "D": "Veda, Vedanga, Smriti and Purana"
   },
   "answer": "A",
   "answer_text": null,
@@ -2890,7 +2849,7 @@
   "paper": "Home-Guards-Paper-I-QP-02-2026",
   "q_no": 98,
   "context": null,
-  "question": "Assam shares its border with how\nmany States?",
+  "question": "Assam shares its border with how many States?",
   "options": {
    "A": "6",
    "B": "7",
@@ -2919,7 +2878,7 @@
   "paper": "Home-Guards-Paper-I-QP-02-2026",
   "q_no": 99,
   "context": null,
-  "question": "Which inscription of King Ashoka of\nMaurya Dynasty mentioned about\nthe Kalinga War?",
+  "question": "Which inscription of King Ashoka of Maurya Dynasty mentioned about the Kalinga War?",
   "options": {
    "A": "Major Rock Edict I",
    "B": "Major Rock Edict II",
@@ -2948,12 +2907,12 @@
   "paper": "Home-Guards-Paper-I-QP-02-2026",
   "q_no": 100,
   "context": null,
-  "question": "The 'sunset law' was associated with\nwhich of the following land revenue\nsystems?",
+  "question": "The 'sunset law' was associated with\nwhich of the following land revenue systems?\n(A) Ryotwari System",
   "options": {
-   "A": "Ryotwari System",
-   "B": "Mahalwari System",
-   "C": "Permanent Settlement",
-   "D": "Zabti System G-66/IL-HA 19 SEAL G-66/IL-HA 20 26T—1340×4"
+   "A": "Mahalwari System",
+   "B": "Permanent Settlement ()Zabti System",
+   "C": "G-66/IL-HA 19 [ P.T.O.",
+   "D": "G-66/IL-HA 20 26T—1340×4"
   },
   "answer": "C",
   "answer_text": null,
@@ -2966,8 +2925,14 @@
   "subject": "",
   "topic": "",
   "subtopic": "",
-  "flags": [],
-  "images": [],
+  "flags": [
+   "match_unverified"
+  ],
+  "images": [
+   "images/APSC-Home-Guards-Class-I-2026-Home-Guards-Paper-I-QP-02-2026/q100.webp",
+   "images/APSC-Home-Guards-Class-I-2026-Home-Guards-Paper-I-QP-02-2026/q100-1.webp",
+   "images/APSC-Home-Guards-Class-I-2026-Home-Guards-Paper-I-QP-02-2026/q100-2.webp"
+  ],
   "in_site": true
  }
 ]

@@ -1,17 +1,75 @@
 [
  {
-  "id": "APSC-Soil-Conservation-Ranger-2025-25-2025-SCR-QP-AGRI-Q004",
+  "id": "APSC-Soil-Conservation-Ranger-2025-25-2025-SCR-QP-AGRI-Q001",
   "exam": "APSC-Soil-Conservation-Ranger",
   "cycle": "2025",
   "paper": "25-2025-SCR-QP-AGRI",
-  "q_no": 4,
+  "q_no": 1,
   "context": null,
-  "question": "The example shown above is the only correct method of answering.",
+  "question": "Which of the following has the highest irrigation efficiency?",
   "options": {
-   "A": "",
-   "B": "",
-   "C": "",
-   "D": ""
+   "A": "Flooding",
+   "B": "Channel irrigation",
+   "C": "Drip irrigation",
+   "D": "Sprinkler irrigation"
+  },
+  "answer": "C",
+  "answer_text": null,
+  "answer_note": null,
+  "answer_source": "official_provisional_key",
+  "has_visual": false,
+  "text_source": "ocr",
+  "page": 2,
+  "series": "A",
+  "subject": "",
+  "topic": "",
+  "subtopic": "",
+  "flags": [],
+  "images": [],
+  "in_site": true
+ },
+ {
+  "id": "APSC-Soil-Conservation-Ranger-2025-25-2025-SCR-QP-AGRI-Q002",
+  "exam": "APSC-Soil-Conservation-Ranger",
+  "cycle": "2025",
+  "paper": "25-2025-SCR-QP-AGRI",
+  "q_no": 2,
+  "context": null,
+  "question": "The key principles of organic farming are",
+  "options": {
+   "A": "mixed farming",
+   "B": "crop rotation",
+   "C": "organic cycle",
+   "D": "All of the above"
+  },
+  "answer": "D",
+  "answer_text": null,
+  "answer_note": null,
+  "answer_source": "official_provisional_key",
+  "has_visual": false,
+  "text_source": "ocr",
+  "page": 2,
+  "series": "A",
+  "subject": "",
+  "topic": "",
+  "subtopic": "",
+  "flags": [],
+  "images": [],
+  "in_site": true
+ },
+ {
+  "id": "APSC-Soil-Conservation-Ranger-2025-25-2025-SCR-QP-AGRI-Q003",
+  "exam": "APSC-Soil-Conservation-Ranger",
+  "cycle": "2025",
+  "paper": "25-2025-SCR-QP-AGRI",
+  "q_no": 3,
+  "context": null,
+  "question": "Ooze test is done to detect",
+  "options": {
+   "A": "bacterial pathogens",
+   "B": "viral pathogens",
+   "C": "fungal pathogens",
+   "D": "All of the above"
   },
   "answer": "A",
   "answer_text": null,
@@ -19,18 +77,42 @@
   "answer_source": "official_provisional_key",
   "has_visual": false,
   "text_source": "ocr",
-  "page": 1,
+  "page": 2,
   "series": "A",
   "subject": "",
   "topic": "",
   "subtopic": "",
-  "flags": [
-   "options_incomplete",
-   "options_repeat"
-  ],
-  "images": [
-   "images/APSC-Soil-Conservation-Ranger-2025-25-2025-SCR-QP-AGRI/q004.webp"
-  ],
+  "flags": [],
+  "images": [],
+  "in_site": true
+ },
+ {
+  "id": "APSC-Soil-Conservation-Ranger-2025-25-2025-SCR-QP-AGRI-Q004",
+  "exam": "APSC-Soil-Conservation-Ranger",
+  "cycle": "2025",
+  "paper": "25-2025-SCR-QP-AGRI",
+  "q_no": 4,
+  "context": null,
+  "question": "Consider the following statements regarding climate change :\n1. Climate change refers to long-term alterations in temperature and weather patterns caused by human activities.\n2. The Paris Agreement (2015) aims to limit global warming to well below 2°C above pre-industrial level.\n3. Methane (CH4) is a greenhouse gas with lower global warming potential than carbon dioxide",
+  "options": {
+   "A": "O2). 4. Burning of fossil fuels releases greenhouse gases. Which of the statements given above are correct?",
+   "B": "1, 2 and 4 only",
+   "C": "1 and 4 only 2 and 4 only",
+   "D": "1,2, 3 and 4"
+  },
+  "answer": "A",
+  "answer_text": null,
+  "answer_note": null,
+  "answer_source": "official_provisional_key",
+  "has_visual": false,
+  "text_source": "ocr",
+  "page": 2,
+  "series": "A",
+  "subject": "",
+  "topic": "",
+  "subtopic": "",
+  "flags": [],
+  "images": [],
   "in_site": true
  },
  {
@@ -40,12 +122,12 @@
   "paper": "25-2025-SCR-QP-AGRI",
   "q_no": 5,
   "context": null,
-  "question": "Use of eraser, blade, chemical whitener fluid to rectify any response is prohibited.\nPlease ensure that the Test Booklet has the required number of pages (16) and 100 questions immediately after",
+  "question": "Consider the following statements regarding soil bulk density :\n1. It is the ratio of total mass of soil solids to total volume of soil solids.\n2. An increase in organic matter lowers the bulk density of soil.\nWhich of the statements given above is/are not true?",
   "options": {
-   "A": "",
-   "B": "",
-   "C": "",
-   "D": ""
+   "A": "1 only",
+   "B": "2 only",
+   "C": "Both 1 and 2",
+   "D": "Neither 1 nor 2"
   },
   "answer": "A",
   "answer_text": null,
@@ -53,18 +135,13 @@
   "answer_source": "official_provisional_key",
   "has_visual": false,
   "text_source": "ocr",
-  "page": 1,
+  "page": 2,
   "series": "A",
   "subject": "",
   "topic": "",
   "subtopic": "",
-  "flags": [
-   "options_incomplete",
-   "options_repeat"
-  ],
-  "images": [
-   "images/APSC-Soil-Conservation-Ranger-2025-25-2025-SCR-QP-AGRI/q005.webp"
-  ],
+  "flags": [],
+  "images": [],
   "in_site": true
  },
  {
@@ -74,12 +151,12 @@
   "paper": "25-2025-SCR-QP-AGRI",
   "q_no": 6,
   "context": null,
-  "question": "opening the Booklet. In case of any discrepancy, please report the same to the Invigilator.\nNo candidate shall be admitted to the Examination Hall/Room 20 minutes after the commencement of the\nexamination.",
+  "question": "Which of the following plant diseases is/are caused by fungal pathogens?\n1. Blackheart of potato\n2. Clubroot of cabbage\n3. Sheath blight of rice\n4. Rice tungro\nSelect the correct answer using the\ncodes given below.",
   "options": {
-   "A": "",
-   "B": "",
-   "C": "",
-   "D": ""
+   "A": "2 and 3",
+   "B": "1 and 2",
+   "C": "1 only",
+   "D": "3 and 4"
   },
   "answer": "A",
   "answer_text": null,
@@ -87,18 +164,13 @@
   "answer_source": "official_provisional_key",
   "has_visual": false,
   "text_source": "ocr",
-  "page": 1,
+  "page": 2,
   "series": "A",
   "subject": "",
   "topic": "",
   "subtopic": "",
-  "flags": [
-   "options_incomplete",
-   "options_repeat"
-  ],
-  "images": [
-   "images/APSC-Soil-Conservation-Ranger-2025-25-2025-SCR-QP-AGRI/q006.webp"
-  ],
+  "flags": [],
+  "images": [],
   "in_site": true
  },
  {
@@ -108,27 +180,21 @@
   "paper": "25-2025-SCR-QP-AGRI",
   "q_no": 7,
   "context": null,
-  "question": "No candidate shall leave the Examination Hall/Room without prior permission of the Supervisor/Invigilator. No\ncandidate shall be permitted to hand over his/her Answer-Sheet and leave the Examination Hall/Room before\nexpiry of the full time allotted for each paper.",
-  "options": {
-   "A": "",
-   "B": "",
-   "C": "",
-   "D": ""
-  },
+  "question": "In a randomized block design (RBD) experiment with 5 treatments and 4 replications, which is the total degree of freedom (df)?\n(A) 12\n(B) 9 ) 19",
+  "options": {},
   "answer": "C",
   "answer_text": null,
   "answer_note": null,
   "answer_source": "official_provisional_key",
   "has_visual": false,
   "text_source": "ocr",
-  "page": 1,
+  "page": 2,
   "series": "A",
   "subject": "",
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete",
-   "options_repeat"
+   "options_incomplete"
   ],
   "images": [
    "images/APSC-Soil-Conservation-Ranger-2025-25-2025-SCR-QP-AGRI/q007.webp"
@@ -142,12 +208,12 @@
   "paper": "25-2025-SCR-QP-AGRI",
   "q_no": 8,
   "context": null,
-  "question": "Ro\tn p\tc e e e\tn b eod\tc\no e w 'e\ton. b on\tsn\tc/c",
+  "question": "Sometimes phenolic inhibitors are excreted or washed down with rain; as a result, these inhibit the growth of other plants around the plant producing them. The phenomenon is known as\n1. antagonism\n2. chemobiosis\n3. allelopathy\n4. antibiosis\nWhich of the above is/are true?",
   "options": {
-   "A": "",
-   "B": "",
-   "C": "",
-   "D": ""
+   "A": "1, 2 and 3",
+   "B": "1 and 2 only",
+   "C": "3 only",
+   "D": "3 and 4"
   },
   "answer": "C",
   "answer_text": null,
@@ -155,18 +221,13 @@
   "answer_source": "official_provisional_key",
   "has_visual": false,
   "text_source": "ocr",
-  "page": 1,
+  "page": 3,
   "series": "A",
   "subject": "",
   "topic": "",
   "subtopic": "",
-  "flags": [
-   "options_incomplete",
-   "options_repeat"
-  ],
-  "images": [
-   "images/APSC-Soil-Conservation-Ranger-2025-25-2025-SCR-QP-AGRI/q008.webp"
-  ],
+  "flags": [],
+  "images": [],
   "in_site": true
  },
  {
@@ -176,12 +237,12 @@
   "paper": "25-2025-SCR-QP-AGRI",
   "q_no": 9,
   "context": null,
-  "question": "of the candidate inside the Examination Hall/Room, even if on off mode, shall be liable for confiscation.\nNo candidate shall have in his/her possession inside the Examination Hall/Room any book, notebook or loose",
+  "question": "Consider the following statements :\n1. The term 'microeconomics' has been derived from the Greek word MICROS'.\n2. Microeconomics is also known as price theory.\n3. Microeconomics fundamentally deals with economic behaviour of individual economic units such as consumers, resources, owners and business firms.\nWhich of the statements given above is/are true?\n(A) 1 only",
   "options": {
-   "A": "",
-   "B": "",
-   "C": "",
-   "D": ""
+   "A": "B2 only",
+   "B": "All three",
+   "C": "None of the above",
+   "D": ". AGRILRE/CSR/03/26/77-A"
   },
   "answer": "C",
   "answer_text": null,
@@ -189,14 +250,13 @@
   "answer_source": "official_provisional_key",
   "has_visual": false,
   "text_source": "ocr",
-  "page": 1,
+  "page": 3,
   "series": "A",
   "subject": "",
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete",
-   "options_repeat"
+   "match_unverified"
   ],
   "images": [
    "images/APSC-Soil-Conservation-Ranger-2025-25-2025-SCR-QP-AGRI/q009.webp"
@@ -210,12 +270,12 @@
   "paper": "25-2025-SCR-QP-AGRI",
   "q_no": 10,
   "context": null,
-  "question": "paper, except his/her Admission Certificate and other connected papers permitted by the Commission.\nComplete silence must be observed in the Examination Hall/Room. No candidate shall copy from the paper of\nany other candidate, or permit his/her own paper to be copied, or give, or attempt to give, or obtain, or attempt\nto obtain irregular assistance of any kind.",
+  "question": "The word market in economics means :\n1. A market is the sphere within which price determining forces operate.\n2. A market is the area within which the force of demand and supply converge to establish a single price.\n3. A market means only a particular marketplace in which things are bought and sold.\nWhich of the statements given above is/are not correct?",
   "options": {
-   "A": "",
-   "B": "",
-   "C": "",
-   "D": ""
+   "A": "1 only",
+   "B": "3 only",
+   "C": "None of the above",
+   "D": "All of the above"
   },
   "answer": "B",
   "answer_text": null,
@@ -223,18 +283,13 @@
   "answer_source": "official_provisional_key",
   "has_visual": false,
   "text_source": "ocr",
-  "page": 1,
+  "page": 3,
   "series": "A",
   "subject": "",
   "topic": "",
   "subtopic": "",
-  "flags": [
-   "options_incomplete",
-   "options_repeat"
-  ],
-  "images": [
-   "images/APSC-Soil-Conservation-Ranger-2025-25-2025-SCR-QP-AGRI/q010.webp"
-  ],
+  "flags": [],
+  "images": [],
   "in_site": true
  },
  {
@@ -244,12 +299,12 @@
   "paper": "25-2025-SCR-QP-AGRI",
   "q_no": 11,
   "context": null,
-  "question": "",
+  "question": "National Centre of Organic and Natural Farming in India is located at",
   "options": {
-   "A": "",
-   "B": "",
-   "C": "",
-   "D": ""
+   "A": "Hyderabad",
+   "B": "Pune",
+   "C": "Ghaziabad",
+   "D": "Kochi"
   },
   "answer": "C",
   "answer_text": null,
@@ -257,18 +312,14 @@
   "answer_source": "official_provisional_key",
   "has_visual": false,
   "text_source": "ocr",
-  "page": 1,
+  "page": 3,
   "series": "A",
   "subject": "",
   "topic": "",
   "subtopic": "",
-  "flags": [
-   "options_incomplete",
-   "options_repeat",
-   "question_short"
-  ],
+  "flags": [],
   "images": [],
-  "in_site": false
+  "in_site": true
  },
  {
   "id": "APSC-Soil-Conservation-Ranger-2025-25-2025-SCR-QP-AGRI-Q012",
@@ -277,12 +328,12 @@
   "paper": "25-2025-SCR-QP-AGRI",
   "q_no": 12,
   "context": null,
-  "question": "This Test Booklet can be carried with you after answering the questions in the prescribed Answer-Sheet.\nNoncompliance with any of the above instructions will render a candidate liable to penalty as may be deemed\nfit.",
+  "question": "NABARD was established on 12th July, 1982 on the recommendation of",
   "options": {
-   "A": "",
-   "B": "",
-   "C": "",
-   "D": ""
+   "A": "Sivaraman Committee",
+   "B": "Narasimham Committee",
+   "C": "Rangarajan Committee",
+   "D": "None of the above"
   },
   "answer": "C",
   "answer_text": null,
@@ -290,18 +341,13 @@
   "answer_source": "official_provisional_key",
   "has_visual": false,
   "text_source": "ocr",
-  "page": 1,
+  "page": 3,
   "series": "A",
   "subject": "",
   "topic": "",
   "subtopic": "",
-  "flags": [
-   "options_incomplete",
-   "options_repeat"
-  ],
-  "images": [
-   "images/APSC-Soil-Conservation-Ranger-2025-25-2025-SCR-QP-AGRI/q012.webp"
-  ],
+  "flags": [],
+  "images": [],
   "in_site": true
  },
  {
@@ -311,12 +357,12 @@
   "paper": "25-2025-SCR-QP-AGRI",
   "q_no": 13,
   "context": null,
-  "question": "No rough work is to be done on the OMR Answer-Sheet. You can do the rough work on the space provided in the\nTest Booklet.\nN.B. : There will be negative marking @ O·25 per 1 (one) mark against each wrong answer.\n/77-A\t[No. of Questions : 100]\n1. Which of the following has the\nhighest irrigation efficiency?\nFlooding\nChannel irrigation\nDrip irrigation\nSprinkler irrigation\n2. The key principles of organic farming\nare\nmixed farming\ncrop rotation\norganic cycle\n(DAll of the above\n3. Ooze test is done to detect\nbacterial pathogens\nviral pathogens\nfungal pathogens\nAll of the above\n4. Consider the following statements\nregarding climate change :\n1. Climate change refers to long-\nterm alterations in temperature\nand weather patterns caused by\nhuman activities.\n2. The Paris Agreement (2015)\naims to limit global warming to\nwell below 2°C above pre-\nindustrial level.\n3. Methane (CH4) is a greenhouse\ngas with lower global warming\npotential than carbon dioxide\n(CO2).\n4. Burning of fossil fuels releases\ngreenhouse gases.\nWhich of the statements given above\nare correct?\n()1, 2 and 4 only\n(1 and 4 only\n2 and 4 only\n(D1,2, 3 and 4\nAGRILRE/CSR/03/26/77-A\t2\n5. Consider the following statements\nregarding soil bulk density :\n1. It is the ratio of total mass of\nsoil solids to total volume of soil\nsolids.\n2. An increase in organic matter\nlowers the bulk density of soil.\nWhich of the statements given above\nis/are not true?\n1 only\n2 only\nBoth 1 and 2\nNeither 1 nor 2\n6. Which of the following plant diseases\nis/are caused by fungal pathogens?\n1. Blackheart of potato\n2. Clubroot of cabbage\n3. Sheath blight of rice\n4. Rice tungro\nSelect the correct answer using the\ncodes given below.\n2 and 3\n(1 and 2\n1 only\n3 and 4\n7. In a randomized block design (RBD)\nexperiment with 5 treatments and\n4 replications, which is the total\ndegree of freedom (df)?\n12\n9\n19\n8. Sometimes phenolic inhibitors are\nexcreted or washed down with rain;\nas a result, these inhibit the growth\nof other plants around the plant\nproducing them. The phenomenon is\nknown as\n1. antagonism\n2. chemobiosis\n3. allelopathy\n4. antibiosis\nWhich of the above is/are true?\n1, 2 and 3\n1 and 2 only\n3 only\n(D3 and 4\n9. Consider the following statements :\n1. The term 'microeconomics' has\nbeen derived from the Greek\nword MICROS'.\n2. Microeconomics is also known\nas price theory.\n3. Microeconomics fundamentally\ndeals with economic behaviour\nof individual economic units\nsuch as consumers, resources,\nowners and business firms.\nWhich of the statements given above\nis/are true?\n1 only\nB2 only\nAll three\nNone of the above\n. AGRILRE/CSR/03/26/77-A\n10. The word market in economics\nmeans :\n1. A market is the sphere within\nwhich price determining forces\noperate.\n2. A market is the area within\nwhich the force of demand and\nsupply converge to establish a\nsingle price.\n3. A market means only a\nparticular marketplace in which\nthings are bought and sold.\nWhich of the statements given above\nis/are not correct?\n1 only\n(3 only\nNone of the above\nAll of the above\n11. National Centre of Organic and\nNatural Farming in India is located\nat\nHyderabad\nPune\nGhaziabad\nKochi\n12. NABARD was established on 12th\nJuly, 1982 on the recommendation of\nSivaraman Committee\n(Narasimham Committee\n(C)Rangarajan Committee\nNone of the above",
+  "question": "A single-window delivery system for different services was started through",
   "options": {
-   "A": "",
-   "B": "",
-   "C": "",
-   "D": ""
+   "A": "KVK",
+   "B": "IRDP",
+   "C": "DRDA",
+   "D": "ATIC"
   },
   "answer": "D",
   "answer_text": null,
@@ -324,23 +370,13 @@
   "answer_source": "official_provisional_key",
   "has_visual": false,
   "text_source": "ocr",
-  "page": 1,
+  "page": 4,
   "series": "A",
   "subject": "",
   "topic": "",
   "subtopic": "",
-  "flags": [
-   "options_incomplete",
-   "options_repeat",
-   "possibly_merged"
-  ],
-  "images": [
-   "images/APSC-Soil-Conservation-Ranger-2025-25-2025-SCR-QP-AGRI/q013.webp",
-   "images/APSC-Soil-Conservation-Ranger-2025-25-2025-SCR-QP-AGRI/q013-1.webp",
-   "images/APSC-Soil-Conservation-Ranger-2025-25-2025-SCR-QP-AGRI/q013-2.webp",
-   "images/APSC-Soil-Conservation-Ranger-2025-25-2025-SCR-QP-AGRI/q013-3.webp",
-   "images/APSC-Soil-Conservation-Ranger-2025-25-2025-SCR-QP-AGRI/q013-4.webp"
-  ],
+  "flags": [],
+  "images": [],
   "in_site": true
  },
  {
@@ -379,7 +415,7 @@
   "paper": "25-2025-SCR-QP-AGRI",
   "q_no": 15,
   "context": null,
-  "question": "How many tiers are there in the\nPanchayati Raj system?",
+  "question": "How many tiers are there in the Panchayati Raj system?",
   "options": {
    "A": "6",
    "B": "3",
@@ -410,10 +446,10 @@
   "context": null,
   "question": "IADP stands for",
   "options": {
-   "A": "Indian Agricultural Develop- ment Project",
+   "A": "Indian Agricultural Development Project",
    "B": "Intensive Area Development Programme",
-   "C": "Intensive Agricultural Develop- ment Programme",
-   "D": "Intensive Agricultural District Programme AGRILRE/CSR/03/26/77-A 4"
+   "C": "Intensive Agricultural Development Programme",
+   "D": "Intensive Agricultural District Programme"
   },
   "answer": "D",
   "answer_text": null,
@@ -437,12 +473,12 @@
   "paper": "25-2025-SCR-QP-AGRI",
   "q_no": 17,
   "context": null,
-  "question": "The farmer, who adopts the new\ntechnology just after hearing about\nit, is called\nearly adopter\ninnovator\nawareness\nlaggard",
+  "question": "The farmer, who adopts the new technology just after hearing about it, is called",
   "options": {
-   "A": "",
-   "B": "",
-   "C": "",
-   "D": ""
+   "A": "early adopter",
+   "B": "innovator",
+   "C": "awareness",
+   "D": "laggard"
   },
   "answer": "B",
   "answer_text": null,
@@ -455,13 +491,8 @@
   "subject": "",
   "topic": "",
   "subtopic": "",
-  "flags": [
-   "options_incomplete",
-   "options_repeat"
-  ],
-  "images": [
-   "images/APSC-Soil-Conservation-Ranger-2025-25-2025-SCR-QP-AGRI/q017.webp"
-  ],
+  "flags": [],
+  "images": [],
   "in_site": true
  },
  {
@@ -471,10 +502,10 @@
   "paper": "25-2025-SCR-QP-AGRI",
   "q_no": 18,
   "context": null,
-  "question": "Which one of the following is not a\npart of communication process?",
+  "question": "Which one of the following is not a part of communication process?",
   "options": {
    "A": "Advice",
-   "B": "Communicator",
+   "B": "BCommunicator",
    "C": "Audience",
    "D": "Message"
   },
@@ -500,7 +531,7 @@
   "paper": "25-2025-SCR-QP-AGRI",
   "q_no": 19,
   "context": null,
-  "question": "Anything which is having value is\ncalled",
+  "question": "Anything which is having value is called",
   "options": {
    "A": "wealth",
    "B": "utility",
@@ -529,12 +560,12 @@
   "paper": "25-2025-SCR-QP-AGRI",
   "q_no": 20,
   "context": null,
-  "question": "The association of fungi with roots of\nhigher plants is referred to as\n)mycorrhiza\n(lichen\n)mutualism\n(commensalism",
+  "question": "The association of fungi with roots of higher plants is referred to as",
   "options": {
-   "A": "",
-   "B": "",
-   "C": "",
-   "D": ""
+   "A": "mycorrhiza",
+   "B": "lichen",
+   "C": "mutualism",
+   "D": "ommensalism"
   },
   "answer": "A",
   "answer_text": null,
@@ -547,13 +578,8 @@
   "subject": "",
   "topic": "",
   "subtopic": "",
-  "flags": [
-   "options_incomplete",
-   "options_repeat"
-  ],
-  "images": [
-   "images/APSC-Soil-Conservation-Ranger-2025-25-2025-SCR-QP-AGRI/q020.webp"
-  ],
+  "flags": [],
+  "images": [],
   "in_site": true
  },
  {
@@ -563,12 +589,12 @@
   "paper": "25-2025-SCR-QP-AGRI",
   "q_no": 21,
   "context": null,
-  "question": "Loose smut pathogen of wheat is\nexternally seed-borne\n(internally seed-borne\nairborne\noth\tand",
+  "question": "Loose smut pathogen of wheat is",
   "options": {
-   "A": "",
-   "B": "",
-   "C": "",
-   "D": ""
+   "A": "externally seed-borne",
+   "B": "internally seed-borne",
+   "C": "airborne",
+   "D": "oth (A) and (B)"
   },
   "answer": "B",
   "answer_text": null,
@@ -581,13 +607,8 @@
   "subject": "",
   "topic": "",
   "subtopic": "",
-  "flags": [
-   "options_incomplete",
-   "options_repeat"
-  ],
-  "images": [
-   "images/APSC-Soil-Conservation-Ranger-2025-25-2025-SCR-QP-AGRI/q021.webp"
-  ],
+  "flags": [],
+  "images": [],
   "in_site": true
  },
  {
@@ -597,12 +618,12 @@
   "paper": "25-2025-SCR-QP-AGRI",
   "q_no": 22,
   "context": null,
-  "question": "Phyllody is an important disease in\nmaize\nrice\nbrassica\nsesame",
+  "question": "Phyllody is an important disease in",
   "options": {
-   "A": "",
-   "B": "",
-   "C": "",
-   "D": ""
+   "A": "maize",
+   "B": "rice",
+   "C": "brassica",
+   "D": "sesame"
   },
   "answer": "D",
   "answer_text": null,
@@ -615,13 +636,8 @@
   "subject": "",
   "topic": "",
   "subtopic": "",
-  "flags": [
-   "options_incomplete",
-   "options_repeat"
-  ],
-  "images": [
-   "images/APSC-Soil-Conservation-Ranger-2025-25-2025-SCR-QP-AGRI/q022.webp"
-  ],
+  "flags": [],
+  "images": [],
   "in_site": true
  },
  {
@@ -631,7 +647,7 @@
   "paper": "25-2025-SCR-QP-AGRI",
   "q_no": 23,
   "context": null,
-  "question": "The pathogen responsible for citrus\ncanker disease is a",
+  "question": "The pathogen responsible for citrus canker disease is a",
   "options": {
    "A": "fungus",
    "B": "bacterium",
@@ -660,7 +676,7 @@
   "paper": "25-2025-SCR-QP-AGRI",
   "q_no": 24,
   "context": null,
-  "question": "The ability of a pathogen to infect a\nhost strain is termed as",
+  "question": "The ability of a pathogen to infect a host strain is termed as",
   "options": {
    "A": "pathogenicity",
    "B": "pathogenesis",
@@ -689,12 +705,12 @@
   "paper": "25-2025-SCR-QP-AGRI",
   "q_no": 25,
   "context": null,
-  "question": "A disease of rice which is severe\nunder high nitrogen supply and\ncalled rich man's disease is\nblast\nkhaira\nbrown leaf spot\n()None of the above\nAGRILRE/CSR/03/26/77-A",
+  "question": "A disease of rice which is severe under high nitrogen supply and called rich man's disease is",
   "options": {
-   "A": "",
-   "B": "",
-   "C": "",
-   "D": ""
+   "A": "blast",
+   "B": "khaira",
+   "C": "brown leaf spot",
+   "D": "None of the above"
   },
   "answer": "A",
   "answer_text": null,
@@ -707,13 +723,8 @@
   "subject": "",
   "topic": "",
   "subtopic": "",
-  "flags": [
-   "options_incomplete",
-   "options_repeat"
-  ],
-  "images": [
-   "images/APSC-Soil-Conservation-Ranger-2025-25-2025-SCR-QP-AGRI/q025.webp"
-  ],
+  "flags": [],
+  "images": [],
   "in_site": true
  },
  {
@@ -723,12 +734,12 @@
   "paper": "25-2025-SCR-QP-AGRI",
   "q_no": 26,
   "context": null,
-  "question": "The most effective control for the\nviral disease is\ncrop rotation\n(seed treatment\nuse of virus-free propagating\nmaterials\nAll of the above",
+  "question": "The most effective control for the viral disease is",
   "options": {
-   "A": "",
-   "B": "",
-   "C": "",
-   "D": ""
+   "A": "crop rotation",
+   "B": "seed treatment",
+   "C": "use of virus-free propagating materials",
+   "D": "All of the above"
   },
   "answer": "C",
   "answer_text": null,
@@ -741,13 +752,8 @@
   "subject": "",
   "topic": "",
   "subtopic": "",
-  "flags": [
-   "options_incomplete",
-   "options_repeat"
-  ],
-  "images": [
-   "images/APSC-Soil-Conservation-Ranger-2025-25-2025-SCR-QP-AGRI/q026.webp"
-  ],
+  "flags": [],
+  "images": [],
   "in_site": true
  },
  {
@@ -757,7 +763,7 @@
   "paper": "25-2025-SCR-QP-AGRI",
   "q_no": 27,
   "context": null,
-  "question": "Which among the following plants\nis used in the study of\nphotosynthesis?",
+  "question": "Which among the following plants is used in the study of photosynthesis?",
   "options": {
    "A": "Chlorella",
    "B": "sparagus",
@@ -786,11 +792,11 @@
   "paper": "25-2025-SCR-QP-AGRI",
   "q_no": 28,
   "context": null,
-  "question": "Sugarcane crop seems dry and on\nsplitting this cane, white and red\nbands are seen with foul smell.\nChoose the correct answer.",
+  "question": "Sugarcane crop seems dry and on splitting this cane, white and red bands are seen with foul smell.\nChoose the correct answer.",
   "options": {
    "A": "It is due to red rot",
    "B": "It is due to whip smut",
-   "C": "It is due to wilt",
+   "C": "CIt is due to wilt",
    "D": "It is due to grassy shoot"
   },
   "answer": "A",
@@ -815,7 +821,7 @@
   "paper": "25-2025-SCR-QP-AGRI",
   "q_no": 29,
   "context": null,
-  "question": "Bacterial diseases are controlled by\nthe use of which of the following\nchemicals?",
+  "question": "Bacterial diseases are controlled by the use of which of the following chemicals?",
   "options": {
    "A": "Antibiotics",
    "B": "Viricides",
@@ -844,7 +850,7 @@
   "paper": "25-2025-SCR-QP-AGRI",
   "q_no": 30,
   "context": null,
-  "question": "Gundhi bug (Leptocorisa acuta)\nattacks rice plant at",
+  "question": "Gundhi bug (Leptocorisa acuta) attacks rice plant at",
   "options": {
    "A": "flowering stage and thereafter",
    "B": "pre-tillering",
@@ -873,12 +879,12 @@
   "paper": "25-2025-SCR-QP-AGRI",
   "q_no": 31,
   "context": null,
-  "question": "Calvin cycle occurs in\ncytoplasm\nperoxisome\nchloroplast\nmitochondria",
+  "question": "Calvin cycle occurs in",
   "options": {
-   "A": "",
-   "B": "",
-   "C": "",
-   "D": ""
+   "A": "cytoplasm",
+   "B": "peroxisome",
+   "C": "chloroplast",
+   "D": "mitochondria"
   },
   "answer": "C",
   "answer_text": null,
@@ -891,13 +897,8 @@
   "subject": "",
   "topic": "",
   "subtopic": "",
-  "flags": [
-   "options_incomplete",
-   "options_repeat"
-  ],
-  "images": [
-   "images/APSC-Soil-Conservation-Ranger-2025-25-2025-SCR-QP-AGRI/q031.webp"
-  ],
+  "flags": [],
+  "images": [],
   "in_site": true
  },
  {
@@ -907,12 +908,12 @@
   "paper": "25-2025-SCR-QP-AGRI",
   "q_no": 32,
   "context": null,
-  "question": "Inbreeding results in\nheterozygosity of breed\n(covering the unfavourable\ncharacteristics\nuniform families which are\ndistinct\nan increase in heterozygosity of\nthe individual",
+  "question": "Inbreeding results in",
   "options": {
-   "A": "",
-   "B": "",
-   "C": "",
-   "D": ""
+   "A": "heterozygosity of breed",
+   "B": "overing the unfavourable characteristics",
+   "C": "uniform families which are distinct",
+   "D": "an increase in heterozygosity of the individual"
   },
   "answer": "C",
   "answer_text": null,
@@ -925,13 +926,8 @@
   "subject": "",
   "topic": "",
   "subtopic": "",
-  "flags": [
-   "options_incomplete",
-   "options_repeat"
-  ],
-  "images": [
-   "images/APSC-Soil-Conservation-Ranger-2025-25-2025-SCR-QP-AGRI/q032.webp"
-  ],
+  "flags": [],
+  "images": [],
   "in_site": true
  },
  {
@@ -941,12 +937,12 @@
   "paper": "25-2025-SCR-QP-AGRI",
   "q_no": 33,
   "context": null,
-  "question": "Poultry diseases like Ranikhet and\nAvian encephalomyelitis are caused\nby",
+  "question": "Poultry diseases like Ranikhet and Avian encephalomyelitis are caused by",
   "options": {
    "A": "protozoa",
    "B": "virus",
    "C": "bacteria",
-   "D": "mycoplasma AGRILRE/CSR/03/26/77-A 6"
+   "D": "mycoplasma"
   },
   "answer": "B",
   "answer_text": null,
@@ -970,12 +966,12 @@
   "paper": "25-2025-SCR-QP-AGRI",
   "q_no": 34,
   "context": null,
-  "question": "The breeding between indigenous\ncows with exotic bulls in a scientific\nway is called\nline breeding\n(inter se mating\nspecies hybridization\ncrossbreeding",
+  "question": "The breeding between indigenous cows with exotic bulls in a scientific way is called",
   "options": {
-   "A": "",
-   "B": "",
-   "C": "",
-   "D": ""
+   "A": "line breeding",
+   "B": "inter se mating",
+   "C": "species hybridization",
+   "D": "crossbreeding"
   },
   "answer": "C",
   "answer_text": null,
@@ -988,13 +984,8 @@
   "subject": "",
   "topic": "",
   "subtopic": "",
-  "flags": [
-   "options_incomplete",
-   "options_repeat"
-  ],
-  "images": [
-   "images/APSC-Soil-Conservation-Ranger-2025-25-2025-SCR-QP-AGRI/q034.webp"
-  ],
+  "flags": [],
+  "images": [],
   "in_site": true
  },
  {
@@ -1033,12 +1024,12 @@
   "paper": "25-2025-SCR-QP-AGRI",
   "q_no": 36,
   "context": null,
-  "question": "The colour of egg yolk depends on\nthe absence or presence of\nvitamin A\nriboflavin\nxanthophyll\nchlorophyll",
+  "question": "The colour of egg yolk depends on the absence or presence of",
   "options": {
-   "A": "",
-   "B": "",
-   "C": "",
-   "D": ""
+   "A": "vitamin A",
+   "B": "riboflavin",
+   "C": "xanthophyll",
+   "D": "chlorophyll"
   },
   "answer": "C",
   "answer_text": null,
@@ -1051,13 +1042,8 @@
   "subject": "",
   "topic": "",
   "subtopic": "",
-  "flags": [
-   "options_incomplete",
-   "options_repeat"
-  ],
-  "images": [
-   "images/APSC-Soil-Conservation-Ranger-2025-25-2025-SCR-QP-AGRI/q036.webp"
-  ],
+  "flags": [],
+  "images": [],
   "in_site": true
  },
  {
@@ -1096,7 +1082,7 @@
   "paper": "25-2025-SCR-QP-AGRI",
   "q_no": 38,
   "context": null,
-  "question": "Cow milk is not a complete food\nbecause",
+  "question": "Cow milk is not a complete food because",
   "options": {
    "A": "it is deficient in fat content",
    "B": "it is deficient in iron content",
@@ -1125,7 +1111,7 @@
   "paper": "25-2025-SCR-QP-AGRI",
   "q_no": 39,
   "context": null,
-  "question": "Which animal is known as the poor\nman's cow in India and as wet nurse\nof infants in Europe?",
+  "question": "Which animal is known as the poor man's cow in India and as wet nurse of infants in Europe?",
   "options": {
    "A": "Cattle",
    "B": "Buffalo",
@@ -1154,12 +1140,12 @@
   "paper": "25-2025-SCR-QP-AGRI",
   "q_no": 40,
   "context": null,
-  "question": "Gully erosion is an advanced stage of\n)splash erosion\n(sheet erosion\nrill erosion\nll of the above",
+  "question": "Gully erosion is an advanced stage of",
   "options": {
-   "A": "",
-   "B": "",
-   "C": "",
-   "D": ""
+   "A": "splash erosion",
+   "B": "sheet erosion",
+   "C": "rill erosion",
+   "D": "ll of the above"
   },
   "answer": "C",
   "answer_text": null,
@@ -1172,13 +1158,8 @@
   "subject": "",
   "topic": "",
   "subtopic": "",
-  "flags": [
-   "options_incomplete",
-   "options_repeat"
-  ],
-  "images": [
-   "images/APSC-Soil-Conservation-Ranger-2025-25-2025-SCR-QP-AGRI/q040.webp"
-  ],
+  "flags": [],
+  "images": [],
   "in_site": true
  },
  {
@@ -1193,7 +1174,7 @@
    "A": "water erosion",
    "B": "wind erosion",
    "C": "glacial erosion",
-   "D": "None of the above AGRILRE/CSR/03/26/77-A"
+   "D": "None of the above"
   },
   "answer": "B",
   "answer_text": null,
@@ -1217,12 +1198,12 @@
   "paper": "25-2025-SCR-QP-AGRI",
   "q_no": 42,
   "context": null,
-  "question": "Particles less than O·1 mm diameter\nare moved by the action of\nsuspension\nsaltation\nsurface creep\nNone of the above",
+  "question": "Particles less than O·1 mm diameter are moved by the action of",
   "options": {
-   "A": "",
-   "B": "",
-   "C": "",
-   "D": ""
+   "A": "suspension",
+   "B": "saltation",
+   "C": "surface creep",
+   "D": "None of the above"
   },
   "answer": "A",
   "answer_text": null,
@@ -1235,13 +1216,8 @@
   "subject": "",
   "topic": "",
   "subtopic": "",
-  "flags": [
-   "options_incomplete",
-   "options_repeat"
-  ],
-  "images": [
-   "images/APSC-Soil-Conservation-Ranger-2025-25-2025-SCR-QP-AGRI/q042.webp"
-  ],
+  "flags": [],
+  "images": [],
   "in_site": true
  },
  {
@@ -1251,12 +1227,12 @@
   "paper": "25-2025-SCR-QP-AGRI",
   "q_no": 43,
   "context": null,
-  "question": "The most relevant flow to cause soil\nerosion is\nlaminar flow\n(uniform flow\nturbulent flow\n(DAll of the above",
+  "question": "The most relevant flow to cause soil erosion is",
   "options": {
-   "A": "",
-   "B": "",
-   "C": "",
-   "D": ""
+   "A": "laminar flow",
+   "B": "uniform flow",
+   "C": "turbulent flow",
+   "D": "All of the above"
   },
   "answer": "C",
   "answer_text": null,
@@ -1269,13 +1245,8 @@
   "subject": "",
   "topic": "",
   "subtopic": "",
-  "flags": [
-   "options_incomplete",
-   "options_repeat"
-  ],
-  "images": [
-   "images/APSC-Soil-Conservation-Ranger-2025-25-2025-SCR-QP-AGRI/q043.webp"
-  ],
+  "flags": [],
+  "images": [],
   "in_site": true
  },
  {
@@ -1285,12 +1256,12 @@
   "paper": "25-2025-SCR-QP-AGRI",
   "q_no": 44,
   "context": null,
-  "question": "Wind erosion is common in\narid zones\narid and semi-arid zones\nhumid zones\n(D)All of the above",
+  "question": "Wind erosion is common in",
   "options": {
-   "A": "",
-   "B": "",
-   "C": "",
-   "D": ""
+   "A": "arid zones",
+   "B": "arid and semi-arid zones",
+   "C": "humid zones",
+   "D": "All of the above"
   },
   "answer": "B",
   "answer_text": null,
@@ -1303,13 +1274,8 @@
   "subject": "",
   "topic": "",
   "subtopic": "",
-  "flags": [
-   "options_incomplete",
-   "options_repeat"
-  ],
-  "images": [
-   "images/APSC-Soil-Conservation-Ranger-2025-25-2025-SCR-QP-AGRI/q044.webp"
-  ],
+  "flags": [],
+  "images": [],
   "in_site": true
  },
  {
@@ -1319,7 +1285,7 @@
   "paper": "25-2025-SCR-QP-AGRI",
   "q_no": 45,
   "context": null,
-  "question": "Contour farming, contour bunds and\nterraces, etc., are",
+  "question": "Contour farming, contour bunds and terraces, etc., are",
   "options": {
    "A": "agronomical measures",
    "B": "mechanical measures",
@@ -1348,12 +1314,12 @@
   "paper": "25-2025-SCR-QP-AGRI",
   "q_no": 46,
   "context": null,
-  "question": "Erosion-permitting crop is\njowar\nbajra\nmaize\nll of the above",
+  "question": "Erosion-permitting crop is",
   "options": {
-   "A": "",
-   "B": "",
-   "C": "",
-   "D": ""
+   "A": "jowar",
+   "B": "bajra",
+   "C": "maize",
+   "D": "ll of the above"
   },
   "answer": "D",
   "answer_text": null,
@@ -1366,13 +1332,8 @@
   "subject": "",
   "topic": "",
   "subtopic": "",
-  "flags": [
-   "options_incomplete",
-   "options_repeat"
-  ],
-  "images": [
-   "images/APSC-Soil-Conservation-Ranger-2025-25-2025-SCR-QP-AGRI/q046.webp"
-  ],
+  "flags": [],
+  "images": [],
   "in_site": true
  },
  {
@@ -1382,7 +1343,7 @@
   "paper": "25-2025-SCR-QP-AGRI",
   "q_no": 47,
   "context": null,
-  "question": "The removal of dissolved materials\nfrom the soil is called",
+  "question": "The removal of dissolved materials from the soil is called",
   "options": {
    "A": "glacial erosion",
    "B": "physical erosion",
@@ -1411,12 +1372,12 @@
   "paper": "25-2025-SCR-QP-AGRI",
   "q_no": 48,
   "context": null,
-  "question": "Water harvesting stands for\ncollection of runoffs over the\nground surface\nstorage of water into subsurface\nlayer\nBoth\tand\n(DNone of the above",
+  "question": "Water harvesting stands for",
   "options": {
-   "A": "",
-   "B": "",
-   "C": "",
-   "D": ""
+   "A": "collection of runoffs over the ground surface",
+   "B": "storage of water into subsurface layer",
+   "C": "Both (A) and (B)",
+   "D": "None of the above"
   },
   "answer": "A",
   "answer_text": null,
@@ -1429,13 +1390,8 @@
   "subject": "",
   "topic": "",
   "subtopic": "",
-  "flags": [
-   "options_incomplete",
-   "options_repeat"
-  ],
-  "images": [
-   "images/APSC-Soil-Conservation-Ranger-2025-25-2025-SCR-QP-AGRI/q048.webp"
-  ],
+  "flags": [],
+  "images": [],
   "in_site": true
  },
  {
@@ -1445,12 +1401,12 @@
   "paper": "25-2025-SCR-QP-AGRI",
   "q_no": 49,
   "context": null,
-  "question": "'Dapog' method of rice nursery\nraising was introduced in India from\nJapan\nhina\nPhilippines\nUSA\nAGRILRE/CSR/03/26/77-A\t8",
+  "question": "'Dapog' method of rice nursery raising was introduced in India from",
   "options": {
-   "A": "",
-   "B": "",
-   "C": "",
-   "D": ""
+   "A": "Japan",
+   "B": "hina",
+   "C": "Philippines",
+   "D": "USA"
   },
   "answer": "C",
   "answer_text": null,
@@ -1463,13 +1419,8 @@
   "subject": "",
   "topic": "",
   "subtopic": "",
-  "flags": [
-   "options_incomplete",
-   "options_repeat"
-  ],
-  "images": [
-   "images/APSC-Soil-Conservation-Ranger-2025-25-2025-SCR-QP-AGRI/q049.webp"
-  ],
+  "flags": [],
+  "images": [],
   "in_site": true
  },
  {
@@ -1479,7 +1430,7 @@
   "paper": "25-2025-SCR-QP-AGRI",
   "q_no": 50,
   "context": null,
-  "question": "A farmer has provision of one\nirrigation for wheat crop. At what\nstage he should irrigate the crop?",
+  "question": "A farmer has provision of one irrigation for wheat crop. At what stage he should irrigate the crop?",
   "options": {
    "A": "rown root initiation",
    "B": "Tillering",
@@ -1508,7 +1459,7 @@
   "paper": "25-2025-SCR-QP-AGRI",
   "q_no": 51,
   "context": null,
-  "question": "Irrigation water would be injurious\nto crop if the boron content is",
+  "question": "Irrigation water would be injurious to crop if the boron content is",
   "options": {
    "A": "0-1 ppm",
    "B": "1-2 ppm",
@@ -1537,7 +1488,7 @@
   "paper": "25-2025-SCR-QP-AGRI",
   "q_no": 52,
   "context": null,
-  "question": "Azolla biofertilizer is mainly used in\nthe crop",
+  "question": "Azolla biofertilizer is mainly used in the crop",
   "options": {
    "A": "maize",
    "B": "rice",
@@ -1566,7 +1517,7 @@
   "paper": "25-2025-SCR-QP-AGRI",
   "q_no": 53,
   "context": null,
-  "question": "Which one is not allowed in organic\nfarming?",
+  "question": "Which one is not allowed in organic farming?",
   "options": {
    "A": "Sewage sludge",
    "B": "Cover rotation",
@@ -1595,12 +1546,12 @@
   "paper": "25-2025-SCR-QP-AGRI",
   "q_no": 54,
   "context": null,
-  "question": "Which is not a target of organic\nfarming?\nTo increase the biodiversity\n(B)To improve soil structure\nTo achieve maximum profit\nTo increase water conservation",
+  "question": "Which is not a target of organic farming?",
   "options": {
-   "A": "",
-   "B": "",
-   "C": "",
-   "D": ""
+   "A": "To increase the biodiversity",
+   "B": "To improve soil structure",
+   "C": "To achieve maximum profit",
+   "D": "To increase water conservation"
   },
   "answer": "C",
   "answer_text": null,
@@ -1613,13 +1564,8 @@
   "subject": "",
   "topic": "",
   "subtopic": "",
-  "flags": [
-   "options_incomplete",
-   "options_repeat"
-  ],
-  "images": [
-   "images/APSC-Soil-Conservation-Ranger-2025-25-2025-SCR-QP-AGRI/q054.webp"
-  ],
+  "flags": [],
+  "images": [],
   "in_site": true
  },
  {
@@ -1629,7 +1575,7 @@
   "paper": "25-2025-SCR-QP-AGRI",
   "q_no": 55,
   "context": null,
-  "question": "Which of the following is nitrification\ninhibitor?",
+  "question": "Which of the following is nitrification inhibitor?",
   "options": {
    "A": "Neem cake",
    "B": "otton cake",
@@ -1658,12 +1604,12 @@
   "paper": "25-2025-SCR-QP-AGRI",
   "q_no": 56,
   "context": null,
-  "question": "Sustainable agriculture promotes\nthe use of renewable resources such\nas\nfossil fuel\nsynthetic fertilizer\n)genetically modified organism\nsolar energy",
+  "question": "Sustainable agriculture promotes the use of renewable resources such as",
   "options": {
-   "A": "",
-   "B": "",
-   "C": "",
-   "D": ""
+   "A": "fossil fuel",
+   "B": "synthetic fertilizer",
+   "C": "genetically modified organism",
+   "D": "solar energy"
   },
   "answer": "D",
   "answer_text": null,
@@ -1676,13 +1622,8 @@
   "subject": "",
   "topic": "",
   "subtopic": "",
-  "flags": [
-   "options_incomplete",
-   "options_repeat"
-  ],
-  "images": [
-   "images/APSC-Soil-Conservation-Ranger-2025-25-2025-SCR-QP-AGRI/q056.webp"
-  ],
+  "flags": [],
+  "images": [],
   "in_site": true
  },
  {
@@ -1692,12 +1633,12 @@
   "paper": "25-2025-SCR-QP-AGRI",
   "q_no": 57,
   "context": null,
-  "question": "Which farming practice aims to\nmaintain soil fertility and prevent\nerosion?\nNo-till farming\n(Monoculture farming\nPesticide-intensive farming\nOvergrazing\nAGRILRE/CSR/03/26/77-A",
+  "question": "Which farming practice aims to maintain soil fertility and prevent erosion?",
   "options": {
-   "A": "",
-   "B": "",
-   "C": "",
-   "D": ""
+   "A": "No-till farming",
+   "B": "Monoculture farming",
+   "C": "Pesticide-intensive farming",
+   "D": "Overgrazing"
   },
   "answer": "A",
   "answer_text": null,
@@ -1710,13 +1651,8 @@
   "subject": "",
   "topic": "",
   "subtopic": "",
-  "flags": [
-   "options_incomplete",
-   "options_repeat"
-  ],
-  "images": [
-   "images/APSC-Soil-Conservation-Ranger-2025-25-2025-SCR-QP-AGRI/q057.webp"
-  ],
+  "flags": [],
+  "images": [],
   "in_site": true
  },
  {
@@ -1726,7 +1662,7 @@
   "paper": "25-2025-SCR-QP-AGRI",
   "q_no": 58,
   "context": null,
-  "question": "The concept of crop logging was first\nused in Hawaii in the crop of",
+  "question": "The concept of crop logging was first used in Hawaii in the crop of",
   "options": {
    "A": "sugar beet",
    "B": "sugarcane",
@@ -1755,12 +1691,12 @@
   "paper": "25-2025-SCR-QP-AGRI",
   "q_no": 59,
   "context": null,
-  "question": "The process of entry of water into\nsoil has been termed as\npermeability\n(infiltration\npercolation\nhydraulic conductivity",
+  "question": "The process of entry of water into soil has been termed as",
   "options": {
-   "A": "",
-   "B": "",
-   "C": "",
-   "D": ""
+   "A": "permeability",
+   "B": "infiltration",
+   "C": "percolation",
+   "D": "hydraulic conductivity"
   },
   "answer": "B",
   "answer_text": null,
@@ -1773,13 +1709,8 @@
   "subject": "",
   "topic": "",
   "subtopic": "",
-  "flags": [
-   "options_incomplete",
-   "options_repeat"
-  ],
-  "images": [
-   "images/APSC-Soil-Conservation-Ranger-2025-25-2025-SCR-QP-AGRI/q059.webp"
-  ],
+  "flags": [],
+  "images": [],
   "in_site": true
  },
  {
@@ -1789,12 +1720,12 @@
   "paper": "25-2025-SCR-QP-AGRI",
   "q_no": 60,
   "context": null,
-  "question": "The fruit of rapeseed and mustard is\nscientifically known as",
+  "question": "The fruit of rapeseed and mustard is scientifically known as",
   "options": {
    "A": "pod",
-   "B": "capsule",
+   "B": "apsule",
    "C": "siliqua",
-   "D": "caryopsis"
+   "D": "aryopsis"
   },
   "answer": "C",
   "answer_text": null,
@@ -1818,12 +1749,12 @@
   "paper": "25-2025-SCR-QP-AGRI",
   "q_no": 61,
   "context": null,
-  "question": "One cubic meter of water is\nequivalent to\n10 litres\n100 litres\n1000 litres\n10000 litres",
+  "question": "One cubic meter of water is equivalent to",
   "options": {
-   "A": "",
-   "B": "",
-   "C": "",
-   "D": ""
+   "A": "10 litres",
+   "B": "100 litres",
+   "C": "1000 litres",
+   "D": "10000 litres"
   },
   "answer": "C",
   "answer_text": null,
@@ -1836,13 +1767,8 @@
   "subject": "",
   "topic": "",
   "subtopic": "",
-  "flags": [
-   "options_incomplete",
-   "options_repeat"
-  ],
-  "images": [
-   "images/APSC-Soil-Conservation-Ranger-2025-25-2025-SCR-QP-AGRI/q061.webp"
-  ],
+  "flags": [],
+  "images": [],
   "in_site": true
  },
  {
@@ -1852,10 +1778,10 @@
   "paper": "25-2025-SCR-QP-AGRI",
   "q_no": 62,
   "context": null,
-  "question": "In a waterlogged soil, there is a high\nconcentration of",
+  "question": "In a waterlogged soil, there is a high concentration of",
   "options": {
    "A": "methane",
-   "B": "carbon dioxide",
+   "B": "arbon dioxide",
    "C": "carbon monoxide",
    "D": "Dethane"
   },
@@ -1881,7 +1807,7 @@
   "paper": "25-2025-SCR-QP-AGRI",
   "q_no": 63,
   "context": null,
-  "question": "Which of the following is the noble\ncane?",
+  "question": "Which of the following is the noble cane?",
   "options": {
    "A": "Saccharum officinarum",
    "B": "Saccharum spontaneum",
@@ -1910,12 +1836,12 @@
   "paper": "25-2025-SCR-QP-AGRI",
   "q_no": 64,
   "context": null,
-  "question": "The yield advantage in an\nintercropping system can be\nmeasured by\n()land equivalent ratio\n(competition coefficient\nallelopathy index\n(durability coefficient",
+  "question": "The yield advantage in an intercropping system can be measured by",
   "options": {
-   "A": "",
-   "B": "",
-   "C": "",
-   "D": ""
+   "A": "land equivalent ratio",
+   "B": "ompetition coefficient",
+   "C": "allelopathy index",
+   "D": "urability coefficient"
   },
   "answer": "A",
   "answer_text": null,
@@ -1928,13 +1854,8 @@
   "subject": "",
   "topic": "",
   "subtopic": "",
-  "flags": [
-   "options_incomplete",
-   "options_repeat"
-  ],
-  "images": [
-   "images/APSC-Soil-Conservation-Ranger-2025-25-2025-SCR-QP-AGRI/q064.webp"
-  ],
+  "flags": [],
+  "images": [],
   "in_site": true
  },
  {
@@ -1944,12 +1865,12 @@
   "paper": "25-2025-SCR-QP-AGRI",
   "q_no": 65,
   "context": null,
-  "question": "A device measuring percolation and\nleaching losses from a column of soil\nunder controlled conditions is called\nA)infiltrometer\nlysimeter\ntensiometer\n(parshall flume\nAGRILRE/CSR/03/26/77-A\t10",
+  "question": "A device measuring percolation and leaching losses from a column of soil under controlled conditions is called",
   "options": {
-   "A": "",
-   "B": "",
-   "C": "",
-   "D": ""
+   "A": "infiltrometer",
+   "B": "lysimeter",
+   "C": "tensiometer",
+   "D": "parshall flume"
   },
   "answer": "A",
   "answer_text": null,
@@ -1962,13 +1883,8 @@
   "subject": "",
   "topic": "",
   "subtopic": "",
-  "flags": [
-   "options_incomplete",
-   "options_repeat"
-  ],
-  "images": [
-   "images/APSC-Soil-Conservation-Ranger-2025-25-2025-SCR-QP-AGRI/q065.webp"
-  ],
+  "flags": [],
+  "images": [],
   "in_site": true
  },
  {
@@ -1978,12 +1894,12 @@
   "paper": "25-2025-SCR-QP-AGRI",
   "q_no": 66,
   "context": null,
-  "question": "White tip of cereals is due to\nZn deficiency\nCu deficiency\n)Mn deficiency\na deficiency",
+  "question": "White tip of cereals is due to",
   "options": {
-   "A": "",
-   "B": "",
-   "C": "",
-   "D": ""
+   "A": "Zn deficiency",
+   "B": "Cu deficiency",
+   "C": "Mn deficiency",
+   "D": "a deficiency"
   },
   "answer": "B",
   "answer_text": null,
@@ -1996,13 +1912,8 @@
   "subject": "",
   "topic": "",
   "subtopic": "",
-  "flags": [
-   "options_incomplete",
-   "options_repeat"
-  ],
-  "images": [
-   "images/APSC-Soil-Conservation-Ranger-2025-25-2025-SCR-QP-AGRI/q066.webp"
-  ],
+  "flags": [],
+  "images": [],
   "in_site": true
  },
  {
@@ -2012,7 +1923,7 @@
   "paper": "25-2025-SCR-QP-AGRI",
   "q_no": 67,
   "context": null,
-  "question": "Which of the following is an example\nof stomata closing type anti-\ntranspirants?",
+  "question": "Which of the following is an example of stomata closing type anti-transpirants?",
   "options": {
    "A": "PMA",
    "B": "Mobileaf",
@@ -2041,7 +1952,7 @@
   "paper": "25-2025-SCR-QP-AGRI",
   "q_no": 68,
   "context": null,
-  "question": "The physiological disorder little leaf\nof cotton is caused due to the\ndeficiency of",
+  "question": "The physiological disorder little leaf of cotton is caused due to the deficiency of",
   "options": {
    "A": "Zn",
    "B": "Mn",
@@ -2099,12 +2010,12 @@
   "paper": "25-2025-SCR-QP-AGRI",
   "q_no": 70,
   "context": null,
-  "question": "Decomposition of organic matter in\nsubmerged soil is carried out by\nbacteria\n(actinomycetes\nfungi\nearthworm",
+  "question": "Decomposition of organic matter in submerged soil is carried out by",
   "options": {
-   "A": "",
-   "B": "",
-   "C": "",
-   "D": ""
+   "A": "bacteria",
+   "B": "ctinomycetes",
+   "C": "fungi",
+   "D": "earthworm"
   },
   "answer": null,
   "answer_text": null,
@@ -2117,13 +2028,8 @@
   "subject": "",
   "topic": "",
   "subtopic": "",
-  "flags": [
-   "options_incomplete",
-   "options_repeat"
-  ],
-  "images": [
-   "images/APSC-Soil-Conservation-Ranger-2025-25-2025-SCR-QP-AGRI/q070.webp"
-  ],
+  "flags": [],
+  "images": [],
   "in_site": true
  },
  {
@@ -2220,12 +2126,12 @@
   "paper": "25-2025-SCR-QP-AGRI",
   "q_no": 74,
   "context": null,
-  "question": "The crop growth rate (CGR) can be\nexpressed as\nNAR × LAI\n(BNAR × LAR\nLAI × crop duration\nNone of the above",
+  "question": "The crop growth rate (CGR) can be expressed as",
   "options": {
-   "A": "",
-   "B": "",
-   "C": "",
-   "D": ""
+   "A": "NAR × LAI",
+   "B": "NAR × LAR",
+   "C": "LAI × crop duration",
+   "D": "None of the above"
   },
   "answer": "A",
   "answer_text": null,
@@ -2238,13 +2144,8 @@
   "subject": "",
   "topic": "",
   "subtopic": "",
-  "flags": [
-   "options_incomplete",
-   "options_repeat"
-  ],
-  "images": [
-   "images/APSC-Soil-Conservation-Ranger-2025-25-2025-SCR-QP-AGRI/q074.webp"
-  ],
+  "flags": [],
+  "images": [],
   "in_site": true
  },
  {
@@ -2254,12 +2155,12 @@
   "paper": "25-2025-SCR-QP-AGRI",
   "q_no": 75,
   "context": null,
-  "question": "When germination is suspended by\nthe active endogenous inhibitors, it\nis called\nsterility\nincompatibility\ninviability\n)dormancy\nAGRILRE/CSR/03/26/77-A",
+  "question": "When germination is suspended by the active endogenous inhibitors, it is called",
   "options": {
-   "A": "",
-   "B": "",
-   "C": "",
-   "D": ""
+   "A": "sterility",
+   "B": "incompatibility",
+   "C": "inviability",
+   "D": "dormancy"
   },
   "answer": "D",
   "answer_text": null,
@@ -2272,13 +2173,8 @@
   "subject": "",
   "topic": "",
   "subtopic": "",
-  "flags": [
-   "options_incomplete",
-   "options_repeat"
-  ],
-  "images": [
-   "images/APSC-Soil-Conservation-Ranger-2025-25-2025-SCR-QP-AGRI/q075.webp"
-  ],
+  "flags": [],
+  "images": [],
   "in_site": true
  },
  {
@@ -2288,7 +2184,7 @@
   "paper": "25-2025-SCR-QP-AGRI",
   "q_no": 76,
   "context": null,
-  "question": "The whiptail on Brassica crops is\ndue to the deficiency of.",
+  "question": "The whiptail on Brassica crops is due to the deficiency of.",
   "options": {
    "A": "molybdenum",
    "B": "manganese",
@@ -2317,7 +2213,7 @@
   "paper": "25-2025-SCR-QP-AGRI",
   "q_no": 77,
   "context": null,
-  "question": "Mallika is a regular bearing variety\nof",
+  "question": "Mallika is a regular bearing variety of",
   "options": {
    "A": "guava",
    "B": "mango",
@@ -2346,12 +2242,12 @@
   "paper": "25-2025-SCR-QP-AGRI",
   "q_no": 78,
   "context": null,
-  "question": "Refractometer is used to determine\n)minerals\n(total soluble solids\nvitamins\n(D)All of the above",
+  "question": "Refractometer is used to determine",
   "options": {
-   "A": "",
-   "B": "",
-   "C": "",
-   "D": ""
+   "A": "minerals",
+   "B": "total soluble solids",
+   "C": "vitamins",
+   "D": "All of the above"
   },
   "answer": "B",
   "answer_text": null,
@@ -2364,13 +2260,8 @@
   "subject": "",
   "topic": "",
   "subtopic": "",
-  "flags": [
-   "options_incomplete",
-   "options_repeat"
-  ],
-  "images": [
-   "images/APSC-Soil-Conservation-Ranger-2025-25-2025-SCR-QP-AGRI/q078.webp"
-  ],
+  "flags": [],
+  "images": [],
   "in_site": true
  },
  {
@@ -2409,7 +2300,7 @@
   "paper": "25-2025-SCR-QP-AGRI",
   "q_no": 80,
   "context": null,
-  "question": "Which of the following conditions\nare favourable for cyclic\nphotophosphorylation?",
+  "question": "Which of the following conditions are favourable for cyclic photophosphorylation?",
   "options": {
    "A": "Aerobic condition only",
    "B": "Aerobic and low light intensity",
@@ -2438,9 +2329,9 @@
   "paper": "25-2025-SCR-QP-AGRI",
   "q_no": 81,
   "context": null,
-  "question": "The second stage of gibberellin\nbiosynthesis is inhibited by",
+  "question": "The second stage of gibberellin biosynthesis is inhibited by",
   "options": {
-   "A": "quaternary ammonium com- pounds",
+   "A": "quaternary ammonium com-pounds",
    "B": "pyrimidine-like compounds",
    "C": "acylcyclohexanediones",
    "D": "None of the above"
@@ -2467,10 +2358,10 @@
   "paper": "25-2025-SCR-QP-AGRI",
   "q_no": 82,
   "context": null,
-  "question": "Minimum support prices should be\ndeclared",
+  "question": "Minimum support prices should be declared",
   "options": {
    "A": "before crop harvesting",
-   "B": "after crop harvesting",
+   "B": "fter crop harvesting",
    "C": "before crop sowing",
    "D": "at any time"
   },
@@ -2496,12 +2387,12 @@
   "paper": "25-2025-SCR-QP-AGRI",
   "q_no": 83,
   "context": null,
-  "question": "The ratio between net returns to\ntotal cost of cultivation is",
+  "question": "The ratio between net returns to total cost of cultivation is",
   "options": {
    "A": "benefit cost ratio",
    "B": "land equivalent ratio",
    "C": "income equivalent ratio",
-   "D": "None of the above AGRILRE/CSR/03/26/77-A 12"
+   "D": "None of the above"
   },
   "answer": "A",
   "answer_text": null,
@@ -2525,12 +2416,12 @@
   "paper": "25-2025-SCR-QP-AGRI",
   "q_no": 84,
   "context": null,
-  "question": "Two pesticides are tested against a\npest. Treatment A reduces pest\npopulation from 200 to 50, while\ntreatment B reduces from 200 to 80.\nWhich treatment is more effective in\nterms of % reduction?\nTreatment A (75% reduction vs.\n60%)\n(B)Treatment A (57% reduction vs.\n60%)\n(C)Treatment B (75% reduction vs.\n60%)\nTreatment B (57% reduction vs.\n60%)",
+  "question": "Two pesticides are tested against a pest. Treatment A reduces pest population from 200 to 50, while treatment B reduces from 200 to 80. Which treatment is more effective in terms of % reduction?",
   "options": {
-   "A": "",
-   "B": "",
-   "C": "",
-   "D": ""
+   "A": "Treatment A (75% reduction vs. 60%)",
+   "B": "Treatment A (57% reduction vs. 60%)",
+   "C": "Treatment B (75% reduction vs. 60%)",
+   "D": "Treatment B (57% reduction vs. 60%)"
   },
   "answer": "A",
   "answer_text": null,
@@ -2543,13 +2434,8 @@
   "subject": "",
   "topic": "",
   "subtopic": "",
-  "flags": [
-   "options_incomplete",
-   "options_repeat"
-  ],
-  "images": [
-   "images/APSC-Soil-Conservation-Ranger-2025-25-2025-SCR-QP-AGRI/q084.webp"
-  ],
+  "flags": [],
+  "images": [],
   "in_site": true
  },
  {
@@ -2559,7 +2445,7 @@
   "paper": "25-2025-SCR-QP-AGRI",
   "q_no": 85,
   "context": null,
-  "question": "A number of bioassays have been\ndevised for cytokinins, which are\nbased in their physiological\nactivities. They are\n1. chlorophyll preservation test\n2. cell division test\n3. lettuce hypocotyl test\n4. barley endosperm test\nWhich of the above are correct?",
+  "question": "A number of bioassays have been devised for cytokinins, which are based in their physiological activities. They are\n1. chlorophyll preservation test\n2. cell division test\n3.lettuce hypocotyl test\n4. barley endosperm test\nWhich of the above are correct?",
   "options": {
    "A": "1, 2 and 3",
    "B": "1 and 2 only",
@@ -2617,7 +2503,7 @@
   "paper": "25-2025-SCR-QP-AGRI",
   "q_no": 87,
   "context": null,
-  "question": "Among the three statements given\nbelow, which is/are correct?\n1. Natural farming is unique\nchemical-free farming method,\nwhich integrates crops,\nlivestock and tree, allowing\nnatural biodiversity.\n2. In natural farming, chemical\ninsecticides are allowed.\n3. Livestock is not considered as a\ncomponent of natural farming.",
+  "question": "Among the three statements given below, which is/are correct?\n1. Natural farming is unique chemical-free farming method, which integrates crops, livestock and tree, allowing natural biodiversity.\n2. In natural farming, chemical insecticides are allowed.\n3. Livestock is not considered as a component of natural farming.",
   "options": {
    "A": "3",
    "B": "2 only",
@@ -2646,12 +2532,12 @@
   "paper": "25-2025-SCR-QP-AGRI",
   "q_no": 88,
   "context": null,
-  "question": "An organism which has acquired a\nheritable variation as a result of\nsudden change in the heredity\nmaterial is called\n)hybrid\nmutant\nbiotype\nalbino\nAGRILRE/CSR/03/26/77-A",
+  "question": "An organism which has acquired a heritable variation as a result of sudden change in the heredity material is called",
   "options": {
-   "A": "",
-   "B": "",
-   "C": "",
-   "D": ""
+   "A": "hybrid",
+   "B": "mutant",
+   "C": "biotype",
+   "D": "albino"
   },
   "answer": "B",
   "answer_text": null,
@@ -2664,13 +2550,8 @@
   "subject": "",
   "topic": "",
   "subtopic": "",
-  "flags": [
-   "options_incomplete",
-   "options_repeat"
-  ],
-  "images": [
-   "images/APSC-Soil-Conservation-Ranger-2025-25-2025-SCR-QP-AGRI/q088.webp"
-  ],
+  "flags": [],
+  "images": [],
   "in_site": true
  },
  {
@@ -2680,7 +2561,7 @@
   "paper": "25-2025-SCR-QP-AGRI",
   "q_no": 89,
   "context": null,
-  "question": "Sex form in most cucurbits including\nmelons is",
+  "question": "Sex form in most cucurbits including melons is",
   "options": {
    "A": "hermaphrodite",
    "B": "monoecious",
@@ -2709,7 +2590,7 @@
   "paper": "25-2025-SCR-QP-AGRI",
   "q_no": 90,
   "context": null,
-  "question": "The chromosome number in wheat\nendosperm is",
+  "question": "The chromosome number in wheat endosperm is",
   "options": {
    "A": "21",
    "B": "2",
@@ -2738,7 +2619,7 @@
   "paper": "25-2025-SCR-QP-AGRI",
   "q_no": 91,
   "context": null,
-  "question": "An example of a heterozygous but\nhomogenous population is",
+  "question": "An example of a heterozygous but homogenous population is",
   "options": {
    "A": "pure line",
    "B": "open-pollinated variety",
@@ -2798,10 +2679,10 @@
   "context": null,
   "question": "In pulses, limiting amino acids are",
   "options": {
-   "A": "methionine and",
+   "A": "methionine",
    "B": "tryptophan",
    "C": "lysine",
-   "D": "Both"
+   "D": "Both (A) and (B)"
   },
   "answer": "D",
   "answer_text": null,
@@ -2814,8 +2695,12 @@
   "subject": "",
   "topic": "",
   "subtopic": "",
-  "flags": [],
-  "images": [],
+  "flags": [
+   "match_unverified"
+  ],
+  "images": [
+   "images/APSC-Soil-Conservation-Ranger-2025-25-2025-SCR-QP-AGRI/q093.webp"
+  ],
   "in_site": true
  },
  {
@@ -2825,7 +2710,7 @@
   "paper": "25-2025-SCR-QP-AGRI",
   "q_no": 94,
   "context": null,
-  "question": "DNA synthesis takes place in which\nstage?",
+  "question": "DNA synthesis takes place in which stage?",
   "options": {
    "A": "G1 stage",
    "B": "S phase",
@@ -2854,7 +2739,7 @@
   "paper": "25-2025-SCR-QP-AGRI",
   "q_no": 95,
   "context": null,
-  "question": "Nucleolus plays an important role in\nthe production of",
+  "question": "Nucleolus plays an important role in the production of",
   "options": {
    "A": "rRNA",
    "B": "tRNA",
@@ -2883,12 +2768,12 @@
   "paper": "25-2025-SCR-QP-AGRI",
   "q_no": 96,
   "context": null,
-  "question": "The Bhoot jolokia (Ghost pepper)';\nonce certified as the hottest chilli in\nthe world, belongs to which species?",
+  "question": "The Bhoot jolokia (Ghost pepper)'; once certified as the hottest chilli in the world, belongs to which species?",
   "options": {
    "A": "Capsicum annuum",
    "B": "Capsicum frutescens",
    "C": "Capsicum chinense",
-   "D": "Capsicum baccatum AGRILRE/CSR/03/26/77-A 14"
+   "D": "Capsicum baccatum"
   },
   "answer": "C",
   "answer_text": null,
@@ -2912,7 +2797,7 @@
   "paper": "25-2025-SCR-QP-AGRI",
   "q_no": 97,
   "context": null,
-  "question": "Which of these is a popular\nindigenous 'acid fruit' of Assam,\noften used to make refreshing\nsummer drinks and pickles?",
+  "question": "Which of these is a popular indigenous 'acid fruit' of Assam, often used to make refreshing summer drinks and pickles?",
   "options": {
    "A": "Garcinia",
    "B": "Dragon fruit",
@@ -2941,7 +2826,7 @@
   "paper": "25-2025-SCR-QP-AGRI",
   "q_no": 98,
   "context": null,
-  "question": "The Kaji Nemu' is often referred to\nas the State fruit of Assam. What is\nits primary characteristic?",
+  "question": "The Kaji Nemu' is often referred to as the State fruit of Assam. What is its primary characteristic?",
   "options": {
    "A": "It is elongated and seedless",
    "B": "It has purple skin",
@@ -2970,7 +2855,7 @@
   "paper": "25-2025-SCR-QP-AGRI",
   "q_no": 99,
   "context": null,
-  "question": "Maize cultivation is rapidly\nexpanding in Assam. In which\nspecific geographical areas it is most\nprominently grown?",
+  "question": "Maize cultivation is rapidly expanding in Assam. In which specific geographical areas it is most prominently grown?",
   "options": {
    "A": "Urban industrial zones",
    "B": "Hill tracts and Char (riverine) areas",
@@ -2999,12 +2884,12 @@
   "paper": "25-2025-SCR-QP-AGRI",
   "q_no": 100,
   "context": null,
-  "question": "What is the unique physiological\ntrait of Bao Dhan (deep-water rice)'\nof Assam?",
+  "question": "What is the unique physiological trait of Bao Dhan (deep-water rice)' of Assam?",
   "options": {
    "A": "It can grow in low light",
-   "B": "It can grow with very minimum water",
-   "C": "Its stem elongates as water level rises in flood",
-   "D": "It has capacity to grow in hill top of N. C. Hills AGRILRE/CSR/03/26/77-A 15"
+   "B": "It can grow with very minimum water )Its stem elongates as water level rises in flood",
+   "C": "It has capacity to grow in hill top of N. C. Hills",
+   "D": "AGRILRE/CSR/03/26/77-A 15 [ P.T.O."
   },
   "answer": "C",
   "answer_text": null,
@@ -3017,8 +2902,13 @@
   "subject": "",
   "topic": "",
   "subtopic": "",
-  "flags": [],
-  "images": [],
+  "flags": [
+   "match_unverified"
+  ],
+  "images": [
+   "images/APSC-Soil-Conservation-Ranger-2025-25-2025-SCR-QP-AGRI/q100.webp",
+   "images/APSC-Soil-Conservation-Ranger-2025-25-2025-SCR-QP-AGRI/q100-1.webp"
+  ],
   "in_site": true
  }
 ]

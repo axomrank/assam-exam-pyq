@@ -1,12 +1,100 @@
 [
  {
+  "id": "APSC-APDCL-Assistant-Accounts-Officer-2024-Paper-II-Part-II-Statistics-AAO-APDCL-Q001",
+  "exam": "APSC-APDCL-Assistant-Accounts-Officer",
+  "cycle": "2024",
+  "paper": "Paper-II-Part-II-Statistics-AAO-APDCL",
+  "q_no": 1,
+  "context": null,
+  "question": "The point of intersection of the 'less than' and the 'more than' ogives corresponds to the",
+  "options": {
+   "A": "mean",
+   "B": "median",
+   "C": "mode",
+   "D": "geometric mean"
+  },
+  "answer": "B",
+  "answer_text": null,
+  "answer_note": null,
+  "answer_source": "official_provisional_key",
+  "has_visual": false,
+  "text_source": "ocr",
+  "page": 2,
+  "series": "A",
+  "subject": "",
+  "topic": "",
+  "subtopic": "",
+  "flags": [],
+  "images": [],
+  "in_site": true
+ },
+ {
+  "id": "APSC-APDCL-Assistant-Accounts-Officer-2024-Paper-II-Part-II-Statistics-AAO-APDCL-Q002",
+  "exam": "APSC-APDCL-Assistant-Accounts-Officer",
+  "cycle": "2024",
+  "paper": "Paper-II-Part-II-Statistics-AAO-APDCL",
+  "q_no": 2,
+  "context": null,
+  "question": "Consider the following data set :\n6, 8, 10, 7, 1, 6, 7, 11, 6, 2k +5, 9, 7, 15 What would be the value of k if the mode of the data set is 7?",
+  "options": {
+   "A": "3",
+   "B": "−1",
+   "C": "1",
+   "D": "15"
+  },
+  "answer": "C",
+  "answer_text": null,
+  "answer_note": null,
+  "answer_source": "official_provisional_key",
+  "has_visual": false,
+  "text_source": "ocr",
+  "page": 2,
+  "series": "A",
+  "subject": "",
+  "topic": "",
+  "subtopic": "",
+  "flags": [
+   "symbols"
+  ],
+  "images": [],
+  "in_site": true
+ },
+ {
+  "id": "APSC-APDCL-Assistant-Accounts-Officer-2024-Paper-II-Part-II-Statistics-AAO-APDCL-Q003",
+  "exam": "APSC-APDCL-Assistant-Accounts-Officer",
+  "cycle": "2024",
+  "paper": "Paper-II-Part-II-Statistics-AAO-APDCL",
+  "q_no": 3,
+  "context": null,
+  "question": "The mean of four numbers is 37. The mean of the smallest three of them is 34. If the range of the data is 15, what is the mean of the largest three?\n(A) 41\n)40",
+  "options": {},
+  "answer": "D",
+  "answer_text": null,
+  "answer_note": null,
+  "answer_source": "official_provisional_key",
+  "has_visual": false,
+  "text_source": "ocr",
+  "page": 2,
+  "series": "A",
+  "subject": "",
+  "topic": "",
+  "subtopic": "",
+  "flags": [
+   "options_incomplete"
+  ],
+  "images": [
+   "images/APSC-APDCL-Assistant-Accounts-Officer-2024-Paper-II-Part-II-Statistics-AAO-APDCL/q003.webp"
+  ],
+  "in_site": true
+ },
+ {
   "id": "APSC-APDCL-Assistant-Accounts-Officer-2024-Paper-II-Part-II-Statistics-AAO-APDCL-Q004",
   "exam": "APSC-APDCL-Assistant-Accounts-Officer",
   "cycle": "2024",
   "paper": "Paper-II-Part-II-Statistics-AAO-APDCL",
   "q_no": 4,
   "context": null,
-  "question": "An urn contains 6 white, 4 red and\n9 black balls. If three balls are drawn\nat random, then the probability of\nnone of them being red is\n4C3",
+  "question": "An urn contains 6 white, 4 red and 9 black balls. If three balls are drawn at random, then the probability of none of them being red is 4C3",
   "options": {
    "A": "19 C3 4C3",
    "B": "15C3 15C3",
@@ -35,12 +123,12 @@
   "paper": "Paper-II-Part-II-Statistics-AAO-APDCL",
   "q_no": 5,
   "context": null,
-  "question": "Use of eraser, blade, chemical whitener fluid to rectify any response is prohibited.\nPlease ensure that the Test Booklet has the required number of pages (56) immediately after opening the",
+  "question": "If f (x) = then 2f (x) − f (2) = ? x a",
   "options": {
-   "A": "",
-   "B": "",
-   "C": "",
-   "D": ""
+   "A": "2a",
+   "B": "+4x",
+   "C": "a-4x",
+   "D": "a"
   },
   "answer": "D",
   "answer_text": null,
@@ -48,14 +136,15 @@
   "answer_source": "official_provisional_key",
   "has_visual": false,
   "text_source": "ocr",
-  "page": 1,
+  "page": 2,
   "series": "A",
   "subject": "",
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete",
-   "options_repeat"
+   "symbols",
+   "math",
+   "low_confidence"
   ],
   "images": [
    "images/APSC-APDCL-Assistant-Accounts-Officer-2024-Paper-II-Part-II-Statistics-AAO-APDCL/q005.webp"
@@ -69,12 +158,12 @@
   "paper": "Paper-II-Part-II-Statistics-AAO-APDCL",
   "q_no": 6,
   "context": null,
-  "question": "Booklet. Students can attend questions of any one subject-Accountancy or Statistics or Mathematics.",
+  "question": "The primary purpose of using a sampling frame in the data collection process is",
   "options": {
-   "A": "",
-   "B": "",
-   "C": "",
-   "D": ""
+   "A": "to ensure that the sample is representative of the population",
+   "B": "to reduce the sample size needed",
+   "C": "to eliminate all sampling errors",
+   "D": "to increase the cost-effectiveness of the study"
   },
   "answer": "A",
   "answer_text": null,
@@ -82,18 +171,13 @@
   "answer_source": "official_provisional_key",
   "has_visual": false,
   "text_source": "ocr",
-  "page": 1,
+  "page": 2,
   "series": "A",
   "subject": "",
   "topic": "",
   "subtopic": "",
-  "flags": [
-   "options_incomplete",
-   "options_repeat"
-  ],
-  "images": [
-   "images/APSC-APDCL-Assistant-Accounts-Officer-2024-Paper-II-Part-II-Statistics-AAO-APDCL/q006.webp"
-  ],
+  "flags": [],
+  "images": [],
   "in_site": true
  },
  {
@@ -103,12 +187,12 @@
   "paper": "Paper-II-Part-II-Statistics-AAO-APDCL",
   "q_no": 7,
   "context": null,
-  "question": "In No case candidate of any shall discrepancy, be admitted please to report the Examination the same to the Hall/Room Invigilator. 20 minutes after the commencement of the\nexamination. No candidate shall leave the Examination Hall/Room without prior permission of the Supervisor/ Invigilator. No",
+  "question": "In a frequency curve of scores, the mode was found to be higher than the mean. The distribution would therefore be",
   "options": {
-   "A": "",
-   "B": "",
-   "C": "",
-   "D": ""
+   "A": "symmetric",
+   "B": "normal",
+   "C": "positively skewed",
+   "D": "negatively skewed"
   },
   "answer": "D",
   "answer_text": null,
@@ -116,18 +200,13 @@
   "answer_source": "official_provisional_key",
   "has_visual": false,
   "text_source": "ocr",
-  "page": 1,
+  "page": 3,
   "series": "A",
   "subject": "",
   "topic": "",
   "subtopic": "",
-  "flags": [
-   "options_incomplete",
-   "options_repeat"
-  ],
-  "images": [
-   "images/APSC-APDCL-Assistant-Accounts-Officer-2024-Paper-II-Part-II-Statistics-AAO-APDCL/q007.webp"
-  ],
+  "flags": [],
+  "images": [],
   "in_site": true
  },
  {
@@ -137,7 +216,7 @@
   "paper": "Paper-II-Part-II-Statistics-AAO-APDCL",
   "q_no": 8,
   "context": null,
-  "question": "The probability that a leap year\nselected at random will contain\n54 Sundays is",
+  "question": "The probability that a leap year\nselected at random will contain 54 Sundays is",
   "options": {
    "A": "0",
    "B": "2|",
@@ -166,7 +245,7 @@
   "paper": "Paper-II-Part-II-Statistics-AAO-APDCL",
   "q_no": 9,
   "context": null,
-  "question": "If two observations are 10 and -10,\nthen their harmonic mean is",
+  "question": "If two observations are 10 and -10, then their harmonic mean is",
   "options": {
    "A": "10",
    "B": "0",
@@ -197,12 +276,12 @@
   "paper": "Paper-II-Part-II-Statistics-AAO-APDCL",
   "q_no": 10,
   "context": null,
-  "question": "If a coin is tossed until a head\nappears, then the expectation of the\nnumber of tosses required is",
+  "question": "If a coin is tossed until a head appears, then the expectation of the number of tosses required is",
   "options": {
    "A": "3",
    "B": "2",
    "C": "1",
-   "D": "4 AAO/APDCL/P-II/202-A 25"
+   "D": "4"
   },
   "answer": "B",
   "answer_text": null,
@@ -226,12 +305,12 @@
   "paper": "Paper-II-Part-II-Statistics-AAO-APDCL",
   "q_no": 11,
   "context": null,
-  "question": "any other candidate, or permit his/her own paper to be copied, or give, or attempt to give, or obtain, or attempt",
+  "question": "If X1 and X2 are two independent Poisson variates with means 1 and 2 respectively, then P(X1 + X2 < 4) is",
   "options": {
-   "A": "",
-   "B": "",
-   "C": "",
-   "D": ""
+   "A": "13e-3",
+   "B": "4e-3",
+   "C": "3e-3",
+   "D": "12e-3"
   },
   "answer": "A",
   "answer_text": null,
@@ -239,18 +318,13 @@
   "answer_source": "official_provisional_key",
   "has_visual": false,
   "text_source": "ocr",
-  "page": 1,
+  "page": 3,
   "series": "A",
   "subject": "",
   "topic": "",
   "subtopic": "",
-  "flags": [
-   "options_incomplete",
-   "options_repeat"
-  ],
-  "images": [
-   "images/APSC-APDCL-Assistant-Accounts-Officer-2024-Paper-II-Part-II-Statistics-AAO-APDCL/q011.webp"
-  ],
+  "flags": [],
+  "images": [],
   "in_site": true
  },
  {
@@ -260,12 +334,12 @@
   "paper": "Paper-II-Part-II-Statistics-AAO-APDCL",
   "q_no": 12,
   "context": null,
-  "question": "to This obtain Test irregular Booklet can assistance be carried of any with kind. you after answering the questions in the prescribed Answer-Sheet.",
+  "question": "Let X be a random variable following normal distribution with mean zero and variance 9. If a = P (X ≥ 3), then Pr(|X| ≤ 3) equals",
   "options": {
-   "A": "",
-   "B": "",
-   "C": "",
-   "D": ""
+   "A": "a",
+   "B": "B2a",
+   "C": "1-2a",
+   "D": "1-α"
   },
   "answer": "C",
   "answer_text": null,
@@ -273,18 +347,15 @@
   "answer_source": "official_provisional_key",
   "has_visual": false,
   "text_source": "ocr",
-  "page": 1,
+  "page": 3,
   "series": "A",
   "subject": "",
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete",
-   "options_repeat"
+   "math"
   ],
-  "images": [
-   "images/APSC-APDCL-Assistant-Accounts-Officer-2024-Paper-II-Part-II-Statistics-AAO-APDCL/q012.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -294,12 +365,12 @@
   "paper": "Paper-II-Part-II-Statistics-AAO-APDCL",
   "q_no": 13,
   "context": null,
-  "question": "Noncompliance with any of the above instructions will render a candidate liable to penalty as may be\ndeemed No rough fit. work is to be done on the OMR Answer-Sheet. You can do the rough work on the space provided in the\nTest Booklet.\nN.B. : There will be negative marking @ O·25 per 1 (one) mark against each wrong answer.\n[ No. of Questions : 100\n/202\nOR\nSTATISTICS\n1. The point of intersection of the\n'less than' and the 'more than'\nogives corresponds to the\n(A) mean\nmedian\nmode\n(D) geometric mean\n2. Consider the following data set :\n6, 8, 10, 7, 1, 6, 7, 11, 6, 2k +5, 9, 7, 15\nWhat would be the value of k if the\nmode of the data set is 7?\n(A) 3\n(B) −1\n(?) 1\n(D) 15\n3. The mean of four numbers is 37. The\nmean of the smallest three of them\nis 34. If the range of the data is 15,\nwhat is the mean of the largest\nthree?\n(A) 41\n)40\nAAO/APDCL/P-II/202-A\n4. An urn contains 6 white, 4 red and\n9 black balls. If three balls are drawn\nat random, then the probability of\nnone of them being red is\n4C3\n(A) 19 C3\n4C3\n(B) 15C3\n15C3\n(C) 19C3\n(D) 0\n1 2\n5. If f (x) =\tthen 2f (x) − f (2) = ?\nx a\n(?) 2a\n(B+4x\n)a-4x\n(D) a\n6. The primary purpose of using a\nsampling frame in the data collection\nprocess is\n(A) to ensure that the sample is\nrepresentative of the popula-\ntion\n(B) to reduce the sample size\nneeded\nto eliminate all sampling errors\n(D) to increase the cost-\neffectiveness of the study\n7. In a frequency curve of scores, the\nmode was found to be higher than\nthe mean. The distribution would\ntherefore be\n(A) symmetric\nnormal\npositively skewed\n(D) negatively skewed\n8. The probability that a leap year\nselected at random will contain\n54 Sundays is\n(A) 0\n(B) 2|\n(C) 6\n(D)\n9. If two observations are 10 and -10,\nthen their harmonic mean is\n(A) 10\n(B) 0\n(C) ∞\n(D) 5\n10. If a coin is tossed until a head\nappears, then the expectation of the\nnumber of tosses required is",
+  "question": "The salary of workers in a factory follows a binomial (300, 1 distri-\nbution. What will be the mean and standard deviation of the distribution?",
   "options": {
-   "A": "3 13e-3 a B2a 1-2a",
-   "B": "2 4e-3 3e-3 12e-3 12. Let X be a random variable following normal distribution with mean zero and variance 9. If a = P (X ≥ 3), then Pr(|X| ≤ 3) equals",
-   "C": "1",
-   "D": "4 AAO/APDCL/P-II/202-A 25 11. If X1 and X2 are two independent Poisson variates with means 1 and 2 respectively, then P(X1 + X2 < 4) is 1-α"
+   "A": "40 and 41·6",
+   "B": "50 and 5.5",
+   "C": "50 and 41.6",
+   "D": "50 and 6.4"
   },
   "answer": "D",
   "answer_text": null,
@@ -307,23 +378,13 @@
   "answer_source": "official_provisional_key",
   "has_visual": false,
   "text_source": "ocr",
-  "page": 1,
+  "page": 3,
   "series": "A",
   "subject": "",
   "topic": "",
   "subtopic": "",
-  "flags": [
-   "symbols",
-   "possibly_merged",
-   "math"
-  ],
-  "images": [
-   "images/APSC-APDCL-Assistant-Accounts-Officer-2024-Paper-II-Part-II-Statistics-AAO-APDCL/q013.webp",
-   "images/APSC-APDCL-Assistant-Accounts-Officer-2024-Paper-II-Part-II-Statistics-AAO-APDCL/q013-1.webp",
-   "images/APSC-APDCL-Assistant-Accounts-Officer-2024-Paper-II-Part-II-Statistics-AAO-APDCL/q013-2.webp",
-   "images/APSC-APDCL-Assistant-Accounts-Officer-2024-Paper-II-Part-II-Statistics-AAO-APDCL/q013-3.webp",
-   "images/APSC-APDCL-Assistant-Accounts-Officer-2024-Paper-II-Part-II-Statistics-AAO-APDCL/q013-4.webp"
-  ],
+  "flags": [],
+  "images": [],
   "in_site": true
  },
  {
@@ -333,7 +394,7 @@
   "paper": "Paper-II-Part-II-Statistics-AAO-APDCL",
   "q_no": 14,
   "context": null,
-  "question": "If a random variable X takes the\nvalues 1, 2, 3,.…. with the probability\nfunction\n$λ\nf (r) = r = 1, 2, 3, …, ∞\nLr\nthen the value of λ is",
+  "question": "If a random variable X takes the values 1, 2, 3, .…. with the probability function $λ f (r) = r = 1, 2, 3, …, ∞ Lr\nthen the value of λ is",
   "options": {
    "A": "loge 2",
    "B": "loge 1",
@@ -355,9 +416,7 @@
    "symbols",
    "math"
   ],
-  "images": [
-   "images/APSC-APDCL-Assistant-Accounts-Officer-2024-Paper-II-Part-II-Statistics-AAO-APDCL/q014.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -367,7 +426,7 @@
   "paper": "Paper-II-Part-II-Statistics-AAO-APDCL",
   "q_no": 15,
   "context": null,
-  "question": "The probability of rejecting an\nalternative hypothesis, when it is\nfalse, is",
+  "question": "The probability of rejecting an alternative hypothesis, when it is false, is",
   "options": {
    "A": "type I error",
    "B": "type II error",
@@ -396,12 +455,12 @@
   "paper": "Paper-II-Part-II-Statistics-AAO-APDCL",
   "q_no": 16,
   "context": null,
-  "question": "For two events A1 and A2, if\n2\t3\nP(A1) =\tP(A2) =\tand\nP (A1 ∩ A2) = then A1 and A2 are\n4'",
+  "question": "For two events A1 and A2, if 2 3 P(A1) = P(A2) = and 1 then A1 and A2 are P (A1 ∩ A2) = 4'",
   "options": {
    "A": "mutually exclusive and independent",
    "B": "independent but not mutually exclusive",
    "C": "mutually exclusive but not independent",
-   "D": "neither mutually exclusive nor independent AAO/APDCL/P-II/202-A"
+   "D": "neither mutually exclusive nor independent"
   },
   "answer": "B",
   "answer_text": null,
@@ -430,12 +489,12 @@
   "paper": "Paper-II-Part-II-Statistics-AAO-APDCL",
   "q_no": 17,
   "context": null,
-  "question": "\"If X is a continuous random\nvariable with mean μ and\nvariance σ2, then for any positive\nnumber k, P{|X-μ|≥kσ}≤ k2\nThis inequality is known as\nLyapunov's inequality\n(BKhintchine's inequality\nChebyshev's inequality\nramer's inequality",
+  "question": "\"If X is a continuous random variable with mean μ and variance σ2, then for any positive number k, P{|X-μ|≥kσ}≤ 1 k2 This inequality is known as",
   "options": {
-   "A": "",
-   "B": "",
-   "C": "",
-   "D": ""
+   "A": "Lyapunov's inequality",
+   "B": "Khintchine's inequality",
+   "C": "Chebyshev's inequality",
+   "D": "ramer's inequality"
   },
   "answer": "C",
   "answer_text": null,
@@ -449,13 +508,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete",
-   "options_repeat",
    "symbols"
   ],
-  "images": [
-   "images/APSC-APDCL-Assistant-Accounts-Officer-2024-Paper-II-Part-II-Statistics-AAO-APDCL/q017.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -465,7 +520,7 @@
   "paper": "Paper-II-Part-II-Statistics-AAO-APDCL",
   "q_no": 18,
   "context": null,
-  "question": "The marginal distribution of a subset\nof a multivariate normal random\nvector is",
+  "question": "The marginal distribution of a subset of a multivariate normal random vector is",
   "options": {
    "A": "uniformly distributed",
    "B": "exponentially distributed",
@@ -494,7 +549,7 @@
   "paper": "Paper-II-Part-II-Statistics-AAO-APDCL",
   "q_no": 19,
   "context": null,
-  "question": "A random variable X with moment-\ngenerating function\n2 1 et\nMX (t (?) = 3 +\nis distributed with",
+  "question": "A random variable X with moment-generating function 2 1 et MX (t ) = 3 +\nis distributed with",
   "options": {
    "A": "mean = 2/3 and variance = 2/9",
    "B": "mean = |3 and variance = 2/9",
@@ -527,10 +582,10 @@
   "paper": "Paper-II-Part-II-Statistics-AAO-APDCL",
   "q_no": 20,
   "context": null,
-  "question": "Let X =(X1, X2) be a bivariate\nnormal random vector with mean\nvectorμ= and covariance matrix\n∑ = 9 3\n3 4\nThen the marginal distribution of\nX1 is",
+  "question": "Let X =(X1, X2) be a bivariate normal random vector with mean vectorμ= 7 and covariance matrix ∑ = 9 3 3 4\nThen the marginal distribution of X1 is",
   "options": {
    "A": "N (5, 9)",
-   "B": "(BN(5, 7)",
+   "B": "N(5, 7)",
    "C": "CN (7, 9)",
    "D": "N(7, 4)"
   },
@@ -561,7 +616,7 @@
   "paper": "Paper-II-Part-II-Statistics-AAO-APDCL",
   "q_no": 21,
   "context": null,
-  "question": "In a one-way ANOVA, the 'between\ngroup variance' represents",
+  "question": "In a one-way ANOVA, the 'between group variance' represents",
   "options": {
    "A": "variability within each group",
    "B": "variability due to the factor being tested",
@@ -590,12 +645,12 @@
   "paper": "Paper-II-Part-II-Statistics-AAO-APDCL",
   "q_no": 22,
   "context": null,
-  "question": "If we have a sample of size n from\na population of N units, then the\nfinite population correction is\nN - 1$",
+  "question": "If we have a sample of size n from a population of N units, then the finite population correction is",
   "options": {
-   "A": "N n - 1",
-   "B": "N",
-   "C": "N N - n",
-   "D": "n AAO/APDCL/P-II/202-A 27"
+   "A": "N - 1$ N",
+   "B": "n - 1 N",
+   "C": "N",
+   "D": "N - n n"
   },
   "answer": "C",
   "answer_text": null,
@@ -609,7 +664,8 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "symbols"
+   "symbols",
+   "low_confidence"
   ],
   "images": [
    "images/APSC-APDCL-Assistant-Accounts-Officer-2024-Paper-II-Part-II-Statistics-AAO-APDCL/q022.webp"
@@ -623,12 +679,12 @@
   "paper": "Paper-II-Part-II-Statistics-AAO-APDCL",
   "q_no": 23,
   "context": null,
-  "question": "If the observations recorded on five\nsampled items are 3, 4, 5, 6, 7, then\nthe sample variance is",
+  "question": "If the observations recorded on five sampled items are 3, 4, 5, 6, 7, then the sample variance is",
   "options": {
    "A": "1",
    "B": "0",
    "C": "2",
-   "D": "2. 5"
+   "D": "2.5"
   },
   "answer": "D",
   "answer_text": null,
@@ -652,7 +708,7 @@
   "paper": "Paper-II-Part-II-Statistics-AAO-APDCL",
   "q_no": 24,
   "context": null,
-  "question": "The sampling error can be reduced\nby",
+  "question": "The sampling error can be reduced by",
   "options": {
    "A": "applying cross-sectional study",
    "B": "eliminating the errors",
@@ -681,7 +737,7 @@
   "paper": "Paper-II-Part-II-Statistics-AAO-APDCL",
   "q_no": 25,
   "context": null,
-  "question": "Under proportional allocation, the\nsize of the sample from each\nstratum depends on",
+  "question": "Under proportional allocation, the size of the sample from each stratum depends on",
   "options": {
    "A": "total sample size",
    "B": "size of the stratum",
@@ -710,7 +766,7 @@
   "paper": "Paper-II-Part-II-Statistics-AAO-APDCL",
   "q_no": 26,
   "context": null,
-  "question": "Which one of the following non-\nparametric tests is analogous to the\nchi-square test of goodness of fit?",
+  "question": "Which one of the following non-parametric tests is analogous to the chi-square test of goodness of fit?",
   "options": {
    "A": "Mann-Whitney U test",
    "B": "Kolmogorov-Smirnov test",
@@ -739,7 +795,7 @@
   "paper": "Paper-II-Part-II-Statistics-AAO-APDCL",
   "q_no": 27,
   "context": null,
-  "question": "If there are 10 symbols of two types,\nequal in number, then the maximum\npossible number of runs is",
+  "question": "If there are 10 symbols of two types, equal in number, then the maximum possible number of runs is",
   "options": {
    "A": "2",
    "B": "5",
@@ -768,12 +824,12 @@
   "paper": "Paper-II-Part-II-Statistics-AAO-APDCL",
   "q_no": 28,
   "context": null,
-  "question": "Consider a contingency table of\norder (4 x 3). The degrees of freedom\nfor the chi-square statistic will be",
+  "question": "Consider a contingency table of order (4 x 3). The degrees of freedom for the chi-square statistic will be",
   "options": {
    "A": "6",
    "B": "8",
    "C": "9",
-   "D": "D)12"
+   "D": "12"
   },
   "answer": "A",
   "answer_text": null,
@@ -797,12 +853,12 @@
   "paper": "Paper-II-Part-II-Statistics-AAO-APDCL",
   "q_no": 29,
   "context": null,
-  "question": "The ordinary sign test considers the\ndifferences of the observed values\nfrom the hypothesized median in\nterms of\nsigns only\nsigns and magnitude\n)magnitude only\n(DNone of the above",
+  "question": "The ordinary sign test considers the differences of the observed values from the hypothesized median in terms of",
   "options": {
-   "A": "",
-   "B": "",
-   "C": "",
-   "D": ""
+   "A": "signs only",
+   "B": "signs and magnitude",
+   "C": "magnitude only",
+   "D": "None of the above"
   },
   "answer": "A",
   "answer_text": null,
@@ -815,13 +871,8 @@
   "subject": "",
   "topic": "",
   "subtopic": "",
-  "flags": [
-   "options_incomplete",
-   "options_repeat"
-  ],
-  "images": [
-   "images/APSC-APDCL-Assistant-Accounts-Officer-2024-Paper-II-Part-II-Statistics-AAO-APDCL/q029.webp"
-  ],
+  "flags": [],
+  "images": [],
   "in_site": true
  },
  {
@@ -831,12 +882,12 @@
   "paper": "Paper-II-Part-II-Statistics-AAO-APDCL",
   "q_no": 30,
   "context": null,
-  "question": "The sum of the differences between\nthe actual values of Y and its values\nobtained from the fitted regression\nline is always",
+  "question": "The sum of the differences between the actual values of Y and its values obtained from the fitted regression line is always",
   "options": {
    "A": "minimum",
    "B": "positive",
    "C": "zero",
-   "D": "negative AAO/APDCL/P-II/202-A"
+   "D": "negative"
   },
   "answer": "C",
   "answer_text": null,
@@ -860,10 +911,10 @@
   "paper": "Paper-II-Part-II-Statistics-AAO-APDCL",
   "q_no": 31,
   "context": null,
-  "question": "Given x=2y+4 and y= kx+6are\nthe lines of regression of X on Y and\nY on X respectively. If the value of r\nis O.5, then find the value of k.",
+  "question": "Given x=2y+4 and y= kx+6are the lines of regression of X on Y and Y on X respectively. If the value of r is O.5, then find the value of k.",
   "options": {
-   "A": "0. 5",
-   "B": "0. 325",
+   "A": "0.5",
+   "B": "0.325",
    "C": "0·25",
    "D": "D0·125"
   },
@@ -893,12 +944,12 @@
   "paper": "Paper-II-Part-II-Statistics-AAO-APDCL",
   "q_no": 32,
   "context": null,
-  "question": "The significance of the simple\ncorrelation coefficient can be tested\nby applying\nZ-test\nt-test\n(C)$x{2-test\nF-test",
+  "question": "The significance of the simple correlation coefficient can be tested by applying",
   "options": {
-   "A": "",
-   "B": "",
-   "C": "",
-   "D": ""
+   "A": "Z-test",
+   "B": "t-test",
+   "C": "$x{2-test",
+   "D": "F-test"
   },
   "answer": "B",
   "answer_text": null,
@@ -912,13 +963,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete",
-   "options_repeat",
    "symbols"
   ],
-  "images": [
-   "images/APSC-APDCL-Assistant-Accounts-Officer-2024-Paper-II-Part-II-Statistics-AAO-APDCL/q032.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -928,9 +975,9 @@
   "paper": "Paper-II-Part-II-Statistics-AAO-APDCL",
   "q_no": 33,
   "context": null,
-  "question": "If the correlation coefficient between\nX and Y is 0·3, then the value of\nthe correlation coefficient between\n2X and 3Y is",
+  "question": "If the correlation coefficient between X and Y is 0·3, then the value of the correlation coefficient between 2X and 3Y is",
   "options": {
-   "A": "0. 3",
+   "A": "0.3",
    "B": "B0·18",
    "C": "0·15",
    "D": "D0.5"
@@ -957,7 +1004,7 @@
   "paper": "Paper-II-Part-II-Statistics-AAO-APDCL",
   "q_no": 34,
   "context": null,
-  "question": "If the correlation coefficient r= 0,\nthen the two lines of regression",
+  "question": "If the correlation coefficient r= 0, then the two lines of regression",
   "options": {
    "A": "will be coincident",
    "B": "will be parallel to each other",
@@ -978,9 +1025,7 @@
   "flags": [
    "math"
   ],
-  "images": [
-   "images/APSC-APDCL-Assistant-Accounts-Officer-2024-Paper-II-Part-II-Statistics-AAO-APDCL/q034.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -990,7 +1035,7 @@
   "paper": "Paper-II-Part-II-Statistics-AAO-APDCL",
   "q_no": 35,
   "context": null,
-  "question": "If x = 25, y = 120, bxy = 2, then what\nis the value of x when y= 130?",
+  "question": "If x = 25, y = 120, bxy = 2, then what is the value of x when y= 130?",
   "options": {
    "A": "60",
    "B": "45",
@@ -1011,9 +1056,7 @@
   "flags": [
    "math"
   ],
-  "images": [
-   "images/APSC-APDCL-Assistant-Accounts-Officer-2024-Paper-II-Part-II-Statistics-AAO-APDCL/q035.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -1023,9 +1066,9 @@
   "paper": "Paper-II-Part-II-Statistics-AAO-APDCL",
   "q_no": 36,
   "context": null,
-  "question": "For a normal population, the\nprobability of any point falling\noutside the 3o control limits is",
+  "question": "For a normal population, the probability of any point falling outside the 3o control limits is",
   "options": {
-   "A": "0. 00256",
+   "A": "0.00256",
    "B": "0·027",
    "C": "0·0027",
    "D": "0·2700"
@@ -1052,7 +1095,7 @@
   "paper": "Paper-II-Part-II-Statistics-AAO-APDCL",
   "q_no": 37,
   "context": null,
-  "question": "Which of the following is the control\nchart for fraction defective?",
+  "question": "Which of the following is the control chart for fraction defective?",
   "options": {
    "A": "u-chart",
    "B": "p-chart",
@@ -1063,7 +1106,7 @@
   "answer_text": null,
   "answer_note": null,
   "answer_source": "official_provisional_key",
-  "has_visual": false,
+  "has_visual": true,
   "text_source": "ocr",
   "page": 7,
   "series": "A",
@@ -1071,7 +1114,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [],
-  "images": [],
+  "images": [
+   "images/APSC-APDCL-Assistant-Accounts-Officer-2024-Paper-II-Part-II-Statistics-AAO-APDCL/q037.webp"
+  ],
   "in_site": true
  },
  {
@@ -1081,12 +1126,12 @@
   "paper": "Paper-II-Part-II-Statistics-AAO-APDCL",
   "q_no": 38,
   "context": null,
-  "question": "For a given lot size, a single sampling\nplan is completely specified by",
+  "question": "For a given lot size, a single sampling plan is completely specified by",
   "options": {
    "A": "sample size alone",
    "B": "acceptance number alone",
    "C": "Both sample size and acceptance number",
-   "D": "Neither 'sample size nor acceptance number AAO/APDCL/P-II/202-A 29"
+   "D": "Neither 'sample size nor acceptance number"
   },
   "answer": "C",
   "answer_text": null,
@@ -1110,7 +1155,7 @@
   "paper": "Paper-II-Part-II-Statistics-AAO-APDCL",
   "q_no": 39,
   "context": null,
-  "question": "The Sample Registration Scheme\n(SRS) is the main source of\ninformation on",
+  "question": "The Sample Registration Scheme (SRS) is the main source of information on",
   "options": {
    "A": "morbidity rate",
    "B": "mortality rate",
@@ -1139,12 +1184,12 @@
   "paper": "Paper-II-Part-II-Statistics-AAO-APDCL",
   "q_no": 40,
   "context": null,
-  "question": "If we have information on the last\ncensus population, and the number\nof births, deaths and migrations for\na region in a given period, then\npopulation at time t can be estimated\nby using the formula (in usual\nnotations)",
+  "question": "If we have information on the last census population, and the number of births, deaths and migrations for a region in a given period, then population at time t can be estimated by using the formula (in usual notations)",
   "options": {
    "A": "Pt = P + (B− ) + (I − E)",
    "B": "t = P + (B− D) + (E − I)",
-   "C": "t = P {(B−",
-   "D": "+ (I − E)} () t = + |B− | + |I − E|"
+   "C": "t = P {(B− D) + (I − E)}",
+   "D": "t = + |B− | + |I − E|"
   },
   "answer": "A",
   "answer_text": null,
@@ -1171,12 +1216,12 @@
   "paper": "Paper-II-Part-II-Statistics-AAO-APDCL",
   "q_no": 41,
   "context": null,
-  "question": "If lx is the number of persons living\nat age x and Lx is the average size\nof the cohort of lo persons between\nages x and (x + 1), then the relation\nbetween lx and Lx is",
+  "question": "If lx is the number of persons living at age x and Lx is the average size of the cohort of lo persons between ages x and (x + 1), then the relation between lx and Lx is",
   "options": {
-   "A": "L = ×12 +lx",
-   "B": "= 12 1x",
-   "C": "= x+ ¬|ρ",
-   "D": "1 (+ 1) = + 2"
+   "A": "L = ×12 +lx = 12 1x",
+   "B": "= x+ ¬|ρ 1 (+ 1)",
+   "C": "= + 2",
+   "D": "29 [ P.T.O."
   },
   "answer": "C",
   "answer_text": null,
@@ -1191,7 +1236,8 @@
   "subtopic": "",
   "flags": [
    "symbols",
-   "math"
+   "math",
+   "match_unverified"
   ],
   "images": [
    "images/APSC-APDCL-Assistant-Accounts-Officer-2024-Paper-II-Part-II-Statistics-AAO-APDCL/q041.webp"
@@ -1205,13 +1251,8 @@
   "paper": "Paper-II-Part-II-Statistics-AAO-APDCL",
   "q_no": 42,
   "context": null,
-  "question": "If Laspeyres' price index is 324 and\nPaasche's price index is 144, then\nFisher's ideal index is\n468\n108",
-  "options": {
-   "A": "",
-   "B": "",
-   "C": "",
-   "D": ""
-  },
+  "question": "If Laspeyres' price index is 324 and Paasche's price index is 144, then Fisher's ideal index is\n(A) 468\nC) 108",
+  "options": {},
   "answer": "B",
   "answer_text": null,
   "answer_note": null,
@@ -1224,8 +1265,7 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete",
-   "options_repeat"
+   "options_incomplete"
   ],
   "images": [
    "images/APSC-APDCL-Assistant-Accounts-Officer-2024-Paper-II-Part-II-Statistics-AAO-APDCL/q042.webp"
@@ -1268,12 +1308,12 @@
   "paper": "Paper-II-Part-II-Statistics-AAO-APDCL",
   "q_no": 44,
   "context": null,
-  "question": "A family spends on food, housing\nand clothing in the ratio 5 : 3 : 2. If\nit experiences the rise in prices of\nthese heads by 40%, 30% and 20%\nrespectively, then the family budget\nwill be increased by",
+  "question": "A family spends on food, housing and clothing in the ratio 5 : 3 : 2. If it experiences the rise in prices of these heads by 40%, 30% and 20% respectively, then the family budget will be increased by",
   "options": {
    "A": "30%",
    "B": "33%",
    "C": "27%",
-   "D": "None of the above AAO/APDCL/P-II/202-A 30"
+   "D": "None of the above"
   },
   "answer": "B",
   "answer_text": null,
@@ -1297,12 +1337,12 @@
   "paper": "Paper-II-Part-II-Statistics-AAO-APDCL",
   "q_no": 45,
   "context": null,
-  "question": "Which of the following is not correct\nabout a Randomized Block Design\n(RBD)?",
+  "question": "Which of the following is not correct about a Randomized Block Design (RBD)?\n(A) Every block is randomized separately\n(B) Every treatment must appear at least once in every block\n(C) Blocks are used to remove the effects of another factor (not of interest) from the comparison of levels of the primary factor\n(D) Blocks should contain experi-mental units that are as different as possible from each other\n4.Which of the following is a contrast?",
   "options": {
-   "A": "Every block is randomized separately 31 + T2 -33 + T4 (1 +2T2 − 2T3 + 4 1 32 T3 + 34 (1 + T2 + T3 − T4",
-   "B": "Every treatment must appear at least once in every block",
-   "C": "Blocks are used to remove the effects of another factor (not of interest) from the comparison of levels of the primary factor",
-   "D": "Blocks should contain experi- mental units that are as different as possible from each other 4. Which of the following is a contrast?"
+   "A": "31 + T2 -33 + T4",
+   "B": "1 +2T2 − 2T3 + 4",
+   "C": "1 32 T3 + 34",
+   "D": "1 + T2 + T3 − T4"
   },
   "answer": "D",
   "answer_text": null,
@@ -1318,9 +1358,7 @@
   "flags": [
    "symbols"
   ],
-  "images": [
-   "images/APSC-APDCL-Assistant-Accounts-Officer-2024-Paper-II-Part-II-Statistics-AAO-APDCL/q045.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -1330,7 +1368,7 @@
   "paper": "Paper-II-Part-II-Statistics-AAO-APDCL",
   "q_no": 47,
   "context": null,
-  "question": "In an RBD, having 5 treatments and\n4 blocks, a treatment is added. The\nsubsequent increase in error d.f.\nwill be",
+  "question": "In an RBD, having 5 treatments and 4 blocks, a treatment is added. The subsequent increase in error d.f. will be",
   "options": {
    "A": "4",
    "B": "3",
@@ -1359,13 +1397,8 @@
   "paper": "Paper-II-Part-II-Statistics-AAO-APDCL",
   "q_no": 48,
   "context": null,
-  "question": "In a 5×5 Latin square with one\nmissing value, the totals of the row,\ncolumn and treatment having one\nmissing observation are 25, 40 and\n35 respectively, and the total of all\nthe available observations is 100.\nThe estimate of the missing value is\n15\n25",
-  "options": {
-   "A": "",
-   "B": "",
-   "C": "",
-   "D": ""
-  },
+  "question": "In a 5×5 Latin square with one missing value, the totals of the row, column and treatment having one missing observation are 25, 40 and 35 respectively, and the total of all the available observations is 100. The estimate of the missing value is\n(A) 15\nC) 25",
+  "options": {},
   "answer": "C",
   "answer_text": null,
   "answer_note": null,
@@ -1378,8 +1411,7 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete",
-   "options_repeat"
+   "options_incomplete"
   ],
   "images": [
    "images/APSC-APDCL-Assistant-Accounts-Officer-2024-Paper-II-Part-II-Statistics-AAO-APDCL/q048.webp"
@@ -1393,12 +1425,12 @@
   "paper": "Paper-II-Part-II-Statistics-AAO-APDCL",
   "q_no": 49,
   "context": null,
-  "question": "Local control is a device to maintain\nhomogeneity among blocks\nhomogeneity within blocks\nBoth\tand\n(Neither nor",
+  "question": "Local control is a device to maintain",
   "options": {
-   "A": "",
-   "B": "",
-   "C": "",
-   "D": ""
+   "A": "homogeneity among blocks",
+   "B": "homogeneity within blocks",
+   "C": "Both (A) and (B)",
+   "D": "Neither (A) nor (B)"
   },
   "answer": "B",
   "answer_text": null,
@@ -1411,13 +1443,8 @@
   "subject": "",
   "topic": "",
   "subtopic": "",
-  "flags": [
-   "options_incomplete",
-   "options_repeat"
-  ],
-  "images": [
-   "images/APSC-APDCL-Assistant-Accounts-Officer-2024-Paper-II-Part-II-Statistics-AAO-APDCL/q049.webp"
-  ],
+  "flags": [],
+  "images": [],
   "in_site": true
  },
  {
@@ -1427,12 +1454,12 @@
   "paper": "Paper-II-Part-II-Statistics-AAO-APDCL",
   "q_no": 50,
   "context": null,
-  "question": "The elements of the control block in\na confounded 24-experiment are\n(1), bc, acd, abd. Then the\nconfounding subgroup is\n()[I, ABD, ACD, BC]\n([I, ABC, ABD, CD]\n([I, ACD, BCD, AB]\n(D[I, ABC, BCD, AD]\nAAO/APDCL/P-II/202-A\t31",
+  "question": "The elements of the control block in a confounded 24-experiment are (1), bc, acd, abd. Then the confounding subgroup is",
   "options": {
-   "A": "",
-   "B": "",
-   "C": "",
-   "D": ""
+   "A": "[I, ABD, ACD, BC]",
+   "B": "[I, ABC, ABD, CD]",
+   "C": "[I, ACD, BCD, AB]",
+   "D": "[I, ABC, BCD, AD]"
   },
   "answer": "D",
   "answer_text": null,
@@ -1445,13 +1472,8 @@
   "subject": "",
   "topic": "",
   "subtopic": "",
-  "flags": [
-   "options_incomplete",
-   "options_repeat"
-  ],
-  "images": [
-   "images/APSC-APDCL-Assistant-Accounts-Officer-2024-Paper-II-Part-II-Statistics-AAO-APDCL/q050.webp"
-  ],
+  "flags": [],
+  "images": [],
   "in_site": true
  },
  {
@@ -1461,12 +1483,12 @@
   "paper": "Paper-II-Part-II-Statistics-AAO-APDCL",
   "q_no": 51,
   "context": null,
-  "question": "In a Linear Programming Problem\n(LPP), the feasible region is\n()the set of all possible solutions\nthe area under the objective\nfunction curve\n)the set of solutions that satisfy\nall constraints\nthe region where the objective\nfunction equals zero",
+  "question": "In a Linear Programming Problem (LPP), the feasible region is",
   "options": {
-   "A": "",
-   "B": "",
-   "C": "",
-   "D": ""
+   "A": "the set of all possible solutions",
+   "B": "the area under the objective function curve",
+   "C": "the set of solutions that satisfy all constraints",
+   "D": "the region where the objective function equals zero"
   },
   "answer": "C",
   "answer_text": null,
@@ -1479,13 +1501,8 @@
   "subject": "",
   "topic": "",
   "subtopic": "",
-  "flags": [
-   "options_incomplete",
-   "options_repeat"
-  ],
-  "images": [
-   "images/APSC-APDCL-Assistant-Accounts-Officer-2024-Paper-II-Part-II-Statistics-AAO-APDCL/q051.webp"
-  ],
+  "flags": [],
+  "images": [],
   "in_site": true
  },
  {
@@ -1495,7 +1512,7 @@
   "paper": "Paper-II-Part-II-Statistics-AAO-APDCL",
   "q_no": 52,
   "context": null,
-  "question": "Which of the following statements\nare false?\nI. A linear system with more\nequations than unknowns is\nalways inconsistent.\nII. A linear system with more\nunknownsthanequations\nalways has infinitely many\nsolutions.\nIII. Every linear system has either\n0, 1 or infinitely many solutions.",
+  "question": "Which of the following statements are false?\nI. A linear system with more equations than unknowns is always inconsistent.\nII. A linear system with more unknownsthanequations always has infinitely many solutions.\nIII. Every linear system has either 0, 1 or infinitely many solutions.",
   "options": {
    "A": "I and II",
    "B": "I and III",
@@ -1524,7 +1541,7 @@
   "paper": "Paper-II-Part-II-Statistics-AAO-APDCL",
   "q_no": 53,
   "context": null,
-  "question": "The correct statement regarding the\ndual problem in an LPP is",
+  "question": "The correct statement regarding the dual problem in an LPP is",
   "options": {
    "A": "the dual of the dual problem is the primal problem",
    "B": "the dual problem always has a greater objective function value than the primal problem",
@@ -1553,7 +1570,7 @@
   "paper": "Paper-II-Part-II-Statistics-AAO-APDCL",
   "q_no": 54,
   "context": null,
-  "question": "An objective function in a general\nLPP is a",
+  "question": "An objective function in a general LPP is a",
   "options": {
    "A": "constant function",
    "B": "linear function",
@@ -1582,12 +1599,12 @@
   "paper": "Paper-II-Part-II-Statistics-AAO-APDCL",
   "q_no": 55,
   "context": null,
-  "question": "The range of Bernoulli random\nvariable is",
+  "question": "The range of Bernoulli random variable is",
   "options": {
    "A": "the set of real numbers",
    "B": "the set of integers",
-   "C": "{0, 1}",
-   "D": "the set of positive integers AAO/APDCL/P-II/202-A"
+   "C": "0, 1}",
+   "D": "the set of positive integers"
   },
   "answer": "C",
   "answer_text": null,
@@ -1603,9 +1620,7 @@
   "flags": [
    "symbols"
   ],
-  "images": [
-   "images/APSC-APDCL-Assistant-Accounts-Officer-2024-Paper-II-Part-II-Statistics-AAO-APDCL/q055.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -1615,10 +1630,10 @@
   "paper": "Paper-II-Part-II-Statistics-AAO-APDCL",
   "q_no": 56,
   "context": null,
-  "question": "The ratio of 'between sample\nvariance' and within sample\nvariance' follows",
+  "question": "The ratio of 'between sample variance' and within sample variance' follows",
   "options": {
    "A": "Z-distribution",
-   "B": "(χ2-distribution",
+   "B": "χ2-distribution",
    "C": "t-distribution",
    "D": "F-distribution"
   },
@@ -1636,9 +1651,7 @@
   "flags": [
    "symbols"
   ],
-  "images": [
-   "images/APSC-APDCL-Assistant-Accounts-Officer-2024-Paper-II-Part-II-Statistics-AAO-APDCL/q056.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -1648,13 +1661,8 @@
   "paper": "Paper-II-Part-II-Statistics-AAO-APDCL",
   "q_no": 57,
   "context": null,
-  "question": "A random sample of size 20 from a\nnormal population has mean 42\nand variance 25. What would be the\ndegrees of freedom for χ2?\n24\n19\n7",
-  "options": {
-   "A": "",
-   "B": "",
-   "C": "",
-   "D": ""
-  },
+  "question": "A random sample of size 20 from a normal population has mean 42 and variance 25. What would be the degrees of freedom for χ2?\nA) 24\n) 19\n(D) 7",
+  "options": {},
   "answer": "C",
   "answer_text": null,
   "answer_note": null,
@@ -1668,7 +1676,6 @@
   "subtopic": "",
   "flags": [
    "options_incomplete",
-   "options_repeat",
    "symbols"
   ],
   "images": [
@@ -1683,12 +1690,12 @@
   "paper": "Paper-II-Part-II-Statistics-AAO-APDCL",
   "q_no": 58,
   "context": null,
-  "question": "The mean difference between 9 paired\nobservations is 15·0 and the\nstandard deviation is 5·0. The value\nof the statistic t is",
+  "question": "The mean difference between 9 paired observations is 15·0 and the standard deviation is 5·0. The value of the statistic t is",
   "options": {
    "A": "27",
    "B": "9",
    "C": "3",
-   "D": "D0"
+   "D": "0"
   },
   "answer": "B",
   "answer_text": null,
@@ -1712,12 +1719,12 @@
   "paper": "Paper-II-Part-II-Statistics-AAO-APDCL",
   "q_no": 59,
   "context": null,
-  "question": "The variate F (with usual notations)\nis defined as\n$x {1$\nF =\n$x2/v2\nS 2$\n=\nZS\n(F = e2z\n(D)All of the above",
+  "question": "The variate F (with usual notations) is defined as $x {1$",
   "options": {
-   "A": "",
-   "B": "",
-   "C": "",
-   "D": ""
+   "A": "F = $x2/v2 = S 2$",
+   "B": "ZS",
+   "C": "F = e2z",
+   "D": "All of the above"
   },
   "answer": "D",
   "answer_text": null,
@@ -1731,10 +1738,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete",
-   "options_repeat",
    "symbols",
-   "math"
+   "math",
+   "low_confidence"
   ],
   "images": [
    "images/APSC-APDCL-Assistant-Accounts-Officer-2024-Paper-II-Part-II-Statistics-AAO-APDCL/q059.webp"
@@ -1748,7 +1754,7 @@
   "paper": "Paper-II-Part-II-Statistics-AAO-APDCL",
   "q_no": 60,
   "context": null,
-  "question": "An experimenter measured the IQ of\n30 children. He then ordered the\ndata and ranked the children from\n30 (most intelligent) to 1 (least\nintelligent), thus creating a new\nvariable. The new data set would be\nof type",
+  "question": "An experimenter measured the IQ of 30 children. He then ordered the data and ranked the children from 30 (most intelligent) to 1 (least intelligent), thus creating a new variable. The new data set would be of type",
   "options": {
    "A": "nominal data",
    "B": "ordinal data",
@@ -1777,12 +1783,12 @@
   "paper": "Paper-II-Part-II-Statistics-AAO-APDCL",
   "q_no": 61,
   "context": null,
-  "question": "If a moderately skewed distribution\nhas mean 30 and mode 36, then the\nmedian of the distribution is\n30\t28\n32\t34",
+  "question": "If a moderately skewed distribution has mean 30 and mode 36, then the median of the distribution is",
   "options": {
-   "A": "",
-   "B": "",
-   "C": "",
-   "D": ""
+   "A": "30",
+   "B": "28",
+   "C": "32",
+   "D": "34"
   },
   "answer": "C",
   "answer_text": null,
@@ -1795,13 +1801,8 @@
   "subject": "",
   "topic": "",
   "subtopic": "",
-  "flags": [
-   "options_incomplete",
-   "options_repeat"
-  ],
-  "images": [
-   "images/APSC-APDCL-Assistant-Accounts-Officer-2024-Paper-II-Part-II-Statistics-AAO-APDCL/q061.webp"
-  ],
+  "flags": [],
+  "images": [],
   "in_site": true
  },
  {
@@ -1811,11 +1812,11 @@
   "paper": "Paper-II-Part-II-Statistics-AAO-APDCL",
   "q_no": 62,
   "context": null,
-  "question": "Let\nf (x,y)= 1, -x<y<x,0< x< 1\n= 0, otherwise\nThen the marginal density function\nof X is",
+  "question": "Let f (x,y)= 1, -x<y<x,0< x< 1 = 0, otherwise Then the marginal density function of X is",
   "options": {
    "A": "2x",
    "B": "1",
-   "C": "x",
+   "C": "1 x",
    "D": "2y"
   },
   "answer": "A",
@@ -1832,9 +1833,7 @@
   "flags": [
    "math"
   ],
-  "images": [
-   "images/APSC-APDCL-Assistant-Accounts-Officer-2024-Paper-II-Part-II-Statistics-AAO-APDCL/q062.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -1844,12 +1843,12 @@
   "paper": "Paper-II-Part-II-Statistics-AAO-APDCL",
   "q_no": 63,
   "context": null,
-  "question": "If n1 = n2 =n, then the degrees of\nfreedom to test for the difference of\nmeans of two samples of sizes n1\nand n2 respectively is",
+  "question": "If n1 = n2 =n, then the degrees of freedom to test for the difference of means of two samples of sizes n1 and n2 respectively is",
   "options": {
    "A": "n1+n_{2-2",
    "B": "1}+}_{2}+2",
    "C": "2n-2",
-   "D": "2- 1 AAO/APDCL/P-II/202-A"
+   "D": "2- 1"
   },
   "answer": "C",
   "answer_text": null,
@@ -1864,7 +1863,8 @@
   "subtopic": "",
   "flags": [
    "symbols",
-   "math"
+   "math",
+   "low_confidence"
   ],
   "images": [
    "images/APSC-APDCL-Assistant-Accounts-Officer-2024-Paper-II-Part-II-Statistics-AAO-APDCL/q063.webp"
@@ -1878,7 +1878,7 @@
   "paper": "Paper-II-Part-II-Statistics-AAO-APDCL",
   "q_no": 64,
   "context": null,
-  "question": "The relation between the statistics t\nand F is",
+  "question": "The relation between the statistics t and F is",
   "options": {
    "A": "tn = F(1, n)",
    "B": "t2 = F(1, n)",
@@ -1898,7 +1898,8 @@
   "subtopic": "",
   "flags": [
    "symbols",
-   "math"
+   "math",
+   "low_confidence"
   ],
   "images": [
    "images/APSC-APDCL-Assistant-Accounts-Officer-2024-Paper-II-Part-II-Statistics-AAO-APDCL/q064.webp"
@@ -1912,7 +1913,7 @@
   "paper": "Paper-II-Part-II-Statistics-AAO-APDCL",
   "q_no": 65,
   "context": null,
-  "question": "The distributions possessing the\n'lack of memory' property are",
+  "question": "The distributions possessing the 'lack of memory' property are",
   "options": {
    "A": "gamma distribution and beta distribution",
    "B": "geometric distribution and hypergeometric distribution",
@@ -1941,7 +1942,7 @@
   "paper": "Paper-II-Part-II-Statistics-AAO-APDCL",
   "q_no": 66,
   "context": null,
-  "question": "The number of all possible samples\nof size 2 that can be drawn from a\npopulation of 4 units by SRSWR is",
+  "question": "The number of all possible samples of size 2 that can be drawn from a population of 4 units by SRSWR is",
   "options": {
    "A": "16",
    "B": "B12",
@@ -1970,7 +1971,7 @@
   "paper": "Paper-II-Part-II-Statistics-AAO-APDCL",
   "q_no": 67,
   "context": null,
-  "question": "The total number of ways in which\n3 balls can be arranged in 2 cells is",
+  "question": "The total number of ways in which 3 balls can be arranged in 2 cells is",
   "options": {
    "A": "8",
    "B": "9",
@@ -1999,7 +2000,7 @@
   "paper": "Paper-II-Part-II-Statistics-AAO-APDCL",
   "q_no": 68,
   "context": null,
-  "question": "A committee of 5 members is to be\nformed from a group of 7 men and\n4 women. The probability that the\ncommittee will have exactly 3 men\nand 2 women is",
+  "question": "A committee of 5 members is to be formed from a group of 7 men and 4 women. The probability that the committee will have exactly 3 men and 2 women is",
   "options": {
    "A": "315",
    "B": "35",
@@ -2028,12 +2029,12 @@
   "paper": "Paper-II-Part-II-Statistics-AAO-APDCL",
   "q_no": 69,
   "context": null,
-  "question": "For an exponential distribution with\nprobability density function\n1 e-x/2\n$f (x) =\t, x ≥ 0\nthe mean and variance are",
+  "question": "For an exponential distribution with probability density function 1 e-x/2 $f (x) = , x ≥ 0\nthe mean and variance are",
   "options": {
-   "A": "2",
+   "A": "1 2",
    "B": "2, 1)",
    "C": "1 1 2 4",
-   "D": "(2,4)"
+   "D": "2,4)"
   },
   "answer": "D",
   "answer_text": null,
@@ -2050,9 +2051,7 @@
    "symbols",
    "math"
   ],
-  "images": [
-   "images/APSC-APDCL-Assistant-Accounts-Officer-2024-Paper-II-Part-II-Statistics-AAO-APDCL/q069.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -2062,12 +2061,12 @@
   "paper": "Paper-II-Part-II-Statistics-AAO-APDCL",
   "q_no": 70,
   "context": null,
-  "question": "For normal distribution, the ratio of\nquartile deviation, mean deviation\nand standard deviation is",
+  "question": "For normal distribution, the ratio of quartile deviation, mean deviation and standard deviation is",
   "options": {
    "A": "10:15:12",
    "B": "10:12:15",
    "C": "12:10:15",
-   "D": "D15:12:10 AAO/APDCL/P-II/202-A 34"
+   "D": "D15:12:10"
   },
   "answer": "B",
   "answer_text": null,
@@ -2091,12 +2090,12 @@
   "paper": "Paper-II-Part-II-Statistics-AAO-APDCL",
   "q_no": 71,
   "context": null,
-  "question": "The family of parametric distributions,\nin which the mean is always less\nthan its variance, is\n(APoisson distribution\n()binomial distribution\nnegative binomial distribution\ngeometric distribution",
+  "question": "The family of parametric distributions, in which the mean is always less than its variance, is",
   "options": {
-   "A": "",
-   "B": "",
-   "C": "",
-   "D": ""
+   "A": "Poisson distribution",
+   "B": "binomial distribution",
+   "C": "negative binomial distribution",
+   "D": "geometric distribution"
   },
   "answer": "C",
   "answer_text": null,
@@ -2109,13 +2108,8 @@
   "subject": "",
   "topic": "",
   "subtopic": "",
-  "flags": [
-   "options_incomplete",
-   "options_repeat"
-  ],
-  "images": [
-   "images/APSC-APDCL-Assistant-Accounts-Officer-2024-Paper-II-Part-II-Statistics-AAO-APDCL/q071.webp"
-  ],
+  "flags": [],
+  "images": [],
   "in_site": true
  },
  {
@@ -2125,7 +2119,7 @@
   "paper": "Paper-II-Part-II-Statistics-AAO-APDCL",
   "q_no": 72,
   "context": null,
-  "question": "A box contains 4 green and 3 white\nballs. Two balls are drawn succes-\nsively. What is the probability that\nthe second selected ball is white\ngiven that the first ball is green?",
+  "question": "A box contains 4 green and 3 white balls. Two balls are drawn succes-sively. What is the probability that the second selected ball is white given that the first ball is green?",
   "options": {
    "A": "1",
    "B": "3|",
@@ -2154,7 +2148,7 @@
   "paper": "Paper-II-Part-II-Statistics-AAO-APDCL",
   "q_no": 73,
   "context": null,
-  "question": "To which component of the time\nseries is the term 'recession'\nattached?",
+  "question": "To which component of the time series is the term 'recession' attached?",
   "options": {
    "A": "Trend",
    "B": "Seasonal",
@@ -2183,7 +2177,7 @@
   "paper": "Paper-II-Part-II-Statistics-AAO-APDCL",
   "q_no": 74,
   "context": null,
-  "question": "The death rate of babies under\none month of age is called",
+  "question": "The death rate of babies under one month of age is called",
   "options": {
    "A": "neonatal mortality rate",
    "B": "infant mortality rate",
@@ -2212,12 +2206,12 @@
   "paper": "Paper-II-Part-II-Statistics-AAO-APDCL",
   "q_no": 75,
   "context": null,
-  "question": "A life table is also called\nsurvival table\nmortality table\nlife expectancy table\nlife history table",
+  "question": "A life table is also called",
   "options": {
-   "A": "",
-   "B": "",
-   "C": "",
-   "D": ""
+   "A": "survival table",
+   "B": "mortality table",
+   "C": "life expectancy table",
+   "D": "life history table"
   },
   "answer": "B",
   "answer_text": null,
@@ -2230,13 +2224,8 @@
   "subject": "",
   "topic": "",
   "subtopic": "",
-  "flags": [
-   "options_incomplete",
-   "options_repeat"
-  ],
-  "images": [
-   "images/APSC-APDCL-Assistant-Accounts-Officer-2024-Paper-II-Part-II-Statistics-AAO-APDCL/q075.webp"
-  ],
+  "flags": [],
+  "images": [],
   "in_site": true
  },
  {
@@ -2246,7 +2235,7 @@
   "paper": "Paper-II-Part-II-Statistics-AAO-APDCL",
   "q_no": 76,
   "context": null,
-  "question": "Standardized death rates are\nparticularly useful for",
+  "question": "Standardized death rates are particularly useful for",
   "options": {
    "A": "comparing the death rates in males and females",
    "B": "presenting the actual mortality situation of a place",
@@ -2275,11 +2264,11 @@
   "paper": "Paper-II-Part-II-Statistics-AAO-APDCL",
   "q_no": 77,
   "context": null,
-  "question": "If the total fertility rate (TFR) is\n2250 per thousand for a population\nand the proportion of female births\nis 46·2%, then the gross reproduc-\ntion rate (GRR) is",
+  "question": "If the total fertility rate (TFR) is 2250 per thousand for a population and the proportion of female births is 46·2%, then the gross reproduction rate (GRR) is",
   "options": {
    "A": "1·039",
    "B": "10-39",
-   "C": "103. 9",
+   "C": "103.9",
    "D": "1039.5"
   },
   "answer": "A",
@@ -2304,12 +2293,12 @@
   "paper": "Paper-II-Part-II-Statistics-AAO-APDCL",
   "q_no": 78,
   "context": null,
-  "question": "Consumer price index number is\nconstructed for",
+  "question": "Consumer price index number is constructed for",
   "options": {
    "A": "the higher income group only",
    "B": "factory workers only",
    "C": "all people",
-   "D": "a well-defined section of people AAO/APDCL/P-II/202-A"
+   "D": "a well-defined section of people"
   },
   "answer": "D",
   "answer_text": null,
@@ -2333,7 +2322,7 @@
   "paper": "Paper-II-Part-II-Statistics-AAO-APDCL",
   "q_no": 79,
   "context": null,
-  "question": "The probability of accepting a\nlot with fraction defective Pt is\nknown as",
+  "question": "The probability of accepting a lot with fraction defective Pt is known as",
   "options": {
    "A": "type I error",
    "B": "producer's risk",
@@ -2362,7 +2351,7 @@
   "paper": "Paper-II-Part-II-Statistics-AAO-APDCL",
   "q_no": 80,
   "context": null,
-  "question": "The moving average method of fitting\ntrend, in a time series data,\nremoves the effect of",
+  "question": "The moving average method of fitting trend, in a time series data, removes the effect of",
   "options": {
    "A": "long-term movements",
    "B": "short-term movements",
@@ -2391,7 +2380,7 @@
   "paper": "Paper-II-Part-II-Statistics-AAO-APDCL",
   "q_no": 81,
   "context": null,
-  "question": "Simpson's 3rd rule is based on the\napproximation of the integrand by",
+  "question": "Simpson's 3rd rule is based on the approximation of the integrand by",
   "options": {
    "A": "a straight line",
    "B": "a quadratic polynomial",
@@ -2420,7 +2409,7 @@
   "paper": "Paper-II-Part-II-Statistics-AAO-APDCL",
   "q_no": 82,
   "context": null,
-  "question": "The relation between the operators\n, Δ and E is",
+  "question": "The relation between the operators , Δ and E is",
   "options": {
    "A": "+E≡ E+≡Δ+E",
    "B": "/E ≡ E/ ≡ E/∆",
@@ -2442,9 +2431,7 @@
    "symbols",
    "math"
   ],
-  "images": [
-   "images/APSC-APDCL-Assistant-Accounts-Officer-2024-Paper-II-Part-II-Statistics-AAO-APDCL/q082.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -2454,7 +2441,7 @@
   "paper": "Paper-II-Part-II-Statistics-AAO-APDCL",
   "q_no": 83,
   "context": null,
-  "question": "Reduction in the size of a test results\nin",
+  "question": "Reduction in the size of a test results in",
   "options": {
    "A": "decrease in its power",
    "B": "increase in its power",
@@ -2483,13 +2470,8 @@
   "paper": "Paper-II-Part-II-Statistics-AAO-APDCL",
   "q_no": 84,
   "context": null,
-  "question": "If lx represents the number of\npeople living at age x, then find lx\nfor x = 22 using the data given\nbelow :\nx 10 15 20 25\nlx 42 34 25 18\n22",
-  "options": {
-   "A": "",
-   "B": "",
-   "C": "",
-   "D": ""
-  },
+  "question": "If lx represents the number of people living at age x, then find lx for x = 22 using the data given below : x 10 15 20 25 lx 42 34 25 18\n(A) 22",
+  "options": {},
   "answer": "C",
   "answer_text": null,
   "answer_note": null,
@@ -2503,7 +2485,6 @@
   "subtopic": "",
   "flags": [
    "options_incomplete",
-   "options_repeat",
    "math"
   ],
   "images": [
@@ -2518,12 +2499,12 @@
   "paper": "Paper-II-Part-II-Statistics-AAO-APDCL",
   "q_no": 85,
   "context": null,
-  "question": "If X ~ N(0, 2) and Y ~ N(0, 3), then\nX-Y follows",
+  "question": "If X ~ N(0, 2) and Y ~ N(0, 3), then X-Y follows",
   "options": {
    "A": "N(O, 3)",
    "B": "N (0, 1)",
    "C": "N(0, 2)",
-   "D": "(N(0, 5) AAO/APDCL/P-II/202-A 36"
+   "D": "N(0, 5)"
   },
   "answer": "A",
   "answer_text": null,
@@ -2536,8 +2517,12 @@
   "subject": "",
   "topic": "",
   "subtopic": "",
-  "flags": [],
-  "images": [],
+  "flags": [
+   "low_confidence"
+  ],
+  "images": [
+   "images/APSC-APDCL-Assistant-Accounts-Officer-2024-Paper-II-Part-II-Statistics-AAO-APDCL/q085.webp"
+  ],
   "in_site": true
  },
  {
@@ -2547,7 +2532,7 @@
   "paper": "Paper-II-Part-II-Statistics-AAO-APDCL",
   "q_no": 86,
   "context": null,
-  "question": "If for a binomial distribution B(n, p),\nmean = 4 and variance = 4 /3, then\nP(X ≥ 5) is equal to",
+  "question": "If for a binomial distribution B(n, p), mean = 4 and variance = 4 /3, then P(X ≥ 5) is equal to",
   "options": {
    "A": "210 1 (2 5",
    "B": "3 (3)",
@@ -2568,9 +2553,7 @@
   "flags": [
    "math"
   ],
-  "images": [
-   "images/APSC-APDCL-Assistant-Accounts-Officer-2024-Paper-II-Part-II-Statistics-AAO-APDCL/q086.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -2580,12 +2563,12 @@
   "paper": "Paper-II-Part-II-Statistics-AAO-APDCL",
   "q_no": 87,
   "context": null,
-  "question": "Variance of x under random\nsampling, proportional allocation\nand optimum allocation hold the\ncorrect inequality as (in usual\nnotations)",
+  "question": "Variance of x under random sampling, proportional allocation and optimum allocation hold the correct inequality as (in usual notations)",
   "options": {
    "A": "Vran (x) ≤ rop (x) ≤ Vopt (x)",
-   "B": "ran (x) ≥ rp",
-   "C": "≥ opt (x)",
-   "D": "(ran (x) ≤ pt (x) ≤ rop (x) an ≥ t ≥ ro"
+   "B": "ran (x) ≥ rp () ≥ opt (x)",
+   "C": "ran (x) ≤ pt (x) ≤ rop (x)",
+   "D": "an () ≥ t () ≥ ro ()"
   },
   "answer": "B",
   "answer_text": null,
@@ -2598,8 +2581,12 @@
   "subject": "",
   "topic": "",
   "subtopic": "",
-  "flags": [],
-  "images": [],
+  "flags": [
+   "low_confidence"
+  ],
+  "images": [
+   "images/APSC-APDCL-Assistant-Accounts-Officer-2024-Paper-II-Part-II-Statistics-AAO-APDCL/q087.webp"
+  ],
   "in_site": true
  },
  {
@@ -2609,7 +2596,7 @@
   "paper": "Paper-II-Part-II-Statistics-AAO-APDCL",
   "q_no": 88,
   "context": null,
-  "question": "4 x+2\nIf A=\tis symmetric,\n2x-3 +1\nthen the value of x is",
+  "question": "If A= 4 x+2 2x-3 +1 is symmetric, then the value of x is",
   "options": {
    "A": "2",
    "B": "3",
@@ -2630,9 +2617,7 @@
   "flags": [
    "math"
   ],
-  "images": [
-   "images/APSC-APDCL-Assistant-Accounts-Officer-2024-Paper-II-Part-II-Statistics-AAO-APDCL/q088.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -2642,12 +2627,12 @@
   "paper": "Paper-II-Part-II-Statistics-AAO-APDCL",
   "q_no": 89,
   "context": null,
-  "question": "The square matrix P is nilpotent if",
+  "question": "The square matrix P is nilpotent if\n(A) pm = I",
   "options": {
-   "A": "pm = I",
-   "B": "pm = 0",
-   "C": "Pm = P",
-   "D": "None of the above (where m is any positive integer)"
+   "A": "pm = 0",
+   "B": "Pm = P",
+   "C": "None of the above",
+   "D": "where m is any positive integer)"
   },
   "answer": "B",
   "answer_text": null,
@@ -2663,9 +2648,7 @@
   "flags": [
    "math"
   ],
-  "images": [
-   "images/APSC-APDCL-Assistant-Accounts-Officer-2024-Paper-II-Part-II-Statistics-AAO-APDCL/q089.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -2675,12 +2658,12 @@
   "paper": "Paper-II-Part-II-Statistics-AAO-APDCL",
   "q_no": 90,
   "context": null,
-  "question": "If PT is a transpose of a square\nmatrix P, then",
+  "question": "If PT is a transpose of a square matrix P, then",
   "options": {
    "A": "|T |= 1 |P|",
-   "B": "|P T",
-   "C": "= −|P",
-   "D": "|T |= |P| (PT =| P |2"
+   "B": "|P T | = −|P |",
+   "C": "|T |= |P|",
+   "D": "PT =| P |2"
   },
   "answer": "C",
   "answer_text": null,
@@ -2695,7 +2678,8 @@
   "subtopic": "",
   "flags": [
    "symbols",
-   "math"
+   "math",
+   "low_confidence"
   ],
   "images": [
    "images/APSC-APDCL-Assistant-Accounts-Officer-2024-Paper-II-Part-II-Statistics-AAO-APDCL/q090.webp"
@@ -2709,12 +2693,12 @@
   "paper": "Paper-II-Part-II-Statistics-AAO-APDCL",
   "q_no": 91,
   "context": null,
-  "question": "The value of the determinant\n0 c b\n-c 0 a\n-b -a 0\nis",
+  "question": "The value of the determinant 0 c b -c 0 a -b -a 0\nis",
   "options": {
    "A": "0",
    "B": "bc",
    "C": "abc",
-   "D": "1 AAO/APDCL/P-II/202-A"
+   "D": "1"
   },
   "answer": "A",
   "answer_text": null,
@@ -2738,7 +2722,7 @@
   "paper": "Paper-II-Part-II-Statistics-AAO-APDCL",
   "q_no": 92,
   "context": null,
-  "question": "If for two attributes A and B, the\nrelation (AB)= (A)(B) (A)(B)\nholds, then\nN\nthe attributes are",
+  "question": "If for two attributes A and B, the relation (AB)= (A)(B) holds, then N the attributes are",
   "options": {
    "A": "independent",
    "B": "positively associated",
@@ -2759,9 +2743,7 @@
   "flags": [
    "math"
   ],
-  "images": [
-   "images/APSC-APDCL-Assistant-Accounts-Officer-2024-Paper-II-Part-II-Statistics-AAO-APDCL/q092.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -2771,12 +2753,12 @@
   "paper": "Paper-II-Part-II-Statistics-AAO-APDCL",
   "q_no": 93,
   "context": null,
-  "question": "Consider the following information :\n# Fathers with dark eyes and\nsons with dark eyes = 50\n# Fathers with dark eyes and\nsons with not dark eyes = 79\n# Fathers with not dark eyes and\nsons with dark eyes = 89\n# Fathers and sons with not dark\neyes = 782\nThe value of the coefficient of\nassociation Q in this case is",
+  "question": "Consider the following information : # Fathers with dark eyes and sons with dark eyes = 50 # Fathers with dark eyes and sons with not dark eyes = 79 # Fathers with not dark eyes and sons with dark eyes = 89 # Fathers and sons with not dark eyes = 782\nThe value of the coefficient of association Q in this case is",
   "options": {
    "A": "1·438",
-   "B": "0. 69",
-   "C": "C)-1·438",
-   "D": "D-0.69"
+   "B": "0.69",
+   "C": "-1·438",
+   "D": "-0.69"
   },
   "answer": "B",
   "answer_text": null,
@@ -2792,9 +2774,7 @@
   "flags": [
    "math"
   ],
-  "images": [
-   "images/APSC-APDCL-Assistant-Accounts-Officer-2024-Paper-II-Part-II-Statistics-AAO-APDCL/q093.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -2804,13 +2784,8 @@
   "paper": "Paper-II-Part-II-Statistics-AAO-APDCL",
   "q_no": 94,
   "context": null,
-  "question": "If 10 is the mean of a set of 7\nobservations and 5 is the mean of\na set of 3 observations, then the\nmean of the combined set would be\n15\n8. 5\n7.5",
-  "options": {
-   "A": "",
-   "B": "",
-   "C": "",
-   "D": ""
-  },
+  "question": "If 10 is the mean of a set of 7 observations and 5 is the mean of a set of 3 observations, then the mean of the combined set would be\n(A) 15\n8.5\n(D)7.5",
+  "options": {},
   "answer": "C",
   "answer_text": null,
   "answer_note": null,
@@ -2823,8 +2798,7 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete",
-   "options_repeat"
+   "options_incomplete"
   ],
   "images": [
    "images/APSC-APDCL-Assistant-Accounts-Officer-2024-Paper-II-Part-II-Statistics-AAO-APDCL/q094.webp"
@@ -2838,12 +2812,12 @@
   "paper": "Paper-II-Part-II-Statistics-AAO-APDCL",
   "q_no": 95,
   "context": null,
-  "question": "In a sample of 1000 people in a city,\n540 are rice eaters and the rest are\nwheat eaters. To test the hypothesis\nthat both rice and wheat are equally\npopular in the city, the value of the\ntest statistic to be computed is",
+  "question": "In a sample of 1000 people in a city, 540 are rice eaters and the rest are wheat eaters. To test the hypothesis that both rice and wheat are equally popular in the city, the value of the test statistic to be computed is",
   "options": {
    "A": "0·289",
    "B": "0·345",
-   "C": "28. 9",
-   "D": "2. 53"
+   "C": "28.9",
+   "D": "2.53"
   },
   "answer": "D",
   "answer_text": null,
@@ -2867,7 +2841,7 @@
   "paper": "Paper-II-Part-II-Statistics-AAO-APDCL",
   "q_no": 96,
   "context": null,
-  "question": "The rank of the matrix\n0 -i\nA = ? 0 i\ni -i 0\nis",
+  "question": "The rank of the matrix 0 -i A = ? 0 i i -i 0\nis",
   "options": {
    "A": "1",
    "B": "2",
@@ -2888,9 +2862,7 @@
   "flags": [
    "math"
   ],
-  "images": [
-   "images/APSC-APDCL-Assistant-Accounts-Officer-2024-Paper-II-Part-II-Statistics-AAO-APDCL/q096.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -2900,12 +2872,12 @@
   "paper": "Paper-II-Part-II-Statistics-AAO-APDCL",
   "q_no": 97,
   "context": null,
-  "question": "The normal distribution is a limiting\ncase of Poisson distribution when\nthe parameter λ satisfies",
+  "question": "The normal distribution is a limiting case of Poisson distribution when the parameter λ satisfies",
   "options": {
    "A": "λ→ 0",
    "B": "λ→ σ",
    "C": "λ→ ∞",
-   "D": "λ→−∞ AAO/APDCL/P-II/202-A 38"
+   "D": "λ→−∞"
   },
   "answer": "C",
   "answer_text": null,
@@ -2921,9 +2893,7 @@
   "flags": [
    "symbols"
   ],
-  "images": [
-   "images/APSC-APDCL-Assistant-Accounts-Officer-2024-Paper-II-Part-II-Statistics-AAO-APDCL/q097.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -2933,12 +2903,12 @@
   "paper": "Paper-II-Part-II-Statistics-AAO-APDCL",
   "q_no": 98,
   "context": null,
-  "question": "Suppose we have a completely\nrandomized design with 4 treatments\nand 14 plots in total. Given that\ntreatment sum of squares and error\nsum of squares are 231 and 300\nrespectively. Then the value of the\ntest statistic F will be",
+  "question": "Suppose we have a completely randomized design with 4 treatments and 14 plots in total. Given that treatment sum of squares and error sum of squares are 231 and 300 respectively. Then the value of the test statistic F will be",
   "options": {
-   "A": "0. 77",
+   "A": "0.77",
    "B": "1·925",
    "C": "C1·734",
-   "D": "2. 56"
+   "D": "2.56"
   },
   "answer": "D",
   "answer_text": null,
@@ -2962,9 +2932,9 @@
   "paper": "Paper-II-Part-II-Statistics-AAO-APDCL",
   "q_no": 99,
   "context": null,
-  "question": "Student's t-test is applicable only\nwhen",
+  "question": "Student's t-test is applicable only when",
   "options": {
-   "A": "the variate values are indepen- dent",
+   "A": "the variate values are indepen-dent",
    "B": "the variable is distributed normally",
    "C": "the sample is not large",
    "D": "All of the above"
@@ -2991,10 +2961,10 @@
   "paper": "Paper-II-Part-II-Statistics-AAO-APDCL",
   "q_no": 100,
   "context": null,
-  "question": "There is 80 percent chance that a\nproblem will be solved by a student\nof Statistics and 60percent chance\nthat it will be solved by a student\nof Mathematics. If the problem is\ngiven to two such students, what is\nthe probability that it will be solved?",
+  "question": "There is 80 percent chance that a problem will be solved by a student of Statistics and 60percent chance that it will be solved by a student of Mathematics. If the problem is given to two such students, what is the probability that it will be solved?",
   "options": {
-   "A": "0. 92",
-   "B": "0·75",
+   "A": "0.92",
+   "B": "B0·75",
    "C": "0·48",
    "D": "0·14"
   },
