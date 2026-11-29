@@ -1,0 +1,149 @@
+[
+ {
+  "id": "APSC-Inspector-of-Statistics-2023-Statistics-Advt-04-2023-Q001",
+  "exam": "APSC-Inspector-of-Statistics",
+  "cycle": "2023",
+  "paper": "Statistics-Advt-04-2023",
+  "q_no": 1,
+  "context": null,
+  "question": "",
+  "options": {
+   "A": "A candidate applies for a job in two firms S and T. The probability of his being selected in firm S is O·7 and being rejected in firm T is O·5. The probability of at least one of his applications being rejected is O·6. What is the probability that he will be selected in one of the",
+   "B": "From a box containing 3 gold and 5 silver coins, 4 coins are transferred into an empty box. Then, from this box, a coin is drawn and is found to be golden. What is the probability that out of the 4 coins transferred, 3 were gold and 1 was silver? Which theorem of probability is used in solving the above problem? 4+1=5",
+   "C": "Define probability generating function (p.g.f.)of a random variable. 1",
+   "D": "T23/125 (Turn Over (2 (3"
+  },
+  "answer": null,
+  "answer_text": null,
+  "answer_note": null,
+  "answer_source": null,
+  "has_visual": false,
+  "text_source": "ocr",
+  "page": 1,
+  "series": null,
+  "subject": "",
+  "topic": "",
+  "subtopic": "",
+  "flags": [
+   "possibly_merged",
+   "question_short",
+   "math"
+  ],
+  "images": [
+   "images/APSC-Inspector-of-Statistics-2023-Statistics-Advt-04-2023/q001.webp",
+   "images/APSC-Inspector-of-Statistics-2023-Statistics-Advt-04-2023/q001-1.webp"
+  ],
+  "in_site": true
+ },
+ {
+  "id": "APSC-Inspector-of-Statistics-2023-Statistics-Advt-04-2023-Q002",
+  "exam": "APSC-Inspector-of-Statistics",
+  "cycle": "2023",
+  "paper": "Statistics-Advt-04-2023",
+  "q_no": 2,
+  "context": null,
+  "question": "If X is a random variable with\nprobability density function (p.d.f.)\t4. Point out the difference between one-\n(x= 4x^{,where 0≤x≤1,find—\ttailed and two-tailed tests in testing\nof hypothesis. Explain the concept of\nd (1\t1]\tcritical value with illustrations and\n>X5\n4 2\twrite down the 5% and 1% critical\n(ii) median of X\tvalues for both one-tailed and two-\n(i) Var (X)\ttailed tests when the sample size n >30. 5\nWith usual notations, find p for\tIf T is. an unbiased estimator for θ with\na binomial variate X, if n=6 and\tV(T)>0, show that T2 is a biased\nestimator for θ2.\t2\n9P(X= 4)= P(X=2).\t3\nIf X and Y are independent Poisson\tObtain the maximum likelihood\nvariates, show that the conditional\testimate of θ in\ndistribution of X given X+ Y is\t$f(x,θ)=1+θ)x {0<x<1$\nbinomial.\t4\nbased on an independent sample of size\n.(a) Draw the sketch of a normal probability\tn. Examine whether the estimate is\ncurve and show the area property of\tsufficient for θ.\t3\nthe normal distribution in it.\t3\nTwo independent random variables X\nand Y are both normally distributed\t5.\tWhen are two attributes said to be\nwith means 1 and 2 and standard\tcompletely associated? 800 candidates\ndeviations 3 and 4 respectively. If\tof both sexes appeared in an\nZ = X-Y, write down the probability\texamination. The boys outnumbered\ndensity function of Z. Also state the\tthe girls by 15% of the total. The\nmean and variance of the distribution\tnumber of candidates who were\nof Z.\t3\tsuccessful in the examination exceeds\nthe number of failures by 480. It was\nProve that for the normal distribution,\nfound that equal number of boys and\nthe quartile deviation, the mean\tgirls failed in the examination. Prepare\ndeviation and the standard deviation\ta 2 × 2 table and find the coefficient of\nare in the ratio 10: 12: 15.\t4\nassociation. Comment on your results.\n1+4=5\nT23/125\t(Continued\nT23/125\t(Turn Over\n(4\t(5\nSolve the following linear programming\tPART-2\nproblem :\t5\tAnswer any five questions\nMinZ = x1 -3x2+2x3\n7.\tWhat do you mean by analysis of\nsubject to the constraints\tvariance (ANOVA)? Discuss the effects\nof violations of the assumptions made\n3x1-x2+3x3≤7\tin ANOVA.\t5\n-2x1+4x2 ≤12\tExplain the concept of Latin square\n-4x1+3x2+8x3 ≤ 10\tdesign (LSD). Elaborate on the\n$x_1$x_{2$x_{3}≥ 0$\tprocedure of framing its layout,\nmentioning about the application of the\nprinciples of design of experiments.\nWrite down the model used to define an",
+  "options": {
+   "A": "",
+   "B": "",
+   "C": "",
+   "D": ""
+  },
+  "answer": null,
+  "answer_text": null,
+  "answer_note": null,
+  "answer_source": null,
+  "has_visual": false,
+  "text_source": "ocr",
+  "page": 2,
+  "series": null,
+  "subject": "",
+  "topic": "",
+  "subtopic": "",
+  "flags": [
+   "options_incomplete",
+   "options_repeat",
+   "symbols",
+   "possibly_merged",
+   "math"
+  ],
+  "images": [
+   "images/APSC-Inspector-of-Statistics-2023-Statistics-Advt-04-2023/q002.webp",
+   "images/APSC-Inspector-of-Statistics-2023-Statistics-Advt-04-2023/q002-1.webp"
+  ],
+  "in_site": true
+ },
+ {
+  "id": "APSC-Inspector-of-Statistics-2023-Statistics-Advt-04-2023-Q006",
+  "exam": "APSC-Inspector-of-Statistics",
+  "cycle": "2023",
+  "paper": "Statistics-Advt-04-2023",
+  "q_no": 6,
+  "context": null,
+  "question": "(A) Reduce the following matrix to\tLSD, explaining the terms used.\t5\ncanonical (normal) form and hence find\nits rank :\t5.\t8. (A) Write a short note on sampling biases. 3\n(?) 1 -1 -3\t(B) Describe precisely the procedure for\ndrawing a systematic sample of n units\n4 1 0 2\tfrom a population of N units, when—\nA=\n0 3 4\n(i) N = nk, k is any integer;\n0\t2\n(ii) N ≠ nk.\t4\n(C) Discuss the similarities of the methods\n(B) Using Simpson's 3100 th rule, obtain the\tof stratified random sampling and\napproximate value of\trandomised block design.\t3\nxp\n9. (A) Define and describe the measures\n5\twhich are used for comparing\n(i) the mortality situations and (ii) the\nfertility situations in two different\nregions.\t4\nT23/125\t(Continued)\tT23/125\t(Turn Over (?)\n17)\n(ii) Given that consumer price index\n(B) Interpret the results NRR = 1 and\tnumber (CPIN) for the current year\nNRR>1.\t2\tis 325. It is also given that Mr. X,\n(C) Distinguish between a complete and an\twho was getting a salary of\nabridged life table. Mention two uses\t24,000 p.m. in the base year, is\nof a life table.\t4\tpresently getting 43,000 p.m. in\nthe current year. Considering the\nvalue of CPIN, state how much\n0. (A) From the following data, calculate price\tMr. X should have received as\nindex numbers for the year 2005 with\textra allowance to maintain his\n1995 as base by using—\tformer standard of living.\t2\ni) Laspeyres' formula\n(ii) Paasche's formula\t11.",
+  "options": {
+   "A": "Describe briefly the components of a time series. 4 (iii) Marshall-Edgeworth formula (iν) Fisher's formula :",
+   "B": "Given below are the figures of production (in thousand tonnes) of a 1995 2005 sugar factory : Commodities Price Quantity Price Quantity Year (t) : 2013 2014 2015 2016 2017 2018 2019 A 20 8 40 6 Production (yt) : 77 88 94 85 91 98 90 B 50 10 60 5 C 40 15 50 15 (i)Fit a straight-line by the method of least squares and obtain the trend D 20 20 20 25 values. Also verify that Marshall-Edgeworth index number is a good approximation (ii) Find the monthly increase in to Fisher's index number. 4+1=5 production. 3+1=4 (i) What is meant by consumer price",
+   "C": "Mention two merits and two demerits. index number? State two methods of the method of moving averages for of construction of this index determining trend in a time series. 2 number. 2+1=3 T23/125 (Turn Over",
+   "D": "T23/125 (Continued) (8)"
+  },
+  "answer": null,
+  "answer_text": null,
+  "answer_note": null,
+  "answer_source": null,
+  "has_visual": false,
+  "text_source": "ocr",
+  "page": 3,
+  "series": null,
+  "subject": "",
+  "topic": "",
+  "subtopic": "",
+  "flags": [
+   "symbols",
+   "possibly_merged",
+   "math"
+  ],
+  "images": [
+   "images/APSC-Inspector-of-Statistics-2023-Statistics-Advt-04-2023/q006.webp",
+   "images/APSC-Inspector-of-Statistics-2023-Statistics-Advt-04-2023/q006-1.webp",
+   "images/APSC-Inspector-of-Statistics-2023-Statistics-Advt-04-2023/q006-2.webp"
+  ],
+  "in_site": true
+ },
+ {
+  "id": "APSC-Inspector-of-Statistics-2023-Statistics-Advt-04-2023-Q012",
+  "exam": "APSC-Inspector-of-Statistics",
+  "cycle": "2023",
+  "paper": "Statistics-Advt-04-2023",
+  "q_no": 12,
+  "context": null,
+  "question": "Explain the basic principles underlying\nthe construction of control charts\nbringing out the difference between\nnatural tolerance limits and speci-\nfication limits.\t4\nTwo variables X and Y have regression\nequations\n3x+2y-26=0and6x+y-31=0\nFind the mean value and the coefficient\nof correlation between X and Y.\t3\nHow can scatter diagram be used to\nobtain an idea of the extent and nature\nof correlation between two variables? 3\nT23—140/125\tINSPS/TDD/V/23",
+  "options": {
+   "A": "",
+   "B": "",
+   "C": "",
+   "D": ""
+  },
+  "answer": null,
+  "answer_text": null,
+  "answer_note": null,
+  "answer_source": null,
+  "has_visual": false,
+  "text_source": "ocr",
+  "page": 5,
+  "series": null,
+  "subject": "",
+  "topic": "",
+  "subtopic": "",
+  "flags": [
+   "options_incomplete",
+   "options_repeat",
+   "layout",
+   "math"
+  ],
+  "images": [
+   "images/APSC-Inspector-of-Statistics-2023-Statistics-Advt-04-2023/q012.webp"
+  ],
+  "in_site": true
+ }
+]
