@@ -1,0 +1,283 @@
+<meta name="dash-one-writer">
+<meta name="dash-form" content="freeform">
+<style>
+.ax-page{display:grid;gap:var(--cds-gap-xl);max-width:1100px;margin:0 auto}
+.ax-lead{font-size:var(--cds-font-size-heading);line-height:1.45;max-width:62ch;text-wrap:pretty}
+.ax-kpis{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:var(--cds-gap-md)}
+.ax-kpi{background:var(--color-panel);border:1px solid var(--color-border-line);border-radius:var(--cds-radius);padding:var(--cds-pad-lg);display:grid;gap:var(--cds-gap-xs)}
+.ax-kpi b{font-family:var(--font-anthropic-serif);font-weight:400;font-size:var(--cds-font-size-title);font-variant-numeric:tabular-nums}
+.ax-kpi span{color:var(--color-fg-muted);font-size:var(--cds-font-size-caption)}
+.ax-sec{display:grid;gap:var(--cds-gap-sm);min-width:0}
+.ax-sec h2{font-size:var(--cds-font-size-heading);font-weight:var(--cds-font-weight-medium);margin:0;text-wrap:balance}
+.ax-sec p{margin:0;color:var(--color-fg-muted);max-width:70ch}
+.ax-two{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,420px),1fr));gap:var(--cds-gap-xl)}
+.ax-chart{position:relative;min-height:320px;min-width:0}
+.ax-chart svg{display:block;width:100%;overflow:visible}
+.ax-chart text{fill:var(--cds-text-secondary);font-size:var(--cds-font-size-caption)}
+.ax-chart .ax-lbl{fill:var(--color-fg)}
+.ax-tip{position:absolute;pointer-events:none;background:var(--cds-surface-popover);border:1px solid var(--cds-border);box-shadow:var(--cds-shadow-popover);border-radius:var(--cds-radius);padding:6px 8px;font-size:var(--cds-font-size-caption);max-width:260px;z-index:2}
+.ax-tw{overflow-x:auto;min-width:0}
+.ax-t{border-collapse:collapse;width:100%;font-size:var(--cds-font-size-caption);font-variant-numeric:tabular-nums}
+.ax-t th,.ax-t td{padding:6px 8px;border-bottom:1px solid var(--color-border-line);text-align:left;vertical-align:top}
+.ax-t th{color:var(--color-fg-muted);font-weight:var(--cds-font-weight-medium);white-space:nowrap}
+.ax-t td.n,.ax-t th.n{text-align:right;white-space:nowrap}
+.ax-bar{display:inline-block;height:8px;border-radius:4px;background:var(--color-fg-muted);opacity:.35;vertical-align:middle;margin-left:6px}
+.ax-legend{display:flex;flex-wrap:wrap;gap:var(--cds-gap-md);font-size:var(--cds-font-size-caption);color:var(--color-fg-muted)}
+.ax-legend i{display:inline-block;width:10px;height:10px;border-radius:2px;margin-right:4px;vertical-align:-1px}
+.ax-row{display:flex;flex-wrap:wrap;gap:var(--cds-gap-sm);align-items:center}
+.ax-note{font-size:var(--cds-font-size-caption);color:var(--color-fg-muted)}
+.ax-def{display:grid;gap:var(--cds-gap-sm);max-width:72ch}
+.ax-def dt{font-weight:var(--cds-font-weight-medium)}
+.ax-def dd{margin:0 0 var(--cds-gap-sm);color:var(--color-fg-muted)}
+</style>
+
+<div class="ax-page">
+  <section class="ax-sec" id="summary">
+    <p class="ax-lead"><b data-draw="lead-top1" class="dash-skeleton"></b>, <b data-draw="lead-top2" class="dash-skeleton"></b> and <b data-draw="lead-top3" class="dash-skeleton"></b> carry the most weight across Assam recruitment papers, while <b data-draw="lead-deep" class="dash-skeleton"></b> is the deepest general subject. Each general-studies paper has, on average, <b data-draw="lead-assam" class="dash-skeleton"></b>% Assam-specific questions.</p>
+  </section>
+
+  <section class="ax-kpis" id="coverage" aria-label="What was analysed">
+    <div class="ax-kpi"><b data-draw="k-q" class="dash-skeleton" data-source="overview" data-field="value" data-where="measure=Questions%20analysed"></b><span>Questions analysed</span></div>
+    <div class="ax-kpi"><b data-draw="k-p" class="dash-skeleton" data-source="overview" data-field="value" data-where="measure=Papers"></b><span>Question papers</span></div>
+    <div class="ax-kpi"><b data-draw="k-e" class="dash-skeleton" data-source="overview" data-field="value" data-where="measure=Exams"></b><span>Exams and posts</span></div>
+    <div class="ax-kpi"><b data-draw="k-y1" class="dash-skeleton" data-source="overview" data-field="value" data-where="measure=Earliest%20year"></b><span>to <span data-draw="k-y2" data-source="overview" data-field="value" data-where="measure=Latest%20year">—</span>, cycles covered</span></div>
+  </section>
+
+  <section class="ax-sec" id="map">
+    <h2>Importance and depth of each general subject</h2>
+    <p>Importance (0–100) combines how many questions a subject gets per paper, how many papers and exam families ask it, how many years it appears, and whether it is rising. Depth (0–100) combines how hard its questions are built (statement, match-list and multi-step questions, length) with how many distinct concepts it spreads across. Dashed lines mark 50.</p>
+    <div class="ax-chart" data-draw="scatter" data-source="subjects" style="min-height:420px"></div>
+  </section>
+
+  <section class="ax-two">
+    <div class="ax-sec" id="subjects">
+      <h2>Questions per 100 in a typical paper</h2>
+      <p>Average share of each subject in the general-studies part of a paper. Each paper counts once, whatever its length.</p>
+      <div class="ax-chart" data-draw="bars-subject" data-source="subjects"></div>
+    </div>
+    <div class="ax-sec" id="families">
+      <h2>Where each subject is asked</h2>
+      <p>Share of each exam family's general questions, in percent. Darker cells weigh more.</p>
+      <div class="ax-chart" data-draw="heat" data-source="subject_by_family"></div>
+    </div>
+  </section>
+
+  <section class="ax-sec" id="trend">
+    <h2>How the mix has shifted by year</h2>
+    <p>Share of general questions in each year's papers, for the six largest subjects. Years with few papers move more.</p>
+    <div class="ax-legend" data-draw="trend-legend" data-source="subject_by_year"></div>
+    <div class="ax-chart" data-draw="trend" data-source="subject_by_year"></div>
+  </section>
+
+  <section class="ax-sec" id="topics">
+    <h2>Topics ranked by importance</h2>
+    <p>The second level of the taxonomy. "Concepts" is the effective number of distinct sub-subtopics a topic spreads across, a measure of breadth.</p>
+    <div class="ax-tw"><table class="ax-t" data-source="topics" data-row-key="subject,topic">
+      <thead><tr><th data-field="subject">Subject</th><th data-field="topic">Topic</th><th class="n" data-field="questions">Questions</th><th class="n" data-field="per_100_per_paper">Per 100</th><th class="n" data-field="papers_pct">Papers %</th><th class="n" data-field="years_present">Years</th><th class="n" data-field="effective_l4">Concepts</th><th class="n" data-field="importance">Importance</th><th class="n" data-field="depth">Depth</th></tr></thead>
+      <tbody data-draw="topics-body"></tbody>
+    </table></div>
+  </section>
+
+  <section class="ax-sec" id="subtopics">
+    <h2>The 25 most important subtopics</h2>
+    <p>Bar length is importance; the number after it is depth. Questions the rules could not place more finely than their topic are left out.</p>
+    <div class="ax-chart" data-draw="bars-sub" data-source="subtopics" style="min-height:640px"></div>
+  </section>
+
+  <section class="ax-sec" id="concepts">
+    <h2>Sub-subtopics: the specific concepts asked most</h2>
+    <p>The fourth level: named rulers, places, acts, methods and question types. Choose a subject to narrow the list.</p>
+    <div class="ax-row"><select class="dash-select" id="ax-subject" data-draw="concept-filter" data-source="subsubtopics" aria-label="Subject"></select></div>
+    <div class="ax-tw"><table class="ax-t" data-source="subsubtopics" data-row-key="subject,topic,subtopic,subsubtopic">
+      <thead><tr><th data-field="subject">Subject</th><th data-field="subtopic">Subtopic</th><th data-field="subsubtopic">Sub-subtopic</th><th class="n" data-field="questions">Questions</th><th class="n" data-field="papers_pct">Papers %</th><th class="n" data-field="years_present">Years</th><th class="n" data-field="importance">Importance</th><th class="n" data-field="depth">Depth</th></tr></thead>
+      <tbody data-draw="concepts-body"></tbody>
+    </table></div>
+  </section>
+
+  <section class="ax-sec" id="specialist">
+    <h2>Specialist papers: disciplines by size and depth</h2>
+    <p>Subject papers set for particular posts, such as Forest Ranger or CDPO. Bars show questions analysed; the number after each bar is depth.</p>
+    <div class="ax-chart" data-draw="bars-disc" data-source="disciplines" style="min-height:560px"></div>
+  </section>
+
+  <section class="ax-sec" id="specialist-topics">
+    <h2>Specialist subtopics ranked by importance</h2>
+    <div class="ax-tw"><table class="ax-t" data-source="specialist_subtopics" data-row-key="discipline,subtopic">
+      <thead><tr><th data-field="discipline">Discipline</th><th data-field="subtopic">Subtopic</th><th class="n" data-field="questions">Questions</th><th class="n" data-field="statement_pct">Statement %</th><th class="n" data-field="effective_l4">Concepts</th><th class="n" data-field="importance">Importance</th><th class="n" data-field="depth">Depth</th></tr></thead>
+      <tbody data-draw="spec-body"></tbody>
+    </table></div>
+  </section>
+
+  <section class="ax-sec" id="repeats">
+    <h2>Questions asked again in later papers</h2>
+    <p>Questions whose wording repeats across at least two papers. These are the most reliable facts to revise.</p>
+    <div class="ax-tw"><table class="ax-t" data-source="repeated" data-row-key="rank">
+      <thead><tr><th class="n" data-field="rank">#</th><th data-field="q">Question</th><th data-field="subject">Subject</th><th class="n" data-field="papers">Papers</th><th data-field="years">Years</th></tr></thead>
+      <tbody data-draw="repeat-body"></tbody>
+    </table></div>
+  </section>
+
+  <details class="ax-sec" id="method">
+    <summary>How the questions were classified and scored</summary>
+    <dl class="ax-def">
+      <dt>Taxonomy</dt><dd>Four levels: subject, topic, subtopic and sub-subtopic. General questions use 16 subjects and 60 topics, matching the hand-labelled AxomRank question bank. Specialist papers use the paper's discipline as the topic.</dd>
+      <dt>Classification</dt><dd>2,360 questions keep their hand labels. The rest were placed by a text model trained on those labels and retrained on its own confident predictions, combined with about 300 keyword rules. The rules also set the subtopic and name the sub-subtopic. Exam instructions and blank items were removed first.</dd>
+      <dt>Accuracy</dt><dd>Cross-validated on the hand labels, the model picks the right subject <b data-draw="acc-subj" data-source="overview" data-field="value" data-where="measure=Model%20subject%20accuracy%2C%20cross-validated%20(%25)">—</b>% of the time and the right topic <b data-draw="acc-top" data-source="overview" data-field="value" data-where="measure=Model%20topic%20accuracy%2C%20cross-validated%20(%25)">—</b>%. A blind check of <span data-draw="acc-n" data-source="overview" data-field="value" data-where="measure=Blind%20check%20sample%20size">—</span> machine-placed general questions found the topic right in <b data-draw="acc-blind" data-source="overview" data-field="value" data-where="measure=Blind%20check%2C%20general%20questions%2C%20topic%20correct%20(%25)">—</b>%. Shares and rankings are reliable; any single question's label may be wrong.</dd>
+      <dt>Importance</dt><dd>45% questions per 100 in a paper (log scale), 25% share of papers that ask it, 15% share of exam families that ask it, 10% share of years it appears in, 5% recent rise (2023 onward compared with all years). Scaled 0–100 within each level.</dd>
+      <dt>Depth</dt><dd>50% average construction complexity (1 for a plain question, plus 1 for statement or assertion format, 1 for match-the-list, 0.6 for multi-step numbers, 0.3 for negative wording, and up to 1.5 for length) and 50% breadth, the effective number of distinct sub-subtopics. Scaled 0–100 within each level.</dd>
+      <dt>Limits</dt><dd>About 80% of the text was read from scans and is not proofread. Years with few papers, such as 2012 to 2018, are thin. Sub-subtopics are named from the keyword that matched, so some names are generic.</dd>
+    </dl>
+  </details>
+</div>
+
+<script>
+var AX = window.AX = {};
+['subjects','topics','subtopics','subsubtopics','disciplines','specialist_subtopics','subject_by_family','subject_by_year','repeated','families','overview'].forEach(function (k) {
+  dash.loader(k, {description: 'Picks the "' + k + '" table out of the analysis file.', fn: function (x) { return x.answer[k]; }});
+});
+AX.fmt = d3.format(',');
+AX.ok = function (id) { var d = dash.data(id); return d.status === 'ok' ? d.data : null; };
+AX.val = function (m) { var r = (AX.ok('overview') || []).find(function (x) { return x.measure === m; }); return r ? r.value : null; };
+AX.tip = function (el) { var t = el.querySelector('.ax-tip'); if (!t) { t = document.createElement('div'); t.className = 'ax-tip'; t.hidden = true; el.appendChild(t); } return t; };
+AX.showTip = function (el, ev, lines) { var t = AX.tip(el); t.replaceChildren(); lines.forEach(function (l, i) { var d = document.createElement('div'); d.textContent = l; if (i === 0) d.style.fontWeight = '600'; t.appendChild(d); }); t.hidden = false; var b = el.getBoundingClientRect(); var x = ev.clientX - b.left + 12, y = ev.clientY - b.top + 12; if (x > b.width - 200) x = Math.max(0, ev.clientX - b.left - 212); t.style.left = x + 'px'; t.style.top = y + 'px'; };
+AX.hideTip = function (el) { var t = el.querySelector('.ax-tip'); if (t) t.hidden = true; };
+AX.text = function (el, s) { el.textContent = s; el.classList.remove('dash-skeleton'); };
+AX.wait = function (el, id) { var d = dash.data(id); el.replaceChildren(); if (d.status === 'error') { el.textContent = 'This part did not load.'; el.classList.remove('dash-skeleton'); } else { el.textContent = '—'; } };
+</script>
+
+<script>
+[['lead-top1',0],['lead-top2',1],['lead-top3',2]].forEach(function (p) {
+  dash.draw(p[0], function (el) { var s = AX.ok('subjects'); if (!s) return AX.wait(el, 'subjects'); var r = s.slice().sort(function (a, b) { return b.importance - a.importance; })[p[1]]; el.dataset.source = 'subjects'; el.dataset.field = 'subject'; el.dataset.where = 'subject=' + encodeURIComponent(r.subject); AX.text(el, r.subject); });
+});
+dash.draw('lead-deep', function (el) { var s = AX.ok('subjects'); if (!s) return AX.wait(el, 'subjects'); var r = s.filter(function (x) { return x.importance >= 50; }).sort(function (a, b) { return b.depth - a.depth; })[0]; el.dataset.source = 'subjects'; el.dataset.field = 'subject'; el.dataset.where = 'subject=' + encodeURIComponent(r.subject); AX.text(el, r.subject); });
+dash.calc('assam_share', {title: 'Assam-specific share', description: 'Share of general questions that name Assam, its places, people or institutions, weighted by question count.', inputs: ['subjects'], fn: function (subjects) { var q = d3.sum(subjects, function (r) { return r.questions; }); return Math.round(10 * d3.sum(subjects, function (r) { return r.questions * r.assam_pct; }) / q) / 10; }});
+dash.draw('lead-assam', function (el) { var d = dash.data('assam_share'); el.dataset.source = 'assam_share'; if (d.status !== 'ok') return AX.wait(el, 'assam_share'); AX.text(el, d.data); });
+[['k-q','Questions analysed'],['k-p','Papers'],['k-e','Exams'],['k-y1','Earliest year'],['k-y2','Latest year'],['acc-subj','Model subject accuracy, cross-validated (%)'],['acc-top','Model topic accuracy, cross-validated (%)'],['acc-n','Blind check sample size'],['acc-blind','Blind check, general questions, topic correct (%)']].forEach(function (p) {
+  dash.draw(p[0], function (el) { var v = AX.val(p[1]); if (v == null) return AX.wait(el, 'overview'); AX.text(el, /year/.test(p[1]) ? String(v) : AX.fmt(v)); });
+});
+</script>
+
+<script>
+dash.draw('scatter', function (el) {
+  var s = AX.ok('subjects'); if (!s) return AX.wait(el, 'subjects');
+  el.replaceChildren(); var W = el.clientWidth || 600, H = Math.max(380, Math.min(520, W * 0.6)), m = {t: 16, r: 24, b: 44, l: 48};
+  var x = d3.scaleLinear().domain([0, 100]).range([m.l, W - m.r]), y = d3.scaleLinear().domain([0, 100]).range([H - m.b, m.t]);
+  var r = d3.scaleSqrt().domain([0, d3.max(s, function (d) { return d.questions; })]).range([4, 26]);
+  var svg = d3.select(el).append('svg').attr('viewBox', '0 0 ' + W + ' ' + H).attr('height', H).attr('role', 'img').attr('aria-label', 'Scatter of general subjects by importance and depth; bubble size is question count');
+  svg.append('g').attr('transform', 'translate(0,' + (H - m.b) + ')').call(d3.axisBottom(x).ticks(5)).call(function (g) { g.selectAll('line,path').style('stroke', 'var(--cds-chart-axis)'); });
+  svg.append('g').attr('transform', 'translate(' + m.l + ',0)').call(d3.axisLeft(y).ticks(5)).call(function (g) { g.selectAll('line,path').style('stroke', 'var(--cds-chart-axis)'); });
+  [[x(50), m.t, x(50), H - m.b], [m.l, y(50), W - m.r, y(50)]].forEach(function (l) { svg.append('line').attr('x1', l[0]).attr('y1', l[1]).attr('x2', l[2]).attr('y2', l[3]).style('stroke', 'var(--cds-chart-reference)').attr('stroke-dasharray', '4 4'); });
+  svg.append('text').attr('x', (m.l + W - m.r) / 2).attr('y', H - 8).attr('text-anchor', 'middle').text('Importance →');
+  svg.append('text').attr('transform', 'rotate(-90)').attr('x', -(m.t + H - m.b) / 2).attr('y', 14).attr('text-anchor', 'middle').text('Depth →');
+  [['High weight, deep', W - m.r - 4, m.t + 12, 'end'], ['High weight, shallow', W - m.r - 4, H - m.b - 8, 'end'], ['Niche but deep', m.l + 6, m.t + 12, 'start']].forEach(function (q) { svg.append('text').attr('x', q[1]).attr('y', q[2]).attr('text-anchor', q[3]).style('opacity', .7).text(q[0]); });
+  var g = svg.append('g').selectAll('g').data(s).join('g').attr('data-source', 'subjects').attr('data-field', 'importance').attr('data-where', function (d) { return 'subject=' + encodeURIComponent(d.subject); });
+  g.append('circle').attr('cx', function (d) { return x(d.importance); }).attr('cy', function (d) { return y(d.depth); }).attr('r', function (d) { return r(d.questions); }).style('fill', dash.colors[0]).style('fill-opacity', .55).style('stroke', dash.colors[0])
+    .on('mousemove', function (ev, d) { AX.showTip(el, ev, [d.subject, 'Importance ' + d.importance + ', depth ' + d.depth, AX.fmt(d.questions) + ' questions, ' + d.per_100_per_paper + ' per 100 in a paper']); }).on('mouseleave', function () { AX.hideTip(el); });
+  g.append('text').attr('class', 'ax-lbl').attr('x', function (d) { return x(d.importance) + r(d.questions) + 3; }).attr('y', function (d) { return y(d.depth) + 4; }).text(function (d) { return d.subject; })
+    .attr('text-anchor', function (d) { return x(d.importance) > W - 120 ? 'end' : 'start'; }).attr('dx', function (d) { return x(d.importance) > W - 120 ? -2 * r(d.questions) - 6 : 0; });
+});
+
+AX.hbars = function (el, rows, label, value, fmt, after, srcId, whereFn, field) {
+  el.replaceChildren(); var W = el.clientWidth || 600, bh = 20, gap = 6, H = rows.length * (bh + gap) + 10;
+  var svg = d3.select(el).append('svg').attr('viewBox', '0 0 ' + W + ' ' + H).attr('height', H).attr('role', 'img').attr('aria-label', 'Horizontal bar chart');
+  var tmp = svg.append('text').text(rows.reduce(function (a, d) { return label(d).length > a.length ? label(d) : a; }, ''));
+  var lw = Math.min(W * 0.45, (tmp.node().getComputedTextLength() || 120) + 10); tmp.remove();
+  var x = d3.scaleLinear().domain([0, d3.max(rows, value)]).range([0, W - lw - 70]);
+  var g = svg.selectAll('g').data(rows).join('g').attr('transform', function (d, i) { return 'translate(0,' + (i * (bh + gap)) + ')'; });
+  g.append('text').attr('class', 'ax-lbl').attr('x', lw - 8).attr('y', bh * 0.7).attr('text-anchor', 'end').text(label);
+  g.append('rect').attr('x', lw).attr('height', bh).attr('width', function (d) { return Math.max(1, x(value(d))); }).attr('rx', 3).style('fill', dash.colors[0])
+    .on('mousemove', function (ev, d) { AX.showTip(el, ev, [label(d)].concat(after(d, true))); }).on('mouseleave', function () { AX.hideTip(el); });
+  g.append('text').attr('x', function (d) { return lw + x(value(d)) + 6; }).attr('y', bh * 0.7).attr('data-source', srcId).attr('data-field', field).attr('data-where', whereFn).text(function (d) { return fmt(value(d)); });
+};
+dash.draw('bars-subject', function (el) {
+  var s = AX.ok('subjects'); if (!s) return AX.wait(el, 'subjects');
+  var rows = s.slice().sort(function (a, b) { return b.per_100_per_paper - a.per_100_per_paper; });
+  AX.hbars(el, rows, function (d) { return d.subject; }, function (d) { return d.per_100_per_paper; }, d3.format('.1f'), function (d) { return ['Per 100 in a paper: ' + d.per_100_per_paper, 'Asked in ' + d.papers_pct + '% of papers', 'Assam-specific: ' + d.assam_pct + '%']; }, 'subjects', function (d) { return 'subject=' + encodeURIComponent(d.subject); }, 'per_100_per_paper');
+});
+dash.draw('bars-sub', function (el) {
+  var s = AX.ok('subtopics'); if (!s) return AX.wait(el, 'subtopics');
+  var rows = s.slice().sort(function (a, b) { return b.importance - a.importance; }).slice(0, 25);
+  AX.hbars(el, rows, function (d) { return d.subtopic + ' (' + d.subject + ')'; }, function (d) { return d.importance; }, function (v) { return v; }, function (d) { return ['Topic: ' + d.topic, 'Importance ' + d.importance + ', depth ' + d.depth, AX.fmt(d.questions) + ' questions in ' + d.papers_pct + '% of papers']; }, 'subtopics', function (d) { return 'subject=' + encodeURIComponent(d.subject) + '&topic=' + encodeURIComponent(d.topic) + '&subtopic=' + encodeURIComponent(d.subtopic); }, 'importance');
+  d3.select(el).selectAll('g').append('text').attr('x', el.clientWidth - 4).attr('y', 14).attr('text-anchor', 'end').style('opacity', .8).text(function (d) { return 'depth ' + d.depth; });
+});
+dash.draw('bars-disc', function (el) {
+  var s = AX.ok('disciplines'); if (!s) return AX.wait(el, 'disciplines');
+  var rows = s.slice().sort(function (a, b) { return b.questions - a.questions; });
+  AX.hbars(el, rows, function (d) { return d.discipline; }, function (d) { return d.questions; }, AX.fmt, function (d) { return ['Group: ' + d.group, 'Depth ' + d.depth + ', importance ' + d.importance, 'Statement-type: ' + d.statement_pct + '%']; }, 'disciplines', function (d) { return 'discipline=' + encodeURIComponent(d.discipline); }, 'questions');
+  d3.select(el).selectAll('g').append('text').attr('x', el.clientWidth - 4).attr('y', 14).attr('text-anchor', 'end').style('opacity', .8).text(function (d) { return 'depth ' + d.depth; });
+});
+
+dash.draw('heat', function (el) {
+  var s = AX.ok('subject_by_family'); if (!s) return AX.wait(el, 'subject_by_family');
+  el.replaceChildren();
+  var subs = Array.from(d3.rollup(s, function (v) { return d3.sum(v, function (d) { return d.pct; }); }, function (d) { return d.subject; })).sort(function (a, b) { return b[1] - a[1]; }).map(function (d) { return d[0]; });
+  var fams = Array.from(new Set(s.map(function (d) { return d.family; })));
+  var W = el.clientWidth || 600, lw = 112, th = 92, cw = Math.max(26, (W - lw) / fams.length), ch = 22, H = th + subs.length * ch + 4;
+  var svg = d3.select(el).append('svg').attr('viewBox', '0 0 ' + Math.max(W, lw + cw * fams.length) + ' ' + H).attr('height', H).attr('role', 'img').attr('aria-label', 'Heatmap of subject share by exam family');
+  var c = d3.scaleSequential([0, d3.max(s, function (d) { return d.pct; })], function (t) { return t; });
+  fams.forEach(function (f, j) { svg.append('text').attr('transform', 'translate(' + (lw + j * cw + cw / 2) + ',' + (th - 6) + ') rotate(-50)').text(f); });
+  subs.forEach(function (sub, i) { svg.append('text').attr('class', 'ax-lbl').attr('x', lw - 6).attr('y', th + i * ch + ch * 0.68).attr('text-anchor', 'end').text(sub); });
+  svg.selectAll('g.cell').data(s).join('g').attr('class', 'cell').attr('data-source', 'subject_by_family').attr('data-field', 'pct').attr('data-where', function (d) { return 'subject=' + encodeURIComponent(d.subject) + '&family=' + encodeURIComponent(d.family); })
+    .each(function (d) {
+      var g = d3.select(this), x0 = lw + fams.indexOf(d.family) * cw, y0 = th + subs.indexOf(d.subject) * ch;
+      g.append('rect').attr('x', x0 + 1).attr('y', y0 + 1).attr('width', cw - 2).attr('height', ch - 2).attr('rx', 2).style('fill', dash.colors[0]).style('fill-opacity', 0.06 + 0.9 * c(d.pct))
+        .on('mousemove', function (ev) { AX.showTip(el, ev, [d.subject + ' in ' + d.family, d.pct + '% of general questions']); }).on('mouseleave', function () { AX.hideTip(el); });
+      if (d.pct >= 1) g.append('text').attr('x', x0 + cw / 2).attr('y', y0 + ch * 0.68).attr('text-anchor', 'middle').style('fill', c(d.pct) > 0.55 ? 'var(--color-bg)' : 'var(--color-fg)').style('pointer-events', 'none').text(Math.round(d.pct));
+    });
+});
+
+AX.trendSubs = function (s) { return Array.from(d3.rollup(s, function (v) { return d3.sum(v, function (d) { return d.pct; }); }, function (d) { return d.subject; })).sort(function (a, b) { return b[1] - a[1]; }).slice(0, 6).map(function (d) { return d[0]; }); };
+dash.draw('trend-legend', function (el) {
+  var s = AX.ok('subject_by_year'); el.replaceChildren(); if (!s) return;
+  AX.trendSubs(s).forEach(function (k, i) { var sp = document.createElement('span'); var b = document.createElement('i'); b.style.background = dash.colors[i % dash.colors.length]; sp.appendChild(b); sp.appendChild(document.createTextNode(k)); el.appendChild(sp); });
+});
+dash.draw('trend', function (el) {
+  var s = AX.ok('subject_by_year'); if (!s) return AX.wait(el, 'subject_by_year');
+  el.replaceChildren(); var subs = AX.trendSubs(s), W = el.clientWidth || 600, H = 300, m = {t: 12, r: 16, b: 30, l: 40};
+  var years = Array.from(new Set(s.map(function (d) { return d.year; }))).sort();
+  var x = d3.scalePoint().domain(years).range([m.l, W - m.r]), y = d3.scaleLinear().domain([0, d3.max(s.filter(function (d) { return subs.includes(d.subject); }), function (d) { return d.pct; })]).nice().range([H - m.b, m.t]);
+  var svg = d3.select(el).append('svg').attr('viewBox', '0 0 ' + W + ' ' + H).attr('height', H).attr('role', 'img').attr('aria-label', 'Line chart of subject share by year');
+  var step = Math.ceil(years.length / Math.max(2, Math.floor(W / 60)));
+  svg.append('g').attr('transform', 'translate(0,' + (H - m.b) + ')').call(d3.axisBottom(x).tickValues(years.filter(function (d, i) { return i % step === 0; }))).call(function (g) { g.selectAll('line,path').style('stroke', 'var(--cds-chart-axis)'); });
+  svg.append('g').attr('transform', 'translate(' + m.l + ',0)').call(d3.axisLeft(y).ticks(5).tickFormat(function (v) { return v + '%'; })).call(function (g) { g.selectAll('line,path').style('stroke', 'var(--cds-chart-axis)'); });
+  subs.forEach(function (k, i) {
+    var pts = s.filter(function (d) { return d.subject === k; }).sort(function (a, b) { return a.year - b.year; });
+    svg.append('path').datum(pts).attr('fill', 'none').style('stroke', dash.colors[i % dash.colors.length]).attr('stroke-width', 2).attr('d', d3.line().x(function (d) { return x(d.year); }).y(function (d) { return y(d.pct); }));
+    svg.append('g').selectAll('circle').data(pts).join('circle').attr('cx', function (d) { return x(d.year); }).attr('cy', function (d) { return y(d.pct); }).attr('r', 3.5).style('fill', dash.colors[i % dash.colors.length])
+      .attr('data-source', 'subject_by_year').attr('data-field', 'pct').attr('data-where', function (d) { return 'year=' + d.year + '&subject=' + encodeURIComponent(d.subject); })
+      .on('mousemove', function (ev, d) { AX.showTip(el, ev, [d.subject + ', ' + d.year, d.pct + '% of general questions']); }).on('mouseleave', function () { AX.hideTip(el); });
+  });
+});
+
+AX.rows = function (tb, rows, cols, keyFn) {
+  tb.replaceChildren();
+  rows.forEach(function (r) {
+    var tr = document.createElement('tr'); tr.dataset.key = keyFn(r);
+    cols.forEach(function (c) { var td = document.createElement('td'); if (c.n) td.className = 'n'; td.textContent = c.f ? c.f(r[c.k]) : r[c.k]; if (c.bar) { var b = document.createElement('span'); b.className = 'ax-bar'; b.style.width = Math.round(r[c.k] * 0.5) + 'px'; td.appendChild(b); } tr.appendChild(td); });
+    tb.appendChild(tr);
+  });
+};
+var enc = function () { return Array.prototype.map.call(arguments, encodeURIComponent).join(','); };
+dash.draw('topics-body', function (tb) {
+  var s = AX.ok('topics'); if (!s) { tb.replaceChildren(); return; }
+  AX.rows(tb, s.slice().sort(function (a, b) { return b.importance - a.importance; }).slice(0, 35), [{k: 'subject'}, {k: 'topic'}, {k: 'questions', n: 1, f: AX.fmt}, {k: 'per_100_per_paper', n: 1}, {k: 'papers_pct', n: 1}, {k: 'years_present', n: 1}, {k: 'effective_l4', n: 1}, {k: 'importance', n: 1, bar: 1}, {k: 'depth', n: 1}], function (r) { return enc(r.subject, r.topic); });
+});
+dash.draw('concept-filter', function (sel) {
+  var s = AX.ok('subsubtopics'); var subs = s ? Array.from(new Set(s.map(function (d) { return d.subject; }))).sort() : [];
+  var cur = sel.value; sel.replaceChildren.apply(sel, [new Option('All subjects', '')].concat(subs.map(function (x) { return new Option(x, x); }))); sel.value = subs.includes(cur) ? cur : '';
+  sel.onchange = function () { dash.draw('concepts-body'); };
+});
+dash.draw('concepts-body', function (tb) {
+  var s = AX.ok('subsubtopics'); if (!s) { tb.replaceChildren(); return; }
+  var f = document.getElementById('ax-subject'), v = f ? f.value : '';
+  AX.rows(tb, s.filter(function (d) { return !v || d.subject === v; }).sort(function (a, b) { return b.importance - a.importance; }).slice(0, 60), [{k: 'subject'}, {k: 'subtopic'}, {k: 'subsubtopic'}, {k: 'questions', n: 1}, {k: 'papers_pct', n: 1}, {k: 'years_present', n: 1}, {k: 'importance', n: 1, bar: 1}, {k: 'depth', n: 1}], function (r) { return enc(r.subject, r.topic, r.subtopic, r.subsubtopic); });
+});
+dash.draw('spec-body', function (tb) {
+  var s = AX.ok('specialist_subtopics'); if (!s) { tb.replaceChildren(); return; }
+  AX.rows(tb, s.slice().sort(function (a, b) { return b.importance - a.importance; }).slice(0, 40), [{k: 'discipline'}, {k: 'subtopic'}, {k: 'questions', n: 1}, {k: 'statement_pct', n: 1}, {k: 'effective_l4', n: 1}, {k: 'importance', n: 1, bar: 1}, {k: 'depth', n: 1}], function (r) { return enc(r.discipline, r.subtopic); });
+});
+dash.draw('repeat-body', function (tb) {
+  var s = AX.ok('repeated'); if (!s) { tb.replaceChildren(); return; }
+  AX.rows(tb, s.slice(0, 25), [{k: 'rank', n: 1}, {k: 'q', f: function (t) { t = String(t).replace(/\s+/g, ' '); return t.length > 160 ? t.slice(0, 157) + '…' : t; }}, {k: 'subject'}, {k: 'papers', n: 1}, {k: 'years'}], function (r) { return String(r.rank); });
+});
+</script>
