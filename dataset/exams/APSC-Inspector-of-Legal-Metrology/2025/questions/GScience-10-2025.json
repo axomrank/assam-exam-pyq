@@ -308,12 +308,12 @@
   "paper": "GScience-10-2025",
   "q_no": 11,
   "context": null,
-  "question": "If sin A:cosA= 4:7, then 7 sin A - 3 cos A 7 sin A + 2 cos A is",
+  "question": "If sinA:cosA= 4:7, then 7 sin A - 3 cos A 7 sin A + 2cos A is 1",
   "options": {
-   "A": "16",
-   "B": "3",
-   "C": "3",
-   "D": "312"
+   "A": "6 1",
+   "B": "3 3",
+   "C": "14 3",
+   "D": "2"
   },
   "answer": "A",
   "answer_text": null,
@@ -327,12 +327,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_repeat",
-   "math"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-Inspector-of-Legal-Metrology-2025-GScience-10-2025/q011.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -635,11 +632,10 @@
   "flags": [
    "symbols",
    "math",
-   "low_confidence"
+   "low_confidence",
+   "image_dropped_checked"
   ],
-  "images": [
-   "images/APSC-Inspector-of-Legal-Metrology-2025-GScience-10-2025/q021.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -651,8 +647,8 @@
   "context": null,
   "question": "The length of the arc of the parabola x2 = 4ay measured from the vertex to one extremity of the latus rectum is",
   "options": {
-   "A": "log(1+√\\sqt{})",
-   "B": "log$√\\sqrt2$",
+   "A": "log(1+\\st{2})",
+   "B": "log√\\sqrt2}$",
    "C": "log2",
    "D": "None of the above"
   },
@@ -668,12 +664,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "symbols",
-   "math"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-Inspector-of-Legal-Metrology-2025-GScience-10-2025/q022.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -811,8 +804,8 @@
   "options": {
    "A": "1 1",
    "B": "2 1",
-   "C": "$2}$",
-   "D": ""
+   "C": "2",
+   "D": "4"
   },
   "answer": "C",
   "answer_text": null,
@@ -826,12 +819,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete",
-   "symbols"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-Inspector-of-Legal-Metrology-2025-GScience-10-2025/q027.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -841,12 +831,12 @@
   "paper": "GScience-10-2025",
   "q_no": 28,
   "context": null,
-  "question": "A desperado fires a bullet horizon-tally into an open water tank creating a hole at a distance h below the surface of water. The pressure at the surface of water and the pressure at the exit hole is same as the atmospheric pressure. If the hole is taken as a reference level for the vertical height, h of the water surface, then which of the following is the correct answer for speed v of the water running out of the hole? (g = acceleration due to gravity)",
+  "question": "A desperado fires a bullet horizon-tally into an open water tank creating a hole at a distance h below the surface of water. The pressure at the surface of water and the pressure at the exit hole is same as the atmospheric pressure. If the hole is taken as a reference level for the vertical height, h of the water surface, then which of the following is the correct answer for speed ν of the water running out of the hole?",
   "options": {
-   "A": "ν= gh",
-   "B": "ν = √2gh",
-   "C": "ν= √q4gh gh",
-   "D": "ν ="
+   "A": "g = acceleration due to gravity) gh (B) ν = √2gh",
+   "B": "ν= 2",
+   "C": "ν = √4gh",
+   "D": "ν= gh 4"
   },
   "answer": "B",
   "answer_text": null,
@@ -860,12 +850,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "symbols",
-   "math"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-Inspector-of-Legal-Metrology-2025-GScience-10-2025/q028.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -875,9 +862,9 @@
   "paper": "GScience-10-2025",
   "q_no": 29,
   "context": null,
-  "question": "Assume a first-order binomial expansion of h -2 1+ R where h+ R is the distance to an object from the centre of the earth, R being the radius of the earth. The acceleration dueto gravity experienced by the object at a height h is 5·8 m-s-2. If M is the mass of the earth, then which one of the following is the correct expression for the height of the object from the surface of the earth? (G= universal constant of gravitation and g=9.8 m-s-2). 2R2 2R3",
+  "question": "Assumea first-orderbinomial expansion of h -2 1+ R where h+ R is the distance to an object from the centre of the earth, R being the radius of the earth. The acceleration due togravity experienced by the object at a height h is 5·8 m-s-2. If M is the mass of the earth, then which one of the following is the correct expression for the height of the object from the surface of the earth? (G= universal constant of gravitation and g=9·8 m-s-2). 2R2 2R3",
   "options": {
-   "A": "h = GM $R^{}$",
+   "A": "h = GM $R^{2}$",
    "B": "h = GM R3",
    "C": "h = GM",
    "D": "h =$ GM"
@@ -894,12 +881,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "symbols",
-   "math"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-Inspector-of-Legal-Metrology-2025-GScience-10-2025/q029.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -973,7 +957,7 @@
   "paper": "GScience-10-2025",
   "q_no": 32,
   "context": null,
-  "question": "The density of a material is 8.0 × 103 kg/m3. The volume of water that has the same mass as one cubic metre of that material is to be placed inside a cubical container of side L such that water completely fills the container. The value of L that is chosen is (density of water = 103}kg/m3)",
+  "question": "The density of a material is 8·0 × 10³3 kg/m³3. The volume of water that has the same mass as one cubic metre of that material is to be placed inside a cubical container of side L such that water completely fills the container. The value of L that is chosen is (density of water = 103kg/m3)",
   "options": {
    "A": "1·78 m",
    "B": "2·00 m",
@@ -992,12 +976,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "symbols",
-   "math"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-Inspector-of-Legal-Metrology-2025-GScience-10-2025/q032.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -1038,9 +1019,9 @@
   "context": null,
   "question": "The magnitude of electric field E produced by a uniformly charged sphere varies with distance r from its centre as 1 1",
   "options": {
-   "A": "$\\2}$ 1",
+   "A": "$2}$ 1",
    "B": "1",
-   "C": "",
+   "C": "4 r",
    "D": "$\\sqrtr$"
   },
   "answer": "A",
@@ -1055,12 +1036,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete",
-   "symbols"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-Inspector-of-Legal-Metrology-2025-GScience-10-2025/q034.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -1306,11 +1284,10 @@
   "subtopic": "",
   "flags": [
    "symbols",
-   "math"
+   "math",
+   "image_dropped_checked"
   ],
-  "images": [
-   "images/APSC-Inspector-of-Legal-Metrology-2025-GScience-10-2025/q042.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -1431,11 +1408,10 @@
   "flags": [
    "symbols",
    "math",
-   "low_confidence"
+   "low_confidence",
+   "image_dropped_checked"
   ],
-  "images": [
-   "images/APSC-Inspector-of-Legal-Metrology-2025-GScience-10-2025/q046.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -1522,11 +1498,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "math"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-Inspector-of-Legal-Metrology-2025-GScience-10-2025/q049.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -1598,10 +1572,10 @@
   "context": null,
   "question": "A piston with a small cross-sectional area A1 exerts a force F1 on a confined incompressible fluid. The pressure is transmitted through the fluid undiminished in magnitude to a large area of cross-section A2, where F2 is the force. Which one of the following relations is true?",
   "options": {
-   "A": "F2 =$ A1 F1 A2",
-   "B": "F2 A2 F1 = $A_1$",
-   "C": "F2 = A1A2 F1",
-   "D": "F2 = A_2 $A1F"
+   "A": "F2 = $A_1$ F1 A2",
+   "B": "F2= A_{2 F1$ $A_{1",
+   "C": "F2 A1A2 = F1",
+   "D": "A2 F2 = $A{F$"
   },
   "answer": "B",
   "answer_text": null,
@@ -1615,13 +1589,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "symbols",
-   "math",
-   "low_confidence"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-Inspector-of-Legal-Metrology-2025-GScience-10-2025/q052.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -1631,12 +1601,12 @@
   "paper": "GScience-10-2025",
   "q_no": 53,
   "context": null,
-  "question": "An object of mass m is initially at rest. It is acted upon by a varying force F=kji+k2t³}, t is in second and k1 and k2 are constants. The velocity of the object at t= 1s is K2",
+  "question": "An object of mass m is initially at rest. It is acted upon by a varying force F=ki+k2t³}, t is in second and k1 and k2 are constants. The velocity of the object at t= Is is",
   "options": {
-   "A": "k+ k1 4k2 <)",
-   "B": "i+ m m",
-   "C": "k1 k2 j m m k1 k2",
-   "D": "i+ m 4m"
+   "A": "$_ i$ K2 (. 4 k1 4k2",
+   "B": "+? m m k1 k2 <)",
+   "C": "m m k1 k2 <J",
+   "D": "+? m 4m"
   },
   "answer": "D",
   "answer_text": null,
@@ -1650,12 +1620,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "symbols",
-   "math"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-Inspector-of-Legal-Metrology-2025-GScience-10-2025/q053.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -1747,11 +1714,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "math"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-Inspector-of-Legal-Metrology-2025-GScience-10-2025/q056.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {

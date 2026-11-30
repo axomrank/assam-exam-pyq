@@ -94,8 +94,13 @@
   "paper": "GS-JE-PHE-29-2023",
   "q_no": 4,
   "context": null,
-  "question": "Which one of the sports organizations was suspended by the Ministry of Sports recently? BFI IOA BCCI (WFI",
-  "options": {},
+  "question": "Which one of the sports organizations was suspended by the Ministry of Sports recently?",
+  "options": {
+   "A": "BFI",
+   "B": "IOA",
+   "C": "BCCI",
+   "D": "WFI"
+  },
   "answer": "C",
   "answer_text": null,
   "answer_note": null,
@@ -108,11 +113,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-JE-PHE-2023-GS-JE-PHE-29-2023/q004.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -267,8 +270,13 @@
   "paper": "GS-JE-PHE-29-2023",
   "q_no": 10,
   "context": null,
-  "question": "In which of the following countries BRICS will hold its Summit this year? Brazil Russia India ) South Africa",
-  "options": {},
+  "question": "In which of the following countries BRICS will hold its Summit this year?",
+  "options": {
+   "A": "Brazil",
+   "B": "Russia",
+   "C": "India",
+   "D": "South Africa"
+  },
   "answer": "B",
   "answer_text": null,
   "answer_note": null,
@@ -281,11 +289,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-JE-PHE-2023-GS-JE-PHE-29-2023/q010.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -672,8 +678,13 @@
   "paper": "GS-JE-PHE-29-2023",
   "q_no": 24,
   "context": null,
-  "question": "Find out the correct chronological order. Gaurinath Singha-Pramatta Singha-Rajeswar Singha- Lakshmi Singha Pramatta Singha-Rajeswar Singha-Lakshmi Singha- Gaurinath Singha Lakshmi Singha-Pramatta Singha-Rajeswar Singha- Gaurinath Singha Rajeswar Singha-Pramatta Singha-Lakshmi Singha- Gaurinath Singha",
-  "options": {},
+  "question": "Find out the correct chronological order.",
+  "options": {
+   "A": "Gaurinath Singha-Pramatta Singha-Rajeswar Singha- Lakshmi Singha",
+   "B": "Pramatta Singha-Rajeswar Singha-Lakshmi Singha- Gaurinath Singha",
+   "C": "Lakshmi Singha-Pramatta Singha-Rajeswar Singha- Gaurinath Singha",
+   "D": "Rajeswar Singha-Pramatta Singha-Lakshmi Singha- Gaurinath Singha"
+  },
   "answer": "B",
   "answer_text": null,
   "answer_note": null,
@@ -686,11 +697,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-JE-PHE-2023-GS-JE-PHE-29-2023/q024.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -874,8 +883,13 @@
   "paper": "GS-JE-PHE-29-2023",
   "q_no": 31,
   "context": null,
-  "question": "The concept of Five-Year Plans in India was borrowed from Russia Great Britain )USA None of the above",
-  "options": {},
+  "question": "The concept of Five-Year Plans in India was borrowed from",
+  "options": {
+   "A": "Russia",
+   "B": "Great Britain",
+   "C": "USA",
+   "D": "None of the above"
+  },
   "answer": "A",
   "answer_text": null,
   "answer_note": null,
@@ -888,11 +902,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-JE-PHE-2023-GS-JE-PHE-29-2023/q031.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -931,7 +943,7 @@
   "paper": "GS-JE-PHE-29-2023",
   "q_no": 33,
   "context": null,
-  "question": "Match List-I with List-II and select the correct answer using the codes given below the Lists :\nList-I (Types of forest):\n  a. Tropical rainforest 1. Sundarbans\n  b. Monsoon forest\n  c. Thorny bushes\n  d. Tidal forest\nList-II (Areas associated):\n  2. Andaman & Nicobar Islands\n  3. Uttar Pradesh and Bihar\n  4. Rajasthan and Gujarat\nCodes :",
+  "question": "Match List-I with List-II and select the correct answer using the codes given below the Lists :\nList-I (Types of forest):\n  a. Tropical rainforest\n  b. Monsoon forest\n  c. Thorny bushes\n  d. Tidal forest\nList-II (Areas associated):\n  1. Sundarbans\n  2. Andaman & Nicobar Islands\n  3. Uttar Pradesh and Bihar\n  4. Rajasthan and Gujarat\nCodes :",
   "options": {
    "A": "a-2, b-3, c-4, d-1",
    "B": "a-1, b-2, c-3, d-4",
@@ -951,11 +963,9 @@
   "subtopic": "",
   "match": true,
   "flags": [
-   "match_unverified"
+   "image_dropped_checked"
   ],
-  "images": [
-   "images/APSC-JE-PHE-2023-GS-JE-PHE-29-2023/q033.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -1692,8 +1702,13 @@
   "paper": "GS-JE-PHE-29-2023",
   "q_no": 59,
   "context": null,
-  "question": "Weibo is a social media platform popularly used in South Korea\n(B) China Thailand Japan",
-  "options": {},
+  "question": "Weibo is a social media platform popularly used in",
+  "options": {
+   "A": "South Korea",
+   "B": "China",
+   "C": "Thailand",
+   "D": "Japan"
+  },
   "answer": "B",
   "answer_text": null,
   "answer_note": null,
@@ -1706,11 +1721,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-JE-PHE-2023-GS-JE-PHE-29-2023/q059.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {

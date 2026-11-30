@@ -383,12 +383,12 @@
   "paper": "Sci-Offic-Bio-GS-Directorate-01-2025",
   "q_no": 14,
   "context": null,
-  "question": "Which wavelength is used to measure DNA concentration using UV spectrophotometry?\n(A) 230 nm\n(B) 260 nm\n(C) 280 nm 320 nm\n15. The annealing temperature in PCR depends on\n(A) DNA concentration\n(B) primer melting temperature\n(C) polymerase activity\n(D) magnesium ion concentration\n16. Which of the following forensically important markers consists of short, repeating units of 2-6 base pairs?\nA) VNTR\n(B) STR\n(C) SNP\n(D) None of the above\n17. In a paternity test involving a father-daughter, which marker type is most informative?\n(A) Y-STR",
+  "question": "Which wavelength is used to measure DNA concentration using UVspectrophotometry?",
   "options": {
-   "A": "BmtDNA",
-   "B": "X-STR",
-   "C": "None of the above",
-   "D": "3 [ P.T.O."
+   "A": "230 nm",
+   "B": "260 nm",
+   "C": "280 nm",
+   "D": "320 nm"
   },
   "answer": "B",
   "answer_text": null,
@@ -402,11 +402,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "match_unverified"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-Forensic-Scientific-Officer-2025-Sci-Offic-Bio-GS-Directorate-01-2025/q014.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -851,12 +849,12 @@
   "paper": "Sci-Offic-Bio-GS-Directorate-01-2025",
   "q_no": 30,
   "context": null,
-  "question": "The slogan 'Creative India, Innovative India' is associated with\n(A) Make in India (National IPR Policy\n(C) Digital India Mission\n(D) Atmanirbhar Bharat Abhiyan\n31. Why is NABL accreditation important for forensic laboratories in India?\n(A) To reduce case backlog\n(B) To ensure scientific validity and international acceptance of reports\n(C) To allow forensic labs to conduct autopsies\n(D) To provide legal training to forensic scientists\n32. Which of the following factors contributes to uncertainty in forensic DNA analysis?\n(A) Pipetting error\n(B) Instrument calibration\n(C) Environmental contamination\n(D)All of the above\n33. Innate immunity is ) specific",
+  "question": "The slogan 'Creative India, Innovative India'is associated with",
   "options": {
-   "A": "acquired after infection",
-   "B": "present from birth, nonspecific",
-   "C": "memory-based",
-   "D": "5 [ P.T.O."
+   "A": "Make in India",
+   "B": "National IPR Policy",
+   "C": "Digital India Mission",
+   "D": "Atmanirbhar Bharat Abhiyan"
   },
   "answer": "B",
   "answer_text": null,
@@ -870,11 +868,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "match_unverified"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-Forensic-Scientific-Officer-2025-Sci-Offic-Bio-GS-Directorate-01-2025/q030.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -1348,12 +1344,12 @@
   "paper": "Sci-Offic-Bio-GS-Directorate-01-2025",
   "q_no": 47,
   "context": null,
-  "question": "What is the role of spore prints in Psilocybe mushroom identification?\n(A) Detecting toxins\n( Determining age\n(C) Confirming species via spore color\n(D) Measuring psilocybin content\n48. Which component is unique to Gram-negative bacterial outer membrane?\n(A) Teichoic acid\nPeptidoglycan\n(C) Lipopolysaccharide (LPS) Capsule\n49. Presence of diatoms in bone marrow indicates\n(A) postmortem immersion\n(B) antemortem drowning\npoisoning\n(hypothermia\n50. Algae can be used in forensic science to\n(A) identify time of death",
+  "question": "What is the role of spore prints in Psilocybe mushroom identification?",
   "options": {
-   "A": "trace water source in drowning cases",
-   "B": "detect explosives",
-   "C": "analyze fingerprints",
-   "D": "7 [ P.T.O."
+   "A": "Detecting toxins",
+   "B": "Determining age",
+   "C": "Confirming species via spore color",
+   "D": "Measuring psilocybin content"
   },
   "answer": "C",
   "answer_text": null,
@@ -1367,11 +1363,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "match_unverified"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-Forensic-Scientific-Officer-2025-Sci-Offic-Bio-GS-Directorate-01-2025/q047.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {

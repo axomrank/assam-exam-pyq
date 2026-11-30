@@ -948,12 +948,12 @@
   "paper": "AM-AEGCL-GS-13-2023",
   "q_no": 35,
   "context": null,
-  "question": "Three of the following are the core competencies as put forward by the Genos model of emotional intelli-gence. Identify the correct one.\n(A) Positive influence, authenticity and self-management\n() Empathy, resilience and optimism\n(C) Self-awareness,time management and hope\n(D) Effective listening, open mindedness and wisdom\n36. \"While personality of children is assessed through self-report measures,emotional intelligence uses projective techniques. The above statement is\n(A) correct\n(B) incorrect\n(C) partially correct\n(D) Depends on the assessor\n37. The diagnosticand statistical manual of mentaldisorders is reviewed and published by\n(A) American Psychological Association",
+  "question": "Three of the following are the core competencies as put forward by the Genos model of emotional intelli-gence. Identify the correct one.",
   "options": {
-   "A": "American Psychiatric Association",
-   "B": "World Health Organisation",
-   "C": "Rehabilitation Council of India",
-   "D": "7 [ P.T.O."
+   "A": "Positive influence, authenticity and self-management",
+   "B": "Empathy, resilience and optimism",
+   "C": "Self-awareness, time management and hope",
+   "D": "Effective listening, open mindedness and wisdom"
   },
   "answer": "A",
   "answer_text": null,
@@ -967,11 +967,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "match_unverified"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-AEGCL-Assistant-Manager-2023-AM-AEGCL-GS-13-2023/q035.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -1242,11 +1240,11 @@
   "paper": "AM-AEGCL-GS-13-2023",
   "q_no": 45,
   "context": null,
-  "question": "Goleman suggests a three-fold approach to learn about one's emotional intelligence. First is assessment, second is finding out which aspect needs more attention. Identify the third. adi 9msH",
+  "question": "Goleman suggests three-fold approach to learn about one's emotional intelligence. First is assessment, second is finding out which aspect needs more attention. Identify the third.",
   "options": {
    "A": "Feedback",
    "B": "Training",
-   "C": "Both (A) and (B) noifsisqO",
+   "C": "Both (A) and (B)",
    "D": "None of the above"
   },
   "answer": "C",
@@ -1261,11 +1259,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "low_confidence"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-AEGCL-Assistant-Manager-2023-AM-AEGCL-GS-13-2023/q045.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -1424,8 +1420,8 @@
   "options": {
    "A": "Photosphere",
    "B": "Corona",
-   "C": "Chromosphere mnaim",
-   "D": "Core aastqab gilasy"
+   "C": "Chromosphere",
+   "D": "Core Oteaerqeb digilasy"
   },
   "answer": "A",
   "answer_text": null,
@@ -1439,11 +1435,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "low_confidence"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-AEGCL-Assistant-Manager-2023-AM-AEGCL-GS-13-2023/q051.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -1877,7 +1871,7 @@
   "paper": "AM-AEGCL-GS-13-2023",
   "q_no": 66,
   "context": null,
-  "question": "Match the writers with their novels : Writers Novels\nList-I:\n  a. Homen Borgohain\n  b. Syed Abdul Malik\n  c. Debendranath Acharya\n  d. Chandra Prasad Saikia\n  e. Birendra Kumar Bhattacharya\n  f. Nirupama Borgohain 6. Pita Putra\nList-II:\n  1. Abhijatri\n  2. Mrityunjay\n  3. Maharathi\n  4. Aghari Atmar Kahini\n  5. Jangam\nSelect the correct answer using the codes given below.",
+  "question": "Match the writers with their novels : Writers Novels\nList-I:\n  a. Homen Borgohain\n  b. Syed Abdul Malik\n  c. Debendranath Acharya\n  d. Chandra Prasad Saikia\n  e. Birendra Kumar Bhattacharya\n  f. Nirupama Borgohain\nList-II:\n  1. Abhijatri\n  2. Mrityunjay\n  3. Maharathi\n  4. Aghari Atmar Kahini\n  5. Jangam\n  6. Pita Putra\nSelect the correct answer using the codes given below.",
   "options": {
    "A": "a b c d e f 5 4 2 1 3 6 B (A)",
    "B": "a b c d e f 5 6 1 2 3 4 b",
@@ -2267,11 +2261,10 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "question_short"
+   "question_short",
+   "reocr"
   ],
-  "images": [
-   "images/APSC-AEGCL-Assistant-Manager-2023-AM-AEGCL-GS-13-2023/q078.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -2333,11 +2326,10 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "question_short"
+   "question_short",
+   "reocr"
   ],
-  "images": [
-   "images/APSC-AEGCL-Assistant-Manager-2023-AM-AEGCL-GS-13-2023/q080.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {

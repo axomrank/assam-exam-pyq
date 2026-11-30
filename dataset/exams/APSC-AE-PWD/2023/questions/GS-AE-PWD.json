@@ -643,12 +643,12 @@
   "paper": "GS-AE-PWD",
   "q_no": 23,
   "context": null,
-  "question": "Geomorphologically which one of the following mountain ranges in India is oldest? () Himalaya Aravalli\n(C) Vindhyas ) Sahyadri\n24. Which foreign country of the following is closest to Andaman Islands? () Sri Lanka Myanmar\n(C) Indonesia Thailand\n25. The Indian subcontinent was originally a part of which one of the following land masses?\n(A) Jurassic land () Angaraland Aryavarta\n(D) Gondwanaland\n26. Which forest is single-handedly planted by the forest man, Jadav Payeng? ) Molai forest (Barnadi forest\n(C) Barail forest ()Dihing forest\n27. Assam shares international border with which of the following countries?\n(A) Nepal and Bangladesh",
+  "question": "Geomorphologically which one of the following mountain ranges in India is oldest?",
   "options": {
-   "A": "Bhutan and Bangladesh",
-   "B": "Bhutan, Myanmar and Bangladesh",
-   "C": "Bhutan, Nepal and China",
-   "D": "5 [ P.T.O."
+   "A": "Himalaya",
+   "B": "Aravalli",
+   "C": "Vindhyas",
+   "D": "Sahyadri"
   },
   "answer": "B",
   "answer_text": null,
@@ -662,11 +662,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "match_unverified"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-AE-PWD-2023-GS-AE-PWD/q023.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -1750,7 +1748,7 @@
   "paper": "GS-AE-PWD",
   "q_no": 61,
   "context": null,
-  "question": "Match the Authors (List—I) with Books (List—II) :\nList-I:\n  a. Kalidasa\n  b. Shudraka\n  c. Bharavi\n  d. Vishakhadatta 4. Meghaduta\nList-II:\n  1. Mudrarakshasa\n  2. Kiratarjuniya\n  3. Mrichhakatika\nSelect the correct answer using the codes given below.",
+  "question": "Match the Authors (List—I) with Books (List—II) :\nList-I:\n  a. Kalidasa\n  b. Shudraka\n  c. Bharavi\n  d. Vishakhadatta\nList-II:\n  1.Mudrarakshasa\n  2. Kiratarjuniya\n  3. Mrichhakatika\n  4. Meghaduta\nSelect the correct answer using the codes given below.",
   "options": {
    "A": "a-4, b-1, c-3, d-2",
    "B": "a-4, b-3, c-2, d-1",
@@ -1770,11 +1768,9 @@
   "subtopic": "",
   "match": true,
   "flags": [
-   "match_unverified"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-AE-PWD-2023-GS-AE-PWD/q061.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -2339,8 +2335,13 @@
   "paper": "GS-AE-PWD",
   "q_no": 81,
   "context": null,
-  "question": "'Judima' is a local drink of which one of the following ethnic groups? The Karbis\n(B) The Dimasas\n(C) The Tiwas\n(D) The Madahis",
-  "options": {},
+  "question": "'Judima' is a local drink of which one of the following ethnic groups?",
+  "options": {
+   "A": "The Karbis",
+   "B": "The Dimasas",
+   "C": "The Tiwas",
+   "D": "The Madahis"
+  },
   "answer": "B",
   "answer_text": null,
   "answer_note": null,
@@ -2353,11 +2354,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-AE-PWD-2023-GS-AE-PWD/q081.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {

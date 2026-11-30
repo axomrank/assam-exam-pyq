@@ -789,7 +789,7 @@
   "paper": "SocialWorks-CDPO-33-2023",
   "q_no": 28,
   "context": null,
-  "question": "Match the items in List-I with List-II : List-I List—II Pink Revolution i) Poultry\nb) Yellow Revolution ii) Oilseeds\nc) Golden Revolution (iii) Honey Brown Revolution (iv) Coffee\nSelect the correct answer using the\ncodes given below.",
+  "question": "Match the items in List-I with List-II :\nList-I:\n  (a) Pink Revolution\n  (b) Yellow Revolution\n  (c) Golden Revolution\n  (d) Brown Revolution\nList-II:\n  (i) Poultry\n  (ii) Oilseeds\n  (iii) Honey\n  (iv) Coffee\nSelect the correct answer using the codes given below.",
   "options": {
    "A": "a-i, b-ii, c-iii, d-iv",
    "B": "a-iv, b-iii, c-ii, d-i",
@@ -808,11 +808,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "match_unverified"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-CDPO-2023-SocialWorks-CDPO-33-2023/q028.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -880,8 +878,13 @@
   "paper": "SocialWorks-CDPO-33-2023",
   "q_no": 31,
   "context": null,
-  "question": "Who was associated with the conscientization model of social action? Saul Alinsky Paulo Freire () Mahatma Gandhi\n(D) Antonio Gramsci",
-  "options": {},
+  "question": "Who was associated with n the conscientization model of social action?",
+  "options": {
+   "A": "Saul Alinsky",
+   "B": "Paulo Freire",
+   "C": "Mahatma Gandhi",
+   "D": "Antonio Gramsci"
+  },
   "answer": "B",
   "answer_text": null,
   "answer_note": null,
@@ -894,11 +897,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-CDPO-2023-SocialWorks-CDPO-33-2023/q031.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -1024,12 +1025,12 @@
   "paper": "SocialWorks-CDPO-33-2023",
   "q_no": 36,
   "context": null,
-  "question": "Match the items in List-I with List-II: List—I List—II Palak Dil (i) Manipur",
+  "question": "Match the items in List-I with List—II :\nList-I:\n  (a) Palak Dil\n  (b) Deepor Beel\n  (c) Rudrasagar Lake\n  (d) Loktak Lake\nList-II:\n  (i) Manipur\n  (ii) Mizoram\n  (iii) Assam\n  (iv) Tripura\nSelect the correct answer using the codes given below.",
   "options": {
-   "A": "Deepor Beel (ii) Mizoram Rudrasagar Lake (ii) Assam Loktak Lake (iv) Tripura Select the correct answer using the codes given below.",
-   "B": "a b c d ii iii i iv",
-   "C": "a b c d ii iii iv i ) a b c d ii iv iii i",
-   "D": "a b c d iv iii ii i"
+   "A": "a-ii, b-iii, c-i, d-iv",
+   "B": "a-ii, b-iii, c-iv, d-i",
+   "C": "a-ii, b-iv, c-iii, d-i",
+   "D": "a-iv, b-iii, c-ii, d-i"
   },
   "answer": "B",
   "answer_text": null,
@@ -1043,11 +1044,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "match_unverified"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-CDPO-2023-SocialWorks-CDPO-33-2023/q036.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {

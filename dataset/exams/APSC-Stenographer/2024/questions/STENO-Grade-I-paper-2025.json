@@ -213,8 +213,13 @@
   "paper": "STENO-Grade-I-paper-2025",
   "q_no": 8,
   "context": null,
-  "question": "There are only a few people who still letters. rite writes write right",
-  "options": {},
+  "question": "There are only a few people who still letters.",
+  "options": {
+   "A": "rite",
+   "B": "writes",
+   "C": "write",
+   "D": "right"
+  },
   "answer": "C",
   "answer_text": null,
   "answer_note": null,
@@ -227,11 +232,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-Stenographer-2024-STENO-Grade-I-paper-2025/q008.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -269,8 +272,13 @@
   "paper": "STENO-Grade-I-paper-2025",
   "q_no": 10,
   "context": null,
-  "question": "I always use when I make roties. flower floor flour flora Directions (Q. Nos.11 to 15) : Out of the four alternatives, choose the one which can be substituted for the given sentence.",
-  "options": {},
+  "question": "I always use when I make roties.",
+  "options": {
+   "A": "flower floor flour flora",
+   "B": "Directions (Q. Nos. 11 to 15) : Out of the",
+   "C": "four alternatives, choose the one which can",
+   "D": "be substituted for the given sentence."
+  },
   "answer": "C",
   "answer_text": null,
   "answer_note": null,
@@ -283,11 +291,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-Stenographer-2024-STENO-Grade-I-paper-2025/q010.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -297,8 +303,13 @@
   "paper": "STENO-Grade-I-paper-2025",
   "q_no": 11,
   "context": null,
-  "question": "To free anything from germs. (Cauterize (B) Sterilize Antiseptic (D)Antivirus",
-  "options": {},
+  "question": "To free anything from germs.",
+  "options": {
+   "A": "Cauterize",
+   "B": "Sterilize",
+   "C": "Antiseptic",
+   "D": "Antivirus"
+  },
   "answer": "B",
   "answer_text": null,
   "answer_note": null,
@@ -311,11 +322,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-Stenographer-2024-STENO-Grade-I-paper-2025/q011.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -325,8 +334,13 @@
   "paper": "STENO-Grade-I-paper-2025",
   "q_no": 12,
   "context": "Directions (Q. Nos.11 to 15) : Out of the\nfour alternatives, choose the one which can\nbe substituted for the given sentence.\n11. To free anything from germs.\n(C) auterize (B) Sterilize\n(?) Antiseptic (D)Antivirus\n12. An assembly of worshippers.\n(?) Congregation\n(BConfiguration\nConfrontation\n(C) onflagration",
-  "question": "An assembly of worshippers. Congregation (BConfiguration Confrontation (Conflagration",
-  "options": {},
+  "question": "An assembly of worshippers.",
+  "options": {
+   "A": "Congregation",
+   "B": "Configuration",
+   "C": "Confrontation",
+   "D": "Conflagration"
+  },
   "answer": "A",
   "answer_text": null,
   "answer_note": null,
@@ -339,11 +353,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-Stenographer-2024-STENO-Grade-I-paper-2025/q012.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -353,8 +365,13 @@
   "paper": "STENO-Grade-I-paper-2025",
   "q_no": 13,
   "context": null,
-  "question": "Soldiers who fight on horseback. ) Infantry Cavalry Artillery(Armoured",
-  "options": {},
+  "question": "Soldiers who fight on horseback.",
+  "options": {
+   "A": "Infantry",
+   "B": "Cavalry",
+   "C": "Artillery",
+   "D": "Armoured"
+  },
   "answer": "B",
   "answer_text": null,
   "answer_note": null,
@@ -367,11 +384,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-Stenographer-2024-STENO-Grade-I-paper-2025/q013.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -495,8 +510,13 @@
   "paper": "STENO-Grade-I-paper-2025",
   "q_no": 18,
   "context": null,
-  "question": "Rohit showed an for sports at a very early age. attitude imagination aptitude intuition",
-  "options": {},
+  "question": "Rohit showed an for sports at a very early age.",
+  "options": {
+   "A": "attitude",
+   "B": "imagination",
+   "C": "aptitude",
+   "D": "intuition"
+  },
   "answer": "C",
   "answer_text": null,
   "answer_note": null,
@@ -509,11 +529,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-Stenographer-2024-STENO-Grade-I-paper-2025/q018.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -1119,12 +1137,12 @@
   "paper": "STENO-Grade-I-paper-2025",
   "q_no": 42,
   "context": null,
-  "question": "While running multiple applications, user experiences slower performance due to insufficient RAM. Which of the following actions is most likely to improve the performance of the system?\n(A) Decrease the number of USB devices connected\n(B) Increase screen resolution\nInstalling additional RAM\n(DUpgrading processor\n4. Which of the following is the most appropriate response when encountering a suspected phishing email?",
+  "question": "While running multiple applications, a user experiences slower performance due to insufficient RAM. Which of the following actions is most likely to improve the performance of the system?",
   "options": {
-   "A": "Open the attachment to verify the contents",
-   "B": "Click the provided link to verify sender's identity",
-   "C": "Reply asking more details",
-   "D": "Report the email to the IT department"
+   "A": "Decrease the number of USB devices connected",
+   "B": "Increase screen resolution",
+   "C": "Installing additional RAM",
+   "D": "Upgrading processor"
   },
   "answer": "C",
   "answer_text": null,
@@ -1138,11 +1156,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "match_unverified"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-Stenographer-2024-STENO-Grade-I-paper-2025/q042.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -1587,11 +1603,11 @@
   "paper": "STENO-Grade-I-paper-2025",
   "q_no": 61,
   "context": null,
-  "question": "With reference to early inscriptions of Assam, which of the following statements is/are correct?\n1. Umachal rock inscription of Maharajadhiraja Surendra-varman is assigned to the Fifth Century.\n2. Barganga rock inscription of Paramabhattaraka Maharajadhiraja Bhutivarman is assigned to the Sixth Century.",
+  "question": "With reference to early inscriptions of Assam, which of the following statements is/are correct?\n1. Umachal rock inscription of Maharajadhiraja Surendra-varman is assigned to the Fifth Century.\n2. Barganga a rock inscription of Paramabhattaraka Maharajadhiraja Bhutivarman is assigned to the Sixth Century.\nSelect the correct answer from the\ncodes given below.",
   "options": {
-   "A": "Select the correct answer from the codes given below.",
-   "B": "AOnly 2 is correct",
-   "C": "Only 1 is correct Both 1 and 2 are correct",
+   "A": "Only 2 is correct",
+   "B": "Only 1 is correct",
+   "C": "Both 1 and 2 are correct",
    "D": "None of the above is correct"
   },
   "answer": "C",
@@ -1606,11 +1622,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "match_unverified"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-Stenographer-2024-STENO-Grade-I-paper-2025/q061.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -1707,11 +1721,11 @@
   "paper": "STENO-Grade-I-paper-2025",
   "q_no": 65,
   "context": null,
-  "question": "Match List-I with List-II and select the correct match from the codes given below the Lists :\nList-I List-II\na.Battle of Alaboi UdayadityaSingha\nb. Battle of Saraighat 2. Gadadhar Singha\nc.Battle of Itakhuli 3. Chakradhwaj Singha\n: cps",
+  "question": "Match List-I with List-II and select the correct match from the codes given below the Lists :\nList-I:\n  a. Battle of Alaboi\n  b. Battle of Saraighat\n  c. Battle of Itakhuli\nList-II:\n  1. Udayaditya Singha\n  2. Gadadhar Singha\n  3. Chakradhwaj Singha\nCodes :",
   "options": {
    "A": "a-3, b-1, c-2",
    "B": "a-2, b-1, c-3",
-   "C": "a-1, b-2, c-3",
+   "C": "a-1, b-2, C-3",
    "D": "a-2, b-3, c-1"
   },
   "answer": "A",
@@ -1726,11 +1740,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "match_unverified"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-Stenographer-2024-STENO-Grade-I-paper-2025/q065.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -1798,8 +1810,13 @@
   "paper": "STENO-Grade-I-paper-2025",
   "q_no": 68,
   "context": null,
-  "question": "Select the name of the person who attended the Delhi Darbar in 1911 which was organized to celebrate the coronation of King George V. Manik Chandra Barua (BChandra Kumar Agarwala Lakshminath Bezbarua Hem Chandra Goswami",
-  "options": {},
+  "question": "Select the name of the person who attended the Delhi Darbar in 1911 which was organized to celebrate the coronation of King George V.",
+  "options": {
+   "A": "Manik Chandra Barua",
+   "B": "Chandra Kumar Agarwala",
+   "C": "Lakshminath Bezbarua",
+   "D": "Hem Chandra Goswami"
+  },
   "answer": "A",
   "answer_text": null,
   "answer_note": null,
@@ -1812,11 +1829,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-Stenographer-2024-STENO-Grade-I-paper-2025/q068.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -1826,12 +1841,12 @@
   "paper": "STENO-Grade-I-paper-2025",
   "q_no": 69,
   "context": null,
-  "question": "Which of the following pairs is/are correctly matched?\nHemo Aideo —Ahom princess who was sent to the King of Bhutan 2Pijou Gabharu -Daughter of Badan Chandra Barphukan\n3. Ramani Gabharu - Ahom princess who was sent to the Mughal Emperor",
+  "question": "Which of the following pairs is/are correctly matched?\n1. Hemo Aideo — Ahom princess who was sent to the King of Bhutan\n2. Pijou Gabharu -Daughter of Badan Chandra Barphukan\n3. Ramani Gabharu - Ahom princess who was sent to the Mughal Emperor\nSelect the correct answer from the\ncodes given below.",
   "options": {
-   "A": "Select the correct answer from the codes given below.",
-   "B": "Only 1 is correct",
-   "C": "Only 2 is correct",
-   "D": "COnly 2 and 3 are correct All the above are correct"
+   "A": "Only 1 is correct",
+   "B": "Only 2 is correct",
+   "C": "Only 2 and 3 are correct",
+   "D": "All the above are correct"
   },
   "answer": "D",
   "answer_text": null,
@@ -1845,11 +1860,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "match_unverified"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-Stenographer-2024-STENO-Grade-I-paper-2025/q069.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {

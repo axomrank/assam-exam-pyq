@@ -1119,7 +1119,7 @@
   "question": "Fire can be",
   "options": {
    "A": "natural",
-   "B": "accidental",
+   "B": "ccidental",
    "C": "deliberate",
    "D": "All of the above"
   },
@@ -1135,11 +1135,10 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "question_short"
+   "question_short",
+   "reocr"
   ],
-  "images": [
-   "images/APSC-Forensic-Scientific-Officer-2023-Expl-GS-SO-26-2023/q039.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -2178,8 +2177,13 @@
   "paper": "Expl-GS-SO-26-2023",
   "q_no": 75,
   "context": null,
-  "question": "Consider the following statements and select the correct answer from the codes given below : The full form of PFBR is prototype fast breeder reactor. II. The PFBR is a 500 MWe sodium cooled fast breeder reactor being constructed near Kalpakkam in Kerala. III. The PFBR is a 500 MWe sodium cooled fast breeder reactor being constructed near Kalpakkam in Tamil Nadu. IV. A breeder reactor generates more fissile material than it consumes.\nCodes : ⅡI pue I (∀) (I and III ) I, III and IV DI, II and IV",
-  "options": {},
+  "question": "Consider the following statements and select the correct answer from the codes given below : I. The full form of PFBR is prototype fast breeder reactor. II. The PFBR is a 500 MWe sodium cooled fast breeder reactor being constructed near Kalpakkam in Kerala. III. The PFBR is a 500 MWe sodium cooled fast breeder reactor being constructed near Kalpakkam in Tamil Nadu. IV. A breeder reactor generates more fissile material than it consumes.",
+  "options": {
+   "A": "Codes :",
+   "B": "I and II I and III",
+   "C": "I, III and IV",
+   "D": "I, II and IV"
+  },
   "answer": "C",
   "answer_text": null,
   "answer_note": null,
@@ -2192,12 +2196,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete",
-   "symbols"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-Forensic-Scientific-Officer-2023-Expl-GS-SO-26-2023/q075.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -2683,8 +2684,13 @@
   "paper": "Expl-GS-SO-26-2023",
   "q_no": 92,
   "context": null,
-  "question": "A person who talks a lot is called 3 (A) speaker orator ) lecturer garrulous",
-  "options": {},
+  "question": "A person who talks a lot is called",
+  "options": {
+   "A": "speaker",
+   "B": "orator",
+   "C": "lecturer",
+   "D": "garrulous"
+  },
   "answer": "D",
   "answer_text": null,
   "answer_note": null,
@@ -2697,11 +2703,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-Forensic-Scientific-Officer-2023-Expl-GS-SO-26-2023/q092.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {

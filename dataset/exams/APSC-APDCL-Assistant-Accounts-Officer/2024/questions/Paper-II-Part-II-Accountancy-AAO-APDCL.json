@@ -6,12 +6,12 @@
   "paper": "Paper-II-Part-II-Accountancy-AAO-APDCL",
   "q_no": 1,
   "context": null,
-  "question": "Match the following in respect of\n1. A pre-determined cost\n2. A variable cost\n3. An irrecoverable cost\n4. An expense of the current period\nChoose the correct option.",
+  "question": "Match the following in respect of types of costs :\nList-I:\n  a. Sunk cost\n  b. Expired cost\n  C. Marginal cost\n  d. Standard cost\nList-II:\n  1. A pre-determined cost\n  2. A variable cost\n  3. An irrecoverable cost\n  4. An expense of the current period\nChoose the correct option.",
   "options": {
-   "A": "b-1, c-4, d-3",
-   "B": "b-1, c-3, d-4",
-   "C": "b-4, c-2, d-1",
-   "D": "b-4, c-1, d-2"
+   "A": "b c d 2 1 4 3",
+   "B": "a b c d 2 1 3 4",
+   "C": "b c d 3 4 2 1",
+   "D": "b c d 3 4 1 2"
   },
   "answer": "C",
   "answer_text": null,
@@ -25,11 +25,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "match_unverified"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-APDCL-Assistant-Accounts-Officer-2024-Paper-II-Part-II-Accountancy-AAO-APDCL/q001.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -101,8 +99,13 @@
   "paper": "Paper-II-Part-II-Accountancy-AAO-APDCL",
   "q_no": 4,
   "context": null,
-  "question": "Given below are two statements, one is labelled as Assertion (A) and the other is labelled as Reason (R). Read the statements and choose the correct answer using the options given below :\nAssertion (A) : GST is a comprehensive levy and collection on both goods and services at the same rate with the benefit of input tax credit or subtraction of value.\nReason (R) : GST is a destination-based tax and levied at a single point at the time of consumption of goods and services by the end consumer. Options : Both A) and (R)are correct () (A) is correct but (R) is incorrect ) Both (A) and (R) are incorrect ) (A)is incorrect but (R) is correct",
-  "options": {},
+  "question": "Given below are two statements, one is labelled as Assertion (A) and the other is labelled as Reason (R). Read the statements and choose the correct answer using the options given below :\nAssertion (A): GST is a comprehensive levy and collection on both goods and services at the same rate with the benefit of input tax credit or subtraction of value.\nReason (R) : GST is a destination-based tax and levied at a single point at the time of consumption of goods and services by the end consumer. Options :",
+  "options": {
+   "A": "Both (A) and (R) are correct",
+   "B": "(A) is correct but (R) is incorrect",
+   "C": "Both (A) and (R) are incorrect",
+   "D": "(A) is incorrect but (R) is correct"
+  },
   "answer": "A",
   "answer_text": null,
   "answer_note": null,
@@ -115,11 +118,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-APDCL-Assistant-Accounts-Officer-2024-Paper-II-Part-II-Accountancy-AAO-APDCL/q004.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -191,7 +192,7 @@
   "paper": "Paper-II-Part-II-Accountancy-AAO-APDCL",
   "q_no": 8,
   "context": null,
-  "question": "Match the following in respect of accounts of not-for-profit organi-zation :\nList-I:\n  a. Subscriptions\n  b. Legacies\n  c. Honorariums\n  d. Books & Period- 4. Capital receipts icals purchased\nList-II:\n  1. Revenue payments\n  2. Capital payments\n  3.Revenue receipts\nChoose the correct option.",
+  "question": "Match the following in respect of accounts of not-for-profit organi-zation :\nList-I:\n  a. Subscriptions\n  b. Legacies\n  c. Honorariums\n  d. Books & Period-\nList-II:\n  1. Revenue payments\n  2. Capital payments\n  3.Revenue receipts\n  4. Capital receipts icals purchased\nChoose the correct option.",
   "options": {
    "A": "a-2, b-1, c-3, d-4",
    "B": "a-2, b-3, c-1, d-4",
@@ -211,11 +212,9 @@
   "subtopic": "",
   "match": true,
   "flags": [
-   "match_unverified"
+   "image_dropped_checked"
   ],
-  "images": [
-   "images/APSC-APDCL-Assistant-Accounts-Officer-2024-Paper-II-Part-II-Accountancy-AAO-APDCL/q008.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -1608,12 +1607,12 @@
   "paper": "Paper-II-Part-II-Accountancy-AAO-APDCL",
   "q_no": 58,
   "context": null,
-  "question": "Match the following in respect of Statement of the\n1. Central Government to prescribe Accounting Standards\n2.Appointment of auditor\n3. Books of accounts to be kept by company\n4. Financial statements\nChoose the correct option.",
+  "question": "Match the following in respect of Financial Statement of the company :\nList-I:\n  a. Section 128\n  b. Section 129\n  c. Section 133\n  d. Section 139\nList-II:\n  1. Central Government to prescribe Accounting Standards\n  2. Appointment of auditor\n  3. Books of accounts to be kept by company\n  4. Financial statements\nChoose the correct option.",
   "options": {
-   "A": "b-1, c-3, d-4",
-   "B": "b-3, c-1, d-4",
-   "C": "b-2, c-4, d-1",
-   "D": "b-4, c-1, d-2"
+   "A": "a-2, b-1, c-3, d-4",
+   "B": "a-2, b-3, c-1, d-4",
+   "C": "a-3, b-2, c-4, d-1",
+   "D": "a-3, b-4, c-1, d-2"
   },
   "answer": "D",
   "answer_text": null,
@@ -1627,11 +1626,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "match_unverified"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-APDCL-Assistant-Accounts-Officer-2024-Paper-II-Part-II-Accountancy-AAO-APDCL/q058.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -2432,8 +2429,13 @@
   "paper": "Paper-II-Part-II-Accountancy-AAO-APDCL",
   "q_no": 92,
   "context": null,
-  "question": "In standard costing, variances are used to control costs. If the actual cost of direct materials exceeds the standard cost, which of the following represents the likely variance? Favourable material price variance\n(B) Unfavourable material price variance Favourable material usage variance\n(D) Unfavourable labour efficiency variance",
-  "options": {},
+  "question": "In standard costing, variances are used to control costs. If the actual cost of direct materials exceeds the standard cost, which of the following represents the likely variance?",
+  "options": {
+   "A": "Favourable material price variance",
+   "B": "Unfavourable material price variance",
+   "C": "Favourable material usage variance",
+   "D": "Unfavourable labour efficiency variance"
+  },
   "answer": "B",
   "answer_text": null,
   "answer_note": null,
@@ -2446,11 +2448,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-APDCL-Assistant-Accounts-Officer-2024-Paper-II-Part-II-Accountancy-AAO-APDCL/q092.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {

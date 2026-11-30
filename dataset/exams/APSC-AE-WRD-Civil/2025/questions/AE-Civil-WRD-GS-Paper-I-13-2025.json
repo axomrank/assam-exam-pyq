@@ -509,7 +509,7 @@
   "paper": "AE-Civil-WRD-GS-Paper-I-13-2025",
   "q_no": 18,
   "context": null,
-  "question": "Match the following Grasslands in\nList-I with the Continents in List—II in which they are found : List-I:\n  a. Puszta\n  b. Downs\n  c. Canterbury\n  d. Veld\nList-II:\n  1. Australia\n  2 New Zealand\n  3.South Africa\n  4. Hungary\nChoose the correct answer from the codes given below.",
+  "question": "Match the following Grasslands in\nList-I with the Continents in List—II in which they are found : List-I:\n  a. Puszta\n  b. Downs\n  c. Canterbury\n  d. Veld\nList-II:\n  1. Australia\n  3.South Africa\n  4. Hungary\n  2 New Zealand\nChoose the correct answer from the codes given below.",
   "options": {
    "A": "a b c d 4 3 1 2",
    "B": "a b c p 4 1 2 3",
@@ -1172,12 +1172,12 @@
   "paper": "AE-Civil-WRD-GS-Paper-I-13-2025",
   "q_no": 40,
   "context": null,
-  "question": "Which of the following statements refer to an ablation zone?\n(i) A region where there is a net removal of glacier.\n(ii) A region where there is a net formation of glacier.\n(iii) A region where there is no glacier or ice sheets or snow.\n(iv) A region where glacier or ice sheets are lost by melting and evaporation or due to wind and avalanche.\nChoose the correct answer from the\ncodes given below.\n(i) and (iii) only\n(ii) and ii) only\n(i) and iv) only\n(i)(ii),(ii) and iv)\n41. The Northeast India is one of the six most seismically active regions of the world. The other regions are\n(i) Mexico\n(ii) Taiwan iiCalifornia\niv) Syria\nChoose the correct answer from the\ncodes given below.",
+  "question": "Which of the following statements refer to an ablation zone?\n(i) A region where there is a net removal of glacier.\n(ii) A region where there is a net formation of glacier.\n(iii) A region where there is no glacier or ice sheets or snow.\n(iv) A region where glacier or ice sheets are lost by melting and evaporation or due to wind and avalanche.\nChoose the correct answer from the\ncodes given below.",
   "options": {
-   "A": "i) and (ii) only ii)and iv)only",
-   "B": "i), (ii) and (ii) only",
-   "C": "ii), (iii) and v only",
-   "D": "11 [ P.T.O."
+   "A": "i) and (iii) only",
+   "B": "ii) and ii) only",
+   "C": "and iv) only",
+   "D": "i)(ii),(ii) and (iv)"
   },
   "answer": "C",
   "answer_text": null,
@@ -1191,11 +1191,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "match_unverified"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-AE-WRD-Civil-2025-AE-Civil-WRD-GS-Paper-I-13-2025/q040.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {

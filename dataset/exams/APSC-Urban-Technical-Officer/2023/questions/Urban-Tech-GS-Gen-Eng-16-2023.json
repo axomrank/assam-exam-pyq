@@ -157,12 +157,12 @@
   "paper": "Urban-Tech-GS-Gen-Eng-16-2023",
   "q_no": 6,
   "context": null,
-  "question": "Parliament may from time-to-time by law make provisions with respect to all matters relating to, or in connection with, elections to either House of the Parliament or to the House or either House of the Legislature of a State including the preparation of the electoral rolls, the delimitation of the constituencies and all other matters necessary for securing the constitution of such House or Houses.",
+  "question": "Parliament may from time-to-time by law make provisions with respect to all matters relating to, or in connection with, elections to either House of the Parliament or to the House or either House of the Legislature of a State including the preparation of the electoral rolls, the delimitation of the constituencies and all other matters necessary for securing the constitution of such House or Houses. Examine the above statement and\nchoose the correct Article.",
   "options": {
-   "A": "Examine the above statement and choose the correct Article.",
-   "B": "Article 327",
-   "C": "Article 328",
-   "D": "Article 329 Article 330"
+   "A": "Article327",
+   "B": "Article328",
+   "C": "Article329",
+   "D": "Article 330"
   },
   "answer": "A",
   "answer_text": null,
@@ -176,11 +176,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "match_unverified"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-Urban-Technical-Officer-2023-Urban-Tech-GS-Gen-Eng-16-2023/q006.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -489,7 +487,7 @@
   "paper": "Urban-Tech-GS-Gen-Eng-16-2023",
   "q_no": 17,
   "context": null,
-  "question": "Match the following pairs :\nList-I:\n  a. A History of Assam\n  b. Freedom at Midnight\n  c. A Comprehensive History of Assam\n  d. India from Curzon to Nehru and After\nList-II:\n  1. S. L. Baruah Durga Das\n  3. Sir Edward Gait\n  4. Dominique Lapierre and Larry Collins\nSelect the correct option.",
+  "question": "Match the following pairs :\nList-I:\n  a. A History of Assam\n  b. Freedom at Midnight\n  c. A Comprehensive History of Assam\n  d. India from Curzon to Nehru and After\nList-II:\n  1. S. L. Baruah\n  3. Sir Edward Gait\n  4. Dominique Lapierre and Larry Collins\n  2Durga Das\nSelect the correct option.",
   "options": {
    "A": "a-1, b-4, c-2, d-3",
    "B": "a-3, b-1, c-4, d-2",
@@ -509,11 +507,9 @@
   "subtopic": "",
   "match": true,
   "flags": [
-   "match_unverified"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-Urban-Technical-Officer-2023-Urban-Tech-GS-Gen-Eng-16-2023/q017.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -552,7 +548,7 @@
   "paper": "Urban-Tech-GS-Gen-Eng-16-2023",
   "q_no": 19,
   "context": null,
-  "question": "Match the following pairs :\nList-I:\n  a. Ahom Rebellion\n  b. Kol Rebellion\n  c. Khasi Rebellion\n  d. Santhal Rebellion 4. 1855-1856\nList-II:\n  1. 1833\n  2. 1828\n  3. 1831\nSelect the correct option.",
+  "question": "Match the following pairs :\nList-I:\n  a. Ahom Rebellion\n  b. Kol Rebellion\n  c. Khasi Rebellion\n  d. Santhal Rebellion\nList-II:\n  1. 1833\n  2. 1828\n  3. 1831\n  4. 1855-1856\nSelect the correct option.",
   "options": {
    "A": "a-3, b-4, c-1, d-2",
    "B": "a-1, b-2, c-3, d-4",
@@ -572,11 +568,9 @@
   "subtopic": "",
   "match": true,
   "flags": [
-   "match_unverified"
+   "image_dropped_checked"
   ],
-  "images": [
-   "images/APSC-Urban-Technical-Officer-2023-Urban-Tech-GS-Gen-Eng-16-2023/q019.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -2144,8 +2138,13 @@
   "paper": "Urban-Tech-GS-Gen-Eng-16-2023",
   "q_no": 74,
   "context": null,
-  "question": "Select the most appropriate synonym of the word 'Predicate'. APostulate Despondency Ephemeral (DExiguous",
-  "options": {},
+  "question": "Select the most appropriate synonym of the word 'Predicate'.",
+  "options": {
+   "A": "Postulate",
+   "B": "Despondency",
+   "C": "Ephemeral",
+   "D": "Exiguous"
+  },
   "answer": "A",
   "answer_text": null,
   "answer_note": null,
@@ -2158,11 +2157,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-Urban-Technical-Officer-2023-Urban-Tech-GS-Gen-Eng-16-2023/q074.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -2759,10 +2756,10 @@
   "paper": "Urban-Tech-GS-Gen-Eng-16-2023",
   "q_no": 95,
   "context": null,
-  "question": "Consider the following pairs :\nI. Joymoti\t: 1935\nII. Siraj\t: 1948\nIII. Raja Harishchandra : 1913\nIV. Indramalati\t: 1936\nWhich of the pairs given above is not\ncorrect?",
+  "question": "Consider the following pairs : I. Joymoti : 1935\nII. Siraj :1948\nIII. Raja Harishchandra :1913\nIV. Indramalati : 1936\nWhich of the pairs given above is not correct?",
   "options": {
    "A": "I",
-   "B": "I",
+   "B": "II",
    "C": "III",
    "D": "IV"
   },
@@ -2778,11 +2775,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_repeat"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-Urban-Technical-Officer-2023-Urban-Tech-GS-Gen-Eng-16-2023/q095.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {

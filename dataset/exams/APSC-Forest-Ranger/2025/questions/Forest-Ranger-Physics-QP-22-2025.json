@@ -8,10 +8,10 @@
   "context": null,
   "question": "A charge q is placed at the centre of the line joining two equal positive charges Q. The system of the three charges will be in equilibrium, if q is equal to",
   "options": {
-   "A": "Q",
-   "B": "",
-   "C": "Q +",
-   "D": "+"
+   "A": "Q 2",
+   "B": "4",
+   "C": "+ 6",
+   "D": "+ 2"
   },
   "answer": "B",
   "answer_text": null,
@@ -25,11 +25,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-Forest-Ranger-2025-Forest-Ranger-Physics-QP-22-2025/q001.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -602,11 +600,10 @@
   "flags": [
    "symbols",
    "math",
-   "low_confidence"
+   "low_confidence",
+   "image_dropped_checked"
   ],
-  "images": [
-   "images/APSC-Forest-Ranger-2025-Forest-Ranger-Physics-QP-22-2025/q022.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -636,11 +633,10 @@
   "subtopic": "",
   "flags": [
    "symbols",
-   "low_confidence"
+   "low_confidence",
+   "image_dropped_checked"
   ],
-  "images": [
-   "images/APSC-Forest-Ranger-2025-Forest-Ranger-Physics-QP-22-2025/q023.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -1106,12 +1102,12 @@
   "paper": "Forest-Ranger-Physics-QP-22-2025",
   "q_no": 39,
   "context": null,
-  "question": "If λ1 and λ2 are the wavelengths of the first members of the Lyman and Paschen series respectively, then $λ{1}$λ{ $\n(A) 1:3\n(1:30\n) 7:50\n7:108\n40. The valence electron in alkali metal is a/an\n) -electron",
+  "question": "If λ1 and λ2 are the wavelengths of the first members of the Lyman and Paschen series respectively, then $λ{1}$λ_{ $",
   "options": {
-   "A": "p-electron",
-   "B": "s-electron",
-   "C": "d-electron",
-   "D": "7 [P.T.O."
+   "A": "1:3",
+   "B": "1:30",
+   "C": "7:50",
+   "D": "7:108"
   },
   "answer": "D",
   "answer_text": null,
@@ -1125,12 +1121,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "symbols",
-   "match_unverified"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-Forest-Ranger-2025-Forest-Ranger-Physics-QP-22-2025/q039.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -1344,10 +1337,10 @@
   "context": null,
   "question": "Which of the following processes represents a γ-decay?",
   "options": {
-   "A": "A x+γ→z-1$ $_\\}+a+bb Z",
-   "B": "A x+ n→ A-3 $x+c Z Z-2",
-   "C": "A x→ A x +f Z Z",
-   "D": "$x+_1e→z-1x+g Z"
+   "A": "A ←h+x A x+a+b Z Z-1",
+   "B": "A +X n→ A-3 x+c Z Z-2",
+   "C": "A ←x A x+f Z Z",
+   "D": "A X+-1e A x+g Z Z-1"
   },
   "answer": "C",
   "answer_text": null,
@@ -1361,12 +1354,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "symbols",
-   "low_confidence"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-Forest-Ranger-2025-Forest-Ranger-Physics-QP-22-2025/q047.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -1498,7 +1488,7 @@
   "context": null,
   "question": "A planet is twice as far from the Sun as the Earth. Its orbital period will be approximately",
   "options": {
-   "A": "√s8 $years",
+   "A": "√8 years",
    "B": "2 years",
    "C": "1 year",
    "D": "None of the above"
@@ -1515,12 +1505,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "symbols",
-   "math"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-Forest-Ranger-2025-Forest-Ranger-Physics-QP-22-2025/q052.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -1675,8 +1662,13 @@
   "paper": "Forest-Ranger-Physics-QP-22-2025",
   "q_no": 58,
   "context": null,
-  "question": "In a series L-C-R circuit, L= 0·2 H, C = 50 μF. The resonant frequency is\n(A) 50 Hz 100 Hz 200 Hz 400 Hz",
-  "options": {},
+  "question": "In a series L-C-R circuit, L= 0·2 H, C = 50 μF. The resonant frequency is",
+  "options": {
+   "A": "50 Hz",
+   "B": "100 Hz",
+   "C": "200 Hz",
+   "D": "400 Hz"
+  },
   "answer": "A",
   "answer_text": null,
   "answer_note": null,
@@ -1689,12 +1681,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete",
-   "math"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-Forest-Ranger-2025-Forest-Ranger-Physics-QP-22-2025/q058.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -1704,8 +1693,13 @@
   "paper": "Forest-Ranger-Physics-QP-22-2025",
   "q_no": 59,
   "context": null,
-  "question": "A 100 Ω resistor is connected to an AC voltage V(t) = 100sin(100πt). The RMS current is\n(A) 1·0A 1·414 A 0·707 A 2.0 A",
-  "options": {},
+  "question": "A 100 Ω resistor is connected to an AC voltage V(t) = 100sin(100πt). The RMS current is",
+  "options": {
+   "A": "1·0 A",
+   "B": "1·414 A",
+   "C": "0·707 A",
+   "D": "2.0 A"
+  },
   "answer": "C",
   "answer_text": null,
   "answer_note": null,
@@ -1718,12 +1712,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete",
-   "math"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-Forest-Ranger-2025-Forest-Ranger-Physics-QP-22-2025/q059.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -1791,8 +1782,13 @@
   "paper": "Forest-Ranger-Physics-QP-22-2025",
   "q_no": 62,
   "context": null,
-  "question": "In Newton's rings experiment, the diameter of the 5th dark ring is 2 mm, and that of the 10th dark ring is 4 mm. The wavelength used is 600 nm. The radius of curvature of the lens is\n(A) 1·0 m B12-5 m ) 20.0 m 15·0 m",
-  "options": {},
+  "question": "In Newton's rings experiment, the diameter of the 5th dark ring is 2 mm, and that of the 10th dark ring is 4 mm. The wavelength used is 600 nm. The radius of curvature of the lens is",
+  "options": {
+   "A": "1·0 m",
+   "B": "12.5 m",
+   "C": "20.0 m",
+   "D": "15·0 m"
+  },
   "answer": "A",
   "answer_text": null,
   "answer_note": null,
@@ -1805,11 +1801,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-Forest-Ranger-2025-Forest-Ranger-Physics-QP-22-2025/q062.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -1819,8 +1813,13 @@
   "paper": "Forest-Ranger-Physics-QP-22-2025",
   "q_no": 63,
   "context": null,
-  "question": "Light is incident at Brewster's angle on glass (n= 1.5). The angle of incidence is\n(A) 30° (B45° 56.3° 53·1°",
-  "options": {},
+  "question": "Light is incident at Brewster's angle on glass (n= 1.5). The angle of incidence is",
+  "options": {
+   "A": "30°",
+   "B": "45°",
+   "C": "56.3°",
+   "D": "53·1°"
+  },
   "answer": "C",
   "answer_text": null,
   "answer_note": null,
@@ -1833,12 +1832,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete",
-   "math"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-Forest-Ranger-2025-Forest-Ranger-Physics-QP-22-2025/q063.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -2475,8 +2471,13 @@
   "paper": "Forest-Ranger-Physics-QP-22-2025",
   "q_no": 86,
   "context": null,
-  "question": "For a diatomic ideal gas at room temperature, the ratio Cp/Cy is\n(A) 1·.67 1·40 )1·33 1·20",
-  "options": {},
+  "question": "For a diatomic ideal gas at room temperature, the ratio Cp/Cy is",
+  "options": {
+   "A": "1·67",
+   "B": "1·40",
+   "C": "1·33",
+   "D": "1·20"
+  },
   "answer": "B",
   "answer_text": null,
   "answer_note": null,
@@ -2489,11 +2490,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-Forest-Ranger-2025-Forest-Ranger-Physics-QP-22-2025/q086.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -2807,7 +2806,7 @@
   "options": {
    "A": "orbital magnetic moment of a proton",
    "B": "orbital magnetic moment of an electron",
-   "C": "Jo mon n ude () neutron",
+   "C": "spin magnetic moment of neutron",
    "D": "total magnetic moment of nucleus"
   },
   "answer": "B",
@@ -2822,11 +2821,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "low_confidence"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-Forest-Ranger-2025-Forest-Ranger-Physics-QP-22-2025/q097.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {

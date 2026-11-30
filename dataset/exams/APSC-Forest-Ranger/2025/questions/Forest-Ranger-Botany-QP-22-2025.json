@@ -358,12 +358,12 @@
   "paper": "Forest-Ranger-Botany-QP-22-2025",
   "q_no": 13,
   "context": null,
-  "question": "Which of the following best explains the pressure flow hypothesis of phloem transport?\n(A) Osmotic pressure difference drives bulk flow\n(B) ATP hydrolysis directly pumps sucrose along sieve tubes\n(C) Capillary action causes bulk movement of phloem sap\n(D) Root pressure drives long-distance phloem transport\n14. The main role of botanical garden is\n(A) only ex-situ conversation",
+  "question": "Which of the following best explains the pressure flow hypothesis of phloem transport?",
   "options": {
-   "A": "only in-situ conservation",
-   "B": "production of flowers and fruits",
-   "C": "conservation, education and research",
-   "D": "3 [ P.T.O."
+   "A": "Osmotic pressure difference drives bulk flow",
+   "B": "ATP hydrolysis directly pumps sucrose along sieve tubes",
+   "C": "Capillary action causes bulk movement of phloem sap",
+   "D": "Root pressure drives long-distance phloem transport"
   },
   "answer": "A",
   "answer_text": null,
@@ -377,11 +377,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "match_unverified"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-Forest-Ranger-2025-Forest-Ranger-Botany-QP-22-2025/q013.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -507,8 +505,13 @@
   "paper": "Forest-Ranger-Botany-QP-22-2025",
   "q_no": 18,
   "context": null,
-  "question": "How many base pairs are present in each turn of a double helix of B-DNA?\nA) 12\n) 15",
-  "options": {},
+  "question": "How many base pairs are present in each turn of a double helix of B-DNA?",
+  "options": {
+   "A": "12",
+   "B": "11",
+   "C": "10",
+   "D": "15"
+  },
   "answer": "C",
   "answer_text": null,
   "answer_note": null,
@@ -521,11 +524,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-Forest-Ranger-2025-Forest-Ranger-Botany-QP-22-2025/q018.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -738,12 +739,12 @@
   "paper": "Forest-Ranger-Botany-QP-22-2025",
   "q_no": 26,
   "context": null,
-  "question": "Agar-agar is obtained from the species of () Laminaria Gelidium () both Gracilaria and Gelidium Gymnodinium\n27. Which one of the following pigments is found in all classes of algae?\n(A) Chl b\n(B) Chl c\n(C) Chl d Chla\n28. Polyembryony is the development of\n(A) multiple embryos from a single fertilized egg",
+  "question": "Agar-agar is obtained from the species of",
   "options": {
-   "A": "multiple embryos from multiple fertilized eggs",
-   "B": "single embryo from multiple fertilized eggs",
-   "C": "seeds without fertilization",
-   "D": "5 [ P.T.O."
+   "A": "Laminaria",
+   "B": "Gelidium",
+   "C": "both Gracilaria and Gelidium",
+   "D": "Gymnodinium"
   },
   "answer": "C",
   "answer_text": null,
@@ -757,11 +758,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "match_unverified"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-Forest-Ranger-2025-Forest-Ranger-Botany-QP-22-2025/q026.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {

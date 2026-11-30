@@ -387,8 +387,8 @@
   "context": null,
   "question": "Which of the following compounds is IR inactive?",
   "options": {
-   "A": "Z00 (0",
-   "B": "BSO2",
+   "A": "CO2",
+   "B": "SO2",
    "C": "NO2",
    "D": "O2"
   },
@@ -404,11 +404,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "low_confidence"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-Forensic-Scientific-Officer-2023-DrugsNarco-GS-SO-26-2023/q014.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -563,12 +561,12 @@
   "paper": "DrugsNarco-GS-SO-26-2023",
   "q_no": 20,
   "context": null,
-  "question": "Acetaldehyde (CH3CHO) is having\nabsorption peak at 160 nm. What\ntype of transition is responsible for\nthis absorption?",
+  "question": "Acetaldehyde (CHCHO) is having absorption peak at 160 nm. What type of transition is responsible for this absorption?",
   "options": {
    "A": "n → π",
-   "B": "π→π",
-   "C": "n → π",
-   "D": "σ→ σ SORFSL/DN/24/57-A 4"
+   "B": "π → π",
+   "C": "n → π*",
+   "D": "σ → σ"
   },
   "answer": "B",
   "answer_text": null,
@@ -582,12 +580,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_repeat",
-   "match_unverified"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-Forensic-Scientific-Officer-2023-DrugsNarco-GS-SO-26-2023/q020.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -2099,11 +2094,10 @@
   "subtopic": "",
   "flags": [
    "math",
-   "low_confidence"
+   "low_confidence",
+   "image_dropped_checked"
   ],
-  "images": [
-   "images/APSC-Forensic-Scientific-Officer-2023-DrugsNarco-GS-SO-26-2023/q072.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {

@@ -2572,8 +2572,8 @@
   "context": null,
   "question": "Enzymes are not found in",
   "options": {
-   "A": "ISung (∀)",
-   "B": "lgae",
+   "A": "fungi",
+   "B": "algae",
    "C": "viruses",
    "D": "cyanobacteria"
   },
@@ -2589,12 +2589,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "symbols",
-   "low_confidence"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-Forest-Ranger-2025-Forest-Ranger-Agriculture-QP-22-2025/q089.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {

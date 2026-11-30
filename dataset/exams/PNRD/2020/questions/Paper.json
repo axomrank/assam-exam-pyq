@@ -568,8 +568,13 @@
   "paper": "Paper",
   "q_no": 60,
   "context": null,
-  "question": "SAI stands for\na)Sportsperson and Atheletes of India Sports Authority of India Sports Association of India ) Sports Agents of India.",
-  "options": {},
+  "question": "SAl stands for",
+  "options": {
+   "A": "a)Sportsperson and Atheletes of India",
+   "B": "Sports Authority of India",
+   "C": "cSports Association of India",
+   "D": "d) Sports Agents of India."
+  },
   "answer": null,
   "answer_text": null,
   "answer_note": null,
@@ -582,11 +587,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete"
+   "reocr"
   ],
-  "images": [
-   "images/PNRD-2020-Paper/q060.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {

@@ -847,8 +847,13 @@
   "paper": "Sci-Offic-Inst-GS-RegionalLab-01-2025",
   "q_no": 30,
   "context": null,
-  "question": "Fizeau fringes helps in determining during the forensic examination of glass as an evidence. density\n(B) chemical composition refractive index\n(D) elemental composition",
-  "options": {},
+  "question": "Fizeau fringes helps in determining during the forensic examination of glass as an evidence.",
+  "options": {
+   "A": "density",
+   "B": "chemical composition",
+   "C": "refractive index",
+   "D": "elemental composition"
+  },
   "answer": null,
   "answer_text": null,
   "answer_note": null,
@@ -861,11 +866,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-Forensic-Scientific-Officer-2025-Sci-Offic-Inst-GS-RegionalLab-01-2025/q030.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -1814,12 +1817,12 @@
   "paper": "Sci-Offic-Inst-GS-RegionalLab-01-2025",
   "q_no": 63,
   "context": null,
-  "question": "What is the hybridization of the\ncarbon atom in formaldehyde\n(CH2O)?",
+  "question": "What is the hybridization of the carbon atom in formaldehyde (CH2O)?",
   "options": {
    "A": "sp",
    "B": "sp2",
    "C": "sp3",
-   "D": "sp3"
+   "D": "sp3d"
   },
   "answer": "B",
   "answer_text": null,
@@ -1833,11 +1836,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_repeat"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-Forensic-Scientific-Officer-2025-Sci-Offic-Inst-GS-RegionalLab-01-2025/q063.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -2073,11 +2074,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "math"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-Forensic-Scientific-Officer-2025-Sci-Offic-Inst-GS-RegionalLab-01-2025/q071.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -2116,11 +2115,11 @@
   "paper": "Sci-Offic-Inst-GS-RegionalLab-01-2025",
   "q_no": 73,
   "context": null,
-  "question": "Read the following sentence carefully : I have been reading this novel since morning.",
+  "question": "Read the following sentence carefully : I have been reading this novel since morning.\nChoose the correct name of the tense",
   "options": {
-   "A": "Choose the correct name of the tense represented by it.",
+   "A": "represented by it.",
    "B": "Present continuous tense",
-   "C": "tense",
+   "C": "Present perfect continuous tense",
    "D": "Past continuous tense"
   },
   "answer": "C",
@@ -2135,11 +2134,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "match_unverified"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-Forensic-Scientific-Officer-2025-Sci-Offic-Inst-GS-RegionalLab-01-2025/q073.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {

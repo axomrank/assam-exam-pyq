@@ -1497,12 +1497,12 @@
   "paper": "Instr-GS-SO-26-2023",
   "q_no": 52,
   "context": null,
-  "question": "The canthor of the book, Harshacharita was",
+  "question": "The author of the book, Harshacharita was",
   "options": {
    "A": "Kalidasa",
    "B": "Patanjali",
    "C": "Banbhatta",
-   "D": "havabhuti"
+   "D": "Bhavabhuti"
   },
   "answer": "C",
   "answer_text": null,
@@ -1516,11 +1516,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "low_confidence"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-Forensic-Scientific-Officer-2023-Instr-GS-SO-26-2023/q052.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -2141,12 +2139,12 @@
   "paper": "Instr-GS-SO-26-2023",
   "q_no": 74,
   "context": null,
-  "question": "Consider the following statements\nand select the correct answer from\nthe codes given below :\nI. pH is a logarithmic scale.\nII. pH of a neutral (neither acidic\nnor basic) aqueous solution is 7.\nIII. pH of a neutral (neither acidic\nnor basic) aqueous solution is 0.\nIV. pH historically denotes potential\n(or power) of hydrogen.\nCodes :",
+  "question": "Consider the following statements and select the correct answer from the codes given below :\nI. pH is a logarithmic scale.\nII. pH of a neutral (neither acidic nor basic) aqueous solution is 7.\nIII. pH of a neutral (neither acidic nor basic) aqueous solution is 0.\nIV. pH historically denotes potential (or power) of hydrogen.\nCodes :",
   "options": {
    "A": "I and II only",
    "B": "I and III only",
    "C": "I, II and IV",
-   "D": "I, II and IV"
+   "D": "I, III and IV"
   },
   "answer": "C",
   "answer_text": null,
@@ -2160,11 +2158,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_repeat"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-Forensic-Scientific-Officer-2023-Instr-GS-SO-26-2023/q074.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {

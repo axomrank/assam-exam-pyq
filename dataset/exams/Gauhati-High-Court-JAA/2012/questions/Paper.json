@@ -811,8 +811,13 @@
   "paper": "Paper",
   "q_no": 37,
   "context": null,
-  "question": "Where was the first cotton mill in India was established ?\n(a) Surat (b) Bombay ) Ahmedabad (d) Coimbatore",
-  "options": {},
+  "question": "Where was the first cotton mill in India was established ?",
+  "options": {
+   "A": "Surat",
+   "B": "Bombay",
+   "C": "Ahmedabad",
+   "D": "Coimbatore"
+  },
   "answer": null,
   "answer_text": null,
   "answer_note": null,
@@ -825,11 +830,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete"
+   "reocr"
   ],
-  "images": [
-   "images/Gauhati-High-Court-JAA-2012-Paper/q037.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -1125,8 +1128,13 @@
   "paper": "Paper",
   "q_no": 70,
   "context": null,
-  "question": "It was ..unique sight.\n(a) The (b) an (c) a (d) no article",
-  "options": {},
+  "question": "It was ... ..unique sight.",
+  "options": {
+   "A": "The",
+   "B": "an",
+   "C": "a",
+   "D": "no article"
+  },
   "answer": null,
   "answer_text": null,
   "answer_note": null,
@@ -1139,11 +1147,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete"
+   "reocr"
   ],
-  "images": [
-   "images/Gauhati-High-Court-JAA-2012-Paper/q070.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -1518,8 +1524,13 @@
   "paper": "Paper",
   "q_no": 85,
   "context": null,
-  "question": "He is a man.... I know you can trust completely\n(a) who () ich (c) whom (d) whose",
-  "options": {},
+  "question": "He is a man.. .. I know you can trust completely",
+  "options": {
+   "A": "who",
+   "B": "which",
+   "C": "whom",
+   "D": "whose"
+  },
   "answer": null,
   "answer_text": null,
   "answer_note": null,
@@ -1532,11 +1543,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete"
+   "reocr"
   ],
-  "images": [
-   "images/Gauhati-High-Court-JAA-2012-Paper/q085.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -1575,8 +1584,13 @@
   "paper": "Paper",
   "q_no": 87,
   "context": null,
-  "question": "... . is a country that is governed by corrupt politicians\n(a) Our (b) ) Ours (c) My (d) Ourselves Direction: - In each of the following questions a word is followed by four options. You have to.\nchoose the option that is the most appropriate synonym to the given word.",
-  "options": {},
+  "question": ".. is a country that is governed by corrupt politicians",
+  "options": {
+   "A": "Our",
+   "B": ") Ours",
+   "C": "My",
+   "D": "Ourselves"
+  },
   "answer": null,
   "answer_text": null,
   "answer_note": null,
@@ -1589,11 +1603,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete"
+   "reocr"
   ],
-  "images": [
-   "images/Gauhati-High-Court-JAA-2012-Paper/q087.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -2055,8 +2067,13 @@
   "paper": "Paper",
   "q_no": 106,
   "context": null,
-  "question": "The prisoner was released on - for good behaviour ) oton( il (c) parole (d) grounds",
-  "options": {},
+  "question": "The prisoner was released on - for good behaviour",
+  "options": {
+   "A": "probation",
+   "B": "bail",
+   "C": "parole",
+   "D": "grounds"
+  },
   "answer": null,
   "answer_text": null,
   "answer_note": null,
@@ -2069,11 +2086,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete"
+   "reocr"
   ],
-  "images": [
-   "images/Gauhati-High-Court-JAA-2012-Paper/q106.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -2763,9 +2778,9 @@
   "context": null,
   "question": "Ameliorate",
   "options": {
-   "A": "depend GENERAL APTITUDE",
-   "B": "soften",
-   "C": "worsen Page 7 of 12 A Goe Play",
+   "A": "soften",
+   "B": "worsen Page 7 of 12",
+   "C": "247 GET IT ON Google Play GENERAL _APTITUDE",
    "D": "Direction: - Select the one which is different from the other three responses"
   },
   "answer": "B",
@@ -2780,12 +2795,10 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "question_short"
+   "question_short",
+   "reocr"
   ],
-  "images": [
-   "images/Gauhati-High-Court-JAA-2012-Paper/q134.webp",
-   "images/Gauhati-High-Court-JAA-2012-Paper/q134-1.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -3299,8 +3312,13 @@
   "paper": "Paper",
   "q_no": 154,
   "context": null,
-  "question": "RHINOCEROS\n(a) RENAL (b) HIND (c) SURE (D) HORSE",
-  "options": {},
+  "question": "RHINOCEROS",
+  "options": {
+   "A": "RENAL",
+   "B": "HIND",
+   "C": "SURE",
+   "D": "HORSE"
+  },
   "answer": null,
   "answer_text": null,
   "answer_note": null,
@@ -3313,11 +3331,10 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete"
+   "question_short",
+   "reocr"
   ],
-  "images": [
-   "images/Gauhati-High-Court-JAA-2012-Paper/q154.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -3327,8 +3344,13 @@
   "paper": "Paper",
   "q_no": 155,
   "context": null,
-  "question": "COMPENSATION\n(a) MENTION (b) MOTIVE (c) COPY (d) TINY",
-  "options": {},
+  "question": "COMPENSATION",
+  "options": {
+   "A": "MENTION",
+   "B": "MOTIVE",
+   "C": "COPY",
+   "D": "TINY"
+  },
   "answer": null,
   "answer_text": null,
   "answer_note": null,
@@ -3341,11 +3363,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete"
+   "reocr"
   ],
-  "images": [
-   "images/Gauhati-High-Court-JAA-2012-Paper/q155.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {

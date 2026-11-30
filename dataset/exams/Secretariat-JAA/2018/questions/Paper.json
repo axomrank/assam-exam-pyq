@@ -150,8 +150,13 @@
   "paper": "Paper",
   "q_no": 6,
   "context": null,
-  "question": "Which command brings you to the first slide in your presentation? Next slide button Ctrl + Home- Page up. Ctrl + End",
-  "options": {},
+  "question": "Which command brings you to the first slide in your presentation?",
+  "options": {
+   "A": "Next slide button",
+   "B": "Ctrl + Home",
+   "C": "Page up.",
+   "D": "Ctrl + End"
+  },
   "answer": null,
   "answer_text": null,
   "answer_note": null,
@@ -164,11 +169,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete"
+   "reocr"
   ],
-  "images": [
-   "images/Secretariat-JAA-2018-Paper/q006.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -178,8 +181,13 @@
   "paper": "Paper",
   "q_no": 7,
   "context": null,
-  "question": "To insert a new slide in the current presentation, we can choose aCtrl + M Ctrl + 0\n(b) Ctrl + N. : Ctrl + F",
-  "options": {},
+  "question": "To insert a new slide in the current presentation, we can choose",
+  "options": {
+   "A": "Ctrl + M",
+   "B": "Ctrl + 0",
+   "C": "Ctrl + N .",
+   "D": "Ctrl + F"
+  },
   "answer": null,
   "answer_text": null,
   "answer_note": null,
@@ -192,11 +200,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete"
+   "reocr"
   ],
-  "images": [
-   "images/Secretariat-JAA-2018-Paper/q007.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -206,8 +212,13 @@
   "paper": "Paper",
   "q_no": 8,
   "context": null,
-  "question": "Animation schemes can be applied to .... in the presentation. All slides Current slide\nSelect slides (d) All of the above",
-  "options": {},
+  "question": "Animation schemes can be applied to ... in the presentation.",
+  "options": {
+   "A": "All slides,",
+   "B": "Current slide",
+   "C": "Select slides",
+   "D": "All of the above"
+  },
   "answer": null,
   "answer_text": null,
   "answer_note": null,
@@ -220,11 +231,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete"
+   "reocr"
   ],
-  "images": [
-   "images/Secretariat-JAA-2018-Paper/q008.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -494,8 +503,13 @@
   "paper": "Paper",
   "q_no": 19,
   "context": null,
-  "question": "Uploading means aData is being sent to from Internet to your computer\nb)Data is being sent from your computer to the Internet. (cData is being deleted from other computer All of these",
-  "options": {},
+  "question": "Uploading means -",
+  "options": {
+   "A": "Data is being sent to from Internet to your computer",
+   "B": "b) Data is being sent from your computer to the Internet.",
+   "C": "Data is being deleted from other computer",
+   "D": "All of these"
+  },
   "answer": null,
   "answer_text": null,
   "answer_note": null,
@@ -508,11 +522,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete"
+   "reocr"
   ],
-  "images": [
-   "images/Secretariat-JAA-2018-Paper/q019.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -1386,8 +1398,13 @@
   "paper": "Paper",
   "q_no": 54,
   "context": null,
-  "question": "Our mounting capacity to destroy can be kept under control by encouraging social forces\n(b) education and broadmindedness\nc) insight and constructive thinking\n(d) both b and c (as above) together..",
-  "options": {},
+  "question": "Our mounting capacity to destroy can be kept under control by",
+  "options": {
+   "A": "encouraging social forces",
+   "B": "education and broadmindedness",
+   "C": "insight and constructive thinking",
+   "D": "both b and c (as above) together."
+  },
   "answer": null,
   "answer_text": null,
   "answer_note": null,
@@ -1400,11 +1417,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete"
+   "reocr"
   ],
-  "images": [
-   "images/Secretariat-JAA-2018-Paper/q054.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -1840,8 +1855,13 @@
   "paper": "Paper",
   "q_no": 75,
   "context": null,
-  "question": "The person who is looking for sympathy talks glibly (b) plaintively (c) scornfully d) awfully 7One who has special skill in judging art, music etc. is called a aconnoisseur (b) artist (c) aesthete (d) none of these",
-  "options": {},
+  "question": "The person who is looking for sympathy talks glibly (b) plaintively c) scornfully ) awfully Oho el ill i ul",
+  "options": {
+   "A": "connoisseur",
+   "B": "artist",
+   "C": "aesthete",
+   "D": "none of these"
+  },
   "answer": null,
   "answer_text": null,
   "answer_note": null,
@@ -1854,11 +1874,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete"
+   "reocr"
   ],
-  "images": [
-   "images/Secretariat-JAA-2018-Paper/q075.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -2663,8 +2681,13 @@
   "paper": "Paper",
   "q_no": 108,
   "context": null,
-  "question": "The Muslim scholar who accompanied Muhammad of Ghazni was\na) Alberuni Ibn Batuta",
-  "options": {},
+  "question": "The Muslim scholar who accompanied Muhammad of Ghazni was",
+  "options": {
+   "A": "Alberuni",
+   "B": "Farishta",
+   "C": "Ibn Batuta",
+   "D": "Amir Kaz"
+  },
   "answer": null,
   "answer_text": null,
   "answer_note": null,
@@ -2677,11 +2700,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete"
+   "reocr"
   ],
-  "images": [
-   "images/Secretariat-JAA-2018-Paper/q108.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -3324,8 +3345,13 @@
   "paper": "Paper",
   "q_no": 144,
   "context": null,
-  "question": "For the enforcement of Fundamental Rights, the courts can issue\n(a) a decree () an ordinance",
-  "options": {},
+  "question": "For the enforcement of Fundamental Rights, the courts can issue",
+  "options": {
+   "A": "a decree",
+   "B": "a no",
+   "C": "an ordinance",
+   "D": "a w"
+  },
   "answer": null,
   "answer_text": null,
   "answer_note": null,
@@ -3338,11 +3364,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete"
+   "reocr"
   ],
-  "images": [
-   "images/Secretariat-JAA-2018-Paper/q144.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -4730,13 +4754,10 @@
   "subtopic": "",
   "flags": [
    "symbols",
-   "low_confidence"
+   "low_confidence",
+   "image_dropped_checked"
   ],
-  "images": [
-   "images/Secretariat-JAA-2018-Paper/q204.webp",
-   "images/Secretariat-JAA-2018-Paper/q204-1.webp",
-   "images/Secretariat-JAA-2018-Paper/q204-2.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -5398,8 +5419,13 @@
   "paper": "Paper",
   "q_no": 234,
   "context": null,
-  "question": "Some people are extremely fastidious in their choice of dress. careless\n(b) pompous",
-  "options": {},
+  "question": "Some people are extremely fastidious in their choice of dress.",
+  "options": {
+   "A": "e) careless",
+   "B": "fussy",
+   "C": "pompous",
+   "D": "discriminati"
+  },
   "answer": null,
   "answer_text": null,
   "answer_note": null,
@@ -5412,11 +5438,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete"
+   "reocr"
   ],
-  "images": [
-   "images/Secretariat-JAA-2018-Paper/q234.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -5602,8 +5626,13 @@
   "paper": "Paper",
   "q_no": 242,
   "context": null,
-  "question": "I asked the stranger whom did he want to meet.\na)who did he want to : whom he wanted\n(b) he wanted to meet whom : )that whom did he want",
-  "options": {},
+  "question": "I asked the stranger whom did he want to meet.",
+  "options": {
+   "A": "who did he want to",
+   "B": "whom he wanted",
+   "C": "he wanted to meet whom",
+   "D": "that whom did he want"
+  },
   "answer": null,
   "answer_text": null,
   "answer_note": null,
@@ -5616,11 +5645,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete"
+   "reocr"
   ],
-  "images": [
-   "images/Secretariat-JAA-2018-Paper/q242.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -5659,8 +5686,13 @@
   "paper": "Paper",
   "q_no": 244,
   "context": null,
-  "question": "Can you call in this evening? We can go out together. call for call at\n(b) call on : (d) no improvement needed",
-  "options": {},
+  "question": "Can you call in this evening? We can go out together.",
+  "options": {
+   "A": "call for",
+   "B": "call at",
+   "C": "call on",
+   "D": "no improvement needed"
+  },
   "answer": null,
   "answer_text": null,
   "answer_note": null,
@@ -5673,11 +5705,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete"
+   "reocr"
   ],
-  "images": [
-   "images/Secretariat-JAA-2018-Paper/q244.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -5687,8 +5717,13 @@
   "paper": "Paper",
   "q_no": 245,
   "context": null,
-  "question": "All his answers were correct but the teacher did not give him full marks. His all answers c)Every answer of his\n(b) All of his answers : (d) No improvement",
-  "options": {},
+  "question": "All his answers were correct but the teacher did not give him full marks.",
+  "options": {
+   "A": "His all answers",
+   "B": "Every answer of his",
+   "C": "All of his answers",
+   "D": "No improvement"
+  },
   "answer": null,
   "answer_text": null,
   "answer_note": null,
@@ -5701,11 +5736,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete"
+   "reocr"
   ],
-  "images": [
-   "images/Secretariat-JAA-2018-Paper/q245.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {

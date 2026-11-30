@@ -1002,12 +1002,12 @@
   "paper": "Eco-CDPO-33-2023",
   "q_no": 35,
   "context": null,
-  "question": "There are 12 white balls, 8 red balls,\n5 green balls in a basket. What is\nthe probability that a ball drawn is\neither red or white?",
+  "question": "There are 12 white balls, 8 red balls, 5 green balls in a basket. What is the probability that a ball drawn is either red or white? 12",
   "options": {
-   "A": "25",
-   "B": "25",
+   "A": "25 8",
+   "B": "25 4",
    "C": "15",
-   "D": "315"
+   "D": "3|5"
   },
   "answer": "C",
   "answer_text": null,
@@ -1021,11 +1021,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_repeat"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-CDPO-2023-Eco-CDPO-33-2023/q035.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {

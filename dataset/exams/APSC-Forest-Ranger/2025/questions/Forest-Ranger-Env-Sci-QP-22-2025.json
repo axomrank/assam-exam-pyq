@@ -1520,7 +1520,7 @@
   "context": null,
   "question": "The country with highest bio-capacity reserve in 2024 is",
   "options": {
-   "A": "VA∩ (∀",
+   "A": "VS∩ (∀)",
    "B": "Brazil",
    "C": "China",
    "D": "India"
@@ -1537,12 +1537,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "symbols",
-   "low_confidence"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-Forest-Ranger-2025-Forest-Ranger-Env-Sci-QP-22-2025/q053.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -2886,8 +2883,13 @@
   "paper": "Forest-Ranger-Env-Sci-QP-22-2025",
   "q_no": 100,
   "context": null,
-  "question": "The difference in vegetation on north-and south-facing slopes in the Northern Hemisphere is mainly due to the variation in\n)soil type\n(B) slope steepness ()the amount of sunlight received\n(annual rainfall pattern\nRF/ENVENG-26/54-A 16 26T-2795×4",
-  "options": {},
+  "question": "The difference in vegetation on north-and south-facing slopes in the Northern Hemisphere is mainly due to the variation in\n(A) soil type",
+  "options": {
+   "A": "slope steepness",
+   "B": "the amount of sunlight received",
+   "C": "annual rainfall pattern",
+   "D": "RF/ENVENG-26/54-A 16 26T-2795×4"
+  },
   "answer": "C",
   "answer_text": null,
   "answer_note": null,
@@ -2900,12 +2902,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-Forest-Ranger-2025-Forest-Ranger-Env-Sci-QP-22-2025/q100.webp",
-   "images/APSC-Forest-Ranger-2025-Forest-Ranger-Env-Sci-QP-22-2025/q100-1.webp"
-  ],
+  "images": [],
   "in_site": true
  }
 ]

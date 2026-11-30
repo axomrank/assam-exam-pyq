@@ -300,12 +300,12 @@
   "paper": "GS",
   "q_no": 13,
   "context": null,
-  "question": "Which organization among the following is credited with developing fabric from banana fibre?\n(A) Indian Council of Agricultural Research, Delhi\nForestResearch Institute, Dehra Dun Institute of India, Dehra Dun\nIDS t () Central Silk Research Centre,\n14. Who is the recipient of Bishwaratna Dr. Bhupen Hazarika International Solidarity Award in 2015?\n(A)Shyam Benegal",
+  "question": "Which organization among the following is credited with developing fabric from banana fibre?\nm\n(A) Indian Council of Agricultural Research, Delhi\n()Forest Research Institute, dal Dehra Dun\n(C) Wildlife Institute of India, Dehra Dun\n) Central Silk Research Centre,",
   "options": {
-   "A": "mjad Ali",
-   "B": "Amol Palekar",
-   "C": "door Gopalakrishnan",
-   "D": "3 [P.T.O."
+   "A": "the 19th held in 15? 14. Who is the recipient of Bishwaratna Dr. Bhupen Hazarika International lia Solidarity Award in 2015?",
+   "B": "stainable ia reen and",
+   "C": "Shyam Benegal () Amjad Ali ) Amol Palekar",
+   "D": "Adoor Gopalakrishnan"
   },
   "answer": null,
   "answer_text": null,
@@ -319,11 +319,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "match_unverified"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-CCE-Prelims-2015-GS/q013.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -971,12 +969,12 @@
   "paper": "GS",
   "q_no": 39,
   "context": null,
-  "question": "Who was the first martyr of 1942 Revolt against the British in Assam?\n(A)Kanaklata Barua\nKushal Konwar\nKamala Miri\n(D)Maniram Dewan\nwhich one of the following?\n(A)PatharughatRaijmel\nBattleof Itakhuli\n) Phulaguri Dhawa\n(Rangiya Raijmel\n4. Who organized Mrityu Bahini'in fighting for India's independence in Assam?",
+  "question": "Who was the first martyr of 1942 Revolt against the British in Assam?",
   "options": {
-   "A": "Chandraprabha Saikiani",
-   "B": "Kanaklata Barua",
-   "C": "Pushpalata Das",
-   "D": "Padumi Nath"
+   "A": "Kanaklata Barua",
+   "B": "Kushal Konwar",
+   "C": "Kamala Miri",
+   "D": "Maniram Dewan"
   },
   "answer": "B",
   "answer_text": null,
@@ -990,11 +988,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "match_unverified"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-CCE-Prelims-2015-GS/q039.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -1412,8 +1408,13 @@
   "paper": "GS",
   "q_no": 58,
   "context": null,
-  "question": "WhichPartofthe Indian Constitutionyprovides for establishing India as a Welfare State? the Constitution)\n(Schedule IV of the Indian Constitution\n) The Constitution\nDirective Principles of State Policy (Part IV of the Constitution UPSC",
-  "options": {},
+  "question": "Which Part of the Indian D)Jus Constitution provides for establishing India as a Welfare State? 61. Which departm () Fundamental Rights (Part III of prepara the Constitution) Union I",
+  "options": {
+   "A": "Schedule IVof the Indian Constitution (A) Fin",
+   "B": "The Preamble the Constitution",
+   "C": "Rev () Exp",
+   "D": "Directive Principles of State Policy (Part IV of the Constitution) (D) Eco"
+  },
   "answer": null,
   "answer_text": null,
   "answer_note": null,
@@ -1426,11 +1427,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-CCE-Prelims-2015-GS/q058.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -1613,8 +1612,13 @@
   "paper": "GS",
   "q_no": 65,
   "context": null,
-  "question": "Whatis the maximum strength of the Lok Sabha provided by the Constitution of India?\n() 552\nD)500",
-  "options": {},
+  "question": "Whatis the maximum strength of the Lok Sabha provided by the Constitution of India?",
+  "options": {
+   "A": "552",
+   "B": "545",
+   "C": "530",
+   "D": "500"
+  },
   "answer": null,
   "answer_text": null,
   "answer_note": null,
@@ -1627,11 +1631,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-CCE-Prelims-2015-GS/q065.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {

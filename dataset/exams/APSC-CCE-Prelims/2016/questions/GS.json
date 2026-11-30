@@ -1746,8 +1746,13 @@
   "paper": "GS",
   "q_no": 68,
   "context": null,
-  "question": "The sum total of incomes received for the services of labour, land or capital in a country is called\n(b) national income\n(c) gross domestic income\n(d) gross national income",
-  "options": {},
+  "question": "The sum total of incomes received for the services of labour, land or capital in a country is called",
+  "options": {
+   "A": "gross domestic product",
+   "B": "national income",
+   "C": "gross domestic income 7",
+   "D": "gross national income sg The speaker can ask a member of the House"
+  },
   "answer": null,
   "answer_text": null,
   "answer_note": null,
@@ -1760,11 +1765,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-CCE-Prelims-2016-GS/q068.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {

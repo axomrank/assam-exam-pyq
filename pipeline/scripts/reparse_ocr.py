@@ -315,6 +315,37 @@ def suspicious(stem, opts):
     if len(re.findall(r'(?i)(?:select|choose|mark) the correct', st1)) > 1 or len(re.findall(r'(?i)codes given below', st1)) > 1: return True
     return False
 
+def labels_present(stem, opts):
+    """Statement labels used in the options (I-IV, 1-6, (i)-(iv)) must appear as labels in the stem."""
+    txt = ' '.join(opts.values())
+    if re.search(r'[a-fA-F]\s*-\s*\w', txt) and 'List-I' in stem: return True  # pairs: checked by match_valid
+    if not re.search(r'(?i)statement|following|pairs|given above|codes|consider|listed', stem): return True
+    want = set(re.findall(r'(?<![A-Za-z])(I{1,3}|IV|VI?)(?![A-Za-z])', txt)) | {f'({x})' for x in re.findall(r'\(([ivx]{1,4})\)', txt)}
+    if re.search(r'(?i)statement|following|pairs|given above|codes', stem):
+        want |= set(re.findall(r'(?<![\d.])([1-6])(?![\d.%])', txt)) if re.search(r'(?i)\b(only|and|both|all|neither)\b', txt) else set()
+    for w in want:
+        if w.startswith('('):
+            if w not in stem and w[1:] + ')' not in stem: return False
+        elif not re.search(r'(?:^|\n|\s)\(?' + re.escape(w) + r'[.)]\s', stem): return False
+    return True
+
+def fix_lists(stem):
+    """Move List-II items that OCR glued onto List-I lines back into List-II; drop 'Codes' debris."""
+    m = re.search(r'(?s)^(.*?\n)(List-I[^\n]*:)\n(.*?)\n(List-II[^\n]*:)\n(.*?)(\n(?!  ).*)?$', stem)
+    if not m: return stem
+    pre, h1, L, h2, Rr, post = m[1], m[2], m[3].split('\n'), m[4], m[5].split('\n'), m[6] or ''
+    junk = re.compile(r'\s*:?\s*\b(?:c[o0]?p[o0]?s|codes?|cpos|cops)\s*:?\s*$', re.I)
+    L = [junk.sub('', x) for x in L]; Rr = [junk.sub('', x) for x in Rr]
+    lab = lambda x: (re.match(r'^\s*\(?([1-8]|[IVX]{1,4}|[ivx]{1,4})\)?[.)]', x) or [None, None])[1]
+    have = {lab(x) for x in Rr}
+    for i, x in enumerate(L):
+        g = re.search(r'\s(\(?([1-8]|[IVX]{1,4})\)?[.)]\s*\S.*)$', x)
+        if g and g[2] not in have:
+            L[i] = x[:g.start()].rstrip(); Rr.append('  ' + g[1].strip()); have.add(g[2])
+    key = lambda x: (lambda v: int(v) if v and v.isdigit() else ['i', 'ii', 'iii', 'iv', 'v', 'vi'].index(v.lower()) + 1 if v and v.lower() in ['i', 'ii', 'iii', 'iv', 'v', 'vi'] else 99)(lab(x))
+    Rr = sorted(Rr, key=key)
+    return pre + h1 + '\n' + '\n'.join(L) + '\n' + h2 + '\n' + '\n'.join(Rr) + post
+
 # ---------- paper ----------
 def load(pdf):
     h = hashlib.sha256(open(pdf, 'rb').read()).hexdigest()[:16]

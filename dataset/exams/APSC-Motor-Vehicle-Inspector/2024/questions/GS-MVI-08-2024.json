@@ -1630,8 +1630,13 @@
   "paper": "GS-MVI-08-2024",
   "q_no": 57,
   "context": null,
-  "question": "One worry all the time. It leads to serious health problems.\n(A) should : couldn't ) may not should not",
-  "options": {},
+  "question": "One worry all the time. It leads to serious health problems.",
+  "options": {
+   "A": "should",
+   "B": "couldn't",
+   "C": "may not",
+   "D": "should not"
+  },
   "answer": "D",
   "answer_text": null,
   "answer_note": null,
@@ -1644,11 +1649,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-Motor-Vehicle-Inspector-2024-GS-MVI-08-2024/q057.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -1658,8 +1661,13 @@
   "paper": "GS-MVI-08-2024",
   "q_no": 58,
   "context": null,
-  "question": "You to finish this on time because you have no choice.\n(A) may have (B) could have have (D) needn't\nDirections (For Q. Nos. 59 and 60) : Fill in the blanks with appropriate question tag.",
-  "options": {},
+  "question": "You to finish this on time because you have no choice.\n(A) may have (B) could have",
+  "options": {
+   "A": "have",
+   "B": "needn't",
+   "C": "Directions (For Q. Nos. 59 and 60) : Fill in",
+   "D": "the blanks with appropriate question tag."
+  },
   "answer": "C",
   "answer_text": null,
   "answer_note": null,
@@ -1672,11 +1680,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-Motor-Vehicle-Inspector-2024-GS-MVI-08-2024/q058.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -1801,8 +1807,13 @@
   "paper": "GS-MVI-08-2024",
   "q_no": 63,
   "context": null,
-  "question": "At his success in the examination, he felt elated.\n(A) exultant (B) dejected\n(C) resting jubilant",
-  "options": {},
+  "question": "At his success in the examination, he felt elated.",
+  "options": {
+   "A": "exultant",
+   "B": "dejected",
+   "C": "resting",
+   "D": "jubilant"
+  },
   "answer": "B",
   "answer_text": null,
   "answer_note": null,
@@ -1815,11 +1826,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-Motor-Vehicle-Inspector-2024-GS-MVI-08-2024/q063.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -2702,7 +2711,7 @@
   "context": null,
   "question": "Christiano Ronaldo, a prolific scorer in football has recently confirmed Euro 2024 as his last European Championship, has won how many Ballon d'Or Awards?",
   "options": {
-   "A": "",
+   "A": "4",
    "B": "5",
    "C": "6",
    "D": "7"
@@ -2719,11 +2728,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-Motor-Vehicle-Inspector-2024-GS-MVI-08-2024/q094.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {

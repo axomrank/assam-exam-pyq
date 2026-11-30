@@ -64,8 +64,13 @@
   "paper": "LabSoWel-CDPO-33-2023",
   "q_no": 3,
   "context": null,
-  "question": "The United Nations has established a total of Sustainable Development Goals (SDGs).\n(A) 15\nC) 17\n(D) 18",
-  "options": {},
+  "question": "The United Nations has established a total of Sustainable Development Goals (SDGs).",
+  "options": {
+   "A": "15",
+   "B": "16",
+   "C": "17",
+   "D": "18"
+  },
   "answer": "C",
   "answer_text": null,
   "answer_note": null,
@@ -78,11 +83,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-CDPO-2023-LabSoWel-CDPO-33-2023/q003.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -937,8 +940,13 @@
   "paper": "LabSoWel-CDPO-33-2023",
   "q_no": 33,
   "context": null,
-  "question": "As per the Factories Act, 1948, the fine for not spitting in the spittoons provided for the purpose is punishable with fine up to the rupees\n(A) 5,000\n() 5 ) 50",
-  "options": {},
+  "question": "As per the Factories Act, 1948, the fine for not spitting in the spittoons provided for the purpose is punishable with fine up to the rupees",
+  "options": {
+   "A": "5,000",
+   "B": "500",
+   "C": "5",
+   "D": "D50"
+  },
   "answer": "C",
   "answer_text": null,
   "answer_note": null,
@@ -951,11 +959,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-CDPO-2023-LabSoWel-CDPO-33-2023/q033.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {

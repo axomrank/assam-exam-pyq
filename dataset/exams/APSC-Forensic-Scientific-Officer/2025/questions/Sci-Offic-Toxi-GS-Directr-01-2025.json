@@ -644,8 +644,13 @@
   "paper": "Sci-Offic-Toxi-GS-Directr-01-2025",
   "q_no": 23,
   "context": null,
-  "question": "What is the pH of a 0·077 M NaOH aqueous solution at 25 °C?\n(A) 2·11 (B) 7·00\n(C) 12·89 D9.35",
-  "options": {},
+  "question": "What is the pH of a 0·077 M NaOH aqueous solution at 25 °C?",
+  "options": {
+   "A": "2·11",
+   "B": "7.00",
+   "C": "12.89",
+   "D": "9.35"
+  },
   "answer": "C",
   "answer_text": null,
   "answer_note": null,
@@ -658,11 +663,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-Forensic-Scientific-Officer-2025-Sci-Offic-Toxi-GS-Directr-01-2025/q023.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -991,8 +994,13 @@
   "paper": "Sci-Offic-Toxi-GS-Directr-01-2025",
   "q_no": 35,
   "context": null,
-  "question": "Furnace is an important component of which of the following instruments?\n(A) GC-MS TGA\n)XRD (D) NMR",
-  "options": {},
+  "question": "Furnace is an important component of which of the following instruments?",
+  "options": {
+   "A": "GC-MS",
+   "B": "TGA",
+   "C": "XRD",
+   "D": "NMR"
+  },
   "answer": "B",
   "answer_text": null,
   "answer_note": null,
@@ -1005,11 +1013,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-Forensic-Scientific-Officer-2025-Sci-Offic-Toxi-GS-Directr-01-2025/q035.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -1081,8 +1087,13 @@
   "paper": "Sci-Offic-Toxi-GS-Directr-01-2025",
   "q_no": 38,
   "context": null,
-  "question": "'Sake', a type of alcoholic beverage, originates from which country? ) China Taiwan\n(C) Indonesia (D) Japan",
-  "options": {},
+  "question": "'Sake', a type of alcoholic beverage, originates from which country?",
+  "options": {
+   "A": "China",
+   "B": "Taiwan",
+   "C": "Indonesia",
+   "D": "Japan"
+  },
   "answer": "D",
   "answer_text": null,
   "answer_note": null,
@@ -1095,11 +1106,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-Forensic-Scientific-Officer-2025-Sci-Offic-Toxi-GS-Directr-01-2025/q038.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -1167,8 +1176,13 @@
   "paper": "Sci-Offic-Toxi-GS-Directr-01-2025",
   "q_no": 41,
   "context": null,
-  "question": "Cetane number is generally used for\nwhich of the following petroleum products' ignition quality?\nA) Petrol Diesel Kerosene(D) LPG",
-  "options": {},
+  "question": "Cetane number is generally used for\nwhich of the following petroleum products' ignition quality?",
+  "options": {
+   "A": "Petrol",
+   "B": "Diesel",
+   "C": "Kerosene",
+   "D": "LPG"
+  },
   "answer": "B",
   "answer_text": null,
   "answer_note": null,
@@ -1181,11 +1195,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-Forensic-Scientific-Officer-2025-Sci-Offic-Toxi-GS-Directr-01-2025/q041.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -1630,8 +1642,13 @@
   "paper": "Sci-Offic-Toxi-GS-Directr-01-2025",
   "q_no": 57,
   "context": null,
-  "question": "Select the proper preposition that best complements the sentence. Which flight is the General travelling ?\n(A) upon Bin ) on D by",
-  "options": {},
+  "question": "Select the proper preposition that best complements the sentence. Which flight is the General travelling ?",
+  "options": {
+   "A": "upon",
+   "B": "in",
+   "C": "on",
+   "D": "by"
+  },
   "answer": "C",
   "answer_text": null,
   "answer_note": null,
@@ -1644,11 +1661,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-Forensic-Scientific-Officer-2025-Sci-Offic-Toxi-GS-Directr-01-2025/q057.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -1658,8 +1673,13 @@
   "paper": "Sci-Offic-Toxi-GS-Directr-01-2025",
   "q_no": 58,
   "context": null,
-  "question": "Identify the feminine form of Hart'.\nA) Roe BEwe Hartana( Hartess",
-  "options": {},
+  "question": "Identify the feminine form of Hart'.",
+  "options": {
+   "A": "Roe",
+   "B": "Ewe",
+   "C": "Hartana",
+   "D": "Hartess"
+  },
   "answer": "A",
   "answer_text": null,
   "answer_note": null,
@@ -1672,11 +1692,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-Forensic-Scientific-Officer-2025-Sci-Offic-Toxi-GS-Directr-01-2025/q058.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -2382,11 +2400,11 @@
   "paper": "Sci-Offic-Toxi-GS-Directr-01-2025",
   "q_no": 83,
   "context": null,
-  "question": "With reference to the Tea Board in India, consider the following o$ statements :\n(i) The Tea Board is a non-statutory body.\n(ii) It is a regulatory body attached to the Ministry of Agriculture.\n(iii)The head office of the Tea Board is situated in Guwahati.",
+  "question": "With reference to the Tea Board in India, consider the following statements :\n(i) The Tea Board is a non-statutory body.\n(ii) It is a regulatory body attached to the Ministry of Agriculture.\n(iii) The head office of the Tea Board is situated in Guwahati.\n(iv) The Board has five overseas offices at London, Dubai, Moscow, Hamburg and New York. Identify the incorrect statements using the codes given below.",
   "options": {
-   "A": "iv) The Board has five overseas offices at London, Dubai, Moscow, Hamburg and New York. Identify the incorrect statements using the codes given below.",
-   "B": "(i) and (ii)",
-   "C": "ii and (iv) iii) and (iv)",
+   "A": "(i) and (ii)",
+   "B": "(ii and (iv)",
+   "C": "(iii) and (iv)",
    "D": "All the statements are incorrect"
   },
   "answer": "D",
@@ -2401,12 +2419,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "symbols",
-   "match_unverified"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-Forensic-Scientific-Officer-2025-Sci-Offic-Toxi-GS-Directr-01-2025/q083.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -2435,12 +2450,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "symbols",
-   "math"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-Forensic-Scientific-Officer-2025-Sci-Offic-Toxi-GS-Directr-01-2025/q084.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {

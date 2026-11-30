@@ -628,11 +628,10 @@
   "topic": "Sports",
   "subtopic": "Football",
   "flags": [
-   "low_confidence"
+   "low_confidence",
+   "image_dropped_checked"
   ],
-  "images": [
-   "images/APSC-CCE-Prelims-2025-GS-I/q020.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -642,12 +641,12 @@
   "paper": "GS-I",
   "q_no": 21,
   "context": null,
-  "question": "The Begram Ivories' can be dated between\n(A) 1st century CE or 2nd century CE",
+  "question": "The Begram Ivories' can be dated between\n(A) 1st century CE or 2nd century CE\n(B) 3rd century CE to 5th century CE\n(C) 3rd century BCE to 1st century BCE",
   "options": {
-   "A": "3rd century CE to 5th century CE",
-   "B": "3rd century BCE to 1st century BCE",
-   "C": "6th century CE to 7th century CE Begram Ivories)",
-   "D": "26 2 2 ("
+   "A": "6th century CE to 7th century CE",
+   "B": ",",
+   "C": "V 2 2 8 2 (",
+   "D": "xtxx"
   },
   "answer": "C",
   "answer_text": null,
@@ -661,11 +660,9 @@
   "topic": "Ancient India",
   "subtopic": "Ancient art and archaeology",
   "flags": [
-   "low_confidence"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-CCE-Prelims-2025-GS-I/q021.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -742,12 +739,12 @@
   "paper": "GS-I",
   "q_no": 24,
   "context": null,
-  "question": "The ancient river Saraswati mentioned in the Rigveda is identified with which of the",
+  "question": "The ancient river Saraswati mentioned in the Rigveda is identified with which of the following rivers? () Ganga (B) Yamuna",
   "options": {
-   "A": "Yamuna",
-   "B": "Ghaggar-Hakra",
-   "C": "",
-   "D": "-2"
+   "A": "Ghaggar-Hakra",
+   "B": "∀)",
+   "C": "2",
+   "D": "*05 ()-2"
   },
   "answer": "C",
   "answer_text": null,
@@ -761,11 +758,9 @@
   "topic": "Ancient India",
   "subtopic": "Vedic civilisation",
   "flags": [
-   "options_incomplete"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-CCE-Prelims-2025-GS-I/q024.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -775,8 +770,13 @@
   "paper": "GS-I",
   "q_no": 25,
   "context": null,
-  "question": "Which of the following inscriptions of early Assam was issued by Bhaskaravarman?\n(B) Nagajari stone inscriptions\n(D) Bargaon copper plates\n()",
-  "options": {},
+  "question": "Which of the following inscriptions of early Assam was issued by Bhaskaravarman?\n(A) Doobi copper plates : (B) Nagajari stone inscriptions",
+  "options": {
+   "A": "Bargaon copper plates",
+   "B": "21 60 15 5 5 256",
+   "C": "(",
+   "D": "059 0 ()50"
+  },
   "answer": "D",
   "answer_text": null,
   "answer_note": null,
@@ -789,11 +789,9 @@
   "topic": "Assam History",
   "subtopic": "Ancient inscriptions of Assam",
   "flags": [
-   "options_incomplete"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-CCE-Prelims-2025-GS-I/q025.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -959,12 +957,12 @@
   "paper": "GS-I",
   "q_no": 31,
   "context": null,
-  "question": "Which of the following statements about the play, Nil Darpan are true?\n1. It was written in 1860.\n2. Its author is Munshi Premchand.\n3. Its author is Dinabandhu Mitra.\nSelect the correct answer using the codes given below. ) 1, 2 and 4 1 and 2 only\n1.1860 01",
+  "question": "Which of the following statements about the play, Nil Darpan are true?\n1. It was written in 1860.\n2. Its author is Munshi Premchand.\n3. Its author is Dinabandhu Mitra.\n4. It portrayed the oppression of Bengal peasants by the European indigo pla\nSelect the correct answer using the codes given below.\n(A) 1, 2 and 4 : (B) 1 and 3 only\n(C) 1 and 2 only : (D) 1, 3 and 4 M\n1. 186001\n2. 1",
   "options": {
-   "A": "2. 071",
-   "B": "3.4 771 4.3 0 1",
-   "C": "1,24",
-   "D": "1 2"
+   "A": "3.71 4.",
+   "B": "1,24 ()1",
+   "C": "12",
+   "D": "1, 3 4"
   },
   "answer": "D",
   "answer_text": null,
@@ -978,11 +976,9 @@
   "topic": "Modern India & Freedom Struggle",
   "subtopic": "Indigo Revolt and Nil Darpan",
   "flags": [
-   "low_confidence"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-CCE-Prelims-2025-GS-I/q031.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -992,12 +988,12 @@
   "paper": "GS-I",
   "q_no": 32,
   "context": null,
-  "question": "Who was the first propounder of the doctrine of 'passive resistance?",
+  "question": "Who was the first propounder of the doctrine of 'passive resistance?\n(A) Bal Gangadhar Tilak : (B) Aurobindo Ghosh\n(C) Gopal Krishna Gokhale : (D) Mohandas Karamchand",
   "options": {
-   "A": "Bal Gangadhar Tilak",
-   "B": "Gopal Krishna Gokhale",
-   "C": "",
-   "D": ""
+   "A": "2100221",
+   "B": "5 )",
+   "C": "( (",
+   "D": "127 017 51"
   },
   "answer": "B",
   "answer_text": null,
@@ -1011,12 +1007,9 @@
   "topic": "Modern India & Freedom Struggle",
   "subtopic": "Nationalist ideologies",
   "flags": [
-   "options_incomplete",
-   "options_repeat"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-CCE-Prelims-2025-GS-I/q032.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -1045,11 +1038,10 @@
   "topic": "Ancient India",
   "subtopic": "Jainism",
   "flags": [
-   "low_confidence"
+   "low_confidence",
+   "image_dropped_checked"
   ],
-  "images": [
-   "images/APSC-CCE-Prelims-2025-GS-I/q033.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -1093,8 +1085,13 @@
   "paper": "GS-I",
   "q_no": 35,
   "context": null,
-  "question": "The French traveller, Jean-Baptiste Chevalier visited ancient Assam during the reign of which Ahom ruler in mid-18th century? He visited the Ahom capital to establish Rudra Singha\n(D) Jayadhwaj Singha 9 5 00551 30 000 2 ) )",
-  "options": {},
+  "question": "The French traveller, Jean-Baptiste Chevalier visited ancient Assam during the reign of which Ahom ruler in mid-18th century? He visited the Ahom capital to establish trade.\n(A) Rajeswar Singha : (B) Rudra Singha",
+  "options": {
+   "A": "Jayadhwaj Singha",
+   "B": "90191",
+   "C": "9 () 4",
+   "D": "2092 ) 2"
+  },
   "answer": "A",
   "answer_text": null,
   "answer_note": null,
@@ -1107,11 +1104,9 @@
   "topic": "Assam History",
   "subtopic": "Ahom foreign relations",
   "flags": [
-   "options_incomplete"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-CCE-Prelims-2025-GS-I/q035.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -1150,12 +1145,12 @@
   "paper": "GS-I",
   "q_no": 37,
   "context": null,
-  "question": "Consider the following pairs :\n1. Alluvial Soil : Brahmaputra and Barak Valleys\n2. Red Soil : Karbi Anglong and North Cachar Hills\n3. Laterite Soil : Meghalaya Plateau fringe areas\n4. Sandy Soil : River Islands (Chars) and riverbeds\nSelect the correct answer using the codes given below.",
+  "question": "Consider the following pairs :\n1. Alluvial Soil : Brahmaputra and Barak Valleys\n2. Red Soil : Karbi Anglong and North Cachar Hills\n3. Laterite Soil : Meghalaya Plateau fringe areas\n4. Sandy Soil : River Islands (Chars) and riverbeds\nSelect the correct answer using the codes given below.\n(A) 1, 3 and 4 only : (B) 2 and 3 only",
   "options": {
-   "A": "1, 3 and 4 only (2 and 3 only",
-   "B": "1, 2 and 4 only ()1,2, 3 and 4 C0 3 : 1.9 : 3 0 2.7 : 01 3. : 4.:",
-   "C": "1, 3 4 23",
-   "D": "1,2 4 ) 1,2,34"
+   "A": "1, 2 and 4 only 3 : 1. : 0 2. : 3. : 1 4.:",
+   "B": "1, 2, 3 and 4",
+   "C": "1,3 4 )23",
+   "D": "1,2 4 ()1,2, 3 4"
   },
   "answer": "D",
   "answer_text": null,
@@ -1169,11 +1164,9 @@
   "topic": "Assam Geography",
   "subtopic": "Soils of Assam",
   "flags": [
-   "low_confidence"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-CCE-Prelims-2025-GS-I/q037.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -1494,11 +1487,10 @@
   "topic": "World Geography",
   "subtopic": "Straits and canals",
   "flags": [
-   "low_confidence"
+   "low_confidence",
+   "image_dropped_checked"
   ],
-  "images": [
-   "images/APSC-CCE-Prelims-2025-GS-I/q047.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -1574,12 +1566,12 @@
   "paper": "GS-I",
   "q_no": 50,
   "context": null,
-  "question": "Which of the following pairs are correctly matched? Ocean Current Ocean Name\n1. Gulf Stream Atlantic Ocean\n2. Kuroshio Pacific Ocean\n3. Benguela Indian Ocean\n4. Peru Southern Ocean\nSelect the correct answer using the codes given below.\n(A) 1 and 2 only : (B) 2 and 4 only",
+  "question": "Which of the following pairs are correctly matched? Ocean Current Ocean Name\n1. Gulf Stream Atlantic Ocean\n2. Kuroshio Pacific Ocean\n3. Benguela Indian Ocean\n4. Peru Southern Ocean\nSelect the correct answer using the codes given below.\n(A) 1 and 2 only : (B) 2 and 4 only\n(C) 2 and 3 only : (D) 1, 2, 3 and 4",
   "options": {
-   "A": "2 and 3 only () 1, 2, 3 and 4",
-   "B": "1. Dilkiak logle 2. 3. R 4. 9 iki b",
-   "C": "1 2 ) 2 4",
-   "D": "23 ) 1,2,34"
+   "A": "1. Dielkiak lo 2. 3. RET 4.9 elkia b 0",
+   "B": "1 2 ) 2 4",
+   "C": "23",
+   "D": "1,2,34"
   },
   "answer": "A",
   "answer_text": null,
@@ -1593,11 +1585,9 @@
   "topic": "Physical Geography",
   "subtopic": "Ocean currents",
   "flags": [
-   "low_confidence"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-CCE-Prelims-2025-GS-I/q050.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -1626,11 +1616,10 @@
   "topic": "Assam Administration",
   "subtopic": "State schemes of Assam",
   "flags": [
-   "low_confidence"
+   "low_confidence",
+   "image_dropped_checked"
   ],
-  "images": [
-   "images/APSC-CCE-Prelims-2025-GS-I/q051.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -1743,7 +1732,7 @@
   "paper": "GS-I",
   "q_no": 55,
   "context": null,
-  "question": "Match the following schemes (in List-I) with the key focus areas (in List-II) :\nList-I:\n  a. Guru Dakshina Scheme\n  b. Mukhyamantri Jibon Prerana Scheme 2. Financial assistance to non-provincial\n  c. Governor Assam's Pratibha Protsahan 3. Graduate students Yojana\n  d. Ornnodoi Scheme Select the correct match using the codes given below.\n  (A) a b c d 3 2 4 1\nList-II:\n  1. Poverty alleviation teachers\n  4. Civil Service aspirants (B)a b c d\n  3 1p 4 1\n) a b 2 c d a b 3 c d 4 1 1 4 3 : 1- - 0161I II-11110",
+  "question": "Match the following schemes (in List-I) with the key focus areas (in List-II) :\nList-I:\n  a. Guru Dakshina Scheme\n  b. Mukhyamantri Jibon Prerana Scheme\n  c. Governor Assam's Pratibha Protsahan\n  d. Ornnodoi Scheme Select the correct match using the codes given below.\n  (A) a b c d 3 2 4 1\nList-II:\n  1. Poverty alleviation teachers\n  2. Financial assistance to non-provincial\n  3. Graduate students Yojana\n  4. Civil Service aspirants (B)a b c d\n  3 1p 4 1\n) a b 2 c d a b 3 c d 4 1 1 4 3 : 1- - 0161I II-11110",
   "options": {
    "A": "a. 1. 70",
    "B": "c. 7 200 2. 0@ 2 3. 0",
@@ -1813,12 +1802,12 @@
   "paper": "GS-I",
   "q_no": 57,
   "context": null,
-  "question": "Consider the following statements about the institutional mechanisms under India's Act East Policy :\n1. East Asia Summit (EAS) serves as the premier forum for strategic dialogue in the Asia-Pacific region.\n2. Kaladan Multi-Modal Transit Transport Project (KMTTP) involves sea, river, and North-East.\n3. Forum for India-Pacific Islands Cooperation (FIPIC) extends India's reach to the Pacific Island nations.\n4. Mekong-Ganga Cooperation connects India with islands of South-East Asian countries.\nSelect the correct answer using the codes given below.\n(A) 1 and 4 : () 2, 3 and 4",
+  "question": "Consider the following statements about the institutional mechanisms under India's Act East Policy :\n1. East Asia Summit (EAS) serves as the premier forum for strategic dialogue in the Asia-Pacific region.\n2. Kaladan Multi-Modal Transit Transport Project (KMTTP) involves sea, river, and North-East.\n3. Forum for India-Pacific Islands Cooperation (FIPIC) extends India's reach to the Pacific Island nations.\n4. Mekong-Ganga Cooperation connects India with islands of South-East Asian countries.\nSelect the correct answer using the codes given below.\n(A) 1 and 4 : (2, 3 and 4\n(C) 2 and 3 only : (D) 1, 2 and 3\n-I 2. - -E 01 4.-507490 71",
   "options": {
-   "A": "1, 2 and 3",
-   "B": "- -",
-   "C": "14 ) 2,3 4",
-   "D": "23 () 1, 2"
+   "A": "1 4",
+   "B": "2,34",
+   "C": "23",
+   "D": "1,23"
   },
   "answer": "D",
   "answer_text": null,
@@ -1832,11 +1821,9 @@
   "topic": "International Relations",
   "subtopic": "Act East Policy",
   "flags": [
-   "low_confidence"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-CCE-Prelims-2025-GS-I/q057.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -2006,12 +1993,12 @@
   "paper": "GS-I",
   "q_no": 63,
   "context": null,
-  "question": "According to the Tenth Schedule of the Constitution of India, as amended by the Constitution (Ninety-First Amendment) Act, 2003, a merger between political parties shall be exempted from disqualification on the ground of defection only if\n(A) at least rd of the members of the legislative party opts to form a new fraction\n(B) a simple majority of the members of the legislative party approves the merger not less than 2rds of the members of the legislative party agree to such a merger",
+  "question": "According to the Tenth Schedule of the Constitution of India, as amended by the Constitution (Ninety-First Amendment) Act, 2003, a merger between political parties shall be exempted from disqualification on the ground of defection only if\n(A) at least rd of the members of the legislative party opts to form a new fraction",
   "options": {
-   "A": "20030",
-   "B": "O L - (",
-   "C": "M - ON h ()",
-   "D": ""
+   "A": "a simple majority of the members of the legislative party approves the merger",
+   "B": "not less than 2rds of the members of the legislative party agree to such a merger",
+   "C": "the merger is ratified by a unanimous vote of the legislative party 2000 2 2",
+   "D": "- 5 o - N ()"
   },
   "answer": "C",
   "answer_text": null,
@@ -2025,11 +2012,9 @@
   "topic": "Indian Constitution",
   "subtopic": "Anti-defection law",
   "flags": [
-   "options_incomplete"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-CCE-Prelims-2025-GS-I/q063.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -2121,11 +2106,10 @@
   "topic": "Governance & Institutions",
   "subtopic": "Criminal courts",
   "flags": [
-   "low_confidence"
+   "low_confidence",
+   "image_dropped_checked"
   ],
-  "images": [
-   "images/APSC-CCE-Prelims-2025-GS-I/q066.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -2135,12 +2119,12 @@
   "paper": "GS-I",
   "q_no": 67,
   "context": null,
-  "question": "A land customs station is a designated place on an international land border where customs and immigration formalities for movement of goods and people are carried out. North-East India shares boundaries with Bhutan, China, Myanmar and Bangladesh, and has a number of such land customs stations. Indicate the correct matching from the Lists given below : List-I List-II (Name of Land (State where Customs Station) located)\n1. Hatisar Assam\n2. Sutarkandi Assam\n3. Moreh Nagaland\n4. Borsora Manipur\nSelect the correct answer using the codes given below.\n(A) 1, 2 and 3 only : ( 1 and 2 only",
+  "question": "A land customs station is a designated place on an international land border where customs and immigration formalities for movement of goods and people are carried out. North-East India shares boundaries with Bhutan, China, Myanmar and Bangladesh, and has a number of such land customs stations. Indicate the correct matching from the Lists given below : List-I List-II (Name of Land (State where Customs Station) located\n1. Hatisar Assam\n2. Sutarkandi Assam\n3. Moreh Nagaland\n4. Borsora Manipur\nSelect the correct answer using the codes given below.\n(A) 1, 2 and 3 only : (B 1 and 2 only",
   "options": {
-   "A": "2, 3 and 4 only () 1, 2, 3 and 4 5 ' -1 6 -",
-   "B": ": 0GP1-I II- () 1. 200 rk 2. 70117 777 3. 4.9091 $99",
-   "C": "1,23 1 2",
-   "D": "2,3 4 () 1,2, 3 4"
+   "A": "1, 2, 3 and 4",
+   "B": "1,23 )12",
+   "C": "2, 34",
+   "D": "1,2,3 4"
   },
   "answer": "B",
   "answer_text": null,
@@ -2154,12 +2138,9 @@
   "topic": "Indian Economy",
   "subtopic": "Border trade",
   "flags": [
-   "symbols",
-   "low_confidence"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-CCE-Prelims-2025-GS-I/q067.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -2169,12 +2150,12 @@
   "paper": "GS-I",
   "q_no": 68,
   "context": null,
-  "question": "The criteria for identifying Particularly Vulnerable Tribal Groups (PVTGs) are\n1. pre-agricultural level of technology 2.low level of literacy\n3. economic backwardness\n4. a declining or stagnant population\nSelect the correct answer using the codes given below.\n(A) 1 and 2 only : (B) 3 and 4 only\n(C) 2, 3 and 4 only : (1, 2, 3 and 4 ( [q e D $2^$ 1.- 2.",
+  "question": "The criteria for identifying Particularly Vulnerable Tribal Groups (PVTGs) are\n1. pre-agricultural level of technology\n2. low level of literacy\n3. economic backwardness\n4. a declining or stagnant population\nSelect the correct answer using the codes given below.\n(A) 1 and 2 only : (B) 3 and 4 only\n(C) 2, 3 and 4 only : (D) 1, 2, 3 and 4 [e e D $^ 1.- 2.\n3. RO 40 4.2525",
   "options": {
-   "A": "3. uO O",
-   "B": "4.2752 5",
-   "C": "12 ) 4",
-   "D": "2,3 4 () 1,2,34"
+   "A": "12",
+   "B": "4",
+   "C": "2, 3 4",
+   "D": "1,2,34"
   },
   "answer": "D",
   "answer_text": null,
@@ -2188,12 +2169,9 @@
   "topic": "Governance & Institutions",
   "subtopic": "Particularly Vulnerable Tribal Groups",
   "flags": [
-   "symbols",
-   "low_confidence"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-CCE-Prelims-2025-GS-I/q068.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -2302,12 +2280,12 @@
   "paper": "GS-I",
   "q_no": 72,
   "context": null,
-  "question": "Which of the following Ramsar Sites are located in North-East India?\n1. Tampara Lake 2. Pala Wetland\n3. Ansupa Lake 4. Rudrasagar Lake\nSelect the correct answer using the codes given below.\n(A) 1 and 2 only : (B) 2 and 3 only\n(C) 2 and 4 only : (D) 1, 2, 3 and 4 PTCN-I-25/195-A 37 [ P.T.O.",
+  "question": "Which of the following Ramsar Sites are located in North-East India?\n1. Tampara Lake 2. Pala Wetland\n3. Ansupa Lake 4. Rudrasagar Lake\nSelect the correct answer using the codes given below.\n(A) 1 and 2 only : (B) 2 and 3 only\n(C) 2 and 4 only : (D) 1, 2, 3 and 4\nPTCN-I-25/195-A 37 [ P.T.O.\n0 O -\n1. 3 2. 910 G03 . LE t",
   "options": {
-   "A": "O -O D D 1. 93 2. 9101 503 3.593 h t",
-   "B": "1 2",
-   "C": "23",
-   "D": "24 () 1,2,34"
+   "A": "12",
+   "B": "23",
+   "C": "2 4",
+   "D": "1,2,34"
   },
   "answer": "C",
   "answer_text": null,
@@ -2321,12 +2299,9 @@
   "topic": "Ecology & Environment",
   "subtopic": "Ramsar sites",
   "flags": [
-   "low_confidence"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-CCE-Prelims-2025-GS-I/q072.webp",
-   "images/APSC-CCE-Prelims-2025-GS-I/q072-1.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -2399,12 +2374,12 @@
   "paper": "GS-I",
   "q_no": 75,
   "context": null,
-  "question": "Which of the following pairs is/are incorrectly matched?\n1. Basic Needs Approach : International Labour Organization\n2. Capability Approach : Amartya Sen\n3. Human Capital Approach : Gary Becker and Theodore Schultz\n4. Human Development Approach : International Monetary Fund\nSelect the correct answer using the codes given below.",
+  "question": "Which of the following pairs is/are incorrectly matched?\n1. Basic Needs Approach : International Labour Organization\n2. Capability Approach : Amartya Sen\n3. Human Capital Approach : Gary Becker and Theodore Schultz\n4. Human Development Approach : International Monetary Fund\nSelect the correct answer using the codes given below.\n(A) 1 and 3 : (B) 1 and 2 only\n(C) 1, 2 and 4 : (D) 4 only\n1. 407: 9",
   "options": {
-   "A": "1 and 2 only ()4 only",
-   "B": "1 )12",
+   "A": "2. 20 580:46 3. : 4.3 7:",
+   "B": "1 ()12",
    "C": "1,24",
-   "D": "6 4"
+   "D": "4"
   },
   "answer": "D",
   "answer_text": null,
@@ -2418,11 +2393,9 @@
   "topic": "Economic Concepts",
   "subtopic": "Development theories",
   "flags": [
-   "low_confidence"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-CCE-Prelims-2025-GS-I/q075.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -2465,12 +2438,12 @@
   "paper": "GS-I",
   "q_no": 77,
   "context": null,
-  "question": "Arrange the following in chronological order of their constitution by the Government of India to define poverty line :\n1. Alagh Committee 2. Tendulkar Committee\n3. Lakdawala Committee 4. Rangarajan Committee\nSelect the correct answer using the codes given below.\n(A) 1 → 3→ 2→ 4 : (B) 1 → 2 → 4 → 3 () 1 → 2 → 3 → 4 (D) 4 → 1 → 2 → 3 00 0 6 : 2.\n3. 101 P0 4.757",
+  "question": "Arrange the following in chronological order of their constitution by the Government of India to define poverty line :\n1. Alagh Committee 2. Tendulkar Committee\n3. Lakdawala Committee 4. Rangarajan Committee\nSelect the correct answer using the codes given below.\n(A) 1 → 3→ 2 → 4 : (B) 1 → 2 → 4 → 3 () 1 → 2 → 3 → 4 (D) 4 → 1 → 2 → 3\n1.000 2. C\n3. 4.95157 P",
   "options": {
-   "A": "1 → 3→ 2 → 4",
-   "B": "1 → 2 → 4 → 3",
-   "C": "1 → 2 → 3 → 4",
-   "D": "4 → 1 → 2 → 3"
+   "A": "3",
+   "B": "1 → 3 → 2 → 4",
+   "C": "1 → 2 → 4 → 3",
+   "D": "1 → 2 → 3 → 4 ) 4 → 1 → 2 → 3"
   },
   "answer": "A",
   "answer_text": null,
@@ -2484,11 +2457,9 @@
   "topic": "Indian Economy",
   "subtopic": "Poverty measurement",
   "flags": [
-   "low_confidence"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-CCE-Prelims-2025-GS-I/q077.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -2716,12 +2687,12 @@
   "paper": "GS-I",
   "q_no": 85,
   "context": null,
-  "question": "Why is species diversity on the Earth highest in the tropical region?\n(A) Very few predators\n(B) There is no inter- and intra-specific competition in the tropical region",
+  "question": "Why is species diversity on the Earth highest in the tropical region?",
   "options": {
-   "A": "Stable climatic conditions and receiving high solar energy which contributes to greater diversity and productivity",
-   "B": "High variation in environmental conditions exhibiting extreme cold and extreme hot conditions which provide favourable ecosystem for high species diversity",
-   "C": "00",
-   "D": "8 27 0 :60 6 :G760 250 50K"
+   "A": "Very few predators",
+   "B": "Stable climatic conditions and receiving high solar energy which contributes to greater diversity and productivity",
+   "C": "High variation in environmental conditions exhibiting extreme cold and extreme hot conditions which provide favourable ecosystem for high species diversity",
+   "D": "4090 ah ag akla: aaa:a a aa os (8)"
   },
   "answer": "C",
   "answer_text": null,
@@ -2735,11 +2706,9 @@
   "topic": "Ecology & Environment",
   "subtopic": "Biodiversity patterns",
   "flags": [
-   "low_confidence"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-CCE-Prelims-2025-GS-I/q085.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -2893,11 +2862,10 @@
   "topic": "Indian Culture",
   "subtopic": "Indian Knowledge Systems",
   "flags": [
-   "low_confidence"
+   "low_confidence",
+   "image_dropped_checked"
   ],
-  "images": [
-   "images/APSC-CCE-Prelims-2025-GS-I/q090.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -2965,12 +2933,12 @@
   "paper": "GS-I",
   "q_no": 93,
   "context": null,
-  "question": "Which of the following are the applications of Ultrasonic waves?\n1. Cleaning parts located in hard-to-reach places\n2. Detecting cracks and flaws in metal blocks\n3. Echocardiography\nSelect the correct answer using the codes given below.\n(A) 1 and 2 only : (B) 2 and 3 only",
+  "question": "Which of the following are the applications of Ultrasonic waves?\n1. Cleaning parts located in hard-to-reach places\n2. Detecting cracks and flaws in metal blocks\n3. Echocardiography\nSelect the correct answer using the codes given below.\n(A) 1 and 2 only : (2 and 3 only",
   "options": {
-   "A": "1 and 3 only 5510 WO 0R5 2 23? 1. 2.10 3. (echocardiography)",
-   "B": "1, 2 and 3",
-   "C": "1 2 23",
-   "D": "13 () 1,23"
+   "A": "1, 2 and 3",
+   "B": "12 ) 23",
+   "C": "1 3",
+   "D": "1,2 3"
   },
   "answer": "D",
   "answer_text": null,
@@ -2984,11 +2952,9 @@
   "topic": "Physics",
   "subtopic": "Ultrasonic waves",
   "flags": [
-   "low_confidence"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-CCE-Prelims-2025-GS-I/q093.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -3110,11 +3076,10 @@
   "topic": "Chemistry",
   "subtopic": "Mole concept",
   "flags": [
-   "low_confidence"
+   "low_confidence",
+   "image_dropped_checked"
   ],
-  "images": [
-   "images/APSC-CCE-Prelims-2025-GS-I/q097.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -3124,12 +3089,12 @@
   "paper": "GS-I",
   "q_no": 98,
   "context": null,
-  "question": "The mass of an object is 6 kg. What would be its weight when measured on the surface of the Moon?\n(A) 9.8 N : (B6N",
+  "question": "The mass of an object is 6 kg. What would be its weight when measured on the surface of the Moon?\n(A) 9.8 N : (B)6N\n(C) 58·8 N : (D) 15·8 N 2 89 1",
   "options": {
-   "A": "15·8 N",
-   "B": "9·8 N",
-   "C": "6N",
-   "D": "58.8 N ()15·8 N"
+   "A": "9.8 N",
+   "B": "6N",
+   "C": "58·8 N",
+   "D": "15·8 N"
   },
   "answer": "A",
   "answer_text": null,
@@ -3143,11 +3108,9 @@
   "topic": "Physics",
   "subtopic": "Gravitation",
   "flags": [
-   "low_confidence"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-CCE-Prelims-2025-GS-I/q098.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {

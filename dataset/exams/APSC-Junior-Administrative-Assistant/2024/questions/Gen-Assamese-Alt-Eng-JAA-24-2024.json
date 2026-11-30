@@ -63,8 +63,13 @@
   "paper": "Gen-Assamese-Alt-Eng-JAA-24-2024",
   "q_no": 3,
   "context": null,
-  "question": "Develop a story from the given outline and answer any one of the questions that follow : 7+3=10 Meera, a cleaning staff in a college-finds a notebook-it is filled with goals and dreams-returns it to its owner—student/ owner inspired by Meera's integrity—rejoins college—helps Meera to read and write—their bond grows—their lives change.\n(a) In what ways does Meera demonstrate silent leadership through service? Illustrate your answer with examples from the story.\n(b) Respect for people, irrespective of their profession is the mark of a truly educated person. Elaborate on this statement in the context of the story.",
-  "options": {},
+  "question": "Develop a story from the given outline and answer any one of the questions that follow : 7+3=10 Meera, a cleaning staff in a college-finds a notebook-it is filled with goals and dreams-returns itto its owner-student/ owner inspired by Meera's integrity—rejoins",
+  "options": {
+   "A": "college—helps Meera to read and write—their",
+   "B": "bond grows—their lives change.",
+   "C": "In what ways does Meera demonstrate silent leadership through service? Illustrate your answer with examples from the story.",
+   "D": "Respect for people, irrespective of their profession is the mark of a truly educated person. Elaborate on this statement in the context of the story."
+  },
   "answer": null,
   "answer_text": null,
   "answer_note": null,
@@ -77,12 +82,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete",
-   "math"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-Junior-Administrative-Assistant-2024-Gen-Assamese-Alt-Eng-JAA-24-2024/q003.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {

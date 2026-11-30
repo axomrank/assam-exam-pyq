@@ -267,8 +267,13 @@
   "paper": "Bio-GS-SO-26-2023",
   "q_no": 10,
   "context": null,
-  "question": "In a zwitterion, the overall charge of the molecule is positive negative neutral\n(D) It is not relevant to charge on molecule",
-  "options": {},
+  "question": "In a zwitterion, the overall charge of the molecule is",
+  "options": {
+   "A": "positive",
+   "B": "negative",
+   "C": "neutral",
+   "D": "It is not relevant to charge on molecule"
+  },
   "answer": "C",
   "answer_text": null,
   "answer_note": null,
@@ -281,11 +286,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-Forensic-Scientific-Officer-2023-Bio-GS-SO-26-2023/q010.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -2069,8 +2072,13 @@
   "paper": "Bio-GS-SO-26-2023",
   "q_no": 72,
   "context": null,
-  "question": "Assam shares its international borders with how many countries?\n(A) 1\n) 3\n(D) 4",
-  "options": {},
+  "question": "Assam shares its international borders with how many countries?",
+  "options": {
+   "A": "1",
+   "B": "2",
+   "C": "3",
+   "D": "4"
+  },
   "answer": "B",
   "answer_text": null,
   "answer_note": null,
@@ -2083,11 +2091,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-Forensic-Scientific-Officer-2023-Bio-GS-SO-26-2023/q072.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {

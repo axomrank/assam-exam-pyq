@@ -1512,7 +1512,7 @@
   "paper": "JE-Soil-Civil-GK-QP-26-2025",
   "q_no": 53,
   "context": null,
-  "question": "The city of Bombay (now Mumbai) ae aop se s King Charles II of England by",
+  "question": "The city of Bombay (now Mumbai) was given as a dowry to King Charles II of England by",
   "options": {
    "A": "the Dutch",
    "B": "the French",
@@ -1531,11 +1531,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "low_confidence"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-JE-Soil-Conservation-2025-JE-Soil-Civil-GK-QP-26-2025/q053.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {

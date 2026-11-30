@@ -6,12 +6,12 @@
   "paper": "Paper",
   "q_no": 3,
   "context": null,
-  "question": "Who was the last Mughal king?\n(A) Aurangzeb\n(B) Altamash\n(C) Ghiyas-ud-din Balban\n(D) Bahadur Shah Zafar II\n4. The Cripps Mission led by Sir Stafford Cripps came to India in",
+  "question": "Who was the last Mughal king?",
   "options": {
-   "A": "1942",
-   "B": "1944",
-   "C": "1946",
-   "D": "1947"
+   "A": "Aurangzeb",
+   "B": "Altamash",
+   "C": "Ghiyas-ud-din Balban",
+   "D": "Bahadur Shah Zafar II"
   },
   "answer": "D",
   "answer_text": null,
@@ -25,11 +25,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "match_unverified"
+   "reocr"
   ],
-  "images": [
-   "images/DHS-Grade-III-2021-Paper/q003.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -501,9 +499,9 @@
   "context": null,
   "question": "Rovers Cup is associated with",
   "options": {
-   "A": "",
+   "A": "football",
    "B": "hockey",
-   "C": "cricket",
+   "C": ".(C) cricket",
    "D": "lawn tennis"
   },
   "answer": null,
@@ -518,11 +516,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete"
+   "reocr"
   ],
-  "images": [
-   "images/DHS-Grade-III-2021-Paper/q025.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -706,12 +702,12 @@
   "paper": "Paper",
   "q_no": 33,
   "context": null,
-  "question": "What is the capital of Uttarakhand?\n(A) Lucknow\n(B) Dehradun\n(C) Mussoorie\n(D) Haridwar\n24. Which Indian State has the longest coastline?",
+  "question": "What is the capital of Uttarakhand?",
   "options": {
-   "A": "Kerala",
-   "B": "Karnataka",
-   "C": "Andhra Pradesh",
-   "D": "Gujarat"
+   "A": "Lucknow",
+   "B": "Dehradun",
+   "C": "Mussoorie",
+   "D": "Haridwar"
   },
   "answer": "B",
   "answer_text": null,
@@ -725,11 +721,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "match_unverified"
+   "reocr"
   ],
-  "images": [
-   "images/DHS-Grade-III-2021-Paper/q033.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -884,12 +878,12 @@
   "paper": "Paper",
   "q_no": 41,
   "context": null,
-  "question": "Who was the author of the book, Man-Eaters of Kumaon?\n(A) Rudyard Kipling\n(B) Jim Corbett\n(C) Ruskin Bond\n(D) Mulk Raj Anand\n42. Who discovered the South Pole?\n(A) Amundsen\n(B) Captain Cook\n(C) Columbus\n(D) David Livingstone\n43.Which canal connects Atlantic Ocean with Pacific Ocean?\n(A) Suez Canal\n(B) Kiel Canal\n(C) English Channel\n(D) Panama Canal\n7 [ P.T.O. 4What is known as Gift of Nile? (^) Egypt\n(B) Turkey\n(C) Ethiopla\n(D) Sudan\ns is situat the bank of which river?\n(v) Thames\n(B) Danube\n(C) Seine\n(D) Mississippi\n4What is the smallest planct in our solar system?",
+  "question": "Who was the author of the book, Man-Eaters of Kumaon?",
   "options": {
-   "A": "v) Venus",
-   "B": "Pluto",
-   "C": "Mercury",
-   "D": "Neptune"
+   "A": "Rudyard Kipling",
+   "B": "Jim Corbett",
+   "C": "Ruskin Bond",
+   "D": "Mulk Raj Anand"
   },
   "answer": "D",
   "answer_text": null,
@@ -903,12 +897,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "match_unverified"
+   "reocr"
   ],
-  "images": [
-   "images/DHS-Grade-III-2021-Paper/q041.webp",
-   "images/DHS-Grade-III-2021-Paper/q041-1.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -1034,12 +1025,12 @@
   "paper": "Paper",
   "q_no": 51,
   "context": null,
-  "question": "What is the function of heart?\n(A) It pumps impure blood into the lungs\n(B) It produces blood () It purifies blood\n(D) It keeps blood in liquid condition\n52. The stomach secretes\n(A) secretin\n(B) hydrochloric acid\n(C) insulin\n(D) sodium bicarbonate\n53. Gallbladder stores\n(A) cholesterol\n(B) glycogen",
+  "question": "What is the function of heart?",
   "options": {
-   "A": "bile",
-   "B": "glycerol",
-   "C": "8",
-   "D": "ontd."
+   "A": "It pumps impure blood into the lungs",
+   "B": "It produces blood",
+   "C": "It purifies blood",
+   "D": "It keeps blood in liquid condition"
   },
   "answer": "A",
   "answer_text": null,
@@ -1053,11 +1044,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "match_unverified"
+   "reocr"
   ],
-  "images": [
-   "images/DHS-Grade-III-2021-Paper/q051.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -1241,12 +1230,12 @@
   "paper": "Paper",
   "q_no": 60,
   "context": null,
-  "question": "Sound travels fastest through which of the following?\n(A) Vacuum\n(B) Solid\n(C) Liquid\n(D) Gas\n61. Spleen is a part of\n(A) digestive system\n(B) nervous system\n(C) excretory system\n(D) None of the above\n62. Nephron is a\n(A) nerve cell",
+  "question": "Sound travels fastest through which of the following?",
   "options": {
-   "A": "unit of excretory system",
-   "B": "kidney cell",
-   "C": "collecting system",
-   "D": "6 [ P.T.O."
+   "A": "Vacuum",
+   "B": "Solid",
+   "C": "Liquid",
+   "D": "Gas"
   },
   "answer": "B",
   "answer_text": null,
@@ -1260,11 +1249,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "match_unverified"
+   "reocr"
   ],
-  "images": [
-   "images/DHS-Grade-III-2021-Paper/q060.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -1709,12 +1696,12 @@
   "paper": "Paper",
   "q_no": 78,
   "context": null,
-  "question": "What is the superlative of little?\n(A) Least\n(B) Most little\n(C) Less\n(D) Lest\n79. Complete the following idiom : Kill two birds with one\n(A) shot\n(B) stone\n(C) bullet\n(D) gun\n80. What is the adverb form of adjective loud?\n(A) Louder",
+  "question": "What is the superlative of little?",
   "options": {
-   "A": "Loudest",
-   "B": "Loudly",
-   "C": "Loudy",
-   "D": "11 [ P.T.O."
+   "A": "Least",
+   "B": "Most little",
+   "C": "Less",
+   "D": "Lest"
   },
   "answer": "A",
   "answer_text": null,
@@ -1728,11 +1715,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "match_unverified"
+   "reocr"
   ],
-  "images": [
-   "images/DHS-Grade-III-2021-Paper/q078.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -1978,7 +1963,7 @@
   "options": {
    "A": "eyes",
    "B": "leg",
-   "C": "",
+   "C": "foot",
    "D": "nose"
   },
   "answer": null,
@@ -1993,11 +1978,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete"
+   "reocr"
   ],
-  "images": [
-   "images/DHS-Grade-III-2021-Paper/q089.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {

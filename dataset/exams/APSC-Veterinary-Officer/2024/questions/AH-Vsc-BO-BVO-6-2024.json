@@ -2395,7 +2395,7 @@
   "question": "Adenoma is",
   "options": {
    "A": "benign tumour of squamous epithelium",
-   "B": "enign tumour of glandular epithelium",
+   "B": "benign tumour of glandular epithelium",
    "C": "malignant tumour of squamous epithelium",
    "D": "malignant tumour of glandular epithelium"
   },
@@ -2411,11 +2411,10 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "question_short"
+   "question_short",
+   "reocr"
   ],
-  "images": [
-   "images/APSC-Veterinary-Officer-2024-AH-Vsc-BO-BVO-6-2024/q083.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {

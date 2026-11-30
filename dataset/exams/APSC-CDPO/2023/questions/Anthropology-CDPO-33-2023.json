@@ -707,7 +707,7 @@
    "A": "A",
    "B": "B",
    "C": "AB",
-   "D": ""
+   "D": "O"
   },
   "answer": "C",
   "answer_text": null,
@@ -721,11 +721,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-CDPO-2023-Anthropology-CDPO-33-2023/q025.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -2769,7 +2767,7 @@
   "options": {
    "A": "a mechanism of sex regulation",
    "B": "a social institution",
-   "C": "an accepted procedure procreation",
+   "C": "an accepted d procedure of procreation",
    "D": "All of the above"
   },
   "answer": "D",
@@ -2784,11 +2782,10 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "question_short"
+   "question_short",
+   "reocr"
   ],
-  "images": [
-   "images/APSC-CDPO-2023-Anthropology-CDPO-33-2023/q096.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {

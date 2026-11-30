@@ -83,11 +83,10 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "low_confidence"
+   "low_confidence",
+   "image_dropped_checked"
   ],
-  "images": [
-   "images/APSC-Inspector-of-Schools-2025-Inspt-of-Schools-GS-07-2025/q003.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -271,8 +270,13 @@
   "paper": "Inspt-of-Schools-GS-07-2025",
   "q_no": 10,
   "context": null,
-  "question": "As per the announcements of the Union Budget 2025-26, which of the following missions will be established? I. Nuclear Energy Mission II. National Geospatial Mission III. Gyan Bharatam Mission IV. National Education Mission\nSelect the correct answer using the\ncodes given below. Only I and II Only II and III Only I, II and III DI, II, III and IV",
-  "options": {},
+  "question": "As per the announcements of the Union Budget 2025-26, which of the following missions will be established? I. Nuclear Energy Mission II. National Geospatial Mission III. Gyan Bharatam Mission IV. National Education Mission\nSelect the correct answer using the\ncodes given below.",
+  "options": {
+   "A": "Only I and II",
+   "B": "Only II and III",
+   "C": "Only I, II and III",
+   "D": "I, II, III and IV"
+  },
   "answer": "C",
   "answer_text": null,
   "answer_note": null,
@@ -285,11 +289,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-Inspector-of-Schools-2025-Inspt-of-Schools-GS-07-2025/q010.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -589,12 +591,12 @@
   "paper": "Inspt-of-Schools-GS-07-2025",
   "q_no": 21,
   "context": null,
-  "question": "Which of the following are correct regarding the key long-term thrust areas for financing to cultivate an education system, as identified by the National Education Policy, 2020? I. Universal provisioning of quality early childhood care and education II. Ensuring foundational literacy and numeracy III. Ensuring job guarantee for all after graduation IV. Investing in teacher education and continuing professional development of teachers",
+  "question": "Which of the following are correct regarding the key long-term thrust areas for financing to cultivate an education system, as identified by the National Education Policy, 2020? I. Universal provisioning of quality early childhood care and education II. Ensuring foundational literacy and numeracy III. Ensuring job guarantee for all after graduation IV. Investing in teacher education and continuing professional development of teachers\nSelect the correct answer using the\ncodes given below.",
   "options": {
-   "A": "Select the correct answer using the codes given below.",
-   "B": "Only I and II Only I, II and III",
+   "A": "Only I and II",
+   "B": "Only I, II and III",
    "C": "Only I, II and IV",
-   "D": "DI, II, III and IV"
+   "D": "I, II, III and IV"
   },
   "answer": "C",
   "answer_text": null,
@@ -608,11 +610,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "match_unverified"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-Inspector-of-Schools-2025-Inspt-of-Schools-GS-07-2025/q021.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -622,11 +622,11 @@
   "paper": "Inspt-of-Schools-GS-07-2025",
   "q_no": 22,
   "context": null,
-  "question": "Which of the following are correct as per the new pedagogical and curricular structure as per the New Education Policy, 2020? I. Foundational-3 to 8 years of age II. Preparatory—9 to 11 years of age III. Middle—11 to 15 years of age",
+  "question": "Which of the following are correct as per the new pedagogical and curricular structure as per the New Education Policy, 2020? I. Foundational—3 to 8 years of age II. Preparatory—9 to 11 years of age III. Middle—11 to 15 years of age IV. Secondary-14 to 18 years of age\nSelect the correct answer using the\ncodes given below.",
   "options": {
-   "A": "IV. Secondary—14 to 18 years of age",
-   "B": "Select the correct answer using the codes given below.",
-   "C": "Only I and II Only II and III Only I and IV",
+   "A": "Only I and II",
+   "B": "Only II and III",
+   "C": "Only I and IV",
    "D": "Only III and IV"
   },
   "answer": "C",
@@ -641,11 +641,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "match_unverified"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-Inspector-of-Schools-2025-Inspt-of-Schools-GS-07-2025/q022.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -717,11 +715,11 @@
   "paper": "Inspt-of-Schools-GS-07-2025",
   "q_no": 25,
   "context": null,
-  "question": "Which of the following schemes is/are exclusively applicable to the students of North-East region? I. SAKSHAM II. Ishan Uday III. Ishan Vikas IV. Pragati",
+  "question": "Which of the following schemes is/are exclusively applicable to the students of North-East region? I. SAKSHAM II. Ishan Uday III. Ishan Vikas IV. Pragati\nSelect the correct answer using the\ncodes given below.",
   "options": {
-   "A": "Select the correct answer using the codes given below.",
-   "B": "Only I",
-   "C": "Only I and II Only II and III",
+   "A": "Only I",
+   "B": "Only I and II",
+   "C": "Only II and III",
    "D": "Only III and IV"
   },
   "answer": "C",
@@ -736,11 +734,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "match_unverified"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-Inspector-of-Schools-2025-Inspt-of-Schools-GS-07-2025/q025.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -954,8 +950,13 @@
   "paper": "Inspt-of-Schools-GS-07-2025",
   "q_no": 33,
   "context": null,
-  "question": "Which of the following statements as per the Constitution of India is/are correct? I. The State shall endeavour to provide early childhood care and education for all children until they complete the age of 6 years. II. It is a fundamental duty of every citizen who is a parent or guardian to provide opportu-nities for education to his/her child or, as the case may be, ward between the age of 6 and 14 years. III. The State shall provide free and compulsory education to all children of the age of 6 to 14 years.\nSelect the correct answer using the\ncodes given below. Only I and II Only II and III Only I I, II and III",
-  "options": {},
+  "question": "Which of the following statements as per the Constitution of India is/are correct? I. The State shall endeavour to provide early childhood care and education for all children until they complete the age of 6 years. II. It is a fundamental duty of every citizen who is a parent or guardian to provide opportu-nities for education to his/her child or, as the case may be, ward between the age of 6 and 14 years. III. The State shall provide free and compulsory education to all children of the age of 6 to 14 years.\nSelect the correct answer using the\ncodes given below.",
+  "options": {
+   "A": "Only I and II",
+   "B": "Only II and III",
+   "C": "Only I",
+   "D": "I, II and III"
+  },
   "answer": "D",
   "answer_text": null,
   "answer_note": null,
@@ -968,11 +969,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-Inspector-of-Schools-2025-Inspt-of-Schools-GS-07-2025/q033.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -1621,12 +1620,12 @@
   "paper": "Inspt-of-Schools-GS-07-2025",
   "q_no": 56,
   "context": null,
-  "question": "Which of the following best describes/ describe the aim of 'Green India Mission' of the Government of India? I. Incorporating environmental benefits and costs into the Union and State Budgets therebyi implementing the 'green accounting' II. Launching the second Green Revolution to enhance agricul-tural output so as to ensure food security to one and all in the future",
+  "question": "Which of the following best describes/ describe the aim of 'Green India Mission' of the Government of India? I. Incorporating environmental benefits and costs into the Union and State Budgets thereby implementing the 'green accounting' II. Launching the second Green Revolution to enhance agricul-tural output so as to ensure food security to one and all in the future III. Restoring and enhancing forest cover and responding to climate change by a combination of adaptation and mitigation measures\nSelect the correct answer using the\ncodes given below.",
   "options": {
-   "A": "III. Restoring and enhancing forest cover and responding to climate change by a combination of adaptation and mitigation measures",
-   "B": "Select the correct answer using the codes given below.",
-   "C": "Only I",
-   "D": "Only II and III Only III I, II and III"
+   "A": "Only I",
+   "B": "Only II and III",
+   "C": "Only III",
+   "D": "DI, II and III"
   },
   "answer": "C",
   "answer_text": null,
@@ -1640,11 +1639,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "match_unverified"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-Inspector-of-Schools-2025-Inspt-of-Schools-GS-07-2025/q056.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -1745,12 +1742,12 @@
   "paper": "Inspt-of-Schools-GS-07-2025",
   "q_no": 60,
   "context": null,
-  "question": "Consider the following statements regarding the Regulating Act of 1773 :",
+  "question": "Consider the following statements regarding the Regulating Act of 1773 : I. It was the first step taken by the British Government to control and regulate the affairs of the East India Company in India. II. It made it illegal for the Company's servants to engage in any private commerce. III. It established the office of the Governor-General of Bengal, having supervisory authority over the presidencies of Madras and Bombay.\nWhich of the statements given above are correct?",
   "options": {
-   "A": "I. It was the first step taken by the British Government to control and regulate the affairs of the East India Company in India. II. It made it illegal for the Company's servants to engage in any private commerce. III. It established the office of the Governor-General of Bengal, having supervisory authority over the presidencies s of Madras and Bombay.",
-   "B": "Which of the statements given above are correct?",
-   "C": "Only I and II",
-   "D": "Only II and III Only I and III I, II and III"
+   "A": "Only I and II",
+   "B": "Only II and III",
+   "C": "Only I and III",
+   "D": "I, II and III"
   },
   "answer": "D",
   "answer_text": null,
@@ -1764,11 +1761,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "possibly_merged"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-Inspector-of-Schools-2025-Inspt-of-Schools-GS-07-2025/q060.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -1923,10 +1918,10 @@
   "paper": "Inspt-of-Schools-GS-07-2025",
   "q_no": 66,
   "context": null,
-  "question": "As per the provisions of the Right to Education Act, which of the following is/are not prohibited? Physical punishment II. Screening test for admission III. Private tuition by teachers IV. Capitation fee",
+  "question": "As per the provisions of the Right to Education Act, which of the following is/are not prohibited? I. Physical punishment II. Screening test for admission III. Private tuition by teachers IV. Capitation fee\nSelect the correct answer using the\ncodes given below.",
   "options": {
-   "A": "Select the correct answer using the codes given below.",
-   "B": "Only I Only I, II and III",
+   "A": "Only I",
+   "B": "Only I, II and III",
    "C": "Only II and IV",
    "D": "I, II, III and IV"
   },
@@ -1942,11 +1937,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "match_unverified"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-Inspector-of-Schools-2025-Inspt-of-Schools-GS-07-2025/q066.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -2196,11 +2189,11 @@
   "paper": "Inspt-of-Schools-GS-07-2025",
   "q_no": 75,
   "context": null,
-  "question": "Which of the following erstwhile schemes is/are subsumed under Samagra Shiksha Programme? Sarva Shiksha Abhiyan",
+  "question": "Which of the following erstwhile schemes is/are subsumed under Samagra Shiksha Programme? I. Sarva Shiksha Abhiyan II. Rashtriya Madhyamik Shiksha Abhiyan III. Rashtriya Uchchatar Shiksha Abhiyan\nSelect the correct answer using the\ncodes given below.",
   "options": {
-   "A": "II. Rashtriya Madhyamik Shiksha Abhiyan III. Rashtriya Uchchatar Shiksha Abhiyan",
-   "B": "Select the correct answer using the codes given below.",
-   "C": "Only I Only I and II Only II and III",
+   "A": "Only I",
+   "B": "Only I and II",
+   "C": "Only II and III",
    "D": "Only I and III"
   },
   "answer": "B",
@@ -2215,11 +2208,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "match_unverified"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-Inspector-of-Schools-2025-Inspt-of-Schools-GS-07-2025/q075.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {

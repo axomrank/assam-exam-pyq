@@ -64,12 +64,12 @@
   "paper": "25-2025-SCR-QP-ENG",
   "q_no": 3,
   "context": null,
-  "question": "Write a précis within 1/3rd length of the passage given below : 15 Applications and devices equipped with AI can see and identify objects. They can understand and respond to human language. They can learn from new information and experience. They can act\n26T/87 ( Turn Over )",
+  "question": "Write a précis within 1/3rd length of the passage given below : 15 Applications and devices equipped with AI can see and identify objects. They can understand and respond to human language. They can learn from new information and experience. They can act\n26T/87 ( Turn Over ) independently, replacing the need for human intelligence or intervention. An example can be the self-driven car. Generative Al is a technology that can create original text, images, video and other content. Generative Al uses Machine Learning and Deep Learning. Machine Learning is algorithm including linear regression, logistic regression, decision trees, random forest, support vector machines, clustering, etc. It creates models by training an algorithm to make predictions or decisions based on data. It encompasses a broad range of techniques that enable computers to learn from and make inferences based on data without explicitly programmed for specific tasks. Deep Learning does not require human intervention, it enables machine learning at a tremendous scale. The deep neural networks are multilayered neural networks and they simulate the complex decision-making power of the human brain. There is an input layer and hundreds of hidden layers. They enable unsupervised learning, i.e., they can automate the extraction of features from large, unlabelled and unstructured data sets and make predictions. Some form of Deep Learning powers most of the AI applications in our lives today. AI enables faster, more accurate\n26T/87 ( Continued )\npredictions and reliable data-driven decisions. It can reduce human errors. Healthcare industry will definitely benefit from this feature. However, AI needs governance and ethics. Developers, users, policymakers and ethicists need to collaborate to ensure that AI related systems are developed and used to align with",
   "options": {
-   "A": "independently, replacing the need for human intelligence or intervention. An example can be the self-driven car. Generative Al is a technology that can create original text, images, video and other content. Generative AI uses Machine Learning and Deep Learning. Machine Learning is algorithm including linear regression, logistic regression, decision trees, random forest, support vector machines, clustering, etc. It creates models by training an algorithm to make predictions or decisions based on data. It encompasses a broad range of techniques that enable computers to learn from and make inferences based on data without explicitly programmed for specific tasks. Deep Learning does not require human intervention, it enables machine learning at a tremendous scale. The deep neural networks are multilayered neural networks and they simulate the complex decision-making power of the human brain. There is an input layer and hundreds of hidden layers. They enable unsupervised learning, i.e., they can automate the extraction of features from large, unlabelled and unstructured data sets and make predictions. Some form of Deep Learning powers most of the AI applications in our lives today. AI enables faster, more accurate",
-   "B": "26T/87",
-   "C": "ontinued )",
-   "D": "predictions and reliable data-driven decisions. It can reduce human errors. Healthcare industry will definitely benefit from this feature. However, AI needs governance and ethics. Developers, users, policymakers and ethicists need to collaborate to ensure that AI related systems are developed and used to align with society's values. Responsible AI will strive for fairness, inclusion, explainability, trans-parency, privacy and compliance to privacy principles."
+   "A": "society's values. Responsible AI will strive",
+   "B": "for fairness, inclusion, explainability, trans-",
+   "C": "parency, privacy and compliance to privacy",
+   "D": "principles."
   },
   "answer": null,
   "answer_text": null,
@@ -83,13 +83,10 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "possibly_merged"
+   "possibly_merged",
+   "reocr"
   ],
-  "images": [
-   "images/APSC-Soil-Conservation-Ranger-2025-25-2025-SCR-QP-ENG/q003.webp",
-   "images/APSC-Soil-Conservation-Ranger-2025-25-2025-SCR-QP-ENG/q003-1.webp",
-   "images/APSC-Soil-Conservation-Ranger-2025-25-2025-SCR-QP-ENG/q003-2.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -335,12 +332,12 @@
   "paper": "25-2025-SCR-QP-ENG",
   "q_no": 12,
   "context": null,
-  "question": "Write the plural forms of the nouns : 5\n(a) There are _ (knife) on the table. Cu I (u Jo to noq I () new house.",
+  "question": "Write the plural forms of the nouns : 5\n(a) There are (knife) on the table.\n(b) I bought lot of (furniture) for my new house.",
   "options": {
    "A": "ontinued )",
    "B": "My grandfather has got some (goose) at his farm.",
-   "C": "The gang of __ (thief) was caught by the police.",
-   "D": "(Hoof) absorb and protect bones and joints from shock."
+   "C": "The gang of (thief) was caught by the police.",
+   "D": "e) (Hoof) absorb and protect bones and joints from shock."
   },
   "answer": null,
   "answer_text": null,
@@ -354,12 +351,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "low_confidence"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-Soil-Conservation-Ranger-2025-25-2025-SCR-QP-ENG/q012.webp",
-   "images/APSC-Soil-Conservation-Ranger-2025-25-2025-SCR-QP-ENG/q012-1.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {

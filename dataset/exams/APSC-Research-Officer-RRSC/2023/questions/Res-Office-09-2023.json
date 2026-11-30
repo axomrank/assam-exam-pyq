@@ -182,8 +182,13 @@
   "paper": "Res-Office-09-2023",
   "q_no": 7,
   "context": null,
-  "question": "Bhaskaravarman met Harsha-vardhana in\n(A) 612 CE (B) 640 CE 643 CE )647 CE",
-  "options": {},
+  "question": "Bhaskaravarman met Harsha-vardhana in",
+  "options": {
+   "A": "612 CE",
+   "B": "640 CE",
+   "C": "643 CE",
+   "D": "647 CE"
+  },
   "answer": "C",
   "answer_text": null,
   "answer_note": null,
@@ -196,11 +201,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-Research-Officer-RRSC-2023-Res-Office-09-2023/q007.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -240,10 +243,10 @@
   "paper": "Res-Office-09-2023",
   "q_no": 9,
   "context": null,
-  "question": "Consider the following statements about literary sources and choose the correct ones using the codes given below :\na. Harshacharita is an important source for studying the political and cultural history of the 7th century CE.\nb. Kalika Purana gives a valuable description about Kamarupa.\nC. Yogini Tantra was composed in Assam during the 10th century CE. : cps",
+  "question": "Consider the following statements about literary sources and choose the correct ones using the codes given below :\na. Harshacharita is an important source for studying the political and cultural history of the 7th century CE.\nb. Kalika Purana gives a valuable description about Kamarupa.\nC. Yogini Tantra was composed in Assam during the 10th century CE.\nCodes :",
   "options": {
    "A": "a, b and c",
-   "B": "and b",
+   "B": "a and b",
    "C": "a and c",
    "D": "b and c"
   },
@@ -259,11 +262,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "low_confidence"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-Research-Officer-RRSC-2023-Res-Office-09-2023/q009.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -380,11 +381,9 @@
   "subtopic": "",
   "flags": [
    "symbols",
-   "match_unverified"
+   "image_dropped_checked"
   ],
-  "images": [
-   "images/APSC-Research-Officer-RRSC-2023-Res-Office-09-2023/q013.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -655,7 +654,7 @@
   "paper": "Res-Office-09-2023",
   "q_no": 23,
   "context": null,
-  "question": "Match List-I with List—II and select the correct answer using the codes given below :\nList-I:\n  a. Dah Parvatiya\n  b. Ruins of Deopani\n  c. Temples of Sikhara type at Kamakhya Hill\nList—I:\n  1. Orissa Style\n  2. Gupta Period\n  3. Gupta and Pala Schools\nCodes :",
+  "question": "Match List—I with List—II and select the correct answer using the codes given below :\nList-I:\n  a. Dah Parvatiya\n  b. Ruins of Deopani\n  c. Temples of Sikhara type at Kamakhya Hill\nList-II:\n  1. Orissa Style\n  2. Gupta Period\n  3.Gupta and Pala Schools\nCodes :",
   "options": {
    "A": "a-2, b-3, c-1",
    "B": "a-2, b-1, c-3",
@@ -675,11 +674,9 @@
   "subtopic": "",
   "match": true,
   "flags": [
-   "match_unverified"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-Research-Officer-RRSC-2023-Res-Office-09-2023/q023.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -833,8 +830,13 @@
   "paper": "Res-Office-09-2023",
   "q_no": 29,
   "context": null,
-  "question": "The Dah Parvatiya ruins indicate dedication to\nA) Kali Durga Ganesh Shiva",
-  "options": {},
+  "question": "The Dah Parvatiya ruins indicate dedication to",
+  "options": {
+   "A": "Kali",
+   "B": "Durga",
+   "C": "Ganesh",
+   "D": "Shiva"
+  },
   "answer": "D",
   "answer_text": null,
   "answer_note": null,
@@ -847,11 +849,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-Research-Officer-RRSC-2023-Res-Office-09-2023/q029.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -918,8 +918,13 @@
   "paper": "Res-Office-09-2023",
   "q_no": 32,
   "context": null,
-  "question": "Siu-Ka-Pha died at Charaideo in\n(A) 1265 CE 1269 CE\nC) 1268 CE (D) 1270 CE",
-  "options": {},
+  "question": "Siu-Ka-Pha died at Charaideo in",
+  "options": {
+   "A": "1265 CE",
+   "B": "1269 CE",
+   "C": "1268 CE",
+   "D": ")1270 CE"
+  },
   "answer": "C",
   "answer_text": null,
   "answer_note": null,
@@ -932,11 +937,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-Research-Officer-RRSC-2023-Res-Office-09-2023/q032.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -1033,8 +1036,13 @@
   "paper": "Res-Office-09-2023",
   "q_no": 36,
   "context": null,
-  "question": "Nam Sao was which river? ) Dikhow Disang\n(C) Subansiri (D) Dihing",
-  "options": {},
+  "question": "Nam Sao was which river?",
+  "options": {
+   "A": "Dikhow",
+   "B": "Disang",
+   "C": "Subansiri",
+   "D": "Dihing"
+  },
   "answer": "B",
   "answer_text": null,
   "answer_note": null,
@@ -1047,11 +1055,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-Research-Officer-RRSC-2023-Res-Office-09-2023/q036.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -1554,8 +1560,13 @@
   "paper": "Res-Office-09-2023",
   "q_no": 54,
   "context": null,
-  "question": "How many Buranjis were written in verse?\n) None One\nTwo Three",
-  "options": {},
+  "question": "How many Buranjis were written in verse?",
+  "options": {
+   "A": "None",
+   "B": "One",
+   "C": "Two",
+   "D": "Three"
+  },
   "answer": "C",
   "answer_text": null,
   "answer_note": null,
@@ -1568,11 +1579,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-Research-Officer-RRSC-2023-Res-Office-09-2023/q054.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -1790,8 +1799,13 @@
   "paper": "Res-Office-09-2023",
   "q_no": 62,
   "context": null,
-  "question": "Who was the Mughal emperor contemporary to Koch king Naranarayan? ) Akbar Babur Humayun (D) Jahangir",
-  "options": {},
+  "question": "Who was the Mughal emperor contemporary to Koch king Naranarayan?",
+  "options": {
+   "A": "Akbar",
+   "B": "Babur",
+   "C": "Humayun",
+   "D": "Jahangir"
+  },
   "answer": "A",
   "answer_text": null,
   "answer_note": null,
@@ -1804,11 +1818,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-Research-Officer-RRSC-2023-Res-Office-09-2023/q062.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -2166,8 +2178,13 @@
   "paper": "Res-Office-09-2023",
   "q_no": 75,
   "context": null,
-  "question": "Which script was followed by Sankardev for his works?\n) Kaithali Gadgaya\nBrahmi Devanagari",
-  "options": {},
+  "question": "Which script was followed by Sankardev for his works?",
+  "options": {
+   "A": "Kaithali",
+   "B": "Gadgaya",
+   "C": "Brahmi",
+   "D": "Devanagari"
+  },
   "answer": "A",
   "answer_text": null,
   "answer_note": null,
@@ -2180,11 +2197,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-Research-Officer-RRSC-2023-Res-Office-09-2023/q075.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -2748,8 +2763,13 @@
   "paper": "Res-Office-09-2023",
   "q_no": 95,
   "context": null,
-  "question": "Dr. Lila Gogoi was elected as the President of Asam Sahitya Sabha in\nA) 1991 1992 1993 1994",
-  "options": {},
+  "question": "Dr. Lila Gogoi was elected as the President of Asam Sahitya Sabha in",
+  "options": {
+   "A": "1991",
+   "B": "1992",
+   "C": "1993",
+   "D": "1994"
+  },
   "answer": "D",
   "answer_text": null,
   "answer_note": null,
@@ -2762,11 +2782,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-Research-Officer-RRSC-2023-Res-Office-09-2023/q095.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {

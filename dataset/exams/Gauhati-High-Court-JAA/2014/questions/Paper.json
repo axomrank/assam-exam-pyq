@@ -493,12 +493,12 @@
   "paper": "Paper",
   "q_no": 18,
   "context": null,
-  "question": "The Chemical name of ordinary Table Salt is -\nSodium Bi- Carbonate\t(B) Sodium Chloride\n(C) Potassium Chloride\tPotassium Bi- Carbonate\n19. The first Nuclear Powered Submarine of India is\nINS Trishul\tINS\tArihant\tINS\tVirat\tINS\tShatrunashak\n20. Who, also known as \"Madiba\" in South Africa, died in 2013?\n(A) Nelson Mandela (B) Hansi Cronje (C) John Mandibar D Julius Nyarare\n21. Who is the director of the film \"Life of Pi\"?",
+  "question": "The Chemical name of ordinary Table Salt is",
   "options": {
-   "A": "Gil Netter Ang Lee David WomarkAnita Nayar",
-   "B": "22. Name the Mars Rover of NASA.",
-   "C": "Era Curiosity Discovery Challenger",
-   "D": "Page 2 of 14"
+   "A": "Sodium Bi- Carbonate",
+   "B": "Sodium Chloride",
+   "C": "Potassium Chloride",
+   "D": "Potassium Bi- Carbonate"
   },
   "answer": null,
   "answer_text": null,
@@ -512,11 +512,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "match_unverified"
+   "reocr"
   ],
-  "images": [
-   "images/Gauhati-High-Court-JAA-2014-Paper/q018.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -1405,8 +1403,13 @@
   "paper": "Paper",
   "q_no": 51,
   "context": null,
-  "question": "The global warming in atmosphere is developed due to increase in which gas? A Oxygen Carbon di oxideC)Hydrogen Nitrogen",
-  "options": {},
+  "question": "The global warming in atmosphere is developed due to increase in which gas?",
+  "options": {
+   "A": "Oxygen",
+   "B": "Carbon di oxide",
+   "C": "Hydrogen",
+   "D": "Nitrogen"
+  },
   "answer": null,
   "answer_text": null,
   "answer_note": null,
@@ -1419,11 +1422,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete"
+   "reocr"
   ],
-  "images": [
-   "images/Gauhati-High-Court-JAA-2014-Paper/q051.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -1884,8 +1885,13 @@
   "paper": "Paper",
   "q_no": 70,
   "context": null,
-  "question": "Under Article 226 of the Constitution of India every High Court has the power to issue Writs. One of the following is not a writ-\nA) Quo warranto Mandamus C) Ultimum supplicium Prohibition",
-  "options": {},
+  "question": "Under Article 226 of the Constitution of India every High Court has the power to issue Writs. One of the following is not a writ-",
+  "options": {
+   "A": "Quo warranto",
+   "B": "Mandamus",
+   "C": "Ultimum supplicium",
+   "D": "Prohibition"
+  },
   "answer": null,
   "answer_text": null,
   "answer_note": null,
@@ -1898,11 +1904,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete"
+   "reocr"
   ],
-  "images": [
-   "images/Gauhati-High-Court-JAA-2014-Paper/q070.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {

@@ -768,11 +768,11 @@
   "paper": "GS-CompApp-RA-09-2024",
   "q_no": 27,
   "context": null,
-  "question": "As per the Census of India, 2011,\nwhich of the following statements is/are correct about Indian languages? Indian language comprises of 22 scheduled languages and 97 non-scheduled languages.\n(ii) A total of 122 Indian languages are included in the Eighth Schedule of the Constitution.\n(iii) 100 non-scheduled Indian languages are not included in the Eighth Schedule of the Constitution.",
+  "question": "As per the Census of India, 2011,\nwhich of the following statements is/are correct about Indian languages?\n(i) Indian language comprises of 22 scheduled languages and 97 non-scheduled languages.\n(ii) A total of 122 Indian languages are included in the Eighth Schedule of the Constitution.\n(iii) 100 non-scheduled Indian languages are not included in the Eighth Schedule of the Constitution.\n(iv) There are 121 Indian languages which include 99 non-scheduled languages.\nSelect the correct answer using the\ncodes given below.\nCodes :",
   "options": {
-   "A": "iv) There are 121 Indian languages which include 99 non-scheduled languages. Select the correct answer using the codes given below. Codes :",
-   "B": "(i) and (ii)",
-   "C": "ii) only iii) and (iv)",
+   "A": "(i) and (ii)",
+   "B": "ii) only",
+   "C": "iii) and (iv)",
    "D": "iv) only"
   },
   "answer": "D",
@@ -787,11 +787,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "match_unverified"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-Research-Assistant-Economic-Affairs-2024-GS-CompApp-RA-09-2024/q027.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -859,12 +857,12 @@
   "paper": "GS-CompApp-RA-09-2024",
   "q_no": 30,
   "context": null,
-  "question": "Consider the following pairs : Si-yu-ki : Banabhatta\n(ii) Harshacharita : Hiuen Tsang\n(ii) Tarikh Al Hind : Al-Biruni\n(iv) Rajatarangini : Kalhana\nWhich of the above pairs is/are correctly matched?\nA)(i) only\n(ii) and (iii)\n(iii) and (iv)\n((i) and (iv)\n31. Treaty of Yandabo was signed on\n(A) 24th February, 1826\n(B) 14th February, 1826\n(C) 24th March, 1826\n(D14th March, 1826\n32. Who among the following British Officers was presented a gold medal by the Agricultural Society of Calcutta in connection with the discovery of tea in Assam?\n(A) Lieutenant Charlton",
+  "question": "Consider the following pairs :\n(i) Si-yu-ki :Banabhatta\n(ii) Harshacharita : Hiuen Tsang\n(iii) Tarikh Al Hind : Al-Biruni\n(iv) Rajatarangini : Kalhana\nWhich of the above pairs is/are correctly matched?",
   "options": {
-   "A": "C. A. Bruce",
-   "B": "Captain Jenkins",
-   "C": "Robert Gordon",
-   "D": "9 [ P.T.O."
+   "A": "(i) only",
+   "B": "(ii) and (iii)",
+   "C": "iii) and (iv)",
+   "D": "(i) and (iv)"
   },
   "answer": "C",
   "answer_text": null,
@@ -878,11 +876,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "match_unverified"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-Research-Assistant-Economic-Affairs-2024-GS-CompApp-RA-09-2024/q030.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -2037,8 +2033,8 @@
   "context": null,
   "question": "The total number of oil refineries located in Assam is",
   "options": {
-   "A": "",
-   "B": "",
+   "A": "2",
+   "B": "3",
    "C": "4",
    "D": "7"
   },
@@ -2054,12 +2050,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete",
-   "options_repeat"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-Research-Assistant-Economic-Affairs-2024-GS-CompApp-RA-09-2024/q070.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {

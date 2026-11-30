@@ -387,10 +387,10 @@
   "paper": "DMO-GS-Question-Paper-34-2025",
   "q_no": 14,
   "context": null,
-  "question": "Consider the following statements\non the method of excavation in\narchaeology :\nI. Stratigraphical method of\nexcavation determines the\norder of succession of events\nand cultures in a given site.\nII. In typological method, artifacts\nare classified according to\ntheir form or shape and their\nrelative antiquity.\nWhich of the above statements\nis/are correct?",
+  "question": "Consider the following statements on the method of excavation in archaeology :\nI. Stratigraphical method of excavation determines the order of succession of events and cultures in a given site.\nII. In typological method, artifacts are classified according to their form or shape and their relative antiquity.\nWhich of the above statements is/are correct?",
   "options": {
    "A": "I only",
-   "B": "I only",
+   "B": "II only",
    "C": "Both I and II",
    "D": "Neither I nor II"
   },
@@ -406,11 +406,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_repeat"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-District-Museum-Officer-2025-DMO-GS-Question-Paper-34-2025/q014.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -799,7 +797,7 @@
   "paper": "DMO-GS-Question-Paper-34-2025",
   "q_no": 28,
   "context": null,
-  "question": "Match the following pairs :\nList-I:\n  a. Madan Kamdev\n  b. Dah Parbatia\n  c. Deopahar\n  d. Sri Surya Pahar\nList-II:\n  1. Goalpara\n  2. Kamarupa\n  3. Sonitpur .Golaghat\nChoose the correct answer using the codes given below.",
+  "question": "Match the following pairs :\nList-I:\n  a. Madan Kamdev\n  b. Dah Parbatia\n  c. Deopahar\n  d. Sri Surya Pahar\nList-II:\n  1. Goalpara\n  2. Kamarupa\n  3. Sonitpur\n  4.Golaghat\nChoose the correct answer using the codes given below.",
   "options": {
    "A": "a-1, b-2, c-3, d-4",
    "B": "a-2, b-3, c-4, d-1",
@@ -819,11 +817,9 @@
   "subtopic": "",
   "match": true,
   "flags": [
-   "match_unverified"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-District-Museum-Officer-2025-DMO-GS-Question-Paper-34-2025/q028.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -1181,12 +1177,12 @@
   "paper": "DMO-GS-Question-Paper-34-2025",
   "q_no": 41,
   "context": null,
-  "question": "Match ListI with List-II :\nList-I:\n  a. Purva Bharati Museum\n  b. Mutua Museum\n  c. Nagaland State Museum\nList-II:\n  1. 1964\n  2. 1972\n  3. 1979",
+  "question": "Match ListI with ListII :\nList-I List-II:\n  a. Purva Bharati Museum\n  b. Mutua Museum\n  c. Nagaland State Museum\n  d. Anthropological Museum, Gauhati University\nList-II:\n  1. 1964\n  2. 1972\n  3. 1979\n  4. 1948\nChoose the correct answer using the codes given below.",
   "options": {
-   "A": "d. Anthropological Museum, 4. 1948 Gauhati University Choose the correct answer using the codes given below.",
-   "B": "a b c d 1 2 3 4 b c d 2 3 1 4",
+   "A": "a b c d 1 2 3 4",
+   "B": "a b c d 2 3 1 4",
    "C": "a b c d 2 3 4 1",
-   "D": "a b c d 4 2 1 3"
+   "D": "b c d 4 2 1 3"
   },
   "answer": "B",
   "answer_text": null,
@@ -1201,11 +1197,9 @@
   "subtopic": "",
   "match": true,
   "flags": [
-   "match_unverified"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-District-Museum-Officer-2025-DMO-GS-Question-Paper-34-2025/q041.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {

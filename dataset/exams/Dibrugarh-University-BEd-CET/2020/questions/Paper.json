@@ -186,8 +186,13 @@
   "paper": "Paper",
   "q_no": 7,
   "context": null,
-  "question": "Which of the following is not one of the pillars of Aatmanirbhar Bharat Abhiyaan ?\n(A) Economy\n(B) Infrastructure\n(C) Vibrant demography",
-  "options": {},
+  "question": "Which of the following is not one of the pilrs of Aatmanirbhar Bharat (D) None of the above Abhiyaan ?",
+  "options": {
+   "A": "Economy",
+   "B": "Vibrant demography",
+   "C": "Infrastructure",
+   "D": "Out-migration"
+  },
   "answer": null,
   "answer_text": null,
   "answer_note": null,
@@ -200,11 +205,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete"
+   "reocr"
   ],
-  "images": [
-   "images/Dibrugarh-University-BEd-CET-2020-Paper/q007.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -272,8 +275,13 @@
   "paper": "Paper",
   "q_no": 10,
   "context": null,
-  "question": "Which of the following aims to ensure 'Per Drop More Crop'?\n(A) PMGSY Scheme\n(C) NRLM Scheme : (B) PMKSYScheme",
-  "options": {},
+  "question": "Which of the following aims to ensure 'Per Drop More Crop'?",
+  "options": {
+   "A": "PMGSY Scheme",
+   "B": "NRLM Scheme",
+   "C": "PMKSY Scheme",
+   "D": "PMKVV"
+  },
   "answer": null,
   "answer_text": null,
   "answer_note": null,
@@ -286,11 +294,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete"
+   "reocr"
   ],
-  "images": [
-   "images/Dibrugarh-University-BEd-CET-2020-Paper/q010.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -300,7 +306,7 @@
   "paper": "Paper",
   "q_no": 11,
   "context": null,
-  "question": "The name of ArjunaAwardees, 2020and their sports are given as (D) PMKVY Scheme Name of Arjuna Awardees, 2020\nList-I:\n  a. Sandesh Jhingan\n  b. Lovlina Borgohain\n  c. Madhurika Patkar\n  d. Chirag Shetty\nList-II:\n  Sports\n  I. Boxing\n  II. Table Tennis\n  III. Badminton\nFind the correct match - IV. Football",
+  "question": "The name of ArjunaAwardees, 2020and their sports are given as (D) PMKVY Scheme Name of Arjuna Awardees, 2020\nList-I:\n  a. Sandesh Jhingan\n  b. Lovlina Borgohain\n  c. Madhurika Patkar\n  d. Chirag Shetty\nList-II:\n  I. Boxing\n  II. Table Tennis\n  III. Badminton\n  Sports\nFind the correct match - IV. Football",
   "options": {
    "A": "a—II, b-IV, c-III, d-I",
    "B": "a-II, b-I, c—III, d—IV",
@@ -1547,8 +1553,13 @@
   "paper": "Paper",
   "q_no": 58,
   "context": null,
-  "question": "The impact of two vehicles can cause a lot of. to both.\n(A) damage ()damages\n(C) damaging\n(D) damaged",
-  "options": {},
+  "question": "The impact of two vehicles can cause a lot of . ... to both.",
+  "options": {
+   "A": "damage",
+   "B": "damages",
+   "C": "damaging",
+   "D": "damaged"
+  },
   "answer": null,
   "answer_text": null,
   "answer_note": null,
@@ -1561,11 +1572,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete"
+   "reocr"
   ],
-  "images": [
-   "images/Dibrugarh-University-BEd-CET-2020-Paper/q058.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {

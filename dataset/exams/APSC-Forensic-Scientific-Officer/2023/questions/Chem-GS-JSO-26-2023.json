@@ -37,9 +37,9 @@
   "context": null,
   "question": "Which of the following is an example of amphoteric oxide?",
   "options": {
-   "A": "ε0 (0",
+   "A": "Al2O3",
    "B": "CO2",
-   "C": "Na20",
+   "C": "Na2O",
    "D": "MgO"
   },
   "answer": "A",
@@ -54,12 +54,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "symbols",
-   "low_confidence"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-Forensic-Scientific-Officer-2023-Chem-GS-JSO-26-2023/q002.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -187,8 +184,13 @@
   "paper": "Chem-GS-JSO-26-2023",
   "q_no": 7,
   "context": null,
-  "question": "Quartz is a form of SiO2 MgO\n(D) CaCO3",
-  "options": {},
+  "question": "Quartz is a form of",
+  "options": {
+   "A": "Al2O3",
+   "B": "SiO2",
+   "C": "MgO",
+   "D": "CaCO3"
+  },
   "answer": "B",
   "answer_text": null,
   "answer_note": null,
@@ -201,11 +203,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-Forensic-Scientific-Officer-2023-Chem-GS-JSO-26-2023/q007.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -913,12 +913,12 @@
   "paper": "Chem-GS-JSO-26-2023",
   "q_no": 32,
   "context": null,
-  "question": "Which of the following nations is not a part of Golden Crescent?\n(A) Afghanistan\nPakistan\nIran\nSri Lanka\n3. Which of the following is 'diacetyl-morphine?\n(A) Cocaine",
+  "question": "Which of the following nations is not a part of Golden Crescent?",
   "options": {
-   "A": "Morphine",
-   "B": "Heroin",
-   "C": "Ganja",
-   "D": "5 [ P.T.O."
+   "A": "Afghanistan",
+   "B": "Pakistan",
+   "C": "Iran",
+   "D": "Sri Lanka"
   },
   "answer": "D",
   "answer_text": null,
@@ -932,11 +932,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "match_unverified"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-Forensic-Scientific-Officer-2023-Chem-GS-JSO-26-2023/q032.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -1700,12 +1698,12 @@
   "paper": "Chem-GS-JSO-26-2023",
   "q_no": 60,
   "context": null,
-  "question": "The Lithium Triangle involves which\nof the following countries?",
+  "question": "The Lithium Triangle involves which of the following countries?",
   "options": {
    "A": "Myanmar-Laos-Thailand",
    "B": "Afghanistan-Pakistan-Iran",
    "C": "Mexico-Brazil-Colombia",
-   "D": "Argentina-Bolivia-Chile JSOMFL/CHE/24/62-A"
+   "D": "Argentina-Bolivia-Chile"
   },
   "answer": "D",
   "answer_text": null,
@@ -1719,11 +1717,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "match_unverified"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-Forensic-Scientific-Officer-2023-Chem-GS-JSO-26-2023/q060.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -1762,12 +1758,12 @@
   "paper": "Chem-GS-JSO-26-2023",
   "q_no": 62,
   "context": null,
-  "question": "INSAT-3DS, launched by ISRO, is what kind of satellite?\n(A) Meteorological\nGeostationary\nCommunication\n(D) Earth observation\n6. Which movie is the first colour movie of India?",
+  "question": "INSAT-3DS, launched by ISRO, is what kind of satellite?",
   "options": {
-   "A": "Alam Ara",
-   "B": "Mughal-e-Azam",
-   "C": "Bombay Talkies",
-   "D": "Kisan Kanya"
+   "A": "Meteorological",
+   "B": "Geostationary",
+   "C": "Communication",
+   "D": "Earth observation"
   },
   "answer": "A",
   "answer_text": null,
@@ -1781,11 +1777,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "match_unverified"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-Forensic-Scientific-Officer-2023-Chem-GS-JSO-26-2023/q062.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -2149,12 +2143,12 @@
   "paper": "Chem-GS-JSO-26-2023",
   "q_no": 76,
   "context": null,
-  "question": "Five horses are in a race. Mr. A\nselects two of the horses at random and bets on them. The probability that Mr. A selected the winning horse is",
+  "question": "Five horses are in a race. Mr. A\nselects two of the horses at random and bets on them. The probability that Mr. A selected the winning horse is 4",
   "options": {
-   "A": "4150",
-   "B": "5",
-   "C": "1",
-   "D": "215"
+   "A": "5 3",
+   "B": "L5 1",
+   "C": "5",
+   "D": "2 5"
   },
   "answer": "D",
   "answer_text": null,
@@ -2168,11 +2162,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "low_confidence"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-Forensic-Scientific-Officer-2023-Chem-GS-JSO-26-2023/q076.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {

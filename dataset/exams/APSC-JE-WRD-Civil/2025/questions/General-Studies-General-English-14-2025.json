@@ -383,12 +383,12 @@
   "paper": "General-Studies-General-English-14-2025",
   "q_no": 14,
   "context": null,
-  "question": "Which sector received the highest share of Foreign Direct Investment (FDI) in the financial year 202425?\n(A) Manufacturing\n(B) Computer software and hardware\n(C) Service ()Trading\n15. What is the name of the body responsible for auditing government finances?\n(A) The Finance Commission ()The Planning Commission\n(C) The Reserve Bank of India\n(D) The Comptroller and Auditor General (CAG)\n16. Which one of the following describes India a secular State?\n(A) Fundamental Rights",
+  "question": "Which sector received the highest share of Foreign Direct Investment (FDI) in the financial year 202425?",
   "options": {
-   "A": "Preamble to the Constitution",
-   "B": "Ninth Schedule",
-   "C": "Directive Principles of State Policy",
-   "D": "3 [ P.T.O."
+   "A": "Manufacturing",
+   "B": "omputer software and hardware",
+   "C": "Service",
+   "D": "Trading"
   },
   "answer": "C",
   "answer_text": null,
@@ -402,11 +402,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "match_unverified"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-JE-WRD-Civil-2025-General-Studies-General-English-14-2025/q014.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {

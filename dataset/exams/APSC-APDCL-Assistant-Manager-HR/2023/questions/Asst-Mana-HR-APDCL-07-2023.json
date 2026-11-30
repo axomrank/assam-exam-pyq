@@ -1555,8 +1555,8 @@
   "options": {
    "A": "A person who has not completed 18th year of age",
    "B": "A person who has not completed 16th year of age",
-   "C": "person who has not completed 15th year of age",
-   "D": "A person who has not completed 14th year of age bria .T bodiam"
+   "C": "A person who has not completed 15th year of age",
+   "D": "A person who has not completed 14th year of age br bodiam"
   },
   "answer": "D",
   "answer_text": null,
@@ -1570,11 +1570,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "low_confidence"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-APDCL-Assistant-Manager-HR-2023-Asst-Mana-HR-APDCL-07-2023/q055.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {

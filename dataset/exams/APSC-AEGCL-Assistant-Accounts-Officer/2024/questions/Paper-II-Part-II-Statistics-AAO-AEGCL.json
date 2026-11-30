@@ -153,8 +153,13 @@
   "paper": "Paper-II-Part-II-Statistics-AAO-AEGCL",
   "q_no": 6,
   "context": null,
-  "question": "If the standard deviation (SD) of a distribution is 15, the quartile deviation (QD) of the distribution is\n(A) 15\n) 12\n(D) None of the above",
-  "options": {},
+  "question": "If the standard deviation (SD) of a distribution is 15, the quartile deviation (QD) of the distribution is",
+  "options": {
+   "A": "15",
+   "B": "B10",
+   "C": "12",
+   "D": "None of the above"
+  },
   "answer": "B",
   "answer_text": null,
   "answer_note": null,
@@ -167,11 +172,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-AEGCL-Assistant-Accounts-Officer-2024-Paper-II-Part-II-Statistics-AAO-AEGCL/q006.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -366,10 +369,10 @@
   "context": null,
   "question": "For a positively skewed distribution, the correct inequality is",
   "options": {
-   "A": "0<ε0+0(0",
+   "A": "20<ε0+0(0",
    "B": "Q3-Q1 >Q2",
-   "C": "Q1 + Q3 >2Q2",
-   "D": "Q1 + Q3 > 2Q3"
+   "C": "Q1 + Q3 > 2Q2",
+   "D": "Q1 + Q3>2Q3"
   },
   "answer": "C",
   "answer_text": null,
@@ -383,12 +386,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "symbols",
-   "low_confidence"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-AEGCL-Assistant-Accounts-Officer-2024-Paper-II-Part-II-Statistics-AAO-AEGCL/q013.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -1251,10 +1251,10 @@
   "paper": "Paper-II-Part-II-Statistics-AAO-AEGCL",
   "q_no": 45,
   "context": null,
-  "question": "Let (X1, X2,…, Xn) be a random sample from a population with the probability density function (p.d.f.) $f(x_{θ)=θx θ-1;0<<1;θ>0$\nWhich of the following is correct? n",
+  "question": "Let (X1, X2,…, Xn) be a random sample from a population with the probability density function (p.d.f.) $f(x_{ θ)}= θx ^θ-1;0<<1;θ>00$\nWhich of the following is correct? n",
   "options": {
    "A": "t1 = ∑Xi is sufficient for θ i=1 n",
-   "B": "t1 = IX is sufficient for θ i=1",
+   "B": "t1 = IXi is sufficient for θ i=1",
    "C": "No sufficient statistic exists for θ",
    "D": "None of the above"
   },
@@ -1270,12 +1270,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "symbols",
-   "math"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-AEGCL-Assistant-Accounts-Officer-2024-Paper-II-Part-II-Statistics-AAO-AEGCL/q045.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -1343,7 +1340,7 @@
   "paper": "Paper-II-Part-II-Statistics-AAO-AEGCL",
   "q_no": 48,
   "context": null,
-  "question": "For the problem of testing H0:μ=μ0againstH1:μ≠μ0 in sampling from N(μ, σ2) distribution, where both μ and σ2 are unknown, the likelihood ratio test is equivalent to",
+  "question": "For the problem of testing H0:μ=μ0against H1:μ6≠μ0in sampling from N(μ, σ2) distribution, where both μ and σ2 are unknown, the likelihood ratio test is equivalent to",
   "options": {
    "A": "uniformly most powerful test",
    "B": "uniformly most powerful similar test",
@@ -1362,11 +1359,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "math"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-AEGCL-Assistant-Accounts-Officer-2024-Paper-II-Part-II-Statistics-AAO-AEGCL/q048.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -1444,12 +1439,12 @@
   "paper": "Paper-II-Part-II-Statistics-AAO-AEGCL",
   "q_no": 51,
   "context": null,
-  "question": "The test statistic to test the significance of difference between sample proportion and population proportion is\n(A) p - P $\\prtp/\n(B) p +P \\PQ/n\n(C) p-P PQ/n\n(D) p-P $\\sqrt/\nwhere p = sample proportion and P = population proportion.\n52. The degrees of freedom for chi-square in case of contingency table of order (4 × 3) are\n(A) 12",
+  "question": "The test statistic to test the significance of difference between sample proportion and population proportion is\n(A) p - P $\\p/rt/",
   "options": {
-   "A": "9",
-   "B": "8",
-   "C": "6",
-   "D": "25 [ P.T.O."
+   "A": "p + P √PQ/n",
+   "B": "p-P √PQ/n",
+   "C": "p- P $\\qQrt",
+   "D": "where p= sample proportion and P = population proportion."
   },
   "answer": "C",
   "answer_text": null,
@@ -1463,13 +1458,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "symbols",
-   "math",
-   "match_unverified"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-AEGCL-Assistant-Accounts-Officer-2024-Paper-II-Part-II-Statistics-AAO-AEGCL/q051.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -1866,10 +1857,10 @@
   "context": null,
   "question": "In a sequential probability ratio test (SPRT), the criterion for acceptance of the lot with usual notation is",
   "options": {
-   "A": "$λ_m≤ β 1-α",
-   "B": "λ_{m ≥ β 1-α",
-   "C": "λ_{m≤ 1-β α",
-   "D": "λ_{m ≥ 1-β α"
+   "A": "λ_{m≤ β 1-α",
+   "B": "λ{m ≥ β 1−α",
+   "C": "$λ_{m}≤$ 1-β α",
+   "D": "λ_{m ≥$ 1-β α"
   },
   "answer": "A",
   "answer_text": null,
@@ -1883,12 +1874,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "symbols",
-   "low_confidence"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-AEGCL-Assistant-Accounts-Officer-2024-Paper-II-Part-II-Statistics-AAO-AEGCL/q065.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -2018,8 +2006,13 @@
   "paper": "Paper-II-Part-II-Statistics-AAO-AEGCL",
   "q_no": 70,
   "context": null,
-  "question": "Having known the population of two consecutive census, the formula for population estimate t in the intercensal year t with usual notation is\n(A) Pt = 0 + N (1 − ) n\n(BPt = P1 + n (1 ) N\nn (1 ) N\nN ( − n",
-  "options": {},
+  "question": "Having known the population of two consecutive census, the formula for population estimate t in the intercensal year t with usual notationis",
+  "options": {
+   "A": "Pt = P0 + N (1 − ) n",
+   "B": "t = 1 n ( ) N",
+   "C": "Pt = P0 + n (1 ) N N",
+   "D": "Pt = P_0 +$ 1 ( ) n"
+  },
   "answer": "C",
   "answer_text": null,
   "answer_note": null,
@@ -2032,13 +2025,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete",
-   "symbols",
-   "math"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-AEGCL-Assistant-Accounts-Officer-2024-Paper-II-Part-II-Statistics-AAO-AEGCL/q070.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -2224,11 +2213,11 @@
   "paper": "Paper-II-Part-II-Statistics-AAO-AEGCL",
   "q_no": 79,
   "context": null,
-  "question": "If σ 2 is the error variance of design-1 and σ 2 $ra2 }$ of design-2 utilizing the same experimental material, the efficiency of design-1 over design-2 is",
+  "question": "Ifσ 2 is the error variance of design-1 and σ 2 2 of design-2 utilizing the same experimental material, the efficiency of design-1 over design-2 is",
   "options": {
-   "A": "1 1",
-   "B": "1 1 σ 2",
-   "C": "",
+   "A": "1 1 2 2 σ σ 1 2",
+   "B": "1 1 σ 2 2 2 σ",
+   "C": "σ 2 σ 2 2",
    "D": "None of the above"
   },
   "answer": "A",
@@ -2243,12 +2232,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete",
-   "symbols"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-AEGCL-Assistant-Accounts-Officer-2024-Paper-II-Part-II-Statistics-AAO-AEGCL/q079.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -2466,11 +2452,10 @@
   "flags": [
    "symbols",
    "math",
-   "low_confidence"
+   "low_confidence",
+   "image_dropped_checked"
   ],
-  "images": [
-   "images/APSC-AEGCL-Assistant-Accounts-Officer-2024-Paper-II-Part-II-Statistics-AAO-AEGCL/q088.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -2482,9 +2467,9 @@
   "context": null,
   "question": "If F(x, y) is a non-decreasing cumulative distribution of two-dimensional random variables X and Y, then F(x, y) holds the relation",
   "options": {
-   "A": "F(-∞,y=F(x-∞)=0,F(∞,∞0)}=1",
-   "B": "F(-∞y=F(x−∞0)=1,F(∞,∞0)=1",
-   "C": "F(-∞,y=F(x−∞)=F(∞,∞0)=0",
+   "A": "F(-∞y=F(x-∞0)=0,F(∞,∞0)}=1",
+   "B": "F(-∞y=F(x-∞0)=1,F(∞,∞0)=1",
+   "C": "F(-∞y=F(x∞0)=F(∞,∞0)}=0",
    "D": "None of the above"
   },
   "answer": "A",
@@ -2499,13 +2484,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "symbols",
-   "math",
-   "low_confidence"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-AEGCL-Assistant-Accounts-Officer-2024-Paper-II-Part-II-Statistics-AAO-AEGCL/q089.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -2515,12 +2496,12 @@
   "paper": "Paper-II-Part-II-Statistics-AAO-AEGCL",
   "q_no": 90,
   "context": null,
-  "question": "The 'data processing error' refers to\n(A) activities or events related to the sampling process (faulty techniques of coding and managing data\n(C) problems with the implemen-tation of the research process\n(D) the unavoidable discrepancy between the sample and the population\n91. Interpolation approach of estimation is probabilistic non-probabilistic non-mathematical\n(D)None of the above\n92. Interpolation and extrapolation are same in the sense that",
+  "question": "The 'data processing error' refers to",
   "options": {
-   "A": "both determine most likely estimates",
-   "B": "both result into same value",
-   "C": "both are complementary to each other DAll of the above",
-   "D": "31 [ P.T.O."
+   "A": "activities or events related to the sampling process",
+   "B": "faulty techniques of coding and managing data",
+   "C": "problems with the implemen-tation of the research process",
+   "D": "the unavoidable discrepancy between the sample and the population"
   },
   "answer": "B",
   "answer_text": null,
@@ -2534,11 +2515,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "match_unverified"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-AEGCL-Assistant-Accounts-Officer-2024-Paper-II-Part-II-Statistics-AAO-AEGCL/q090.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {

@@ -2325,8 +2325,13 @@
   "paper": "Paper-unverified",
   "q_no": 102,
   "context": null,
-  "question": "Teaching a new word at primary level becomes more effective :\n(a) if the real object can be shown\n(c) if the teacher teachers the learners\n(d) if the teacher teaches the correct pronunciation.",
-  "options": {},
+  "question": "Teaching a new word at primary level becomes more effective :",
+  "options": {
+   "A": "if the real object can be shown",
+   "B": "if the teacher explains",
+   "C": "if the teacher teachers the learners",
+   "D": "if the teacher teaches the correct pronunciation."
+  },
   "answer": null,
   "answer_text": null,
   "answer_note": null,
@@ -2339,11 +2344,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete"
+   "reocr"
   ],
-  "images": [
-   "images/TET-2012-Paper-unverified/q102.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -2524,8 +2527,13 @@
   "paper": "Paper-unverified",
   "q_no": 109,
   "context": null,
-  "question": "Identify the auxiliary verb in the following sentence : I have been looking for a better job. •\n(a) looking have : (c) been : (d have been",
-  "options": {},
+  "question": "Identify the auxiliary verb in the following sentence : I have been looking for a better job.",
+  "options": {
+   "A": "looking",
+   "B": "have",
+   "C": "been",
+   "D": "have been"
+  },
   "answer": null,
   "answer_text": null,
   "answer_note": null,
@@ -2538,11 +2546,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete"
+   "reocr"
   ],
-  "images": [
-   "images/TET-2012-Paper-unverified/q109.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -2552,8 +2558,13 @@
   "paper": "Paper-unverified",
   "q_no": 110,
   "context": null,
-  "question": "Select the right adverb to complete the following sentence : Mohan did well in the examination because he worked hard (b) hardly C seldom ( frequently",
-  "options": {},
+  "question": "Select the right adverb to complete the following sentence : Mohan did well in the examination because he worked",
+  "options": {
+   "A": "hard",
+   "B": "hardly",
+   "C": "seldom",
+   "D": "frequently"
+  },
   "answer": null,
   "answer_text": null,
   "answer_note": null,
@@ -2566,11 +2577,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete"
+   "reocr"
   ],
-  "images": [
-   "images/TET-2012-Paper-unverified/q110.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -2809,8 +2818,13 @@
   "paper": "Paper-unverified",
   "q_no": 119,
   "context": null,
-  "question": "Choose the correct sentence. aWhat you name? (b) What's your name? (cWhats your name? (Whats' your name?",
-  "options": {},
+  "question": "Choose the correct sentence.",
+  "options": {
+   "A": "What you name?",
+   "B": "What's your name?",
+   "C": "Whats your name?",
+   "D": "Whats' your name?"
+  },
   "answer": null,
   "answer_text": null,
   "answer_note": null,
@@ -2823,11 +2837,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete"
+   "reocr"
   ],
-  "images": [
-   "images/TET-2012-Paper-unverified/q119.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -2837,8 +2849,13 @@
   "paper": "Paper-unverified",
   "q_no": 120,
   "context": null,
-  "question": "Choose the correct option to fill in the blank in the following sentence. I want to get a camera than the one I have got. aexpensive ) more expensive (c) very expensive most expensive. runuwing semtence. I want to get a camera than the one I have got.\n(a) expensive ()more expensive (c) very expensive most expensive. Assamese 121. ?\n(a)21 (b) 31 T : )41 : ) 52",
-  "options": {},
+  "question": "Choose the correct option to fill in the blank in the following sentence. I want to get a camera than the one I have got. (aexpensive (b) more expensive (c) very expensive (d)most expensive. nowigsenence. I want to get a camera than the one I have got. (a expensive () more expensive (c) very expensive ( most expensive. Assamese",
+  "options": {
+   "A": "121.3 0R ?",
+   "B": "21",
+   "C": "31",
+   "D": "41 52"
+  },
   "answer": null,
   "answer_text": null,
   "answer_note": null,
@@ -2851,11 +2868,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete"
+   "reocr"
   ],
-  "images": [
-   "images/TET-2012-Paper-unverified/q120.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {

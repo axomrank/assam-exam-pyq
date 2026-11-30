@@ -57,12 +57,10 @@
   "flags": [
    "symbols",
    "math",
-   "low_confidence"
+   "low_confidence",
+   "image_dropped_checked"
   ],
-  "images": [
-   "images/APSC-Inspector-of-Statistics-2025-QP-Insp-Stat-Math-03-2025/q002.webp",
-   "images/APSC-Inspector-of-Statistics-2025-QP-Insp-Stat-Math-03-2025/q002-1.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {

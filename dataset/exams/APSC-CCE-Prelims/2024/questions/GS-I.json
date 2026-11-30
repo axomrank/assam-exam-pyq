@@ -445,12 +445,12 @@
   "paper": "GS-I",
   "q_no": 16,
   "context": null,
-  "question": "Which of the following ocean currents is/are warm current(s) in the Atlantic and Pacific Oceans?\n(i) Benguela Current\nii)Kuroshio Current",
+  "question": "Which of the f following ocean currents is/are warm current(s) in the Atlantic and Pacific Oceans?\n(i) Benguela Current\n(ii) Kuroshio Current\n(iii) Norwegian Current\n(iv) Peru Current\nSelect the correct answer using the\ncodes givenbelow.",
   "options": {
-   "A": "ii) Norwegian Current",
-   "B": "iv Peru Current Select the correct answer using the codes given below.",
-   "C": "(ii) only ii and iii) only iv) only",
-   "D": "i) and iv) only"
+   "A": "(ii) only",
+   "B": "ii)and (ii) only",
+   "C": "iv) only",
+   "D": ") and (iv) only"
   },
   "answer": "B",
   "answer_text": null,
@@ -464,11 +464,9 @@
   "topic": "Physical Geography",
   "subtopic": "Ocean currents",
   "flags": [
-   "match_unverified"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-CCE-Prelims-2024-GS-I/q016.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -569,11 +567,11 @@
   "paper": "GS-I",
   "q_no": 20,
   "context": null,
-  "question": "Rising intensities of floods and damages in Assam are said to have prime explanation(s) :",
+  "question": "Rising intensities of floods and damages in Assam are said to have prime explanation(s) :\n(i) The water flow has become sudden and high, induced by natural and anthropogenic factors as well\n(ii) People have established settlements in low-lying areas\nSelect the correct answer from the options given below.\n(A) Only (i) is right",
   "options": {
-   "A": "i) The water flow has become sudden and high, induced by natural and anthropogenic factors as well",
-   "B": "ii) People have established settlements in low-lying areas Select the correct answer from the options given below. Only (i) is right Only (ii) is right",
-   "C": "Both (i) and (ii) are true, and inclusive to explain the causes of rising intensity Both (i) and (ii) are true, but inclusive statements to explain intensity of floods, at present state of technology and development",
+   "A": "Only (ii) is right",
+   "B": "Both (i) and (ii) are true, and inclusive to explain the causes of rising intensity",
+   "C": "Both (i) and (ii) are true, but inclusive statements to explain intensity of floods, at present state of technology band development",
    "D": "DUCN-I-24/43-A (1) 6"
   },
   "answer": "C",
@@ -588,12 +586,9 @@
   "topic": "Assam Geography",
   "subtopic": "Floods in Assam",
   "flags": [
-   "possibly_merged",
-   "match_unverified"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-CCE-Prelims-2024-GS-I/q020.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -960,7 +955,7 @@
   "paper": "GS-I",
   "q_no": 33,
   "context": null,
-  "question": "Match the following Prime Ministers (List-I) with the biographies/auto-biographies on them (List-II) :\nList-I:\n  a. Narasimha Rao\n  b. I. K. Gujral\n  c. Manmohan Singh\n  d. Narendra Modi Select the correct answer using the codes given below.\n  (A) a b 3 4\nList-II:\n  1. The Accidental Prime Minister\n  2. Matters of Discretion\n  3. The Man Who Remade India\n  4. The Paradoxical Prime Minister c d\n  1 2",
+  "question": "Match the following Prime Ministers (List-I) with the biographies/auto-biographies on them (List-II) :\nList-I:\n  a. Narasimha Rao\n  b.\n  c. Manmohan Singh\n  d. Narendra Modi Select the correct answer using the codes given below.\n  (A) a b 3 4\nList-II:\n  1. The Accidental Prime Minister\n  I. K. Gujral\n  2. Matters of Discretion\n  3. The Man Who Remade India\n  4. The Paradoxical Prime Minister c d\n  1 2",
   "options": {
    "A": "a b c d 3 4 2 1",
    "B": "a b c d 1 2 3 4",
@@ -1342,7 +1337,7 @@
   "paper": "GS-I",
   "q_no": 46,
   "context": null,
-  "question": "Match the following Chief Ministers of Assam (List-I) with their corresponding periods of service (List-II) :\nList-I:\n  a. Bishnuram Medhi\n  b. Mahendra Mohan 2. 26th Jan, 1950- Choudhury\n  c. Bimala Prasad Chaliha\n  d.Gopinath Bordoloi\nList-II:\n  1. 28th Dec, 1957- 6th Nov, 1970 5th Aug, 1950\n  3. 9th Aug, 1950- 27th Dec, 1957\n  4. 11th Nov, 1970- 30th Jan, 1972\nSelect the correct answer using the codes given below.",
+  "question": "Match the following Chief Ministers of Assam (List-I) with their corresponding periods of service (List-II) :\nList-I:\n  a. Bishnuram Medhi\n  b. Mahendra Mohan\n  c. Bimala Prasad Chaliha\n  d.Gopinath Bordoloi\nList-II:\n  1. 28th Dec, 1957- 6th Nov, 1970 5th Aug, 1950\n  2. 26th Jan, 1950- Choudhury\n  3. 9th Aug, 1950- 27th Dec, 1957\n  4. 11th Nov, 1970- 30th Jan, 1972\nSelect the correct answer using the codes given below.",
   "options": {
    "A": "b c d 1 2 3 4",
    "B": "a b c d 3 4 1 2",
@@ -1362,11 +1357,9 @@
   "subtopic": "Chief Ministers of Assam",
   "match": true,
   "flags": [
-   "match_unverified"
+   "image_dropped_checked"
   ],
-  "images": [
-   "images/APSC-CCE-Prelims-2024-GS-I/q046.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -1789,7 +1782,7 @@
   "paper": "GS-I",
   "q_no": 61,
   "context": null,
-  "question": "Match the following authors (List-I) with the books (List-II) :\nList-I:\n  a. Amartya Sen 1. The End of Poverty:\n  b. Abhijit Banerjee and Esther Duflo\n  c. Jeffrey D. Sachs\n  d. Thomas Friedman\nList-II:\n  Economic Possibilities for Our Time\n  2. The World is Flat\n  3. Poor Economics\n  4. Development as Freedom\nSelect the correct answer using the codes given below.",
+  "question": "Match the following authors (List-I) with the books (List-II) :\nList-I:\n  a. Amartya Sen\n  b. Abhijit Banerjee and Esther Duflo\n  c. Jeffrey D. Sachs\n  d. Thomas Friedman\nList-II:\n  1. The End of Poverty:\n  2. The World is Flat\n  3. Poor Economics\n  4. Development as Freedom\n  Economic Possibilities for Our Time\nSelect the correct answer using the codes given below.",
   "options": {
    "A": "a-1, b-2, c-3, d-4",
    "B": "a-4, b-3, c-1, d-2",
@@ -1881,12 +1874,12 @@
   "paper": "GS-I",
   "q_no": 64,
   "context": null,
-  "question": "Which of the following statements regarding post-development theory are true?\n(i) Arturo Escobar is one of the leading post-development scholars.\n(ii) Post-development is an argument for alternatives to development.\n(iii) Developing countries should be able to make decisions for themselves based on their own choices, on their own discourses.\n(iv) Post-development theory argues that there is no universal mode of development to be followed.",
+  "question": "Which of the following statements regarding post-development theory are true?\n(i) Arturo Escobar is one of the leading post-development scholars.\n(ii) Post-development is an argument for alternatives to development.\n(iii) Developing countries should be able to make decisions for themselves based on their own choices, on their own discourses.\n(iv) Post-development theory argues that there is no universal mode of development to be followed.\nSelect the correct answer using the\ncodes given below.",
   "options": {
-   "A": "Select the correct answer using the codes given below.",
-   "B": "i),(ii) and (ii) only",
-   "C": "i)(ii), (iii) and (iv)",
-   "D": "ii), (ii) and iv) only i),(ii) and iv only"
+   "A": "i),(ii) and (iii) only",
+   "B": "(i),(ii),(iii and (iv)",
+   "C": "ii), (iii) and (iv only",
+   "D": "i),(ii) and v) only"
   },
   "answer": "B",
   "answer_text": null,
@@ -1900,11 +1893,9 @@
   "topic": "Economic Concepts",
   "subtopic": "Development theories",
   "flags": [
-   "match_unverified"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-CCE-Prelims-2024-GS-I/q064.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -2036,12 +2027,12 @@
   "paper": "GS-I",
   "q_no": 70,
   "context": null,
-  "question": "An increase in the tax to GDP ratio of a country indicates which of the following?\n(i) Larger fiscal ability",
+  "question": "An increase in the tax to GDP ratio of a country indicates which of the following?\n(i) Larger fiscal ability\n(ii) Equitable distribution of income\nSelect the correct answer using the\ncodes given below.",
   "options": {
-   "A": "ii) Equitable distribution of income",
-   "B": "Select the correct answer using the codes given below.",
-   "C": "(i) only",
-   "D": "ii) only Both (i) and (ii) Neither (i) nor (ii)"
+   "A": "(i) only",
+   "B": "ii) only",
+   "C": "Both (i) and (ii)",
+   "D": "Neither (i) nor (ii)"
   },
   "answer": "A",
   "answer_text": null,
@@ -2055,11 +2046,9 @@
   "topic": "Indian Economy",
   "subtopic": "Taxation",
   "flags": [
-   "match_unverified"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-CCE-Prelims-2024-GS-I/q070.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -2131,7 +2120,7 @@
   "paper": "GS-I",
   "q_no": 73,
   "context": null,
-  "question": "Match List-I with List-II:\nList-I:\n  a. Mulch\n  b. Niche\n  c. Beta diversity\n  d. Upwelling 4. The functional role and\nList-II:\n  1. Variation in species composition across different habitats\n  2. Movement of nutrient-rich bottom water to ocean's surface\n  3. A protective cover on the ground, may be of dried leaves position of a species in an ecosystem\nSelect the correct answer using the codes given below.",
+  "question": "Match List-I with List-II:\nList-I:\n  a. Mulch\n  b. Niche\n  c. Beta diversity\n  d. Upwelling\nList-II:\n  1. Variation in species composition across different habitats\n  2. Movement of nutrient-rich bottom water to ocean's surface\n  3. A protective cover on the ground, may be of dried leaves position of a species in an ecosystem\n  4. The functional role and\nSelect the correct answer using the codes given below.",
   "options": {
    "A": "a-2, b-3, c-4, d-1",
    "B": "a-3, b-4, c-1, d-2",
@@ -2338,8 +2327,13 @@
   "paper": "GS-I",
   "q_no": 80,
   "context": null,
-  "question": "As per the NITI Aayog's multi-dimensional poverty index (as per the latest statistics for 2022-23), the percentage of population in Assam classified as poor is ) 36.97% (B) 26·37% 14·47% (D) 13·73%",
-  "options": {},
+  "question": "As per the NITI Aayog's multi-dimensional poverty index (as per the latest statistics for 2022-23), the percentage of population in Assam classified aspoor is",
+  "options": {
+   "A": "36.97%",
+   "B": "26.37%",
+   "C": "14·47%",
+   "D": "13·73%"
+  },
   "answer": "C",
   "answer_text": null,
   "answer_note": null,
@@ -2352,11 +2346,9 @@
   "topic": "Indian Economy",
   "subtopic": "Poverty measurement",
   "flags": [
-   "options_incomplete"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-CCE-Prelims-2024-GS-I/q080.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -2598,8 +2590,13 @@
   "paper": "GS-I",
   "q_no": 89,
   "context": null,
-  "question": "Jyoti Prasad Agarwala said in a speech in 1931, \"Assamese youths would follow Bhagat Singh\". Where did he say this? () Na-Duar (B) Chariduar\nC) Chaiduar Tezpur",
-  "options": {},
+  "question": "Jyoti Prasad Agarwala said in a speech in 1931, \"Assamese youths would follow Bhagat Singh\". Where did he say this?",
+  "options": {
+   "A": "Na-Duar",
+   "B": "Chariduar",
+   "C": "Chaiduar",
+   "D": "Tezpur"
+  },
   "answer": "A",
   "answer_text": null,
   "answer_note": null,
@@ -2612,11 +2609,9 @@
   "topic": "Assam History",
   "subtopic": "Freedom movement in Assam",
   "flags": [
-   "options_incomplete"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-CCE-Prelims-2024-GS-I/q089.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {

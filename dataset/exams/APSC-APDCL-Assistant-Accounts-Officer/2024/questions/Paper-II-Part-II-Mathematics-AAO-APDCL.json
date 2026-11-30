@@ -162,12 +162,12 @@
   "paper": "Paper-II-Part-II-Mathematics-AAO-APDCL",
   "q_no": 6,
   "context": null,
-  "question": "Let A be a square matrix of order 3 × 3. Then |kA| is equal to",
+  "question": "Let A be a square matrix of order 3× 3. Then |kA| is equal to",
   "options": {
-   "A": "|A|",
-   "B": "2|A|",
-   "C": "k{3}|A|",
-   "D": "2|A|"
+   "A": "k|A|",
+   "B": "k{|A|",
+   "C": "k^{3 |A|",
+   "D": "2 |A|"
   },
   "answer": "C",
   "answer_text": null,
@@ -181,12 +181,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_repeat",
-   "symbols"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-APDCL-Assistant-Accounts-Officer-2024-Paper-II-Part-II-Mathematics-AAO-APDCL/q006.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -404,11 +401,10 @@
   "subtopic": "",
   "flags": [
    "symbols",
-   "low_confidence"
+   "low_confidence",
+   "image_dropped_checked"
   ],
-  "images": [
-   "images/APSC-APDCL-Assistant-Accounts-Officer-2024-Paper-II-Part-II-Mathematics-AAO-APDCL/q014.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -438,11 +434,10 @@
   "subtopic": "",
   "flags": [
    "symbols",
-   "low_confidence"
+   "low_confidence",
+   "image_dropped_checked"
   ],
-  "images": [
-   "images/APSC-APDCL-Assistant-Accounts-Officer-2024-Paper-II-Part-II-Mathematics-AAO-APDCL/q015.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -765,8 +760,13 @@
   "paper": "Paper-II-Part-II-Mathematics-AAO-APDCL",
   "q_no": 26,
   "context": null,
-  "question": "Let A be a 3x3 matrix with eigenvalues - 1, 1, 3. Then A^2+ A is non-singular A2 - A is non-singular A{2 + 3A is non-singular ()A2 -3A is non-singular",
-  "options": {},
+  "question": "Let A be a 3x3 matrix with eigenvalues - 1, 1, 3. Then",
+  "options": {
+   "A": "A^2+ A is non-singular",
+   "B": "A{2 - A is non-singular",
+   "C": "A2 + 3A is non-singular",
+   "D": "A2 -3A is non-singular"
+  },
   "answer": "C",
   "answer_text": null,
   "answer_note": null,
@@ -779,12 +779,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete",
-   "symbols"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-APDCL-Assistant-Accounts-Officer-2024-Paper-II-Part-II-Mathematics-AAO-APDCL/q026.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -815,11 +812,10 @@
   "flags": [
    "symbols",
    "math",
-   "low_confidence"
+   "low_confidence",
+   "image_dropped_checked"
   ],
-  "images": [
-   "images/APSC-APDCL-Assistant-Accounts-Officer-2024-Paper-II-Part-II-Mathematics-AAO-APDCL/q027.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -882,11 +878,10 @@
   "flags": [
    "symbols",
    "math",
-   "low_confidence"
+   "low_confidence",
+   "image_dropped_checked"
   ],
-  "images": [
-   "images/APSC-APDCL-Assistant-Accounts-Officer-2024-Paper-II-Part-II-Mathematics-AAO-APDCL/q029.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -917,11 +912,10 @@
   "flags": [
    "symbols",
    "math",
-   "low_confidence"
+   "low_confidence",
+   "image_dropped_checked"
   ],
-  "images": [
-   "images/APSC-APDCL-Assistant-Accounts-Officer-2024-Paper-II-Part-II-Mathematics-AAO-APDCL/q030.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -965,7 +959,7 @@
   "question": "The sequence {an defined by an=√n+1-√n∀nN,converges to",
   "options": {
    "A": "1",
-   "B": "2-1",
+   "B": "B2-1",
    "C": "0",
    "D": "2-3/2"
   },
@@ -981,12 +975,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "symbols",
-   "math"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-APDCL-Assistant-Accounts-Officer-2024-Paper-II-Part-II-Mathematics-AAO-APDCL/q032.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -996,12 +987,12 @@
   "paper": "Paper-II-Part-II-Mathematics-AAO-APDCL",
   "q_no": 33,
   "context": null,
-  "question": "The sequence {an } where 1 × 1 1 1 $a_{n}= 1+ L1 + + + L2 L3 |n\nis",
+  "question": "The sequence {an }, where 1 1 1 1 an=1+ + + +… + L1 12 |3 |n\nis",
   "options": {
-   "A": "convergent and2 ≤ lim an ≤ 3 n →∞",
-   "B": "convergent and2 < lim an < 3 n→∞",
+   "A": "convergent and2≤ lim an ≤ 3 n →∞",
+   "B": "convergent and2 < lim an <3 n →∞",
    "C": "divergent",
-   "D": "convergent and4 ≤ lim an < 7 n→∞"
+   "D": "convergent and4 ≤ lim an <7 n→∞"
   },
   "answer": "A",
   "answer_text": null,
@@ -1015,12 +1006,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "symbols",
-   "math"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-APDCL-Assistant-Accounts-Officer-2024-Paper-II-Part-II-Mathematics-AAO-APDCL/q033.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -1030,7 +1018,7 @@
   "paper": "Paper-II-Part-II-Mathematics-AAO-APDCL",
   "q_no": 34,
   "context": null,
-  "question": "The series 3 ∞ 1 n = 2$ $n^{2log n",
+  "question": "The series ∞ 1 ∑ n_ = 2$ $n^{2log n",
   "options": {
    "A": "is bounded above",
    "B": "converges",
@@ -1049,13 +1037,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "symbols",
-   "math",
-   "low_confidence"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-APDCL-Assistant-Accounts-Officer-2024-Paper-II-Part-II-Mathematics-AAO-APDCL/q034.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -1309,11 +1293,10 @@
   "flags": [
    "symbols",
    "math",
-   "low_confidence"
+   "low_confidence",
+   "image_dropped_checked"
   ],
-  "images": [
-   "images/APSC-APDCL-Assistant-Accounts-Officer-2024-Paper-II-Part-II-Mathematics-AAO-APDCL/q042.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -1323,10 +1306,10 @@
   "paper": "Paper-II-Part-II-Mathematics-AAO-APDCL",
   "q_no": 43,
   "context": null,
-  "question": "If y=(x^{2-1)n, then the value of Y_2n is",
+  "question": "If y= (x2 -1)n, then the value of Y2n is",
   "options": {
    "A": "[n",
-   "B": "2|n",
+   "B": "2[n",
    "C": "[2n",
    "D": "2|n-1"
   },
@@ -1342,13 +1325,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "symbols",
-   "math",
-   "low_confidence"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-APDCL-Assistant-Accounts-Officer-2024-Paper-II-Part-II-Mathematics-AAO-APDCL/q043.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -1378,11 +1357,10 @@
   "subtopic": "",
   "flags": [
    "symbols",
-   "math"
+   "math",
+   "image_dropped_checked"
   ],
-  "images": [
-   "images/APSC-APDCL-Assistant-Accounts-Officer-2024-Paper-II-Part-II-Mathematics-AAO-APDCL/q044.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -1447,11 +1425,10 @@
   "flags": [
    "symbols",
    "math",
-   "low_confidence"
+   "low_confidence",
+   "image_dropped_checked"
   ],
-  "images": [
-   "images/APSC-APDCL-Assistant-Accounts-Officer-2024-Paper-II-Part-II-Mathematics-AAO-APDCL/q047.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -1482,11 +1459,10 @@
   "flags": [
    "symbols",
    "math",
-   "low_confidence"
+   "low_confidence",
+   "image_dropped_checked"
   ],
-  "images": [
-   "images/APSC-APDCL-Assistant-Accounts-Officer-2024-Paper-II-Part-II-Mathematics-AAO-APDCL/q048.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -1516,11 +1492,10 @@
   "subtopic": "",
   "flags": [
    "symbols",
-   "low_confidence"
+   "low_confidence",
+   "image_dropped_checked"
   ],
-  "images": [
-   "images/APSC-APDCL-Assistant-Accounts-Officer-2024-Paper-II-Part-II-Mathematics-AAO-APDCL/q049.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -1620,12 +1595,12 @@
   "paper": "Paper-II-Part-II-Mathematics-AAO-APDCL",
   "q_no": 53,
   "context": null,
-  "question": "The reduction formula for xn eaxdx, n being a positive integer, is",
+  "question": "The reduction formula for $xn$ eaxdx, n being a positive integer, is x n-1 e ax n",
   "options": {
-   "A": "In = $x_n- 1}eax$ n a",
-   "B": "In $x_n}-1ex$ n = + a a",
-   "C": "In $x_}$ eax n = + a a",
-   "D": "In = $x^n}$ eax n In-1 a a"
+   "A": "In = - I n-1 a $x_n 1}$ ax n",
+   "B": "In = + - n-1 a a e ax n",
+   "C": "In = + - I n-1 a a $xn$ e ax n",
+   "D": "In = n -1 a a"
   },
   "answer": "D",
   "answer_text": null,
@@ -1639,13 +1614,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "symbols",
-   "math",
-   "low_confidence"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-APDCL-Assistant-Accounts-Officer-2024-Paper-II-Part-II-Mathematics-AAO-APDCL/q053.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -1655,12 +1626,12 @@
   "paper": "Paper-II-Part-II-Mathematics-AAO-APDCL",
   "q_no": 54,
   "context": null,
-  "question": "The surface area of a sphere generated by the circle x²2 + y2 = a2 about the x-axis is",
+  "question": "The surface area of a sphere generated by the circle x2 + y2 = α2 about the x-axis is",
   "options": {
-   "A": "$πa^{2$",
-   "B": "4πα{",
-   "C": "2πa2",
-   "D": "314 πa^{}$"
+   "A": "$πa^{2}$",
+   "B": "4πα2",
+   "C": "2πa^2",
+   "D": "3 - 4"
   },
   "answer": "B",
   "answer_text": null,
@@ -1674,12 +1645,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "symbols",
-   "math"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-APDCL-Assistant-Accounts-Officer-2024-Paper-II-Part-II-Mathematics-AAO-APDCL/q054.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -1689,12 +1657,12 @@
   "paper": "Paper-II-Part-II-Mathematics-AAO-APDCL",
   "q_no": 55,
   "context": null,
-  "question": "The area of the centroid r = a(1-cosθ)is",
+  "question": "The area of the centroid r = a(1-cosθ)is 1 2",
   "options": {
-   "A": "1 $πa^{2}$",
-   "B": "3πα{",
-   "C": "312 $πa^{2$",
-   "D": "2√sπrt}$"
+   "A": "/ πa 2",
+   "B": "3πa2 3 2",
+   "C": "πa 2",
+   "D": "2√s^rt}$"
   },
   "answer": "C",
   "answer_text": null,
@@ -1708,13 +1676,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "symbols",
-   "math",
-   "low_confidence"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-APDCL-Assistant-Accounts-Officer-2024-Paper-II-Part-II-Mathematics-AAO-APDCL/q055.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -1745,11 +1709,10 @@
   "flags": [
    "symbols",
    "math",
-   "low_confidence"
+   "low_confidence",
+   "image_dropped_checked"
   ],
-  "images": [
-   "images/APSC-APDCL-Assistant-Accounts-Officer-2024-Paper-II-Part-II-Mathematics-AAO-APDCL/q056.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -1759,12 +1722,12 @@
   "paper": "Paper-II-Part-II-Mathematics-AAO-APDCL",
   "q_no": 57,
   "context": null,
-  "question": "The value of ∫x{3ydxdy over R R:{0≤x≤1,0≤y≤2}is",
+  "question": "The value of ∫ $x^³3ydxdy over R R:{0≤x≤1,0≤y≤2} is",
   "options": {
-   "A": "14",
-   "B": "",
-   "C": "1",
-   "D": "1"
+   "A": "1 14",
+   "B": "12",
+   "C": "1 8",
+   "D": "1 16"
   },
   "answer": "B",
   "answer_text": null,
@@ -1778,14 +1741,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete",
-   "options_repeat",
-   "symbols",
-   "math"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-APDCL-Assistant-Accounts-Officer-2024-Paper-II-Part-II-Mathematics-AAO-APDCL/q057.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -1955,12 +1913,12 @@
   "paper": "Paper-II-Part-II-Mathematics-AAO-APDCL",
   "q_no": 63,
   "context": null,
-  "question": "The value of $\\sqrty-2$ lim (xy)→(2-2)x-y-4 is",
+  "question": "The value of lim $\\xy-$ (xy)→(2-2)x-y-4 is 1",
   "options": {
-   "A": "0",
-   "B": "1",
-   "C": "113",
-   "D": "I2"
+   "A": "0 1",
+   "B": "4 1",
+   "C": "|3",
+   "D": "12"
   },
   "answer": "B",
   "answer_text": null,
@@ -1974,12 +1932,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "symbols",
-   "low_confidence"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-APDCL-Assistant-Accounts-Officer-2024-Paper-II-Part-II-Mathematics-AAO-APDCL/q063.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -2010,11 +1965,10 @@
   "flags": [
    "symbols",
    "math",
-   "low_confidence"
+   "low_confidence",
+   "image_dropped_checked"
   ],
-  "images": [
-   "images/APSC-APDCL-Assistant-Accounts-Officer-2024-Paper-II-Part-II-Mathematics-AAO-APDCL/q064.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -2024,12 +1978,12 @@
   "paper": "Paper-II-Part-II-Mathematics-AAO-APDCL",
   "q_no": 65,
   "context": null,
-  "question": "The generating factor for the sequence 1, a, a2, ., where a is a fixed constant, is",
+  "question": "The generating factor for the sequence 1, a, a2, . , where a is a fixed constant, is",
   "options": {
    "A": "(1+a)-1x",
-   "B": "(1-ax)-1 benits",
-   "C": "(1-a)-1x",
-   "D": "(1 +ax)-1"
+   "B": "(1-ax)-1",
+   "C": "(1-a)^12x",
+   "D": "(1+ax)-1"
   },
   "answer": "B",
   "answer_text": null,
@@ -2043,11 +1997,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "low_confidence"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-APDCL-Assistant-Accounts-Officer-2024-Paper-II-Part-II-Mathematics-AAO-APDCL/q065.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -2117,12 +2069,12 @@
   "paper": "Paper-II-Part-II-Mathematics-AAO-APDCL",
   "q_no": 68,
   "context": null,
-  "question": "The area of a rectangle having vertices A, B, C, D with position 1 j+4k, 1 j+4k, vectors 2 2 <N 1 j+4k and 1 j+4k 2 2 respectively, is",
+  "question": "The area of a rectangle having vertices A, B, C, D with position 1 j+4k, 1 j+4k, vectors = 2 2 <°~ 1 j+4k -\\$ 1 +4k and = 2 2 respectively, is",
   "options": {
    "A": "2",
    "B": "1",
    "C": "4",
-   "D": "1"
+   "D": "1 4"
   },
   "answer": "A",
   "answer_text": null,
@@ -2136,11 +2088,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_repeat"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-APDCL-Assistant-Accounts-Officer-2024-Paper-II-Part-II-Mathematics-AAO-APDCL/q068.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -2150,12 +2100,12 @@
   "paper": "Paper-II-Part-II-Mathematics-AAO-APDCL",
   "q_no": 69,
   "context": null,
-  "question": "The eccentricity of the ellipse $2x^{2}+3y^{2-4x+5y+4= 0 is",
+  "question": "The eccentricity of the ellipse $2x^{2}+3y^{2}-4x+5y+4=0 is",
   "options": {
-   "A": "-13",
+   "A": "1 3",
    "B": "1 $\\sqrt3}$",
    "C": "3",
-   "D": "\\sqrt3 }$"
+   "D": "\\sqr"
   },
   "answer": "B",
   "answer_text": null,
@@ -2169,13 +2119,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "symbols",
-   "math",
-   "low_confidence"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-APDCL-Assistant-Accounts-Officer-2024-Paper-II-Part-II-Mathematics-AAO-APDCL/q069.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -2347,8 +2293,13 @@
   "paper": "Paper-II-Part-II-Mathematics-AAO-APDCL",
   "q_no": 75,
   "context": null,
-  "question": "The order of (8, 4, 10) in the group Z12×Z60 ×Z24 is\n(A)6\n(C) 60 )360",
-  "options": {},
+  "question": "The order of (8, 4, 10) in the group Z12×Z60 × Z24 is",
+  "options": {
+   "A": "6",
+   "B": "12",
+   "C": "60",
+   "D": "360"
+  },
   "answer": "C",
   "answer_text": null,
   "answer_note": null,
@@ -2361,11 +2312,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-APDCL-Assistant-Accounts-Officer-2024-Paper-II-Part-II-Mathematics-AAO-APDCL/q075.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -2378,7 +2327,7 @@
   "question": "The number of elements in the cyclic subgroup of Z 30 generated by 25 is",
   "options": {
    "A": "3",
-   "B": "",
+   "B": "4",
    "C": "5",
    "D": "6"
   },
@@ -2394,11 +2343,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-APDCL-Assistant-Accounts-Officer-2024-Paper-II-Part-II-Mathematics-AAO-APDCL/q076.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -2408,12 +2355,12 @@
   "paper": "Paper-II-Part-II-Mathematics-AAO-APDCL",
   "q_no": 77,
   "context": null,
-  "question": "The solutions of the equation x2 -5x+6= 0 in Z12 are",
+  "question": "The solutions of the equation $x^{2 -5x+6= 0 in Z12 are",
   "options": {
    "A": "2, 3",
    "B": "2,3,6,11",
    "C": "6, 11",
-   "D": "3,6,9,11"
+   "D": "3, 6, 9, 11"
   },
   "answer": "B",
   "answer_text": null,
@@ -2427,11 +2374,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "math"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-APDCL-Assistant-Accounts-Officer-2024-Paper-II-Part-II-Mathematics-AAO-APDCL/q077.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -2589,7 +2534,7 @@
   "paper": "Paper-II-Part-II-Mathematics-AAO-APDCL",
   "q_no": 83,
   "context": null,
-  "question": "If u(t)=u1(t) +u2(t)j+u3(t) isa du unit vector and ≠ 0, then the du angle between u(t) and is dt",
+  "question": "If u(t)=u1(t)i +u2(t)j+u3(t) is a du unit vector and ≠ 0, then the dt du angle between (t) and is dt",
   "options": {
    "A": "0",
    "B": "π/2",
@@ -2608,11 +2553,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "math"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-APDCL-Assistant-Accounts-Officer-2024-Paper-II-Part-II-Mathematics-AAO-APDCL/q083.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -2738,11 +2681,10 @@
   "flags": [
    "symbols",
    "math",
-   "low_confidence"
+   "low_confidence",
+   "image_dropped_checked"
   ],
-  "images": [
-   "images/APSC-APDCL-Assistant-Accounts-Officer-2024-Paper-II-Part-II-Mathematics-AAO-APDCL/q087.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -2865,11 +2807,10 @@
   "flags": [
    "symbols",
    "math",
-   "low_confidence"
+   "low_confidence",
+   "image_dropped_checked"
   ],
-  "images": [
-   "images/APSC-APDCL-Assistant-Accounts-Officer-2024-Paper-II-Part-II-Mathematics-AAO-APDCL/q091.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -2900,11 +2841,10 @@
   "flags": [
    "symbols",
    "math",
-   "low_confidence"
+   "low_confidence",
+   "image_dropped_checked"
   ],
-  "images": [
-   "images/APSC-APDCL-Assistant-Accounts-Officer-2024-Paper-II-Part-II-Mathematics-AAO-APDCL/q092.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -2966,11 +2906,10 @@
   "flags": [
    "symbols",
    "math",
-   "low_confidence"
+   "low_confidence",
+   "image_dropped_checked"
   ],
-  "images": [
-   "images/APSC-APDCL-Assistant-Accounts-Officer-2024-Paper-II-Part-II-Mathematics-AAO-APDCL/q094.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -3045,8 +2984,13 @@
   "paper": "Paper-II-Part-II-Mathematics-AAO-APDCL",
   "q_no": 97,
   "context": null,
-  "question": "The value of 1 1 1 + + +… 1×3 5×7 9×11 is\n(A) π/8 (B) π/4 π/2 (3π/4",
-  "options": {},
+  "question": "The value of 1 1 1 + + 1×3 5×7 9×11 is",
+  "options": {
+   "A": "π/8",
+   "B": "π/4",
+   "C": "Cπ/2",
+   "D": "3π/4"
+  },
   "answer": "A",
   "answer_text": null,
   "answer_note": null,
@@ -3059,11 +3003,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-APDCL-Assistant-Accounts-Officer-2024-Paper-II-Part-II-Mathematics-AAO-APDCL/q097.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -3152,11 +3094,10 @@
   "flags": [
    "symbols",
    "math",
-   "low_confidence"
+   "low_confidence",
+   "image_dropped_checked"
   ],
-  "images": [
-   "images/APSC-APDCL-Assistant-Accounts-Officer-2024-Paper-II-Part-II-Mathematics-AAO-APDCL/q100.webp"
-  ],
+  "images": [],
   "in_site": true
  }
 ]

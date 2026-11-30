@@ -125,9 +125,9 @@
   "question": "Which of the following statements is/are true?\n(i) According to Weber, sociology is an interpretative understanding of social fact.\n(ii) According to Weber, social stratification is based on class, status, power.\n(iii) According to Weber, rationali-zation implies 'one can, in principle, master all things by calculation'.\nSelect the correct answer using the\ncodes given below.\nCodes :",
   "options": {
    "A": "(ii) only",
-   "B": "ii) and (iii)",
-   "C": "i) and (ii)",
-   "D": "i) and (ii)"
+   "B": "(ii) and (ii)",
+   "C": "(i) and (iii)",
+   "D": "(i) and (ii)"
   },
   "answer": "B",
   "answer_text": null,
@@ -141,11 +141,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_repeat"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-CDPO-2023-Sociology-CDPO-33-2023/q005.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -395,12 +393,12 @@
   "paper": "Sociology-CDPO-33-2023",
   "q_no": 14,
   "context": null,
-  "question": "According to Parsons, sick role\n(i) provides a set of guidelines for medical staff\n(ii) creates meaning and order out of illness\n(iii) creates a scapegoat for family to blame\n(iv) provides normative expectations to minimize disruptive effects of illness\nSelect the correct answer using the\ncodes given below.\nCodes : ) All of the above\n(i) and ii) only\n(i) and (iii) only\n(iv) only\n15. Social structure implies\n(i) socially assigned meaning to a particular set of behavioural pattern\n(ii) the enduring, orderly and patterned relationships between elements of a society (iii a group sharing common aspirations\n(iv) a set of behavioural patterns\nSelect the correct answer using the\ncodes given below.\nCodes :\n(i) and ii) only",
+  "question": "According to Parsons, sick role provides a set of guidelines for medical staff\n(ii) creates meaning and order out of illness\n(iii)creates a scapegoat for family to blame\n(iv) provides normative expectations to minimize disruptive effects of illness\nSelect the correct answer using the\ncodes given below.\nCodes :",
   "options": {
-   "A": "i),(ii) and (iv)",
-   "B": "ii) only",
-   "C": "(iii)",
-   "D": "5 [ P.T.O."
+   "A": "All of the above",
+   "B": "andii) only",
+   "C": "i) and (ii) only",
+   "D": "iv) only"
   },
   "answer": "D",
   "answer_text": null,
@@ -414,11 +412,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "match_unverified"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-CDPO-2023-Sociology-CDPO-33-2023/q014.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -660,12 +656,12 @@
   "paper": "Sociology-CDPO-33-2023",
   "q_no": 23,
   "context": null,
-  "question": "Gender sensitivity is about understanding and challenging_ and interconnected\n(A) patriarchy, hierarchies inequality, justice ) oppression, caste patriarchy, class\n24. The term 'human ecology' was coined by Louis Wirth Charles Darwin W. E. B. Du Bois Robert E. Park\n25. Which of the following statements are correct?\n(i) Social stratification is a characteristic of society.\n(ii) Social stratification persists over generations. (iii Social stratification is only about caste differences.\n(iv) Social stratification is universal but variable.\nSelect the correct answer using the\ncodes given below.\nCodes : )(i), (ii) and (iv)",
+  "question": "Gender sensitivity is about understanding and challenging and interconnected",
   "options": {
-   "A": "i),(ii) and (ii)",
-   "B": "iii), (iv) and (i)",
-   "C": "None of the above",
-   "D": "7 [ P.T.O."
+   "A": "patriarchy, hierarchies",
+   "B": "inequality, justice",
+   "C": "oppression, caste",
+   "D": "patriarchy, class"
   },
   "answer": "A",
   "answer_text": null,
@@ -679,11 +675,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "match_unverified"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-CDPO-2023-Sociology-CDPO-33-2023/q023.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -1825,11 +1819,10 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "low_confidence"
+   "low_confidence",
+   "image_dropped_checked"
   ],
-  "images": [
-   "images/APSC-CDPO-2023-Sociology-CDPO-33-2023/q062.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -2245,7 +2238,7 @@
   "paper": "Sociology-CDPO-33-2023",
   "q_no": 77,
   "context": null,
-  "question": "Match List—I with List—II and select the correct answer using the codes given below the Lists :\nList-I:\n  a. S. C. Dube\n  b. D. N. Majumdar 2. India's Village\n  C. M. N. Srinivas\n  d. McKim Marriott\nList-II:\n  1. Rural Profiles and Towns\n  3. Village India\n  4. The Remembered Village\n  5. Indian Village\nCodes :",
+  "question": "Match List—I with List—II and select the correct answer using the codes given below the Lists :\nList-I:\n  a. S. C. Dube\n  b. D. N. Majumdar\n  C. M. N. Srinivas\n  d. McKim Marriott\nList-II:\n  1. Rural Profiles\n  2.India's Village and Towns\n  3. Village India\n  4. The Remembered Village\n  5. Indian Village\nCodes :",
   "options": {
    "A": "a-1, b-2, c-4, d-5",
    "B": "a-5, b-2, c-1, d-4",
@@ -2265,11 +2258,9 @@
   "subtopic": "",
   "match": true,
   "flags": [
-   "match_unverified"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-CDPO-2023-Sociology-CDPO-33-2023/q077.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -2559,11 +2550,10 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "low_confidence"
+   "low_confidence",
+   "image_dropped_checked"
   ],
-  "images": [
-   "images/APSC-CDPO-2023-Sociology-CDPO-33-2023/q087.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {

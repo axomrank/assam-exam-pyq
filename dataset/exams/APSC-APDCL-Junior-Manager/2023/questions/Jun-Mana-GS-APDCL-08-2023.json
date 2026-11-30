@@ -267,8 +267,13 @@
   "paper": "Jun-Mana-GS-APDCL-08-2023",
   "q_no": 11,
   "context": null,
-  "question": "We should rely our own efforts. The correct word to fill in the blank is\n(A) by : (B) to on (D) of",
-  "options": {},
+  "question": "We should rely our own efforts. The correct word to fill in the blank is",
+  "options": {
+   "A": "by",
+   "B": "to",
+   "C": "on",
+   "D": "of"
+  },
   "answer": "C",
   "answer_text": null,
   "answer_note": null,
@@ -281,11 +286,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-APDCL-Junior-Manager-2023-Jun-Mana-GS-APDCL-08-2023/q011.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -324,12 +327,12 @@
   "paper": "Jun-Mana-GS-APDCL-08-2023",
   "q_no": 13,
   "context": null,
-  "question": "He went to foreign for higher education. The correct option for the underlined words is\n(A) had gone to foreign went abroad went aboard\n(D) went to another country\n14. Tokyo is one of the highly populated city in the world. The underlined words can be replaced by populated cities populated city more populated city most populated city\n15. He behaves as if he a king. The correct option to fill in the blank is\n(A) is : (B) were ) are (D) was\n16. Mary is a good singer but she cannot sing as well like her sister. The underlined words can be replaced by\n(A) but she cannot sing as well 'as",
+  "question": "He went to foreign for higher education. The correct option for the underlined words is",
   "options": {
-   "A": "but she cannot sing so well like",
-   "B": "but she cannot sing well like",
-   "C": "but she cannot sing well as",
-   "D": "3 [ P.T.O."
+   "A": "had gone to foreign",
+   "B": "went abroad",
+   "C": "went aboard",
+   "D": "went to another country"
   },
   "answer": "B",
   "answer_text": null,
@@ -343,11 +346,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "match_unverified"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-APDCL-Junior-Manager-2023-Jun-Mana-GS-APDCL-08-2023/q013.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -449,8 +450,13 @@
   "paper": "Jun-Mana-GS-APDCL-08-2023",
   "q_no": 17,
   "context": null,
-  "question": "The nearest meaning word or synonym of 'redeem' is ) fulfill ) reconsider recover (extend",
-  "options": {},
+  "question": "The nearest meaning word or synonym of 'redeem' is",
+  "options": {
+   "A": "fulfill",
+   "B": "reconsider",
+   "C": "recover",
+   "D": "extend"
+  },
   "answer": "C",
   "answer_text": null,
   "answer_note": null,
@@ -463,11 +469,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-APDCL-Junior-Manager-2023-Jun-Mana-GS-APDCL-08-2023/q017.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -564,12 +568,12 @@
   "paper": "Jun-Mana-GS-APDCL-08-2023",
   "q_no": 21,
   "context": null,
-  "question": "He in London since 1990.\nThe correct option to fill in the blank\nis",
+  "question": "He in London since 1990. The correct option to fill in the blank is",
   "options": {
    "A": "has been",
    "B": "was",
    "C": "had been",
-   "D": "lived JM/APDCL/III/23/132-C"
+   "D": "lived"
   },
   "answer": "A",
   "answer_text": null,
@@ -583,11 +587,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "match_unverified"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-APDCL-Junior-Manager-2023-Jun-Mana-GS-APDCL-08-2023/q021.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -2274,8 +2276,13 @@
   "paper": "Jun-Mana-GS-APDCL-08-2023",
   "q_no": 80,
   "context": null,
-  "question": "Choose the correct option to the underlined words in the given sentence: He enjoys to tell stories to children. to narrate stories telling stories\n(C) to telling stories\n(D) No improvement required",
-  "options": {},
+  "question": "Choose the correct option to the underlined words in the given sentence: He enjoys to tell stories to children.",
+  "options": {
+   "A": "to narrate stories",
+   "B": "telling stories",
+   "C": "to telling stories",
+   "D": "No improvement required"
+  },
   "answer": "B",
   "answer_text": null,
   "answer_note": null,
@@ -2288,11 +2295,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-APDCL-Junior-Manager-2023-Jun-Mana-GS-APDCL-08-2023/q080.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -2767,8 +2772,13 @@
   "paper": "Jun-Mana-GS-APDCL-08-2023",
   "q_no": 97,
   "context": null,
-  "question": "Choose the correct spelling.\n(A) Blisfull Blissful\n(C) Blisful Blissfull",
-  "options": {},
+  "question": "Choose the correct spelling.",
+  "options": {
+   "A": "Blisfull",
+   "B": "Blissful",
+   "C": "Blisful",
+   "D": "Blissfull"
+  },
   "answer": "B",
   "answer_text": null,
   "answer_note": null,
@@ -2781,11 +2791,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-APDCL-Junior-Manager-2023-Jun-Mana-GS-APDCL-08-2023/q097.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {

@@ -133,12 +133,12 @@
   "paper": "GS-II",
   "q_no": 5,
   "context": null,
-  "question": "On the basis of your reading of the above passage, the option that is clearly the synonym of 'hooked' is\n(A). opposed (captivated )indifferent willing your hobby should be\n(A) useful to you",
+  "question": "On the basis of your reading of the above passage, the option that is clearly the synonym of hooked' is",
   "options": {
-   "A": "a skill that helps you",
-   "B": "a diversion and a passion",
-   "C": "None of the above Read the following passagecarefully and answer Question Nos. 7and8 : challenge to humans. Those brave among us have always wanted to conquer them. You see, the more incredible the mountains, the greater the thrill-a challenge to the bravery of the human race. Climbing mountains is an experience that is hard to put into words. Mountain climbing is undoubtedly one of the most popular adventure sports, along with being challenging and risky for the climber. Without any perceived risk there cannot be a feeling that any significant challenge has been surmounted. The enthusiasts must develop in themselves the spirit of adventure, willingness to undertake hardships and risks, extraordinary power of perseverance, endurance and keenness of purpose before climbing a mountain. Up there where the intention is to Gooe Play",
-   "D": "embrace nature's wonder, one realizes that it cannot be done without facing its formidable glory. A true mountaineer may challenge the mountain, yet is always respectful to the powerful forces of nature."
+   "A": "opposed",
+   "B": "aptivated",
+   "C": "indifferent",
+   "D": "willing A"
   },
   "answer": "B",
   "answer_text": null,
@@ -152,12 +152,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "possibly_merged"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-CCE-Prelims-2022-GS-II/q005.webp",
-   "images/APSC-CCE-Prelims-2022-GS-II/q005-1.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -483,8 +480,13 @@
   "paper": "GS-II",
   "q_no": 16,
   "context": "Read the following passage carefully and answer Question Nos. 15 and 16 :\nJanardhan works in a call centre. He leaves late in the evening for work, becomes\nJohn when he enters the office, acquires a new accent and speaks a different language\nto communicate with his clients, who are living thousands of miles away. He works\nall night which is actually daytime for his overseas customers. Janardhan is rendering\nservice to somebody, who in all probability, he is never likely to meet physically.\nRamdhari has gone shopping to buy a birthday gift for his nine-year-old daughter. He\nhas promised her a small cycle and decided to search the market for something he can\nafford as well as of reasonable quality. He finally buys a cycle, which is actually\nmanufactured in China but is being marketed in India. It meets his requirements of quality\nand affordability. Last year he had, on his daughter's insistence, bought her a Barbie doll,\nwhich was originally manufactured in the US and was being sold in India. Sarika is a first\ngeneration learner who has done remarkably well throughout her school and college life by\nworking very hard. She now has an opportunity to take up a job and begin an independent\ncareer which the women in her family had never dreamt of earlier. While some of her\nrelatives are opposed to her decision, she goes ahead because of the new opportunities that\nhave been made available to her generation.",
-  "question": "Sarika's decision reflects a conflict of values originating from\n(C) a new opportunity that was not available to the women in her family\n(D) None of the above Gooe Play",
-  "options": {},
+  "question": "Sarika's decisionreflects a conflict of values originating from",
+  "options": {
+   "A": "a new opportunity that was available to the women in her family",
+   "B": "a new opportunity that was not available to the women in her family",
+   "C": "None of the above",
+   "D": "GETIT ON Play"
+  },
   "answer": "D",
   "answer_text": null,
   "answer_note": null,
@@ -497,12 +499,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-CCE-Prelims-2022-GS-II/q016.webp",
-   "images/APSC-CCE-Prelims-2022-GS-II/q016-1.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -2191,10 +2190,10 @@
   "context": null,
   "question": "MUM effect means",
   "options": {
-   "A": "a tendency to remain silent in company of people hwollol sdi1obienoD wuol mi ajnobute-001",
-   "B": "a reluctance to reveal negative information BJITOM alest",
+   "A": "a tendency to remain silent in company of people hwollolsdi1obienoD ajnobute-",
+   "B": "a reluctance to reveal negative information atesT",
    "C": "a fear of public speaking",
-   "D": "a tendency to prevent other people from speaking ⅡI III VI"
+   "D": "a tendency to prevent other people from speaking"
   },
   "answer": "B",
   "answer_text": null,
@@ -2208,12 +2207,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "symbols",
-   "low_confidence"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-CCE-Prelims-2022-GS-II/q075.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {

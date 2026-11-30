@@ -282,12 +282,10 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "question_short"
+   "question_short",
+   "image_dropped_checked"
   ],
-  "images": [
-   "images/Gauhati-High-Court-JAA-2023-Paper/q016.webp",
-   "images/Gauhati-High-Court-JAA-2023-Paper/q016-1.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -1486,8 +1484,13 @@
   "paper": "Paper",
   "q_no": 62,
   "context": null,
-  "question": "The incumbent Chief Justice of India Honourable Dr. Justice D.Y. Chandrachud will demit office on November10, 2024. Going by the rule of seniority, who is expected to succeed him?\n(a)Justice S.K.Kaul\nJustice B.R. Gavai\nd) Justice Surya Kant",
-  "options": {},
+  "question": "The incumbent Chief Justice of India Honourable Dr. Justice D.Y. Chandrachud will demit office on November10, 2024. Going by the rule of seniority, who is expected to succeed him?",
+  "options": {
+   "A": "Justice S.K.Kaul",
+   "B": "Justice Sanjiv Khanna",
+   "C": "Justice B.R. Gavai",
+   "D": "Justice Surya Kant"
+  },
   "answer": null,
   "answer_text": null,
   "answer_note": null,
@@ -1500,11 +1503,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete"
+   "reocr"
   ],
-  "images": [
-   "images/Gauhati-High-Court-JAA-2023-Paper/q062.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -1809,8 +1810,13 @@
   "paper": "Paper",
   "q_no": 74,
   "context": null,
-  "question": "In Microsoft Word, contains tools for standard tasks like saving, printing, cutting, copying, pasting etc.?\n(a) Standard Tool Bar ) Menu Bar Page 8 of 13 Gooe Play\nStatus Bar ) Formatting Tool Bar",
-  "options": {},
+  "question": "In Microsoft Word, contains tools for standard tasks like saving, printing, cutting, copying, pasting etc.?",
+  "options": {
+   "A": "Standard Tool Bar",
+   "B": "Menu Bar Page 8 of 13",
+   "C": "76 Go Play GETTTON",
+   "D": "cStatus Bar d) Formatting Tool Bar"
+  },
   "answer": null,
   "answer_text": null,
   "answer_note": null,
@@ -1823,12 +1829,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete"
+   "reocr"
   ],
-  "images": [
-   "images/Gauhati-High-Court-JAA-2023-Paper/q074.webp",
-   "images/Gauhati-High-Court-JAA-2023-Paper/q074-1.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {

@@ -938,12 +938,12 @@
   "paper": "GA-Acts-Rules-CHEX-27-2023",
   "q_no": 33,
   "context": null,
-  "question": "In which of the following years was\nthe new Saraighat Bridge opened?",
+  "question": "In which of the following years was the new Saraighat Bridge opened?",
   "options": {
    "A": "2020",
    "B": "2019",
-   "C": "2018 2017",
-   "D": "CHEX/GENAR/II/24/53-A 6"
+   "C": "2018",
+   "D": "2017"
   },
   "answer": "D",
   "answer_text": null,
@@ -957,11 +957,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "match_unverified"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-Chemical-Examiner-2023-GA-Acts-Rules-CHEX-27-2023/q033.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -2516,8 +2514,13 @@
   "paper": "GA-Acts-Rules-CHEX-27-2023",
   "q_no": 88,
   "context": null,
-  "question": "An officer posted at Dhakuakhana has been suspended and the DP is being conducted by the State enquiry officer at Guwahati. His headquarter should normally be at Guwahati\n(B) Dhakuakhana () North Lakhimpur, the district headquarter\n(D) any place that the State Government may decide",
-  "options": {},
+  "question": "An officer posted at Dhakuakhana has been suspended and the DP is being conducted by the State enquiry officer at Guwahati. His headquarter should normally be at",
+  "options": {
+   "A": "Guwahati",
+   "B": "Dhakuakhana",
+   "C": "North Lakhimpur, the district headquarter",
+   "D": "any place that the State Government may decide"
+  },
   "answer": "B",
   "answer_text": null,
   "answer_note": null,
@@ -2530,11 +2533,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-Chemical-Examiner-2023-GA-Acts-Rules-CHEX-27-2023/q088.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {

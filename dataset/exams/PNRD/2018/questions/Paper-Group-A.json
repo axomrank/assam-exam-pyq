@@ -35,8 +35,13 @@
   "paper": "Paper-Group-A",
   "q_no": 2,
   "context": null,
-  "question": "The first capital of the Ahom kingdom was established at () Saraighat (b) Nagaon c Charaideo ) Goalpara",
-  "options": {},
+  "question": "The first capital of the Ahom kingdom was Jaf Edwin Drake established at",
+  "options": {
+   "A": "Saraighat",
+   "B": "Nagaon",
+   "C": "Charaideo",
+   "D": "Goalpara Ans : (c)"
+  },
   "answer": null,
   "answer_text": "(c) .Rang Ghar was built by (a) King Rajeshwar Singha (b) King Rudra Singha c) King Pramatta Singha ) None of the these Ans : (b)",
   "answer_note": null,
@@ -49,11 +54,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete"
+   "reocr"
   ],
-  "images": [
-   "images/PNRD-2018-Paper-Group-A/q002.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -556,8 +559,13 @@
   "paper": "Paper-Group-A",
   "q_no": 21,
   "context": null,
-  "question": "Which one of the following is not required to make a SHG eligible for financial assistance. a) Regular meeting (b) Regular saving (c) Good record keeping (d) Regular Cultural events",
-  "options": {},
+  "question": "Which one of the following is not required to make a SHG eligible for financial assistance.",
+  "options": {
+   "A": "Regular meeting",
+   "B": "Regular saving",
+   "C": "Good record keeping",
+   "D": "Regular Cultural events Ans : (d)"
+  },
   "answer": null,
   "answer_text": "(d)",
   "answer_note": null,
@@ -570,11 +578,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete"
+   "reocr"
   ],
-  "images": [
-   "images/PNRD-2018-Paper-Group-A/q021.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -1106,8 +1112,13 @@
   "paper": "Paper-Group-A",
   "q_no": 40,
   "context": null,
-  "question": "Where is the headquarter of the UN situated? a) Washington (b) London ) Geneva d) New York",
-  "options": {},
+  "question": "Where is the headquarter of the UN situated?",
+  "options": {
+   "A": "Washington",
+   "B": "London",
+   "C": "Geneva",
+   "D": "Vd New York Ans : (d)"
+  },
   "answer": null,
   "answer_text": "(d)",
   "answer_note": null,
@@ -1120,11 +1131,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete"
+   "reocr"
   ],
-  "images": [
-   "images/PNRD-2018-Paper-Group-A/q040.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -1336,8 +1345,13 @@
   "paper": "Paper-Group-A",
   "q_no": 48,
   "context": null,
-  "question": "Which of the following States elects the maximum number of members to the Rajya Sabha? ) Uttar Pradesh (b) Bihar ) West Bengal (d) All are equal",
-  "options": {},
+  "question": "Which of the following States elects the (a) Di. R maximum number of members to the Rajya Sabha?",
+  "options": {
+   "A": "Uttar Pradesh",
+   "B": "Bihar",
+   "C": "West Bengal",
+   "D": "All are equal Ans : (a)"
+  },
   "answer": null,
   "answer_text": "(a)",
   "answer_note": null,
@@ -1350,11 +1364,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete"
+   "reocr"
   ],
-  "images": [
-   "images/PNRD-2018-Paper-Group-A/q048.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -1393,8 +1405,13 @@
   "paper": "Paper-Group-A",
   "q_no": 50,
   "context": null,
-  "question": "Who acts as the Chancellor of State Univer-sities? a) Governor. (b) Chief Minister c) Chief Justice of High Court ) President",
-  "options": {},
+  "question": "Who acts as the Chancellor of State Univer-sities?",
+  "options": {
+   "A": "Governor.",
+   "B": "Chief Minister",
+   "C": "Chief Justice of High Court",
+   "D": "President Ans : (a)"
+  },
   "answer": null,
   "answer_text": "(a)",
   "answer_note": null,
@@ -1407,11 +1424,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete"
+   "reocr"
   ],
-  "images": [
-   "images/PNRD-2018-Paper-Group-A/q050.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -1421,8 +1436,13 @@
   "paper": "Paper-Group-A",
   "q_no": 51,
   "context": null,
-  "question": "Who is to conduct the elections to the Panchayats and Municipalities? a) State Government (b) Central Government e) State Election Commission (d) Central Election Commission",
-  "options": {},
+  "question": "Who is to conduct the elections to the Panchayats and Municipalities?",
+  "options": {
+   "A": "State Government",
+   "B": "Central Government",
+   "C": "e) State Election Commission",
+   "D": "Central Election Commission Ans : (c)"
+  },
   "answer": null,
   "answer_text": "(c)",
   "answer_note": null,
@@ -1435,11 +1455,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete"
+   "reocr"
   ],
-  "images": [
-   "images/PNRD-2018-Paper-Group-A/q051.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -1536,8 +1554,13 @@
   "paper": "Paper-Group-A",
   "q_no": 55,
   "context": null,
-  "question": "Bhoodan Yojana', as a measure of gifting land by the rich landlords to the landless labourers, was started by a) Acharya Vinoba Bhave (b) Acharya Narendra Dev c) Raj Narain ) Medha Patkar",
-  "options": {},
+  "question": "'Bhoodan Yojana', as a measure of gifting (d) Econonica land by the rich landlords to the landless labourers, was started by",
+  "options": {
+   "A": "Acharya Vinoba Bhave",
+   "B": "Acharya Narendra Dev",
+   "C": "Raj Narain",
+   "D": "Medha Patkar Ans : (a)"
+  },
   "answer": null,
   "answer_text": "(a)",
   "answer_note": null,
@@ -1550,11 +1573,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete"
+   "reocr"
   ],
-  "images": [
-   "images/PNRD-2018-Paper-Group-A/q055.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -1855,8 +1876,13 @@
   "paper": "Paper-Group-A",
   "q_no": 66,
   "context": null,
-  "question": "Which of the following is a bio-degradable waste ? (a) Aluminium cans () Plastics (c) Kitchen waste () D.D.T.",
-  "options": {},
+  "question": "Which of the following is a bio-degradable (a) Matnematies waste ?",
+  "options": {
+   "A": "Aluminium cans",
+   "B": "Plastics",
+   "C": "c) Kitchen waste",
+   "D": "D.D.T. Ans: (c)"
+  },
   "answer": null,
   "answer_text": "(c)",
   "answer_note": null,
@@ -1869,12 +1895,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete"
+   "reocr"
   ],
-  "images": [
-   "images/PNRD-2018-Paper-Group-A/q066.webp",
-   "images/PNRD-2018-Paper-Group-A/q066-1.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -2576,11 +2599,10 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "question_short"
+   "question_short",
+   "reocr"
   ],
-  "images": [
-   "images/PNRD-2018-Paper-Group-A/q090.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {

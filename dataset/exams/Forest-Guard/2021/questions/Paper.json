@@ -96,12 +96,12 @@
   "paper": "Paper",
   "q_no": 4,
   "context": null,
-  "question": "Where is the Headquarters of the United Nations ?\nO?",
+  "question": "Where is the Headquarters of the United Nations?",
   "options": {
-   "A": "New York /a√",
-   "B": "Manila / T",
-   "C": "Geneva / (oi(GeT",
-   "D": "Washington,DC"
+   "A": "New York /√",
+   "B": "Manila /",
+   "C": "Geneva / (oi(GT",
+   "D": "Washington, DC"
   },
   "answer": "A",
   "answer_text": null,
@@ -115,11 +115,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "math"
+   "reocr"
   ],
-  "images": [
-   "images/Forest-Guard-2021-Paper/q004.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -129,12 +127,12 @@
   "paper": "Paper",
   "q_no": 5,
   "context": null,
-  "question": "Where is the headquarters of International Court of judge situated ?\nasF0?",
+  "question": "Where is the headquarters of International Court of judge situated ?\n1 as30?",
   "options": {
    "A": "Paris / (",
-   "B": "Geneva / (oi(GeT",
+   "B": "Geneva / (oi(Ge)",
    "C": "New York /",
-   "D": "The Hague / f (sT√"
+   "D": "The Hague / √"
   },
   "answer": "D",
   "answer_text": null,
@@ -148,12 +146,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "math",
-   "low_confidence"
+   "reocr"
   ],
-  "images": [
-   "images/Forest-Guard-2021-Paper/q005.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -183,12 +178,10 @@
   "subtopic": "",
   "flags": [
    "symbols",
-   "low_confidence"
+   "low_confidence",
+   "image_dropped_checked"
   ],
-  "images": [
-   "images/Forest-Guard-2021-Paper/q006.webp",
-   "images/Forest-Guard-2021-Paper/q006-1.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -314,11 +307,11 @@
   "paper": "Paper",
   "q_no": 11,
   "context": null,
-  "question": "International Human Rights Day is celebrated on —.",
+  "question": "International Human Rights Day is celebrated on _.",
   "options": {
-   "A": "10th December / So f(6",
-   "B": "7thApril /",
-   "C": "/u (",
+   "A": "10th December / So f(",
+   "B": "7th April /",
+   "C": "5th June /",
    "D": "10th July / So 3"
   },
   "answer": "A",
@@ -333,11 +326,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "low_confidence"
+   "reocr"
   ],
-  "images": [
-   "images/Forest-Guard-2021-Paper/q011.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -428,11 +419,10 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "low_confidence"
+   "low_confidence",
+   "image_dropped_checked"
   ],
-  "images": [
-   "images/Forest-Guard-2021-Paper/q014.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -461,12 +451,10 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "low_confidence"
+   "low_confidence",
+   "image_dropped_checked"
   ],
-  "images": [
-   "images/Forest-Guard-2021-Paper/q015.webp",
-   "images/Forest-Guard-2021-Paper/q015-1.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -476,12 +464,12 @@
   "paper": "Paper",
   "q_no": 16,
   "context": null,
-  "question": "Who was the first Education Minister of India after independence ?\n?\n(A) Maulana Abdul Kalam Azad / cATat WG",
+  "question": "Who was the first Education Minister of India after independence ?",
   "options": {
-   "A": "MIGRW",
-   "B": "Trigua Sen / 3",
-   "C": "Pranab Mukherjee /",
-   "D": "Indira Gandhi /3"
+   "A": "~",
+   "B": "Maulana Abdul Kalam Azad / cATaitat WG",
+   "C": "Trigua Sen / Pranab Mukherjee/ T",
+   "D": "Indira Gandhi /"
   },
   "answer": "A",
   "answer_text": null,
@@ -495,11 +483,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "low_confidence"
+   "reocr"
   ],
-  "images": [
-   "images/Forest-Guard-2021-Paper/q016.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -509,12 +495,12 @@
   "paper": "Paper",
   "q_no": 17,
   "context": null,
-  "question": "Which governor general abolished the practice of Sati system ? S S TG O T ?",
+  "question": "Which governor general abolished the practice of Sati system ?",
   "options": {
    "A": "Lord Hastings /",
-   "B": "Cornwallis /a",
-   "C": "WilliamBentck /",
-   "D": "LorWilliamBentick /"
+   "B": "Cornwallis / a",
+   "C": "William Bentick /",
+   "D": "Lord WilliamBentick /"
   },
   "answer": "D",
   "answer_text": null,
@@ -528,12 +514,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "low_confidence"
+   "reocr"
   ],
-  "images": [
-   "images/Forest-Guard-2021-Paper/q017.webp",
-   "images/Forest-Guard-2021-Paper/q017-1.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -543,12 +526,12 @@
   "paper": "Paper",
   "q_no": 18,
   "context": null,
-  "question": "Jallianwala Bagh tragedy occurred in which year ?\nL a a ?",
+  "question": "Jallianwala Bagh tragedy occurred in which year? a a ?",
   "options": {
-   "A": "March 13, 1919 / 13 s€ 1919",
-   "B": "Aprl 13, 1919 / 13 , 1919√",
+   "A": "March 13, 1919 / 13 aT6 1919",
+   "B": "Apr 13, 1919 / 13 1919√",
    "C": "May 13, 1919 / 13 (, 1919",
-   "D": "June 13, 1919 / 13 31, 1919"
+   "D": "June13, 1919 / 1351, 1919"
   },
   "answer": "B",
   "answer_text": null,
@@ -562,13 +545,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "symbols",
-   "math",
-   "low_confidence"
+   "reocr"
   ],
-  "images": [
-   "images/Forest-Guard-2021-Paper/q018.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -636,11 +615,11 @@
   "paper": "Paper",
   "q_no": 21,
   "context": null,
-  "question": "Which is the first mobile theatre of Assam ?\n?\n(A)NatrjTheter / f\n(B)KohinoorTheatre /f\n() Hangul Theatre / ( fA\n()AbahnThet /A\n21.Saliva helps in the digestion of _.",
+  "question": "Which is the first mobile theatre of Assam ?\n(A)NatrajTheater / f\n(B) Kohinoor Theatre / f\n() Hangul Theatre / (\n()AbahnTht / 21.Saliva helps in the digestion of _.",
   "options": {
-   "A": "Starch / rt√",
+   "A": "Starch / t√",
    "B": "Fiber /",
-   "C": "Proteins / g",
+   "C": "Proteins /",
    "D": "Fats /"
   },
   "answer": "A",
@@ -655,12 +634,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "math"
+   "reocr"
   ],
-  "images": [
-   "images/Forest-Guard-2021-Paper/q021.webp",
-   "images/Forest-Guard-2021-Paper/q021-1.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -718,12 +694,10 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "low_confidence"
+   "low_confidence",
+   "image_dropped_checked"
   ],
-  "images": [
-   "images/Forest-Guard-2021-Paper/q023.webp",
-   "images/Forest-Guard-2021-Paper/q023-1.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -844,11 +818,10 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "low_confidence"
+   "low_confidence",
+   "image_dropped_checked"
   ],
-  "images": [
-   "images/Forest-Guard-2021-Paper/q027.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -916,7 +889,7 @@
   "paper": "Paper",
   "q_no": 30,
   "context": null,
-  "question": "Babur defeated Ibrahim Lodi in the first battle of Panipat in which year ? R DDD",
+  "question": "Babur defeated Ibrahim Lodi in the first battle of Panipat in which year ?",
   "options": {
    "A": "In 1526√",
    "B": "In 1512",
@@ -935,12 +908,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "math"
+   "reocr"
   ],
-  "images": [
-   "images/Forest-Guard-2021-Paper/q030.webp",
-   "images/Forest-Guard-2021-Paper/q030-1.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -1008,12 +978,12 @@
   "paper": "Paper",
   "q_no": 33,
   "context": null,
-  "question": "Where was the first cotton mill in India was established? L 1 k 1 k E 1",
+  "question": "Where was the first cotton mill in India was established? L 1 1 k E a",
   "options": {
    "A": "Delhi / f",
-   "B": "Mumbai / FT",
+   "B": "Mumbai / aTT",
    "C": "kolkata /",
-   "D": "Chennai / (aT"
+   "D": "Chennai / (GaT"
   },
   "answer": "B",
   "answer_text": null,
@@ -1027,11 +997,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "low_confidence"
+   "reocr"
   ],
-  "images": [
-   "images/Forest-Guard-2021-Paper/q033.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -1060,11 +1028,10 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "low_confidence"
+   "low_confidence",
+   "image_dropped_checked"
   ],
-  "images": [
-   "images/Forest-Guard-2021-Paper/q034.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -1105,10 +1072,10 @@
   "context": null,
   "question": "In which session of the Indian National Congress was the national song 'Vande Mataram' sung for the first time ?\n?",
   "options": {
-   "A": "kolkata, 1896 / T 1896√",
-   "B": "Mumai, 1889 / T 1889",
-   "C": "Lahor, 1909 / lT(T 1909",
-   "D": "Varanas,1905 / TT1905"
+   "A": "kolkata, 1896 / 1896√",
+   "B": "Mumbai, 1889 / T 1889",
+   "C": "Lahr, 1909 / TT 1909",
+   "D": "Varanas, 1905 / T 1905"
   },
   "answer": "A",
   "answer_text": null,
@@ -1122,11 +1089,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "math"
+   "reocr"
   ],
-  "images": [
-   "images/Forest-Guard-2021-Paper/q036.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -1184,11 +1149,10 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "low_confidence"
+   "low_confidence",
+   "image_dropped_checked"
   ],
-  "images": [
-   "images/Forest-Guard-2021-Paper/q038.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -1247,11 +1211,10 @@
   "subtopic": "",
   "flags": [
    "math",
-   "low_confidence"
+   "low_confidence",
+   "image_dropped_checked"
   ],
-  "images": [
-   "images/Forest-Guard-2021-Paper/q040.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -1354,10 +1317,10 @@
   "context": null,
   "question": "Nathu La Pass is situated in which state of India ? 2 0",
   "options": {
-   "A": "Assam /",
-   "B": "Sikkim / f",
-   "C": "Manipur /",
-   "D": "Mizoram / T"
+   "A": "Assam/",
+   "B": "Sikkim /",
+   "C": "Manipur / af",
+   "D": "Mizoram / fiT"
   },
   "answer": "B",
   "answer_text": null,
@@ -1371,11 +1334,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "low_confidence"
+   "reocr"
   ],
-  "images": [
-   "images/Forest-Guard-2021-Paper/q044.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -1385,12 +1346,12 @@
   "paper": "Paper",
   "q_no": 45,
   "context": null,
-  "question": "By which name the Brahmaputra enters into India ?",
+  "question": "By which name the Brahmaputra enters into India ? EG",
   "options": {
-   "A": "Mans /",
-   "B": "hansiri /",
-   "C": "Tsangpo / ETTT",
-   "D": "Dihang / f√"
+   "A": "Manas / G",
+   "B": "Dhansiri /",
+   "C": "Tsangpo / ETT",
+   "D": "Dihang /"
   },
   "answer": "D",
   "answer_text": null,
@@ -1404,12 +1365,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "math"
+   "reocr"
   ],
-  "images": [
-   "images/Forest-Guard-2021-Paper/q045.webp",
-   "images/Forest-Guard-2021-Paper/q045-1.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -1438,11 +1396,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "math"
+   "reocr"
   ],
-  "images": [
-   "images/Forest-Guard-2021-Paper/q046.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -1452,12 +1408,12 @@
   "paper": "Paper",
   "q_no": 47,
   "context": null,
-  "question": "Economic survey is published by _\nI 1",
+  "question": "Economic survey is published by _",
   "options": {
-   "A": "PlanninCmmissio/",
-   "B": "Govt ofIndia /GG ET",
-   "C": "Ministry of Finane /",
-   "D": "IndianStatisticalInstitute /"
+   "A": "Planningommission/",
+   "B": "Govt of India / G ET",
+   "C": "Ministry of Finance /",
+   "D": "Indian Statistical Institute /"
   },
   "answer": "C",
   "answer_text": null,
@@ -1471,12 +1427,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "low_confidence"
+   "reocr"
   ],
-  "images": [
-   "images/Forest-Guard-2021-Paper/q047.webp",
-   "images/Forest-Guard-2021-Paper/q047-1.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -1544,12 +1497,12 @@
   "paper": "Paper",
   "q_no": 50,
   "context": null,
-  "question": "By what name the river Brahmaputra is known in Tibet ? L O D GYE aG",
+  "question": "By what name the river Brahmaputra is known in Tibet ? G O D E N",
   "options": {
-   "A": "Lohit / c",
-   "B": "Subansiri / a",
-   "C": "Tsangpo / 5Tit√",
-   "D": "ihang / fT"
+   "A": "Lohit / (c",
+   "B": "Subansiri / xTa",
+   "C": "Tsangpo / T",
+   "D": "ihang / T"
   },
   "answer": "C",
   "answer_text": null,
@@ -1563,12 +1516,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "math",
-   "low_confidence"
+   "reocr"
   ],
-  "images": [
-   "images/Forest-Guard-2021-Paper/q050.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -1578,7 +1528,7 @@
   "paper": "Paper",
   "q_no": 51,
   "context": null,
-  "question": "In which year was the capital of Assam shifted from Shillong to Dispur ?",
+  "question": "In which year was the capital of Assam shifted from Shillong to Dispur? ayo by k zab ( k a ) 1",
   "options": {
    "A": "1972",
    "B": "1973√",
@@ -1597,12 +1547,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "math"
+   "reocr"
   ],
-  "images": [
-   "images/Forest-Guard-2021-Paper/q051.webp",
-   "images/Forest-Guard-2021-Paper/q051-1.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -1614,9 +1561,9 @@
   "context": null,
   "question": "Who was the first Mughal Emperor of India ?",
   "options": {
-   "A": "Aurangzeb / 3ax(",
+   "A": "Aurangzeb / 35",
    "B": "Akbar/",
-   "C": "Babar / T√",
+   "C": "Babar / T",
    "D": "Jahangir / 3TTS"
   },
   "answer": "C",
@@ -1631,11 +1578,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "math"
+   "reocr"
   ],
-  "images": [
-   "images/Forest-Guard-2021-Paper/q052.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -1693,11 +1638,10 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "low_confidence"
+   "low_confidence",
+   "image_dropped_checked"
   ],
-  "images": [
-   "images/Forest-Guard-2021-Paper/q054.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -1726,12 +1670,10 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "low_confidence"
+   "low_confidence",
+   "image_dropped_checked"
   ],
-  "images": [
-   "images/Forest-Guard-2021-Paper/q055.webp",
-   "images/Forest-Guard-2021-Paper/q055-1.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -1822,11 +1764,10 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "low_confidence"
+   "low_confidence",
+   "image_dropped_checked"
   ],
-  "images": [
-   "images/Forest-Guard-2021-Paper/q058.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -1929,10 +1870,10 @@
   "context": null,
   "question": "Which is the largest continent in the world ?",
   "options": {
-   "A": "sia / f√",
-   "B": "South America /",
+   "A": "Asa / af2T",
+   "B": "South America/",
    "C": "Africa /",
-   "D": "NorthAmerica /(a"
+   "D": "NorthAmerica /a"
   },
   "answer": "A",
   "answer_text": null,
@@ -1946,11 +1887,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "math"
+   "reocr"
   ],
-  "images": [
-   "images/Forest-Guard-2021-Paper/q062.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -2125,12 +2064,10 @@
   "subtopic": "",
   "flags": [
    "math",
-   "low_confidence"
+   "low_confidence",
+   "image_dropped_checked"
   ],
-  "images": [
-   "images/Forest-Guard-2021-Paper/q068.webp",
-   "images/Forest-Guard-2021-Paper/q068-1.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -2542,12 +2479,12 @@
   "paper": "Paper",
   "q_no": 81,
   "context": null,
-  "question": "Subtract 33 from 70. 330 and choose the correct answer from\nbelow:\n70. 330\t33\t4",
+  "question": "Subtract 33 from 70.330 and choose the correct answer from below:\n70.330 33\n(A) 37.33√",
   "options": {
-   "A": "37.33√",
-   "B": "33.003",
-   "C": "34. 330",
-   "D": "33. 033 Choose the missing term : A:"
+   "A": "33.003",
+   "B": "34.330",
+   "C": "33.033",
+   "D": "Choose the missing term :"
   },
   "answer": "A",
   "answer_text": null,
@@ -2561,11 +2498,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "math"
+   "reocr"
   ],
-  "images": [
-   "images/Forest-Guard-2021-Paper/q081.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -2693,11 +2628,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "math"
+   "reocr"
   ],
-  "images": [
-   "images/Forest-Guard-2021-Paper/q085.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -2890,11 +2823,9 @@
   "subtopic": "",
   "flags": [
    "question_short",
-   "math"
+   "reocr"
   ],
-  "images": [
-   "images/Forest-Guard-2021-Paper/q091.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -3061,12 +2992,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "math"
+   "reocr"
   ],
-  "images": [
-   "images/Forest-Guard-2021-Paper/q096.webp",
-   "images/Forest-Guard-2021-Paper/q096-1.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {

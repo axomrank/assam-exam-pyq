@@ -6,12 +6,12 @@
   "paper": "Question-Paper-Law-I-3-2024",
   "q_no": 1,
   "context": null,
-  "question": "With reference to Panchayats, which of the statements is/are correct?\n1. 50% of seats shall be reserved for the women of SC/ST categories.\n2. Gram Sabha is a body consisting of all persons living in the village.\n3. There will be a Panchayat Samiti at intermediate.",
+  "question": "With reference to Panchayats, which of the statements is/are correct?\n1. 50% of seats shall be reserved for the women of SC/ST categories.\n2. Gram Sabha is a body consisting of all persons living in the village.\n3. There will be a Panchayat Samiti atintermediate.\nSelect the correct answer using the\ncodes given below.",
   "options": {
-   "A": "Select the correct answer using the codes given below.",
-   "B": "1 only",
-   "C": "oth 2 and 3",
-   "D": "Both 1 and 2 3 only"
+   "A": "1 only",
+   "B": "Both 2 and 3",
+   "C": "Both 1 and 2",
+   "D": "3 only"
   },
   "answer": "D",
   "answer_text": null,
@@ -25,11 +25,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "match_unverified"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-Law-Assistant-2024-Question-Paper-Law-I-3-2024/q001.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -1107,7 +1105,7 @@
   "paper": "Question-Paper-Law-I-3-2024",
   "q_no": 41,
   "context": null,
-  "question": "Match List-I with List-II and select the correct answer using the codes given below the Lists :\nList-I:\n  a. Lis pendens\n  b. Part performance\n  c. Fraudulent transfer 3. Section 52\n  d. Sale : cpos\nList-II:\n  1. Section 53A\n  2Section 54\n  4. Section 53",
+  "question": "Match List-I with List-II and select the correct answer using the codes given below the Lists :\nList-I:\n  a. Lis pendens\n  b. Part performance\n  c. Fraudulent transfer\n  d. Sale\nList-II:\n  1. Section 53A\n  3. Section 52\n  4. Section 53\n  2Section 54",
   "options": {
    "A": "b c d 3 4 1 2",
    "B": "a b c d 4 3 2 1",
@@ -1344,8 +1342,13 @@
   "paper": "Question-Paper-Law-I-3-2024",
   "q_no": 50,
   "context": null,
-  "question": "As per the Occupational Safety, Health and Working Conditions\nCode, 2020, every occupier of factory who proposes to engage in hazardous process shall, before the commencement of the process inform to the Chief Inspector-cum- Facilitator about the nature and details of the process within the period of 30 days (B) 31 days 60 days)90 days",
-  "options": {},
+  "question": "As per the Occupational Safety, Health and Working Conditions\nCode, 2020, every occupier of factory who proposes to engage in hazardous process shall, before the commencement of the process inform to the Chief Inspector-cum- Facilitator about the nature and details of the process within the period of",
+  "options": {
+   "A": "30 days",
+   "B": "31 days",
+   "C": "60 days",
+   "D": "90 days"
+  },
   "answer": "A",
   "answer_text": null,
   "answer_note": null,
@@ -1358,11 +1361,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-Law-Assistant-2024-Question-Paper-Law-I-3-2024/q050.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -1372,8 +1373,13 @@
   "paper": "Question-Paper-Law-I-3-2024",
   "q_no": 51,
   "context": null,
-  "question": "If the employee is terminated or removed from the employment by the employer, the wage of that employee should be paid within from the day on which he was removed or terminated.\n(A) 7 days 15 days\n30 days 2 days",
-  "options": {},
+  "question": "If the employee is terminated or removed from the employment by the employer, the wage of that employee should be paid within from the day on which he was removed or terminated.",
+  "options": {
+   "A": "7 days",
+   "B": "15 days",
+   "C": "30 days",
+   "D": "2 days"
+  },
   "answer": "D",
   "answer_text": null,
   "answer_note": null,
@@ -1386,11 +1392,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-Law-Assistant-2024-Question-Paper-Law-I-3-2024/q051.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -2470,7 +2474,7 @@
   "paper": "Question-Paper-Law-I-3-2024",
   "q_no": 90,
   "context": null,
-  "question": "Match List-I with List-II and select the correct answer using the codes given below the Lists :\nList-I:\n  a. Settlement holder\n  b. Agriculture year\n  c. Land revenue\n  d. Land holder : cpos\nList-II:\n  1.Section 2(h)\n  2. Section 2(j)\n  3.Section 2(e)\n  4.Section 2(g)",
+  "question": "Match List-I with List-II and select the correct answer using the codes given below the Lists :\nList-I:\n  a. Settlement holder\n  b. Agriculture year\n  c. Land revenue\n  d. Land holder\nList-II:\n  1.Section 2(h)\n  2. Section 2(j)\n  3.Section 2(e)\n  4.Section 2(g)",
   "options": {
    "A": "a b c d 1 2 3 4",
    "B": "b c d 2 3 4 1",

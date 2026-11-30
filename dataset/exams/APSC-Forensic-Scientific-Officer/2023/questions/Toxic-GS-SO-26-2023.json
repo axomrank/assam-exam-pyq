@@ -2228,7 +2228,7 @@
   "question": "The number of lattice sites per unit cell of a face-centered cubic solid is",
   "options": {
    "A": "1",
-   "B": "",
+   "B": "2",
    "C": "3",
    "D": "4"
   },
@@ -2244,11 +2244,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-Forensic-Scientific-Officer-2023-Toxic-GS-SO-26-2023/q077.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -2555,10 +2553,10 @@
   "paper": "Toxic-GS-SO-26-2023",
   "q_no": 88,
   "context": null,
-  "question": "Match List-I with List-II :\nList-I:\n  a. Monoecious 1. Having only male or plants\n  b. Dioecious plants\n  c. Bisexual plants\nList-II:\n  female flower in one plant\n  2.Having both male and female reproductive structures in the same flower\n  3.Having both male and female flowers sepa-rately on the same plant\nSelect the correct answer using the codes given below. B",
+  "question": "Match List-I with List-II :\nList-I:\n  a. Monoecious plants\n  b. Dioecious plants\n  c. Bisexual plants\nList-II:\n  1. Having only male or female flower in one plant\n  2.Having both male and female reproductive structures in the same flower\n  3.Having both male and female flowers sepa-rately on the same plant\nSelect the correct answer using the codes given below.",
   "options": {
    "A": "a-1, b-2, c-3",
-   "B": "a-2, b-1, c-3",
+   "B": "a-2, b-1, C-3",
    "C": "a-3, b-2, c-1",
    "D": "a-3, b-1, c-2"
   },
@@ -2575,11 +2573,9 @@
   "subtopic": "",
   "match": true,
   "flags": [
-   "match_unverified"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-Forensic-Scientific-Officer-2023-Toxic-GS-SO-26-2023/q088.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -2618,8 +2614,13 @@
   "paper": "Toxic-GS-SO-26-2023",
   "q_no": 90,
   "context": null,
-  "question": "The DNA of a bacterium is 2·2 m long. If the pitch of DNA is 3·4 nm, the number of base pairs present in the DNA is\nA) 6×10 9$ 6'6×109 6.6×108 6.6×1010",
-  "options": {},
+  "question": "The DNA of a bacterium is 2·2 m long. If the pitch of DNA is 3·4 nm, the number of base pairs present in the DNA is",
+  "options": {
+   "A": "6×109",
+   "B": "6·6×109",
+   "C": "6.6×108",
+   "D": "6.6×1010"
+  },
   "answer": "B",
   "answer_text": null,
   "answer_note": null,
@@ -2632,12 +2633,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete",
-   "symbols"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-Forensic-Scientific-Officer-2023-Toxic-GS-SO-26-2023/q090.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {

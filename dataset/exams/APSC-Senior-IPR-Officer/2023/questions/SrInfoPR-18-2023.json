@@ -6,9 +6,9 @@
   "paper": "SrInfoPR-18-2023",
   "q_no": 1,
   "context": null,
-  "question": "Match the Authors (List-I) with their Books (List—II) and select the correct answer using the codes given below : List-I List—ⅡI\na. Sumit Sarkar Subaltern Studies, I-IV\nb. Ranajit Guha 2. Private Investment in India, 1900-1939\nC. A. K. Bagchi 3. Gandhi and His Critics\nd. B. R. Nanda 4.9 Modern India, 18851947\nCodes :",
+  "question": "Match the Authors (List-I) with their Books (List—II) and select the correct answer using the codes given below :\nList-I List—II:\n  a. Sumit Sarkar Studies, I-IV\n  b. Ranajit Guha Investment in India, 1900-1939\n  C. A. K. Bagchi His Critics\n  d. B. R. Nanda 18851947\nList-II:\n  1. Subaltern\n  2. Private\n  3. Gandhi and\n  4. Modern India,\nCodes :",
   "options": {
-   "A": "a-1, b-2, c-3, d-4",
+   "A": "a-1, b-2, C-3, d-4",
    "B": "a-4, b-1, c-2, d-3",
    "C": "a-4, b-3, c-2, d-1",
    "D": "a-2, b-3, c-4, d-1"
@@ -25,12 +25,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "symbols",
-   "match_unverified"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-Senior-IPR-Officer-2023-SrInfoPR-18-2023/q001.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -88,11 +85,10 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "low_confidence"
+   "low_confidence",
+   "image_dropped_checked"
   ],
-  "images": [
-   "images/APSC-Senior-IPR-Officer-2023-SrInfoPR-18-2023/q003.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -247,12 +243,12 @@
   "paper": "SrInfoPR-18-2023",
   "q_no": 9,
   "context": null,
-  "question": "Who is calling you? (Active Voice)",
+  "question": "Who is calling you? (Active Voice)\nChoose the correct Passive Voice from the following.",
   "options": {
-   "A": "Choose the correct Passive Voice from the following.",
-   "B": "You are being called by who?",
-   "C": "By whom are you being called?",
-   "D": "By whom you are being called? Whose call you are being called?"
+   "A": "You are being called by who?",
+   "B": "By whom are you being called?",
+   "C": "By whom you are being called?",
+   "D": "Whose call you are being called?"
   },
   "answer": "B",
   "answer_text": null,
@@ -266,11 +262,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "match_unverified"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-Senior-IPR-Officer-2023-SrInfoPR-18-2023/q009.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -1003,8 +997,13 @@
   "paper": "SrInfoPR-18-2023",
   "q_no": 35,
   "context": null,
-  "question": "The Right to Information Act, 2005 replaced which Act? The Information Technology Act, 2000\n(B) The Freedom of Information Act, 2002\n(C) The Delimitation Act, 2002\n(D) None of the above",
-  "options": {},
+  "question": "The Right to Information Act, 2005 replaced which Act?",
+  "options": {
+   "A": "The Information Technology Act, 2000",
+   "B": "The Freedom of Information Act, 2002",
+   "C": "The Delimitation Act, 2002",
+   "D": "None of the above"
+  },
   "answer": "B",
   "answer_text": null,
   "answer_note": null,
@@ -1017,11 +1016,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-Senior-IPR-Officer-2023-SrInfoPR-18-2023/q035.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -1349,12 +1346,12 @@
   "paper": "SrInfoPR-18-2023",
   "q_no": 47,
   "context": null,
-  "question": "Match the Assamese Books (List—I) with the Writers (List—II) and select the correct answer using the codes given below : List-I List-II\na. Moro Eta 1. Mrinal Kalita Sapon Ase\nb. Makam : 2. Rita Chowdhury\nc. Bakul Phular 3.\" Dr. Rubul Mout Dore\nd. Maharathi 4.5 Chandra Prasad Saikia\nCodes :",
+  "question": "Match the Assamese Books (List—I) with the Writers (List—II) and select the correct answer using the codes given below :\nList-I List-II:\n  a. Moro Eta Sapon Ase\n  b. Makam\n  C. Bakul Phular Dore\n  d. Maharathi Saikia\nList-II:\n  1. Mrinal Kalita\n  2. Rita Chowdhury\n  3. Dr. Rubul Mout\n  4. Chandra Prasad\nCodes :",
   "options": {
    "A": "a-3, b-2, c-1, d-4",
    "B": "a-1, b-2, c-3, d-4",
    "C": "a-4, b-3, c-2, d-1",
-   "D": "a-3, b-1, c-4, d-2"
+   "D": "a-3, b-1, C-4, d-2"
   },
   "answer": "A",
   "answer_text": null,
@@ -1368,11 +1365,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "match_unverified"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-Senior-IPR-Officer-2023-SrInfoPR-18-2023/q047.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -2585,12 +2580,12 @@
   "paper": "SrInfoPR-18-2023",
   "q_no": 89,
   "context": null,
-  "question": "With reference to Vande Bharat Express' train, consider the following statements and select the correct one(s) using the codes given below : Assam's first Vande Bharat Express' train was inaugurated by the Prime Minister on 29th May, 2023.\n(ii) The train connects Guwahati with New Jalpaiguri.\n(iii) The travel time between Guwahati and New Jalpaiguri is 3 hours 30 minutes.\nCodes :\n()(i) and (ii)\n() and (ii)\n(ii) only\n(ii) and (iii)\n15 [ P.T.O. 90. Constitution(List—I)\nbelow : List-I\na. Article 123\nb. Article 75(3)\nc. Article 74(2)\nd. Article 103\nCodes :\n(A) a b 2 3\n(B) a b 1 2\n) a b 4 3\n(D)a b 3 1 Match the Articles of the Indian with the Subjects (List-II) and select the correct answer using the codes given List—II\n1. Power vested in the President to promulgate an ordinance during recess of the Parliament\n2. The Council of Ministers \"shall be collectively responsible to the House of the People\"\n3. The President shall, in the exercise of his functions, act in accordance with the advice rendered by the Council of Ministers\" 4.Disqualifications and advice by the Election Commission",
+  "question": "With reference to Vande Bharat Express' train, consider the following statements and select the correct one(s) using the codes given below :\n(i) Assam's first Vande Bharat Express' train was inaugurated by the Prime Minister on 29th May, 2023.\n(ii) The train connects Guwahati with New Jalpaiguri.\n(iii) The travel time between Guwahati and New Jalpaiguri is 3 hours 30 minutes.\nCodes :",
   "options": {
-   "A": "c d 4 1",
-   "B": "c d 3 4",
-   "C": "c d 2 1",
-   "D": "c d 2 4"
+   "A": "(i) and (ii)",
+   "B": "i) and (ii)",
+   "C": "ii) only",
+   "D": "ii) and (ii)"
   },
   "answer": "B",
   "answer_text": null,
@@ -2604,12 +2599,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "match_unverified"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-Senior-IPR-Officer-2023-SrInfoPR-18-2023/q089.webp",
-   "images/APSC-Senior-IPR-Officer-2023-SrInfoPR-18-2023/q089-1.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {

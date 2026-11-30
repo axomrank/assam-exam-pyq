@@ -328,8 +328,8 @@
   "question": "A computer's word length is 32 bits. How many bytes does one word contain?",
   "options": {
    "A": "2",
-   "B": "",
-   "C": "",
+   "B": "4",
+   "C": "8",
    "D": "3"
   },
   "answer": "B",
@@ -344,12 +344,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete",
-   "options_repeat"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-Forest-Ranger-2025-Forest-Ranger-Comp-App-Sci-QP-22-2025/q012.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -475,8 +472,13 @@
   "paper": "Forest-Ranger-Comp-App-Sci-QP-22-2025",
   "q_no": 17,
   "context": null,
-  "question": "A 32-bit machine can address at most how many memory locations?\n(A) 216\n)264\n(D) 28",
-  "options": {},
+  "question": "A 32-bit machine can address at most how many memory locations?",
+  "options": {
+   "A": "216",
+   "B": "232",
+   "C": "264",
+   "D": "28"
+  },
   "answer": "B",
   "answer_text": null,
   "answer_note": null,
@@ -489,11 +491,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-Forest-Ranger-2025-Forest-Ranger-Comp-App-Sci-QP-22-2025/q017.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -764,12 +764,12 @@
   "paper": "Forest-Ranger-Comp-App-Sci-QP-22-2025",
   "q_no": 27,
   "context": null,
-  "question": "Which protocol automatically assigns IP addresses to devices on a network?\n(A) DNS DHCP\n(C) SNMP ARP\n28. Which of the following ISO/OSI models ensures error detection and correction in data transmission? Physical layer Data link layer Transport layer Network layer\n29. Which access method is used by Ethernet(802.3)?\n(A) CSMA/CD",
+  "question": "Which protocol automatically assigns IP addresses to devices on a network?",
   "options": {
-   "A": "ALOHA",
-   "B": "Token ring",
-   "C": "Slotted ALOHA",
-   "D": "5 [ P.T.O."
+   "A": "DNS",
+   "B": "HCP",
+   "C": "SNMP",
+   "D": "ARP"
   },
   "answer": "B",
   "answer_text": null,
@@ -783,11 +783,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "match_unverified"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-Forest-Ranger-2025-Forest-Ranger-Comp-App-Sci-QP-22-2025/q027.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -1282,11 +1280,10 @@
   "subtopic": "",
   "flags": [
    "symbols",
-   "low_confidence"
+   "low_confidence",
+   "image_dropped_checked"
   ],
-  "images": [
-   "images/APSC-Forest-Ranger-2025-Forest-Ranger-Comp-App-Sci-QP-22-2025/q044.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -1682,8 +1679,13 @@
   "paper": "Forest-Ranger-Comp-App-Sci-QP-22-2025",
   "q_no": 58,
   "context": null,
-  "question": "In a doubly linked list, each node stores only data data + next pointer data + 2 pointers ()data + child pointer",
-  "options": {},
+  "question": "In a doubly linked list, each node stores",
+  "options": {
+   "A": "only data",
+   "B": "data + next pointer",
+   "C": "data + 2 pointers",
+   "D": "data + child pointer"
+  },
   "answer": "C",
   "answer_text": null,
   "answer_note": null,
@@ -1696,11 +1698,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-Forest-Ranger-2025-Forest-Ranger-Comp-App-Sci-QP-22-2025/q058.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -2497,10 +2497,10 @@
   "paper": "Forest-Ranger-Comp-App-Sci-QP-22-2025",
   "q_no": 86,
   "context": null,
-  "question": "Find the output of the following C code :",
+  "question": "Find the output of the following C code : # include <stdio.h> int main() { int num [26], temp; num[0] = 100; num [25] = 200; temp = num[25]; num [25] = num [0]; num [0] = temp; printf (\"%d, %d\\n\", num[0], num [25]); return 0 }",
   "options": {
-   "A": "# include <stdio.h> int main() { int num [26], temp; num[0] = 100; num[25] = 200; temp = num[25]; num [25] = num [0]; num [0] = temp; printf (\"%d, %d\\n\", num[0], num [25]); return 0 ~",
-   "B": "200,100 0,25",
+   "A": "200, 100",
+   "B": "0,25",
    "C": "100, 200",
    "D": "0,0"
   },
@@ -2516,13 +2516,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "symbols",
-   "possibly_merged",
-   "math"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-Forest-Ranger-2025-Forest-Ranger-Comp-App-Sci-QP-22-2025/q086.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -2628,8 +2624,13 @@
   "paper": "Forest-Ranger-Comp-App-Sci-QP-22-2025",
   "q_no": 90,
   "context": null,
-  "question": "How many 128×8 memory chips are needed to provide a memory capacity of 4096 × 16?\n(A) 64\n) 32\n(D) 8",
-  "options": {},
+  "question": "How many 128×8 memory chips are needed to provide a memory capacity of 4096 × 16?",
+  "options": {
+   "A": "64",
+   "B": "128",
+   "C": "32",
+   "D": "8"
+  },
   "answer": "A",
   "answer_text": null,
   "answer_note": null,
@@ -2642,11 +2643,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-Forest-Ranger-2025-Forest-Ranger-Comp-App-Sci-QP-22-2025/q090.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -2675,11 +2674,10 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "question_short"
+   "question_short",
+   "image_dropped_checked"
   ],
-  "images": [
-   "images/APSC-Forest-Ranger-2025-Forest-Ranger-Comp-App-Sci-QP-22-2025/q091.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {

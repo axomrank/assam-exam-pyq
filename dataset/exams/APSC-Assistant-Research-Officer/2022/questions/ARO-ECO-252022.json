@@ -1527,7 +1527,7 @@
   "paper": "ARO-ECO-252022",
   "q_no": 53,
   "context": null,
-  "question": "Match List—I with List—II and select the correct answer using the codes given below the Lists :\nList-I:\n  a. Offer curve\n  b. Laffer curve\n  c. Lorenz curve\n  d. Kinked demand 4. Inequalities curve\nList-II:\n  1. Public revenue\n  2. Sticky price\n  3. Reciprocal demand\nCodes :",
+  "question": "Match List—I with List—II and select the correct answer using the codes given below the Lists :\nList-I:\n  a. Offer curve\n  b. Laffer curve\n  c. Lorenz curve\n  d. Kinked demand\nList-II:\n  1. Public revenue\n  2. Sticky price\n  3. Reciprocal demand\n  4. Inequalities curve\nCodes :",
   "options": {
    "A": "a b c d 3 1 4 2",
    "B": "b c d 1 3 4 2",
@@ -1547,11 +1547,9 @@
   "subtopic": "",
   "match": true,
   "flags": [
-   "match_unverified"
+   "image_dropped_checked"
   ],
-  "images": [
-   "images/APSC-Assistant-Research-Officer-2022-ARO-ECO-252022/q053.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -2794,12 +2792,12 @@
   "paper": "ARO-ECO-252022",
   "q_no": 96,
   "context": null,
-  "question": "A uniform die is thrown at random. What is the probability that the number on it is greater than 4?",
+  "question": "A uniform die is thrown at random. What is the probability that the number on it is greater than 4? 1",
   "options": {
-   "A": "6",
-   "B": "$\\frac { 3 }$",
-   "C": "",
-   "D": "213"
+   "A": "6 1",
+   "B": "3 1",
+   "C": "12",
+   "D": "2 3"
   },
   "answer": "B",
   "answer_text": null,
@@ -2813,12 +2811,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete",
-   "symbols"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-Assistant-Research-Officer-2022-ARO-ECO-252022/q096.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {

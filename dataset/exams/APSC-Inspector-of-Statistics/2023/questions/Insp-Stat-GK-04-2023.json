@@ -474,12 +474,12 @@
   "paper": "Insp-Stat-GK-04-2023",
   "q_no": 17,
   "context": null,
-  "question": "In a recently signed agreement, Australia and India are about to set up a 'Green Hydrogen Task Force'which",
+  "question": "In a recently signed agreement, Australia and India are about to set up a 'Green Hydrogen Task Force'which\n(i) will comprise Australian and Indian experts in renewable hydrogen sector\n(ii) will report to the UN for enhancing global collaboration on hydrogen fuel\n(iii) will develop an action plan to phase out fossil fuel by hydrogen fuel within ten years\n(iv) will explore all possible joint ventures commercialize hydrogen fuel globally\nSelect the correct answer using the\ncodes given below.",
   "options": {
-   "A": "i) will comprise Australian and Indian experts in renewable hydrogen sector",
-   "B": "ii) will report to the UN for enhancing global collaboration on hydrogen fuel",
-   "C": "iii) will develop an action plan to phase out fossil fuel by hydrogen fuel within ten years",
-   "D": "iv will explore all possible joint ventures to commercialize hydrogen fuel globally Select the correct answer using the codes given below. Only (i) is correct Only (i) and (ii) are correct Only (i), (i) and (ii) are correct Only (iv) is correct"
+   "A": "Only (i) is correct",
+   "B": "Only (i) and (ii) are correct",
+   "C": "Only (i), (ii) and (iii) are correct",
+   "D": "Only (iv) is correct"
   },
   "answer": "A",
   "answer_text": null,
@@ -493,12 +493,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "possibly_merged",
-   "match_unverified"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-Inspector-of-Statistics-2023-Insp-Stat-GK-04-2023/q017.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {

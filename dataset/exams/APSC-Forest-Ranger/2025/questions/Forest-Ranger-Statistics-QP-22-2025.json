@@ -143,11 +143,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "math"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-Forest-Ranger-2025-Forest-Ranger-Statistics-QP-22-2025/q005.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -157,12 +155,12 @@
   "paper": "Forest-Ranger-Statistics-QP-22-2025",
   "q_no": 6,
   "context": null,
-  "question": "If Md denotes the median of a distribution and Qi, D and P; denote the ith quartile, ith decile and ith percentile of the distribution respectively, then which of the following relationships among them is not true?",
+  "question": "If Md denotes the median of a distribution and Qi, D, and P; denote the ith quartile, ith decile and ith percentile of the distribution respectively, then which of the following relationships among them is not true?",
   "options": {
    "A": "M = Q2 = 5 = P50",
    "B": "M = Q2 = 5 ≥ P60",
-   "C": "Md ≤ Q3 ≤ D8 ≤ P90",
-   "D": "M ≥ Q1 ≥ D2 = P20"
+   "C": "Ma ≤ Q3 ≤ D8 ≤ P90",
+   "D": "Ma ≥ Q1 ≥ D2 = P20"
   },
   "answer": "B",
   "answer_text": null,
@@ -176,11 +174,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "math"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-Forest-Ranger-2025-Forest-Ranger-Statistics-QP-22-2025/q006.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -283,12 +279,12 @@
   "paper": "Forest-Ranger-Statistics-QP-22-2025",
   "q_no": 10,
   "context": null,
-  "question": "If n1 and n2 are the sizes and G1 and G2 are the geometric means of two series respectively, then the geometric mean of the combined series is given by",
+  "question": "If n1 and n2 are the sizes and G1 and G2 are the geometric means of two series respectively, then the geometric mean of the combined series is given by 1",
   "options": {
-   "A": "$n_{1}}+n{2}$ antilog (n1 log G1 + n2 log G2)",
-   "B": "$n_{1 }+n_}$ 1 log G1 + 1 -log G2 antilog n1 n 1 -log G1 + -log G2",
-   "C": "antilog n1$ $n_}$ $n{1}+_$ n1 log G1 +n_2 log G2",
-   "D": "antilog $n_{1} +n{}$"
+   "A": "$n_{1+n_{}$ antilog (n1 log G1 + n2 log G2) 1",
+   "B": "$n{1+n_{$ 1 log G1 + antilog n$ n 1 log G1 + log G2 1",
+   "C": "antilog n1$ n$ $n_{1}+n_{}$ n1 log G1 +n2 log G2",
+   "D": "antilog $n_{1} +n_{}$"
   },
   "answer": "D",
   "answer_text": null,
@@ -302,12 +298,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "symbols",
-   "low_confidence"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-Forest-Ranger-2025-Forest-Ranger-Statistics-QP-22-2025/q010.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -433,11 +426,11 @@
   "paper": "Forest-Ranger-Statistics-QP-22-2025",
   "q_no": 15,
   "context": null,
-  "question": "If A and B are events with P(A)= 3 12 and P(AB)= 1 P(B)= then P(AB) is equal to",
+  "question": "If A and B are events with P(A)= 8 1 1 P(B)= and P(AB)= 14 then 2 P(AB) is equal to 1",
   "options": {
-   "A": "|∞",
-   "B": "L0 |∞",
-   "C": "15",
+   "A": "8 5",
+   "B": "8 8",
+   "C": "15 3",
    "D": "8"
   },
   "answer": "D",
@@ -452,12 +445,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "symbols",
-   "math"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-Forest-Ranger-2025-Forest-Ranger-Statistics-QP-22-2025/q015.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -467,8 +457,13 @@
   "paper": "Forest-Ranger-Statistics-QP-22-2025",
   "q_no": 16,
   "context": null,
-  "question": "If A1, A2, A3 and A4 are four events defined on the same sample space so that P(Ai)>0;i=1,2,3,4,then the total number of conditions for their mutual independence is\n(A) 11\n) 8\n(D)6",
-  "options": {},
+  "question": "If A1, A2, A3 and A4 are four events defined on the same sample space so that P(A)>0; i=1,2,3,4, then the total number of conditions for their mutual independence is",
+  "options": {
+   "A": "11",
+   "B": "B10",
+   "C": "8",
+   "D": "6"
+  },
   "answer": "A",
   "answer_text": null,
   "answer_note": null,
@@ -481,12 +476,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete",
-   "math"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-Forest-Ranger-2025-Forest-Ranger-Statistics-QP-22-2025/q016.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -771,10 +763,10 @@
   "paper": "Forest-Ranger-Statistics-QP-22-2025",
   "q_no": 26,
   "context": null,
-  "question": "The joint probability mass function of two-dimensional random variable (X,Y) is x→ -1 0 1 ↑A 1 1 -1 0 6 6 1 1 0 0 6 6 1 1 0 6 6\nThe value of the conditional probability P(X= 0/Y=1) is I",
+  "question": "The joint probability mass function of two-dimensional random variable (X,Y) is X → -1 0 1 ↑A 1 1 -1 0 6 6 1 1 0 0 6 6 1 1 1 0 6 6\nThe value of the conditional probability P(X= 0/Y=1) is I",
   "options": {
-   "A": "",
-   "B": "6",
+   "A": "3 1",
+   "B": "6 1",
    "C": "2",
    "D": "None of the above"
   },
@@ -790,13 +782,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete",
-   "symbols",
-   "math"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-Forest-Ranger-2025-Forest-Ranger-Statistics-QP-22-2025/q026.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -960,8 +948,13 @@
   "paper": "Forest-Ranger-Statistics-QP-22-2025",
   "q_no": 32,
   "context": null,
-  "question": "The coefficient of variation of Poisson distribution with mean 4 is\n(A) 10\n) 50\n(D) 2",
-  "options": {},
+  "question": "The coefficient of variation of Poisson distribution with mean 4 is",
+  "options": {
+   "A": "10",
+   "B": "20",
+   "C": "50 1",
+   "D": "12"
+  },
   "answer": "C",
   "answer_text": null,
   "answer_note": null,
@@ -974,11 +967,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-Forest-Ranger-2025-Forest-Ranger-Statistics-QP-22-2025/q032.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -1233,10 +1224,10 @@
   "paper": "Forest-Ranger-Statistics-QP-22-2025",
   "q_no": 41,
   "context": null,
-  "question": "Given the expected values for variables X and Y as E(X)=2,E(Y)=3,E(X2)=10, $E(Y^{2)=20,E(XY}=16\nWhich of the following is correct?",
+  "question": "Given the expected values for variables X and Y as E(X)=2,E(Y)=3,E(X{2)=10, $E(Y^{2)=20,E(XY}=16\nWhich of the following is correct?",
   "options": {
    "A": "Correlation coefficient is positive",
-   "B": "orrelation coefficientis negative",
+   "B": "Correlation coefficientis negative",
    "C": "Correlation coefficient is zero",
    "D": "None of the above"
   },
@@ -1252,12 +1243,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "symbols",
-   "math"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-Forest-Ranger-2025-Forest-Ranger-Statistics-QP-22-2025/q041.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -1393,8 +1381,13 @@
   "paper": "Forest-Ranger-Statistics-QP-22-2025",
   "q_no": 46,
   "context": null,
-  "question": "Let T1 be the minimum variance unbiased estimator (MVUE) of γ(θ) and let T2 be any unbiased estimator of γ(θ). If the correlation coefficient between T1 and T2 is 0·25, then the efficiency of T2 with respect to T1 is\n(A) 0.0625 0·0525 ) 2.5 25",
-  "options": {},
+  "question": "Let T1 be the minimum variance unbiased estimator (MVUE) of γ(θ) and let T2 be any unbiased estimator of γ(θ). If the correlation coefficient between T1 and T2 is 0·25, then the efficiency of T2 with respect to T1 is",
+  "options": {
+   "A": "0·0625",
+   "B": "0·0525",
+   "C": "2.5",
+   "D": "25"
+  },
   "answer": "A",
   "answer_text": null,
   "answer_note": null,
@@ -1407,11 +1400,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-Forest-Ranger-2025-Forest-Ranger-Statistics-QP-22-2025/q046.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -1686,11 +1677,10 @@
   "flags": [
    "symbols",
    "math",
-   "low_confidence"
+   "low_confidence",
+   "image_dropped_checked"
   ],
-  "images": [
-   "images/APSC-Forest-Ranger-2025-Forest-Ranger-Statistics-QP-22-2025/q055.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -1760,11 +1750,11 @@
   "paper": "Forest-Ranger-Statistics-QP-22-2025",
   "q_no": 58,
   "context": null,
-  "question": "If the demand (d) is a function of price (p), i.e., d= f(p), then as a rule",
+  "question": "If the demand (d) is a function of price (p), i.e., d= f (p), then as a rule",
   "options": {
-   "A": "′p)= 0",
+   "A": "p)= 0",
    "B": "f (p)>0",
-   "C": "f ′(p)<0",
+   "C": "′(p)<0",
    "D": "None of the above"
   },
   "answer": "C",
@@ -1779,13 +1769,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "symbols",
-   "math",
-   "low_confidence"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-Forest-Ranger-2025-Forest-Ranger-Statistics-QP-22-2025/q058.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -1919,9 +1905,9 @@
   "context": null,
   "question": "The relation between coefficient of association Q and the coefficient of colligation Y is",
   "options": {
-   "A": "=0(0) Y $1 +y^{}$",
-   "B": "=0(8) Y 1+2y^{2$",
-   "C": "Q= 2Y $1 +yY$",
+   "A": "=0(∀ Y $z\\}$",
+   "B": "Q= Y 1+2y^{2$",
+   "C": "=0() 2Y",
    "D": "Q= 2Y 1+2Y^{2$"
   },
   "answer": "C",
@@ -1936,13 +1922,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "symbols",
-   "math",
-   "low_confidence"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-Forest-Ranger-2025-Forest-Ranger-Statistics-QP-22-2025/q063.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -1952,12 +1934,12 @@
   "paper": "Forest-Ranger-Statistics-QP-22-2025",
   "q_no": 64,
   "context": null,
-  "question": "The relation between the central mortality rate mx and force of mortality μx is given by",
+  "question": "The relation between the central mortality rate mx and force of mortality μx is given by 1",
   "options": {
-   "A": "mx = 12 μx+1 1 (μ+μ+1)",
-   "B": "mx =$ 2",
-   "C": "m = μ+1",
-   "D": "m = μx+1$ 1"
+   "A": "mx μx+1 2 1",
+   "B": "mx (μ+μ+1) 2",
+   "C": "m=μ+1",
+   "D": "= μx+1$ 1 2"
   },
   "answer": "D",
   "answer_text": null,
@@ -1971,13 +1953,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "symbols",
-   "math",
-   "low_confidence"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-Forest-Ranger-2025-Forest-Ranger-Statistics-QP-22-2025/q064.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -2016,12 +1994,12 @@
   "paper": "Forest-Ranger-Statistics-QP-22-2025",
   "q_no": 66,
   "context": null,
-  "question": "If r is the correlation coefficient and 2 are x y the variances of X and Y respectively, then the angle between two lines of regression is given by",
+  "question": "If r is the correlation coefficient between X and Y and 2 and σ 2 are x y the variances of X and Y respectively, then the angle between two lines of regression is given by",
   "options": {
-   "A": "θ= tan-1 1-r2$ xy |r| 2 2 $r^{2}-$ σxy",
-   "B": "Bθ=tan |r1 $orx}$ $+o{y}$ $1-r{2$ $orax}$ 2 2",
-   "C": "θ=tan y $r^{2$ σxy $1-r{2$ $orx$ 2 + 2",
-   "D": "θ= tan-1 y |r| σy"
+   "A": "θ= tan −1 $1-r{2$ σx |r| 2 +σ 2 6 x y -1 $r2$ σxy",
+   "B": "θ= tan |rl 2 +σ 2 b x y 2 + 2 -1 $1-r{2$ b x σ y",
+   "C": "θ= tan $r{2 $ σx 2 +σ 2",
+   "D": "θ=tan x h |rl σxy"
   },
   "answer": "A",
   "answer_text": null,
@@ -2035,13 +2013,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "symbols",
-   "math",
-   "low_confidence"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-Forest-Ranger-2025-Forest-Ranger-Statistics-QP-22-2025/q066.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -2190,11 +2164,10 @@
   "flags": [
    "symbols",
    "math",
-   "low_confidence"
+   "low_confidence",
+   "image_dropped_checked"
   ],
-  "images": [
-   "images/APSC-Forest-Ranger-2025-Forest-Ranger-Statistics-QP-22-2025/q071.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -2312,11 +2285,10 @@
   "flags": [
    "symbols",
    "math",
-   "low_confidence"
+   "low_confidence",
+   "image_dropped_checked"
   ],
-  "images": [
-   "images/APSC-Forest-Ranger-2025-Forest-Ranger-Statistics-QP-22-2025/q075.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -2575,7 +2547,7 @@
   "paper": "Forest-Ranger-Statistics-QP-22-2025",
   "q_no": 84,
   "context": null,
-  "question": "To test H0:μ= μ0 against H1: μ >μ0, the test is known as",
+  "question": "To test H0: μ= µo against H1: µ >μ0, the test is known as",
   "options": {
    "A": "right-tailed test",
    "B": "left-tailed test",
@@ -2594,11 +2566,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "math"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-Forest-Ranger-2025-Forest-Ranger-Statistics-QP-22-2025/q084.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -2608,11 +2578,11 @@
   "paper": "Forest-Ranger-Statistics-QP-22-2025",
   "q_no": 85,
   "context": null,
-  "question": "Supposing that, in cluster sampling, s2 represents the variance within the clusters and S2 between clusters, then the relation between and S2 is given by",
+  "question": "Supposing that, in cluster sampling, represents the variance within w the clusters and $\\fra }$ between clusters, then the relation between and is given by w",
   "options": {
-   "A": "w = $\\frac }$",
-   "B": "$≥$S\\r }$",
-   "C": "S2 , ≤ S}$",
+   "A": "w",
+   "B": "$≥$\\\\ra }$ w",
+   "C": ",≤ S\\ra}$",
    "D": "None of the above"
   },
   "answer": "C",
@@ -2627,12 +2597,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "symbols",
-   "math"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-Forest-Ranger-2025-Forest-Ranger-Statistics-QP-22-2025/q085.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -2642,12 +2609,12 @@
   "paper": "Forest-Ranger-Statistics-QP-22-2025",
   "q_no": 86,
   "context": null,
-  "question": "Let x1,X2,.,Xn be a random sample of size n from a Bernoulli population px(1- p)n-x. A sufficient statistic for p is",
+  "question": "Let x1,x2,, Xn be a random sample of size n from a Bernoulli population px(1- p)n- . A sufficient statistic for p is",
   "options": {
    "A": "πxi",
-   "B": "πx^{}$",
-   "C": "max(x1,x2,.,xn)",
-   "D": "∑i"
+   "B": "πx",
+   "C": "max(x1,x2,., xn)",
+   "D": "∑xi"
   },
   "answer": "D",
   "answer_text": null,
@@ -2661,12 +2628,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "symbols",
-   "math"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-Forest-Ranger-2025-Forest-Ranger-Statistics-QP-22-2025/q086.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -2736,12 +2700,12 @@
   "paper": "Forest-Ranger-Statistics-QP-22-2025",
   "q_no": 89,
   "context": null,
-  "question": "The mean of F-distribution with n1 and n2 degrees of freedom (n2 ≥ 3) is given by n{ $n_{2}$",
+  "question": "The mean of F-distribution with n1 and n2 degrees of freedom (n2 ≥ 3) is given by n1 n}$",
   "options": {
-   "A": "$_{1}$ n1$",
-   "B": "$_{1}2}$ $n}$",
-   "C": "$n_{ 2$",
-   "D": "$n_{2$"
+   "A": "$n_1-2 n$",
+   "B": "$n_{1}$ $n2}$",
+   "C": "$n_{2-$",
+   "D": "$n_{$"
   },
   "answer": "D",
   "answer_text": null,
@@ -2755,12 +2719,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "symbols",
-   "low_confidence"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-Forest-Ranger-2025-Forest-Ranger-Statistics-QP-22-2025/q089.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -2799,10 +2760,10 @@
   "paper": "Forest-Ranger-Statistics-QP-22-2025",
   "q_no": 91,
   "context": null,
-  "question": "Twenty-five books are placed at\nrandom in a bookshelf. The\nprobability that a particular pair of\nbooks shall be always together is",
+  "question": "Twenty-five books are placed at random in a bookshelf. The probability that a particular pair of books shall be always together is 1",
   "options": {
-   "A": "5",
-   "B": "25",
+   "A": "5 1",
+   "B": "25 2",
    "C": "25",
    "D": "None of the above"
   },
@@ -2818,11 +2779,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_repeat"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-Forest-Ranger-2025-Forest-Ranger-Statistics-QP-22-2025/q091.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -2863,10 +2822,10 @@
   "paper": "Forest-Ranger-Statistics-QP-22-2025",
   "q_no": 93,
   "context": null,
-  "question": "If x =rcosθ and y=rsinθ, then the Jacobian | J| of x and y with respect to r and θ is given by",
+  "question": "If x=rcosθ and y=rsinθ, then the Jacobian |J | of x and y with respect to r and θ is given by",
   "options": {
-   "A": "1 (V)",
-   "B": "B1",
+   "A": "r",
+   "B": "1",
    "C": "θ",
    "D": "0"
   },
@@ -2882,11 +2841,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "math"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-Forest-Ranger-2025-Forest-Ranger-Statistics-QP-22-2025/q093.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -2956,12 +2913,12 @@
   "paper": "Forest-Ranger-Statistics-QP-22-2025",
   "q_no": 96,
   "context": null,
-  "question": "The test for testing the null hypothesis H0:θ=θ0 against the alternative H1 :θ=θ1 is said to be unbiased if",
+  "question": "The test for testing the null hypothesis H0 :θ=θ0 against the alternative H1:θ=θ1 is said to be unbiased if",
   "options": {
    "A": "the size of the test exceeds the power of the test",
    "B": "the size of the test exceeds the probability of type-II error",
    "C": "the power of the test exceeds the size of the test",
-   "D": "the power and the size of the test are equal"
+   "D": "the power and the size of the testare equal"
   },
   "answer": "C",
   "answer_text": null,
@@ -2975,11 +2932,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "math"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-Forest-Ranger-2025-Forest-Ranger-Statistics-QP-22-2025/q096.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {

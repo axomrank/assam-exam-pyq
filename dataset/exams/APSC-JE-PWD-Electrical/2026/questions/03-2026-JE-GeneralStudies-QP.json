@@ -1377,10 +1377,10 @@
   "paper": "03-2026-JE-GeneralStudies-QP",
   "q_no": 47,
   "context": null,
-  "question": "Who among the following constitute the National Development Council?\n1. The Prime Minister 2.The Chairperson of the Finance Commission\n3. The Ministers of the Union Cabinet\n4. The Chief Ministers of the States",
+  "question": "Who among the following constitute the National Development Council?\n1. The Prime Minister\n2. The Chairperson of the Finance Commission\n3. The Ministers of the Union Cabinet\n4. The Chief Ministers of the States\nSelect the correct answer from the\ncodes given below.",
   "options": {
-   "A": "Select the correct answer from the codes given below.",
-   "B": "1, 2 and 3 1, 3 and 4",
+   "A": "1, 2 and 3",
+   "B": "1, 3 and 4",
    "C": "2 and 4",
    "D": "1,2, 3 and 4"
   },
@@ -1396,11 +1396,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "match_unverified"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-JE-PWD-Electrical-2026-03-2026-JE-GeneralStudies-QP/q047.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -1575,11 +1573,9 @@
   "subtopic": "",
   "flags": [
    "symbols",
-   "match_unverified"
+   "image_dropped_checked"
   ],
-  "images": [
-   "images/APSC-JE-PWD-Electrical-2026-03-2026-JE-GeneralStudies-QP/q053.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {

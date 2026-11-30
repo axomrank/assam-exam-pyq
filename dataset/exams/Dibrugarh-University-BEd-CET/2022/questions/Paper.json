@@ -136,12 +136,12 @@
   "paper": "Paper",
   "q_no": 7,
   "context": null,
-  "question": "Which of the following statements are correct regarding NEP 2020 ? I. The structure of school education is 5+3+3+4. II. Early childhood care and education is started at the age of 4 of a child. III. PARAKH is proposed a national assessment center.",
+  "question": "Which of the following statements are correct regarding NEP 2020 ? I. The structure of school education is 5+3+3+4. II. Early childhood care and education is started at the age of 4 of a child. III. PARAKH is proposed a national assessment center. IV. Access, equity and quality are only the fundamental pillars of NEP 2020.\nChoose the correct option—",
   "options": {
-   "A": "IV. Access, equity and quality are only the fundamental pillars of NEP 2020.",
-   "B": "Choose the correct option—",
-   "C": "I, II, III and IV (II and IV only",
-   "D": "I and III only III and IV only"
+   "A": "I, II, III and IV",
+   "B": "II and IV only",
+   "C": "I and III only",
+   "D": "III and IV only"
   },
   "answer": "D",
   "answer_text": null,
@@ -155,11 +155,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "match_unverified"
+   "reocr"
   ],
-  "images": [
-   "images/Dibrugarh-University-BEd-CET-2022-Paper/q007.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -411,8 +409,13 @@
   "paper": "Paper",
   "q_no": 16,
   "context": null,
-  "question": "The theme of First International Day of Yoga was\n(A) Yoga for Health and Peace (Connect with Youth\n(C) Yoga for Harmony and Peace(D)Yoga for Heart and Health",
-  "options": {},
+  "question": "The theme of First International Day of Yoga was",
+  "options": {
+   "A": "Yoga for Health and Peace",
+   "B": "Connect with Youth",
+   "C": "Yoga for Harmony and Peace",
+   "D": "Yoga for Heart and Health"
+  },
   "answer": null,
   "answer_text": null,
   "answer_note": null,
@@ -425,11 +428,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete"
+   "reocr"
   ],
-  "images": [
-   "images/Dibrugarh-University-BEd-CET-2022-Paper/q016.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -558,12 +559,12 @@
   "paper": "Paper",
   "q_no": 21,
   "context": null,
-  "question": "Arrange the main levels of organisation in ecology in sequence :\n1. Ecosystem 2. Biome\n3. Community 4. Biosphere",
+  "question": "Arrange the main levels of organisation in ecology in sequence :\n1. Ecosystem 2. Biome\n3. Community 4. Biosphere\nSelect the correct option from the codes given below :",
   "options": {
-   "A": "Select the correct option from the codes given below :",
-   "B": "3-1-2-4",
-   "C": "1-2-3-4",
-   "D": "2-1-3-4 D4-2-1-3"
+   "A": "3-1-2-4",
+   "B": "1-2-3-4",
+   "C": "2-1-3-4",
+   "D": "4-2-1-3"
   },
   "answer": "A",
   "answer_text": null,
@@ -577,11 +578,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "match_unverified"
+   "reocr"
   ],
-  "images": [
-   "images/Dibrugarh-University-BEd-CET-2022-Paper/q021.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -1661,8 +1660,13 @@
   "paper": "Paper",
   "q_no": 59,
   "context": null,
-  "question": "The antonym of 'audacious'is\n(A) timid : violent\ncapacious (D)uncultured\nDirections (Q. Nos. 6061) : Out of the four alternatives, choose the one which can be substituted for the given words/sentences :",
-  "options": {},
+  "question": "The antonym of 'audacious' is\n(A) timid : (B) violent",
+  "options": {
+   "A": "capacious",
+   "B": "uncultured",
+   "C": "Directions (Q. Nos. 6061) : Out of the four alternatives, choose the one which",
+   "D": "can be substituted for the given words/sentences :"
+  },
   "answer": null,
   "answer_text": null,
   "answer_note": null,
@@ -1675,11 +1679,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete"
+   "reocr"
   ],
-  "images": [
-   "images/Dibrugarh-University-BEd-CET-2022-Paper/q059.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -1747,8 +1749,13 @@
   "paper": "Paper",
   "q_no": 62,
   "context": null,
-  "question": "The doctor is not home. NA) at (B) in ) on (D) of",
-  "options": {},
+  "question": "The doctor is not home.",
+  "options": {
+   "A": "at",
+   "B": "in",
+   "C": "on",
+   "D": "of"
+  },
   "answer": null,
   "answer_text": null,
   "answer_note": null,
@@ -1761,11 +1768,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete"
+   "reocr"
   ],
-  "images": [
-   "images/Dibrugarh-University-BEd-CET-2022-Paper/q062.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {

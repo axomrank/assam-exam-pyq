@@ -126,11 +126,10 @@
   "flags": [
    "symbols",
    "math",
-   "low_confidence"
+   "low_confidence",
+   "image_dropped_checked"
   ],
-  "images": [
-   "images/APSC-Assistant-Research-Officer-2022-ARO-MATHS-252022/q004.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -195,11 +194,10 @@
   "flags": [
    "symbols",
    "math",
-   "low_confidence"
+   "low_confidence",
+   "image_dropped_checked"
   ],
-  "images": [
-   "images/APSC-Assistant-Research-Officer-2022-ARO-MATHS-252022/q006.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -229,11 +227,10 @@
   "subtopic": "",
   "flags": [
    "math",
-   "low_confidence"
+   "low_confidence",
+   "image_dropped_checked"
   ],
-  "images": [
-   "images/APSC-Assistant-Research-Officer-2022-ARO-MATHS-252022/q007.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -309,12 +306,12 @@
   "paper": "ARO-MATHS-252022",
   "q_no": 10,
   "context": null,
-  "question": "If α and β are the roots of x2-2x+4=0, then the value of α + β is 2n+1 cos nπ",
+  "question": "If α and β are the roots of x2-2x+4=0, then the value of α +β is $2n+1$ nπ",
   "options": {
-   "A": "",
-   "B": "2n+1 sin nπ 2n cos nπ",
-   "C": "$n+1$ nπ",
-   "D": "2 $\\2 }$ cos"
+   "A": "cos 3 2n+1 sin nπ",
+   "B": "3 2n cos nπ",
+   "C": "3 $n+1$ nπ",
+   "D": "2 2 cos 3"
   },
   "answer": "A",
   "answer_text": null,
@@ -328,13 +325,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete",
-   "symbols",
-   "math"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-Assistant-Research-Officer-2022-ARO-MATHS-252022/q010.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -376,11 +369,11 @@
   "paper": "ARO-MATHS-252022",
   "q_no": 12,
   "context": null,
-  "question": "The value of lim [(n +1)(n+2)..2n]n n→∞ n is\n(A) 410\n(B) e v\n(C)\n(D) 4\n3 [ P.T.O.\n1. The relative maximum of f (x) = x²ex is",
+  "question": "The value of 1 [(n +1)(n+2).2n]n lim n→∞ n is 4\n(A) e\n(B) e 4\n(C) e\n(D) 4\n. The relative maximum of f (x) = x2ex is 4",
   "options": {
-   "A": "4 e2",
-   "B": "4 e",
-   "C": "e2}$",
+   "A": "$e 2 }$",
+   "B": "4 e 1",
+   "C": "e 2}$",
    "D": "e2"
   },
   "answer": "A",
@@ -395,14 +388,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "symbols",
-   "math",
-   "match_unverified"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-Assistant-Research-Officer-2022-ARO-MATHS-252022/q012.webp",
-   "images/APSC-Assistant-Research-Officer-2022-ARO-MATHS-252022/q012-1.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -412,12 +400,12 @@
   "paper": "ARO-MATHS-252022",
   "q_no": 14,
   "context": null,
-  "question": "The value of r2 dx 3 is (x2 − 2x + 4)\\2$",
+  "question": "The value of is J1 $(x2 -2x +4)\\}$ 3 1",
   "options": {
-   "A": "1",
-   "B": "114",
-   "C": "",
-   "D": "1"
+   "A": "3 1",
+   "B": "|4 1",
+   "C": "5 1",
+   "D": "6"
   },
   "answer": "D",
   "answer_text": null,
@@ -431,13 +419,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete",
-   "options_repeat",
-   "symbols"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-Assistant-Research-Officer-2022-ARO-MATHS-252022/q014.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -447,10 +431,10 @@
   "paper": "ARO-MATHS-252022",
   "q_no": 15,
   "context": null,
-  "question": "Given $α^{$ sin(αx) φ(α) = dxα≠0 α x dφ Then the value of is dα",
+  "question": "Given $α^{}$ sin(αx) φ(α) = dxα≠0 Jα X Then the value of dφ is dα 3 sin α 3",
   "options": {
-   "A": "3 sinα 3 α",
-   "B": "2 sinα2 α 3 sinα{3 - 2 sin α2",
+   "A": "α 2 sinα2",
+   "B": "20 3 sinα 3 - 2 sin α2",
    "C": "α",
    "D": "None of the above"
   },
@@ -466,13 +450,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "symbols",
-   "math",
-   "low_confidence"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-Assistant-Research-Officer-2022-ARO-MATHS-252022/q015.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -482,7 +462,7 @@
   "paper": "ARO-MATHS-252022",
   "q_no": 16,
   "context": null,
-  "question": "If X3 +y3}$ u = tan x-y then x ∂u ∂u + is equal to ∂x ∂y",
+  "question": "If −1 x3 $+y^}$ u = tan x-y au ∂u then x +y is equal to ∂x he",
   "options": {
    "A": "sin 2u",
    "B": "cos 2u",
@@ -501,12 +481,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "symbols",
-   "math"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-Assistant-Research-Officer-2022-ARO-MATHS-252022/q016.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -537,11 +514,10 @@
   "flags": [
    "symbols",
    "math",
-   "low_confidence"
+   "low_confidence",
+   "image_dropped_checked"
   ],
-  "images": [
-   "images/APSC-Assistant-Research-Officer-2022-ARO-MATHS-252022/q017.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -551,12 +527,12 @@
   "paper": "ARO-MATHS-252022",
   "q_no": 18,
   "context": null,
-  "question": "The points of inflexion on the curve y = (log x){3are () (0,1) and (2,8) 1, 0)and (2,8) (0, 1) and (e, 8) ((1, 0) and (e2, 8)\n1. The area of r = 2a(1 + cos θ) is",
+  "question": "The points of inflexion on the curve y = (log x)3are",
   "options": {
-   "A": "6πα{2",
-   "B": "5πα2",
-   "C": "4πα2",
-   "D": "3πα2"
+   "A": "(0, 1)and (2, 8)",
+   "B": "1, 0)an (2, 8)",
+   "C": "(0, 1)and (e, 8)",
+   "D": "(1, O) and (e2,8)"
   },
   "answer": "D",
   "answer_text": null,
@@ -570,13 +546,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "symbols",
-   "math"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-Assistant-Research-Officer-2022-ARO-MATHS-252022/q018.webp",
-   "images/APSC-Assistant-Research-Officer-2022-ARO-MATHS-252022/q018-1.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -586,12 +558,12 @@
   "paper": "ARO-MATHS-252022",
   "q_no": 20,
   "context": null,
-  "question": "If n is even, then n-1 n -3",
+  "question": "If n is even, then Jo\nn-1",
   "options": {
-   "A": "n-2 n n -1 n -3",
-   "B": "n-2 n n-2 n -3",
-   "C": "n-1 n-2 n-2 n-3",
-   "D": "n−1 n-4 \\svrt{}$"
+   "A": "n n-2 n",
+   "B": "n n-2 n n -3",
+   "C": "n n-2 n n-3",
+   "D": "n \\"
   },
   "answer": "A",
   "answer_text": null,
@@ -605,12 +577,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "symbols",
-   "low_confidence"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-Assistant-Research-Officer-2022-ARO-MATHS-252022/q020.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -652,12 +621,12 @@
   "paper": "ARO-MATHS-252022",
   "q_no": 22,
   "context": null,
-  "question": "If two vectors a=5i +j-7 and b = λi +j-7k are parallel, then the value of λ is\n(A) 1\n(B) 7\n) 2\n(D) 5\n23. If f = cs i +(3xy −2x2) −(3x +2y) $\\2\\frac {{ }$ then is equal to e () (xy cos xy + sin xy)i +3}\n()(xy sin xy +cos xy)j−k () −(xy cos xy + sin xy)i + 3j () -xycosxy +k\n24. If = ti − t2 } + (t − 1)k and $s = 2t2 +6tk, then × i Jo\n) 24 + 40 64 k 3 5",
+  "question": "If two vectors a=5i +j-7 and b = λi + j-7k are parallel, then the value of λ is",
   "options": {
-   "A": "-24 + 40 64 k 3 5",
-   "B": "-24- 40 j +( 64 k 3 5",
-   "C": "−24 − 40 i 64 k 3 5",
-   "D": "5 [ P.T.O."
+   "A": "1",
+   "B": "7",
+   "C": "2",
+   "D": "5"
   },
   "answer": "D",
   "answer_text": null,
@@ -671,13 +640,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "symbols",
-   "math",
-   "match_unverified"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-Assistant-Research-Officer-2022-ARO-MATHS-252022/q022.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -808,11 +773,10 @@
   "flags": [
    "symbols",
    "math",
-   "low_confidence"
+   "low_confidence",
+   "image_dropped_checked"
   ],
-  "images": [
-   "images/APSC-Assistant-Research-Officer-2022-ARO-MATHS-252022/q026.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -843,11 +807,10 @@
   "flags": [
    "symbols",
    "math",
-   "low_confidence"
+   "low_confidence",
+   "image_dropped_checked"
   ],
-  "images": [
-   "images/APSC-Assistant-Research-Officer-2022-ARO-MATHS-252022/q027.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -887,11 +850,11 @@
   "paper": "ARO-MATHS-252022",
   "q_no": 29,
   "context": null,
-  "question": "An integer is chosen at random from 1, 2, .., 199, 200. The probability that the integer is divisible by 8 or 6 is",
+  "question": "An integer is chosen at random from 1, 2, ..., 199, 200. The probability that the integer is divisible by 8 or 6 is 1",
   "options": {
-   "A": "|∞",
-   "B": "",
-   "C": "16",
+   "A": "8 1",
+   "B": "4 1",
+   "C": "16 1",
    "D": "2"
   },
   "answer": "B",
@@ -906,12 +869,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete",
-   "symbols"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-Assistant-Research-Officer-2022-ARO-MATHS-252022/q029.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -1042,11 +1002,11 @@
   "paper": "ARO-MATHS-252022",
   "q_no": 34,
   "context": null,
-  "question": "If a and b are constants, then choose the correct answer.\n(A) cov(X + a, Y + b)= cov(X, Y)",
+  "question": "If a and b are constants, then choose the correct answer.\n(A) cov(X +a,Y + b)= cov(X, Y)",
   "options": {
-   "A": "cov(X, bY)= cov(X, Y)",
-   "B": "ar(aX + b)= 2 var(X) +b2",
-   "C": "ov(aX, bY) = cov(X, Y)",
+   "A": "ov(X, bY)= cov(X, Y)",
+   "B": "var(aX + b)= α2 ar(X)+b2",
+   "C": "cov(aX, bY)= cov(X, Y)",
    "D": "X, Y are random variables."
   },
   "answer": "A",
@@ -1061,11 +1021,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "math"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-Assistant-Research-Officer-2022-ARO-MATHS-252022/q034.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -1127,11 +1085,10 @@
   "flags": [
    "symbols",
    "math",
-   "low_confidence"
+   "low_confidence",
+   "image_dropped_checked"
   ],
-  "images": [
-   "images/APSC-Assistant-Research-Officer-2022-ARO-MATHS-252022/q036.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -1265,11 +1222,11 @@
   "paper": "ARO-MATHS-252022",
   "q_no": 41,
   "context": null,
-  "question": "The minimal polynomial of [4 -2 2] A= 6 -3 4 [3 −2 3] is",
+  "question": "The minimal polynomial of 4 -2 2 A= 6 -3 4 3 -2 3 is",
   "options": {
-   "A": "t2 +3t + 2",
+   "A": "t2 +3t +2",
    "B": "2 -3t + 2",
-   "C": "t2 −3t−2",
+   "C": "t2-3t−2",
    "D": "None of the above"
   },
   "answer": "B",
@@ -1284,12 +1241,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "symbols",
-   "math"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-Assistant-Research-Officer-2022-ARO-MATHS-252022/q041.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -1328,7 +1282,7 @@
   "paper": "ARO-MATHS-252022",
   "q_no": 43,
   "context": null,
-  "question": "The degree of the ordinary differential equation dy 4 $\\f3 }$ $^}$ 1+ = $dx^}$ dx is",
+  "question": "The degree of the ordinary differential equation 1 dy 4 $fra 3 }$ $d^{$ 1+ dx $dx^{}$ is",
   "options": {
    "A": "1",
    "B": "4",
@@ -1347,12 +1301,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "symbols",
-   "math"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-Assistant-Research-Officer-2022-ARO-MATHS-252022/q043.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -1383,11 +1334,10 @@
   "flags": [
    "symbols",
    "math",
-   "low_confidence"
+   "low_confidence",
+   "image_dropped_checked"
   ],
-  "images": [
-   "images/APSC-Assistant-Research-Officer-2022-ARO-MATHS-252022/q044.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -1558,9 +1508,9 @@
   "context": null,
   "question": "The series 3 8 1 n=2 (ln ) converges for",
   "options": {
-   "A": "p ≤1",
-   "B": "= 1",
-   "C": "p > 1",
+   "A": "p≤1",
+   "B": "p = 1",
+   "C": "p >1",
    "D": "p <1"
   },
   "answer": "C",
@@ -1575,12 +1525,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "math",
-   "low_confidence"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-Assistant-Research-Officer-2022-ARO-MATHS-252022/q050.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -1684,7 +1631,7 @@
   "paper": "ARO-MATHS-252022",
   "q_no": 54,
   "context": null,
-  "question": "Let f : R → R, R = (−∞, ∞) be defined by $x2$ sin 1 f () = +2 x ≠ 0 O = 0 Then d ( is dx",
+  "question": "Let : R → R, R= (−∞, ∞) be defined by $x^}$ sin 1 x ≠ 0 f (x) = x2 0 , x= 0 Then d (is dx",
   "options": {
    "A": "continuous and unbounded",
    "B": "continuous and bounded",
@@ -1703,12 +1650,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "symbols",
-   "math"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-Assistant-Research-Officer-2022-ARO-MATHS-252022/q054.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -1782,7 +1726,7 @@
   "paper": "ARO-MATHS-252022",
   "q_no": 57,
   "context": null,
-  "question": "Consider the sequence {xn}, given by xn = −n2, n N. Then the limit inferior of{xn}is",
+  "question": "Consider the sequence {xn}, given by xn = −n2, n N. Then the limit inferior of {xn}is",
   "options": {
    "A": "-1",
    "B": "0",
@@ -1801,12 +1745,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "symbols",
-   "math"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-Assistant-Research-Officer-2022-ARO-MATHS-252022/q057.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -1908,12 +1849,12 @@
   "paper": "ARO-MATHS-252022",
   "q_no": 61,
   "context": null,
-  "question": "The bilinear transformation which maps the points z1 = 0, Z2 = −i, Z3 = −1 into ω1 = i, ω2 = 1, ω3 = 0, respectively is\n(A) ω = i z-1 Z+1\n(B) ω = i z+1 z-1\n(C) ω = −i| z+1 Z ()ω = −| z+1 z-1\nThe value of c z+2 dz, where C is the semi-circle z = 2eθ, where 0 ≤ θ ≤ π, is Z",
+  "question": "The bilinear transformation which maps the points z1 = 0, z2 = −i, Z3 = −1 into ω1 = i, ω2 = 1, ω3 = 0, respectively is\n(A) ω = i z-1 z+1 () ω = i z+1 z-1\n(C) ω = −i| z+1 Z\n(D) ω = −i| z+1 z-1\nThe value of z+2 dz, where C is the semi-circle z = 2eiθ, where 0 ≤ θ ≤ π, is Z",
   "options": {
    "A": "4+2",
    "B": "4+2π",
-   "C": "−4 + 2πi",
-   "D": "4-2"
+   "C": "−4 + 2π",
+   "D": "-4-2"
   },
   "answer": "D",
   "answer_text": null,
@@ -1927,12 +1868,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "symbols",
-   "math"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-Assistant-Research-Officer-2022-ARO-MATHS-252022/q061.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -1973,11 +1911,11 @@
   "paper": "ARO-MATHS-252022",
   "q_no": 64,
   "context": null,
-  "question": "Laurent's series of $z {23z+2 in 1 <|z|<2 is 8 $z_n$",
+  "question": "Laurent's series of 1 in -3z+2 1<|z|<2is 8 $z$",
   "options": {
-   "A": "∑ 2_n+1$ n=0 8 8 1",
-   "B": "$2_n}$ 3 $\\1}$ n=0 n=0 8 1",
-   "C": "",
+   "A": "∑ 2n+1 n=0 8 z^ 8 1",
+   "B": "− ∑ $2_n+1$ ∑ n1$ n=0 n=0 Z 8 1",
+   "C": "3- n+1 n=0 Z",
    "D": "None of the above"
   },
   "answer": "B",
@@ -1992,13 +1930,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete",
-   "symbols",
-   "math"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-Assistant-Research-Officer-2022-ARO-MATHS-252022/q064.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -2040,11 +1974,11 @@
   "paper": "ARO-MATHS-252022",
   "q_no": 66,
   "context": null,
-  "question": "Let zo denote a fixed complex value. If C is a simple closed contour with positive orientation such that zo lies interior to C, then dz\n(A) : =2πi (z -z0)n dz",
+  "question": "Let Zo denote a fixed complex value. If C is a simple closed contour with positive orientation such that zo lies interior to C, then dz",
   "options": {
-   "A": "$∫c =0 (z − z0)n dz",
-   "B": "(z −z0) =0",
-   "C": "dz 2πi 3!",
+   "A": "= 2πi dz",
+   "B": "c (z -z0)n =0",
+   "C": "$c(zz0)}$ dz =0 dz 2πi 3!",
    "D": "where n is any integer, except n = 1."
   },
   "answer": "B",
@@ -2059,12 +1993,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "symbols",
-   "math"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-Assistant-Research-Officer-2022-ARO-MATHS-252022/q066.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -2225,12 +2156,12 @@
   "paper": "ARO-MATHS-252022",
   "q_no": 72,
   "context": null,
-  "question": "In a permutation group G, consider the following statements : P : The product of two even permu-tations is even. Q : The product of two odd permu-tations is even.\nChoose the correct answer.\n(A) Both P and Q are true\n(B) P is true but Q is false\n(C) P is false but Q is true\n(DBoth P and Q are false\n13 [ P.T.O.\n7. The order of (8, 4, 10) in the group Z12× Z60 × Z24 is",
+  "question": "In a permutation group G, consider the following statements :\nP : The product of two even permu-tations is even. Q : The product of two odd permu-tationsis even.\nChoose the correct answer.",
   "options": {
-   "A": "60",
-   "B": "12",
-   "C": "6",
-   "D": "The binary operations are usual."
+   "A": "Both P and Q are true",
+   "B": "P is true but Q is false",
+   "C": "P is false but Q is true",
+   "D": "Both P and Q are false"
   },
   "answer": "A",
   "answer_text": null,
@@ -2244,12 +2175,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "match_unverified"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-Assistant-Research-Officer-2022-ARO-MATHS-252022/q072.webp",
-   "images/APSC-Assistant-Research-Officer-2022-ARO-MATHS-252022/q072-1.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -2288,10 +2216,10 @@
   "paper": "ARO-MATHS-252022",
   "q_no": 75,
   "context": null,
-  "question": "Let G:R3 → R3 be the linear mapping defined by G(, y,z)= (x + 2y− z, y + z, x + y −2z)",
+  "question": "Let G:R3 → R3 be the linear mapping defined by G(x,yz)= (x +2y-z,y+z,x +y−2z) The dimension of image of G is",
   "options": {
-   "A": "The dimension of image of G is",
-   "B": "1",
+   "A": "1",
+   "B": "B2",
    "C": "3",
    "D": "None of the above"
   },
@@ -2307,12 +2235,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "symbols",
-   "math"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-Assistant-Research-Officer-2022-ARO-MATHS-252022/q075.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -2322,7 +2247,7 @@
   "paper": "ARO-MATHS-252022",
   "q_no": 76,
   "context": null,
-  "question": "Consider the vector space R3 with usual vector addition and scalar multiplication. Let U = {(a, b, c): a = b = c{ Then",
+  "question": "Consider the vector space R3 with usual vector addition and scalar multiplication.Let U = {(ab, c) a = b = c{ Then",
   "options": {
    "A": "U is a subspace of R3",
    "B": "U is not a subspace of R3",
@@ -2341,12 +2266,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "symbols",
-   "math"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-Assistant-Research-Officer-2022-ARO-MATHS-252022/q076.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -2356,7 +2278,7 @@
   "paper": "ARO-MATHS-252022",
   "q_no": 77,
   "context": null,
-  "question": "Let f :R2 → R2 be a mapping defined as follows : f (x, y)= (ax +by,cx +dy) Then fis",
+  "question": "Let f :R2 → R2 be a mapping defined as follows : f (x,y)= (ax+by,cx+dy) Then f is",
   "options": {
    "A": "linear",
    "B": "non-linear",
@@ -2375,11 +2297,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "math"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-Assistant-Research-Officer-2022-ARO-MATHS-252022/q077.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -2389,10 +2309,10 @@
   "paper": "ARO-MATHS-252022",
   "q_no": 78,
   "context": null,
-  "question": "Let W be a subspace of R3, such thatW = {(, y_,z) R3 | + y + Z = 0}. A basis of W will contain",
+  "question": "Let W be a subspace of R3, such {0= Z + + | ε (z x)} = M 1$ A basis of W will contain",
   "options": {
    "A": "3 elements",
-   "B": "2 elements",
+   "B": "2elements",
    "C": "1 element",
    "D": "infinite elements"
   },
@@ -2408,12 +2328,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "symbols",
-   "math"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-Assistant-Research-Officer-2022-ARO-MATHS-252022/q078.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -2481,12 +2398,12 @@
   "paper": "ARO-MATHS-252022",
   "q_no": 81,
   "context": null,
-  "question": "A particle moves along a straight line according to the law x2 = 6t2 + 4t + 3, where x= distance, t= time. The acceleration varies as",
+  "question": "A particle moves along a straight line according to the law x2 = 6t2 + 4t + 3,where x= distance, t= time. The acceleration varies as",
   "options": {
-   "A": "t",
-   "B": "x",
-   "C": "$x2}$",
-   "D": "$x 3 }$"
+   "A": "t 1",
+   "B": "x 1",
+   "C": "$x2}$ 1",
+   "D": "$x3}$"
   },
   "answer": "D",
   "answer_text": null,
@@ -2500,12 +2417,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "symbols",
-   "math"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-Assistant-Research-Officer-2022-ARO-MATHS-252022/q081.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -2517,10 +2431,10 @@
   "context": null,
   "question": "A point moves in a straight line so that its distance x from a fixed point at time t is proportional to tn. If v is the velocity and f is the acceleration at any time t, then",
   "options": {
-   "A": "ν = fx",
-   "B": "2$ nux n -1",
-   "C": "U2 nfx n-1",
-   "D": "DNone of the above"
+   "A": "υ= nfx",
+   "B": "2 = nux n - 1",
+   "C": "$(C) ν2 = nf$ n-1",
+   "D": "None of the above"
   },
   "answer": "C",
   "answer_text": null,
@@ -2534,12 +2448,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "symbols",
-   "math"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-Assistant-Research-Officer-2022-ARO-MATHS-252022/q082.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -2549,11 +2460,11 @@
   "paper": "ARO-MATHS-252022",
   "q_no": 83,
   "context": null,
-  "question": "A particle moves towards a centre of attraction starting from rest at a distance a from the centre; if its velocity when at any distance x from the centre varies as +2 Then the law of force is d2 −μ2α2\n(A) dt2 +3 $d^{$",
+  "question": "A particle moves towards a centre of attraction starting from rest at a distance a from the centre; if its velocity when at any distance x from the centre varies as $aα2}-2}$ $x$ Then the law of force is d2x = −2α2\n(A) dt2 $x $ $d^{x$ -μ²α}$",
   "options": {
-   "A": "dt2 $x2 $^{}$ -μαa^{2$",
-   "B": "dt}$ +3 $d{$ _μαa^{2}$",
-   "C": "dt2$ $x^{}$",
+   "A": "dt2 $x$ $d^{xα2}$",
+   "B": "dt}$ $x 3}$ $d^{$ -μα^{2$",
+   "C": "dt}$ $x^}$",
    "D": "where μ is a constant of propor-tionality."
   },
   "answer": "A",
@@ -2568,12 +2479,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "symbols",
-   "low_confidence"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-Assistant-Research-Officer-2022-ARO-MATHS-252022/q083.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -2703,9 +2611,9 @@
   "paper": "ARO-MATHS-252022",
   "q_no": 88,
   "context": null,
-  "question": "The complete integral of ze ∂z , p = q = xe ∂y is\n(A) z = ax +by",
+  "question": "The complete integral of z = px + qy + √p2 + q2 , p = ze ∂z ∂x he is\n(A) z = ax + by",
   "options": {
-   "A": "z = ax +by +√aα2 +b2",
+   "A": "z= ax+by+√a2 +b^{2$",
    "B": "z = ab",
    "C": "None of the above",
    "D": "Here a and b are arbitrary constants."
@@ -2722,12 +2630,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "symbols",
-   "math"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-Assistant-Research-Officer-2022-ARO-MATHS-252022/q088.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -2790,11 +2695,10 @@
   "flags": [
    "symbols",
    "math",
-   "low_confidence"
+   "low_confidence",
+   "image_dropped_checked"
   ],
-  "images": [
-   "images/APSC-Assistant-Research-Officer-2022-ARO-MATHS-252022/q090.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {

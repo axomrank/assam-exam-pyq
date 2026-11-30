@@ -499,12 +499,12 @@
   "paper": "Asst-Manager-APGCL-GS-11-2023",
   "q_no": 17,
   "context": null,
-  "question": "Licentious\n(A) Desire",
+  "question": "Licentious",
   "options": {
-   "A": "Heal",
-   "B": "Reluctant",
-   "C": "",
-   "D": "Immoral i sde norw"
+   "A": "Desire",
+   "B": "Heal",
+   "C": "Reluctant",
+   "D": "Immoral"
   },
   "answer": "D",
   "answer_text": null,
@@ -518,11 +518,10 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete"
+   "question_short",
+   "reocr"
   ],
-  "images": [
-   "images/APSC-APGCL-Assistant-Manager-2023-Asst-Manager-APGCL-GS-11-2023/q017.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -676,11 +675,11 @@
   "paper": "Asst-Manager-APGCL-GS-11-2023",
   "q_no": 25,
   "context": null,
-  "question": "A group of dancers or performers is called 3011 ) troupe",
+  "question": "A group of dancers or performers is called9",
   "options": {
-   "A": "troop eoboe",
-   "B": "batch 9899",
-   "C": "",
+   "A": "troupe ertjoals2",
+   "B": "troop",
+   "C": "batch 9899 TA",
    "D": "ballet"
   },
   "answer": "A",
@@ -695,11 +694,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-APGCL-Assistant-Manager-2023-Asst-Manager-APGCL-GS-11-2023/q025.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -1036,11 +1033,10 @@
   "subtopic": "",
   "flags": [
    "symbols",
-   "low_confidence"
+   "low_confidence",
+   "image_dropped_checked"
   ],
-  "images": [
-   "images/APSC-APGCL-Assistant-Manager-2023-Asst-Manager-APGCL-GS-11-2023/q036.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -1523,12 +1519,12 @@
   "paper": "Asst-Manager-APGCL-GS-11-2023",
   "q_no": 54,
   "context": null,
-  "question": "The emotional flavour of dry facts is retained by\n(A) thalamus",
+  "question": "The emotional flavour of dry facts is retained by",
   "options": {
-   "A": "hippocampus",
-   "B": "amygdala",
-   "C": "hypothalamus",
-   "D": ""
+   "A": "thalamus",
+   "B": "hippocampus",
+   "C": "amygdala",
+   "D": "hypothalamus"
   },
   "answer": "C",
   "answer_text": null,
@@ -1542,11 +1538,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-APGCL-Assistant-Manager-2023-Asst-Manager-APGCL-GS-11-2023/q054.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -1792,8 +1786,13 @@
   "paper": "Asst-Manager-APGCL-GS-11-2023",
   "q_no": 63,
   "context": null,
-  "question": "Cluster C of the personality disorder is best described as ont\n(A) odd and eccentric dramatic and emotional\n(C) anxious and fearful\n(erratic and volatile",
-  "options": {},
+  "question": "Cluster C of the personality disorder is best describedas",
+  "options": {
+   "A": "odd and eccentric",
+   "B": "dramatic and emotional",
+   "C": "anxious and fearful",
+   "D": "erratic and volatile"
+  },
   "answer": "C",
   "answer_text": null,
   "answer_note": null,
@@ -1806,11 +1805,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-APGCL-Assistant-Manager-2023-Asst-Manager-APGCL-GS-11-2023/q063.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -2347,12 +2344,12 @@
   "paper": "Asst-Manager-APGCL-GS-11-2023",
   "q_no": 82,
   "context": null,
-  "question": "Match the following CEOs to their companies: jerids CEOnwollet adt Company.08 uar\nList-I:\n  a. Elon Musk\n  b. Sam Altman\n  c. Shantanu Narayen\n  d. Thierry Delaporte Lsr 4. OpenAI\nList-II:\n  1. Wipro\n  2Adobe\n  3.Tesla\nSelect the correct answer using the codes given below. .b",
+  "question": "Match the following CEOs to their companies : jerridsCEOnwollet ad Company .08 uart\nList-I:\n  a. Elon Musk\n  b. Sam Altman\n  c. Shantanu Narayen\n  d. Thierry Delaporte\nList-II:\n  1. Wipro\n  3.Tesla\n  4. OpenAI atneiA\n  2Adobe\nSelect the correct answer using the codes given below.",
   "options": {
-   "A": "awanb c d 3 4 2 1",
-   "B": "a b c d 3 2 1 4",
-   "C": "a b c d 3 1 4 2 S",
-   "D": "a b c d 3 2 4 1"
+   "A": "a-3, b-4, c-2, d-1",
+   "B": "a-3, b-2, c-1, d-4",
+   "C": "a-3, b-1, c-4, d-2",
+   "D": "a-3, b-2, c-4, d-1"
   },
   "answer": "A",
   "answer_text": null,
@@ -2367,11 +2364,9 @@
   "subtopic": "",
   "match": true,
   "flags": [
-   "match_unverified"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-APGCL-Assistant-Manager-2023-Asst-Manager-APGCL-GS-11-2023/q082.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -2472,7 +2467,7 @@
   "paper": "Asst-Manager-APGCL-GS-11-2023",
   "q_no": 86,
   "context": null,
-  "question": "Match the following books to their authors: bas () Book Author\nList-I:\n  a. Aatmanusandhan l. Birendra\n  b. Asimat Jar Heral 2. Homen Seema\n  c. Iyaruingam\n  d. Dhanya Nara Tanu Bhal\nList-II:\n  Kumar Bhattacharya Borgohain\n  3. Syed Abdul Malik\n  4. Kanchan eBaruah\nSelect the correct answer using the codes given below.",
+  "question": "Match the following books to their authors: bas () Book Author\nList-I:\n  a. Aatmanusandhan l. Birendra\n  b. Asimat Jar Heral\n  c. Iyaruingam\n  d. Dhanya Nara Tanu Bhal\nList-II:\n  2. Homen Seema\n  3. Syed Abdul Malik\n  4. Kanchan eBaruah\n  Kumar Bhattacharya Borgohain\nSelect the correct answer using the codes given below.",
   "options": {
    "A": "a-1, b-2, c-3, d-4",
    "B": "a-2, b-4, c-1, d-3",

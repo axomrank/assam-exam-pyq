@@ -1263,12 +1263,12 @@
   "paper": "Environmental-Sc-PYQ",
   "q_no": 44,
   "context": null,
-  "question": "Organic wetland soils have\n(A) high cation exchange capacity\n(high bulk density\nlow porosity\n(D) high nutrient availability\n45. Which of the following methods converts decomposed liquid or solid hazardous organic waste effectively?\n(A) Open incineration\n(BPlasma incineration\nSanitary landfill\n(Bioremediation\n46. Teratogenic substances\n(A) damage DNA\n(B) affect the nervous system\n) reduce visibility\n(D) cause abnormal growth of embryo\n47. Remote sensing is the process of obtaining information about an object from distance by measuring\n() wind speed",
+  "question": "Organic wetland soils have",
   "options": {
-   "A": "air turbulence",
-   "B": "atmospheric pressure",
-   "C": "electromagnetic radiation",
-   "D": "7 [ P.T.O."
+   "A": "high cation exchange capacity",
+   "B": "high bulk density",
+   "C": "low porosity",
+   "D": "high nutrient availability"
   },
   "answer": "A",
   "answer_text": null,
@@ -1282,11 +1282,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "match_unverified"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-Soil-Conservation-Ranger-2025-Environmental-Sc-PYQ/q044.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {

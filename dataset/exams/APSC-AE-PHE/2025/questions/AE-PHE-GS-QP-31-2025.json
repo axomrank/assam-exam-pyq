@@ -760,12 +760,12 @@
   "paper": "AE-PHE-GS-QP-31-2025",
   "q_no": 27,
   "context": null,
-  "question": "Which State of India has the maximum mangrove vegetation cover? ) West Bengal Gujarat ) Tamil Nadu Kerala\n28. Consider the following statements regarding the Union Territories of India :\n1. There are eight Union Territories in India.\n2. All Union Territories have Legislative Assemblies.\n3. One Union Territory has a High Court.\n4. One Union Territory is the capital of two States.\nSelect the correct statements using the codes given below.\n(A) 1 and 2 are correct",
+  "question": "Which State of India has the mangrove vegetation cover?",
   "options": {
-   "A": "2 and 3 are correct",
-   "B": "1 and 4 are correct",
-   "C": "1, 3 and 4 are correct",
-   "D": "5 [P.T.O."
+   "A": "West Bengal",
+   "B": "Gujarat",
+   "C": "Tamil Nadu",
+   "D": "Kerala"
   },
   "answer": "A",
   "answer_text": null,
@@ -779,11 +779,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "match_unverified"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-AE-PHE-2025-AE-PHE-GS-QP-31-2025/q027.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -1170,12 +1168,12 @@
   "paper": "AE-PHE-GS-QP-31-2025",
   "q_no": 41,
   "context": null,
-  "question": "Which sector received special focus in the Second Five-Year Plan (19561961) of India? )Agriculture Heavy industries ) Education )Health\n42. The POSHAN Abhiyaan, launched in India in the year 2018, focuses on\n(A) promoting traditional Indian cuisines\n(B) combating malnutrition among children and women\n(C) regulating animal fats in food products )providing free health insurance to senior citizens\n43. The Blue Revolution' in India is primarily associated with",
+  "question": "Which sector received special focus in the Second Five-Year Plan (19561961) of India?",
   "options": {
-   "A": "milk production and dairy development",
-   "B": "fisheries and aquaculture",
-   "C": "space exploration and satellite technology water conservation and harvesting",
-   "D": "7 [P.T.O."
+   "A": "Agriculture",
+   "B": "Heavy industries",
+   "C": "Education",
+   "D": "Health"
   },
   "answer": "B",
   "answer_text": null,
@@ -1189,11 +1187,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "match_unverified"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-AE-PHE-2025-AE-PHE-GS-QP-31-2025/q041.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {

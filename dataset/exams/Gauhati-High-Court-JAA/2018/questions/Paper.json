@@ -1925,8 +1925,13 @@
   "paper": "Paper",
   "q_no": 70,
   "context": null,
-  "question": "Reshma .... to Tinsukia last year.\nA. had went : B. : haswent Fill up the blanks with most appropriate word (Q. No. 71-80)",
-  "options": {},
+  "question": "Reshma .. ..... to Tinsukia last year.",
+  "options": {
+   "A": "had went",
+   "B": "went",
+   "C": "haswent",
+   "D": "Fill up the blanks with most appropriate word (Q. No. 71-80)"
+  },
   "answer": null,
   "answer_text": null,
   "answer_note": null,
@@ -1939,11 +1944,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete"
+   "reocr"
   ],
-  "images": [
-   "images/Gauhati-High-Court-JAA-2018-Paper/q070.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {

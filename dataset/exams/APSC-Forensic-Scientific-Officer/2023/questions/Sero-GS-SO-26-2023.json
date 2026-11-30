@@ -504,7 +504,7 @@
    "A": "a rapid succession of insect colonization",
    "B": "a slower and delayed insect succession",
    "C": "a unique set of insect species not found above ground",
-   "D": "k ke to c () succession"
+   "D": "It will not affect insect succession"
   },
   "answer": "B",
   "answer_text": null,
@@ -518,11 +518,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "low_confidence"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-Forensic-Scientific-Officer-2023-Sero-GS-SO-26-2023/q018.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -2764,8 +2762,13 @@
   "paper": "Sero-GS-SO-26-2023",
   "q_no": 96,
   "context": null,
-  "question": "Identify the type of the sentence : Many brave soldiers fought in the war, and they received medals. Simple Compound Complex\n(D) None of the above",
-  "options": {},
+  "question": "Identify the type of the sentence : Many brave soldiers fought in the war, and they received medals.",
+  "options": {
+   "A": "Simple",
+   "B": "Compound",
+   "C": "Complex",
+   "D": "None of the above"
+  },
   "answer": "B",
   "answer_text": null,
   "answer_note": null,
@@ -2778,11 +2781,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-Forensic-Scientific-Officer-2023-Sero-GS-SO-26-2023/q096.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {

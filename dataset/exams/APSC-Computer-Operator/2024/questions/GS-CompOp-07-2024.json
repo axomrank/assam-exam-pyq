@@ -179,8 +179,13 @@
   "paper": "GS-CompOp-07-2024",
   "q_no": 7,
   "context": null,
-  "question": "Select the right word to complete the following sentence : When an author uses a name which is not his/her real name, his/her writings are said to be composed under a ) mistake political cause () falsehood () pseudonym",
-  "options": {},
+  "question": "Select the right word to complete the following sentence : When an author uses a name which is not his/her real name, his/her writings are said to be composed under a",
+  "options": {
+   "A": "mistake",
+   "B": "political cause",
+   "C": "falsehood",
+   "D": "pseudonym"
+  },
   "answer": "D",
   "answer_text": null,
   "answer_note": null,
@@ -193,11 +198,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-Computer-Operator-2024-GS-CompOp-07-2024/q007.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -263,8 +266,13 @@
   "paper": "GS-CompOp-07-2024",
   "q_no": 10,
   "context": null,
-  "question": "Select the right word to complete the following sentence : you try, you will not succeed. () Unless (If\nC) Yet ()Though",
-  "options": {},
+  "question": "Select the right word to complete the following sentence : you try, you will not succeed.",
+  "options": {
+   "A": "Unless",
+   "B": "If",
+   "C": "Yet",
+   "D": "Though"
+  },
   "answer": "A",
   "answer_text": null,
   "answer_note": null,
@@ -277,11 +285,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-Computer-Operator-2024-GS-CompOp-07-2024/q010.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -291,8 +297,13 @@
   "paper": "GS-CompOp-07-2024",
   "q_no": 11,
   "context": null,
-  "question": "Complete the following sentence with the appropriate preposition : Nobody 18 is allowed to enter. ) around (B) of ) at () under",
-  "options": {},
+  "question": "Complete the following sentence with the appropriate preposition : Nobody 18 is allowed to enter.",
+  "options": {
+   "A": "around",
+   "B": "of",
+   "C": "at",
+   "D": "under"
+  },
   "answer": "D",
   "answer_text": null,
   "answer_note": null,
@@ -305,11 +316,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-Computer-Operator-2024-GS-CompOp-07-2024/q011.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -347,8 +356,13 @@
   "paper": "GS-CompOp-07-2024",
   "q_no": 13,
   "context": null,
-  "question": "Insert the correct adjective : The woman lives in a wretched hut. )rich poor\n(C) abundant )famous",
-  "options": {},
+  "question": "Insert the correct adjective : The woman lives in a wretched hut.",
+  "options": {
+   "A": "rich",
+   "B": "poor",
+   "C": "abundant",
+   "D": "famous"
+  },
   "answer": "B",
   "answer_text": null,
   "answer_note": null,
@@ -361,11 +375,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-Computer-Operator-2024-GS-CompOp-07-2024/q013.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -781,8 +793,13 @@
   "paper": "GS-CompOp-07-2024",
   "q_no": 28,
   "context": null,
-  "question": "Fill in the blank with the appropriate term : Defensive practitioners put up all sorts of arguments to get the hook.\n(A) on : along ) beside Doff",
-  "options": {},
+  "question": "Fill in the blank with the appropriate term : Defensive practitioners put up all sorts of arguments to get the hook.",
+  "options": {
+   "A": "on",
+   "B": "long",
+   "C": "beside",
+   "D": "off"
+  },
   "answer": "D",
   "answer_text": null,
   "answer_note": null,
@@ -795,11 +812,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-Computer-Operator-2024-GS-CompOp-07-2024/q028.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -1012,8 +1027,13 @@
   "paper": "GS-CompOp-07-2024",
   "q_no": 36,
   "context": null,
-  "question": "What is the masculine form of 'Ewe? () Goat (B)Yak\n(C)Llama Sheep",
-  "options": {},
+  "question": "What is the masculine form of 'Ewe?",
+  "options": {
+   "A": "Goat",
+   "B": "Yak",
+   "C": "Llama",
+   "D": "Sheep"
+  },
   "answer": "D",
   "answer_text": null,
   "answer_note": null,
@@ -1026,11 +1046,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-Computer-Operator-2024-GS-CompOp-07-2024/q036.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -1127,8 +1145,13 @@
   "paper": "GS-CompOp-07-2024",
   "q_no": 40,
   "context": null,
-  "question": "Fill in the blank with a noun : The term 'Reynard' refers to\n(A) Fox Horse\n(C) Deer () Dog",
-  "options": {},
+  "question": "Fill in the blank with a noun : The term 'Reynard' refers to",
+  "options": {
+   "A": "Fox",
+   "B": "Horse",
+   "C": "Deer",
+   "D": "Dog"
+  },
   "answer": "A",
   "answer_text": null,
   "answer_note": null,
@@ -1141,11 +1164,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-Computer-Operator-2024-GS-CompOp-07-2024/q040.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -1767,12 +1788,12 @@
   "paper": "GS-CompOp-07-2024",
   "q_no": 62,
   "context": null,
-  "question": "The memory capacity for m data lines and n address 1 lines is determined by",
+  "question": "The memory capacity for m data lines and n address lines is determined by",
   "options": {
    "A": "2n × m",
-   "B": "mxn",
-   "C": "",
-   "D": "n× m2 2"
+   "B": "m×n 2",
+   "C": "2m ×n",
+   "D": "nm 2"
   },
   "answer": "A",
   "answer_text": null,
@@ -1786,11 +1807,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-Computer-Operator-2024-GS-CompOp-07-2024/q062.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -2361,12 +2380,12 @@
   "paper": "GS-CompOp-07-2024",
   "q_no": 82,
   "context": null,
-  "question": "Which of the following pairs is/are not correctly matched? Name of the Bridge Name of the State\n(i) Atal Setu : Uttar Pradesh\nii)Vidyasagar Setu Odisha\n(iii) Naranarayan Setu Assam",
+  "question": "Which of the following pairs is/are not correctly matched? Name of the Bridge Name of the State\n(i) Atal Setu : Uttar Pradesh\n(ii) Vidyasagar Setu Odisha\n(ii) Naranarayan Setu Assam\n(iv) Mahatma Gandhi Gujarat Setu\nSelect the correct option from the\ncodes given below.",
   "options": {
-   "A": "iν) Mahatma Gandhi Gujarat Setu Select the correct option from the codes given below.",
-   "B": "(i) only () (i) and (ii) only",
-   "C": "(ii) and (iii)",
-   "D": "(i (i) and (iv)"
+   "A": "(i) only",
+   "B": "(i) and (ii) only",
+   "C": "() (ii) and (i)",
+   "D": "(i) (ii) and (iν)"
   },
   "answer": "D",
   "answer_text": null,
@@ -2380,12 +2399,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "symbols",
-   "match_unverified"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-Computer-Operator-2024-GS-CompOp-07-2024/q082.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {

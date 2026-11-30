@@ -412,8 +412,13 @@
   "paper": "Asst-Manager-APGCL-HR-11-2023",
   "q_no": 15,
   "context": null,
-  "question": "The Indian National Trade Union Congress was founded in the year\n(A) 1947 (B) 1948 1962 1990",
-  "options": {},
+  "question": "The Indian National Trade Union Congress was founded in the year",
+  "options": {
+   "A": "b1947",
+   "B": "1948",
+   "C": "1962",
+   "D": "1990"
+  },
   "answer": "A",
   "answer_text": null,
   "answer_note": null,
@@ -426,11 +431,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-APGCL-Assistant-Manager-2023-Asst-Manager-APGCL-HR-11-2023/q015.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -2559,8 +2562,13 @@
   "paper": "Asst-Manager-APGCL-HR-11-2023",
   "q_no": 89,
   "context": null,
-  "question": "The appropriate government shall revise the minimum rates of wages under the Minimum Wages Act, 1948 at least once in every\n(A) 2 years 3 years\n(C) 4 years (D) 5 years",
-  "options": {},
+  "question": "The appropriate government shall revise the minimum rates of wages under the Minimum Wages Act, 1948 at least once in every",
+  "options": {
+   "A": "2 years",
+   "B": "3 years",
+   "C": "4 years",
+   "D": "5 years"
+  },
   "answer": "D",
   "answer_text": null,
   "answer_note": null,
@@ -2573,11 +2581,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-APGCL-Assistant-Manager-2023-Asst-Manager-APGCL-HR-11-2023/q089.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {

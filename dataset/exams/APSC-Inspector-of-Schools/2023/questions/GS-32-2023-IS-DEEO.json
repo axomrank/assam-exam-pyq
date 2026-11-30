@@ -151,8 +151,13 @@
   "paper": "GS-32-2023-IS-DEEO",
   "q_no": 6,
   "context": null,
-  "question": "Rigveda contains the maximum numbers of Shlokas with regard to Indra Brahma )Vishnu ) Shiva",
-  "options": {},
+  "question": "Rigveda contains the maximum numbers of Shlokas with regard to",
+  "options": {
+   "A": "Indra",
+   "B": "Brahma",
+   "C": "Vishnu",
+   "D": "Shiva"
+  },
   "answer": "A",
   "answer_text": null,
   "answer_note": null,
@@ -165,11 +170,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-Inspector-of-Schools-2023-GS-32-2023-IS-DEEO/q006.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -1345,8 +1348,13 @@
   "paper": "GS-32-2023-IS-DEEO",
   "q_no": 47,
   "context": null,
-  "question": "The President can be impeached on the grounds of violating the Constitution by )the Chief Justice of India fionvo () the Vice President of India () the Speaker of the Lok Sabha inomg(D)the twoHouses (of the Parliament",
-  "options": {},
+  "question": "The President can be impeached on the grounds ofviolating the Constitution by",
+  "options": {
+   "A": "the Chief Justice of India",
+   "B": "the Vice President of India",
+   "C": "the Speaker of the Lok Sabha",
+   "D": "thetwoHouses of the Parliament"
+  },
   "answer": "D",
   "answer_text": null,
   "answer_note": null,
@@ -1359,11 +1367,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-Inspector-of-Schools-2023-GS-32-2023-IS-DEEO/q047.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -1401,8 +1407,13 @@
   "paper": "GS-32-2023-IS-DEEO",
   "q_no": 49,
   "context": null,
-  "question": "Identify the sentence with the correct use of subjunctive mood. If I was you, I would apologise.\n(B)If I were you, I would apologise. If I be you, I would apologise. (If I am you, I would apologise.",
-  "options": {},
+  "question": "Identify the sentence with the correct use of subjunctive mood.",
+  "options": {
+   "A": "If I was you, I would apologise.",
+   "B": "If I were you, I would apologise.",
+   "C": "If I be you, I would apologise.",
+   "D": "If I am you, I would apologise."
+  },
   "answer": "B",
   "answer_text": null,
   "answer_note": null,
@@ -1415,11 +1426,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-Inspector-of-Schools-2023-GS-32-2023-IS-DEEO/q049.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -1429,12 +1438,12 @@
   "paper": "GS-32-2023-IS-DEEO",
   "q_no": 50,
   "context": null,
-  "question": "How does the NEP, 2020 address the issue of early childhood care and dhed education?",
+  "question": "How does the NEP, 2020 address the issue of early childhood care and education?",
   "options": {
    "A": "It proposes establishment of Anganwadi centres",
    "B": "It recommends special schools for early childhood education",
    "C": "It integrates early childhood care and education with formal schooling",
-   "D": "It suggests excluding early atnsbieoq childhood care and education from formal education system"
+   "D": "It suggests excluding early childhood care and education from formal education system"
   },
   "answer": "C",
   "answer_text": null,
@@ -1448,11 +1457,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "low_confidence"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-Inspector-of-Schools-2023-GS-32-2023-IS-DEEO/q050.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -2230,8 +2237,13 @@
   "paper": "GS-32-2023-IS-DEEO",
   "q_no": 77,
   "context": null,
-  "question": "The NEP, 2020 has emphasized on quality teacher education and recommends formulation of a common set of guidelines for teacher education for the purpose. The set of guidelines already published is known as ornq National Curriculum Framework for Teacher Education (NCFTE)\n(B) National : Professional Standards for Teachers (NPST)\n(C) National Higher Education Qualifications Framework (NHEQF) () Professional Standards and Guidelines for Teachers (PSGT)",
-  "options": {},
+  "question": "The NEP, 2020 has emphasized on quality teacher education and recommends formulation of common set of guidelines for teacher education for the purpose. The set of guidelines already published is known as",
+  "options": {
+   "A": "National Curriculum Framework d for Teacher Education (NCFTE)",
+   "B": "National Professional Standards for Teachers (NPST)",
+   "C": "National Higher biaEducation Qualifications Framework (NHEQF)",
+   "D": "I Professional Standards and Guidelines for Teachers (PSGT)"
+  },
   "answer": "B",
   "answer_text": null,
   "answer_note": null,
@@ -2244,11 +2256,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-Inspector-of-Schools-2023-GS-32-2023-IS-DEEO/q077.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -2916,12 +2926,10 @@
   "subtopic": "",
   "flags": [
    "symbols",
-   "low_confidence"
+   "low_confidence",
+   "image_dropped_checked"
   ],
-  "images": [
-   "images/APSC-Inspector-of-Schools-2023-GS-32-2023-IS-DEEO/q100.webp",
-   "images/APSC-Inspector-of-Schools-2023-GS-32-2023-IS-DEEO/q100-1.webp"
-  ],
+  "images": [],
   "in_site": true
  }
 ]

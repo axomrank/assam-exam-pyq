@@ -642,11 +642,10 @@
   "subtopic": "",
   "flags": [
    "symbols",
-   "low_confidence"
+   "low_confidence",
+   "image_dropped_checked"
   ],
-  "images": [
-   "images/APSC-Forensic-Scientific-Officer-2023-Ques-Docs-SO-26-2023/q022.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -975,7 +974,7 @@
   "paper": "Ques-Docs-SO-26-2023",
   "q_no": 34,
   "context": null,
-  "question": "Match List—I with List—II and select the correct answer using the codes given below the lists :\nList-I:\n  a. Defect marked by irregular shaky strokes\n  b. Signatures created by imagination of the forger\n  c. Technique of writing with hand using writing instrument\n  d. Hiding the character 4. Spurious using opaque material\nList-II:\n  1. Penmanship\n  2. Obliteration\n  3. Tremor\nCodes :",
+  "question": "Match List—I with List—II and select the correct answer using the codes given below the lists :\nList-I:\n  a. Defect marked by irregular shaky strokes\n  b. Signatures created by imagination of the forger\n  c. Technique of writing with hand using writing instrument\n  d. Hiding the character\nList-II:\n  1. Penmanship\n  2. Obliteration\n  3. Tremor\n  4. Spurious using opaque material\nCodes :",
   "options": {
    "A": "a-2, b-1, C-3, d-4",
    "B": "a-4, b-2, c-3, d-1",
@@ -995,11 +994,9 @@
   "subtopic": "",
   "match": true,
   "flags": [
-   "match_unverified"
+   "image_dropped_checked"
   ],
-  "images": [
-   "images/APSC-Forensic-Scientific-Officer-2023-Ques-Docs-SO-26-2023/q034.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -1796,8 +1793,13 @@
   "paper": "Ques-Docs-SO-26-2023",
   "q_no": 62,
   "context": null,
-  "question": "The draft, Data Empowerment and Protection Architecture has been released by the\nNITI Aayog\nUIDAI\n(C) Ministry of Electronics and Information Technology\nDigital Communications $fra}$ Commission\na",
-  "options": {},
+  "question": "The draft, Data Empowerment and Protection Architecture has been released by the",
+  "options": {
+   "A": "NITI Aayog",
+   "B": "UIDAI",
+   "C": "Ministry of Electronics and Information Technology",
+   "D": "Digital Communications Commission"
+  },
   "answer": "A",
   "answer_text": null,
   "answer_note": null,
@@ -1810,12 +1812,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete",
-   "symbols"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-Forensic-Scientific-Officer-2023-Ques-Docs-SO-26-2023/q062.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -1941,12 +1940,12 @@
   "paper": "Ques-Docs-SO-26-2023",
   "q_no": 67,
   "context": null,
-  "question": "The Nobel Prize in Literature for the year 2023 was won by\n(A) Louise Glück\nAnnie Ernaux\n) Jon Fosse\n(D) Abdulrazak Gurnah\n6. Which of the following is not a dwarf planet?",
+  "question": "The Nobel Prize in Literature for the year 2023 was won by",
   "options": {
-   "A": "Pluto",
-   "B": "Ceres",
-   "C": "Makemake",
-   "D": "Mimas"
+   "A": "Louise Glück",
+   "B": "Annie Ernaux",
+   "C": "Jon Fosse",
+   "D": "Abdulrazak Gurnah"
   },
   "answer": "C",
   "answer_text": null,
@@ -1960,11 +1959,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "match_unverified"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-Forensic-Scientific-Officer-2023-Ques-Docs-SO-26-2023/q067.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {

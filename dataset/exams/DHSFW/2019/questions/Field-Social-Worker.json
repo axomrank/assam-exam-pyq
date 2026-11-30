@@ -266,8 +266,13 @@
   "paper": "Field-Social-Worker",
   "q_no": 17,
   "context": null,
-  "question": "Why is Rajghat' famous?\n(A) It is a village of fancy carvings the Samadhi of Mahatma Gandhi CIt is an important riverine port )It was a place of worship of ancient kings",
-  "options": {},
+  "question": "Why is Rajghat' famous?",
+  "options": {
+   "A": "It is a village of fancy carvings",
+   "B": "is the Samadhi of Mahatma Gandhi",
+   "C": "It is an important riverine port",
+   "D": "It was a place of worship of ancient kings"
+  },
   "answer": null,
   "answer_text": null,
   "answer_note": null,
@@ -280,11 +285,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete"
+   "reocr"
   ],
-  "images": [
-   "images/DHSFW-2019-Field-Social-Worker/q017.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -466,8 +469,13 @@
   "paper": "Field-Social-Worker",
   "q_no": 25,
   "context": null,
-  "question": "How many Lok Sabha seats are there for Assam? L (∀) ) 12\n(D)20",
-  "options": {},
+  "question": "How many Lok Sabha seats are there for Assam?",
+  "options": {
+   "A": "7",
+   "B": "12",
+   "C": "9 14",
+   "D": "20"
+  },
   "answer": null,
   "answer_text": null,
   "answer_note": null,
@@ -480,12 +488,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete",
-   "symbols"
+   "reocr"
   ],
-  "images": [
-   "images/DHSFW-2019-Field-Social-Worker/q025.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -524,8 +529,13 @@
   "paper": "Field-Social-Worker",
   "q_no": 27,
   "context": null,
-  "question": "Who wrote the book, A Tale of Two Cities? +) Charles Dickens χ(B) Lewis Carroll () Thomas Hardy\n(D) George Bernard Shaw",
-  "options": {},
+  "question": "Who wrote the book, A Tale of Two Cities?",
+  "options": {
+   "A": "Charles Dickens",
+   "B": "X(B) Lewis Carroll",
+   "C": "Thomas Hardy",
+   "D": "George Bernard Shaw"
+  },
   "answer": null,
   "answer_text": null,
   "answer_note": null,
@@ -538,12 +548,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete",
-   "symbols"
+   "reocr"
   ],
-  "images": [
-   "images/DHSFW-2019-Field-Social-Worker/q027.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -553,8 +560,13 @@
   "paper": "Field-Social-Worker",
   "q_no": 28,
   "context": null,
-  "question": "Subroto Cup is played for cricket hockey badminton",
-  "options": {},
+  "question": "Subroto Cup is played for",
+  "options": {
+   "A": "football",
+   "B": "cricket",
+   "C": "hockey",
+   "D": "badminton"
+  },
   "answer": null,
   "answer_text": null,
   "answer_note": null,
@@ -567,11 +579,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete"
+   "reocr"
   ],
-  "images": [
-   "images/DHSFW-2019-Field-Social-Worker/q028.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -1303,8 +1313,13 @@
   "paper": "Field-Social-Worker",
   "q_no": 58,
   "context": null,
-  "question": "What is the superlative of little? Most little\nC) Littlest Lest",
-  "options": {},
+  "question": "What is the superlative of little?",
+  "options": {
+   "A": "X ) Least",
+   "B": "Most little",
+   "C": "NC)Littlest",
+   "D": "Lest"
+  },
   "answer": null,
   "answer_text": null,
   "answer_note": null,
@@ -1317,11 +1332,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete"
+   "reocr"
   ],
-  "images": [
-   "images/DHSFW-2019-Field-Social-Worker/q058.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -1911,11 +1924,10 @@
   "subtopic": "",
   "flags": [
    "symbols",
-   "low_confidence"
+   "low_confidence",
+   "image_dropped_checked"
   ],
-  "images": [
-   "images/DHSFW-2019-Field-Social-Worker/q077.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -2578,8 +2590,13 @@
   "paper": "Field-Social-Worker",
   "q_no": 100,
   "context": null,
-  "question": "A building must have\n(A) people walls\nplayground\ngarden",
-  "options": {},
+  "question": "A building must have",
+  "options": {
+   "A": "people",
+   "B": "walls",
+   "C": "playground",
+   "D": "garden"
+  },
   "answer": null,
   "answer_text": null,
   "answer_note": null,
@@ -2592,11 +2609,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete"
+   "reocr"
   ],
-  "images": [
-   "images/DHSFW-2019-Field-Social-Worker/q100.webp"
-  ],
+  "images": [],
   "in_site": true
  }
 ]

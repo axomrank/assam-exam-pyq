@@ -1058,9 +1058,9 @@
   "paper": "Asst-Mana-APDCL-GS-06-2023",
   "q_no": 37,
   "context": null,
-  "question": "Identify the correct statement/ statements from the following and\nselect the correct answer using the\ncode given below : I. India's manned ocean mission is named as Mahasagaryaan.\nII. India's manned ocean mission is named as Samudrayaan.\nIII. National Institute of Ocean Technology (NIOT) will be undertaking India's manned ocean mission.\nIV. Matsya 6000 is a part of the India's manned ocean mission.",
+  "question": "Identify the correct statement/ statements from the following and\nselect the correct answer using the\ncode given below : I. India's manned ocean mission is named as Mahasagaryaan.\nII. India's manned ocean mission is named as Samudrayaan.\nIII. National Institute of Ocean Technology(NIOT) will be undertaking India's manned ocean mission.\nIV. Matsya 6000 is a part of the India's manned ocean mission.",
   "options": {
-   "A": "",
+   "A": "I",
    "B": "II",
    "C": "II and III",
    "D": "II, III and IV"
@@ -1077,11 +1077,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-APDCL-Assistant-Manager-2023-Asst-Mana-APDCL-GS-06-2023/q037.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -1349,7 +1347,7 @@
   "question": "Impediment",
   "options": {
    "A": "Inform",
-   "B": "Confirm",
+   "B": "onfirm",
    "C": "Impairment",
    "D": "Hindrance"
   },
@@ -1365,11 +1363,10 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "question_short"
+   "question_short",
+   "reocr"
   ],
-  "images": [
-   "images/APSC-APDCL-Assistant-Manager-2023-Asst-Mana-APDCL-GS-06-2023/q046.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -1431,11 +1428,10 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "question_short"
+   "question_short",
+   "reocr"
   ],
-  "images": [
-   "images/APSC-APDCL-Assistant-Manager-2023-Asst-Mana-APDCL-GS-06-2023/q048.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -1793,8 +1789,13 @@
   "paper": "Asst-Mana-APDCL-GS-06-2023",
   "q_no": 61,
   "context": null,
-  "question": "In the early 20th century, Indian nationalists began to newspapers explicitly to advocate their cause.\npublish\nbring out\npromote\n(Destablish\nChange the voice in the following sentences (Question Nos. 6267) :",
-  "options": {},
+  "question": "In the early 20th century, Indian nationalists began to newspapers explicitly to advocate their cause.\n(A)publish",
+  "options": {
+   "A": "bringout promote",
+   "B": "establish",
+   "C": "Change the voice in the following sentences",
+   "D": "Question Nos. 6267) :"
+  },
   "answer": "B",
   "answer_text": null,
   "answer_note": null,
@@ -1807,11 +1808,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-APDCL-Assistant-Manager-2023-Asst-Mana-APDCL-GS-06-2023/q061.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {

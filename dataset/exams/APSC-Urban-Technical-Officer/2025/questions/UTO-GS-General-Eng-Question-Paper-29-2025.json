@@ -794,12 +794,12 @@
   "paper": "UTO-GS-General-Eng-Question-Paper-29-2025",
   "q_no": 28,
   "context": null,
-  "question": "In respect of Umananda Island, identify the correct statements from the codes given below :\n(i) The Umananda Island is also known as Peacock Island.\n(ii) The Umananda Island is also known as Bhasmachal.\n(ii) The British named the Umananda Island as Peacock Island.\n(iv) According to Hindu mythology, Shiva resided in Umananda Island in the of Bhayananda.\nCodes :\n(A) (i) and (ii) only\n(iii) and (iv) only\n(i), (ii) and (iv) only\n(D) All statements are correct\n29. With reference to the Burhi Dihing River, identify the correct statement(s) from the codes given below :\n(i) It originates in the eastern Himalayas (the Patkai Hills).\n(ii) It has created a number of oxbow lakes in its watershed.\n(iii) Namdapha River is its tributary on its northern bank.\n(iv) Disang River is its tributary on its southern bank.\nCodes : )(i) only",
+  "question": "In respect of Umananda Island, identify the correct statements from the codes given below :\n(i) The Umananda Island is also known as Peacock Island.\n(ii) The Umananda Island is also known as Bhasmachal.\n(iii) The British named the Umananda Island as Peacock Island.\n(iv) According to Hindu mythology, Shiva resided in Umananda Islandin the form of Bhayananda.\nCodes :",
   "options": {
-   "A": "iv)only",
-   "B": "ii)andivonly",
-   "C": "All statements are correct",
-   "D": "7 [ P.T.O."
+   "A": "(i) and (ii) only",
+   "B": "ii) and (iv) only",
+   "C": "i), (ii) and (iv) only",
+   "D": "All statements are correct"
   },
   "answer": "D",
   "answer_text": null,
@@ -813,11 +813,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "match_unverified"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-Urban-Technical-Officer-2025-UTO-GS-General-Eng-Question-Paper-29-2025/q028.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -858,7 +856,7 @@
   "context": null,
   "question": "How many UNESCO World Heritage Sites are there in Assam?",
   "options": {
-   "A": "",
+   "A": "1",
    "B": "2",
    "C": "3",
    "D": "4"
@@ -875,11 +873,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-Urban-Technical-Officer-2025-UTO-GS-General-Eng-Question-Paper-29-2025/q030.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -1034,12 +1030,12 @@
   "paper": "UTO-GS-General-Eng-Question-Paper-29-2025",
   "q_no": 36,
   "context": null,
-  "question": "Match the following and select the correct answer from the codes given below : River system Origin/Feature\na. Siang 1. Brahmagiri Hills\nb. Godavari 2. Angsi glacier",
+  "question": "Match the following and select the correct answer from the codes given below : River system Origin/Feature\nList-I:\n  a. Siang\n  b. Godavari\n  c. Narmada\n  d. Mahanadi\nList-II:\n  1. Brahmagiri Hills\n  2. Angsi glacier\n  3. Maikal range\n  4. Sihawa range\nCodes :",
   "options": {
-   "A": "c. Narmada 3. Maikal range d. Mahanadi 4. Sihawa range Codes :",
-   "B": "a-3,b-2, c-1, d-4",
-   "C": "a-2, b-3, c-4, d-1",
-   "D": "a-1, b-4, c-3, d-2 a-2, b-1, c-3, d-4"
+   "A": "a-3, b-2, c-1, d-4",
+   "B": "a-2, b-3, c-4, d-1",
+   "C": "a-1, b-4, c-3, d-2",
+   "D": "a-2, b-1,c-3, d-4"
   },
   "answer": "D",
   "answer_text": null,
@@ -1053,11 +1049,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "match_unverified"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-Urban-Technical-Officer-2025-UTO-GS-General-Eng-Question-Paper-29-2025/q036.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -1361,7 +1355,7 @@
   "paper": "UTO-GS-General-Eng-Question-Paper-29-2025",
   "q_no": 47,
   "context": null,
-  "question": "Match the books in List—I with their authors List-II using the codes given below the Lists : List-—I List—II\nList-I:\n  a. Mereng\n  b. Yaruingam\n  c. Bedonar Ulka 3. Homen Borgohain\n  d. Pita, Putra\nList-II:\n  1. Ambikagiri Raichoudhury\n  2. Anuradha Sharma Pujari\n  4. Birendra Kumar Bhattacharya\nCodes :",
+  "question": "Match the books in List—I with their authors List-II using the codes given below the Lists : List-—I List—II\nList-I:\n  a. Mereng\n  b. Yaruingam\n  c. Bedonar Ulka\n  d. Pita, Putra\nList-II:\n  1. Ambikagiri Raichoudhury\n  2. Anuradha Sharma Pujari\n  3. Homen Borgohain\n  4. Birendra Kumar Bhattacharya\nCodes :",
   "options": {
    "A": "a-1, b-3, c-2, d-4",
    "B": "a-4, b-3, c-1, d-2",
@@ -1381,11 +1375,9 @@
   "subtopic": "",
   "match": true,
   "flags": [
-   "match_unverified"
+   "image_dropped_checked"
   ],
-  "images": [
-   "images/APSC-Urban-Technical-Officer-2025-UTO-GS-General-Eng-Question-Paper-29-2025/q047.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -1743,7 +1735,7 @@
   "paper": "UTO-GS-General-Eng-Question-Paper-29-2025",
   "q_no": 60,
   "context": null,
-  "question": "Match the Institutions in List—I with their objectives in List—II and select the correct answer from the codes given below :\nList-I:\n  a.RBI\n  b. IDBI\n  c. NABARD 3. Credit and inclusion for\n  d. RRB\nList-II:\n  1. Rural development and refinance support\n  2. Monetary stability and financial supervision rural poor\n  4. Promote and finance industries\nCodes :",
+  "question": "Match the Institutions in List—I with their objectives in List—II and select the correct answer from the codes given below :\nList-I:\n  a.RBI\n  b. IDBI\n  c. NABARD\n  d. RRB\nList-II:\n  1. Rural development and refinance support\n  2. Monetary stability and financial supervision rural poor\n  3. Credit and inclusion for\n  4. Promote and finance industries\nCodes :",
   "options": {
    "A": "a-3, b-4, c-1, d-2",
    "B": "a-1, b-2, c-3, d-4",
@@ -1763,11 +1755,9 @@
   "subtopic": "",
   "match": true,
   "flags": [
-   "match_unverified"
+   "image_dropped_checked"
   ],
-  "images": [
-   "images/APSC-Urban-Technical-Officer-2025-UTO-GS-General-Eng-Question-Paper-29-2025/q060.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -2209,11 +2199,10 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "low_confidence"
+   "low_confidence",
+   "image_dropped_checked"
   ],
-  "images": [
-   "images/APSC-Urban-Technical-Officer-2025-UTO-GS-General-Eng-Question-Paper-29-2025/q076.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -2716,8 +2705,13 @@
   "paper": "UTO-GS-General-Eng-Question-Paper-29-2025",
   "q_no": 94,
   "context": "Read the passage carefully and answer\n\nQuestions Nos. 9496 :\nIn the modern economy, knowledge has\nemerged as the most valuable form of\ncapital. Unlike traditional resources such\nas land or machinery, knowledge expands\nrather than diminishes with use. As\norganizations compete in a rapidly\nchanging world, their ability to create,\nshare, and apply knowledge often\ndetermines their long-term success. Yet,\nmanaging knowledge is not without\nchallenges. While information can be\nstored in databases, true knowledge\nresides in people-in their experiences,\ninsights, and judgments. Companies,\ntherefore, must cultivate cultures that\nencourage learning and collaboration\n3\trather than secrecy and competition.\nIronically, as digital technologies multiply\nthe means of communication, they also\nrisk overwhelming individuals with\nexcessive information, making it harder to\ndiscern what is truly valuable. In this\ncontext, wisdom-—the ability to apply\nknowledge judiciously—becomes more\ncrucial than ever.",
-  "question": "The main idea of the passage is that digital technologies make knowledge management simple knowledge is the most important and renewable form of capital\n(C) traditional resources are still more valuable than knowledge\n(D) information and knowledge mean the same thing",
-  "options": {},
+  "question": "The main idea of the passage is that",
+  "options": {
+   "A": "digital technologies make knowledge management simple",
+   "B": "knowledge is the most important and renewable form of capital",
+   "C": "traditional resources are still more valuable than knowledge",
+   "D": "informationand knowledge mean the same thing"
+  },
   "answer": "B",
   "answer_text": null,
   "answer_note": null,
@@ -2730,11 +2724,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-Urban-Technical-Officer-2025-UTO-GS-General-Eng-Question-Paper-29-2025/q094.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -2860,8 +2852,13 @@
   "paper": "UTO-GS-General-Eng-Question-Paper-29-2025",
   "q_no": 99,
   "context": null,
-  "question": "Select the appropriate antonym of the following idiom : Throw in the towel'\n(A) Give up Withdraw Withstand () Renounce",
-  "options": {},
+  "question": "Select the appropriate antonym of the following idiom : 'Throw in the towel'",
+  "options": {
+   "A": "Give up",
+   "B": "Withdraw",
+   "C": "Withstand",
+   "D": "Renounce"
+  },
   "answer": "C",
   "answer_text": null,
   "answer_note": null,
@@ -2874,11 +2871,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-Urban-Technical-Officer-2025-UTO-GS-General-Eng-Question-Paper-29-2025/q099.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {

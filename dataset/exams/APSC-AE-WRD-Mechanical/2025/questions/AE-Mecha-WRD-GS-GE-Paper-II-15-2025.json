@@ -6,8 +6,13 @@
   "paper": "AE-Mecha-WRD-GS-GE-Paper-II-15-2025",
   "q_no": 1,
   "context": null,
-  "question": "Jain philosophy is known as () Pudgala (B) Samkhya ) Samachari (D) Syadvada",
-  "options": {},
+  "question": "Jain philosophy is known as",
+  "options": {
+   "A": "Pudgala",
+   "B": "Samkhya",
+   "C": "Samachari",
+   "D": "Syadvada"
+  },
   "answer": "D",
   "answer_text": null,
   "answer_note": null,
@@ -20,11 +25,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-AE-WRD-Mechanical-2025-AE-Mecha-WRD-GS-GE-Paper-II-15-2025/q001.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -64,8 +67,13 @@
   "paper": "AE-Mecha-WRD-GS-GE-Paper-II-15-2025",
   "q_no": 3,
   "context": null,
-  "question": "Rummindei Pillar of Ashoka is put up to mark Buddha's birth place Benlightenment first sermon death",
-  "options": {},
+  "question": "Rummindei Pillar of Ashoka is put up to mark Buddha's",
+  "options": {
+   "A": "birth place",
+   "B": "enlightenment",
+   "C": "first sermon",
+   "D": "death"
+  },
   "answer": "A",
   "answer_text": null,
   "answer_note": null,
@@ -78,11 +86,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-AE-WRD-Mechanical-2025-AE-Mecha-WRD-GS-GE-Paper-II-15-2025/q003.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -92,8 +98,13 @@
   "paper": "AE-Mecha-WRD-GS-GE-Paper-II-15-2025",
   "q_no": 4,
   "context": null,
-  "question": "Harshacharita was written by Kautilya () Hiuen Tsang Aryabhata(Banabhatta",
-  "options": {},
+  "question": "Harshacharita was written by",
+  "options": {
+   "A": "Kautilya",
+   "B": "Hiuen Tsang",
+   "C": "Aryabhata",
+   "D": "Banabhatta"
+  },
   "answer": "D",
   "answer_text": null,
   "answer_note": null,
@@ -106,11 +117,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-AE-WRD-Mechanical-2025-AE-Mecha-WRD-GS-GE-Paper-II-15-2025/q004.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -207,8 +216,13 @@
   "paper": "AE-Mecha-WRD-GS-GE-Paper-II-15-2025",
   "q_no": 8,
   "context": null,
-  "question": "Brihadeshwara Temple at Tanjore was built by Rajaraja I Rajaraja II Chandragupta Maurya Rajendra Chola",
-  "options": {},
+  "question": "Brihadeshwara Temple at Tanjore was built by",
+  "options": {
+   "A": "Rajaraja I",
+   "B": "Rajaraja II",
+   "C": "Chandragupta Maurya",
+   "D": "Rajendra Chola"
+  },
   "answer": "A",
   "answer_text": null,
   "answer_note": null,
@@ -221,11 +235,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-AE-WRD-Mechanical-2025-AE-Mecha-WRD-GS-GE-Paper-II-15-2025/q008.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -322,8 +334,13 @@
   "paper": "AE-Mecha-WRD-GS-GE-Paper-II-15-2025",
   "q_no": 12,
   "context": null,
-  "question": "The style of temple architecture that came into vogue during the Cholas was Nagara Vesara Hoysala Dravidian",
-  "options": {},
+  "question": "The style of temple architecture that came into vogue during the Cholas was",
+  "options": {
+   "A": "Nagara",
+   "B": "Vesara",
+   "C": "Hoysala",
+   "D": "Dravidian"
+  },
   "answer": "D",
   "answer_text": null,
   "answer_note": null,
@@ -336,11 +353,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-AE-WRD-Mechanical-2025-AE-Mecha-WRD-GS-GE-Paper-II-15-2025/q012.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -379,12 +394,12 @@
   "paper": "AE-Mecha-WRD-GS-GE-Paper-II-15-2025",
   "q_no": 14,
   "context": null,
-  "question": "Ain-i-Akbari was written by ) Akbar Abul Fazl Amir Khusrow Ziauddin Barani\n15. Match the following Universities with their years of establishment :\na. Gauhati University 1.1994\nb. Dibrugarh University 2.1948\nc. Assam University .1965\nd. Rajiv Gandhi University 4. 1984\nSelect the correct answer using the\ncodes given below.\n(A) a b c d 1 2 3 4\nB) a b c d 2 3 1 4 ) a b c d 3 2 4 1\n(D) a b c d 2 1 4 3",
+  "question": "Ain-i-Akbari was written by",
   "options": {
-   "A": "16. The world's first institute for research on tea was established in",
-   "B": "Jorhat Sibsagar Golaghat Dibrugarh",
-   "C": "17. The author of Pre-Ahom Assam is () S. L. Baruah (S. K. Bhuyan Nayanjot Lahiri Edward Gait",
-   "D": "3 [P.T.O."
+   "A": "Akbar",
+   "B": "Abul Fazl",
+   "C": "Amir Khusrow",
+   "D": "Ziauddin Barani"
   },
   "answer": "B",
   "answer_text": null,
@@ -398,11 +413,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "match_unverified"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-AE-WRD-Mechanical-2025-AE-Mecha-WRD-GS-GE-Paper-II-15-2025/q014.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -591,8 +604,13 @@
   "paper": "AE-Mecha-WRD-GS-GE-Paper-II-15-2025",
   "q_no": 21,
   "context": null,
-  "question": "The Assam Railways and Trading Company was formed in the year\n(A) 1880 1826\nC) 1884 (D) 1881",
-  "options": {},
+  "question": "The Assam Railways and Trading Company was formed in the year",
+  "options": {
+   "A": "1880",
+   "B": "1826",
+   "C": "1884",
+   "D": "1881"
+  },
   "answer": "A",
   "answer_text": null,
   "answer_note": null,
@@ -605,11 +623,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-AE-WRD-Mechanical-2025-AE-Mecha-WRD-GS-GE-Paper-II-15-2025/q021.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -1142,7 +1158,7 @@
   "paper": "AE-Mecha-WRD-GS-GE-Paper-II-15-2025",
   "q_no": 40,
   "context": null,
-  "question": "Match the following :\nList-I:\n  a. A Comprehensive History of Assam\n  b. The Ahoms : A Reimagined History\n  c. A History of Assam 3. Arup Kumar\n  d. Tai-Ahom Religion and Customs\nList-II:\n  1. Padmeswar Gogoi\n  2. Swarna Lata Barua Dutta\n  4. Sir Edward Gait\nSelect the correct answer using the codes given below.",
+  "question": "Match the following :\nList-I:\n  a. A Comprehensive History of Assam\n  b. The Ahoms : A Reimagined History\n  c. A History of Assam\n  d. Tai-Ahom Religion and Customs\nList-II:\n  1. Padmeswar Gogoi\n  2. Swarna Lata Barua Dutta\n  3. Arup Kumar\n  4. Sir Edward Gait\nSelect the correct answer using the codes given below.",
   "options": {
    "A": "a-1, b-2, c-3, d-4",
    "B": "a-3, b-1, c-2, d-4",
@@ -1162,11 +1178,9 @@
   "subtopic": "",
   "match": true,
   "flags": [
-   "match_unverified"
+   "image_dropped_checked"
   ],
-  "images": [
-   "images/APSC-AE-WRD-Mechanical-2025-AE-Mecha-WRD-GS-GE-Paper-II-15-2025/q040.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -1322,12 +1336,12 @@
   "paper": "AE-Mecha-WRD-GS-GE-Paper-II-15-2025",
   "q_no": 46,
   "context": null,
-  "question": "Match the following :\nList-I:\n  a. The Brahmaputra\n  b. Burden of History : Assam and the Partition-Unresolved Issues\n  c. Confronting the State : ULFA's Quest for Sovereignty\n  d. India Against Itself : 4. Nani Gopal Assam and the Politics of Nationality\nList-II:\n  1. Udayon Misra\n  2. Sanjib Baruah\n  3. Arup Kumar Dutta Mahanta\nSelect the correct answer using the codes given below.",
+  "question": "Match the following :\nList-I:\n  a. The Brahmaputra\n  b. Burden of History : Assam and the Partition-Unresolved Issues\n  C. Confronting the State : ULFA's Quest for Sovereignty\n  d. India Against Itself : Assam and the Politics of Nationality\nList-II:\n  1. Udayon Misra\n  2. Sanjib Baruah\n  3. Arup Kumar Dutta\n  4. Nani Gopal Mahanta\nSelect the correct answer using the codes given below.",
   "options": {
-   "A": "a-1, b-2, c-3, d-4",
-   "B": "a-1, b-3, c-4, d-2",
-   "C": "a-3, b-4, c-1, d-2",
-   "D": "a-3, b-1, c-4, d-2"
+   "A": "a b c d 1 2 3 4",
+   "B": "a b c p 1 3 4 2",
+   "C": "a b c d 3 4 1 2",
+   "D": "a b c d 3 1 4 2"
   },
   "answer": "D",
   "answer_text": null,
@@ -1342,11 +1356,9 @@
   "subtopic": "",
   "match": true,
   "flags": [
-   "match_unverified"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-AE-WRD-Mechanical-2025-AE-Mecha-WRD-GS-GE-Paper-II-15-2025/q046.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -2634,12 +2646,12 @@
   "paper": "AE-Mecha-WRD-GS-GE-Paper-II-15-2025",
   "q_no": 92,
   "context": null,
-  "question": "Match the following Parks/Wildlife Sanctuaries with their correct river systems : I—n\nList-I:\n  a. Kaziranga :\n  b. Raimona National\n  c. Dibru-Saikhowa\n  d. Pani Dihing Wild-\nList-II:\n  1. Brahmaputra- National Park Disang\n  2. Brahmaputra- Park Lohit-Dibru\n  3. Sankosh National Park\n  4. Brahmaputra life Sanctuary\nSelect the correct answer using the\ncodes given below.",
+  "question": "Match the following Parks/Wildlife Sanctuaries with their correct river systems : Column—ⅡI\nList-I:\n  a. Kaziranga National Park\n  b. Raimona National Park\n  c. Dibru-Saikhowa National Park\n  d. Pani Dihing Wild-life Sanctuary\nList-II:\n  1. Brahmaputra- Disang\n  2. Brahmaputra- Lohit-Dibru\n  3. Sankosh\n  4. Brahmaputra\nSelect the correct answer using the codes given below.",
   "options": {
-   "A": "a-1, b-2, c-3, d-4",
-   "B": "a-4, b-3, c-2, d-1",
-   "C": "a-4, b-3, c-1, d-2",
-   "D": "a-2, b-3, c-4, d-1"
+   "A": "b c d 1 2 3 4",
+   "B": "a b c d 4 3 2 1",
+   "C": "a b c d 4 3 1 2",
+   "D": "a b c d 2 3 4 1"
   },
   "answer": "B",
   "answer_text": null,
@@ -2653,11 +2665,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "match_unverified"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-AE-WRD-Mechanical-2025-AE-Mecha-WRD-GS-GE-Paper-II-15-2025/q092.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {

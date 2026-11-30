@@ -658,7 +658,7 @@
   "paper": "Lib-Arch-Off-GS-InfoSc-13-2021",
   "q_no": 23,
   "context": null,
-  "question": "Match List-I with List-II and select the correct answer using the codes given below the Lists :\nList-I:\n  a. A History of Assam\n  b. The Quest for Modern Assam\n  c. History of Medieval Assam\n  d. India from Curzon to Nehru and After\nList—I:\n  1.Sanjay Sen\n  2.Durga Das\n  3. Sir Edward Gait\n  4. Arupjyoti Saikia\nCodes :",
+  "question": "Match ListI with List—II and select the correct answer using the codes given below the Lists :\nList-I:\n  a. A History of Assam\n  b. The Quest for Modern Assam\n  C. History of Medieval Assam\n  d. India from Curzon to Nehru and After\nList-II:\n  1.Sanjay Sen\n  2.Durga Das\n  3. Sir Edward Gait\n  4. Arupjyoti Saikia\nCodes :",
   "options": {
    "A": "a-1, b-4, c-2, d-3",
    "B": "a-3, b-1, c-4, d-2",
@@ -678,11 +678,9 @@
   "subtopic": "",
   "match": true,
   "flags": [
-   "match_unverified"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-Librarian-cum-Archive-Officer-2021-Lib-Arch-Off-GS-InfoSc-13-2021/q023.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -1404,12 +1402,12 @@
   "paper": "Lib-Arch-Off-GS-InfoSc-13-2021",
   "q_no": 48,
   "context": null,
-  "question": "Which of the following are true statements?\n(i) \"Swanirbhari Naari\" is a scheme under the Directorate of Handlooms and Textiles which was inaugurated by Dr. Himanta Biswa Sarma on January 13, 2022.\n(ii) Main objective of this scheme is to arrange purchase of 31 hand-loom-produced Textile products directly from the weavers without the involvement of any middlemen.\n(iii) Under this scheme, a maximum of Rupees 2 lakhs is awarded to each weaver on loan basis which can be returned to the Government of Assam without any interest.",
+  "question": "Which of the following are true statements?\n(i) \"Swanirbhari Naari\" is a scheme under the Directorate of Handlooms and Textiles which was inaugurated by Dr. Himanta Biswa Sarma on January 13, 2022.\n(ii) Main objective of this scheme is to arrange purchase of 31 hand-loom-produced Textile products directly from the weavers without the involvement of any middlemen.\n(iii) Under this scheme, a maximum of Rupees 2 lakhs is awarded to each weaver on loan basis which can be returned to the Government of Assam without any interest.\n(iv) Altogether 100 procurement centers of traditional goods under this scheme have been opened across Assam.\nSelect the correct answer.",
   "options": {
-   "A": "iv) Altogether 100 procurement centers of traditional goods under this scheme have been opened across Assam. Select the correct answer.",
-   "B": "(i) and (ii)",
-   "C": "i), (ii) and (iv)",
-   "D": "i), (ii) and (ii) All of the above"
+   "A": "(i) and (ii)",
+   "B": "(i), (ii) and (iv)",
+   "C": "(i), (ii) and (iii)",
+   "D": "All of the above"
   },
   "answer": "B",
   "answer_text": null,
@@ -1423,11 +1421,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "match_unverified"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-Librarian-cum-Archive-Officer-2021-Lib-Arch-Off-GS-InfoSc-13-2021/q048.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -1471,11 +1467,11 @@
   "paper": "Lib-Arch-Off-GS-InfoSc-13-2021",
   "q_no": 50,
   "context": null,
-  "question": "Which of the following statements is/are correct?\n(i) The Assam Rifles is the oldest Central Paramilitary Force in India.\n(ii) The Indian Military Academy was established in 1932 at Dehradun, Uttarakhand.",
+  "question": "Which of the following statements is/are correct?\n(i) The Assam Rifles is the oldest Central Paramilitary Force in India.\n(ii) The Indian Military Academy was established in 1932 at Dehradun, Uttarakhand.\n(iii) The best passing out cadet of National Defence Academy is conferred the Lachit Borphukan gold medal every year from 1999.\nSelect the correct answer.",
   "options": {
-   "A": "iii) The best passing out cadet of National Defence Academy is conferred the Lachit Borphukan gold medal every year from 1999. Select the correct answer.",
-   "B": "Only (i) and (iii)",
-   "C": "Only (ii) and (iii) Only (iii)",
+   "A": "Only (i) and (iii)",
+   "B": "Only (ii) and (iii)",
+   "C": "Only (iii)",
    "D": "All of the above"
   },
   "answer": "D",
@@ -1490,11 +1486,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "match_unverified"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-Librarian-cum-Archive-Officer-2021-Lib-Arch-Off-GS-InfoSc-13-2021/q050.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -1504,12 +1498,12 @@
   "paper": "Lib-Arch-Off-GS-InfoSc-13-2021",
   "q_no": 51,
   "context": null,
-  "question": "How can ISBN 10-digit be converted to ISBN 13-digit?\n(i) Prefixing with 978\n(ii) Recalculating Check Digit\n(ii) Prefixing with 000",
+  "question": "How can ISBN 10-digit be converted to ISBN 13-digit?\n(i) Prefixing with 978\n(ii) Recalculating Check Digit\n(iii) Prefixing with 000\nSelect the correct answer.",
   "options": {
-   "A": "Select the correct answer.",
-   "B": "Only (i) Only (iii)",
+   "A": "Only (i)",
+   "B": "Only (iii)",
    "C": "ii) and (iii)",
-   "D": "i) and (ii)"
+   "D": "(i) and (ii)"
   },
   "answer": "D",
   "answer_text": null,
@@ -1523,11 +1517,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "match_unverified"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-Librarian-cum-Archive-Officer-2021-Lib-Arch-Off-GS-InfoSc-13-2021/q051.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -2261,7 +2253,7 @@
   "paper": "Lib-Arch-Off-GS-InfoSc-13-2021",
   "q_no": 77,
   "context": null,
-  "question": "Match List--I with List-II and select the correct answer using the codes given below the Lists :\nList-I:\n  a. E-Pathshala\n  b. SWAYAM\n  c. SWAYAM PRABHA 3. ClaSs 1-12\n  d. NROER\nList-II:\n  1. Class 1-12\n  2. Class 9-PG\n  4. Class 9-PG\nCodes :",
+  "question": "Match List--I with List-II and select the correct answer using the codes given below the Lists :\nList-I:\n  a. E-Pathshala\n  b. SWAYAM\n  c. SWAYAM PRABHA\n  d. NROER\nList-II:\n  1. Class 1-12\n  2. Class 9-PG\n  3. ClaSs 1-12\n  4. Class 9-PG\nCodes :",
   "options": {
    "A": "a-1, b-2, c-3, d-4",
    "B": "a-2, b-1, c-4, d-3",
@@ -2907,7 +2899,7 @@
   "paper": "Lib-Arch-Off-GS-InfoSc-13-2021",
   "q_no": 99,
   "context": null,
-  "question": "Match List-I with List—II and select the correct answer using the codes given below the Lists : List-—I List—ⅡI\nList-I:\n  a. Facebook 1. Lawrence Page and\n  b. Google\n  c. Twitter\n  d. Wikipedia 4. Jack Dorsey\nList-II:\n  Sergey Mikhailovich Brin\n  2Jimmy Donal Wales and Lawrence Mark Sanger\n  3.Mark Elliot Zuckerberg\nCodes :",
+  "question": "Match List-I with List—II and select the correct answer using the codes given below the Lists : List-—I List—ⅡI\nList-I:\n  a. Facebook\n  b. Google\n  c. Twitter\n  d. Wikipedia\nList-II:\n  1. Lawrence Page and\n  3.Mark Elliot Zuckerberg\n  4. Jack Dorsey\n  Sergey Mikhailovich Brin\n  2Jimmy Donal Wales and Lawrence Mark Sanger\nCodes :",
   "options": {
    "A": "a-2, b-1, c-3, d-4",
    "B": "a-3, b-1, c-4, d-2",

@@ -144,11 +144,10 @@
   "flags": [
    "symbols",
    "math",
-   "low_confidence"
+   "low_confidence",
+   "image_dropped_checked"
   ],
-  "images": [
-   "images/APSC-APDCL-Assistant-Accounts-Officer-2024-Paper-II-Part-II-Statistics-AAO-APDCL/q005.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -455,7 +454,7 @@
   "paper": "Paper-II-Part-II-Statistics-AAO-APDCL",
   "q_no": 16,
   "context": null,
-  "question": "For two events A1 and A2, if 2 3 P(A1) = P(A2) = and 1 then A1 and A2 are P (A1 ∩ A2) = 4'",
+  "question": "For two events A1 and A2, if 2 3 P(A1) = P(A2) = and 3 8 P (A1 ∩A2) = 1 then A and A2 are 4",
   "options": {
    "A": "mutually exclusive and independent",
    "B": "independent but not mutually exclusive",
@@ -474,12 +473,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "symbols",
-   "math"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-APDCL-Assistant-Accounts-Officer-2024-Paper-II-Part-II-Statistics-AAO-APDCL/q016.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -549,12 +545,12 @@
   "paper": "Paper-II-Part-II-Statistics-AAO-APDCL",
   "q_no": 19,
   "context": null,
-  "question": "A random variable X with moment-generating function 2 1 et MX (t ) = 3 +\nis distributed with",
+  "question": "A random variable X with moment-generating function 2 1 et (t ) = + 3 3\nis distributed with 2 2",
   "options": {
-   "A": "mean = 2/3 and variance = 2/9",
-   "B": "mean = |3 and variance = 2/9",
-   "C": "mean = |3 and variance = 213",
-   "D": "mean = 213 and variance ="
+   "A": "mean = |3 and variance = 19 1 2",
+   "B": "mean = = and variance : 3 9 1 2",
+   "C": "mean = and variance 3 3 2 1",
+   "D": "mean = and variance 3 9"
   },
   "answer": "B",
   "answer_text": null,
@@ -568,11 +564,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "math"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-APDCL-Assistant-Accounts-Officer-2024-Paper-II-Part-II-Statistics-AAO-APDCL/q019.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -582,12 +576,12 @@
   "paper": "Paper-II-Part-II-Statistics-AAO-APDCL",
   "q_no": 20,
   "context": null,
-  "question": "Let X =(X1, X2) be a bivariate normal random vector with mean vectorμ= 7 and covariance matrix ∑ = 9 3 3 4\nThen the marginal distribution of X1 is",
+  "question": "Let X=(X1, X2) be a bivariate normal random vector with mean 5 vectorμ= 7 and covariance matrix ∑= 9 3 3 4\nThen the marginal distribution of X1 is",
   "options": {
-   "A": "N (5, 9)",
+   "A": "N(5, 9)",
    "B": "N(5, 7)",
-   "C": "CN (7, 9)",
-   "D": "N(7, 4)"
+   "C": "N(7, 9)",
+   "D": "N(7,4)"
   },
   "answer": "A",
   "answer_text": null,
@@ -601,12 +595,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "symbols",
-   "math"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-APDCL-Assistant-Accounts-Officer-2024-Paper-II-Part-II-Statistics-AAO-APDCL/q020.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -647,9 +638,9 @@
   "context": null,
   "question": "If we have a sample of size n from a population of N units, then the finite population correction is",
   "options": {
-   "A": "N - 1$ N",
+   "A": "N - 1 N",
    "B": "n - 1 N",
-   "C": "N",
+   "C": "N-n N",
    "D": "N - n n"
   },
   "answer": "C",
@@ -664,12 +655,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "symbols",
-   "low_confidence"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-APDCL-Assistant-Accounts-Officer-2024-Paper-II-Part-II-Statistics-AAO-APDCL/q022.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -911,12 +899,12 @@
   "paper": "Paper-II-Part-II-Statistics-AAO-APDCL",
   "q_no": 31,
   "context": null,
-  "question": "Given x=2y+4 and y= kx+6are the lines of regression of X on Y and Y on X respectively. If the value of r is O.5, then find the value of k.",
+  "question": "Given x= 2y+4 and y= kx+6are the lines of regression of X on Y and Y on X respectively. If the value of r is 0·5, then find the value of k.",
   "options": {
-   "A": "0.5",
-   "B": "0.325",
+   "A": "0·5",
+   "B": "0·325",
    "C": "0·25",
-   "D": "D0·125"
+   "D": "0·125"
   },
   "answer": "D",
   "answer_text": null,
@@ -930,11 +918,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "math"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-APDCL-Assistant-Accounts-Officer-2024-Paper-II-Part-II-Statistics-AAO-APDCL/q031.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -1661,8 +1647,13 @@
   "paper": "Paper-II-Part-II-Statistics-AAO-APDCL",
   "q_no": 57,
   "context": null,
-  "question": "A random sample of size 20 from a normal population has mean 42 and variance 25. What would be the degrees of freedom for χ2?\nA) 24\n) 19\n(D) 7",
-  "options": {},
+  "question": "A random sample of size 20 from a normal population has mean 42 and variance 25. What would be the degrees of freedom for χ2?",
+  "options": {
+   "A": "24",
+   "B": "B20",
+   "C": "19",
+   "D": "7"
+  },
   "answer": "C",
   "answer_text": null,
   "answer_note": null,
@@ -1675,12 +1666,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete",
-   "symbols"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-APDCL-Assistant-Accounts-Officer-2024-Paper-II-Part-II-Statistics-AAO-APDCL/q057.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -1740,11 +1728,10 @@
   "flags": [
    "symbols",
    "math",
-   "low_confidence"
+   "low_confidence",
+   "image_dropped_checked"
   ],
-  "images": [
-   "images/APSC-APDCL-Assistant-Accounts-Officer-2024-Paper-II-Part-II-Statistics-AAO-APDCL/q059.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -1845,10 +1832,10 @@
   "context": null,
   "question": "If n1 = n2 =n, then the degrees of freedom to test for the difference of means of two samples of sizes n1 and n2 respectively is",
   "options": {
-   "A": "n1+n_{2-2",
-   "B": "1}+}_{2}+2",
+   "A": "n1+n_{22",
+   "B": "n1+n_{+$",
    "C": "2n-2",
-   "D": "2- 1"
+   "D": "2n-1"
   },
   "answer": "C",
   "answer_text": null,
@@ -1862,13 +1849,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "symbols",
-   "math",
-   "low_confidence"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-APDCL-Assistant-Accounts-Officer-2024-Paper-II-Part-II-Statistics-AAO-APDCL/q063.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -1899,11 +1882,10 @@
   "flags": [
    "symbols",
    "math",
-   "low_confidence"
+   "low_confidence",
+   "image_dropped_checked"
   ],
-  "images": [
-   "images/APSC-APDCL-Assistant-Accounts-Officer-2024-Paper-II-Part-II-Statistics-AAO-APDCL/q064.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -2518,11 +2500,10 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "low_confidence"
+   "low_confidence",
+   "image_dropped_checked"
   ],
-  "images": [
-   "images/APSC-APDCL-Assistant-Accounts-Officer-2024-Paper-II-Part-II-Statistics-AAO-APDCL/q085.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -2565,10 +2546,10 @@
   "context": null,
   "question": "Variance of x under random sampling, proportional allocation and optimum allocation hold the correct inequality as (in usual notations)",
   "options": {
-   "A": "Vran (x) ≤ rop (x) ≤ Vopt (x)",
-   "B": "ran (x) ≥ rp () ≥ opt (x)",
-   "C": "ran (x) ≤ pt (x) ≤ rop (x)",
-   "D": "an () ≥ t () ≥ ro ()"
+   "A": "Vran (x) ≤ prop (x) ≤ Vopt (x)",
+   "B": "Vran (x) ≥ prop(x) ≥ opt (x)",
+   "C": "Vran (x) ≤ pt (x) ≤ rop(x)",
+   "D": "an (x) ≥ t (x) ≥ rop (x)"
   },
   "answer": "B",
   "answer_text": null,
@@ -2582,11 +2563,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "low_confidence"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-APDCL-Assistant-Accounts-Officer-2024-Paper-II-Part-II-Statistics-AAO-APDCL/q087.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -2679,11 +2658,10 @@
   "flags": [
    "symbols",
    "math",
-   "low_confidence"
+   "low_confidence",
+   "image_dropped_checked"
   ],
-  "images": [
-   "images/APSC-APDCL-Assistant-Accounts-Officer-2024-Paper-II-Part-II-Statistics-AAO-APDCL/q090.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -2784,8 +2762,13 @@
   "paper": "Paper-II-Part-II-Statistics-AAO-APDCL",
   "q_no": 94,
   "context": null,
-  "question": "If 10 is the mean of a set of 7 observations and 5 is the mean of a set of 3 observations, then the mean of the combined set would be\n(A) 15\n8.5\n(D)7.5",
-  "options": {},
+  "question": "If 10 is the mean of a set of 7 observations and 5 is the mean of a set of 3 observations, then the mean of the combined set would be",
+  "options": {
+   "A": "15",
+   "B": "10",
+   "C": "8.5",
+   "D": "7.5"
+  },
   "answer": "C",
   "answer_text": null,
   "answer_note": null,
@@ -2798,11 +2781,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-APDCL-Assistant-Accounts-Officer-2024-Paper-II-Part-II-Statistics-AAO-APDCL/q094.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {

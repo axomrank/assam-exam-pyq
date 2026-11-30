@@ -17,7 +17,7 @@
 - An official key is used only when its subject matches the paper and the booklet series could be read.
 - `text_source`: `ocr` text is machine-read and not proofread; `transcribed` text was read from page images by a model (papers whose layout the OCR parser could not handle). `flags` lists what looked wrong; `match_unverified` and `low_confidence` mean the question keeps an image of the printed version.
 - Match-the-following questions are stored as text: the lists as `List-I:` / `List-II:` lines in `question`, and the code-grid options as pairs (`a-3, b-1, c-4, d-2`), as the papers print them.
-- `images` is filled only where text cannot carry the question: figures, lost maths symbols, low OCR confidence, options that could not be recovered, or a match list that failed the consistency check.
+- `images` is filled only where text cannot carry the question (2,754 of 19,219; about half are maths/reasoning or real figures): figures, lost maths symbols, low OCR confidence, options that could not be recovered, or a match list that failed the consistency check.
 - `in_site`: 1 if the question is usable on the website.
 - For APSC posts the cycle is the advertisement year, not the exam date.
 
@@ -34,6 +34,10 @@ Scanned papers are parsed from OCR line geometry kept in `pipeline/ocr_cache/` (
 ```
 python pipeline/scripts/ocr_cache.py dataset/exams/<Exam>/<Cycle>/papers/<paper>.pdf   # text layer or OCR lines
 python pipeline/scripts/apply_reparse.py --new    # questions/*.json from the cache, keys and transcriptions
+python pipeline/scripts/reocr.py                  # re-OCR image-only questions at high resolution (pipeline/reocr.json)
+python pipeline/scripts/apply_reocr.py            # use the recovered text, drop those images
+python pipeline/scripts/apply_textfix.py          # repair match lists, drop images whose text passes every check
+python pipeline/scripts/merge_ai_answers.py F.ans # optional: model answers (id<TAB>letter) as ai_answer
 python pipeline/scripts/rebuild.py                # questions.csv, catalog.csv, practice/data, practice/img
 ```
 Then `pipeline/analysis/`: `classify.py`, `metrics.py`, `build_db.py`, `deepdive.py`, `dashboard_data.py`.

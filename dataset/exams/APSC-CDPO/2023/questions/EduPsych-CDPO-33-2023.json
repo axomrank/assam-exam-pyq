@@ -847,12 +847,12 @@
   "paper": "EduPsych-CDPO-33-2023",
   "q_no": 30,
   "context": null,
-  "question": "A person can reproduce correctly what he has previously learned by\n(A) recall\nreintegration\nrecognition\nrelearning\n31. The name given to a behaviour so often repeated as to be automatic is\n(A)aptitude",
+  "question": "A person can reproduce correctly what he has previously learned by",
   "options": {
-   "A": "interest",
-   "B": "habit",
-   "C": "intelligence",
-   "D": "5 [ P.T.O."
+   "A": "recall",
+   "B": "reintegration",
+   "C": "recognition",
+   "D": "relearning"
   },
   "answer": "A",
   "answer_text": null,
@@ -866,11 +866,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "match_unverified"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-CDPO-2023-EduPsych-CDPO-33-2023/q030.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {

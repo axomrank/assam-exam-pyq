@@ -620,12 +620,12 @@
   "paper": "Home-Guards-Paper-I-QP-02-2026",
   "q_no": 22,
   "context": null,
-  "question": "Manufacturing CFL lamp is now obsolete compared to LED lamp because\n(i) of higher energy use intensity (ii it is hazardous due to mercury content\n(iii) it has lower lifespan\nChoose the correct option.\n(A) Only (i) is correct",
+  "question": "Manufacturing CFL lamp is now obsolete compared to LED lamp because\n(i) of higher energy use intensity\n(ii) it is hazardous due to mercury content\n(iii) it has lower lifespan\nChoose the correct option.\n(A) Only (i) is correct",
   "options": {
    "A": "Only (i) and (ii) are correct",
    "B": "Only (iii) is correct",
    "C": "All are correct",
-   "D": "G-66/IL-HA"
+   "D": "G-66/IL-HA u"
   },
   "answer": "D",
   "answer_text": null,
@@ -639,11 +639,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "low_confidence"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-Home-Guards-Class-I-2026-Home-Guards-Paper-I-QP-02-2026/q022.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -1612,12 +1610,12 @@
   "paper": "Home-Guards-Paper-I-QP-02-2026",
   "q_no": 56,
   "context": null,
-  "question": "Which country hosted COP30 (the United Nations Climate Change Conference)in 2025?\n(A) Brazil",
+  "question": "Which country hosted COP30 (the United Nations Climate Change Conference) in 2025?\n(A) Brazil",
   "options": {
    "A": "Azerbaijan",
    "B": "The UAE",
    "C": "Egypt",
-   "D": "G-66/L-HA"
+   "D": "GH-TI/99-A"
   },
   "answer": "A",
   "answer_text": null,
@@ -1631,11 +1629,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "low_confidence"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-Home-Guards-Class-I-2026-Home-Guards-Paper-I-QP-02-2026/q056.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -1795,7 +1791,7 @@
    "A": "The Yalta Agreement",
    "B": "The Helsinki Accords",
    "C": "The Budapest Memorandum",
-   "D": "C-66/IL-A 12"
+   "D": "C-66/IL-HA 12"
   },
   "answer": "A",
   "answer_text": null,
@@ -1809,11 +1805,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "low_confidence"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-Home-Guards-Class-I-2026-Home-Guards-Paper-I-QP-02-2026/q062.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -2296,7 +2290,7 @@
   "options": {
    "A": "4",
    "B": "3",
-   "C": "",
+   "C": "6",
    "D": "5"
   },
   "answer": "C",
@@ -2311,11 +2305,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-Home-Guards-Class-I-2026-Home-Guards-Paper-I-QP-02-2026/q079.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {

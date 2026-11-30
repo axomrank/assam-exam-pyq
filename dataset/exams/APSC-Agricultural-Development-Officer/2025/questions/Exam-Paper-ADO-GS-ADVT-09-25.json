@@ -35,12 +35,12 @@
   "paper": "Exam-Paper-ADO-GS-ADVT-09-25",
   "q_no": 2,
   "context": null,
-  "question": "Match the following Books in List—I with their Authors in List—II :\nList-I (Books):\n  a. Pharingbore Bator 1. Apurba Kumar Katha Jane\n  b. Bhool Satya\n  c. Iyat Ekhon Aranya Asil\n  d. Bengsata\nList-II (Authors):\n  Saikia\n  2. Manoj Kumar Goswami\n  3. Sameer Tanti\n  4. Anuradha Sharma Pujari\nSelect the correct answer using the codes given below.",
+  "question": "Match the following Books in List—I with their Authors in List—II :\nList-I (Books):\n  a. Pharingbore Bator Katha Jane\n  b. Bhool Satya\n  c. Iyat Ekhon Aranya Asil\n  d. Bengsata\nList-II (Authors):\n  1. Apurba Kumar Saikia\n  2. Manoj Kumar Goswami\n  3. Sameer Tanti\n  4. Anuradha Sharma Pujari\nSelect the correct answer using the codes given below.",
   "options": {
-   "A": "a b c d 3 2 4 1",
-   "B": "a b c d 2 3 1 4",
-   "C": "a b c d 1 4 3 2",
-   "D": "b c d 4 1 2 3"
+   "A": "a-3, b-2, C-4, d-1",
+   "B": "a-2, b-3, c-1, d-4",
+   "C": "a-1, b-4, c-3, d-2",
+   "D": "a-4, b-1, c-2, d-3"
   },
   "answer": "A",
   "answer_text": null,
@@ -55,11 +55,9 @@
   "subtopic": "",
   "match": true,
   "flags": [
-   "match_unverified"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-Agricultural-Development-Officer-2025-Exam-Paper-ADO-GS-ADVT-09-25/q002.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -596,12 +594,12 @@
   "paper": "Exam-Paper-ADO-GS-ADVT-09-25",
   "q_no": 21,
   "context": null,
-  "question": "Match the following Books with their Authors : (Books)\na. The Discovery of India\nb. My Experiments with Truth\nc. Poverty and un-British Rule in India\nd. India Divided\nSelect the correct answer using the\ncodes given below.",
+  "question": "Match the following Books with their Authors : (Books) (Authors)\nList-I:\n  a. The Discovery of India\n  b. My Experiments with Truth\n  c. Poverty and un-British Rule in India\n  d. India Divided\nList-II:\n  1. Dadabhai Naoroji\n  2. Dr. Rajendra Prasad\n  3. Mahatma Gandhi\n  4. Jawaharlal Nehru\nSelect the correct answer using the codes given below.",
   "options": {
-   "A": "a-1, b-3, c-2",
-   "B": "a-4, b-3, c-1",
-   "C": "a-2, b-3, c-1",
-   "D": "a-2, b-3, c-4"
+   "A": "a-1, b-3, c-2, d-4",
+   "B": "a-4, b-3, c-1, d-2",
+   "C": "a-2, b-3, c-1, d-4",
+   "D": "a-2, b-3, c-4, d-1"
   },
   "answer": "B",
   "answer_text": null,
@@ -615,11 +613,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "match_unverified"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-Agricultural-Development-Officer-2025-Exam-Paper-ADO-GS-ADVT-09-25/q021.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -1241,7 +1237,7 @@
   "paper": "Exam-Paper-ADO-GS-ADVT-09-25",
   "q_no": 43,
   "context": null,
-  "question": "Match the following Schemes/Initia-tives of the Government of India in\nList-I with Associated Ministries in ListII : List-I (Schemes/ Initiatives):\n  a. NIPUN Bharat\n  b. Ayushman Bharat\n  c. PM Gati Shakti\n  d. Beti Bachao, 4. Ministry of Health & Beti Padhao\nList-II (Associated Ministries):\n  1. Ministry of Commerce and Industry\n  2. Ministry of Education\n  3. Ministry of Women & Child Development Family Welfare\nSelect the correct answer using the codes given below.",
+  "question": "Match the following Schemes/Initia-tives of the Government of India in\nList-I with Associated Ministries in ListII : List-I (Schemes/ Initiatives):\n  a. NIPUN Bharat\n  b. Ayushman Bharat\n  c. PM Gati Shakti\n  d. Beti Bachao,\nList-II (Associated Ministries):\n  1. Ministry of Commerce and Industry\n  2. Ministry of Education\n  3. Ministry of Women & Child Development Family Welfare\n  4. Ministry of Health & Beti Padhao\nSelect the correct answer using the codes given below.",
   "options": {
    "A": "a-2, b-4, c-1, d-3",
    "B": "a-2, b-4, c-3, d-1",
@@ -1261,11 +1257,9 @@
   "subtopic": "",
   "match": true,
   "flags": [
-   "match_unverified"
+   "image_dropped_checked"
   ],
-  "images": [
-   "images/APSC-Agricultural-Development-Officer-2025-Exam-Paper-ADO-GS-ADVT-09-25/q043.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -2042,11 +2036,11 @@
   "paper": "Exam-Paper-ADO-GS-ADVT-09-25",
   "q_no": 70,
   "context": null,
-  "question": "Which of the following statements are correct?\n(i) The prime meridian passes through Greenwich in the United Kingdom.\n(ii) The International Date Line roughly follows 180° longitudes but zigzags to avoid land.\n(iii) The equator divides the Earth into the Eastern and Western hemisphere.",
+  "question": "Which of the following statements are correct?\n(i) The prime meridian passes through Greenwich in the United Kingdom.\n(ii) The International Date Line roughly follows 180° longitudes but zigzags to avoid land.\n(iii) The equator divides the Earth into the Eastern and Western hemisphere.\nSelect the correct answer using the\ncodes given below.",
   "options": {
-   "A": "Select the correct answer using the codes given below.",
-   "B": "Only (i) and (ii)",
-   "C": "Only (i) and (iii Only (ii) and (iii)",
+   "A": "Only (i) and (ii)",
+   "B": "Only (i) and (iii)",
+   "C": "Only (ii) and (iii)",
    "D": "All of the above"
   },
   "answer": "B",
@@ -2061,11 +2055,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "match_unverified"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-Agricultural-Development-Officer-2025-Exam-Paper-ADO-GS-ADVT-09-25/q070.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {

@@ -315,10 +315,10 @@
   "context": null,
   "question": "The symmetry point group of m-xylene is",
   "options": {
-   "A": "C2",
-   "B": "",
+   "A": "2 (∀)",
+   "B": "i",
    "C": "C2v",
-   "D": "2h"
+   "D": "D2h"
   },
   "answer": "C",
   "answer_text": null,
@@ -332,11 +332,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-Chemical-Examiner-2023-Chem-SophIns-CHEX-27-2023/q011.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -852,11 +850,11 @@
   "paper": "Chem-SophIns-CHEX-27-2023",
   "q_no": 29,
   "context": null,
-  "question": "For a reaction between two species A and B in a solution, the overall reaction scheme may be considered as k3 A+B (AB)- k1 →Product (P) k4 If we consider overall rate law to be second order, then the second-order rate coefficient is k2 = k1k3 (k4 +k1) If the rate of breakup of encounter pair (AB) is much slower than the rate at which it forms the product, then the expression of the rate law given above reduces to",
+  "question": "For a reaction between two species A and B in a solution, the overall reaction scheme may be considered as k3 k1→Product (P) A+ B= (AB) k4 If we consider overall rate law to be second order, then the second-order rate coefficient is $k_2 =$ k1k3 ($y+$y If the rate of breakup of encounter pair (AB) is much slower than the rate at which it forms the product, then the expression of the rate law given above reduces to",
   "options": {
    "A": "k2 = k3",
-   "B": "k2 = k4",
-   "C": "k2 > k3",
+   "B": "k2= k4",
+   "C": "k2 >k3",
    "D": "k2 <k3"
   },
   "answer": "A",
@@ -871,11 +869,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "math"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-Chemical-Examiner-2023-Chem-SophIns-CHEX-27-2023/q029.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -1975,11 +1971,10 @@
   "subtopic": "",
   "flags": [
    "symbols",
-   "low_confidence"
+   "low_confidence",
+   "image_dropped_checked"
   ],
-  "images": [
-   "images/APSC-Chemical-Examiner-2023-Chem-SophIns-CHEX-27-2023/q066.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {

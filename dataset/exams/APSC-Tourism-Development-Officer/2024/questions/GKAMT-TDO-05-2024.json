@@ -423,11 +423,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "match_unverified"
+   "image_dropped_checked"
   ],
-  "images": [
-   "images/APSC-Tourism-Development-Officer-2024-GKAMT-TDO-05-2024/q014.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -942,11 +940,11 @@
   "paper": "GKAMT-TDO-05-2024",
   "q_no": 32,
   "context": null,
-  "question": "Consider the following statements regarding Zorawar :\n1. Zorawar is an Indian light tank design.\n2. Zorawar is India's latest main battle tank.\n3. Zorawar tank is well suited for high altitude warfare.\n4. It is built with technical cooperation with Israel.\nWhich of the above statements are correct?\n(A) 1,2,4\n(B) 1 and 3\n(C) 3 and 4 2 and 3\n9 [ P.T.O.\n33. Consider the following statements regarding 'net zero':\n1. The term 'net zero' refers to a condition where the emission of greenhouse gases is balanced by their removal on a permanent basis.\n2. The term 'net zero' refers to a condition when the value of a country's exports is equal to the value of its imports for at least one financial year.\n3. India aims to achieve 'net zero' by the year 2070.\n4. India aims to achieve 'net zero' by the year 2050.\nWhich of the above statements is/are correct?",
+  "question": "Consider the following statements regarding Zorawar :\n1. Zorawar is an Indian light tank design.\n2. Zorawar is India's latest main battle tank.\n3. Zorawar tank is well suited for high altitude warfare.\n4. It is built with technical cooperation with Israel.\nWhich of the above statements are correct?",
   "options": {
-   "A": "1 only",
+   "A": "1, 2, 4",
    "B": "1 and 3",
-   "C": "2 and 4",
+   "C": "3 and 4",
    "D": "2 and 3"
   },
   "answer": "B",
@@ -961,12 +959,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "match_unverified"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-Tourism-Development-Officer-2024-GKAMT-TDO-05-2024/q032.webp",
-   "images/APSC-Tourism-Development-Officer-2024-GKAMT-TDO-05-2024/q032-1.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {

@@ -134,12 +134,12 @@
   "paper": "CDO-GS",
   "q_no": 5,
   "context": null,
-  "question": "Match the following Performing Artists ofAssam(List-I) with the respective Art Forms they performed (ListII) :\nList-I:\n  a. Rekibuddin Ahmed\n  b. Rameswar Pathak\n  c. Pratima Barua Pandey\n  d. Lalit Chandra Nath 4. Goalpariya\nList-II:\n  1. Zikir\n  2. Oja Pali\n  3. Kamrupi Lokageet Lokageet\nSelect the correct ariswer using the codes given below.",
+  "question": "Match the following Performing Artists of Assam (List-I) with the respective Art Forms they performed (ListII) :\nList-I:\n  a. Rekibuddin Ahmed\n  b. Rameswar Pathak\n  c. Pratima Barua Pandey\n  d. Lalit Chandra Nath\nList-II:\n  1. Zikir\n  2.Oja Pali\n  3. Kamrupi Lokageet\n  4. Goalpariya Lokageet\nSelect the correct ariswer using the codes given below.",
   "options": {
-   "A": "a b ·c d 1 3 2 4",
-   "B": "a b c d 1 4 2 3",
-   "C": "a b c d 1 2 3 4",
-   "D": "a b c d 1 3 4 2"
+   "A": "a-1, b-3, c-2, d-4",
+   "B": "a-1, b-4, c-2, d-3",
+   "C": "a-1, b-2, c-3, d-4",
+   "D": "a-1, b-3, c-4, d-2"
   },
   "answer": "D",
   "answer_text": null,
@@ -154,11 +154,9 @@
   "subtopic": "",
   "match": true,
   "flags": [
-   "match_unverified"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-Cultural-Development-Officer-2023-CDO-GS/q005.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -197,7 +195,7 @@
   "paper": "CDO-GS",
   "q_no": 7,
   "context": null,
-  "question": "Match the following Personalities in the field of Assamese Art and Culture (List-I) with the Honorific Titles they are ascribed with (List-II) :\nList-I:\n  a. Lakshminath Bezbaroa\n  b. Jyoti Prasad Agarwala\n  c. Bishnu Prasad Rabha\n  d. Phani Sarma\nList-II:\n  . Natasurjya\n  2. Rasaraj\n  3. Kalaguru\n  4. Rupkonwar\nSelect the correct answer using the codes given below.",
+  "question": "Match the following Personalities in the field of Assamese Art and Culture (List-I) with the Honorific Titles they are ascribed with (ListII) :\nList-I:\n  a. Lakshminath Bezbaroa\n  b. Jyoti Prasad Agarwala\n  c. Bishnu Prasad Rabha\n  d. Phani Sarma\nList-II:\n  1. Natasurjya\n  2. Rasaraj\n  3. Kalaguru\n  4. Rupkonwar\nSelect the correct answer using the codes given below.",
   "options": {
    "A": "a-2, b-1, c-3, d-4",
    "B": "a-1, b-4, c-3, d-2",
@@ -217,11 +215,9 @@
   "subtopic": "",
   "match": true,
   "flags": [
-   "match_unverified"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-Cultural-Development-Officer-2023-CDO-GS/q007.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -347,7 +343,7 @@
   "paper": "CDO-GS",
   "q_no": 12,
   "context": null,
-  "question": "Match the following Heritage Sites of Assam (List-I) with their correct Attributes (ListII) :\nList-I:\n  a. Manas National 1. World Heritage Park\n  b. Majuli\n  c. Charaideo\n  d. Dimapur\nList-II:\n  Site\n  2. Kachari Kingdom\n  3. Ahom Kingdom\n  4. Vaishnavite monasteries and indigenous communities\nSelect the correct answer using the codes given below.",
+  "question": "Match the following Heritage Sites of Assam (List-I) with their correct Attributes (ListII) :\nList-I List-II:\n  a. Manas National Park Site\n  b. Majuli Kingdom\n  c. Charaideo\n  d. Dimapur monasteries and indigenous communities\nList-II:\n  1. World Heritage\n  2. Kachari\n  3. Ahom Kingdom\n  4. Vaishnavite\nSelect the correct answer using the codes given below.",
   "options": {
    "A": "a-2, b-1, c-3, d-4",
    "B": "a-1, b-4, c-3, d-2",
@@ -367,11 +363,9 @@
   "subtopic": "",
   "match": true,
   "flags": [
-   "match_unverified"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-Cultural-Development-Officer-2023-CDO-GS/q012.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -1091,12 +1085,12 @@
   "paper": "CDO-GS",
   "q_no": 37,
   "context": null,
-  "question": "Which Veda is the source of Hindustani, Carnatic and Sankari School of Music?\n(A) Rig Veda\n(B) Yajur Veda\n(C) Sama Veda\n(D) Atharva Veda\n38. The founder of Sankari School of Music is\n(A) Srimanta Sankaradeva\n(B) Madhavadeva\n(C) Vishnu Narayan Bhatkhande () Man Singh Tomar\n39. Which of the following is incorrect regarding Gandhara Art?\n(A) It was a style of Buddhist visual art\n(B) It developed from a merger of Greek, Syrian, Persian and Indian artistic influences\n(C) It developed from a merger of Greek, Chinese, Persian and Indian artistic influences\n(D) It developed during the first few centuries of Christian era\n40. In the early Medieval India, which of the following dynasties used Devanagari script for the first time in its inscriptions?\n(A) Gurjara-Pratihara",
+  "question": "Which Veda is the source of Hindustani, Carnatic and Sankari School of Music?",
   "options": {
-   "A": "Chandela",
-   "B": "Paramara",
-   "C": "Pala",
-   "D": "7 [ P.T.O."
+   "A": "Rig Veda",
+   "B": "Yajur Veda",
+   "C": "Sama Veda",
+   "D": "Atharva Veda"
   },
   "answer": "C",
   "answer_text": null,
@@ -1110,11 +1104,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "match_unverified"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-Cultural-Development-Officer-2023-CDO-GS/q037.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {

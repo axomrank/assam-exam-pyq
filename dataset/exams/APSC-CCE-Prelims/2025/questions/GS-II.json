@@ -67,8 +67,13 @@
   "paper": "GS-II",
   "q_no": 3,
   "context": "Read the following passage carefully and answer Question Nos. 3 and 4 :\nAn ecological footprint is more than just a measurement; it is the mark we leave on the\nplanet every day through our choices—what we eat, how we travel, and the wastes we create.\nCurrently, many people use natural resources faster than the Earth can replenish them,\na process that leads to deforestation, water scarcity, and rising greenhouse gas emissions.\nWe do not merely inherit this planet from our ancestors; we are borrowing it from our\nchildren. Small changes, like switching to reusable water bottles or walking instead of\ndriving, are not just 'nice ideas'—they are necessary steps to ensure the Earth remains\nhabitable for future generations.",
-  "question": "What is the primary message regarding the 'ecological footprint?\n(A) It is a permanent mark that cannot be reduced\n(C) It is only relevant to large industrial factories\n(D) It is a scientific term used only for measuring soil quality",
-  "options": {},
+  "question": "What is the primary message regarding the 'ecological footprint'?",
+  "options": {
+   "A": "It is a permanent mark that cannot be reduced",
+   "B": "It represents the collective impact of our daily consumption ch",
+   "C": "It is only relevant to large industrial factories",
+   "D": "It is a scientific term used only for measuring soil quality"
+  },
   "answer": "B",
   "answer_text": null,
   "answer_note": null,
@@ -81,11 +86,9 @@
   "topic": "Reading Comprehension",
   "subtopic": "Central idea",
   "flags": [
-   "options_incomplete"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-CCE-Prelims-2025-GS-II/q003.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {

@@ -6,8 +6,13 @@
   "paper": "Physics-GS-JSO-26-2023",
   "q_no": 1,
   "context": null,
-  "question": "A star A is observed to emit a peak intensity of radiation in the infrared region of the electromagnetic spectrum, while another star B peaks in the ultraviolet region. Based on Wien's displacement law,\nwhich of the following statements is true about their temperatures?\n(A) Star A has higher temperature than star B.\n(B) Star B has higher temperature than star A.\ndetermined from this infor-mation alone. ()The color of the peak radiation is not related to the star's temperature according to Wien's law.",
-  "options": {},
+  "question": "A star A is observed to emit a peak intensity of radiation in the infrared region of the electromagnetic spectrum, while another star B peaks in the ultraviolet region. Based on Wien's displacement law,\nwhich of the following statements is true about their temperatures?",
+  "options": {
+   "A": "Star A has higher temperature than star B.",
+   "B": "Star B has higher temperature than star A.",
+   "C": "Their temperatures cannot be determined from this infor-mation alone.",
+   "D": "The color of the peak radiation is not related to the star's temperature according to Wien's law."
+  },
   "answer": "B",
   "answer_text": null,
   "answer_note": null,
@@ -20,11 +25,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-Forensic-Scientific-Officer-2023-Physics-GS-JSO-26-2023/q001.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -461,11 +464,10 @@
   "flags": [
    "symbols",
    "math",
-   "low_confidence"
+   "low_confidence",
+   "image_dropped_checked"
   ],
-  "images": [
-   "images/APSC-Forensic-Scientific-Officer-2023-Physics-GS-JSO-26-2023/q016.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {

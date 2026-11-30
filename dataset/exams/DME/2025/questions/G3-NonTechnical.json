@@ -712,9 +712,9 @@
   "paper": "G3-NonTechnical",
   "q_no": 26,
   "context": null,
-  "question": "Mount Everest? Premlata Agarwal",
+  "question": "Who W Mount Everest?",
   "options": {
-   "A": "",
+   "A": "Premlata Agarwal",
    "B": "Arunima Sinha",
    "C": "Bachendri Pal",
    "D": "Shivangi Pathak"
@@ -731,11 +731,9 @@
   "topic": "Sports",
   "subtopic": "Mountaineering",
   "flags": [
-   "options_incomplete"
+   "reocr"
   ],
-  "images": [
-   "images/DME-2025-G3-NonTechnical/q026.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {

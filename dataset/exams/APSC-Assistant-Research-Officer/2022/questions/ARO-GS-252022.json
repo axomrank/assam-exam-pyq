@@ -412,12 +412,12 @@
   "paper": "ARO-GS-252022",
   "q_no": 15,
   "context": null,
-  "question": "Consider the following statements regarding Money Bill in the Parliament of India : I. It can only be introduced in the Lok Sabha. II. All financial bills are Money Bills.",
+  "question": "Consider the following statements regarding Money Bill in the Parliament of India : I. It can only be introduced in the Lok Sabha. II. All financial bills are Money Bills. III. A Money Bill is defined in Article 110 of the Constitution of India. IV. Rajya Sabha has the power to amend a Money Bill.\nSelect the correct answer using the\ncodes given below :",
   "options": {
-   "A": "III. A Money Bill is defined in Article 110 of the Constitution of India.",
-   "B": "IV. Rajya Sabha has the power to amend a Money Bill.",
-   "C": "Select the correct answer using the codes given below :",
-   "D": "I and II only III and IV only I and III only I and IV only"
+   "A": "I and II only",
+   "B": "III and IV only",
+   "C": "I and III only",
+   "D": "I and IV only"
   },
   "answer": "C",
   "answer_text": null,
@@ -431,11 +431,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "match_unverified"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-Assistant-Research-Officer-2022-ARO-GS-252022/q015.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -2362,8 +2360,13 @@
   "paper": "ARO-GS-252022",
   "q_no": 83,
   "context": null,
-  "question": "Nari Shakti Vandan Adhiniyam' has become a law in India after the President gave her assent to this women's reservation bill. When was this bill first discussed and introduced in the Parliament of India?\n(A) 1981 (B) 1996 2008 2014",
-  "options": {},
+  "question": "Nari Shakti Vandan Adhiniyam' has become a law in India after the President gave her assent to this women's reservation bill. When was this bill first discussed and introduced in the Parliament of India?",
+  "options": {
+   "A": "1981",
+   "B": "1996",
+   "C": "2008",
+   "D": "2014"
+  },
   "answer": "B",
   "answer_text": null,
   "answer_note": null,
@@ -2376,11 +2379,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-Assistant-Research-Officer-2022-ARO-GS-252022/q083.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {

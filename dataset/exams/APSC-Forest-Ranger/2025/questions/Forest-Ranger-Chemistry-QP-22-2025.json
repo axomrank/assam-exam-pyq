@@ -172,12 +172,12 @@
   "paper": "Forest-Ranger-Chemistry-QP-22-2025",
   "q_no": 8,
   "context": null,
-  "question": "The hybridization state of Ni in [Ni(CO)4] is",
+  "question": "The hybridization state of Ni in [Ni (CO)4] is",
   "options": {
-   "A": "dsp{",
+   "A": "dsp{2",
    "B": "sp^{3d",
-   "C": "sp{",
-   "D": "sp^{α^{$"
+   "C": "sp^3",
+   "D": "sp^3α^2"
   },
   "answer": "C",
   "answer_text": null,
@@ -191,12 +191,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "symbols",
-   "low_confidence"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-Forest-Ranger-2025-Forest-Ranger-Chemistry-QP-22-2025/q008.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -489,11 +486,11 @@
   "paper": "Forest-Ranger-Chemistry-QP-22-2025",
   "q_no": 19,
   "context": null,
-  "question": "In the reaction NO2 NO2 NO\\fra2 }$ kA → 8y\nif ka and kb are rate constants, then",
+  "question": "In the reaction NO2 NO\\fa2 }$ kA + kB\nif ka and kb are rate constants, then",
   "options": {
    "A": "kA>kB",
    "B": "kA=kB",
-   "C": "B>A",
+   "C": "kB>kA",
    "D": "kA= 0"
   },
   "answer": "C",
@@ -508,13 +505,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "symbols",
-   "math",
-   "low_confidence"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-Forest-Ranger-2025-Forest-Ranger-Chemistry-QP-22-2025/q019.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -666,11 +659,10 @@
   "flags": [
    "symbols",
    "math",
-   "low_confidence"
+   "low_confidence",
+   "image_dropped_checked"
   ],
-  "images": [
-   "images/APSC-Forest-Ranger-2025-Forest-Ranger-Chemistry-QP-22-2025/q024.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -701,11 +693,10 @@
   "flags": [
    "symbols",
    "math",
-   "low_confidence"
+   "low_confidence",
+   "image_dropped_checked"
   ],
-  "images": [
-   "images/APSC-Forest-Ranger-2025-Forest-Ranger-Chemistry-QP-22-2025/q025.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -958,12 +949,12 @@
   "paper": "Forest-Ranger-Chemistry-QP-22-2025",
   "q_no": 34,
   "context": null,
-  "question": "Optical isomerism is the only possible isomerism for\n(A) Ta complexes\n() On complexes\n() D4h complexes\n() C4ν complexes\n35. Tris(glycinato)cobalt(III) exists as\n(A) facial isomers with enantio-meric pairs\n(meridional isomers with enantiomeric pairs\n(C) both facial and meridional, each with enantiomeric pairs\n(D) both facial and meridional, each with diastereomeric pairs\n36. The nature of electronic transitions leading to intense colours of MnO4 and CrO is due to\n(A) d-d and charge-transfer transitions respectively",
+  "question": "Optical isomerism is the only possible isomerism for",
   "options": {
-   "A": "harge-transfer and d-d transitions respectively",
-   "B": "charge-transfer transition in both",
-   "C": "d-d transition in both",
-   "D": "7 [ P.T.O."
+   "A": "Td complexes",
+   "B": "On complexes",
+   "C": "D4h complexes",
+   "D": "C4ν complexes"
   },
   "answer": "A",
   "answer_text": null,
@@ -977,12 +968,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "symbols",
-   "match_unverified"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-Forest-Ranger-2025-Forest-Ranger-Chemistry-QP-22-2025/q034.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -1335,11 +1323,10 @@
   "subtopic": "",
   "flags": [
    "math",
-   "low_confidence"
+   "low_confidence",
+   "image_dropped_checked"
   ],
-  "images": [
-   "images/APSC-Forest-Ranger-2025-Forest-Ranger-Chemistry-QP-22-2025/q046.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -1494,7 +1481,7 @@
   "paper": "Forest-Ranger-Chemistry-QP-22-2025",
   "q_no": 52,
   "context": null,
-  "question": "In an iodometric titration, loss of iodine due to the reaction 4I-+O2+4H+=212+H2O\ncan be decreased by",
+  "question": "In an iodometric titration, loss of iodine due to the reaction 4I+O2+4H+=2I2+H20\ncan be decreased by",
   "options": {
    "A": "adding a base to neutralize the acid",
    "B": "using excess iodine to generate tri-iodide",
@@ -1513,11 +1500,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "math"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-Forest-Ranger-2025-Forest-Ranger-Chemistry-QP-22-2025/q052.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -1822,8 +1807,13 @@
   "paper": "Forest-Ranger-Chemistry-QP-22-2025",
   "q_no": 63,
   "context": null,
-  "question": "Which of the following substituents in a benzene ring is ortho-para directing?\n(-COCH3 )-COOH\n(D)-OCOCH3",
-  "options": {},
+  "question": "Which of the following substituents in a benzene ring is ortho-para directing?",
+  "options": {
+   "A": "-CN",
+   "B": "-COCH3",
+   "C": "-COOH",
+   "D": "-OCOCH3"
+  },
   "answer": "D",
   "answer_text": null,
   "answer_note": null,
@@ -1836,11 +1826,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-Forest-Ranger-2025-Forest-Ranger-Chemistry-QP-22-2025/q063.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -1871,11 +1859,10 @@
   "flags": [
    "symbols",
    "math",
-   "low_confidence"
+   "low_confidence",
+   "image_dropped_checked"
   ],
-  "images": [
-   "images/APSC-Forest-Ranger-2025-Forest-Ranger-Chemistry-QP-22-2025/q064.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -2004,10 +1991,10 @@
   "paper": "Forest-Ranger-Chemistry-QP-22-2025",
   "q_no": 69,
   "context": null,
-  "question": "In Freundlich isotherm at moderate pressure, the extent of adsorption (X/m) is directly proportional to p. The value of X is",
+  "question": "In Freundlich isotherm at moderate pressure, the extent of adsorption (X/m) is directly proportional to pX. The value of X is",
   "options": {
    "A": "0",
-   "B": "",
+   "B": "1 n",
    "C": "1",
    "D": "∞"
   },
@@ -2023,12 +2010,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete",
-   "symbols"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-Forest-Ranger-2025-Forest-Ranger-Chemistry-QP-22-2025/q069.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -2235,11 +2219,10 @@
   "flags": [
    "symbols",
    "math",
-   "low_confidence"
+   "low_confidence",
+   "image_dropped_checked"
   ],
-  "images": [
-   "images/APSC-Forest-Ranger-2025-Forest-Ranger-Chemistry-QP-22-2025/q076.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -2519,12 +2502,12 @@
   "paper": "Forest-Ranger-Chemistry-QP-22-2025",
   "q_no": 86,
   "context": null,
-  "question": "For the wave function ψ(x)=cos(3x +5), -10 ≤ x ≤ 10, the operator for which ψ(x) is an eigenfunction, is",
+  "question": "For the wave function ψ(x)=cos(3x + 5), -10 ≤ x ≤ 10, the operator for which v(x) is an eigenfunction, is",
   "options": {
-   "A": "d dx",
-   "B": "d3 ε{$",
-   "C": "$d^2}$ $dx^{}$",
-   "D": "$d^}$ d + dx 2 dx"
+   "A": "d dx d^{3$",
+   "B": "ε{ $d^{2}$",
+   "C": "$dx^{}$ $d^}$ d",
+   "D": "+ $dx^{}$ dx"
   },
   "answer": "C",
   "answer_text": null,
@@ -2538,12 +2521,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "symbols",
-   "math"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-Forest-Ranger-2025-Forest-Ranger-Chemistry-QP-22-2025/q086.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -2572,11 +2552,10 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "low_confidence"
+   "low_confidence",
+   "image_dropped_checked"
   ],
-  "images": [
-   "images/APSC-Forest-Ranger-2025-Forest-Ranger-Chemistry-QP-22-2025/q087.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {

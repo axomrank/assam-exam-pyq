@@ -122,11 +122,11 @@
   "paper": "QP-Insp-Stat-GK-03-2025",
   "q_no": 5,
   "context": null,
-  "question": "With reference to India's Geographical Indication (GI) products, consider the following statements and select the correct statement(s) from the codes given below. India is home to more than 1000 GI-tagged products.\n(ii) The first Indian product to receive a GI tag under the natural product category was Darjeeling tea.\n(iii) Makrana marble, the stone that was also used to build the Taj Mahal, is a GI-tagged product and is uniquely sourced in Gujarat.\n(iv) Muga silk and Majuli masks have been GI tagged. : copos",
+  "question": "With reference to India's Geographical Indication (GI) products, consider the following statements and select the correct statement(s) from the codes given below.\n(i) India is home to more than 1000 GI-tagged products.\n(ii) The first Indian product to receive a GI tag under the natural product category was Darjeeling tea.\n(iii) Makrana marble, the stone that was also used to build the Taj Mahal, is a GI-tagged product and is uniquely sourced in Gujarat.\n(iv) Muga silk and Majuli masks have been GI tagged.\nCodes :",
   "options": {
-   "A": "i) and (ii)",
-   "B": "ii) and (ii).",
-   "C": "ii) and (iv)",
+   "A": "(i) and (ii)",
+   "B": "ii)and (iii)",
+   "C": "iiand (iv)",
    "D": "All of the above"
   },
   "answer": "C",
@@ -141,11 +141,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "low_confidence"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-Inspector-of-Statistics-2025-QP-Insp-Stat-GK-03-2025/q005.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -508,11 +506,10 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "low_confidence"
+   "low_confidence",
+   "image_dropped_checked"
   ],
-  "images": [
-   "images/APSC-Inspector-of-Statistics-2025-QP-Insp-Stat-GK-03-2025/q017.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {

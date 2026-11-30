@@ -151,8 +151,13 @@
   "paper": "GS-I",
   "q_no": 6,
   "context": null,
-  "question": "Chao Suhungmung was the Ahom King to adopt a Hindutitle, indicating a move towards an inclusive polity. Which Hindu name did he take? Swarganarayana\n(B) Durlavnarayana Udayaditya Singha Jayadhwaj Singha",
-  "options": {},
+  "question": "Chao Suhungmung was the first Ahom King to adopt a Hindu title, indicating a move towards an inclusive polity. Which Hindu name did he take?",
+  "options": {
+   "A": "Swarganarayana",
+   "B": "Durlavnarayana",
+   "C": "Udayaditya Singha",
+   "D": "Jayadhwaj Singha"
+  },
   "answer": null,
   "answer_text": null,
   "answer_note": null,
@@ -165,11 +170,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-CCE-Prelims-2020-GS-I/q006.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -237,8 +240,13 @@
   "paper": "GS-I",
   "q_no": 11,
   "context": null,
-  "question": "Bhogeswar Baruah was the first Arjuna Award winner from Assam in 1966. Who was the second Assamese to win this coveted award of Indian sports in 1987? Tayabun Nisha BMonalisa Baruah Mehta () Madalasa Hazarika Toshen Bora",
-  "options": {},
+  "question": "Bhogeswar Baruah was the first Arjuna Award winner from Assam in 1966. Who was the second Assamese to win this coveted award of Indian sports in 1987?",
+  "options": {
+   "A": "Tayabun Nisha",
+   "B": "- Monalisa Baruah Mehta",
+   "C": "Madalasa Hazarika",
+   "D": "Toshen Bora"
+  },
   "answer": null,
   "answer_text": null,
   "answer_note": null,
@@ -251,11 +259,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-CCE-Prelims-2020-GS-I/q011.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -381,8 +387,13 @@
   "paper": "GS-I",
   "q_no": 16,
   "context": null,
-  "question": "The novel Abhijatri is based on the life and achievements of Nalini Bala Devi Aideu Handique Chandraprabha Saikiani ()Rajbala Handique",
-  "options": {},
+  "question": "The novel Abhijatri is based on the life and achievements of",
+  "options": {
+   "A": "Nalini Bala Devi",
+   "B": "BAideu Handique",
+   "C": "Chandraprabha Saikiani",
+   "D": "Rajbala Handique"
+  },
   "answer": null,
   "answer_text": null,
   "answer_note": null,
@@ -395,11 +406,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-CCE-Prelims-2020-GS-I/q016.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -553,12 +562,12 @@
   "paper": "GS-I",
   "q_no": 22,
   "context": null,
-  "question": "The largest landlocked country in the world is Republic of the Congo Mongolia Bolivia Kazakhstan\nFind out which of the following pairs is/are correct : Khamti :Arunachal Pradesh\n2. Ao : Nagaland 3.Melacheri:Lakshadweep",
+  "question": "The largest landlocked country in the world is",
   "options": {
-   "A": "Choose the correct answer.",
-   "B": "Only 1",
-   "C": "Only 2",
-   "D": "I and 2 All are correct"
+   "A": "Republic of the Congo",
+   "B": "Mongolia",
+   "C": "Bolivia",
+   "D": "Kazakhstan"
   },
   "answer": "D",
   "answer_text": null,
@@ -572,11 +581,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "match_unverified"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-CCE-Prelims-2020-GS-I/q022.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -644,8 +651,13 @@
   "paper": "GS-I",
   "q_no": 26,
   "context": null,
-  "question": "The boundary demarcation betwe India and Pakistan came into for on 17th August, 1947. Which lir divides these two countries? Durand Line\n(B) Radcliffe Line\n(C) McMahon Line Gilbert Line",
-  "options": {},
+  "question": "The boundary demarcation betwe India and Pakistan came into for on 17th August, 1947. Which li divides these two countries?",
+  "options": {
+   "A": "Durand Line",
+   "B": "Radcliffe Line",
+   "C": "McMahon Line",
+   "D": "Gilbert Line"
+  },
   "answer": null,
   "answer_text": null,
   "answer_note": null,
@@ -658,11 +670,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-CCE-Prelims-2020-GS-I/q026.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -701,8 +711,13 @@
   "paper": "GS-I",
   "q_no": 28,
   "context": null,
-  "question": "Which of the following Wildlife Sanctuaries/National Parks is located in the Assam-Arunachal Pradesh borders? Sonai Rupai Wildlife Sanctuary\nB) Bornadi Wildlife Sanctuary Dibru-Saikhowa National Park Namdapha National Park",
-  "options": {},
+  "question": "Which of the following Wildlife Sanctuaries/National Parks is located in the Assam-Arunachal Pradesh borders?",
+  "options": {
+   "A": "Sonai Rupai Wildlife Sanctuary",
+   "B": "Bornadi Wildlife Sanctuary",
+   "C": "Dibru-Saikhowa National Park",
+   "D": "Namdapha National Park"
+  },
   "answer": null,
   "answer_text": null,
   "answer_note": null,
@@ -715,11 +730,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-CCE-Prelims-2020-GS-I/q028.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -816,8 +829,13 @@
   "paper": "GS-I",
   "q_no": 32,
   "context": null,
-  "question": "As per the 2011 Census, how many Gaon Panchayats are there in Assam?\n(A)2005 () 2100 2202 2305",
-  "options": {},
+  "question": "As per the 2011 Census, how many Gaon Panchayats are there in Assam?",
+  "options": {
+   "A": ".2005",
+   "B": "2100",
+   "C": "2202",
+   "D": "2305"
+  },
   "answer": null,
   "answer_text": null,
   "answer_note": null,
@@ -830,11 +848,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-CCE-Prelims-2020-GS-I/q032.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -988,8 +1004,13 @@
   "paper": "GS-I",
   "q_no": 38,
   "context": null,
-  "question": "Which of the following Articles empowers the Governor toappoint theChairman and other members of State PublicService Commission? Article 314 ) Article 315 Article 316 Article 317",
-  "options": {},
+  "question": "Which of the following_Articles empowers the Governor toappoint theChairman and other members of a State Public Service Commission?",
+  "options": {
+   "A": "Article 314",
+   "B": "Article 315",
+   "C": "Article 316",
+   "D": "Article 317"
+  },
   "answer": null,
   "answer_text": null,
   "answer_note": null,
@@ -1002,11 +1023,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-CCE-Prelims-2020-GS-I/q038.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -1337,12 +1356,12 @@
   "paper": "GS-I",
   "q_no": 53,
   "context": null,
-  "question": "The National Bamboo Mission strives to\n(i) increase the area under bamboo plantation in non-forest arcas rejuvenate the (under-developed bamboo industry in India\n(ii) tke over the sick paper mills in India (iy) explore the export market for bamboo",
+  "question": "The National Bamboo Mission strives\n(i) increase the area under bamboo plantation in non-forest areas\n(ii) rejuvenaterum the under-developed bamboo industry in India\n(iii) take over the sick paper mills in India\n(iv) explore the export market for bamboo\nChoose the correct answer.",
   "options": {
-   "A": "Choose the correct answer.",
-   "B": "(i) and (ii) Bi) and (iii)",
+   "A": "(i) and (ii)",
+   "B": "(i) and (iii)",
    "C": "(i), (ii) and (iii)",
-   "D": "(i) (i) and (iv)"
+   "D": "(i), (i) and (iv)"
   },
   "answer": "D",
   "answer_text": null,
@@ -1356,11 +1375,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "match_unverified"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-CCE-Prelims-2020-GS-I/q053.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -1717,8 +1734,13 @@
   "paper": "GS-I",
   "q_no": 69,
   "context": null,
-  "question": "Which among the following is the State Tree of Assam? Titachapa Nahor (Hollong () Segun",
-  "options": {},
+  "question": "Which among the following is the State Tree of Assam?",
+  "options": {
+   "A": "Titachapa",
+   "B": "Nahor",
+   "C": "Hollong",
+   "D": "Segun"
+  },
   "answer": null,
   "answer_text": null,
   "answer_note": null,
@@ -1731,11 +1753,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-CCE-Prelims-2020-GS-I/q069.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -2155,8 +2175,13 @@
   "paper": "GS-I",
   "q_no": 86,
   "context": null,
-  "question": "The much discussed Line of Actual Control (LAC)' is a disputed borderline between India and China\n(B) China and Pakistan India and Pakistan )China and Nepal",
-  "options": {},
+  "question": "The much discussed Line of Actual Control (LAC)' is a disputed borderline between",
+  "options": {
+   "A": "AIndia and China",
+   "B": "China and Pakistan",
+   "C": "India and Pakistan",
+   "D": "China and Nepal"
+  },
   "answer": null,
   "answer_text": null,
   "answer_note": null,
@@ -2169,11 +2194,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-CCE-Prelims-2020-GS-I/q086.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -2212,8 +2235,13 @@
   "paper": "GS-I",
   "q_no": 88,
   "context": null,
-  "question": "Against 232 Electoral Votes won by Donald Trump, how many Electoral Votes were bagged by Joe Biden in the November 2020 US Elections?\n(A) 300 B 306\n)315",
-  "options": {},
+  "question": "Against 232 Electoral Votes won by Donald Trump, how many Electoral Votes were bagged by Joe Biden in the November 2020 US Elections?",
+  "options": {
+   "A": "300",
+   "B": "306",
+   "C": "310",
+   "D": "315"
+  },
   "answer": null,
   "answer_text": null,
   "answer_note": null,
@@ -2226,11 +2254,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-CCE-Prelims-2020-GS-I/q088.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -2386,8 +2412,13 @@
   "paper": "GS-I",
   "q_no": 94,
   "context": null,
-  "question": "On 25th May, 2020, few Officers of Minneapolis Police mercilessly killed a black man, who was charged of using a counterfeit $20 note after buying cigarettes from a convenience store. The name of this man, whose death rocked the US political and social systems for long time, is Mike Freeman\n(B) Thomas Lane () Derek Chauvin George Floyd",
-  "options": {},
+  "question": "On 25th May, 2020, few Officers of Minneapolis Police mercilessly killed a black man, who was charged of using a counterfeit $20 note after buying cigarettes from a convenience store. The name of this man, whose death rocked the US political and social systems for a long time, is",
+  "options": {
+   "A": "Mike Freeman",
+   "B": "Thomas Lane",
+   "C": "Derek Chauvin",
+   "D": "George Floyd"
+  },
   "answer": null,
   "answer_text": null,
   "answer_note": null,
@@ -2400,12 +2431,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete",
-   "symbols"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-CCE-Prelims-2020-GS-I/q094.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -2473,8 +2501,13 @@
   "paper": "GS-I",
   "q_no": 98,
   "context": null,
-  "question": "The Central Board of Secondary Education (CBSE) partnered with which company to launch a curriculum on Digital Safety and Augmented Reality for students and educators? () Facebook\nMicrosoft Apple",
-  "options": {},
+  "question": "The Central Board of Secondary Education (CBSE) partnered with which company to launch a curriculum on Digital Safety and Augmented Reality for students and educators?",
+  "options": {
+   "A": "Facebook",
+   "B": "Google",
+   "C": "Microsoft",
+   "D": "Apple"
+  },
   "answer": null,
   "answer_text": null,
   "answer_note": null,
@@ -2487,11 +2520,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-CCE-Prelims-2020-GS-I/q098.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {

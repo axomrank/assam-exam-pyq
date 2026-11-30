@@ -35,8 +35,13 @@
   "paper": "GStu-10-2025",
   "q_no": 2,
   "context": null,
-  "question": "India recently hosted the G20 Summit under the theme Vasudhaiva Kutumbakam' (One Earth, One Family, One Future).\nWhich of the following initiatives or aspects aligns most with India's approach to multilateralism as demonstrated during its G20 Presidency? Prioritizing bilateral trade agreements over broader global economic cooperation\n(B) Advocating for the concerns and aspirations of the Global South\n(C) Emphasizing a unipolar world order led by major economic powers\n(D) Focusing solely on short-term economic gains for developed nations",
-  "options": {},
+  "question": "India recently hosted the G20 Summit under the theme Vasudhaiva Kutumbakam' (One Earth, One Family, One Future).\nWhich of the following initiatives or aspects aligns most with India's approach to multilateralism as demonstrated during its G20 Presidency?",
+  "options": {
+   "A": "Prioritizing bilateral trade agreements over broader global economic cooperation",
+   "B": "Advocating for the concerns and aspirations of the Global South",
+   "C": "Emphasizing a unipolar world order led by major economic powers",
+   "D": "Focusing solely on short-term economic gains for developed nations"
+  },
   "answer": "B",
   "answer_text": null,
   "answer_note": null,
@@ -49,11 +54,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-Inspector-of-Legal-Metrology-2025-GStu-10-2025/q002.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -1696,7 +1699,7 @@
   "paper": "GStu-10-2025",
   "q_no": 60,
   "context": null,
-  "question": "Match the positions of various sports bodies in List—I with the incumbents in List-II :\nList-I:\n  a. President, Indian Olympic Association\n  b. Secretary, BCCI\n  c. SecretaryGeneral, Boxing Federation of India\n  d. President, Badmin- 4. Devajit Saikia ton Association of India\nList-II:\n  1. Dr. Himanta Biswa Sarma\n  2. Hemanta Kumar Kalita\n  3. P. T. Usha\nSelect the correct answer using the codes given below.",
+  "question": "Match the positions of various sports bodies in List—I with the incumbents in List-II :\nList-I:\n  a. President, Indian Olympic Association\n  b. Secretary, BCCI\n  c. SecretaryGeneral, Boxing Federation of India\n  d. President, Badmin-\nList-II:\n  1. Dr. Himanta Biswa Sarma\n  2. Hemanta Kumar Kalita\n  3. P. T. Usha\n  4. Devajit Saikia ton Association of India\nSelect the correct answer using the codes given below.",
   "options": {
    "A": "a-1, b-2, c-4, d-3",
    "B": "a-3, b-4, c-2, d-1",
@@ -1716,11 +1719,9 @@
   "subtopic": "",
   "match": true,
   "flags": [
-   "match_unverified"
+   "image_dropped_checked"
   ],
-  "images": [
-   "images/APSC-Inspector-of-Legal-Metrology-2025-GStu-10-2025/q060.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -2582,8 +2583,13 @@
   "paper": "GStu-10-2025",
   "q_no": 90,
   "context": null,
-  "question": "Which of the following is not an example of an operating system? Windows(BLinux Oracle Android",
-  "options": {},
+  "question": "Which of the following is not an example of an operating system?",
+  "options": {
+   "A": "Windows",
+   "B": "Linux",
+   "C": "Oracle",
+   "D": "Android"
+  },
   "answer": "C",
   "answer_text": null,
   "answer_note": null,
@@ -2596,11 +2602,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-Inspector-of-Legal-Metrology-2025-GStu-10-2025/q090.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -2610,7 +2614,7 @@
   "paper": "GStu-10-2025",
   "q_no": 91,
   "context": null,
-  "question": "Match the idioms in ListI with their correct meaning given in List-—II:\nList-I:\n  a. To feather one's 1. To avoid own nest\n  b. To fight shy of 2. To fight\n  c. To fight with one's backs to the wall\n  d. Flogging the dead horse\nList-II:\n  desperately\n  3. To collect money often dishonestly\n  4.Try to revive interest in a subject which is out of date\nSelect the correct answer using the codes given below.",
+  "question": "Match the idioms in ListI with their correct meaning given in List-—II:\nList-I:\n  a. To feather one's\n  b. To fight shy of\n  c. To fight with one's backs to the wall\n  d. Flogging the dead horse\nList-II:\n  1. To avoid own nest\n  2. To fight\n  3. To collect money often dishonestly\n  4.Try to revive interest in a subject which is out of date\n  desperately\nSelect the correct answer using the codes given below.",
   "options": {
    "A": "a-2, b-1, c-4, d-3",
    "B": "a-1, b-2, c-3, d-4",

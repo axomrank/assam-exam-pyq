@@ -63,8 +63,13 @@
   "paper": "JE-Civil-Fishery-GS-GE-QP-17-2025",
   "q_no": 3,
   "context": null,
-  "question": "Substitute the word in bold letters with a suitable antonym from the options given below : The Secretary of the Council, Mr. Devacharyya, is a very resolute person. Kind Faltering ) Angry ()Rebellious",
-  "options": {},
+  "question": "Substitute the word in bold letters with a suitable antonym from the options given below : The Secretary of theCouncil, Mr. Devacharyya, is a very resolute person.",
+  "options": {
+   "A": "Kind",
+   "B": "Faltering",
+   "C": "Angry",
+   "D": "Rebellious"
+  },
   "answer": "B",
   "answer_text": null,
   "answer_note": null,
@@ -77,11 +82,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-JE-Fishery-2025-JE-Civil-Fishery-GS-GE-QP-17-2025/q003.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -332,10 +335,10 @@
   "paper": "JE-Civil-Fishery-GS-GE-QP-17-2025",
   "q_no": 12,
   "context": null,
-  "question": "Consider the following statements about a Constitutional Amendment Bill in India :\n(i) A Bill seeking to amend the Constitution of India requires a prior recommendation of the President of India.\n(ii) A Constitutional Amendment Bill must be passed by both the Lok Sabha and the Rajya Sabha separately by a special majority and there is no provision for a joint sitting.\n(ii) When such a Bill is duly passed and presented to the President of India, it is obligatory for the President of India to give his/ her assent.",
+  "question": "Consider the following statements about a Constitutional Amendment Bill in India :\n(i) A Bill seeking to amend the Constitution of India requires a prior recommendationof the President of India.\n(ii) A Constitutional Amendment Bill must be passed by both the Lok Sabha and the Rajya Sabha separately by a special majority and there is no provision for a joint sitting.\n(iii) When such a Bill is duly passed and presented to the President of India, it is obligatory for the President of India to give his/ her assent.\nChoose the correct option from the\ncodes given below.",
   "options": {
-   "A": "Choose the correct option from the codes given below.",
-   "B": "Only (i) and (ii) are correct Only (iij) and (iii) are correct",
+   "A": "Only (i) and (ii) are correct",
+   "B": "Only (ii) and (iii) are correct",
    "C": "Only (i) and (iii) are correct",
    "D": "All are correct"
   },
@@ -351,11 +354,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "match_unverified"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-JE-Fishery-2025-JE-Civil-Fishery-GS-GE-QP-17-2025/q012.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -1003,11 +1004,11 @@
   "paper": "JE-Civil-Fishery-GS-GE-QP-17-2025",
   "q_no": 35,
   "context": null,
-  "question": "Which of the following discretionary powers are vested upon the Governor of a State?\n(i) Sending a report to the President of India for imposition of President's Rule\n(ii) Appointment of ministers of the State\n(ii) Reserving of certain bills passed by the State Legislature for consideration of the President of India",
+  "question": "Which of the following discretionary powers are vested upon the Governor of a State?\n(i) Sending a report to the President of India for imposition of President's Rule\n(ii) Appointment of ministers of the State\n(iii) Reserving of certain bills passed by the State Legislature for consideration of the President of India\n(iv) Making rules for conduct of business of the State Government\nChoose the correct option from the\ncodes given below.",
   "options": {
-   "A": "iv) Making rules for conduct of business of the State Government Choose the correct option from the codes given below.",
-   "B": "Only (i) and (ii) are correct",
-   "C": "Only (i) and (ii) are correct Only (ii), (iii) and (iv) are correct",
+   "A": "Only (i) and (ii) are correct",
+   "B": "Only (i) and (iii) are correct",
+   "C": "Only (ii), (iii) and (iv) are correct",
    "D": "All are correct"
   },
   "answer": "B",
@@ -1022,11 +1023,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "match_unverified"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-JE-Fishery-2025-JE-Civil-Fishery-GS-GE-QP-17-2025/q035.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -1069,12 +1068,12 @@
   "paper": "JE-Civil-Fishery-GS-GE-QP-17-2025",
   "q_no": 37,
   "context": null,
-  "question": "Consider the following statements about Bodoland demand and attempt to resolve the same :\n(i) The first Bodo Accord was signed in the year 1993.\n(ii) BTR accord was signed in 2020 where the name BTAD (Bodoland Territorial Areas District) was renamed as BTR (Bodoland Territorial Region).\n(iii) Post-accord emphasis is on decentralized budgeting and inclusion of non-Bodo commu-nities through legislative restructuring.\nChoose the correct option from the\ncodes given below.\n(A) Only (i) is correct\n(B) Only (ii) is correct\n(C) Only (i) and (ii) are correct\n(D) All are correct\n33. Why is the concept of separation of powers crucial for sustaining the democratic setup in India?\n(A) It ensures rapid decision-making during periods of crises",
+  "question": "Consider the following statements about Bodoland demand and attempt to resolve the same :\n(i) The first Bodo Accord was signed in the year 1993.\n(ii) BTR accord was signed in 2020 where the name BTAD (Bodoland Territorial Areas District) was renamed as BTR (Bodoland Territorial Region).\n(iii) Post-accord emphasis is on decentralized budgeting and inclusion of non-Bodo commu-nities throughlegislative restructuring.\nChoose the correct option from the\ncodes given below.\n(A) Only (i) is correct\n(B) Only (ii) is correct\n(C) Only (i) and (ii) are correct\n(D) All are correct\n33. Why is the concept of separation of powers crucial for sustaining the democratic setup in India?",
   "options": {
-   "A": "It creates a hierarchy of power among the three organs of the government",
-   "B": "It prevents concentration of power and enables checks and balances",
-   "C": "It allows the Parliament to over-ride court rulings, if necessary",
-   "D": "9 [ P.T.O."
+   "A": "It ensures rapid decision-making during periods of crises",
+   "B": "It creates a hierarchy of power among the three organs of the government",
+   "C": "It prevents concentration of power and enables checks and balances",
+   "D": "It allows the Parliament to over-ride court rulings, if necessary"
   },
   "answer": "D",
   "answer_text": null,
@@ -1088,11 +1087,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "match_unverified"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-JE-Fishery-2025-JE-Civil-Fishery-GS-GE-QP-17-2025/q037.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -1483,11 +1480,11 @@
   "paper": "JE-Civil-Fishery-GS-GE-QP-17-2025",
   "q_no": 52,
   "context": null,
-  "question": "Consider the following statements about king Harjaravarman of Assam (Kamarupa kingdom) of the 9th century AD :\n(i) Harjaravarman's coronation ceremony was performed according to Vedic rituals.\n(ii) He belonged to the Mlechchha dynasty.\n(iii) Harjaravarman issued 'Sasana' which were land grants or decrees.",
+  "question": "Consider the following statements about king Harjaravarman of Assam (Kamarupa kingdom) of the 9th century AD :\n(i)Harjaravarman's coronation ceremony was performed according to Vedic rituals.\n(ii) He belonged to the Mlechchha dynasty.\n(iii) Harjaravarman issued 'Sasana' which were land grants or decrees.\n(iv) The daughter of Harjaravarman, Rajyamati, was married to a Nepal king.\nChoose the correct option from the\ncodes given below.",
   "options": {
-   "A": "iv) The daughter of Harjaravarman, Rajyamati, was married to a Nepal king. Choose the correct option from the codes given below.",
-   "B": "Only (i) and (ii) are correct",
-   "C": "Only (ii) is correct Only (i), (ii) and (iii) are correct",
+   "A": "Only (i) and (ii) are correct",
+   "B": "Only (ii) is correct",
+   "C": "Only (i), (ii) and (iii) are correct",
    "D": "All are correct"
   },
   "answer": "C",
@@ -1502,11 +1499,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "match_unverified"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-JE-Fishery-2025-JE-Civil-Fishery-GS-GE-QP-17-2025/q052.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {

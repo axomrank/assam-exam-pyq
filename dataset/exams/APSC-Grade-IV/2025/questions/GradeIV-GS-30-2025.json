@@ -151,8 +151,13 @@
   "paper": "GradeIV-GS-30-2025",
   "q_no": 6,
   "context": null,
-  "question": "Name the birthplace of Zubeen Garg, the cultural icon of Assam using the codes given below.\n)Jorhat\nSivasagar\n) Tura\nTamulpur f",
-  "options": {},
+  "question": "Name the birthplace of Zubeen Garg, the cultural icon of Assam using the codes given below.",
+  "options": {
+   "A": "Jorhat",
+   "B": "Sivasagar",
+   "C": "Tura",
+   "D": "Tamulpur"
+  },
   "answer": "C",
   "answer_text": null,
   "answer_note": null,
@@ -165,12 +170,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-Grade-IV-2025-GradeIV-GS-30-2025/q006.webp",
-   "images/APSC-Grade-IV-2025-GradeIV-GS-30-2025/q006-1.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -734,12 +736,12 @@
   "paper": "GradeIV-GS-30-2025",
   "q_no": 26,
   "context": null,
-  "question": "Who was hanged along with Maniram Dewan on 26th February, 1858?\nPiyali Barua\nKushal Konwar\nMukunda Kakati\nTilak Deka\n27. Which of the following harms the environment the most severe way?\nSheep rearing",
+  "question": "Who was hanged along with Maniram Dewan on 26th February, 1858?",
   "options": {
-   "A": "ultivation of crops",
-   "B": "Stubble burning",
-   "C": "Fishing",
-   "D": "5 [ P.T.O."
+   "A": "Piyali Barua",
+   "B": "Kushal Konwar",
+   "C": "Mukunda Kakati",
+   "D": "Tilak Deka"
   },
   "answer": "A",
   "answer_text": null,
@@ -753,11 +755,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "match_unverified"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-Grade-IV-2025-GradeIV-GS-30-2025/q026.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -1391,11 +1391,10 @@
   "subtopic": "",
   "flags": [
    "question_short",
-   "low_confidence"
+   "low_confidence",
+   "image_dropped_checked"
   ],
-  "images": [
-   "images/APSC-Grade-IV-2025-GradeIV-GS-30-2025/q046.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -1471,10 +1470,10 @@
   "paper": "GradeIV-GS-30-2025",
   "q_no": 49,
   "context": null,
-  "question": "83 C",
+  "question": "5983C (verb) He to school on foot everyday.",
   "options": {
-   "A": "verb) He to school on foot everyday.",
-   "B": "go goes",
+   "A": "go",
+   "B": "goes",
    "C": "is going",
    "D": "has gone"
   },
@@ -1490,11 +1489,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "question_short"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-Grade-IV-2025-GradeIV-GS-30-2025/q049.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -1523,11 +1520,10 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "low_confidence"
+   "low_confidence",
+   "image_dropped_checked"
   ],
-  "images": [
-   "images/APSC-Grade-IV-2025-GradeIV-GS-30-2025/q050.webp"
-  ],
+  "images": [],
   "in_site": true
  }
 ]

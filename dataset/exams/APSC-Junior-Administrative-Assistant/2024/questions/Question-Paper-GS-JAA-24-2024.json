@@ -566,7 +566,7 @@
   "paper": "Question-Paper-GS-JAA-24-2024",
   "q_no": 20,
   "context": null,
-  "question": "Match the following pairs : Name of persons Associated Sports\nList-I:\n  a. Jamuna Boro\n  b. Elvis Ali Hazarika 2. Badminton\n  c. Isharani Baruah\n  d. Alen Deory\nList-II:\n  1. Football\n  3. Swimming\n  4. Boxing\nChoose the correct answer from the codes given below.",
+  "question": "Match the following pairs : Name of persons Associated Sports\nList-I:\n  a. Jamuna Boro\n  b. Elvis Ali Hazarika\n  c. Isharani Baruah\n  d. Alen Deory\nList-II:\n  1. Football\n  2.Badminton\n  3. Swimming\n  4. Boxing\nChoose the correct answer from the codes given below.",
   "options": {
    "A": "a-4, b-3, c-2, d-1",
    "B": "a-4, b-3, c-1, d-2",
@@ -586,11 +586,9 @@
   "subtopic": "",
   "match": true,
   "flags": [
-   "match_unverified"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-Junior-Administrative-Assistant-2024-Question-Paper-GS-JAA-24-2024/q020.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -845,7 +843,7 @@
   "paper": "Question-Paper-GS-JAA-24-2024",
   "q_no": 29,
   "context": null,
-  "question": "Consider the following statements. Which of the statements is/are not correct? I. The Jonbeel Mela is celebrated in the district of West Karbi Anglong and is the only fair in India where barter system is alive. II. The Dehing Patkai Festival is celebrated in the month of March every year, in the district of Tinsukia. III. The Assam Tea Festival is celebrated in Dibrugarh, Assam, India every year during the winter months of November to January. IV. Rashlila Festival is a celebration of the life of Lord Krishna and the festivities often last for several days and most prominent in the Majuli island. Choose the correct answer from the codes given below.\nList-I:\n  A) I only (I and II only I, II and III only (I, II, III and IV 30. Match the following pairs : Name of Award\n  a. Lachit Award\n  b. Bishnu Rabha 2. Persons of emi- Award\n  c. Srimanta Sankardeva Award\n  d. Prabina Saikia 4. Female Assamese Award\nList-II:\n  Given to/for\n  1. Contribution towards the Assamese cul-ture nence in the field of journalism, art, culture and liter-ature\n  3. Best sports personality of the year writer for out-standing contri-bution in creative writing\nChoose the correct answer from the codes given below.",
+  "question": "Consider the following statements. Which of the statements is/are not correct? I. The Jonbeel Mela is celebrated in the district of West Karbi Anglong and is the only fair in India where barter system is alive. II. The Dehing Patkai Festival is celebrated in the month of March every year, in the district of Tinsukia. III. The Assam Tea Festival is celebrated in Dibrugarh, Assam, India every year during the winter months of November to January. IV. Rashlila Festival is a celebration of the life of Lord Krishna and the festivities often last for several days and most prominent in the Majuli island. Choose the correct answer from the codes given below.\nList-I:\n  A) I only (I and II only I, II and III only (I, II, III and IV 30. Match the following pairs : Name of Award\n  a. Lachit Award\n  b. Bishnu Rabha\n  c. Srimanta Sankardeva Award\n  d. Prabina Saikia\nList-II:\n  1. Contribution towards the Assamese cul-ture nence in the field of journalism, art, culture and liter-ature\n  2. Persons of emi- Award\n  3. Best sports personality of the year writer for out-standing contri-bution in creative writing\n  4. Female Assamese Award\n  Given to/for\nChoose the correct answer from the codes given below.",
   "options": {
    "A": "a b c d 3 1 2 4",
    "B": "a b c d 2 3 1 4",
@@ -940,12 +938,12 @@
   "paper": "Question-Paper-GS-JAA-24-2024",
   "q_no": 32,
   "context": null,
-  "question": "Consider the following statements. Which of the statements is/are not correct? I. Na-khowa is basically a feast popular in Assam and is celebrated for taking the first taste of the newly cultivated rice. II. Bhekuli Biya is a mythical marriage between two frogs to please the rain God to bring rain for a good harvest. 11 [ P.T.O. III. Sattriya dance, a classical dance of Assam, has remained a living tradition since its creation by the Vaishnav Saint Madhavdev in 14th century AD. IV. Bhaona created by Srimanta Sankardev, popularly known as 'Ankia Nat' is a simple drama which shows victory of truth at the climax. Choose the correct answer from the codes given below.\nList-I:\n  (A) I (BII III only III and IV 33. Match the following pairs : Name of festivals\n  a. Kongali Bihu\n  b. Bhogali Bihu\n  c. Rongali Bihu\n  d. Bathow puja\nList-II:\n  Action/Highlights\n  1. Meji Ghar\n  2. Husori\n  3. Earthen lamp near holy basil plant\n  4Worship of nature (Sijou tree)\nChoose the correct answer from the codes given below.",
+  "question": "Consider the following statements.\nWhich of the statements is/are not correct? I. Na-khowa is basically a feast popular in Assam and is celebrated for taking the first taste of the newly cultivated rice. II. Bhekuli Biya is a mythical marriage between two frogs to please the rain God to bring rain for a good harvest.\nIII. Sattriya dance, a classical dance of Assam, has remained a living tradition since its creation by the Vaishnav Saint Madhavdev in 14th century AD. IV. Bhaona created by Srimanta Sankardev, popularly known as 'Ankia Nat' is a simple drama which shows victory of truth at the climax.\nChoose the correct answer from the\ncodes given below.",
   "options": {
-   "A": "a-3, b-1, c-2, d-4",
-   "B": "a-4, b-1, c-2, d-3",
-   "C": "a-3, b-2, c-1, d-4",
-   "D": "a-3, b-2, c-4, d-1"
+   "A": "I",
+   "B": "II",
+   "C": "III only",
+   "D": "III and IV"
   },
   "answer": "C",
   "answer_text": null,
@@ -960,12 +958,9 @@
   "subtopic": "",
   "match": true,
   "flags": [
-   "match_unverified"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-Junior-Administrative-Assistant-2024-Question-Paper-GS-JAA-24-2024/q032.webp",
-   "images/APSC-Junior-Administrative-Assistant-2024-Question-Paper-GS-JAA-24-2024/q032-1.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -1006,12 +1001,12 @@
   "paper": "Question-Paper-GS-JAA-24-2024",
   "q_no": 34,
   "context": null,
-  "question": "Consider the following statements.\nWhich of the statements is/are not correct?",
+  "question": "Consider the following statements.\nWhich of the statements is/are not correct?\nI. Sattriya dance form was introduced in the 14th century AD by the Vaishnava Saint Madhabdev as a powerful medium for the propagation of theVaishnavafaith. II. Madhabdev through his simple dramas in the Maithili language made the audience engrossed in the Bhakti Rasa and selfless devotion for the Supreme Being. III. The Bhortal dance is an innovation of the famous Sattriya dance, the classical danceformof Assam. IV. The Bhortal dance was introduced in the latter part of the 20th century AD by the Vaishnavite Devotee Narahari Burabhakat of the Barpeta Satra.\nChoose the correct answer from the\ncodes given below.",
   "options": {
-   "A": "I. Sattriya dance form was introduced in the 14th century AD by the Vaishnava Saint Madhabdev as a powerful medium for the propagation of the Vaishnava faith.",
-   "B": "II. Madhabdev through his simple dramas in the Maithili language made the audience engrossed in the Bhakti Rasa and selfless devotion for the Supreme Being. III. The Bhortal dance is an innovation of the famous Sattriya dance, the classical dance form of Assam. IV. The Bhortal dance was introduced in the latter part of the 20th century AD by the Vaishnavite Devotee Narahari Burabhakat of the Barpeta Satra. Choose the correct answer from the codes given below.",
-   "C": "AI only",
-   "D": "I and III I and II II and IV"
+   "A": "I only",
+   "B": "I and III",
+   "C": "I and II",
+   "D": "II and IV"
   },
   "answer": "C",
   "answer_text": null,
@@ -1025,12 +1020,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "possibly_merged",
-   "match_unverified"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-Junior-Administrative-Assistant-2024-Question-Paper-GS-JAA-24-2024/q034.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -1069,8 +1061,13 @@
   "paper": "Question-Paper-GS-JAA-24-2024",
   "q_no": 36,
   "context": null,
-  "question": "Consider the following statements.\nWhich of the statements are correct? I. The oldest literary and cultural organization of Assam, Asom Sahitya Sabha was established in the year 1917. II. Asom Sahitya Sabha was constituted mainly for development of Assamese culture, language and literature. III. The evolution of Asom Sahitya Sabha can be traced back to two earlier Delhi-based bodies—Asamiya Bhasa Unnati Sadhini Sabha and Assamese society. IV. Headquarters of Asom Sahitya Sabha is located at Guwahati.\nChoose the answer from the codes given below. I and II only (I, II and III II and III only I, II and IV",
-  "options": {},
+  "question": "Consider the following statements.\nWhich of the statements are correct? I. The oldest literary and cultural organization of Assam, Asom Sahitya Sabha was established in the year 1917. II. Asom Sahitya Sabha was constituted mainly for development of Assamese culture, language and literature. III. The evolution of Asom Sahitya Sabha can be traced back to two earlier Delhi-based bodies—Asamiya Bhasa Unnati Sadhini Sabha and Assamese society. IV. Headquarters of Asom Sahitya Sabha is located at Guwahati.\nChoose the answer from the codes given below.",
+  "options": {
+   "A": "I and ⅡI only",
+   "B": "I, II and III",
+   "C": "II and III only",
+   "D": "I, II and IV"
+  },
   "answer": "A",
   "answer_text": null,
   "answer_note": null,
@@ -1083,11 +1080,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-Junior-Administrative-Assistant-2024-Question-Paper-GS-JAA-24-2024/q036.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -1399,8 +1394,13 @@
   "paper": "Question-Paper-GS-JAA-24-2024",
   "q_no": 47,
   "context": null,
-  "question": "Consider the following statements regarding removal of Supreme Court judge as provided in the Constitution of India : I. k At least 100 members of the Lok Sabha and 50 members of the Rajya Sabha must sign the notice for the motion to remove judges. II. The Speaker has the authority to approve or disapprove the motion. III. A judge of the Supreme Court shall not be removed from his office except by an order of the President.\nWhich of the statements given above is/are correct? I, II and III I and II only III only (I and III only",
-  "options": {},
+  "question": "Consider the following statements regarding removal of Supreme Court judge as provided in the Constitution of India : I. At least 100 members of the Lok Sabha and 50 members of the Rajya Sabha must sign the notice for the motion to remove judges. II. The Speaker has the authority to approve or disapprove the motion. III. A judge of the Supreme Court shall not be removed from his office except by an order of the President.\nWhich of the statements given above is/are correct?",
+  "options": {
+   "A": "I, II and III",
+   "B": "I and II only",
+   "C": "III only",
+   "D": "I and III only"
+  },
   "answer": "C",
   "answer_text": null,
   "answer_note": null,
@@ -1413,11 +1413,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-Junior-Administrative-Assistant-2024-Question-Paper-GS-JAA-24-2024/q047.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -1456,8 +1454,13 @@
   "paper": "Question-Paper-GS-JAA-24-2024",
   "q_no": 49,
   "context": null,
-  "question": "Separation of judiciary from the executive has been provided in\nwhich of the following parts of the Indian Constitution? The Preamble\n(B) The Fundamental Rights\nC) The Seventh Schedule The Directive Principles of State Policy",
-  "options": {},
+  "question": "Separation of judiciary from the executive has been provided in\nwhich of the following parts of the IndianConstitution?",
+  "options": {
+   "A": "The Preamble",
+   "B": "The Fundamental Rights",
+   "C": "The Seventh Schedule",
+   "D": "The Directive Principles of State Policy"
+  },
   "answer": "D",
   "answer_text": null,
   "answer_note": null,
@@ -1470,11 +1473,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-Junior-Administrative-Assistant-2024-Question-Paper-GS-JAA-24-2024/q049.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -1571,12 +1572,12 @@
   "paper": "Question-Paper-GS-JAA-24-2024",
   "q_no": 53,
   "context": null,
-  "question": "Consider the following statements.\nWhich of the statements is/are not correct?",
+  "question": "Consider the following statements.\nWhich of the statements is/are not correct?\nI. IndianAdministrativeService is not an essential part of the Government. II. The Minister of Defence, India is the supreme commander of the armedforces in India. III. 'Double citizenship'is not true about the Indian Constitution. IV. The age for contesting the election to Lok Sabha is 28 years.\nChoose the correct answer from the\ncodes givenbelow.",
   "options": {
-   "A": "I. Indian Administrative Service is not an essential part of the Government.",
-   "B": "II. The Minister of Defence, India is the supreme commander of the armed forces in India. III. 'Double citizenship' is not true about the Indian Constitution. i0 IV. The age for contesting the election to Lok Sabha is 28 years. Choose the correct answer from the codes given below.",
-   "C": "None II and IV",
-   "D": "I, II and IV only II"
+   "A": "None",
+   "B": "II and IV",
+   "C": "I, II and IV only",
+   "D": "III"
   },
   "answer": "B",
   "answer_text": null,
@@ -1590,12 +1591,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "possibly_merged",
-   "match_unverified"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-Junior-Administrative-Assistant-2024-Question-Paper-GS-JAA-24-2024/q053.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -1605,8 +1603,13 @@
   "paper": "Question-Paper-GS-JAA-24-2024",
   "q_no": 54,
   "context": null,
-  "question": "Article 32 of the Indian Constitution speaks about Right to people (Right to religion Right to Constitutional remedies Right to equality",
-  "options": {},
+  "question": "Article 32 of the Indian Constitution speaks about",
+  "options": {
+   "A": "Right to people",
+   "B": "Right to religion",
+   "C": "Right to Constitutional remedies",
+   "D": "Right to equality"
+  },
   "answer": "C",
   "answer_text": null,
   "answer_note": null,
@@ -1619,11 +1622,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-Junior-Administrative-Assistant-2024-Question-Paper-GS-JAA-24-2024/q054.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -1662,8 +1663,13 @@
   "paper": "Question-Paper-GS-JAA-24-2024",
   "q_no": 56,
   "context": null,
-  "question": "The Constitution of India names our country as Bharat (Hindustan Aryavarta (DIndia, that is Bharat",
-  "options": {},
+  "question": "The Constitution of India names our country as",
+  "options": {
+   "A": "Bharat",
+   "B": "Hindustan",
+   "C": "Aryavarta",
+   "D": "India, that is Bharat"
+  },
   "answer": "D",
   "answer_text": null,
   "answer_note": null,
@@ -1676,11 +1682,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-Junior-Administrative-Assistant-2024-Question-Paper-GS-JAA-24-2024/q056.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -2079,7 +2083,7 @@
   "paper": "Question-Paper-GS-JAA-24-2024",
   "q_no": 70,
   "context": null,
-  "question": "Match the following : Name of monuments Located at\nList-I:\n  a. Maidam\n  b. Rock-cut temple\n  c. Gola Ghar\n  d. Kachari Kingdom 4. Joysagar ruins\nList-II:\n  1. Maibang\n  2. Charaideo\n  3. Khaspur\nChoose the correct answer from the codes given below.",
+  "question": "Match the following : Name of monuments Located at\nList-I:\n  a. Maidam\n  b. Rock-cut temple\n  c. Gola Ghar\n  d. Kachari Kingdom\nList-II:\n  1. Maibang\n  2. Charaideo\n  3. Khaspur\n  4. Joysagar ruins\nChoose the correct answer from the codes given below.",
   "options": {
    "A": "a-2, b-3, c-4, d-1",
    "B": "a-2, b-3, c-1, d-4",
@@ -2099,11 +2103,9 @@
   "subtopic": "",
   "match": true,
   "flags": [
-   "match_unverified"
+   "image_dropped_checked"
   ],
-  "images": [
-   "images/APSC-Junior-Administrative-Assistant-2024-Question-Paper-GS-JAA-24-2024/q070.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -2113,7 +2115,7 @@
   "paper": "Question-Paper-GS-JAA-24-2024",
   "q_no": 71,
   "context": null,
-  "question": "Match the names of lakes in List—I with their locations in List—II :\nList-I:\n  a. Ashtamudi\n  b. Bhimtal\n  c. Chandra Taal 3. Kerala\n  d. Chilika\nList-II:\n  1. Uttarakhand\n  2. Himachal Pradesh\n  4. Odisha\nChoose the correct answer from the codes given below.",
+  "question": "Match the names of lakes in List—I with their locations in List—II :\nList-I:\n  a. Ashtamudi\n  b. Bhimtal\n  c. Chandra Taal\n  d. Chilika\nList-II:\n  1. Uttarakhand\n  2.Himachal Pradesh\n  3. Kerala\n  4. Odisha\nChoose the correct answer from the codes given below.",
   "options": {
    "A": "a-1, b-3, c-2, d-4",
    "B": "a-3, b-1, c-2, d-4",
@@ -2133,11 +2135,9 @@
   "subtopic": "",
   "match": true,
   "flags": [
-   "match_unverified"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-Junior-Administrative-Assistant-2024-Question-Paper-GS-JAA-24-2024/q071.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -2147,10 +2147,10 @@
   "paper": "Question-Paper-GS-JAA-24-2024",
   "q_no": 72,
   "context": null,
-  "question": "Consider the following statements : I. The plain area of Rajasthan has a general slope from North-East to South-West. II. The Ganga plain lies between the Yamuna catchment in the West to Bangladesh border in the East. III. The upper Ganga plain includes the Ganga-Yamuna Doab, and Central and Eastern Uttar Pradesh.",
+  "question": "Consider the following statements : I. The plain area of Rajasthan has a general slope from North-East to South-West. II. The Ganga plain lies between the Yamuna catchment in the West to Bangladesh border in the East. III. The upper Ganga plain includes the Ganga-Yamuna Doab, and Central and Eastern Uttar Pradesh.\nIV. The Brahmaputra plain in India is about 720 km long and about 80 km wide.\nChoose the correct answer from the\ncodes given below.",
   "options": {
-   "A": "IV. The Brahmaputra plain in India is about 720 km long and about 80 km wide. Choose the correct answer from the codes given below.",
-   "B": "I-True, II-False, III-True, IV-False BI-True, II-True, III-False, IV-False",
+   "A": "· I-True, II-False, III-True, IV-False",
+   "B": "I-True, II-True, III-False, IV-False",
    "C": "I-True, II-True, III-False, IV-True",
    "D": "I-False, II-True, III-False, IV-True"
   },
@@ -2166,12 +2166,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "match_unverified"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-Junior-Administrative-Assistant-2024-Question-Paper-GS-JAA-24-2024/q072.webp",
-   "images/APSC-Junior-Administrative-Assistant-2024-Question-Paper-GS-JAA-24-2024/q072-1.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -2181,7 +2178,7 @@
   "paper": "Question-Paper-GS-JAA-24-2024",
   "q_no": 73,
   "context": null,
-  "question": "Match List—I with List—II :\nList-I (Name of Glaciers):\n  a. Siachen\n  b. Sheshnag\n  c. Gangotri\n  d. Zemu\nList-II (Locations):\n  . Uttarakhand\n  2. Sikkim\n  3. Karakoram\n  4. Kashmir\nChoose the correct answer from the codes given below.",
+  "question": "Match List—I with List—II:\nList-I List—II (Name of Glaciers) (Locations):\n  a. Siachen\n  b. Sheshnag\n  c. Gangotri\n  d. Zemu\nList-II:\n  1. Uttarakhand\n  2. Sikkim\n  3. Karakoram\n  4. Kashmir\nChoose the correct answer from the codes given below.",
   "options": {
    "A": "a-2, b-3, c-4, d-1",
    "B": "a-1, b-2, c-3, d-4",
@@ -2201,11 +2198,9 @@
   "subtopic": "",
   "match": true,
   "flags": [
-   "match_unverified"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-Junior-Administrative-Assistant-2024-Question-Paper-GS-JAA-24-2024/q073.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -2370,7 +2365,7 @@
   "paper": "Question-Paper-GS-JAA-24-2024",
   "q_no": 79,
   "context": null,
-  "question": "Match the biosphere reserves of India in List—I with their locations in List-II :\nList-I:\n  a. Nanda Devi\n  b. Pachmarhi\n  c. Nokrek\n  d. Similipal\nList-II:\n  . Odisha\n  2. Meghalaya\n  3.Madhya Pradesh\n  4.Uttarakhand\nChoose the correct answer from the codes given below.",
+  "question": "Match the biosphere reserves of India in List—I with their locations in List-II :\nList-I:\n  a. Nanda Devi\n  b. Pachmarhi\n  c. Nokrek\n  d. Similipal\nList-II:\n  2. Meghalaya\n  3.Madhya Pradesh\n  4.Uttarakhand\n  . Odisha\nChoose the correct answer from the codes given below.",
   "options": {
    "A": "a-1, b-2, c-3, d-4",
    "B": "a-4, b-3, c-2, d-1",

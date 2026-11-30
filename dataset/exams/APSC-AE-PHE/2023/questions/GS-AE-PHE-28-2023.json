@@ -93,11 +93,11 @@
   "paper": "GS-AE-PHE-28-2023",
   "q_no": 4,
   "context": null,
-  "question": "Which of the following are correct? During the presentation of the Interim Budget 2024, the Finance Minister of India referred to certain Disha Nirdeshak Baatein'. These included I. social justice as effective governance model\nII. high power committee to find out the sources of economic inequality",
+  "question": "Which of the following are correct? During the presentation of the Interim Budget 2024, the Finance Minister of India referred to certain 'Disha Nirdeshak Baatein'. These included I. social justice as effective governance model\nII. high power committee to find out the sources of economic inequality\nIII. use of space research to explore life beyond the solar system\nIV. focus on poor, youth, women and Annadata\nSelect the correct answer using the\ncodes given below.",
   "options": {
-   "A": "III. use of space research to explore life beyond the solar system",
-   "B": "IV. focus on poor, youth, women and Annadata Select the correct answer using the codes given below.",
-   "C": "I and II II and III III and IV",
+   "A": "I and II",
+   "B": "II and III",
+   "C": "III and IV",
    "D": "I and IV"
   },
   "answer": "D",
@@ -112,11 +112,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "match_unverified"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-AE-PHE-2023-GS-AE-PHE-28-2023/q004.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -591,12 +589,12 @@
   "paper": "GS-AE-PHE-28-2023",
   "q_no": 20,
   "context": null,
-  "question": "Match the following pairs : (Name of the Foreign Traveller)\na. Fa-Hien\nb. Al-Biruni\nc. Ibn Battuta\nd. Marco Polo\nSelect the correct answer using the\ncodes given below.",
+  "question": "Match the following pairs : (Name of the (Country Foreign Traveller) from)\nList-I:\n  a. Fa-Hien\n  b. Al-Biruni\n  C. Ibn Battuta\n  d. Marco Polo\nList-II:\n  1. Persia\n  2. Morocco\n  3. China\n  4.Italy\nSelect the correct answer using the codes given below.",
   "options": {
-   "A": "a-3, b-2, c-1",
-   "B": "a-3, b-1, c-2",
-   "C": "a-1, b-2, c-3",
-   "D": "a-2, b-3, c-1"
+   "A": "a-3, b-2, c-1, d-4",
+   "B": "a-3, b-1, c-2, d-4",
+   "C": "a-1, b-2, c-3, d-4",
+   "D": "a-2, b-3, c-1, d-4"
   },
   "answer": "D",
   "answer_text": null,
@@ -610,11 +608,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "match_unverified"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-AE-PHE-2023-GS-AE-PHE-28-2023/q020.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -898,12 +894,12 @@
   "paper": "GS-AE-PHE-28-2023",
   "q_no": 30,
   "context": null,
-  "question": "Which of the following statements is/are incorrect? I. Durand Line lies between India and Bhutan. II. Radcliffe Line lies between India and Pakistan.",
+  "question": "Which of the following statements is/are incorrect?\nI. Durand Line lies between India and Bhutan. II. Radcliffe Line lies between India and Pakistan. III. McMahon Line lies between India and China.\nSelect the correct answer using the\ncodes given below.",
   "options": {
-   "A": "III. McMahon Line lies between India and China.",
-   "B": "Select the correct answer using the codes given below.",
-   "C": "I only II only III only",
-   "D": "oth II and III"
+   "A": "I only",
+   "B": "II only",
+   "C": "III only",
+   "D": "Both II and III"
   },
   "answer": "A",
   "answer_text": null,
@@ -917,11 +913,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "match_unverified"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-AE-PHE-2023-GS-AE-PHE-28-2023/q030.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -960,11 +954,11 @@
   "paper": "GS-AE-PHE-28-2023",
   "q_no": 32,
   "context": null,
-  "question": "Which of the following statements is/are correct? I. Six Indian States touch the border of Assam. II. The number of countries sharing land boundary with India is seven.",
+  "question": "Which of the following statements is/are correct? I. Six Indian States touch the border of Assam. II. The number of countries sharing land boundary with India is seven.\nSelect the correct answer using the\ncodes given below.",
   "options": {
-   "A": "Select the correct answer using the codes given below.",
-   "B": "I only II only",
-   "C": "Both I and II",
+   "A": "I only",
+   "B": "II only",
+   "C": "oth I and II",
    "D": "Neither I nor II"
   },
   "answer": "B",
@@ -979,11 +973,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "match_unverified"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-AE-PHE-2023-GS-AE-PHE-28-2023/q032.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -1109,7 +1101,7 @@
   "paper": "GS-AE-PHE-28-2023",
   "q_no": 37,
   "context": null,
-  "question": "Match ListI with List—II :\nList-I:\n  a. Kalaguru Bishnu 1. Sunpahi Rabha\n  b. Jyoti Prasad Agarwala\n  c. Jyotindra Nath Duwara\n  d. Ambikagiri Raichowdhury\nList-II:\n  2. Rupalim\n  3. Omar Tirtha\n  4. Tumi\nSelect the correct answer using the codes given below.",
+  "question": "Match ListI with List-II :\nList-I:\n  a. Kalaguru Bishnu Rabha\n  b. Jyoti Prasad Agarwala\n  c. Jyotindra Nath Duwara\n  d. Ambikagiri Raichowdhury\nList-II:\n  1. Sunpahi\n  2. Rupalim\n  3. Omar Tirtha\n  4. Tumi\nSelect the correct answer using the codes given below.",
   "options": {
    "A": "a-2, b-1, c-4, d-3",
    "B": "a-3, b-2, c-1, d-4",
@@ -1129,11 +1121,9 @@
   "subtopic": "",
   "match": true,
   "flags": [
-   "match_unverified"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-AE-PHE-2023-GS-AE-PHE-28-2023/q037.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -1288,8 +1278,13 @@
   "paper": "GS-AE-PHE-28-2023",
   "q_no": 43,
   "context": null,
-  "question": "What is the existing limit of investment in small-scale industry in manufacturing in India? Investment of more than 25 lakhs and less than 5 crores in plant and machinery (Investment of more than 25 lakhs and less than 10 crores in plant and machinery\n(C) Investment of more than 50 lakhs and less than 10 crores in plant and machinery )Investment of more than 1 crore and less than 25 crores in plant and machinery",
-  "options": {},
+  "question": "What is the existing limit of investment in small-scale industry in manufacturing in India?",
+  "options": {
+   "A": "Investment of more than 25 lakhs and less than F 5 crores in plant and machinery",
+   "B": "Investment of more than 25 lakhs and less than 10 crores in plant and machinery",
+   "C": "Investment of more than 50 lakhs and less than 10 crores in plant and machinery",
+   "D": "Investment of more than 1 crore and less than 25 crores in plant and machinery"
+  },
   "answer": "B",
   "answer_text": null,
   "answer_note": null,
@@ -1302,11 +1297,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-AE-PHE-2023-GS-AE-PHE-28-2023/q043.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -1437,11 +1430,11 @@
   "paper": "GS-AE-PHE-28-2023",
   "q_no": 48,
   "context": null,
-  "question": "Which of the following statements is/are not correct?",
+  "question": "Which of the following statements is/are not correct? I. Kanaklata Barua was freedom fighter from Assam. II. Kanaklata Barua joined the Mrityu Bahini during the Quit India Movement. III. Kanaklata Barua was martyred in young age. She was only 17 years old at the time of her martyrdom.\nSelect the correct answer using the\ncodes given below.",
   "options": {
-   "A": "I. Kanaklata Barua was freedom fighter from Assam. II. Kanaklata Barua joined the Mrityu Bahini during the Quit India Movement. III. Kanaklata Barua was martyred in young age. She was only 17 years old at the time of her martyrdom. Select the correct answer using the codes given below.",
-   "B": "I, II and III",
-   "C": "II and III only II only",
+   "A": "I, II and III.",
+   "B": "II and III only",
+   "C": "II only",
    "D": "None of the above"
   },
   "answer": "D",
@@ -1456,12 +1449,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "possibly_merged",
-   "match_unverified"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-AE-PHE-2023-GS-AE-PHE-28-2023/q048.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -1471,11 +1461,11 @@
   "paper": "GS-AE-PHE-28-2023",
   "q_no": 49,
   "context": null,
-  "question": "Which of the following statements is/are correct?",
+  "question": "Which of the following statements is/are correct? I. Gopinath Bordoloi established a branch of Swaraj Party in Assam during the freedom movement. II. The Farmer Uprising in the Phulaguri area of Assam was one of the early peasant movements of the Indian freedom movement, wherein the farmers of the Phulaguri region had stopped payment of taxes to the British adminis-tration in open defiance of foreign tyranny.\nSelect the correct answer using the\ncodes given below.",
   "options": {
-   "A": "I. Gopinath Bordoloi established a branch of Swaraj Party in Assam during the freedom movement. II. The Farmer Uprising in the Phulaguri area of Assam was one of the early peasant movements of the Indian freedom movement, wherein the farmers of the Phulaguri region had stopped payment of taxes to the British adminis-tration in open defiance of foreign tyranny. Select the correct answer using the codes given below.",
-   "B": "I only",
-   "C": "II only Both I and II",
+   "A": "I only",
+   "B": "II only",
+   "C": "Both I and II",
    "D": "Neither I nor II"
   },
   "answer": "B",
@@ -1490,12 +1480,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "possibly_merged",
-   "match_unverified"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-AE-PHE-2023-GS-AE-PHE-28-2023/q049.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -1505,7 +1492,7 @@
   "paper": "GS-AE-PHE-28-2023",
   "q_no": 50,
   "context": null,
-  "question": "Match the following pairs : (Name) (Known as/ Mentioned to as)\nList-I:\n  a. Subhas Chandra 1. Punjab Bose\n  b. Bal Gangadhar Tilak\n  c. Sardar Vallabh-bhai Patel\n  d. Lala Lajpat Rai\nList-II:\n  Kesari\n  2.Patriot of Patriots\n  3. Iron Man. of India\n  4. Lokmanya\nSelect the correct answer using the codes given below.",
+  "question": "Match the following pairs : (Name) (Known as/ Mentioned to as)\nList-I:\n  a. Subhas Chandra Bose\n  b. Bal Gangadhar Tilak\n  c. Sardar Vallabh-bhai Patel\n  d. Lala Lajpat Rai\nList-II:\n  1.Punjab Kesari\n  3. Iron Man. of India\n  4. Lokmanya\n  2Patriot of Patriots\nSelect the correct answer using the codes given below.",
   "options": {
    "A": "a-2, b-4, c-3, d-1",
    "B": "a-1, b-2, c-3, d-4",
@@ -1525,11 +1512,9 @@
   "subtopic": "",
   "match": true,
   "flags": [
-   "match_unverified"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-AE-PHE-2023-GS-AE-PHE-28-2023/q050.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -1539,12 +1524,12 @@
   "paper": "GS-AE-PHE-28-2023",
   "q_no": 51,
   "context": null,
-  "question": "Which of the following statements is/are not correct? I. Kushal Konwar was a Satyagrahi and Gandhian from Assam. II. Accusing Kushal Konwar as the chief conspirator of a train sabotage that took place at Sarupathar in 1942, he was arrested by the British police. III. Kushal Konwar was hanged at Cellular Jail, Port Blair in 1943.\nSelect the correct answer using the\ncodes given below. I, II and III",
+  "question": "Which of the following statements is/are not correct? I. Kushal Konwar was a Satyagrahi and Gandhian from Assam. II. Accusing Kushal Konwar as the chief conspirator of a train sabotage that took place at Sarupathar in 1942, he was arrested by the British police. III. Kushal Konwar was hanged at Cellular Jail, Port Blair in 1943.\nSelect the correct answer using the\ncodes given below.",
   "options": {
-   "A": "II and III only",
-   "B": "None of I, II and III",
-   "C": "III only",
-   "D": "13 [ P.T.O."
+   "A": "I, II and III",
+   "B": "II and III only",
+   "C": "None of I, II and III",
+   "D": "III only"
   },
   "answer": "D",
   "answer_text": null,
@@ -1558,11 +1543,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "match_unverified"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-AE-PHE-2023-GS-AE-PHE-28-2023/q051.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -2217,10 +2200,10 @@
   "paper": "GS-AE-PHE-28-2023",
   "q_no": 74,
   "context": null,
-  "question": "Which of the following statements is/are correct? I. Bhabha Kavach developed by Bhabha Atomic Research Centre (BARC) is the lightest level III plus bulletproof jacket (6.8 kg nominal weight) available in India. II. Bhabha Kavach can withstand bullets from AK-47.",
+  "question": "Which of the following statements is/are correct? I. Bhabha Kavach developed by Bhabha Atomic Research Centre (BARC) is the lightest level III plus bulletproof jacket (6.8 kg nominal weight) available in India. II. Bhabha Kavach can withstand bullets from AK-47.\nSelect the correct answer using the\ncodes given below.",
   "options": {
-   "A": "Select the correct answer using the codes given below.",
-   "B": "I only II only",
+   "A": "I only",
+   "B": "II only",
    "C": "Both I and II",
    "D": "Neither I nor II"
   },
@@ -2236,11 +2219,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "match_unverified"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-AE-PHE-2023-GS-AE-PHE-28-2023/q074.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -2716,7 +2697,7 @@
   "paper": "GS-AE-PHE-28-2023",
   "q_no": 91,
   "context": null,
-  "question": "Match the following pairs : (Famous (Name of Musical Name) Instrument associated with)\nList-I:\n  a. Prabhat Sarma\n  b. Shivkumar Sharma\n  C. V. G. Jog\n  d. Amjad Ali Khan 4. Santoor\nList-II:\n  1. Violin\n  2. Sarod\n  3. Flute\nSelect the correct answer using the codes given below.",
+  "question": "Match the following pairs : (Famous (Name of Musical Name) Instrument associated with)\nList-I:\n  a. Prabhat Sarma\n  b. Shivkumar Sharma\n  C.\n  d. Amjad Ali Khan\nList-II:\n  1. Violin\n  2. Sarod\n  3. Flute\n  4. Santoor\n  V. G. Jog\nSelect the correct answer using the codes given below.",
   "options": {
    "A": "a-3, b-4, c-1, d-2",
    "B": "a-3, b-2, c-4, d-1",

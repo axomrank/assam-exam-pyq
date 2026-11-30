@@ -552,8 +552,13 @@
   "paper": "Physics-PYQ-Soil-Con-Rngr",
   "q_no": 19,
   "context": null,
-  "question": "How many degrees of freedom does a rigid body have?\n(A) 1\n) 5\n(D)6",
-  "options": {},
+  "question": "How many degrees of freedom does a rigid body have?",
+  "options": {
+   "A": "1",
+   "B": "3",
+   "C": "5",
+   "D": "6"
+  },
   "answer": "D",
   "answer_text": null,
   "answer_note": null,
@@ -566,11 +571,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-Soil-Conservation-Ranger-2025-Physics-PYQ-Soil-Con-Rngr/q019.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -638,8 +641,13 @@
   "paper": "Physics-PYQ-Soil-Con-Rngr",
   "q_no": 22,
   "context": null,
-  "question": "Which of the following is the correct relationship between temperature T and mobility u of electrons in electronic circuits?\n(A) $u_αT-\\r }$\n) uαT ()uαT-1",
-  "options": {},
+  "question": "Which of the following is the correct relationship between temperature T and mobility u of electronsin electronic circuits?",
+  "options": {
+   "A": "uαT- \\f}$ 3 1",
+   "B": "uαT \\fr }$",
+   "C": "u∞T",
+   "D": "uαT-1"
+  },
   "answer": "A",
   "answer_text": null,
   "answer_note": null,
@@ -652,12 +660,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete",
-   "symbols"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-Soil-Conservation-Ranger-2025-Physics-PYQ-Soil-Con-Rngr/q022.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -728,8 +733,13 @@
   "paper": "Physics-PYQ-Soil-Con-Rngr",
   "q_no": 25,
   "context": null,
-  "question": "The electric and magnetic fields E and B, respectively, corresponding to the scalar potential =0 and vector potential A=itz are E=z and B =-jt (E=iz and B= jt E=-iz and B =-jt ()E=-izand B= jt",
-  "options": {},
+  "question": "The electric and magnetic fields E and B, respectively, corresponding to the scalar potential =0 and vector potential Á=itz are",
+  "options": {
+   "A": "E=iz and B=-jt",
+   "B": "E=iz and B= jt",
+   "C": "E=-iz and B=-jt",
+   "D": "E=-iz and B=jt"
+  },
   "answer": "D",
   "answer_text": null,
   "answer_note": null,
@@ -742,12 +752,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete",
-   "math"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-Soil-Conservation-Ranger-2025-Physics-PYQ-Soil-Con-Rngr/q025.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -1329,11 +1336,10 @@
   "flags": [
    "symbols",
    "math",
-   "low_confidence"
+   "low_confidence",
+   "image_dropped_checked"
   ],
-  "images": [
-   "images/APSC-Soil-Conservation-Ranger-2025-Physics-PYQ-Soil-Con-Rngr/q044.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -1345,9 +1351,9 @@
   "context": null,
   "question": "The argument of (-1, -i) is",
   "options": {
-   "A": "",
-   "B": "-4 2u",
-   "C": "-3π 3π",
+   "A": "π 4 -4",
+   "B": "3π -3π",
+   "C": "4 3π",
    "D": "4"
   },
   "answer": "C",
@@ -1362,11 +1368,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-Soil-Conservation-Ranger-2025-Physics-PYQ-Soil-Con-Rngr/q045.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -1405,11 +1409,11 @@
   "paper": "Physics-PYQ-Soil-Con-Rngr",
   "q_no": 47,
   "context": null,
-  "question": "The matrix M = is orthogonal\nC D\nmatrix. Find the value of B.",
+  "question": "The matrix M = A B is orthogonal C D matrix. Find the value of B.",
   "options": {
    "A": "1",
    "B": "0",
-   "C": "1",
+   "C": "1 2",
    "D": "2"
   },
   "answer": "A",
@@ -1424,12 +1428,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_repeat",
-   "math"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-Soil-Conservation-Ranger-2025-Physics-PYQ-Soil-Con-Rngr/q047.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -1499,11 +1500,11 @@
   "paper": "Physics-PYQ-Soil-Con-Rngr",
   "q_no": 50,
   "context": null,
-  "question": "The value of λ, for which the vectors (1,-2,λ)(2,-1,5)and (3,-5,7λ) are linearly dependent, is",
+  "question": "The value of λ, for which the vectors (1,-2, λ),(2,-1, 5) and (3,-5, 7λ) are linearly dependent, is",
   "options": {
-   "A": "5",
-   "B": "5",
-   "C": "",
+   "A": "5 3",
+   "B": "L5 5",
+   "C": "7 5",
    "D": "14"
   },
   "answer": "D",
@@ -1518,12 +1519,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete",
-   "options_repeat"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-Soil-Conservation-Ranger-2025-Physics-PYQ-Soil-Con-Rngr/q050.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -1641,11 +1639,10 @@
   "flags": [
    "symbols",
    "math",
-   "low_confidence"
+   "low_confidence",
+   "image_dropped_checked"
   ],
-  "images": [
-   "images/APSC-Soil-Conservation-Ranger-2025-Physics-PYQ-Soil-Con-Rngr/q054.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -1715,10 +1712,10 @@
   "context": null,
   "question": "The sine of the angle corresponding to (1 1 1) reflection is $\\sqrt3}$",
   "options": {
-   "A": "$\\sqrt3}$",
-   "B": "",
-   "C": "1",
-   "D": "1"
+   "A": "4 $\\sqrt3 }$",
+   "B": "8 1",
+   "C": "4 1",
+   "D": "8"
   },
   "answer": "B",
   "answer_text": null,
@@ -1732,13 +1729,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete",
-   "options_repeat",
-   "symbols"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-Soil-Conservation-Ranger-2025-Physics-PYQ-Soil-Con-Rngr/q057.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -1981,8 +1974,13 @@
   "paper": "Physics-PYQ-Soil-Con-Rngr",
   "q_no": 66,
   "context": null,
-  "question": "The spin of quark is\n(A) 0\n(C) 2\n(D) 3",
-  "options": {},
+  "question": "The spin of quark is",
+  "options": {
+   "A": "0",
+   "B": "1 1",
+   "C": "2 3",
+   "D": "4"
+  },
   "answer": "C",
   "answer_text": null,
   "answer_note": null,
@@ -1995,11 +1993,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-Soil-Conservation-Ranger-2025-Physics-PYQ-Soil-Con-Rngr/q066.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -2593,8 +2589,13 @@
   "paper": "Physics-PYQ-Soil-Con-Rngr",
   "q_no": 87,
   "context": null,
-  "question": "For chain reaction to continue, the multiplication factor should be\n(A) >1 (B<1\n(D) None of the above",
-  "options": {},
+  "question": "For chain reaction to continue, the multiplication factor should be",
+  "options": {
+   "A": ">1",
+   "B": "<1",
+   "C": "1",
+   "D": "None of the above"
+  },
   "answer": "A",
   "answer_text": null,
   "answer_note": null,
@@ -2607,11 +2608,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-Soil-Conservation-Ranger-2025-Physics-PYQ-Soil-Con-Rngr/q087.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {

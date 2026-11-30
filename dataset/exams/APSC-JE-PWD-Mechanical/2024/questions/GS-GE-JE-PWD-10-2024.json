@@ -206,11 +206,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "match_unverified"
+   "image_dropped_checked"
   ],
-  "images": [
-   "images/APSC-JE-PWD-Mechanical-2024-GS-GE-JE-PWD-10-2024/q007.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -761,11 +759,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "match_unverified"
+   "image_dropped_checked"
   ],
-  "images": [
-   "images/APSC-JE-PWD-Mechanical-2024-GS-GE-JE-PWD-10-2024/q026.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -1007,12 +1003,12 @@
   "paper": "GS-GE-JE-PWD-10-2024",
   "q_no": 35,
   "context": null,
-  "question": "Which of the following is not writ(s)\nunder Article 32?\nI. Habeas Corpus\nII. Prohibition\nIII. Severability\nIV. Mandamus\nChoose the correct option.",
+  "question": "Which of the following is not writ(s) under Article 32? I. Habeas Corpus II. Prohibition III. Severability IV. Mandamus\nChoose the correct option.",
   "options": {
    "A": "I and IV",
    "B": "II only",
    "C": "II and III",
-   "D": "II only"
+   "D": "III only"
   },
   "answer": "A",
   "answer_text": null,
@@ -1026,11 +1022,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_repeat"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-JE-PWD-Mechanical-2024-GS-GE-JE-PWD-10-2024/q035.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -1156,8 +1150,13 @@
   "paper": "GS-GE-JE-PWD-10-2024",
   "q_no": 41,
   "context": null,
-  "question": "Select the appropriate word for the blank space in the following sentence : Life is to death, pleasure is to\nChoose from the following options. suffering poverty pain\n(D) anguish",
-  "options": {},
+  "question": "Select the appropriate word for the blank space in the following sentence : Life is to death, pleasure is to\nChoose from the following options.",
+  "options": {
+   "A": "suffering",
+   "B": "poverty",
+   "C": "pain",
+   "D": "anguish"
+  },
   "answer": "B",
   "answer_text": null,
   "answer_note": null,
@@ -1170,11 +1169,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-JE-PWD-Mechanical-2024-GS-GE-JE-PWD-10-2024/q041.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -1184,8 +1181,13 @@
   "paper": "GS-GE-JE-PWD-10-2024",
   "q_no": 42,
   "context": null,
-  "question": "Choose the appropriate synonym of the word 'Remorse' from the options given below. Rejoice\n(B) Jealous\n(C) Repentance\n(D) Relief",
-  "options": {},
+  "question": "Choose the appropriate synonym of the word 'Remorse' from the options given below.",
+  "options": {
+   "A": "Rejoice",
+   "B": "Jealous",
+   "C": "Repentance",
+   "D": "Relief"
+  },
   "answer": "A",
   "answer_text": null,
   "answer_note": null,
@@ -1198,11 +1200,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-JE-PWD-Mechanical-2024-GS-GE-JE-PWD-10-2024/q042.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -1830,7 +1830,7 @@
    "A": "5",
    "B": "6",
    "C": "7",
-   "D": ""
+   "D": "8"
   },
   "answer": "B",
   "answer_text": null,
@@ -1844,11 +1844,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-JE-PWD-Mechanical-2024-GS-GE-JE-PWD-10-2024/q064.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -1858,12 +1856,12 @@
   "paper": "GS-GE-JE-PWD-10-2024",
   "q_no": 65,
   "context": null,
-  "question": "NAMASTE Scheme is related to\nwhich of the following groups of workers?\n(A)Agricultural workers\n(B) Health service workers\n(C) Hospitality sector workers (Sanitation workers\n6. Which of the following organizations publishes the World Development Report?",
+  "question": "NAMASTE Scheme is related to\nwhich of the following groups of workers?",
   "options": {
-   "A": "International Monetary Fund",
-   "B": "World Bank",
-   "C": "United Nations Development Programme",
-   "D": "Asian Development Bank"
+   "A": "Agricultural workers",
+   "B": "Health service workers",
+   "C": "Hospitality sector workers",
+   "D": "Sanitation workers"
   },
   "answer": "B",
   "answer_text": null,
@@ -1877,11 +1875,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "match_unverified"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-JE-PWD-Mechanical-2024-GS-GE-JE-PWD-10-2024/q065.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {

@@ -145,6 +145,9 @@ def ocr_paper(e, c, p, pdf, old):
         if low: f.append('low_confidence')
         if mbad: f.append('match_unverified')
         rec['flags'] = f; rec['images'] = []
+        if os.path.exists(B + 'pipeline/reocr.json'):
+            from apply_reocr import override
+            if override(rec): out.append(rec); st['reocr'] += 1; continue
         if need and nq:
             fs = crop(pdf, nq['boxes'], sizes, f'{imgdir}/q{n:03d}')
             rec['images'] = ['images/' + os.path.relpath(x, f'{DS}exams/{e}/{c}/images') for x in fs]

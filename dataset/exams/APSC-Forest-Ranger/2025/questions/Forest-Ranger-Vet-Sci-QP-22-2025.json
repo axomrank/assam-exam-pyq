@@ -66,7 +66,7 @@
   "context": null,
   "question": "The segment of a chromosome affecting the trait, but not necessarily a single loci is called",
   "options": {
-   "A": "TLò (∀)",
+   "A": "TL (A)",
    "B": "gene",
    "C": "centromere",
    "D": "satellite"
@@ -83,12 +83,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "symbols",
-   "low_confidence"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-Forest-Ranger-2025-Forest-Ranger-Vet-Sci-QP-22-2025/q003.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {

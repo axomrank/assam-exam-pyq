@@ -326,12 +326,12 @@
   "paper": "GK-CDPO-33-2023",
   "q_no": 12,
   "context": null,
-  "question": "Match the following diseases (List-I) with the types of infection/causes (List-II) those are related to : List—I List-—ⅡI\na. Malaria : 1. Viral\nb. Pertussis 2. Fungal",
+  "question": "Match the following diseases (List-I) with the types of infection/causes (List-II) those are related to :\nList-I:\n  a. Malaria\n  b. Pertussis\n  c. Candidiasis\n  d. Hepatitis A\nList-II:\n  1. Viral\n  2. Fungal\n  3. Parasitic\n  4. Bacterial\nSelect the correct option from the following codes.",
   "options": {
-   "A": "c. Candidiasis 3. Parasitic",
-   "B": "d. Hepatitis A 4. Bacterial Select the correct option from the following codes.",
-   "C": "a-1, b-2, c-3, d-4",
-   "D": "a-3,b-2, c-1, d-4 Ca-4, b-1, c-2, d-3 a-3,b-4, c-2, d-1"
+   "A": "a-1, b-2, c-3,d-4",
+   "B": "a-3,b-2, c-1, d-4",
+   "C": "a-4, b-1, c-2, d-3",
+   "D": "a-3,b-4,c-2,d-1"
   },
   "answer": "D",
   "answer_text": null,
@@ -345,12 +345,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "symbols",
-   "match_unverified"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-CDPO-2023-GK-CDPO-33-2023/q012.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -805,7 +802,7 @@
   "paper": "GK-CDPO-33-2023",
   "q_no": 28,
   "context": null,
-  "question": "Match the following monuments (List-I) with names of the Ahom Kings (List-II) during whose tenure these were constructed :\nList-I:\n  a. Rang Ghar\n  b. Joy Dol\n  c. Garhgaon Rampart 3. Swargadeo\n  d. Umananda Brick Temple\nList-II:\n  1. Swargadeo Rudra Singha\n  2. Swargadeo Pramatta Singha Suklenmung\n  4. Swargadeo Gadadhar Singha\nSelect the correct option from the following codes.",
+  "question": "Match the following monuments (List-I) with names of the Ahom Kings (List-II) during whose tenure these were constructed :\nList-I:\n  a. Rang Ghar\n  b. Joy Dol\n  c. Garhgaon Rampart\n  d. Umananda Brick Temple\nList-II:\n  1. Swargadeo Rudra Singha\n  2. Swargadeo Pramatta Singha Suklenmung\n  3. Swargadeo\n  4. Swargadeo Gadadhar Singha\nSelect the correct option from the following codes.",
   "options": {
    "A": "a-2,b-1,c-4, d-3",
    "B": "a-1,b-2, c-3, d-4",
@@ -2011,7 +2008,7 @@
    "A": "2",
    "B": "3",
    "C": "5",
-   "D": ""
+   "D": "8"
   },
   "answer": "D",
   "answer_text": null,
@@ -2025,11 +2022,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-CDPO-2023-GK-CDPO-33-2023/q069.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -2631,10 +2626,10 @@
   "context": null,
   "question": "Match the following books (List-I) with the corresponding authors (ListII) :\nList-I:\n  a. Gita Govinda\n  b. Indica\n  c. Buddhacharita\n  d. Panchatantra\nList-II:\n  1. Vishnu Sharma\n  2. Jayadeva\n  3. Asvaghosa\n  4. Megasthenes\nSelect the correct option from the following codes.",
   "options": {
-   "A": "a-2,b-4,c-3, d-1",
-   "B": "a-1,b-2, c-3, d-4",
-   "C": "a-1, b-3, c-2,d-4",
-   "D": "-3,b-4, c-1, d-2"
+   "A": "a-2,b-4,c-3,d-1",
+   "B": "a-1,b-2,c-3,d-4",
+   "C": "a-1, b-3, c-2, d-4",
+   "D": "a-3, b-4, c-1,d-2"
   },
   "answer": "A",
   "answer_text": null,
@@ -2649,11 +2644,9 @@
   "subtopic": "",
   "match": true,
   "flags": [
-   "match_unverified"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-CDPO-2023-GK-CDPO-33-2023/q090.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -2752,8 +2745,8 @@
   "context": null,
   "question": "Assam elects 14 members to the Lower House of the Parliament. How many members from Assam can be elected to the Upper House of the Parliament in India?",
   "options": {
-   "A": "",
-   "B": "",
+   "A": "3",
+   "B": "6",
    "C": "7",
    "D": "14"
   },
@@ -2769,12 +2762,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete",
-   "options_repeat"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-CDPO-2023-GK-CDPO-33-2023/q094.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {

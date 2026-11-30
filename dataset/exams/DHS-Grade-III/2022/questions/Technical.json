@@ -63,12 +63,12 @@
   "paper": "Technical",
   "q_no": 3,
   "context": null,
-  "question": "What is a group of elephants called?\n(B) Swarm\nc Pack\n(D) Herd\n4. A person who sells flowers is called\n(A) flowerist\n(B) florist\n(C) flowerer\n(D) florer\n5. Complete the following proverb :\n\"An idle brain is the devil's",
+  "question": "What is a group of elephants called?",
   "options": {
-   "A": "house",
-   "B": "workshop",
-   "C": "heart",
-   "D": "kitchen CMN/T/22/3-C 3"
+   "A": "Pride",
+   "B": "Swarm",
+   "C": "Cl Pack",
+   "D": "Herd"
   },
   "answer": "D",
   "answer_text": null,
@@ -82,11 +82,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "match_unverified"
+   "reocr"
   ],
-  "images": [
-   "images/DHS-Grade-III-2022-Technical/q003.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -1013,8 +1011,13 @@
   "paper": "Technical",
   "q_no": 36,
   "context": null,
-  "question": "How many Lok Sabha members represent Assam in the Indian Parliament? [B) 14 [C] 16 [D] 24",
-  "options": {},
+  "question": "How y many Lok Sabha members represent Assam in the Indian Parliament?",
+  "options": {
+   "A": "27",
+   "B": "14",
+   "C": "16",
+   "D": "24"
+  },
   "answer": null,
   "answer_text": null,
   "answer_note": null,
@@ -1027,11 +1030,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete"
+   "reocr"
   ],
-  "images": [
-   "images/DHS-Grade-III-2022-Technical/q036.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {

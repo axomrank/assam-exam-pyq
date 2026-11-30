@@ -965,7 +965,7 @@
   "context": null,
   "question": "How many elephant reserves are officially notified in Assam?",
   "options": {
-   "A": "",
+   "A": "3",
    "B": "4",
    "C": "5",
    "D": "6"
@@ -982,11 +982,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-Forest-Ranger-2025-Forest-Ranger-Forestry-QP-22-2025/q034.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -2871,11 +2869,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "low_confidence"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-Forest-Ranger-2025-Forest-Ranger-Forestry-QP-22-2025/q099.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {

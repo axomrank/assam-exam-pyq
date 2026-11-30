@@ -797,12 +797,12 @@
   "paper": "Forestry-PYQ-Soil-Con-Rngr",
   "q_no": 28,
   "context": null,
-  "question": "Cleaning operation is one of the tending operations, which means\n(A) removal of inferior growth including favoured species during early stage of a crop\n(B) removal or cutting back of all weeds in the seedling stage of a plantation () felling made in an immature plantation to improve growth and form of the trees ()sweeping the floor of plantation to remove the leaf litters\n29. Stick thinning is a kind of () ordinary thinning ()mechanical thinning crown thinning () advance thinning\n30. A tree can be killed slowly by ) pruning lopping girdling coppicing",
+  "question": "Cleaning operation is one of the tending operations, which means",
   "options": {
-   "A": "31. As per India State of Forest Report, 2023, which species has the maximum contribution in total volume in Indian forest?",
-   "B": "Tectona grandis Shorea robusta",
-   "C": "Terminalia tomentosa Pinus roxburghii",
-   "D": "5 [P.T.O."
+   "A": "removal of inferior growth including favoured species during early stage of a crop",
+   "B": "removal or cutting back of all weeds in the seedling stage of a plantation",
+   "C": "felling made in an immature plantation to improve growth and form of the trees",
+   "D": "sweeping the floor of plantation to remove the leaf litters"
   },
   "answer": "A",
   "answer_text": null,
@@ -816,11 +816,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "match_unverified"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-Soil-Conservation-Ranger-2025-Forestry-PYQ-Soil-Con-Rngr/q028.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {

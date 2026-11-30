@@ -1136,12 +1136,12 @@
   "paper": "GS-II",
   "q_no": 45,
   "context": null,
-  "question": "Which mode of transport would help one to reach R starting from Q, but without changing the mode of transport?\n(A) Boat Rail Bus (Air\n4. If a person visits each of the places, starting from P and gets back to P,\nwhich of the following places must he visit twice?",
+  "question": "Which mode of transport would help one to reach R starting from Q, but without changing the mode of transport?",
   "options": {
-   "A": "0 (v)",
-   "B": "R",
-   "C": "s",
-   "D": ""
+   "A": "Boat",
+   "B": "Rail",
+   "C": "Bus",
+   "D": "Air"
   },
   "answer": null,
   "answer_text": null,
@@ -1155,11 +1155,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-CCE-Prelims-2020-GS-II/q045.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -1787,11 +1785,10 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "low_confidence"
+   "low_confidence",
+   "image_dropped_checked"
   ],
-  "images": [
-   "images/APSC-CCE-Prelims-2020-GS-II/q073.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {

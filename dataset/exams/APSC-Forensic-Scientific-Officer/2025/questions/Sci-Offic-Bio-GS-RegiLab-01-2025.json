@@ -243,7 +243,7 @@
    "A": "A",
    "B": "AB",
    "C": "B",
-   "D": ""
+   "D": "O"
   },
   "answer": "D",
   "answer_text": null,
@@ -257,11 +257,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-Forensic-Scientific-Officer-2025-Sci-Offic-Bio-GS-RegiLab-01-2025/q009.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -1462,7 +1460,7 @@
   "paper": "Sci-Offic-Bio-GS-RegiLab-01-2025",
   "q_no": 52,
   "context": null,
-  "question": "Match Column-I with Column-II and select the correct answer using the codes given below the lists :\nList-I (Column—I):\n  a. Mass percentage\n  b. Mass by volume percentage\n  c. rpm\n  d. Volume percentage 4. Solution containing\nList-II (Column—II):\n  1. Medicine and pharmacy\n  2.Concentration of pollutants in water\n  3. Industrial chemical applications liquids",
+  "question": "Match Column-I with Column-II and select the correct answer using the codes given below the lists :\nList-I (Column—I):\n  a. Mass percentage\n  b. Mass by volume percentage\n  c. rpm\n  d. Volume percentage\nList-II (Column—II):\n  1. Medicine and pharmacy\n  2.Concentration of pollutants in water\n  3. Industrial chemical applications liquids\n  4. Solution containing",
   "options": {
    "A": "a-2, b-1, c-4, d-3",
    "B": "a-4, b-3, c-1, d-2",
@@ -1482,11 +1480,9 @@
   "subtopic": "",
   "match": true,
   "flags": [
-   "match_unverified"
+   "image_dropped_checked"
   ],
-  "images": [
-   "images/APSC-Forensic-Scientific-Officer-2025-Sci-Offic-Bio-GS-RegiLab-01-2025/q052.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {

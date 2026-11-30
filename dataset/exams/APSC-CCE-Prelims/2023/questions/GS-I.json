@@ -6,12 +6,12 @@
   "paper": "GS-I",
   "q_no": 1,
   "context": null,
-  "question": "Match the following books (List-I) with the authors (List-II):\nList-I:\n  a. A Comprehensive History of Assam\n  b. The Quest for Modern Assam : A History\n  c. The Ahoms : A Reimagined History\n  d. Asamiya Manuhar 4. Swarnalata Itihas\nList-II:\n  1. Arup Jyoti Saikia\n  2. Arup Kumar Dutta\n  3. Dr. Nagen Saikia Baruah\nSelect the correct answer using the codes given below.",
+  "question": "Match the following books (List-I) with the authors (List-II) :\nList-I:\n  a. A Comprehensive History of Assam\n  b. The Quest for Modern Assam : A History\n  c. The Ahoms : A Reimagined History\n  d. Asamiya Manuhar Itihas\nList-II:\n  1. Arup Jyoti Saikia\n  2. Arup Kumar Dutta\n  3. Dr. Nagen Saikia\n  4. Swarnalata Baruah\nSelect the correct answer using the codes given below.",
   "options": {
-   "A": "a-2, b-3, c-4, d-1",
-   "B": "a-4, b-1, c-3, d-2",
-   "C": "a-1, b-2, c-4, d-3",
-   "D": "a-4, b-1, c-2, d-3"
+   "A": "a b c d 2 3 4 1",
+   "B": "a b c d 4 1 3 2",
+   "C": "b c d 1 2 4 3",
+   "D": "a b c d 4 1 2 3"
   },
   "answer": "D",
   "answer_text": null,
@@ -26,11 +26,9 @@
   "subtopic": "Books and authors",
   "match": true,
   "flags": [
-   "match_unverified"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-CCE-Prelims-2023-GS-I/q001.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -374,12 +372,12 @@
   "paper": "GS-I",
   "q_no": 13,
   "context": null,
-  "question": "Consider the following statements regarding the Election Commission of India :\n(i) The Election Commission of India is a body constitutionally empowered to conduct free and fair elections to the National and State Legislatures inclu-ding the Panchayats.\n(ii) The power of the Election Commission of India is derived from Article 324 of the Constitution of India.\n(ii) Rajiv Kumar is the present Chief Election Commissioner who joined his office on 15th May, 2022.",
+  "question": "Consider the following statements regarding the Election Commission of India :\n(i) The Election Commission of India is a body constitutionally empowered to conduct free and fair elections to the National and State Legislatures inclu-ding the Panchayats.\n(ii) The power of the Election Commission of India is derived from Article 324 of the Constitution of India.\n(iii) Rajiv Kumar is the present Chief Election Commissioner who joined his office on 15th May, 2022.\n(iv) The Election Commission is reconstituted every five years.\nSelect the incorrect statement/ statements using the codes given below.",
   "options": {
-   "A": "iv) The Election Commission is reconstituted every five years. Select the incorrect statement/ statements using the codes given below.",
-   "B": "(i) and (ii) only",
-   "C": "ii) and (ii) only",
-   "D": "and iv) only ii only"
+   "A": "(i) and (ii) only",
+   "B": "ii) and (iii) only",
+   "C": "and iv) only",
+   "D": "ii only"
   },
   "answer": "D",
   "answer_text": null,
@@ -393,11 +391,9 @@
   "topic": "Governance & Institutions",
   "subtopic": "Election Commission",
   "flags": [
-   "match_unverified"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-CCE-Prelims-2023-GS-I/q013.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -469,12 +465,12 @@
   "paper": "GS-I",
   "q_no": 16,
   "context": null,
-  "question": "Which of the following Autonomous Councils in Assam has/have been formed under the Sixth Schedule of the Constitution of India?\n(i) Bodoland Territorial Council or Bodoland Territorial Region\n(ii) Karbi Anglong Autonomous Council\n(iii) Dima Hasao Autonomous Council",
+  "question": "Which of the following Autonomous Councils in Assam has/have been formed under the Sixth Schedule of the Constitution of India?\n(i) Bodoland Territorial Council or Bodoland Territorial Region\n(ii) Karbi Anglong Autonomous Council\n(iii) Dima Hasao Autonomous Council\n(iv) Rabha Hasong Autonomous Council\nSelect the correct answer using the\ncodes given below.",
   "options": {
-   "A": "iv) Rabha Hasong Autonomous Council Select the correct answer using the codes given below.",
-   "B": "(i) only i) and (ii) only",
-   "C": ", (ii) and (ii) only",
-   "D": "(i)(ii) (ii) and (iv)"
+   "A": "(i) only",
+   "B": "and (ii) only",
+   "C": "(), (ii) and (iii) only",
+   "D": "(),(ii), (ii) and (iv)"
   },
   "answer": "D",
   "answer_text": null,
@@ -488,11 +484,9 @@
   "topic": "Assam Administration",
   "subtopic": "Autonomous Councils of Assam",
   "flags": [
-   "match_unverified"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-CCE-Prelims-2023-GS-I/q016.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -1355,7 +1349,7 @@
   "paper": "GS-I",
   "q_no": 46,
   "context": null,
-  "question": "Match the following personalities (List-I) with the popular sobriquets by which they are known (List-II) :\nList-I:\n  a. Anandiram Das\n  b. Parbati Prasad Baruah\n  c. Bishnuram Medhi\n  d. Hemchandra Baruah 4. Tyagbir\nList-II:\n  1. Geetikavi\n  2. Lauha Manab\n  3. Bonkonwar\nSelect the correct answer using the codes given below.",
+  "question": "Match the following personalities (List-I) with the popular sobriquets by which they are known (List-II) :\nList-I:\n  a. Anandiram Das\n  b. Parbati Prasad Baruah\n  c. Bishnuram Medhi\n  d. Hemchandra Baruah\nList-II:\n  1. Geetikavi\n  2. Lauha Manab\n  3. Bonkonwar\n  4. Tyagbir\nSelect the correct answer using the codes given below.",
   "options": {
    "A": "a-2, b-1, c-4, d-3",
    "B": "a-3, b-4, c-1, d-2",
@@ -1375,11 +1369,9 @@
   "subtopic": "Sobriquets of personalities",
   "match": true,
   "flags": [
-   "match_unverified"
+   "image_dropped_checked"
   ],
-  "images": [
-   "images/APSC-CCE-Prelims-2023-GS-I/q046.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -1477,12 +1469,12 @@
   "paper": "GS-I",
   "q_no": 50,
   "context": null,
-  "question": "Chief Minister's Atmanirbhar Asom Abhijan Portal was launched on 23rd September, 2023. To qualify for financial assistance of 5.0 lakh under the scheme, which of the following criteria are necessary?\n(i) The applicant must be a permanent resident of Assam.\n(ii) The applicant must not be older than 28 years of age.\n(ii) The applicant must have a bank account opened before 31st December, 2023.",
+  "question": "Chief Minister's Atmanirbhar Asom Abhijan Portal was launched on 23rd September, 2023. To qualify for financial assistance of 5·0 lakh under the scheme, which of the following criteria are necessary?\n(i) The applicant must be a permanent resident of Assam.\n(ii) The applicant must not be older than 28 years of age.\n(iii) The applicant must have a bank account opened before 31st December, 2023.\n(iv) The applicant must have a professional degree in engineering/medical/dental/veterinary/ fishery/agriculture, etc.\nSelect the correct answer using the\ncodes given below.",
   "options": {
-   "A": "iv) The applicant must have a professional degree in engineering/medical/dental/veterinary/ fishery/agriculture, etc. Select the correct answer using the codes given below.",
-   "B": "(i) and (ii) only",
-   "C": "ii) and (iii) only",
-   "D": ", (iii) and (iv) only i) and iv) only"
+   "A": "i) and ii) only",
+   "B": "ii) and (iii)only",
+   "C": "i), (iii) and (iv) only",
+   "D": "i) and (iv) only"
   },
   "answer": "C",
   "answer_text": null,
@@ -1496,11 +1488,9 @@
   "topic": "Assam Administration",
   "subtopic": "State schemes of Assam",
   "flags": [
-   "match_unverified"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-CCE-Prelims-2023-GS-I/q050.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -1655,7 +1645,7 @@
   "paper": "GS-I",
   "q_no": 56,
   "context": null,
-  "question": "Matchthe following Wildlife Sanctuaries (WLS) of Assam (List-I) with the districts where these are located (List-II)\nList-I:\n  a. Bordoibam Bilmukh WLS 1. Lakhimpur\n  b. Pabha WLS\n  c. Pani Dihing WLS\n  d. Gibbon WLS\nList-II:\n  2. Dhemaji\n  3. Sivasagar\n  4. Jorhat\nSelect the correct answer using the codes given below.",
+  "question": "Matchthe following Wildlife Sanctuaries (WLS) of Assam (List-I) with the districts where these are located (List-II)\nList-I:\n  a. Bordoibam Bilmukh WLS\n  b. Pabha WLS\n  c. Pani Dihing WLS\n  d. Gibbon WLS\nList-II:\n  1. Lakhimpur\n  2. Dhemaji\n  3. Sivasagar\n  4. Jorhat\nSelect the correct answer using the codes given below.",
   "options": {
    "A": "a-1, b-2, c-3, d-4",
    "B": "a-2, b-3, c-4, d-1",
@@ -1675,11 +1665,9 @@
   "subtopic": "Wildlife sanctuaries of Assam",
   "match": true,
   "flags": [
-   "match_unverified"
+   "image_dropped_checked"
   ],
-  "images": [
-   "images/APSC-CCE-Prelims-2023-GS-I/q056.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -2551,12 +2539,12 @@
   "paper": "GS-I",
   "q_no": 86,
   "context": null,
-  "question": "Which of the following sessions of Asom\nSahitya Sabha was/were presided over\nby Sitanath Brahma Choudhury?\n(i) Tinsukia\n(ii) Diphu\n(iii) Sivasagar\nvTezpur\nSelect the correct answer using the\ncodes given below.",
+  "question": "Which of the following sessions of Asom Sahitya Sabha was/were presided over by Sitanath Brahma Choudhury?\n(i) Tinsukia\n(ii) Diphu\n(iii) Sivasagar\n(iv) Tezpur\nSelect the correct answer using the\ncodes givenbelow.",
   "options": {
    "A": "(i) only",
-   "B": "(i) and (ii) only",
-   "C": "(i) and (ii) only",
-   "D": "(iii)and (iv) only"
+   "B": "i) and ii) only",
+   "C": "i) and (iii) only",
+   "D": "iiand (iv) only"
   },
   "answer": "B",
   "answer_text": null,
@@ -2570,11 +2558,9 @@
   "topic": "Literature",
   "subtopic": "Asom Sahitya Sabha",
   "flags": [
-   "options_repeat"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-CCE-Prelims-2023-GS-I/q086.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {

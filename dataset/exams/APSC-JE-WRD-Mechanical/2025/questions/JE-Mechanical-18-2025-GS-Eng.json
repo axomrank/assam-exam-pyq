@@ -354,7 +354,7 @@
   "paper": "JE-Mechanical-18-2025-GS-Eng",
   "q_no": 13,
   "context": null,
-  "question": "Match List-I with List-II and select the correct answer using the codes given below the Lists : List-I List-II\nList-I:\n  a. 8 degree channel\n  b. 9 degree channel\n  c. 10 degree channel\n  d. 11 degree channel\nList-II:\n  1. Andaman and Nicobar\n  2. Minicoy and Maldives\n  3. Minicoy and Lakshadweep\n  4. Aminidivi and Cannanore : cops",
+  "question": "Match List-I with List-II and select the correct answer using the codes given below the Lists : List-I List-II\nList-I:\n  a. 8 degree channel\n  b. 9 degree channel\n  c. 10 degree channel\n  d. 11 degree channel\nList-II:\n  1. Andaman and Nicobar\n  2. Minicoy and Maldives\n  3. Minicoy and Lakshadweep\n  4. Aminidivi and Cannanore",
   "options": {
    "A": "b c d 1 3 2 4",
    "B": "a b c d 2 3 1 4",
@@ -673,7 +673,7 @@
   "paper": "JE-Mechanical-18-2025-GS-Eng",
   "q_no": 24,
   "context": null,
-  "question": "Match List-I with List-II and select the correct answer using the codes given below the Lists :\nList-I (Wildlife Sanctuary):\n  a. Pani Dihing\n  b. Marat Longri\n  c. Sonai Rupai\n  d. Bherjan-Borajan- Padumoni : copos\nList-II (Location):\n  1.Karbi Anglong\n  2. Sivasagar\n  3. Sonitpur\n  4. Tinsukia",
+  "question": "Match List-I with List-II and select the correct answer using the codes given below the Lists :\nList-I (Wildlife Sanctuary):\n  a. Pani Dihing\n  b. Marat Longri\n  c. Sonai Rupai\n  d. Bherjan-Borajan- Padumoni\nList-II (Location):\n  1. Karbi Anglong\n  2. Sivasagar\n  3. Sonitpur\n  4. Tinsukia\nCodes :",
   "options": {
    "A": "a-2, b-4, c-1, d-3",
    "B": "a-2, b-1, c-3, d-4",
@@ -693,11 +693,9 @@
   "subtopic": "",
   "match": true,
   "flags": [
-   "low_confidence"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-JE-WRD-Mechanical-2025-JE-Mechanical-18-2025-GS-Eng/q024.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -765,7 +763,7 @@
   "paper": "JE-Mechanical-18-2025-GS-Eng",
   "q_no": 27,
   "context": null,
-  "question": "Match List-I with List-II and select the correct answer using the codes given below the Lists :\nList-I:\n  a. Champavati\n  b. Subansiri\n  C. Disang\n  d. Sonai\nList-II:\n  .Tributary of Barak\n  2. North bank tributary of Brahmaputra\n  3. South bank tributary of Brahmaputra\n  4. Trans-Himalayan river\nCodes :",
+  "question": "Match List-I with List-II and select the correct answer using the codes given below the Lists :\nList-I:\n  a. Champavati\n  b. Subansiri\n  C. Disang\n  d. Sonai\nList-II:\n  2. North bank tributary of Brahmaputra\n  3. South bank tributary of Brahmaputra\n  4. Trans-Himalayan river\n  .Tributary of Barak\nCodes :",
   "options": {
    "A": "a b c d 1 2 3 4",
    "B": "b c d 1 3 2 4",
@@ -1785,7 +1783,7 @@
   "paper": "JE-Mechanical-18-2025-GS-Eng",
   "q_no": 63,
   "context": null,
-  "question": "Match List-I with List-II and select the correct answer using the codes given below the Lists :\nList-I:\n  a. Banawali\n  b. Ropar\n  c. Alamgirpur\n  d. Dholavira\n  e. Kalibangan : cpos\nList-II:\n  1. Punjab\n  2.Uttar Pradesh\n  3. Haryana\n  4.Rajasthan\n  5. Gujarat",
+  "question": "Match List-I with List-II and select the correct answer using the codes given below the Lists :\nList-I:\n  a. Banawali\n  b. Ropar\n  c. Alamgirpur\n  d. Dholavira\n  e. Kalibangan\nList-II:\n  1. Punjab\n  2.Uttar Pradesh\n  3. Haryana\n  4.Rajasthan\n  5. Gujarat",
   "options": {
    "A": "a-3, b-1, c-2, d-5, e-4",
    "B": "a-1, b-3, c-5, d-2, e-4",
@@ -2400,7 +2398,7 @@
   "paper": "JE-Mechanical-18-2025-GS-Eng",
   "q_no": 84,
   "context": null,
-  "question": "Match List-I with List-II and select the correct answer using the codes given belowthe Lists :\nList-I (Festival):\n  a. Wangla Festival\n  b. Dree Festival\n  c. Saga Dawa\n  d. Hornbill Festival 4. Meghalaya : cops\nList-II (State):\n  1. Nagaland\n  2. Sikkim\n  3.Arunachal Pradesh",
+  "question": "Match List-I with List-II and select the correct answer using the codes given belowthe Lists :\nList-I (Festival):\n  a. Wangla Festival\n  b. Dree Festival\n  c. Saga Dawa\n  d. Hornbill Festival\nList-II (State):\n  1. Nagaland\n  2. Sikkim\n  3.Arunachal Pradesh\n  4. Meghalaya",
   "options": {
    "A": "a-4, b-3, c-2, d-1",
    "B": "a-2, b-3, c-4, d-1",
@@ -2421,11 +2419,9 @@
   "match": true,
   "flags": [
    "low_confidence",
-   "match_unverified"
+   "image_dropped_checked"
   ],
-  "images": [
-   "images/APSC-JE-WRD-Mechanical-2025-JE-Mechanical-18-2025-GS-Eng/q084.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {

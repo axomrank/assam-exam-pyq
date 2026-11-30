@@ -1866,8 +1866,13 @@
   "paper": "GS-Asst-Architect-PWD-02-2025",
   "q_no": 65,
   "context": null,
-  "question": "Who among the following persons successfully solved the water problem of Ladakh and is also popularly known as the Iceman of India'? Sonam Wangchuck\n() Chewang Norphel\n(C) Phunsukh Wangdu\n(D) Sengge Namgyal",
-  "options": {},
+  "question": "Who among the following persons successfully solved the water problem of Ladakh and is also popularly known as the 'Iceman of India'?",
+  "options": {
+   "A": "Sonam Wangchuck",
+   "B": "ChewangNorphel",
+   "C": "Phunsukh Wangdu",
+   "D": "Sengge Namgyal"
+  },
   "answer": "B",
   "answer_text": null,
   "answer_note": null,
@@ -1880,11 +1885,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-Assistant-Architect-2025-GS-Asst-Architect-PWD-02-2025/q065.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {

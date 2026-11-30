@@ -211,8 +211,13 @@
   "paper": "Sci-Offic-Drugs-Narco-GS-Directr-01-2025",
   "q_no": 8,
   "context": null,
-  "question": "In the chemical XeF4, what type of hybridization is present?\n(A) sp2 sp{d sp3d2 sp33",
-  "options": {},
+  "question": "In the chemical XeF4, what type of hybridization is present?",
+  "options": {
+   "A": "sp2",
+   "B": "sp3d",
+   "C": "sp3d2",
+   "D": "sp3d3"
+  },
   "answer": "C",
   "answer_text": null,
   "answer_note": null,
@@ -225,12 +230,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete",
-   "symbols"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-Forensic-Scientific-Officer-2025-Sci-Offic-Drugs-Narco-GS-Directr-01-2025/q008.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -685,8 +687,13 @@
   "paper": "Sci-Offic-Drugs-Narco-GS-Directr-01-2025",
   "q_no": 24,
   "context": null,
-  "question": "Which of the following chemicals is also known as saltpeter?\n(A) KMnO4 KNO3 ()NaC1O4 NaO3",
-  "options": {},
+  "question": "Which of the following chemicals is also known as saltpeter?",
+  "options": {
+   "A": "KMnO4",
+   "B": "KNO3",
+   "C": "NaClO4",
+   "D": "NaO3"
+  },
   "answer": "B",
   "answer_text": null,
   "answer_note": null,
@@ -699,11 +706,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-Forensic-Scientific-Officer-2025-Sci-Offic-Drugs-Narco-GS-Directr-01-2025/q024.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -1242,8 +1247,13 @@
   "paper": "Sci-Offic-Drugs-Narco-GS-Directr-01-2025",
   "q_no": 44,
   "context": null,
-  "question": "What is the approximate acute LD50 (mg/kg) of morphine sulphate?\n(A) 900 B150 1500 (D) 0.5",
-  "options": {},
+  "question": "What is the approximate acute LD50 (mg/kg) of morphine sulphate?",
+  "options": {
+   "A": "900",
+   "B": "150",
+   "C": "1500",
+   "D": "0.5"
+  },
   "answer": "A",
   "answer_text": null,
   "answer_note": null,
@@ -1256,11 +1266,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-Forensic-Scientific-Officer-2025-Sci-Offic-Drugs-Narco-GS-Directr-01-2025/q044.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -1596,8 +1604,13 @@
   "paper": "Sci-Offic-Drugs-Narco-GS-Directr-01-2025",
   "q_no": 56,
   "context": null,
-  "question": "The synonym for the word fatigue' is\n(A) stingy slowly rude ( tiredness",
-  "options": {},
+  "question": "The synonym for the word fatigue' is",
+  "options": {
+   "A": "stingy",
+   "B": "slowly",
+   "C": "rude",
+   "D": "tiredness"
+  },
   "answer": "D",
   "answer_text": null,
   "answer_note": null,
@@ -1610,11 +1623,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-Forensic-Scientific-Officer-2025-Sci-Offic-Drugs-Narco-GS-Directr-01-2025/q056.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -1624,8 +1635,13 @@
   "paper": "Sci-Offic-Drugs-Narco-GS-Directr-01-2025",
   "q_no": 57,
   "context": null,
-  "question": "The antonym for the word 'reluctant' is ( personal () unholy ) unwilling (D) desirous",
-  "options": {},
+  "question": "The antonym for the word 'reluctant' is",
+  "options": {
+   "A": "personal",
+   "B": "unholy",
+   "C": "unwilling",
+   "D": "desirous"
+  },
   "answer": "D",
   "answer_text": null,
   "answer_note": null,
@@ -1638,11 +1654,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-Forensic-Scientific-Officer-2025-Sci-Offic-Drugs-Narco-GS-Directr-01-2025/q057.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -1917,11 +1931,11 @@
   "paper": "Sci-Offic-Drugs-Narco-GS-Directr-01-2025",
   "q_no": 67,
   "context": null,
-  "question": "'Sakari Feti Buranji' is an important historical chronicle of the Ahom period in Assam. Consider the following statements :\n(i) It was written during the reign of Swargadeo Rajeswar Singha (17511769).\n(ii) It was written by a minister of Swargadeo Rajeswar Singha known as Laithepena Borgohain.",
+  "question": "'Sakari Feti Buranji' is an important historical chronicle of the Ahom period in Assam. Consider the following statements :\n(i) It was written during the reign of Swargadeo Rajeswar Singha (17511769).\n(ii) It was written by a minister of Swargadeo Rajeswar Singha known as Laithepena Borgohain.\n(iii) The buranji referred to Kirti Chandra Barbaruah as Jalambata (lowly born) as he did not belong to the royal family.\nChoose the correct answer.",
   "options": {
-   "A": "iii) The buranji referred to Kirti Chandra Barbaruah as Jalambata (lowly born) as he did not belong to the royal family.",
-   "B": "Choose the correct answer.",
-   "C": "Only (i) and (ii) are correct Only (i) and (iii) are correct Only (ii) and (iii) are correct",
+   "A": "Only (i) and (ii) are correct",
+   "B": "Only (i) and (iii) are correct",
+   "C": "Only (iij) and (iii) are correct",
    "D": "All the statements are correct"
   },
   "answer": "B",
@@ -1936,11 +1950,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "match_unverified"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-Forensic-Scientific-Officer-2025-Sci-Offic-Drugs-Narco-GS-Directr-01-2025/q067.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -2041,10 +2053,10 @@
   "paper": "Sci-Offic-Drugs-Narco-GS-Directr-01-2025",
   "q_no": 71,
   "context": null,
-  "question": "The Brahmaputra river system is the 9th largest in the world by volume discharge. Consider the following about this river :\n(i) It is known as Tsangpo or Yarlung Tsangpo in Tibet.\n(ii) It was not known until an expedition in late 19th century that Tsangpo and Brahmaputra are the same river.\n(iii) Brahmaputra is known as Padma in Bangladesh.",
+  "question": "The Brahmaputra river system is the 9th largest in the world by volume discharge. Consider the following about this river :\n(i) It is known as Tsangpo or Yarlung Tsangpo in Tibet.\n(ii) It was not known until an expedition in late 19th century that Tsangpo and Brahmaputra are the same river.\n(iii) Brahmaputra is known as Padma in Bangladesh.\nChoose the correct answer.",
   "options": {
-   "A": "Choose the correct answer.",
-   "B": "Only (i) is correct Only (i) and (ii) are correct",
+   "A": "Only (i) is correct",
+   "B": "Only (i) and (ii) are correct",
    "C": "Only (ii) and (iii) are correct",
    "D": "All are correct"
   },
@@ -2060,11 +2072,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "match_unverified"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-Forensic-Scientific-Officer-2025-Sci-Offic-Drugs-Narco-GS-Directr-01-2025/q071.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -2165,11 +2175,11 @@
   "paper": "Sci-Offic-Drugs-Narco-GS-Directr-01-2025",
   "q_no": 75,
   "context": null,
-  "question": "Consider the following statements about the International Date Line (IDL) :\n(i) It passes through roughly 180° longitude from the North Pole to South Pole.\n(ii) If one crosses the IDL, time must be set 24 hours (1 day) forward or backward depending on which side one is crossing from.",
+  "question": "Consider the following statements about the International Date Line (IDL) :\n(i) It passes through roughly 180° longitude from the North Pole to South Pole.\n(ii) If one crosses the IDL, time must be set 24 hours (1 day) forward or backward depending on which side one is crossing from.\n(iii) If one crosses the IDL from West to East longitude, one will gain 24 hours (1 day).\nChoose the correct answer.",
   "options": {
-   "A": "ii) If one crosses the IDL from West to East longitude, one will gain 24 hours (1 day). Choose the correct answer.",
-   "B": "Only (i) is correct",
-   "C": "Only (i) and (ii) are correct Only (i) and (ii) are correct",
+   "A": "Only (i) is correct",
+   "B": "Only (i) and (ii) are correct",
+   "C": "Only (i) and (iiij) are correct",
    "D": "All the statements are correct"
   },
   "answer": "B",
@@ -2184,11 +2194,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "match_unverified"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-Forensic-Scientific-Officer-2025-Sci-Offic-Drugs-Narco-GS-Directr-01-2025/q075.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {

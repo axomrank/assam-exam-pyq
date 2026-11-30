@@ -129,11 +129,11 @@
   "paper": "Forest-Ranger-Mathematics-QP-22-2025",
   "q_no": 5,
   "context": null,
-  "question": "The limit of the sequence sinn is n",
+  "question": "The limit of the sequence sinn is",
   "options": {
    "A": "1",
    "B": "0",
-   "C": "π",
+   "C": "π 2",
    "D": "π"
   },
   "answer": "B",
@@ -148,11 +148,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_repeat"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-Forest-Ranger-2025-Forest-Ranger-Mathematics-QP-22-2025/q005.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -369,12 +367,12 @@
   "paper": "Forest-Ranger-Mathematics-QP-22-2025",
   "q_no": 13,
   "context": null,
-  "question": "The angle between the planes 2x-y+z=6and x+y+2z=7 is",
+  "question": "The angle between the planes 2x-y+z=6and x+y+2z= 7 is",
   "options": {
-   "A": "2/4",
-   "B": "8/6",
-   "C": "",
-   "D": ""
+   "A": "π I4",
+   "B": "π 16",
+   "C": "π 3",
+   "D": "π 7"
   },
   "answer": "C",
   "answer_text": null,
@@ -388,13 +386,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete",
-   "options_repeat",
-   "math"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-Forest-Ranger-2025-Forest-Ranger-Mathematics-QP-22-2025/q013.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -456,11 +450,10 @@
   "flags": [
    "symbols",
    "math",
-   "low_confidence"
+   "low_confidence",
+   "image_dropped_checked"
   ],
-  "images": [
-   "images/APSC-Forest-Ranger-2025-Forest-Ranger-Mathematics-QP-22-2025/q015.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -470,12 +463,12 @@
   "paper": "Forest-Ranger-Mathematics-QP-22-2025",
   "q_no": 16,
   "context": null,
-  "question": "The volume of the solid S formed by revolving the region under the curve y=x2 +1 on the interval [0, 2] about the x-axis is",
+  "question": "The volume of the solid S formed by revolving the region under the curve y=x²2 +1 on the interval [0, 2] about the x-axis is",
   "options": {
-   "A": "207 π",
-   "B": "206 15 π",
-   "C": "203 π",
-   "D": "201 π"
+   "A": "207 π 15",
+   "B": "206 π 15",
+   "C": "203 π 15",
+   "D": "201 π 15"
   },
   "answer": "B",
   "answer_text": null,
@@ -489,11 +482,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "math"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-Forest-Ranger-2025-Forest-Ranger-Mathematics-QP-22-2025/q016.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -524,11 +515,10 @@
   "flags": [
    "symbols",
    "math",
-   "low_confidence"
+   "low_confidence",
+   "image_dropped_checked"
   ],
-  "images": [
-   "images/APSC-Forest-Ranger-2025-Forest-Ranger-Mathematics-QP-22-2025/q017.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -538,7 +528,7 @@
   "paper": "Forest-Ranger-Mathematics-QP-22-2025",
   "q_no": 18,
   "context": null,
-  "question": "The value of ∫(2-y)dxdy R where R is the rectangle in the xy-plane with vertices (0, 0), (3, 0), (3, 2) and (0, 2) is",
+  "question": "The value of ∫(2-y)dxdy R where R is the rectangle in the xy-plane with vertices (0, 0), (3, 0), (3, 2)and (0, ) is",
   "options": {
    "A": "6",
    "B": "5",
@@ -557,12 +547,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "symbols",
-   "math"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-Forest-Ranger-2025-Forest-Ranger-Mathematics-QP-22-2025/q018.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -572,12 +559,12 @@
   "paper": "Forest-Ranger-Mathematics-QP-22-2025",
   "q_no": 19,
   "context": null,
-  "question": "The value of\n$\\P x z\\z2$\nwhere V is the box given by\n0≤ x≤1,1≤y≤2,-1≤z≤1, is",
+  "question": "The value of $ΛPxzzj$ where V is the box given by 0≤x≤1,1≤y≤2,-1≤z≤1, is",
   "options": {
    "A": "e+1",
    "B": "e-1",
    "C": "e",
-   "D": "e"
+   "D": "e{2$"
   },
   "answer": "B",
   "answer_text": null,
@@ -591,12 +578,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_repeat",
-   "symbols"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-Forest-Ranger-2025-Forest-Ranger-Mathematics-QP-22-2025/q019.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -656,11 +640,10 @@
   "flags": [
    "symbols",
    "math",
-   "low_confidence"
+   "low_confidence",
+   "image_dropped_checked"
   ],
-  "images": [
-   "images/APSC-Forest-Ranger-2025-Forest-Ranger-Mathematics-QP-22-2025/q021.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -670,11 +653,11 @@
   "paper": "Forest-Ranger-Mathematics-QP-22-2025",
   "q_no": 22,
   "context": null,
-  "question": "The solution of the equation |z|-z=2+is",
+  "question": "The solution of the equation |z|-z=2+is 3 -i",
   "options": {
-   "A": "z= 3 -i",
-   "B": "z= 4 ?-",
-   "C": "z= 3 -i",
+   "A": "z= 4",
+   "B": "Bz= +/3 ?-",
+   "C": "z= 314 ?-",
    "D": "z=-4+3i"
   },
   "answer": "A",
@@ -689,12 +672,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_repeat",
-   "math"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-Forest-Ranger-2025-Forest-Ranger-Mathematics-QP-22-2025/q022.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -736,7 +716,7 @@
   "paper": "Forest-Ranger-Mathematics-QP-22-2025",
   "q_no": 24,
   "context": null,
-  "question": "The number of real roots of the equation x -5x +2= 0 is",
+  "question": "The number of real roots of the equation x -5x + 2= 0 is",
   "options": {
    "A": "5",
    "B": "4",
@@ -755,12 +735,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "math",
-   "low_confidence"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-Forest-Ranger-2025-Forest-Ranger-Mathematics-QP-22-2025/q024.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -770,8 +747,13 @@
   "paper": "Forest-Ranger-Mathematics-QP-22-2025",
   "q_no": 25,
   "context": null,
-  "question": "If α, β, γ are the roots of the cubic equation x³3 + px^{2 + qx + r = 0, then ∑α 2β equals\n(A) -pq+r (B)-pq+3r pq+ 3r pq-3r",
-  "options": {},
+  "question": "If α, β, γ are the roots of the cubic equation x³3 + px²2 +qx + r = 0, then ∑α {β equals",
+  "options": {
+   "A": "-pq+r",
+   "B": "-pq+3r",
+   "C": "pq + 3r",
+   "D": "pq-3r"
+  },
   "answer": "B",
   "answer_text": null,
   "answer_note": null,
@@ -784,13 +766,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete",
-   "symbols",
-   "math"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-Forest-Ranger-2025-Forest-Ranger-Mathematics-QP-22-2025/q025.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -800,12 +778,12 @@
   "paper": "Forest-Ranger-Mathematics-QP-22-2025",
   "q_no": 26,
   "context": null,
-  "question": "If n is an integer, then (1+i)n2}+(1-i)n",
+  "question": "If n is an integer, then (1+i)n2 +(1-)n equals n +1 22 nπ",
   "options": {
-   "A": "equals n +1 nπ",
-   "B": "22$ cos n +1 nπ 22 sin",
-   "C": "2n +cos au",
-   "D": "2n +sin nu"
+   "A": "cos 4 n +1 nπ",
+   "B": "22 sin 4",
+   "C": "2n +cos nπ 4",
+   "D": "2n +sin nπ 4"
   },
   "answer": "A",
   "answer_text": null,
@@ -819,12 +797,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "symbols",
-   "low_confidence"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-Forest-Ranger-2025-Forest-Ranger-Mathematics-QP-22-2025/q026.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -866,12 +841,12 @@
   "paper": "Forest-Ranger-Mathematics-QP-22-2025",
   "q_no": 28,
   "context": null,
-  "question": "The remainder, when 1!+2!+3!+…+50! is divided by 15, is\n(A) 1\n(B) 3\n) 2.\n(D) 4\n29. If p is a prime and k is a positive integer, then $(pk) equals (here is the Euler's phi function)\n(A) pk\n(B)(p-1)k\n(C) 1- P\n() pk(1-p\n30. The partial differential equation of the relation z =ax+a^{2y^{2}+ b, where a and b are arbitrary constants, is\n(A) $p=2q^{y",
+  "question": "The remainder, when 1!+2!+3!+…+50! is divided by 15, is",
   "options": {
-   "A": "p{2}= 2qy",
-   "B": "q=2p{y",
-   "C": "None of the above",
-   "D": "5 [ P.T.O."
+   "A": "1",
+   "B": "3",
+   "C": "2.",
+   "D": "4"
   },
   "answer": "B",
   "answer_text": null,
@@ -885,13 +860,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "symbols",
-   "math",
-   "match_unverified"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-Forest-Ranger-2025-Forest-Ranger-Mathematics-QP-22-2025/q028.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -964,12 +935,12 @@
   "paper": "Forest-Ranger-Mathematics-QP-22-2025",
   "q_no": 31,
   "context": null,
-  "question": "The integrating factor of $y^{2dx+(1+xy)dy= 0",
+  "question": "The integrating factor of $y^{2dx+(1+xy)dy= 0 is",
   "options": {
-   "A": "is",
-   "B": "ey",
-   "C": "e^",
-   "D": "exy ()e-xy"
+   "A": "ey",
+   "B": "ex",
+   "C": "exy",
+   "D": "e-xy"
   },
   "answer": null,
   "answer_text": null,
@@ -983,13 +954,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "symbols",
-   "math",
-   "low_confidence"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-Forest-Ranger-2025-Forest-Ranger-Mathematics-QP-22-2025/q031.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -999,8 +966,13 @@
   "paper": "Forest-Ranger-Mathematics-QP-22-2025",
   "q_no": 32,
   "context": null,
-  "question": "If a set contains 15 elements, then the number of 2-member subsets of the set is ) 105 30 ) 152 215",
-  "options": {},
+  "question": "If a set contains 15 elements, then the number of 2-member subsets of the set is",
+  "options": {
+   "A": "105",
+   "B": "30",
+   "C": "152",
+   "D": "215"
+  },
   "answer": "A",
   "answer_text": null,
   "answer_note": null,
@@ -1013,11 +985,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-Forest-Ranger-2025-Forest-Ranger-Mathematics-QP-22-2025/q032.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -1084,12 +1054,12 @@
   "paper": "Forest-Ranger-Mathematics-QP-22-2025",
   "q_no": 35,
   "context": null,
-  "question": "A particle moves along the curve $=(3-4t)+{2+4t)}+8233) where t denotes time. The magnitude of acceleration along the",
+  "question": "A particle moves along the curve $=(3-4t)+²2}+4t)}+(8t{233) where t denotes time. The magnitude of acceleration along the normal at time t = 2 is",
   "options": {
-   "A": "normal at time t = 2 is",
-   "B": "16",
-   "C": "2√rt7",
-   "D": "73√sqrt}$ () 4"
+   "A": "16",
+   "B": "2√7r",
+   "C": "73√sq",
+   "D": "4"
   },
   "answer": "B",
   "answer_text": null,
@@ -1103,12 +1073,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "symbols",
-   "math"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-Forest-Ranger-2025-Forest-Ranger-Mathematics-QP-22-2025/q035.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -1184,7 +1151,7 @@
   "paper": "Forest-Ranger-Mathematics-QP-22-2025",
   "q_no": 38,
   "context": null,
-  "question": "If W is the real vector space spanned : by the vectors u1=(1,2,3,1) u2=(21-1,1) u3=(4,5,5,3) and u4=(5,4,13) then dim(W) equals",
+  "question": "If W is the real vector space spanned by the vectors u1 =(1,2,3,1) u2 = (2,1,- 1,1)T u3=(4,5,5,3)T and u4 =(5,4,1,3) then dim(W) equals",
   "options": {
    "A": "1",
    "B": "2",
@@ -1203,11 +1170,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "math"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-Forest-Ranger-2025-Forest-Ranger-Mathematics-QP-22-2025/q038.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -1217,8 +1182,13 @@
   "paper": "Forest-Ranger-Mathematics-QP-22-2025",
   "q_no": 39,
   "context": null,
-  "question": "The binary form of the number 17 is ) 1001 10001 101 100101",
-  "options": {},
+  "question": "The binary form of the number 17 is",
+  "options": {
+   "A": "1001",
+   "B": "10001",
+   "C": "101",
+   "D": "100101"
+  },
   "answer": "B",
   "answer_text": null,
   "answer_note": null,
@@ -1231,11 +1201,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-Forest-Ranger-2025-Forest-Ranger-Mathematics-QP-22-2025/q039.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -1326,11 +1294,10 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "low_confidence"
+   "low_confidence",
+   "image_dropped_checked"
   ],
-  "images": [
-   "images/APSC-Forest-Ranger-2025-Forest-Ranger-Mathematics-QP-22-2025/q042.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -1340,12 +1307,12 @@
   "paper": "Forest-Ranger-Mathematics-QP-22-2025",
   "q_no": 43,
   "context": null,
-  "question": "If γ is the parabola y= x2 from 0 to 1+i, then , z dz equals",
+  "question": "If γ is the parabola y= x²2 from 0 to 1+i, then z dz equals",
   "options": {
-   "A": "1+3i",
+   "A": "1+ 3i",
    "B": "1-3i",
-   "C": "1+ i",
-   "D": "1- 1 i"
+   "C": "1+ 1 3",
+   "D": "1-"
   },
   "answer": "C",
   "answer_text": null,
@@ -1359,11 +1326,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "math"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-Forest-Ranger-2025-Forest-Ranger-Mathematics-QP-22-2025/q043.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -1455,11 +1420,10 @@
   "subtopic": "",
   "flags": [
    "symbols",
-   "low_confidence"
+   "low_confidence",
+   "image_dropped_checked"
   ],
-  "images": [
-   "images/APSC-Forest-Ranger-2025-Forest-Ranger-Mathematics-QP-22-2025/q046.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -1932,12 +1896,12 @@
   "paper": "Forest-Ranger-Mathematics-QP-22-2025",
   "q_no": 62,
   "context": null,
-  "question": "If A and B are two n×n matrices,\nwhich of the following properties is always true?",
+  "question": "If A and B are two nxn matrices,\nwhich of the following properties is always true?",
   "options": {
-   "A": "(A{)T≠(A{)n",
-   "B": "B)= A{B{$",
+   "A": "(An)T ≠(A{)n",
+   "B": "AB = ATB\\",
    "C": "det(An) = (det(A))n",
-   "D": "A+B)-1= A-1+B-1"
+   "D": "(A+B)-1 = A-1 +B-1"
   },
   "answer": "C",
   "answer_text": null,
@@ -1951,13 +1915,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "symbols",
-   "math",
-   "low_confidence"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-Forest-Ranger-2025-Forest-Ranger-Mathematics-QP-22-2025/q062.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -1967,12 +1927,12 @@
   "paper": "Forest-Ranger-Mathematics-QP-22-2025",
   "q_no": 63,
   "context": null,
-  "question": "In R3, consider the vectors υ1 =(1, t, 1)ν2=(t,11),ν3=(1,1, t) These vectors form a basis of R3",
+  "question": "In R³3, consider the vectors ν1 =(1,t 1),ν2=(t, 1,1),ν3=(1,1, t) These vectors form a basis of R3",
   "options": {
-   "A": "for all tR",
+   "A": "for all t R",
    "B": "for all t R except t = 1",
    "C": "for all t R except t = -2",
-   "D": "for all t R except t= -1 and t=-2 1 $\\sqrt3 }$ Then z50 equals"
+   "D": "for all t R except t = -1 and t= -2 1 $\\sqrt3}$ Then z50 equals"
   },
   "answer": "D",
   "answer_text": null,
@@ -1986,12 +1946,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "symbols",
-   "math"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-Forest-Ranger-2025-Forest-Ranger-Mathematics-QP-22-2025/q063.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -2001,12 +1958,12 @@
   "paper": "Forest-Ranger-Mathematics-QP-22-2025",
   "q_no": 64,
   "context": null,
-  "question": "Let z= +i 2 2 1 \\sqrt3}$",
+  "question": "Let z = — +i 2 2 1 $\\sqrt3}$",
   "options": {
-   "A": "250 +i 250 1 $\\sqrt3}$",
-   "B": "250 250 1 $\\sqrt3}$",
-   "C": "+i 2 2 1 $\\sqrt3}$",
-   "D": "2"
+   "A": "+i 50 2 50 2 1 $\\sqrt3 }$",
+   "B": "50 50 2 2 1 $\\sqrt3}$",
+   "C": "+i 2 2 1 $\\sqrt3 }$",
+   "D": "2 2"
   },
   "answer": "D",
   "answer_text": null,
@@ -2020,13 +1977,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "symbols",
-   "math",
-   "low_confidence"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-Forest-Ranger-2025-Forest-Ranger-Mathematics-QP-22-2025/q064.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -2038,10 +1991,10 @@
   "context": null,
   "question": "cos5θ equals",
   "options": {
-   "A": "16cosθ+20cos³3 0-5cosθ",
-   "B": "16cosθ+20cos³3 θ+5cosθ",
-   "C": "16cos5 θ0-20cos³3 θ0+5cosθ",
-   "D": "16cos θ-20cos³3 θ0-5cosθ"
+   "A": "16cosθ0+20cos³3 θ-5cosθ",
+   "B": "16cosθ+20cos³3θ+5cosθ",
+   "C": "16cos0-20cos30+5cosθ",
+   "D": "16cos θ-20cos³3θ0-5cosθ"
   },
   "answer": "C",
   "answer_text": null,
@@ -2055,11 +2008,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "low_confidence"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-Forest-Ranger-2025-Forest-Ranger-Mathematics-QP-22-2025/q065.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -2069,7 +2020,7 @@
   "paper": "Forest-Ranger-Mathematics-QP-22-2025",
   "q_no": 66,
   "context": null,
-  "question": "If |a|< 1, then 112 1+acosθ+a2 cos2θ +a³3 cos3θ +.. equals\n(A) (1+acosθ)/(1-2acosθ+α2)\n(B) (1-acosθ)/(1-2acosθ+α²)\n(C) (1-acosθ)/(1-2acosθ-α²)\n(D) (1-2acosθ)/(1+2acosθ+α²) 67.f(z)=(3z-2/{(z-1)²2(z+1)}",
+  "question": "If |a|< 1, then 1+acosθ+α2 cos2θ+α³ cos3θ + .. equals\n(A)(1+acosθ)/(1-2acosθ+α{)\n(B)(1-acosθ)/(1-2acosθ+α²)\n(C) (1-acosθ)/(1-2acosθ-α²)\n(D) (1-2acosθ)/(1+2acosθ+α²)\n67.f(z)=(3z-2)/{(2z-1)²(z+1)}",
   "options": {
    "A": "has a pole of order 2 and a simple pole of order 1",
    "B": "has a pole of order 3",
@@ -2088,13 +2039,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "symbols",
-   "math"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-Forest-Ranger-2025-Forest-Ranger-Mathematics-QP-22-2025/q066.webp",
-   "images/APSC-Forest-Ranger-2025-Forest-Ranger-Mathematics-QP-22-2025/q066-1.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -2104,8 +2051,13 @@
   "paper": "Forest-Ranger-Mathematics-QP-22-2025",
   "q_no": 68,
   "context": null,
-  "question": "Define V= ∂ ∂ +i Then xe he 2=Δ(∀ ∂ e ze $∂z}$ =-2 ∂ ∂ ∂z ze =2 ∂ =2 ∂ $∂\\}$ ze ()= ∂ ∂ = ze $∂zr}$",
-  "options": {},
+  "question": "Define = ∂ ∂ +i Then ∂x he",
+  "options": {
+   "A": "=2 ∂ =Δ ∂ ∂z ∂z",
+   "B": "= -2 ∂ =Δ ∂ ze ze",
+   "C": "= 2 ∂ = 2 ∂ $∂z}$ ze",
+   "D": "=Δ ∂ ∂ = ze ∂z"
+  },
   "answer": "C",
   "answer_text": null,
   "answer_note": null,
@@ -2118,13 +2070,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete",
-   "symbols",
-   "math"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-Forest-Ranger-2025-Forest-Ranger-Mathematics-QP-22-2025/q068.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -2155,11 +2103,10 @@
   "flags": [
    "symbols",
    "math",
-   "low_confidence"
+   "low_confidence",
+   "image_dropped_checked"
   ],
-  "images": [
-   "images/APSC-Forest-Ranger-2025-Forest-Ranger-Mathematics-QP-22-2025/q069.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -2227,12 +2174,12 @@
   "paper": "Forest-Ranger-Mathematics-QP-22-2025",
   "q_no": 72,
   "context": null,
-  "question": "The double integral $\\$(x^2}+y{2}dxdy where D is the annular region between the circles x²2 + y2 = 1 and x2 + y^{2 = 4 in the first quadrant, in polar coordinates becomes",
+  "question": "The double integral $\\${(x{dy where D is the annular region between the circles x^²2 + y{2 = 1 and x2 + y^{2 = 4 in the first quadrant, in polar coordinates becomes",
   "options": {
-   "A": "π/2 r2 r³3 dr dθ Jo",
-   "B": "π/2 $r{2 dr dθ Jo",
-   "C": "π/2{2 rdrdθ Jo",
-   "D": "$π/}$ r4 drdθ of"
+   "A": "π/2 $^}$ r3 dr dθ Jo",
+   "B": "π/2 2 $r^2}dr dθ Jo 1",
+   "C": "π/ 2 rdr dθ Jo 1",
+   "D": "π/ ^2 r4 dr dθ Jo 1"
   },
   "answer": "A",
   "answer_text": null,
@@ -2246,13 +2193,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "symbols",
-   "math",
-   "low_confidence"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-Forest-Ranger-2025-Forest-Ranger-Mathematics-QP-22-2025/q072.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -2386,9 +2329,9 @@
   "paper": "Forest-Ranger-Mathematics-QP-22-2025",
   "q_no": 77,
   "context": null,
-  "question": "For the parabola x2 = 4ay, the length of the subnormal at any point equals",
+  "question": "For the parabola x² = 4ay, the length of the subnormal at any point equals",
   "options": {
-   "A": "(0",
+   "A": "a",
    "B": "2a",
    "C": "4a",
    "D": "a/2"
@@ -2405,11 +2348,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "math"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-Forest-Ranger-2025-Forest-Ranger-Mathematics-QP-22-2025/q077.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -2440,11 +2381,10 @@
   "flags": [
    "symbols",
    "math",
-   "low_confidence"
+   "low_confidence",
+   "image_dropped_checked"
   ],
-  "images": [
-   "images/APSC-Forest-Ranger-2025-Forest-Ranger-Mathematics-QP-22-2025/q078.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -2507,11 +2447,10 @@
   "flags": [
    "symbols",
    "math",
-   "low_confidence"
+   "low_confidence",
+   "image_dropped_checked"
   ],
-  "images": [
-   "images/APSC-Forest-Ranger-2025-Forest-Ranger-Mathematics-QP-22-2025/q080.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -2542,11 +2481,10 @@
   "flags": [
    "symbols",
    "math",
-   "low_confidence"
+   "low_confidence",
+   "image_dropped_checked"
   ],
-  "images": [
-   "images/APSC-Forest-Ranger-2025-Forest-Ranger-Mathematics-QP-22-2025/q081.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -2685,8 +2623,8 @@
   "context": null,
   "question": "A rigid body of mass M pivots about O; distance from O to its centre of mass is l and Io is the moment of inertia about O. For small oscillations under gravity, its period is",
   "options": {
-   "A": "T=2π I0 Mgl",
-   "B": "T=2π Mgl I0 T=2πI0√Mgl",
+   "A": "T=2π Io Mgl",
+   "B": "T=2π Mgl Io T=2πI0√Mgl",
    "C": "T=2π 1 gM",
    "D": "where g is the acceleration due to gravity)"
   },
@@ -2702,11 +2640,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "math"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-Forest-Ranger-2025-Forest-Ranger-Mathematics-QP-22-2025/q086.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -2767,11 +2703,10 @@
   "flags": [
    "symbols",
    "math",
-   "low_confidence"
+   "low_confidence",
+   "image_dropped_checked"
   ],
-  "images": [
-   "images/APSC-Forest-Ranger-2025-Forest-Ranger-Mathematics-QP-22-2025/q088.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -2802,11 +2737,10 @@
   "flags": [
    "symbols",
    "math",
-   "low_confidence"
+   "low_confidence",
+   "image_dropped_checked"
   ],
-  "images": [
-   "images/APSC-Forest-Ranger-2025-Forest-Ranger-Mathematics-QP-22-2025/q089.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -2837,11 +2771,10 @@
   "flags": [
    "symbols",
    "math",
-   "low_confidence"
+   "low_confidence",
+   "image_dropped_checked"
   ],
-  "images": [
-   "images/APSC-Forest-Ranger-2025-Forest-Ranger-Mathematics-QP-22-2025/q090.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -2872,11 +2805,10 @@
   "flags": [
    "symbols",
    "math",
-   "low_confidence"
+   "low_confidence",
+   "image_dropped_checked"
   ],
-  "images": [
-   "images/APSC-Forest-Ranger-2025-Forest-Ranger-Mathematics-QP-22-2025/q091.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -3014,8 +2946,13 @@
   "paper": "Forest-Ranger-Mathematics-QP-22-2025",
   "q_no": 97,
   "context": null,
-  "question": "The sum of all positive divisors of 450 is ) 720 960 1209 1620",
-  "options": {},
+  "question": "The sum of all positive divisors of 450 is",
+  "options": {
+   "A": "720",
+   "B": "960",
+   "C": "1209",
+   "D": "1620"
+  },
   "answer": "C",
   "answer_text": null,
   "answer_note": null,
@@ -3028,11 +2965,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-Forest-Ranger-2025-Forest-Ranger-Mathematics-QP-22-2025/q097.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -3072,11 +3007,11 @@
   "paper": "Forest-Ranger-Mathematics-QP-22-2025",
   "q_no": 99,
   "context": null,
-  "question": "The equation of the chord of the hyperbola x2-3y2 =1 which is bisected at the point (3, 2) is",
+  "question": "The equation of the chord of the hyperbola x^{2-3y^{2 =1 which is bisected at the point (3, 2) is",
   "options": {
    "A": "2x+2y=1",
-   "B": "2x+y=-1",
-   "C": "+2y=-1",
+   "B": "2+y=-1",
+   "C": "+2y= -1",
    "D": "-2y=-1"
   },
   "answer": "D",
@@ -3091,11 +3026,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "math"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-Forest-Ranger-2025-Forest-Ranger-Mathematics-QP-22-2025/q099.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -3126,12 +3059,10 @@
   "flags": [
    "symbols",
    "math",
-   "low_confidence"
+   "low_confidence",
+   "image_dropped_checked"
   ],
-  "images": [
-   "images/APSC-Forest-Ranger-2025-Forest-Ranger-Mathematics-QP-22-2025/q100.webp",
-   "images/APSC-Forest-Ranger-2025-Forest-Ranger-Mathematics-QP-22-2025/q100-1.webp"
-  ],
+  "images": [],
   "in_site": true
  }
 ]

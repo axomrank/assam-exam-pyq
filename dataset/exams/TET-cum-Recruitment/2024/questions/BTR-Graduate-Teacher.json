@@ -6,12 +6,12 @@
   "paper": "BTR-Graduate-Teacher",
   "q_no": 1,
   "context": null,
-  "question": ". The Finance Commission is constituted under article of the Constitution of India. HRGRE 1 h p 1h2 AO DODA IRI",
+  "question": ". The Finance Commission is constituted under article of the Constitution of India. HRG HGRET 7 7 DODA KIRG RD",
   "options": {
-   "A": "v) 270",
+   "A": "270",
    "B": "280",
    "C": "226",
-   "D": "245"
+   "D": "245 iversity was founded by"
   },
   "answer": "B",
   "answer_text": null,
@@ -25,11 +25,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "low_confidence"
+   "reocr"
   ],
-  "images": [
-   "images/TET-cum-Recruitment-2024-BTR-Graduate-Teacher/q001.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -190,10 +188,10 @@
   "context": null,
   "question": "Which soil is best suited for cotton?",
   "options": {
-   "A": "(0) P ?",
-   "B": ". Red soil Regur 2R",
-   "C": "G) Alluvial soil",
-   "D": "Loam FTIR T L"
+   "A": "(0",
+   "B": "AN D",
+   "C": "v) Red soil 11 Regur 2R ID Alluvial soil li",
+   "D": "Loam"
   },
   "answer": "B",
   "answer_text": null,
@@ -207,11 +205,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "low_confidence"
+   "reocr"
   ],
-  "images": [
-   "images/TET-cum-Recruitment-2024-BTR-Graduate-Teacher/q007.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -240,11 +236,10 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "low_confidence"
+   "low_confidence",
+   "image_dropped_checked"
   ],
-  "images": [
-   "images/TET-cum-Recruitment-2024-BTR-Graduate-Teacher/q008.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -254,12 +249,12 @@
   "paper": "BTR-Graduate-Teacher",
   "q_no": 9,
   "context": null,
-  "question": "Who was the first Indian woman to scale Mount Everest? ( AUL UAR R C C?",
+  "question": "Who was the first Indian woman to scale Mount Everest? ( ?",
   "options": {
-   "A": "Bachendri Pal 1h2 Lk",
+   "A": "Bachendri Pal Wh L 01",
    "B": "Arunima Sinha",
-   "C": "Premlata Agarwal",
-   "D": "Malavath Purna jinh altlt"
+   "C": "Premlata Agarwal HC3RI",
+   "D": "Malavath Purna jin hltlt"
   },
   "answer": "A",
   "answer_text": null,
@@ -273,11 +268,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "low_confidence"
+   "reocr"
   ],
-  "images": [
-   "images/TET-cum-Recruitment-2024-BTR-Graduate-Teacher/q009.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -406,11 +399,11 @@
   "paper": "BTR-Graduate-Teacher",
   "q_no": 14,
   "context": null,
-  "question": "What is the primary river that Bogamati is centered around? GG ROK RID GLDY IM",
+  "question": "What is the primary river that Bogamati is centered around? GA RK ED aIL N",
   "options": {
    "A": "Brahmaputra",
    "B": "Dhansiri EFRR $",
-   "C": ". Barak RTC TT",
+   "C": "Barak ORT",
    "D": "Teesta"
   },
   "answer": "A",
@@ -425,12 +418,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "symbols",
-   "low_confidence"
+   "reocr"
   ],
-  "images": [
-   "images/TET-cum-Recruitment-2024-BTR-Graduate-Teacher/q014.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -440,8 +430,13 @@
   "paper": "BTR-Graduate-Teacher",
   "q_no": 15,
   "context": null,
-  "question": "How many national parks in Assam have been designated as World Natural Heritage Sites by UNESCO? UNE ERR R Y?\n(A) 1 CO 3",
-  "options": {},
+  "question": "How many national parks in Assam have been designated as World Natural Heritage Sites by UNESCO? UNE RER TRR ER?",
+  "options": {
+   "A": "1",
+   "B": "VB 2",
+   "C": "3",
+   "D": "5"
+  },
   "answer": null,
   "answer_text": null,
   "answer_note": null,
@@ -454,11 +449,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete"
+   "reocr"
   ],
-  "images": [
-   "images/TET-cum-Recruitment-2024-BTR-Graduate-Teacher/q015.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -583,8 +576,13 @@
   "paper": "BTR-Graduate-Teacher",
   "q_no": 21,
   "context": null,
-  "question": "What unique type of tea was granted GI status in 2007? I p ∠00 F 6 2 6 ?\n(v). CTC tea CTC 5T5\n(B) Green tea ale S Organic orthodox tea\n(D) Herbal tea 191A 119",
-  "options": {},
+  "question": "What unique type of tea was granted GI status in 2007? ∠00 D 6OZ",
+  "options": {
+   "A": "v). CTC tea CTC 5T5",
+   "B": "Green tea",
+   "C": "Organic orthodox tea",
+   "D": "Herbal tea"
+  },
   "answer": null,
   "answer_text": null,
   "answer_note": null,
@@ -597,12 +595,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete",
-   "symbols"
+   "reocr"
   ],
-  "images": [
-   "images/TET-cum-Recruitment-2024-BTR-Graduate-Teacher/q021.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -632,11 +627,10 @@
   "subtopic": "",
   "flags": [
    "symbols",
-   "low_confidence"
+   "low_confidence",
+   "image_dropped_checked"
   ],
-  "images": [
-   "images/TET-cum-Recruitment-2024-BTR-Graduate-Teacher/q022.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -665,11 +659,10 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "low_confidence"
+   "low_confidence",
+   "image_dropped_checked"
   ],
-  "images": [
-   "images/TET-cum-Recruitment-2024-BTR-Graduate-Teacher/q023.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -679,12 +672,12 @@
   "paper": "BTR-Graduate-Teacher",
   "q_no": 24,
   "context": null,
-  "question": "What does the name \"Sualkuchi\" refer to in Assam? WTCNTI C TG7E?",
+  "question": "What does the name \"Sualkuchi\" refer to in Assam?",
   "options": {
-   "A": "v) A black magic village",
+   "A": ".(A) A black magic village",
    "B": "A silk weaving village",
-   "C": "An ecotourism destination - 15",
-   "D": "A historical site GIRAR C"
+   "C": "An ecotourism destination M- 15",
+   "D": "A historical site"
   },
   "answer": "B",
   "answer_text": null,
@@ -698,11 +691,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "low_confidence"
+   "reocr"
   ],
-  "images": [
-   "images/TET-cum-Recruitment-2024-BTR-Graduate-Teacher/q024.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -743,9 +734,9 @@
   "context": null,
   "question": "What unique feature does the community in Hajo excel in?",
   "options": {
-   "A": "Silk weaving",
-   "B": "LB Floriculture ORF3OG",
-   "C": "Black magic H LE-IR",
+   "A": "?",
+   "B": "v) Silk weaving Floriculture OR3OTG",
+   "C": "Black magic",
    "D": "Bell metal industry"
   },
   "answer": "D",
@@ -760,11 +751,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "low_confidence"
+   "reocr"
   ],
-  "images": [
-   "images/TET-cum-Recruitment-2024-BTR-Graduate-Teacher/q026.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -832,12 +821,12 @@
   "paper": "BTR-Graduate-Teacher",
   "q_no": 30,
   "context": null,
-  "question": "What materials were used to construct Rang Ghar? O",
+  "question": "What materials were used to construct Rang Ghar? bhl F t bh",
   "options": {
-   "A": "Only bricks and stones 1$E 12$",
+   "A": ",(A) Only bricks and stones SC 3R 3RTECT L L",
    "B": "Jaggery, elephant grass, and black gram among others 2 '",
-   "C": "Wood and clay G3RE",
-   "D": "Steel and glass Ace 1 1 S 212"
+   "C": "Wood and clay 1",
+   "D": "Steel and glass A E 1"
   },
   "answer": "B",
   "answer_text": null,
@@ -851,12 +840,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "symbols",
-   "low_confidence"
+   "reocr"
   ],
-  "images": [
-   "images/TET-cum-Recruitment-2024-BTR-Graduate-Teacher/q030.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -885,11 +871,10 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "low_confidence"
+   "low_confidence",
+   "image_dropped_checked"
   ],
-  "images": [
-   "images/TET-cum-Recruitment-2024-BTR-Graduate-Teacher/q031.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -977,12 +962,10 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "low_confidence"
+   "low_confidence",
+   "image_dropped_checked"
   ],
-  "images": [
-   "images/TET-cum-Recruitment-2024-BTR-Graduate-Teacher/q036.webp",
-   "images/TET-cum-Recruitment-2024-BTR-Graduate-Teacher/q036-1.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -1021,12 +1004,12 @@
   "paper": "BTR-Graduate-Teacher",
   "q_no": 38,
   "context": null,
-  "question": "Which valley is located in Assam? RS3RHS? k a N",
+  "question": "Which valley is located in Assam?",
   "options": {
-   "A": "v) Ganges Valley",
+   "A": "V) Ganges Valley",
    "B": "BY Brahmaputra Valley",
-   "C": "Indus Valley",
-   "D": ". Nile Valley"
+   "C": "Indus Valley LSGKABN",
+   "D": ". Nile Valley Axiui"
   },
   "answer": "B",
   "answer_text": null,
@@ -1040,11 +1023,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "low_confidence"
+   "reocr"
   ],
-  "images": [
-   "images/TET-cum-Recruitment-2024-BTR-Graduate-Teacher/q038.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -1283,12 +1264,10 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "low_confidence"
+   "low_confidence",
+   "image_dropped_checked"
   ],
-  "images": [
-   "images/TET-cum-Recruitment-2024-BTR-Graduate-Teacher/q049.webp",
-   "images/TET-cum-Recruitment-2024-BTR-Graduate-Teacher/q049-1.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -1355,10 +1334,10 @@
   "paper": "BTR-Graduate-Teacher",
   "q_no": 52,
   "context": null,
-  "question": "What is a defining characteristic of the satras' architecture?",
+  "question": "What is a defining characteristic of the satras' architecture? 9433 ilt Ie b",
   "options": {
-   "A": "Tall spires",
-   "B": "Large prayer halls with simple shrines A IC LED-Oa aK DR LAK",
+   "A": "Tall spires h al",
+   "B": "Large prayer halls with simple shrines GDIAK 73C0",
    "C": "Enclosed gardens",
    "D": "High walls"
   },
@@ -1374,12 +1353,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "low_confidence"
+   "reocr"
   ],
-  "images": [
-   "images/TET-cum-Recruitment-2024-BTR-Graduate-Teacher/q052.webp",
-   "images/TET-cum-Recruitment-2024-BTR-Graduate-Teacher/q052-1.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -1391,10 +1367,10 @@
   "context": null,
   "question": "What is the primary focus of the Auniati Satra's collections?",
   "options": {
-   "A": "Musical instruments 717523",
-   "B": "Ancient artifacts and Assamese handicrafts M R 3T Y SDE L K G M",
-   "C": "Religious texts",
-   "D": "Historical documents GRR2-43 D-"
+   "A": "Musical instruments H 1KH",
+   "B": "Ancient artifacts and Assamese handicrafts M R 3R 3R ICY DE K M",
+   "C": "Religious texts $",
+   "D": "Historical documents K B-"
   },
   "answer": "B",
   "answer_text": null,
@@ -1408,11 +1384,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "low_confidence"
+   "reocr"
   ],
-  "images": [
-   "images/TET-cum-Recruitment-2024-BTR-Graduate-Teacher/q053.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -1441,11 +1415,10 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "low_confidence"
+   "low_confidence",
+   "image_dropped_checked"
   ],
-  "images": [
-   "images/TET-cum-Recruitment-2024-BTR-Graduate-Teacher/q054.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -1455,12 +1428,12 @@
   "paper": "BTR-Graduate-Teacher",
   "q_no": 55,
   "context": null,
-  "question": "What is \"Naamkirtana\"? il\n(v) A type of dance\n(B) A form of idol worship",
+  "question": "What is \"Naamkirtana\"? \"6\"?\n(A) A type of dance\n(B) A form of idol worship",
   "options": {
-   "A": "Recitation of Lord Vishnu's glory",
-   "B": "-FN E",
+   "A": "LT",
+   "B": "Recitation of Lord Vishnu's glory",
    "C": "A traditional attire",
-   "D": "-"
+   "D": "C12"
   },
   "answer": "C",
   "answer_text": null,
@@ -1474,12 +1447,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "low_confidence"
+   "reocr"
   ],
-  "images": [
-   "images/TET-cum-Recruitment-2024-BTR-Graduate-Teacher/q055.webp",
-   "images/TET-cum-Recruitment-2024-BTR-Graduate-Teacher/q055-1.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -1520,8 +1490,8 @@
   "context": null,
   "question": "What does the \"Gamucha\" symbolize in Assamese culture?",
   "options": {
-   "A": "v) Wealth ak-",
-   "B": "Honor and respect HHF 3RHF64",
+   "A": "v) Wealth H112 ak-",
+   "B": "Honor and respect . HHF 3RHF614 Nlik-Nlle",
    "C": "Authority",
    "D": "Beauty"
   },
@@ -1537,11 +1507,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "low_confidence"
+   "reocr"
   ],
-  "images": [
-   "images/TET-cum-Recruitment-2024-BTR-Graduate-Teacher/q057.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -1551,11 +1519,11 @@
   "paper": "BTR-Graduate-Teacher",
   "q_no": 58,
   "context": null,
-  "question": "What is the traditional musical instrument played during Bodo festivals and ceremonies? D D NP-K D",
+  "question": "What is the traditional musical instrument played during Bodo festivals and ceremonies? H H h aN-K",
   "options": {
-   "A": "Dhol",
-   "B": "8 Siphung f6",
-   "C": "Tabla ad",
+   "A": "Dhol LD",
+   "B": "BY Siphung f6",
+   "C": "Tabla d 102",
    "D": "Gogona"
   },
   "answer": "B",
@@ -1570,11 +1538,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "low_confidence"
+   "reocr"
   ],
-  "images": [
-   "images/TET-cum-Recruitment-2024-BTR-Graduate-Teacher/q058.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -1603,12 +1569,10 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "low_confidence"
+   "low_confidence",
+   "image_dropped_checked"
   ],
-  "images": [
-   "images/TET-cum-Recruitment-2024-BTR-Graduate-Teacher/q059.webp",
-   "images/TET-cum-Recruitment-2024-BTR-Graduate-Teacher/q059-1.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -1637,11 +1601,10 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "low_confidence"
+   "low_confidence",
+   "image_dropped_checked"
   ],
-  "images": [
-   "images/TET-cum-Recruitment-2024-BTR-Graduate-Teacher/q060.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -2597,11 +2560,10 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "low_confidence"
+   "low_confidence",
+   "image_dropped_checked"
   ],
-  "images": [
-   "images/TET-cum-Recruitment-2024-BTR-Graduate-Teacher/q097.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -2661,11 +2623,10 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "low_confidence"
+   "low_confidence",
+   "image_dropped_checked"
   ],
-  "images": [
-   "images/TET-cum-Recruitment-2024-BTR-Graduate-Teacher/q100.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -2675,11 +2636,11 @@
   "paper": "BTR-Graduate-Teacher",
   "q_no": 101,
   "context": null,
-  "question": "Anything that causes a reaction is called ! ha h httip Hels hlatch Iinbybl F3 ..3",
+  "question": "Anything that causes a reaction is called 33",
   "options": {
    "A": "Learning",
    "B": "Stimulus",
-   "C": "Connectionism WIDIGIR2K",
+   "C": "Connectionism -i01-14 WIAISIROK",
    "D": ". Physical objects"
   },
   "answer": "B",
@@ -2694,11 +2655,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "low_confidence"
+   "reocr"
   ],
-  "images": [
-   "images/TET-cum-Recruitment-2024-BTR-Graduate-Teacher/q101.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -2801,8 +2760,13 @@
   "paper": "BTR-Graduate-Teacher",
   "q_no": 107,
   "context": null,
-  "question": "Educational psychology is concerned with the scientific study of BN I IL MEA ADR\nA. Education L Philosophy of education\nC. Human learning\nD. Teaching methods ch",
-  "options": {},
+  "question": "Educational psychology is concerned with the scientific study of I AL A DER",
+  "options": {
+   "A": "Education Le",
+   "B": "Philosophy of education",
+   "C": "Human learning",
+   "D": "Teaching methods h"
+  },
   "answer": null,
   "answer_text": null,
   "answer_note": null,
@@ -2815,11 +2779,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete"
+   "reocr"
   ],
-  "images": [
-   "images/TET-cum-Recruitment-2024-BTR-Graduate-Teacher/q107.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -2906,11 +2868,10 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "low_confidence"
+   "low_confidence",
+   "image_dropped_checked"
   ],
-  "images": [
-   "images/TET-cum-Recruitment-2024-BTR-Graduate-Teacher/q111.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -2954,8 +2915,13 @@
   "paper": "BTR-Graduate-Teacher",
   "q_no": 113,
   "context": null,
-  "question": "Dialectic method is a discourse between opposing parties to establish the truth L N L a D D Dak\nA. Through investigation Through dialogues\nC. Through reasoned arguments -042\nD.. Through presenting proofs",
-  "options": {},
+  "question": "Dialectic method is a discourse between opposing parties to establish the truth",
+  "options": {
+   "A": "Through investigation UPETNE ETT",
+   "B": "Through dialogues",
+   "C": "Through reasoned arguments -04",
+   "D": "Through presenting proofs"
+  },
   "answer": null,
   "answer_text": null,
   "answer_note": null,
@@ -2968,11 +2934,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete"
+   "reocr"
   ],
-  "images": [
-   "images/TET-cum-Recruitment-2024-BTR-Graduate-Teacher/q113.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -3030,12 +2994,10 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "low_confidence"
+   "low_confidence",
+   "image_dropped_checked"
   ],
-  "images": [
-   "images/TET-cum-Recruitment-2024-BTR-Graduate-Teacher/q115.webp",
-   "images/TET-cum-Recruitment-2024-BTR-Graduate-Teacher/q115-1.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -3045,8 +3007,13 @@
   "paper": "BTR-Graduate-Teacher",
   "q_no": 116,
   "context": null,
-  "question": "What was the relation between philosophers Socrates and Plato? HRR H RCRHHS?\nA.. Socrates was a student of Plato LG\nB. Plato was a student of Socrates L\nC. Socrates and Plato were brothers G C Socrates and Plato were colleagues L",
-  "options": {},
+  "question": "What was the relation between philosophers Socrates and Plato? H R",
+  "options": {
+   "A": "Socrates was a student of Plato L",
+   "B": "Plato was a student of Socrates C'",
+   "C": "Socrates and Plato were brothers H- C Y",
+   "D": "Socrates and Plato were colleagues"
+  },
   "answer": null,
   "answer_text": null,
   "answer_note": null,
@@ -3059,11 +3026,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete"
+   "reocr"
   ],
-  "images": [
-   "images/TET-cum-Recruitment-2024-BTR-Graduate-Teacher/q116.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -3073,8 +3038,13 @@
   "paper": "BTR-Graduate-Teacher",
   "q_no": 117,
   "context": null,
-  "question": "What was the relation between Plato and Aristotle? HHH2 Plato was a student of Aristotle\nL R\nB. Aristotle was a student of Plato LG R L\nC. Plato and Aristotle were brothers 3RR La L\nD. Plato and Aristotle were colleagues 3R R L L",
-  "options": {},
+  "question": "What was the relation between Plato and Aristotle? RR?",
+  "options": {
+   "A": "Plato was a student of Aristotle R L R",
+   "B": "Aristotle was a student of Plato L R L",
+   "C": "Plato and Aristotle were brothers '3R R L L",
+   "D": "Plato and Aristotle were colleagues '3RR H L L"
+  },
   "answer": null,
   "answer_text": null,
   "answer_note": null,
@@ -3087,11 +3057,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete"
+   "reocr"
   ],
-  "images": [
-   "images/TET-cum-Recruitment-2024-BTR-Graduate-Teacher/q117.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -3130,7 +3098,7 @@
   "paper": "BTR-Graduate-Teacher",
   "q_no": 120,
   "context": null,
-  "question": "In which of the following instructional procedures is the main component? E R E R?",
+  "question": "In which of the following instructional procedures is the main component? E E TR? M L",
   "options": {
    "A": "Synthetics teaching model",
    "B": "Basic teaching model",
@@ -3149,11 +3117,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "low_confidence"
+   "reocr"
   ],
-  "images": [
-   "images/TET-cum-Recruitment-2024-BTR-Graduate-Teacher/q120.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -3194,12 +3160,12 @@
   "paper": "BTR-Graduate-Teacher",
   "q_no": 123,
   "context": null,
-  "question": "\"Academy\" was the first institution of higher learning in the Western world. It was founded by I ep, b",
+  "question": "\"Academy\" was the first institution of higher learning in the Western world. It was founded by \"Academy\" 3T ra ic- fR , ...",
   "options": {
    "A": "Socrates",
-   "B": "Plato",
-   "C": "Aristotle uR2 L225",
-   "D": "John Dewey G"
+   "B": "Plato 2",
+   "C": "Aristotle L2,25",
+   "D": "John Dewey G5"
   },
   "answer": "B",
   "answer_text": null,
@@ -3213,11 +3179,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "low_confidence"
+   "reocr"
   ],
-  "images": [
-   "images/TET-cum-Recruitment-2024-BTR-Graduate-Teacher/q123.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -3480,11 +3444,10 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "low_confidence"
+   "low_confidence",
+   "image_dropped_checked"
   ],
-  "images": [
-   "images/TET-cum-Recruitment-2024-BTR-Graduate-Teacher/q133.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -3497,9 +3460,9 @@
   "question": "The conclusion of a deductive argument is",
   "options": {
    "A": "Certain",
-   "B": "Experience 27-i",
-   "C": "Observation 7359",
-   "D": "Probable plh blhlle"
+   "B": "Experience a",
+   "C": "Observation 759",
+   "D": "Probable ph blalle"
   },
   "answer": "A",
   "answer_text": null,
@@ -3513,11 +3476,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "low_confidence"
+   "reocr"
   ],
-  "images": [
-   "images/TET-cum-Recruitment-2024-BTR-Graduate-Teacher/q134.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -3527,12 +3488,12 @@
   "paper": "BTR-Graduate-Teacher",
   "q_no": 135,
   "context": null,
-  "question": "The connection between stimulus and response is called I lls l Stimulus-response bond -\nB. Receiving-accepting bond",
+  "question": "The connection between stimulus and response is called INDAK k",
   "options": {
-   "A": "-",
-   "B": "Stimulus-response paradigm FRESHERS NOW",
-   "C": "- Receiving-accepting paradigm",
-   "D": "-"
+   "A": "Stimulus-response bond -",
+   "B": "Receiving-accepting bond",
+   "C": "Stimulus-response paradigm",
+   "D": "- 12 Receiving-accepting paradigm bltblt-biba - 12"
   },
   "answer": "A",
   "answer_text": null,
@@ -3546,12 +3507,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_repeat"
+   "reocr"
   ],
-  "images": [
-   "images/TET-cum-Recruitment-2024-BTR-Graduate-Teacher/q135.webp",
-   "images/TET-cum-Recruitment-2024-BTR-Graduate-Teacher/q135-1.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -3581,11 +3539,10 @@
   "subtopic": "",
   "flags": [
    "symbols",
-   "low_confidence"
+   "low_confidence",
+   "image_dropped_checked"
   ],
-  "images": [
-   "images/TET-cum-Recruitment-2024-BTR-Graduate-Teacher/q136.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -3595,12 +3552,12 @@
   "paper": "BTR-Graduate-Teacher",
   "q_no": 137,
   "context": null,
-  "question": "Satiation technique of classroom management is a technique where instead of punishing negative behaviors, a teacher might decide to actually. I C N O FRO IT I…",
+  "question": "Satiation technique of classroom management is a technique where instead of punishing negative behaviors, a teacher might decide to actually. I C F T I",
   "options": {
    "A": "Encourage the negative behaviour",
    "B": "Discourage the negative behaviour",
    "C": "Ignore the negative behaviour",
-   "D": "Divert the negative behaviour W"
+   "D": "Divert the negative behaviour"
   },
   "answer": "A",
   "answer_text": null,
@@ -3614,11 +3571,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "low_confidence"
+   "reocr"
   ],
-  "images": [
-   "images/TET-cum-Recruitment-2024-BTR-Graduate-Teacher/q137.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -3659,10 +3614,10 @@
   "context": null,
   "question": "Education system of Pakistan is inspired by whom?",
   "options": {
-   "A": "US $0.",
-   "B": "Russia $$\\2.",
-   "C": "UK $$$",
-   "D": "South Korea *****"
+   "A": "US $3.",
+   "B": "Russia 4 $$\\\\a2$",
+   "C": "UK $}$",
+   "D": "South Korea 9 *****"
   },
   "answer": null,
   "answer_text": null,
@@ -3676,12 +3631,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "symbols",
-   "low_confidence"
+   "reocr"
   ],
-  "images": [
-   "images/TET-cum-Recruitment-2024-BTR-Graduate-Teacher/q140.webp"
-  ],
+  "images": [],
   "in_site": true
  }
 ]

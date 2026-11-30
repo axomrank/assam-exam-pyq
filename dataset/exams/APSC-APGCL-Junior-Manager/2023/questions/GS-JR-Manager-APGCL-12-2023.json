@@ -528,8 +528,13 @@
   "paper": "GS-JR-Manager-APGCL-12-2023",
   "q_no": 19,
   "context": null,
-  "question": "Select the word/phrase which is closest to the opposite in meaning of the underlined word. He is a brilliant artist.\n(A) great () clever\n(C)dull ()budding",
-  "options": {},
+  "question": "Select the word/phrase which is closest to the opposite in meaning of the underlined word. He is a brilliant artist.",
+  "options": {
+   "A": "great",
+   "B": "clever",
+   "C": "dull",
+   "D": "budding"
+  },
   "answer": "C",
   "answer_text": null,
   "answer_note": null,
@@ -542,11 +547,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-APGCL-Junior-Manager-2023-GS-JR-Manager-APGCL-12-2023/q019.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -1586,12 +1589,12 @@
   "paper": "GS-JR-Manager-APGCL-12-2023",
   "q_no": 55,
   "context": null,
-  "question": "How many components come under the Genos workplace model of emotional intelligence?",
+  "question": "How many components come under the Genos workplace e model of emotional intelligence?",
   "options": {
    "A": "6",
    "B": "3",
    "C": "5",
-   "D": ""
+   "D": "8"
   },
   "answer": "A",
   "answer_text": null,
@@ -1605,11 +1608,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-APGCL-Junior-Manager-2023-GS-JR-Manager-APGCL-12-2023/q055.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -1619,8 +1620,13 @@
   "paper": "GS-JR-Manager-APGCL-12-2023",
   "q_no": 56,
   "context": null,
-  "question": "Which of the following is/are considered the main feature(s) of avoidant personality disorder? Persistent social inhibition\n(B) Feelings of inadequacy ) Hypersensitivity to negative evaluation (DAll of the above",
-  "options": {},
+  "question": "Which of the following is/are considered the main feature(s) of avoidant personality disorder?",
+  "options": {
+   "A": "Persistent social inhibition",
+   "B": "Feelings of inadequacy",
+   "C": "Hypersensitivity to negative evaluation",
+   "D": "All of the above"
+  },
   "answer": "D",
   "answer_text": null,
   "answer_note": null,
@@ -1633,11 +1639,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-APGCL-Junior-Manager-2023-GS-JR-Manager-APGCL-12-2023/q056.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -1850,8 +1854,13 @@
   "paper": "GS-JR-Manager-APGCL-12-2023",
   "q_no": 64,
   "context": null,
-  "question": "Which of the following is not a ont skill associatedwith emotional taad intelligence?\n(A) Experiencing love (Negotiating conflict () Being sensitive to others\n(D) Expressing pride and anger",
-  "options": {},
+  "question": "Which of the following isnot a skill associated with emotional intelligence?",
+  "options": {
+   "A": "Experiencing love",
+   "B": "Negotiating conflict",
+   "C": "Being sensitive to others",
+   "D": "Expressing pride and anger"
+  },
   "answer": "D",
   "answer_text": null,
   "answer_note": null,
@@ -1864,11 +1873,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-APGCL-Junior-Manager-2023-GS-JR-Manager-APGCL-12-2023/q064.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -2197,8 +2204,13 @@
   "paper": "GS-JR-Manager-APGCL-12-2023",
   "q_no": 76,
   "context": null,
-  "question": "Which country won the Men's Hockey World Cup 2023 in Bhubaneswar?\n(A) France Australia Germany(D) Belgium",
-  "options": {},
+  "question": "Which country won the Men's Hockey World Cup 2023 in Bhubaneswar?",
+  "options": {
+   "A": "France",
+   "B": "Australia",
+   "C": "Germany",
+   "D": "Belgium"
+  },
   "answer": "C",
   "answer_text": null,
   "answer_note": null,
@@ -2211,11 +2223,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-APGCL-Junior-Manager-2023-GS-JR-Manager-APGCL-12-2023/q076.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
