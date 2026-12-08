@@ -1435,12 +1435,12 @@
   "paper": "Instr-GS-SO-26-2023",
   "q_no": 50,
   "context": null,
-  "question": "Arrange the layer of soil horizon in a sequence of bottom to top.\nI. Eluviation layer\nII. Topsoil",
+  "question": "Arrange the layer of soil horizon in a sequence of bottom to top.\nI. Eluviation layer\nII. Topsoil\nIII. Parent rock\nIV. Subsoil\nSelect the correct sequence using the codes given below.",
   "options": {
-   "A": "III. Parent rock",
-   "B": "IV. Subsoil",
-   "C": "Select the correct sequence using the codes given below.",
-   "D": "IV-III-II-I"
+   "A": "AIV-III-II-I",
+   "B": "I-III-II-IV",
+   "C": "CIII-IV-I-II",
+   "D": "IIII-IV-II"
   },
   "answer": "C",
   "answer_text": null,
@@ -1454,11 +1454,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "match_unverified"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-Forensic-Scientific-Officer-2023-Instr-GS-SO-26-2023/q050.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -1562,7 +1560,7 @@
    "A": "Bal Gangadhar Tilak",
    "B": "Motilal Nehru",
    "C": "Mahatma Gandhi",
-   "D": "DSarojini Naidu"
+   "D": "Sarojini Naidu"
   },
   "answer": "C",
   "answer_text": null,
@@ -2895,12 +2893,12 @@
   "paper": "Instr-GS-SO-26-2023",
   "q_no": 100,
   "context": null,
-  "question": "His hot chocolate was too hot\n(A) so he put some cold milk in it\n(B) and he put some cold milk in it",
+  "question": "His hot chocolate was too hot ____ he put some cold milk in it.",
   "options": {
-   "A": "but he put some cold milk in it",
-   "B": "then he put some cold milk in it",
-   "C": "SORFSL/INS/24/55-A 21 [ P.T.O.",
-   "D": "SORFSL/INS/24/55-A 23 24T-55×4"
+   "A": "so",
+   "B": "and",
+   "C": "but",
+   "D": "then"
   },
   "answer": "A",
   "answer_text": null,
@@ -2914,13 +2912,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "match_unverified"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-Forensic-Scientific-Officer-2023-Instr-GS-SO-26-2023/q100.webp",
-   "images/APSC-Forensic-Scientific-Officer-2023-Instr-GS-SO-26-2023/q100-1.webp",
-   "images/APSC-Forensic-Scientific-Officer-2023-Instr-GS-SO-26-2023/q100-2.webp"
-  ],
+  "images": [],
   "in_site": true
  }
 ]

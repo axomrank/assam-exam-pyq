@@ -914,7 +914,7 @@
    "A": "Gijubhai Badheka",
    "B": "Swami Vivekananda",
    "C": "Mahatma Gandhi",
-   "D": "DSri Aurobindo"
+   "D": "Sri Aurobindo"
   },
   "answer": "D",
   "answer_text": null,
@@ -1315,12 +1315,12 @@
   "paper": "GS-32-2023-IS-DEEO",
   "q_no": 46,
   "context": null,
-  "question": "Who among the following Governor- Generals had abolished slavery in India? Sloul avitsmstis",
+  "question": "Who among the following Governor- Generals had abolished slavery in India? Sloul aviismstis",
   "options": {
-   "A": "",
-   "B": "Lord Wellesley",
-   "C": "Lord William Bentinck",
-   "D": "Lord Ellenborough"
+   "A": "Lord CornwallisH (A)",
+   "B": "Lord Wellesley)",
+   "C": "Lord WilliamBentinck",
+   "D": "Lord Ellenborough a"
   },
   "answer": "D",
   "answer_text": null,
@@ -1334,11 +1334,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-Inspector-of-Schools-2023-GS-32-2023-IS-DEEO/q046.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -1379,8 +1377,13 @@
   "paper": "GS-32-2023-IS-DEEO",
   "q_no": 48,
   "context": null,
-  "question": "If atmospheric pressure is to barometer, then humidity is to sibal hydrometer hygrometer ano(C)odometer .08 to(D)oximeter mon",
-  "options": {},
+  "question": "If atmospheric pressure is to barometer, then humidity is to sibrl",
+  "options": {
+   "A": "hydrometer",
+   "B": "hygrometer",
+   "C": "odometer",
+   "D": "to (D)oximeter"
+  },
   "answer": "B",
   "answer_text": null,
   "answer_note": null,
@@ -1393,11 +1396,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-Inspector-of-Schools-2023-GS-32-2023-IS-DEEO/q048.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -1962,12 +1963,12 @@
   "paper": "GS-32-2023-IS-DEEO",
   "q_no": 68,
   "context": null,
-  "question": "Match correctly the following two lists of the names of the Ahom kings along with their alternate names using the code given below :\nList-I Ino:\n  a. Suhungmung\n  b. Sukhamphaa\n  c. Sutingphaa\n  d. Suramphaa\nList-II:\n  1. Bhoga Roja\n  2. Noriya Roja\n  3. Dihingia Roja Khora Roja\nCode :",
+  "question": "Match correctly the following two lists of the names of the Ahom kings along with their alternate names using the code given below :\nList-I:\n  a. Suhungmung\n  b. Sukhamphaa\n  c. Sutingphaa\n  d. Suramphaa\nList-II:\n  1. Bhoga Roja\n  2. Noriya Roja\n  3. Dihingia Roja\n  4. Khora Roja\nCode :",
   "options": {
-   "A": "a b c d 2 3 4 1",
-   "B": "a b C d 3 4 2 1",
-   "C": "adome(C)a b c d 4 2 3 1",
-   "D": "a b c d 3the1 4id 2"
+   "A": "a-2, b-3, c-4, d-1",
+   "B": "a-3, b-4, c-2, d-1",
+   "C": "a-4, b-2, c-3, d-1",
+   "D": "a-3, b-1, c-4, d-2"
   },
   "answer": "B",
   "answer_text": null,
@@ -1982,11 +1983,9 @@
   "subtopic": "",
   "match": true,
   "flags": [
-   "match_unverified"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-Inspector-of-Schools-2023-GS-32-2023-IS-DEEO/q068.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -2141,12 +2140,12 @@
   "paper": "GS-32-2023-IS-DEEO",
   "q_no": 74,
   "context": null,
-  "question": "TheIndian Government had launched below mentioned missions to bring back its citizens from many countries affected by natural disasters, conflicts or other crises. Match correctly the following lists of names of the mission (List I) with the purposes of the missions (List II) using the code given below :\nList-I:\n  a. Operation Ajay\n  b. Operation Kaveri\n  c. Operation Ganga\n  d. Operation Devi Shakti\nList-II:\n  1. Evacuation from Sudan during 2023 conflict\n  2. Evacuation from Afghanistan during the Taliban's takeover\n  3. Evacuation during Israel-Hamas War\n  4. Evacuation during Russia-Ukraine War\nCode :",
+  "question": "The Indian Government had launched below mentioned missions to bring back its citizens from many countries affected by natural disasters, conflicts or other crises. Match correctly the following lists of names of the mission (List I) with the purposes of the missions (List II) using the code given below :\nList-I:\n  a. Operation Ajay\n  b. Operation Kaveri\n  c. Operation Ganga\n  d. Operation Devi Shakti\nList-II:\n  1. Evacuation from Sudan during 2023 conflict\n  2. Evacuation from Afghanistan during the Taliban's takeover\n  3. Evacuation during Israel-Hamas War\n  4. Evacuation during Russia-Ukraine War\nCode :",
   "options": {
-   "A": "d 2 3 4 1",
-   "B": "a b c d 3 1 4 2",
-   "C": "a b c d 4 3 1",
-   "D": "a b c d 3 2 4"
+   "A": "a-2, b-3, c-4, d-1",
+   "B": "a-3, b-1, c-4, d-2",
+   "C": "a-4, b-2, c-3, d-1",
+   "D": "a-3, b-2, c-4, d-1"
   },
   "answer": "B",
   "answer_text": null,
@@ -2161,11 +2160,9 @@
   "subtopic": "",
   "match": true,
   "flags": [
-   "match_unverified"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-Inspector-of-Schools-2023-GS-32-2023-IS-DEEO/q074.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {

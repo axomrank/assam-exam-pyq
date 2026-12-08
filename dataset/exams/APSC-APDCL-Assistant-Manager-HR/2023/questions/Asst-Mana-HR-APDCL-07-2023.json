@@ -300,12 +300,12 @@
   "paper": "Asst-Mana-HR-APDCL-07-2023",
   "q_no": 12,
   "context": null,
-  "question": "Read the following statements on HRD need analysis. Identify the one which is not true. HRD needs can be identified at strategic, organizational, operational task and person levels.",
+  "question": "Read the following statements on HRD need analysis. Identify the one which is not true.",
   "options": {
-   "A": "HRD needs can be diagnostic, analytic, compliance oriented and proactive.",
-   "B": "Competency mapping, per-formance appraisal and clarity of career paths identify HRD needs at task level only.",
-   "C": "Task-related KSA analysis and training need analysis s are integral parts of HRD need analysis.",
-   "D": "3 A P.T.O."
+   "A": "HRD needs can be identified at strategic, organizational, operational task and person levels.",
+   "B": "HRD needs can be diagnostic, analytic, compliance oriented and proactive.",
+   "C": "Competency mapping, performance appraisal and clarity of career paths identify HRD needs at task level only.",
+   "D": "Task-related KSA analysis and training need analysis are integral parts of HRD need analysis."
   },
   "answer": "C",
   "answer_text": null,
@@ -319,11 +319,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "match_unverified"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-APDCL-Assistant-Manager-HR-2023-Asst-Mana-HR-APDCL-07-2023/q012.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -2833,12 +2831,12 @@
   "paper": "Asst-Mana-HR-APDCL-07-2023",
   "q_no": 100,
   "context": null,
-  "question": "Which all from the following can be possible ways of filling a talent position? Succession planning\n(ii) Campus hiring\n(iii) Employing head hunters\n(iv) Social media",
+  "question": "Which all from the following can be possible ways of filling a talent position?\n(i) Succession planning\n(ii) Campus hiring\n(iii) Employing head hunters\n(iv) Social media",
   "options": {
-   "A": "(i) (ii),(iii)",
-   "B": "i)(ii),(iv)",
+   "A": "(i), (ii), (iii)",
+   "B": "(i), (ii), (iv)",
    "C": "(ii), (iii), (iv)",
-   "D": "ii), (iv),(i) Q-881181 [ P.T.O."
+   "D": "(iii), (iv), (i)"
   },
   "answer": "D",
   "answer_text": null,
@@ -2852,11 +2850,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "match_unverified"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-APDCL-Assistant-Manager-HR-2023-Asst-Mana-HR-APDCL-07-2023/q100.webp"
-  ],
+  "images": [],
   "in_site": true
  }
 ]

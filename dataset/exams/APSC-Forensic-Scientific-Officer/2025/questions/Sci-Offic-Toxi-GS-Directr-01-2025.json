@@ -1054,12 +1054,12 @@
   "paper": "Sci-Offic-Toxi-GS-Directr-01-2025",
   "q_no": 37,
   "context": null,
-  "question": "How much blood alcohol concen-\ntration is considered punishable if\nfound drunken driving?",
+  "question": "Which of the following narcotic substances is generally encountered as paper?",
   "options": {
-   "A": ">30 mg/dL",
-   "B": "<30 mg/dL",
-   "C": "/8w>(/8w0<()",
-   "D": "SO/DFS/TOXI/25/9/31-B 6"
+   "A": "Ecstasy",
+   "B": "LSD",
+   "C": "Mandrax",
+   "D": "Ganja"
   },
   "answer": "A",
   "answer_text": null,
@@ -1073,11 +1073,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "match_unverified"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-Forensic-Scientific-Officer-2025-Sci-Offic-Toxi-GS-Directr-01-2025/q037.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -1586,7 +1584,7 @@
   "context": null,
   "question": "Find the odd one out from the following.",
   "options": {
-   "A": "ALess gifted",
+   "A": "Less gifted",
    "B": "More amazing",
    "C": "Happier",
    "D": "Chewiest"
@@ -1823,9 +1821,9 @@
   "question": "Identify the correct preposition which complements the sentence given below. my opinion all those sites should be made green-field sites.",
   "options": {
    "A": "According to",
-   "B": "BIn",
+   "B": "In",
    "C": "About",
-   "D": "DOver"
+   "D": "Over"
   },
   "answer": "B",
   "answer_text": null,
@@ -2450,9 +2448,11 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "reocr"
+   "symbols"
   ],
-  "images": [],
+  "images": [
+   "images/APSC-Forensic-Scientific-Officer-2025-Sci-Offic-Toxi-GS-Directr-01-2025/q084.webp"
+  ],
   "in_site": true
  },
  {
@@ -2902,12 +2902,12 @@
   "paper": "Sci-Offic-Toxi-GS-Directr-01-2025",
   "q_no": 100,
   "context": null,
-  "question": "Which chromosome in the human genome has the highest number of genes?\n(A) Chromosome X",
+  "question": "Which chromosome in the human genome has the highest number of genes?",
   "options": {
-   "A": "Chromosome Y",
-   "B": "Chromosome 1",
-   "C": "Chromosome 10",
-   "D": "SO/DFS/TOXI/25/9/31-B 16 26T-20×4"
+   "A": "Chromosome X",
+   "B": "Chromosome Y",
+   "C": "Chromosome 1",
+   "D": "Chromosome 10"
   },
   "answer": "C",
   "answer_text": null,
@@ -2921,12 +2921,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "match_unverified"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-Forensic-Scientific-Officer-2025-Sci-Offic-Toxi-GS-Directr-01-2025/q100.webp",
-   "images/APSC-Forensic-Scientific-Officer-2025-Sci-Offic-Toxi-GS-Directr-01-2025/q100-1.webp"
-  ],
+  "images": [],
   "in_site": true
  }
 ]

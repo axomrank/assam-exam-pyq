@@ -2888,12 +2888,12 @@
   "paper": "Bio-GS-SO-26-2023",
   "q_no": 100,
   "context": null,
-  "question": "Find the suitable antonym for the word 'Ancillary'. ) Primary () Tertiary Auxiliary\n(D) Secondary",
+  "question": "Find the suitable antonym for the word 'Ancillary'.",
   "options": {
-   "A": "SORFSL/BIO/24/59-A **",
-   "B": "15 [ P.T.O.",
-   "C": "SORFSL/BIO/24/59-A",
-   "D": "16 24T—155×4"
+   "A": "Primary",
+   "B": "Tertiary",
+   "C": "Auxiliary",
+   "D": "Secondary"
   },
   "answer": "A",
   "answer_text": null,
@@ -2907,13 +2907,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "match_unverified"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-Forensic-Scientific-Officer-2023-Bio-GS-SO-26-2023/q100.webp",
-   "images/APSC-Forensic-Scientific-Officer-2023-Bio-GS-SO-26-2023/q100-1.webp",
-   "images/APSC-Forensic-Scientific-Officer-2023-Bio-GS-SO-26-2023/q100-2.webp"
-  ],
+  "images": [],
   "in_site": true
  }
 ]

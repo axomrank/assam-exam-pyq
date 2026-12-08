@@ -1317,8 +1317,13 @@
   "paper": "Paper-Group-A",
   "q_no": 47,
   "context": null,
-  "question": "\"At the stroke of midnight, when the world sleeps, India will awake to life and freedom\" was said by () Dr. S. Radhakrishnan (b) Pandit Jawaharlal Nehru (c) Mahatma Gandhi d) Dr. Rajendra Prasad",
-  "options": {},
+  "question": "\"At the stroke of midnight, when the world (d) Easter Saturday sleeps, India will awake to life and freedom was said by",
+  "options": {
+   "A": "Dr. S. Radhakrishnan",
+   "B": "Pandit Jawaharlal Nehru",
+   "C": "Mahatma Gandhi",
+   "D": "Dr. Rajendra Prasad Ans : (b)"
+  },
   "answer": null,
   "answer_text": "(b)",
   "answer_note": null,
@@ -1331,11 +1336,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete"
+   "reocr"
   ],
-  "images": [
-   "images/PNRD-2018-Paper-Group-A/q047.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -1614,12 +1617,17 @@
   "paper": "Paper-Group-A",
   "q_no": 57,
   "context": null,
-  "question": "Which of the following is the main constituent of hiogas? Methane and Carbon dioxide H (b) Methane and Carbon monoxide c) Hydrogen and Carbon dioxide (d) Butane and Carbon dioxide",
-  "options": {},
-  "answer": null,
+  "question": "Which of the following is the main constituent of biogas ?",
+  "options": {
+   "A": "Methane and Carbon dioxide",
+   "B": "Methane and Carbon monoxide",
+   "C": "Hydrogen and Carbon dioxide",
+   "D": "Butane and Carbon dioxide"
+  },
+  "answer": "A",
   "answer_text": "(a)",
   "answer_note": null,
-  "answer_source": null,
+  "answer_source": "ai_answer",
   "has_visual": false,
   "text_source": "ocr",
   "page": 5,
@@ -1628,11 +1636,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete"
+   "reocr"
   ],
-  "images": [
-   "images/PNRD-2018-Paper-Group-A/q057.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -2139,12 +2145,17 @@
   "paper": "Paper-Group-A",
   "q_no": 75,
   "context": null,
-  "question": "Animal nutrition is Heohic p ) Holozoic ) Saprophytic",
-  "options": {},
-  "answer": null,
+  "question": "Animal nutrition is",
+  "options": {
+   "A": "Autotrophic",
+   "B": "Heterotrophic",
+   "C": "Holozoic",
+   "D": "Saprophytic"
+  },
+  "answer": "B",
   "answer_text": "(a)",
   "answer_note": null,
-  "answer_source": null,
+  "answer_source": "ai_answer",
   "has_visual": false,
   "text_source": "ocr",
   "page": 6,
@@ -2153,12 +2164,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete",
-   "low_confidence"
+   "reocr"
   ],
-  "images": [
-   "images/PNRD-2018-Paper-Group-A/q075.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -2547,12 +2555,12 @@
   "paper": "Paper-Group-A",
   "q_no": 89,
   "context": null,
-  "question": "SEVERE",
+  "question": "Select the correct synonym: SEVERE",
   "options": {
    "A": "Acute",
    "B": "Dangerous",
    "C": "Bad",
-   "D": "Flexible Ans : (a)"
+   "D": "Flexible"
   },
   "answer": "A",
   "answer_text": null,
@@ -2566,11 +2574,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "question_short"
+   "reocr"
   ],
-  "images": [
-   "images/PNRD-2018-Paper-Group-A/q089.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -2612,12 +2618,12 @@
   "paper": "Paper-Group-A",
   "q_no": 91,
   "context": null,
-  "question": "CANDID",
+  "question": "Select the correct synonym: CANDID",
   "options": {
    "A": "Anger",
    "B": "Confident",
    "C": "Critical",
-   "D": "Frank Ans : (d)"
+   "D": "Frank"
   },
   "answer": "D",
   "answer_text": null,
@@ -2631,11 +2637,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "question_short"
+   "reocr"
   ],
-  "images": [
-   "images/PNRD-2018-Paper-Group-A/q091.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -2645,8 +2649,13 @@
   "paper": "Paper-Group-A",
   "q_no": 92,
   "context": null,
-  "question": "COLLATERAL () Pathetic (b) Tiresome c) Magnaimous ) Gurantee",
-  "options": {},
+  "question": "COLLATERAL ) Pathetic\n(b) Tiresome\n(c) Magnaimous\n(d) Gurantee : Ans : (d) 3.SLOTH",
+  "options": {
+   "A": "Happiness",
+   "B": "Laziness c) Anger",
+   "C": "Cautious Ans : (b)",
+   "D": "Reasoning (for Question No. 94 to 100) Anil, Raju And Gopi enter a party together earing turn oens"
+  },
   "answer": null,
   "answer_text": "(d)",
   "answer_note": null,
@@ -2659,12 +2668,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete"
+   "reocr"
   ],
-  "images": [
-   "images/PNRD-2018-Paper-Group-A/q092.webp",
-   "images/PNRD-2018-Paper-Group-A/q092-1.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -2674,17 +2680,17 @@
   "paper": "Paper-Group-A",
   "q_no": 93,
   "context": null,
-  "question": "SLOTH\n(a) Happiness\n(b) Laziness ) Anger () Cautious Ans : (b)\nReasoning (for Question No. 94 to 100) Anil, Raju And Gopi enter a party together wearing turn caps which are either red or white on the outside and by turning inside out the color can be changed. For a photo their caps are now turned according to the following conditions :\n1. If on entry only Anil is wearning red cap,\n2. If on entry Anil and Raju nonly are wearing red caps turn Gopi's cap also to red,",
+  "question": "Select the correct synonym: SLOTH",
   "options": {
-   "A": "3. If on entry all are wearning red caps, turn",
-   "B": "Gopi's cap to white,",
-   "C": "4. On entry, for any other combination turn all",
-   "D": "the caps inside out."
+   "A": "Happiness",
+   "B": "Laziness",
+   "C": "Anger",
+   "D": "Cautious"
   },
-  "answer": null,
+  "answer": "B",
   "answer_text": null,
   "answer_note": null,
-  "answer_source": null,
+  "answer_source": "ai_answer",
   "has_visual": false,
   "text_source": "ocr",
   "page": 8,
@@ -2693,11 +2699,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "match_unverified"
+   "reocr"
   ],
-  "images": [
-   "images/PNRD-2018-Paper-Group-A/q093.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {

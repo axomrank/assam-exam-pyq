@@ -150,8 +150,13 @@
   "paper": "JE-PHE-GS-QP-27-2025",
   "q_no": 6,
   "context": null,
-  "question": "In weight category, Mirabai Chanu won gold at the 2025 Commonwealth Weightlifting Cham-pionship in Ahmedabad.\n(A) 49 kg (B 48 kg\n) 50 kg 45 kg",
-  "options": {},
+  "question": "In weight category, Mirabai Chanu won gold at the 2025 Commonwealth Weightlifting Cham-pionship in Ahmedabad.",
+  "options": {
+   "A": "49 kg",
+   "B": "48 kg",
+   "C": "50 kg",
+   "D": "45 kg"
+  },
   "answer": "B",
   "answer_text": null,
   "answer_note": null,
@@ -164,11 +169,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-JE-PHE-2025-JE-PHE-GS-QP-27-2025/q006.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -471,7 +474,7 @@
   "paper": "JE-PHE-GS-QP-27-2025",
   "q_no": 17,
   "context": null,
-  "question": "Match ListI with List—II : List-I List—II (Events) (Years)\na. Jallianwala Bagh 1. 1919 Massacre\nb. Non-Cooperation 2. 1920 Movement\nc. Salt Satyagraha 3.1930\nd. Quit India Movement 4. 1942\nSelect the correct answer using the\ncodes given below.",
+  "question": "Match List-I with List-II :\nList-I (Events):\n  a. Jallianwala Bagh Massacre\n  b. Non-Cooperation Movement\n  c. Salt Satyagraha\n  d. Quit India Movement\nList-II (Years):\n  1. 1919\n  2. 1920\n  3. 1930\n  4. 1942\nSelect the correct answer using the codes given below.",
   "options": {
    "A": "a-1, b-2, c-3, d-4",
    "B": "a-4, b-3, c-2, d-1",
@@ -490,11 +493,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "match_unverified"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-JE-PHE-2025-JE-PHE-GS-QP-27-2025/q017.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -1729,8 +1730,13 @@
   "paper": "JE-PHE-GS-QP-27-2025",
   "q_no": 60,
   "context": null,
-  "question": "The headquarters of International Renewable Energy Agency (IRENA) is located at\n(A) Abu Dhabi (B) Dubai\n(C) Geneva (DNew York",
-  "options": {},
+  "question": "The headquarters of International Renewable Energy Agency (IRENA) is located at",
+  "options": {
+   "A": "Abu Dhabi",
+   "B": "Dubai",
+   "C": "Geneva",
+   "D": "New York"
+  },
   "answer": "A",
   "answer_text": null,
   "answer_note": null,
@@ -1743,11 +1749,10 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete"
+   "options_incomplete",
+   "image_dropped_checked"
   ],
-  "images": [
-   "images/APSC-JE-PHE-2025-JE-PHE-GS-QP-27-2025/q060.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -1962,8 +1967,13 @@
   "paper": "JE-PHE-GS-QP-27-2025",
   "q_no": 68,
   "context": null,
-  "question": "ONGC's Palatana Power Project is located in () Meghalaya (B) Assam ) Tripura Kerala",
-  "options": {},
+  "question": "ONGC's Palatana Power Project is located in",
+  "options": {
+   "A": "Meghalaya",
+   "B": "Assam",
+   "C": "Tripura",
+   "D": "Kerala"
+  },
   "answer": "C",
   "answer_text": null,
   "answer_note": null,
@@ -1976,11 +1986,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-JE-PHE-2025-JE-PHE-GS-QP-27-2025/q068.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -2280,8 +2288,13 @@
   "paper": "JE-PHE-GS-QP-27-2025",
   "q_no": 79,
   "context": null,
-  "question": "Name the month in which Ambubachi Mela in Guwahati is celebrated. ) April (B) May June July",
-  "options": {},
+  "question": "Name the month in which Ambubachi Mela in Guwahati is celebrated.",
+  "options": {
+   "A": "April",
+   "B": "May",
+   "C": "June",
+   "D": "July"
+  },
   "answer": "C",
   "answer_text": null,
   "answer_note": null,
@@ -2294,11 +2307,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-JE-PHE-2025-JE-PHE-GS-QP-27-2025/q079.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -2429,7 +2440,7 @@
    "A": "Father",
    "B": "Grandfather",
    "C": "Father-in-law",
-   "D": "Son-in-law EJ/EPH/SG/I/25/12/44-A 13"
+   "D": "Son-in-law"
   },
   "answer": "C",
   "answer_text": null,

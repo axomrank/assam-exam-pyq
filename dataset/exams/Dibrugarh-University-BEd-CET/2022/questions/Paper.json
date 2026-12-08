@@ -6,17 +6,17 @@
   "paper": "Paper",
   "q_no": 2,
   "context": null,
-  "question": "Which of the following statements is/are correct regarding SDGs? I. There are 15 SDGs. II. The target year of SDGs is 2031. secretariat forSDGs.\n2021.\nChoose the correct option—\n(A) I, II and III only II and IV only III and IV only (I and II only\ngiven below : Names of Gout. Schemes of India\na. PM Ujjwala Yojana\nb. Ayushman Bharat Yojana\nc. Swamitva Yojana\nd. PM Kisan Samman Nidhi Find the correct match—\n(A)a-I, b-III, c-II, d-IV a-IV, b-II, c-III, d−I\nBED/A Gooe Play\n1. The name of players participated in Tokyo Olympics, 2020 from North-East Games 1 Judo IPK Weightlifting III. Archery IV. Hockey",
+  "question": "Which of the following statements is/are correct regarding SDGs?\n  I. There are 15 SDGs.\n  II. The target year of SDGs is 2031.\n  III. 'United Nations Department of Economic and Social affairs' acts as the secretariat for SDGs.\n  IV. India has been ranked 120th position in the sustainable development report 2021.\nChoose the correct option—",
   "options": {
-   "A": "-II, b-I, c-III, d-IVx.",
-   "B": "-IV, b-I, c-II, d-III IV. India has been ranked 120th position in the sustainable development report The names of schemes of Govt. of India and their implementation years are Implementation Years It 2018 .II. 2020 III. 2019 IV. 2016",
-   "C": "-II, b-III, c-IV, d-I VD a-IV, b-I, c-II, d-III 3 [ P.T.O.",
-   "D": "Lh2eppv GooePlay"
+   "A": "I, II and III only",
+   "B": "II and IV only",
+   "C": "III and IV only",
+   "D": "I and II only"
   },
-  "answer": null,
+  "answer": "C",
   "answer_text": null,
   "answer_note": null,
-  "answer_source": null,
+  "answer_source": "ai_answer",
   "has_visual": false,
   "text_source": "ocr",
   "page": 3,
@@ -25,14 +25,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "symbols",
-   "possibly_merged",
-   "match_unverified"
+   "reocr"
   ],
-  "images": [
-   "images/Dibrugarh-University-BEd-CET-2022-Paper/q002.webp",
-   "images/Dibrugarh-University-BEd-CET-2022-Paper/q002-1.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -71,12 +66,17 @@
   "paper": "Paper",
   "q_no": 5,
   "context": null,
-  "question": "The events of Indian National Movement and the year of occurrence is given below: Events of Indian National Movement Year of occurrence Imposition of Rowlatt Act I. 1922\nList-I:\n  b. Chauri Chaura Incident\n  c. Appointment of Simon Commission\n  d. Champaran Satyagraha Find the correct match—\n  (A) a-I, b-III, c-II, d-IV (Ba-II, b-I, c-III, d-IV\nList-II:\n  II. 1917\n  III. 1919\n  IV. 1927\n()a-IV, b-III, c-II, d−I (Da-III, b-I, c-IV, d-II BED/A 4 Lh2eppv GoGoe Play",
-  "options": {},
-  "answer": null,
+  "question": "The events of Indian National Movement and the year of occurrence is given below :\nList-I (Events of Indian National Movement):\n  a. Imposition of Rowlatt Act\n  b. Chauri Chaura Incident\n  c. Appointment of Simon Commission\n  d. Champaran Satyagraha\nList-II (Year of occurrence):\n  I. 1922\n  II. 1917\n  III. 1919\n  IV. 1927\nFind the correct match.",
+  "options": {
+   "A": "a-I, b-III, c-II, d-IV",
+   "B": "a-II, b-I, c-III, d-IV",
+   "C": "a-IV, b-III, c-II, d-I",
+   "D": "a-III, b-I, c-IV, d-II"
+  },
+  "answer": "D",
   "answer_text": null,
   "answer_note": null,
-  "answer_source": null,
+  "answer_source": "ai_answer",
   "has_visual": false,
   "text_source": "ocr",
   "page": 4,
@@ -85,13 +85,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete",
-   "symbols"
+   "reocr"
   ],
-  "images": [
-   "images/Dibrugarh-University-BEd-CET-2022-Paper/q005.webp",
-   "images/Dibrugarh-University-BEd-CET-2022-Paper/q005-1.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -101,17 +97,17 @@
   "paper": "Paper",
   "q_no": 6,
   "context": null,
-  "question": "The name of Assamese Poets and their Sobriquet is given as- Name of Assamese Poets Sobriquet\nList-I:\n  a. Ananda Chandra Barua\n  b. Raghunath Choudhury\n  c. Binanda Chandra Barua\n  d. Ganesh Chandra Gogoi\nList-II:\n  I. Dhwani Kobi\n  II. Paporir Kobi\n  III. Bihogi Kobi\n  IV. Bakulbonor Kobi",
+  "question": "The name of Assamese Poets and their Sobriquet is given as —\nList-I (Name of Assamese Poets):\n  a. Ananda Chandra Barua\n  b. Raghunath Choudhury\n  c. Binanda Chandra Barua\n  d. Ganesh Chandra Gogoi\nList-II (Sobriquet):\n  I. Dhwani Kobi\n  II. Paporir Kobi\n  III. Bihogi Kobi\n  IV. Bakulbonor Kobi\nFind the correct match.",
   "options": {
-   "A": "Find the correct match—",
-   "B": "a-II, b-IV, c-III, d−I a-IV, b-III, c-I, d-II",
-   "C": "a-I, b-III, c−II, d−IV",
-   "D": "-II, b-I, c-IV, d-III"
+   "A": "a-II, b-IV, c-III, d-I",
+   "B": "a-IV, b-III, c-I, d-II",
+   "C": "a-I, b-III, c-II, d-IV",
+   "D": "a-II, b-I, c-IV, d-III"
   },
-  "answer": null,
+  "answer": "B",
   "answer_text": null,
   "answer_note": null,
-  "answer_source": null,
+  "answer_source": "ai_answer",
   "has_visual": false,
   "text_source": "ocr",
   "page": 5,
@@ -121,12 +117,9 @@
   "subtopic": "",
   "match": true,
   "flags": [
-   "symbols",
-   "match_unverified"
+   "reocr"
   ],
-  "images": [
-   "images/Dibrugarh-University-BEd-CET-2022-Paper/q006.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -196,17 +189,17 @@
   "paper": "Paper",
   "q_no": 9,
   "context": null,
-  "question": "Response on the OMR sheet in any other manner in more than one box shall NOT be considered\nfor evaluation.",
+  "question": "The name of countries and their rank in geographical area are given below :\nList-I (Name of Countries):\n  a. India\n  b. Russia\n  c. Australia\n  d. Brazil\n  e. China\n  f. United States\nList-II (Rank in Geographical Area):\n  I. Seventh\n  II. First\n  III. Fifth\n  IV. Sixth\n  V. Third\n  VI. Second\nWhich of the above are correctly matched?",
   "options": {
-   "A": "",
-   "B": "",
-   "C": "",
-   "D": ""
+   "A": "a, b and e only",
+   "B": "b, c, d and f only",
+   "C": "a, b, d, e and f only",
+   "D": "c, d and f only"
   },
-  "answer": null,
+  "answer": "C",
   "answer_text": null,
   "answer_note": null,
-  "answer_source": null,
+  "answer_source": "ai_answer",
   "has_visual": false,
   "text_source": "ocr",
   "page": 1,
@@ -215,12 +208,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete",
-   "options_repeat"
+   "reocr"
   ],
-  "images": [
-   "images/Dibrugarh-University-BEd-CET-2022-Paper/q009.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -259,17 +249,17 @@
   "paper": "Paper",
   "q_no": 11,
   "context": null,
-  "question": "Writing name or putting any special mark in any part of the QUESTION BOOKLET as well as in the\nOMR SHEET or adopting any unfair means, may be liable for disqualification of the candidature\nof a Candidate.",
+  "question": "In the Constitution of India, promotion of international peace and security is included in the",
   "options": {
-   "A": "",
-   "B": "",
-   "C": "",
-   "D": ""
+   "A": "Preamble to the Constitution of India",
+   "B": "Directive Principles of State Policy of Indian Constitution",
+   "C": "Fundamental Duties of Indian Constitution",
+   "D": "Ninth Schedule of Indian Constitution"
   },
-  "answer": null,
+  "answer": "B",
   "answer_text": null,
   "answer_note": null,
-  "answer_source": null,
+  "answer_source": "ai_answer",
   "has_visual": false,
   "text_source": "ocr",
   "page": 1,
@@ -278,12 +268,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete",
-   "options_repeat"
+   "reocr"
   ],
-  "images": [
-   "images/Dibrugarh-University-BEd-CET-2022-Paper/q011.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -440,8 +427,13 @@
   "paper": "Paper",
   "q_no": 17,
   "context": null,
-  "question": "In lndian Premier League (IPL) 2022 Gujarat Titans won the title defeating\n(A) Kolkata Knight Riders : (BLucknow Super Giants Rajasthan Royals (Royal Challengers",
-  "options": {},
+  "question": "In lndian Premier League (IPL) 2022 Gujarat Titans won the title defeating",
+  "options": {
+   "A": "Kolkata Knight Riders",
+   "B": "Lucknow Super Giants",
+   "C": "Rajasthan Royals",
+   "D": "Royal Challengers"
+  },
   "answer": null,
   "answer_text": null,
   "answer_note": null,
@@ -454,11 +446,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete"
+   "reocr"
   ],
-  "images": [
-   "images/Dibrugarh-University-BEd-CET-2022-Paper/q017.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -497,12 +487,17 @@
   "paper": "Paper",
   "q_no": 19,
   "context": null,
-  "question": "The first human made vaccine was applied against\n(A) poliomyelitis : smallpox measles diphtheria\nBED/A 7 [ P.T.O. Lh2eppv Gooe Play",
-  "options": {},
-  "answer": null,
+  "question": "The first human made vaccine was applied against",
+  "options": {
+   "A": "poliomyelitis",
+   "B": "smallpox",
+   "C": "measles",
+   "D": "diphtheria"
+  },
+  "answer": "B",
   "answer_text": null,
   "answer_note": null,
-  "answer_source": null,
+  "answer_source": "ai_answer",
   "has_visual": false,
   "text_source": "ocr",
   "page": 7,
@@ -511,12 +506,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete"
+   "reocr"
   ],
-  "images": [
-   "images/Dibrugarh-University-BEd-CET-2022-Paper/q019.webp",
-   "images/Dibrugarh-University-BEd-CET-2022-Paper/q019-1.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -526,12 +518,12 @@
   "paper": "Paper",
   "q_no": 20,
   "context": null,
-  "question": "Which among the following can be used for production of ethanol for the purpose of biofuels?",
+  "question": "Which among the following can be used for production of ethanol for the purpose of biofuels?\n1. Sugarcane 2. Rice husk\n3. Wheat stalks 4. Wooden chips\nSelect the correct statement from the codes given below :",
   "options": {
-   "A": "1. Sugarcane 2. Rice husk 3. Wheat stalks 4. Wooden chips",
-   "B": "Select the correct statement from the codes given below :",
-   "C": "Only 1 (Only 1 and 2",
-   "D": "Only 1, 2 and 3 (1, 2, 3 and 4"
+   "A": "Only 1",
+   "B": "Only 1 and 2",
+   "C": "Only 1, 2 and 3",
+   "D": "1, 2, 3 and 4"
   },
   "answer": "D",
   "answer_text": null,
@@ -545,11 +537,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "match_unverified"
+   "reocr"
   ],
-  "images": [
-   "images/Dibrugarh-University-BEd-CET-2022-Paper/q020.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -590,12 +580,17 @@
   "paper": "Paper",
   "q_no": 22,
   "context": null,
-  "question": "Which of the following is the correct path of urine in human body? T n (\nCe m (",
-  "options": {},
-  "answer": null,
+  "question": "Which of the following is the correct path of urine in human body?",
+  "options": {
+   "A": "kidney → ureter → urinary bladder → urethra",
+   "B": "kidney → urinary bladder → ureter → urethra",
+   "C": "kidney → ureter → urethra → urinary bladder",
+   "D": "urinary bladder → kidney → ureter → urethra"
+  },
+  "answer": "A",
   "answer_text": null,
   "answer_note": null,
-  "answer_source": null,
+  "answer_source": "ai_answer",
   "has_visual": false,
   "text_source": "ocr",
   "page": 8,
@@ -604,11 +599,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete"
+   "reocr"
   ],
-  "images": [
-   "images/Dibrugarh-University-BEd-CET-2022-Paper/q022.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -618,12 +611,17 @@
   "paper": "Paper",
   "q_no": 23,
   "context": null,
-  "question": "Name the recently unveiled biggest bridge of Bangladesh stretching 6.15 km. APadma Multipurpose Bridge (B)Bangabandhu Bridge ()Jamuna Multipurpose Bridge (D)Sayed Nazrul Islam Bridge",
-  "options": {},
-  "answer": null,
+  "question": "Name the recently unveiled biggest bridge of Bangladesh stretching 6.15 km.",
+  "options": {
+   "A": "Padma Multipurpose Bridge",
+   "B": "Bangabandhu Bridge",
+   "C": "Jamuna Multipurpose Bridge",
+   "D": "Sayed Nazrul Islam Bridge"
+  },
+  "answer": "A",
   "answer_text": null,
   "answer_note": null,
-  "answer_source": null,
+  "answer_source": "ai_answer",
   "has_visual": false,
   "text_source": "ocr",
   "page": 8,
@@ -632,11 +630,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete"
+   "reocr"
   ],
-  "images": [
-   "images/Dibrugarh-University-BEd-CET-2022-Paper/q023.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -887,7 +883,7 @@
   "options": {
    "A": "keep your speed of teaching fast so that students' comprehension levels may increase",
    "B": "keep your teaching slow",
-   "C": "keep your teaching slow along with some extra guidance to the bright pupils BED/A 10",
+   "C": "keep your teaching slow along with some extra guidance to the bright pupils",
    "D": "Lh2eppv oPlay"
   },
   "answer": "C",
@@ -970,17 +966,17 @@
   "paper": "Paper",
   "q_no": 36,
   "context": null,
-  "question": "A physically active lifestyle has been shown to help increase longevity. In the Wistar region of Bellaria, the average age at death is considerably higher than in any other part of the country. Wistar is the only mountainous part of Bellaria. A mountainous terrain makes even such basic activities as walking relatively strenuous; it essentially imposes a physically active lifestyle on people. Clearly, this circumstance explains the long lives of people in Wistar..\nWhich of the following, if true, most seriously weakens the argument?\n(A) In Bellaria all medical expenses are paid by the government, so that personal income does not affect the quality of health care a person receives.",
+  "question": "A physically active lifestyle has been shown to help increase longevity. In the Wistar region of Bellaria, the average age at death is considerably higher than in any other part of the country. Wistar is the only mountainous part of Bellaria. A mountainous terrain makes even such basic activities as walking relatively strenuous; it essentially imposes a physically active lifestyle on people. Clearly, this circumstance explains the long lives of people in Wistar. Which of the following, if true, most seriously weakens the argument?",
   "options": {
-   "A": "The Wistar region is one of Bellaria's least populated regions.",
-   "B": "Many people who live in the Wistar region have moved there in middle age or upon retirement.",
-   "C": "The many opportunities for hiking, skiing, and other outdoor activities that Wister's mountains offer make it a favourite destination for vacationing Ballerians. BED/A 11 [P.T.O.",
-   "D": "Lh2eppv Gooe Play"
+   "A": "In Bellaria all medical expenses are paid by the government, so that personal income does not affect the quality of health care a person receives.",
+   "B": "The Wistar region is one of Bellaria's least populated regions.",
+   "C": "Many people who live in the Wistar region have moved there in middle age or upon retirement.",
+   "D": "The many opportunities for hiking, skiing, and other outdoor activities that Wister's mountains offer make it a favourite destination for vacationing Ballerians."
   },
-  "answer": null,
+  "answer": "C",
   "answer_text": null,
   "answer_note": null,
-  "answer_source": null,
+  "answer_source": "ai_answer",
   "has_visual": false,
   "text_source": "ocr",
   "page": 11,
@@ -989,12 +985,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "match_unverified"
+   "reocr"
   ],
-  "images": [
-   "images/Dibrugarh-University-BEd-CET-2022-Paper/q036.webp",
-   "images/Dibrugarh-University-BEd-CET-2022-Paper/q036-1.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -1123,7 +1116,7 @@
   "images": [
    "images/Dibrugarh-University-BEd-CET-2022-Paper/q040.webp"
   ],
-  "in_site": true
+  "in_site": false
  },
  {
   "id": "Dibrugarh-University-BEd-CET-2022-Paper-Q041",
@@ -1568,12 +1561,12 @@
   "paper": "Paper",
   "q_no": 56,
   "context": null,
-  "question": "The boy said, \"Who dare call you a thief?\"\n(A) The boy enquired who dared call him a thief.\n(B)The boy asked who called him a thief.",
+  "question": "The boy said, \"Who dare call you a thief?\"",
   "options": {
-   "A": "The boy told that who dared call him a thief.",
-   "B": "The boy wondered who dared call a thief.",
-   "C": ".15 [ P.T.O. BED/A",
-   "D": "Gooe Play"
+   "A": "The boy enquired who dared call him a thief.",
+   "B": "The boy asked who called him a thief.",
+   "C": "The boy told that who dared call him a thief.",
+   "D": "The boy wondered who dared call a thief."
   },
   "answer": "A",
   "answer_text": null,
@@ -1587,12 +1580,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "match_unverified"
+   "reocr"
   ],
-  "images": [
-   "images/Dibrugarh-University-BEd-CET-2022-Paper/q056.webp",
-   "images/Dibrugarh-University-BEd-CET-2022-Paper/q056-1.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -1720,12 +1710,17 @@
   "paper": "Paper",
   "q_no": 61,
   "context": null,
-  "question": "One who leaves his own country to settle in another () Foreigner (Tourist Native BEmigrant\nBED/A 16 Lh2eppV GoGoe Play\nDirections (Q. Nos. 6263) : Fill in the blanks with correct prepositions :",
-  "options": {},
-  "answer": null,
+  "question": "Directions (Q. Nos. 60–61): Out of the four alternatives, choose the one which can be substituted for the given words/sentences :\nOne who leaves his own country to settle in another",
+  "options": {
+   "A": "Foreigner",
+   "B": "Tourist",
+   "C": "Native",
+   "D": "Emigrant"
+  },
+  "answer": "D",
   "answer_text": null,
   "answer_note": null,
-  "answer_source": null,
+  "answer_source": "ai_answer",
   "has_visual": false,
   "text_source": "ocr",
   "page": 16,
@@ -1734,12 +1729,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete"
+   "reocr"
   ],
-  "images": [
-   "images/Dibrugarh-University-BEd-CET-2022-Paper/q061.webp",
-   "images/Dibrugarh-University-BEd-CET-2022-Paper/q061-1.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -1780,12 +1772,17 @@
   "paper": "Paper",
   "q_no": 63,
   "context": null,
-  "question": "Don't be angry — me.\n(A) at : with to (D)of\nDirections (Q. Nos. 6465) : Fill in the blanks with correct form of tense in the following sentences :",
-  "options": {},
-  "answer": null,
+  "question": "Directions (Q. Nos. 62–63): Fill in the blanks with correct prepositions :\nDon't be angry _____ me.",
+  "options": {
+   "A": "at",
+   "B": "with",
+   "C": "to",
+   "D": "of"
+  },
+  "answer": "B",
   "answer_text": null,
   "answer_note": null,
-  "answer_source": null,
+  "answer_source": "ai_answer",
   "has_visual": false,
   "text_source": "ocr",
   "page": 17,
@@ -1794,11 +1791,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete"
+   "reocr"
   ],
-  "images": [
-   "images/Dibrugarh-University-BEd-CET-2022-Paper/q063.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -1837,12 +1832,12 @@
   "paper": "Paper",
   "q_no": 65,
   "context": null,
-  "question": "There are no taxies available because taxi drivers _on strike.",
+  "question": "Directions (Q. Nos. 64–65): Fill in the blanks with correct form of tense in the following sentences :\nThere are no taxies available because taxi drivers _____ on strike.",
   "options": {
    "A": "went",
    "B": "go",
-   "C": "have gone will go Directions (Q. Nos. 66-70) : Read the passage given below carefully and answer the questions that follow : As the rulers of the planet, humans like to think that it is the large creatures who will emerge victorious from the struggle for survival. However, nature teaches us the opposite it is often the smallest species which are the toughest and most adaptable. A perfect example is the hummingbird, which is found in the Americas. One species of hummingbird is known as the bee hummingbird ranks as the world's smallest and lightest bird and it is barely visible when it is in flight. Hummingbirds are the only birds that can fly backwards. They feed mainly on the nectar of flowers, a liquid that is rich in energy. Nectar is an ideal food source, for hummingbirds need an incredible amount of energy to sustain their body metabolism. A hummingbird's wings flap at a rate of about 80 times per second and its tiny heart beats more than 1000 times per minute. This is why they must consume relatively BED/A 17 [ P.T.O. Test Previous Year Prime Papers PDF PRACTICE MORE, SCORE HIGHER! Free PDF 25,000+ PDF's High-Quality | Exam-Wise | Updated Regularly ATTEMPT AS MOCK Turn PDFs into real exam experience. Analyze. Improve. Succeed. Topic-wise & Download & Exam-wise PDFs Study Offline AVAILABLE IN E Banking SSC Railway Teaching on Bihar UP Punjab WB Odisha DOWNLOAD THE APP Previous Year Papers PDF Search Banking JAIIB & CAIIB SSC Railways April 2026 11th Apr (Shift: 1) HINDI RBI Assistant Pre 2026 Mem... 100 Ques 60 Mins 11th Apr (Shift: 1) ENGLISH RBI Assistant Pre 2026 Mem... 100 Ques 60 Mins 11th Apr (Shift: 2) HINDI RBI Assistant Pre 2026 Mem... 100 Ques 60 Mins MONAY CNOO 11th Apr (Shift: 2) ENGLISH RBI Assistant Pre 2026 Mem... 100 Ques 60 Mins February 2026 22nd Feb (Shift: 1) ENGLISH BOB Office Assistant MBT (... Attempt as Mock Smart Analysis & Track Score & Performance UGC Agriculture Nursing Anih TN AP & Telangana Haryana",
-   "D": "Lh2eppv lag quantis od. Ihe curs dy huingbi cnsume aout body weight in nectar."
+   "C": "have gone",
+   "D": "will go"
   },
   "answer": "C",
   "answer_text": null,
@@ -1856,15 +1851,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "possibly_merged",
-   "low_confidence",
-   "match_unverified"
+   "reocr"
   ],
-  "images": [
-   "images/Dibrugarh-University-BEd-CET-2022-Paper/q065.webp",
-   "images/Dibrugarh-University-BEd-CET-2022-Paper/q065-1.webp",
-   "images/Dibrugarh-University-BEd-CET-2022-Paper/q065-2.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {

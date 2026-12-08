@@ -180,8 +180,13 @@
   "paper": "25-2025-SCR-QP-AGRI",
   "q_no": 7,
   "context": null,
-  "question": "In a randomized block design (RBD) experiment with 5 treatments and 4 replications, which is the total degree of freedom (df)?\n(A) 12\n(B) 9 ) 19",
-  "options": {},
+  "question": "In a randomized block design (RBD) experiment with 5 treatments and 4 replications, which is the total degree of freedom (df)?",
+  "options": {
+   "A": "12",
+   "B": "9",
+   "C": "19",
+   "D": "21"
+  },
   "answer": "C",
   "answer_text": null,
   "answer_note": null,
@@ -194,11 +199,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-Soil-Conservation-Ranger-2025-25-2025-SCR-QP-AGRI/q007.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -237,12 +240,12 @@
   "paper": "25-2025-SCR-QP-AGRI",
   "q_no": 9,
   "context": null,
-  "question": "Consider the following statements :\n1. The term 'microeconomics' has been derived from the Greek word MICROS'.\n2. Microeconomics is also known as price theory.\n3. Microeconomics fundamentally deals with economic behaviour of individual economic units such as consumers, resources, owners and business firms.\nWhich of the statements given above is/are true?\n(A) 1 only",
+  "question": "Consider the following statements:\n  1. The term 'microeconomics' has been derived from the Greek word 'MICROS'.\n  2. Microeconomics is also known as price theory.\n  3. Microeconomics fundamentally deals with economic behaviour of individual economic units such as consumers, resources, owners and business firms.\nWhich of the statements given above is/are true?",
   "options": {
-   "A": "B2 only",
-   "B": "All three",
-   "C": "None of the above",
-   "D": ". AGRILRE/CSR/03/26/77-A"
+   "A": "1 only",
+   "B": "2 only",
+   "C": "All three",
+   "D": "None of the above"
   },
   "answer": "C",
   "answer_text": null,
@@ -256,11 +259,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "match_unverified"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-Soil-Conservation-Ranger-2025-25-2025-SCR-QP-AGRI/q009.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -505,7 +506,7 @@
   "question": "Which one of the following is not a part of communication process?",
   "options": {
    "A": "Advice",
-   "B": "BCommunicator",
+   "B": "Communicator",
    "C": "Audience",
    "D": "Message"
   },
@@ -796,7 +797,7 @@
   "options": {
    "A": "It is due to red rot",
    "B": "It is due to whip smut",
-   "C": "CIt is due to wilt",
+   "C": "It is due to wilt",
    "D": "It is due to grassy shoot"
   },
   "answer": "A",
@@ -2884,12 +2885,12 @@
   "paper": "25-2025-SCR-QP-AGRI",
   "q_no": 100,
   "context": null,
-  "question": "What is the unique physiological trait of Bao Dhan (deep-water rice)' of Assam?",
+  "question": "What is the unique physiological trait of 'Bao Dhan (deep-water rice)' of Assam?",
   "options": {
    "A": "It can grow in low light",
-   "B": "It can grow with very minimum water )Its stem elongates as water level rises in flood",
-   "C": "It has capacity to grow in hill top of N. C. Hills",
-   "D": "AGRILRE/CSR/03/26/77-A 15 [ P.T.O."
+   "B": "It can grow with very minimum water",
+   "C": "Its stem elongates as water level rises in flood",
+   "D": "It has capacity to grow in hill top of N. C. Hills"
   },
   "answer": "C",
   "answer_text": null,
@@ -2903,12 +2904,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "match_unverified"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-Soil-Conservation-Ranger-2025-25-2025-SCR-QP-AGRI/q100.webp",
-   "images/APSC-Soil-Conservation-Ranger-2025-25-2025-SCR-QP-AGRI/q100-1.webp"
-  ],
+  "images": [],
   "in_site": true
  }
 ]

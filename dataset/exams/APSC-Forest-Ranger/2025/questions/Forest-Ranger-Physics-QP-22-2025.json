@@ -25,9 +25,11 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "reocr"
+   "symbols"
   ],
-  "images": [],
+  "images": [
+   "images/APSC-Forest-Ranger-2025-Forest-Ranger-Physics-QP-22-2025/q001.webp"
+  ],
   "in_site": true
  },
  {
@@ -1121,9 +1123,11 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "reocr"
+   "symbols"
   ],
-  "images": [],
+  "images": [
+   "images/APSC-Forest-Ranger-2025-Forest-Ranger-Physics-QP-22-2025/q039.webp"
+  ],
   "in_site": true
  },
  {
@@ -1354,9 +1358,11 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "reocr"
+   "symbols"
   ],
-  "images": [],
+  "images": [
+   "images/APSC-Forest-Ranger-2025-Forest-Ranger-Physics-QP-22-2025/q047.webp"
+  ],
   "in_site": true
  },
  {
@@ -1505,9 +1511,11 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "reocr"
+   "symbols"
   ],
-  "images": [],
+  "images": [
+   "images/APSC-Forest-Ranger-2025-Forest-Ranger-Physics-QP-22-2025/q052.webp"
+  ],
   "in_site": true
  },
  {
@@ -1681,9 +1689,11 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "reocr"
+   "symbols"
   ],
-  "images": [],
+  "images": [
+   "images/APSC-Forest-Ranger-2025-Forest-Ranger-Physics-QP-22-2025/q058.webp"
+  ],
   "in_site": true
  },
  {
@@ -1712,9 +1722,11 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "reocr"
+   "symbols"
   ],
-  "images": [],
+  "images": [
+   "images/APSC-Forest-Ranger-2025-Forest-Ranger-Physics-QP-22-2025/q059.webp"
+  ],
   "in_site": true
  },
  {
@@ -1801,9 +1813,11 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "reocr"
+   "symbols"
   ],
-  "images": [],
+  "images": [
+   "images/APSC-Forest-Ranger-2025-Forest-Ranger-Physics-QP-22-2025/q062.webp"
+  ],
   "in_site": true
  },
  {
@@ -1832,9 +1846,11 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "reocr"
+   "symbols"
   ],
-  "images": [],
+  "images": [
+   "images/APSC-Forest-Ranger-2025-Forest-Ranger-Physics-QP-22-2025/q063.webp"
+  ],
   "in_site": true
  },
  {
@@ -2490,9 +2506,11 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "reocr"
+   "symbols"
   ],
-  "images": [],
+  "images": [
+   "images/APSC-Forest-Ranger-2025-Forest-Ranger-Physics-QP-22-2025/q086.webp"
+  ],
   "in_site": true
  },
  {
@@ -2821,9 +2839,11 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "reocr"
+   "symbols"
   ],
-  "images": [],
+  "images": [
+   "images/APSC-Forest-Ranger-2025-Forest-Ranger-Physics-QP-22-2025/q097.webp"
+  ],
   "in_site": true
  },
  {
@@ -2891,8 +2911,13 @@
   "paper": "Forest-Ranger-Physics-QP-22-2025",
   "q_no": 100,
   "context": null,
-  "question": "If the de Broglie wavelengths of an electron and a proton are equal, the ratio of the kinetic energy of the electron to that of the proton is close to\n(A) 1:2 1836:1 ) 1: 1836 2:1\nRF/PHYCS-26/59-A 15 [P.T.O. RF/PHYCS-26/59-A 16 26T-340×4",
-  "options": {},
+  "question": "If the de Broglie wavelengths of an electron and a proton are equal, the ratio of the kinetic energy of the electron to that of the proton is close to",
+  "options": {
+   "A": "1:2",
+   "B": "1836:1",
+   "C": "1:1836",
+   "D": "2:1"
+  },
   "answer": "B",
   "answer_text": null,
   "answer_note": null,
@@ -2905,13 +2930,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-Forest-Ranger-2025-Forest-Ranger-Physics-QP-22-2025/q100.webp",
-   "images/APSC-Forest-Ranger-2025-Forest-Ranger-Physics-QP-22-2025/q100-1.webp",
-   "images/APSC-Forest-Ranger-2025-Forest-Ranger-Physics-QP-22-2025/q100-2.webp"
-  ],
+  "images": [],
   "in_site": true
  }
 ]

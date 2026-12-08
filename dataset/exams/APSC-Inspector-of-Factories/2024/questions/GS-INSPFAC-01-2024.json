@@ -1293,9 +1293,11 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "reocr"
+   "symbols"
   ],
-  "images": [],
+  "images": [
+   "images/APSC-Inspector-of-Factories-2024-GS-INSPFAC-01-2024/q044.webp"
+  ],
   "in_site": true
  },
  {
@@ -1911,8 +1913,13 @@
   "paper": "GS-INSPFAC-01-2024",
   "q_no": 65,
   "context": null,
-  "question": "Which of the following elements is not a component of Wood's metal? ()Bismuth Lead )Tin )Titanium",
-  "options": {},
+  "question": "Which of the following elements is not a component of Wood's metal?",
+  "options": {
+   "A": "Bismuth",
+   "B": "Lead",
+   "C": "Tin",
+   "D": "Titanium"
+  },
   "answer": "D",
   "answer_text": null,
   "answer_note": null,
@@ -1925,11 +1932,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-Inspector-of-Factories-2024-GS-INSPFAC-01-2024/q065.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -2144,8 +2149,13 @@
   "paper": "GS-INSPFAC-01-2024",
   "q_no": 73,
   "context": null,
-  "question": "Which of the elements given below is the most powerful oxidising agent? () Fluorine (B) Iodine Chlorine (D) Hydrogen",
-  "options": {},
+  "question": "Which of the elements given below is the most powerful oxidising agent?",
+  "options": {
+   "A": "Fluorine",
+   "B": "Iodine",
+   "C": "Chlorine",
+   "D": "Hydrogen"
+  },
   "answer": "A",
   "answer_text": null,
   "answer_note": null,
@@ -2158,11 +2168,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-Inspector-of-Factories-2024-GS-INSPFAC-01-2024/q073.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -2816,9 +2824,11 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "reocr"
+   "symbols"
   ],
-  "images": [],
+  "images": [
+   "images/APSC-Inspector-of-Factories-2024-GS-INSPFAC-01-2024/q095.webp"
+  ],
   "in_site": true
  },
  {
@@ -2934,9 +2944,11 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "reocr"
+   "symbols"
   ],
-  "images": [],
+  "images": [
+   "images/APSC-Inspector-of-Factories-2024-GS-INSPFAC-01-2024/q099.webp"
+  ],
   "in_site": true
  },
  {
@@ -2946,12 +2958,12 @@
   "paper": "GS-INSPFAC-01-2024",
   "q_no": 100,
   "context": null,
-  "question": "A device which acts as a voltage\nvariable capacitor is a",
+  "question": "A device which acts as a voltage variable capacitor is a",
   "options": {
    "A": "Varactor diode",
    "B": "Schottky diode",
    "C": "Zener diode",
-   "D": "Gunn diode INSPFAC/LWD/24/2-A 18 INSPFAC/LWD/24/2-A 19 SEAL INSPFAC/LWD/24/2-A 20 T25-80×4"
+   "D": "Gunn diode"
   },
   "answer": "A",
   "answer_text": null,
@@ -2965,13 +2977,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "match_unverified"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-Inspector-of-Factories-2024-GS-INSPFAC-01-2024/q100.webp",
-   "images/APSC-Inspector-of-Factories-2024-GS-INSPFAC-01-2024/q100-1.webp",
-   "images/APSC-Inspector-of-Factories-2024-GS-INSPFAC-01-2024/q100-2.webp"
-  ],
+  "images": [],
   "in_site": true
  }
 ]

@@ -122,12 +122,12 @@
   "paper": "STENO-Grade-I-paper-2025",
   "q_no": 5,
   "context": null,
-  "question": "Our task had been completed before sunset.\n(A) We completed our task before sunset.",
+  "question": "Our task had been completed before sunset.",
   "options": {
-   "A": "We have completed our task before sunset.",
-   "B": "We complete the task before sunset.",
-   "C": "We had completed our task before sunset.",
-   "D": "Directions (Q. Nos. 6 to 10) : Choose the correct/appropriate word to fill in the blank space in the sentences given below."
+   "A": "We completed our task before sunset.",
+   "B": "We have completed our task before sunset.",
+   "C": "We complete the task before sunset.",
+   "D": "We had completed our task before sunset."
   },
   "answer": "D",
   "answer_text": null,
@@ -141,11 +141,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "match_unverified"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-Stenographer-2024-STENO-Grade-I-paper-2025/q005.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -425,8 +423,13 @@
   "paper": "STENO-Grade-I-paper-2025",
   "q_no": 15,
   "context": "Directions (Q. Nos.11 to 15) : Out of the\nfour alternatives, choose the one which can\nbe substituted for the given sentence.\n11. To free anything from germs.\n(C) auterize (B) Sterilize\n(?) Antiseptic (D)Antivirus\n12. An assembly of worshippers.\n(?) Congregation\n(BConfiguration\nConfrontation\n(C) onflagration",
-  "question": "Spoken or done without preparation. Verbose Amateur Extempore(D) Verbatim Directions (Q. Nos.16 to 20) : Fill in the blanks with appropriate word in the sentences given below.",
-  "options": {},
+  "question": "Spoken or done without preparation.",
+  "options": {
+   "A": "Verbose",
+   "B": "Amateur",
+   "C": "Extempore",
+   "D": "Verbatim"
+  },
   "answer": "C",
   "answer_text": null,
   "answer_note": null,
@@ -439,11 +442,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-Stenographer-2024-STENO-Grade-I-paper-2025/q015.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -453,8 +454,13 @@
   "paper": "STENO-Grade-I-paper-2025",
   "q_no": 16,
   "context": null,
-  "question": "A_ of Japanese artists stepped off the coach amidst a warm welcome. troop troupe band gang",
-  "options": {},
+  "question": "A _____ of Japanese artists stepped off the coach amidst a warm welcome.",
+  "options": {
+   "A": "troop",
+   "B": "troupe",
+   "C": "band",
+   "D": "gang"
+  },
   "answer": "B",
   "answer_text": null,
   "answer_note": null,
@@ -467,11 +473,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-Stenographer-2024-STENO-Grade-I-paper-2025/q016.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -599,8 +603,13 @@
   "paper": "STENO-Grade-I-paper-2025",
   "q_no": 21,
   "context": null,
-  "question": "A raised place on which offerings to a God are made.\n(A) Mound Church )Rostrum Alter",
-  "options": {},
+  "question": "A raised place on which offerings to a God are made.",
+  "options": {
+   "A": "Mound",
+   "B": "Church",
+   "C": "Rostrum",
+   "D": "Alter"
+  },
   "answer": "D",
   "answer_text": null,
   "answer_note": null,
@@ -613,11 +622,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-Stenographer-2024-STENO-Grade-I-paper-2025/q021.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -631,7 +638,7 @@
   "options": {
    "A": "Document",
    "B": "Dossier",
-   "C": "CAffidavit",
+   "C": "Affidavit",
    "D": "Voucher"
   },
   "answer": "C",
@@ -975,7 +982,7 @@
   "paper": "STENO-Grade-I-paper-2025",
   "q_no": 36,
   "context": null,
-  "question": "",
+  "question": "Choose the sentence with no grammatical error.",
   "options": {
    "A": "The villagers were enjoying the winter evening around the fire.",
    "B": "The villagers were enjoying the winter evening around a fire.",
@@ -994,11 +1001,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "question_short"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-Stenographer-2024-STENO-Grade-I-paper-2025/q036.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -1008,12 +1013,12 @@
   "paper": "STENO-Grade-I-paper-2025",
   "q_no": 37,
   "context": null,
-  "question": "",
+  "question": "Choose the sentence with no grammatical error.",
   "options": {
    "A": "This was the ideal book available in the market.",
    "B": "This was the most ideal book available in the market.",
    "C": "This was a most ideal book available in the market.",
-   "D": "This was most ideal book available in the market. STNO/GAD/I/25/4/34-D 6"
+   "D": "This was most ideal book available in the market."
   },
   "answer": "A",
   "answer_text": null,
@@ -1027,12 +1032,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "question_short",
-   "match_unverified"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-Stenographer-2024-STENO-Grade-I-paper-2025/q037.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -1042,7 +1044,7 @@
   "paper": "STENO-Grade-I-paper-2025",
   "q_no": 38,
   "context": null,
-  "question": "",
+  "question": "Choose the sentence with no grammatical error.",
   "options": {
    "A": "The team is confident to win the match.",
    "B": "The team is confident of winning the match.",
@@ -1061,11 +1063,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "question_short"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-Stenographer-2024-STENO-Grade-I-paper-2025/q038.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -1075,7 +1075,7 @@
   "paper": "STENO-Grade-I-paper-2025",
   "q_no": 39,
   "context": null,
-  "question": "",
+  "question": "Choose the sentence with no grammatical error.",
   "options": {
    "A": "The audience looked at him while he spoke.",
    "B": "The audience looked at him while he had spoken.",
@@ -1094,11 +1094,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "question_short"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-Stenographer-2024-STENO-Grade-I-paper-2025/q039.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -1376,7 +1374,7 @@
    "A": "Software crashes",
    "B": "Physical theft",
    "C": "Unauthorized remote access",
-   "D": "DPhishing attack"
+   "D": "Phishing attack"
   },
   "answer": "C",
   "answer_text": null,
@@ -1988,7 +1986,7 @@
   "paper": "STENO-Grade-I-paper-2025",
   "q_no": 74,
   "context": null,
-  "question": "74.List-I gives the names of prominent persons and List-II gives the names of awards received by them. Match List-I with List-II and select the correct match using the codes given below the Lists : List-I (Persons):\n  a.Dr. Sonal Man Singh\n  b. Justice Ranjan Gogoi\n  c. Tenzing Bodosa\n  d. Elvis Ali Hazarika 4. Srimanta\nList-II (Awards):\n  . Assam Baibhav\n  2. Assam Gaurav\n  3. Assam Saurav Sankardev\nCodes :",
+  "question": "List-I gives the names of prominent persons and List-II gives the names of awards received by them. Match List-I with List-II and select the correct match using the codes given below the Lists :\nList-I (Persons):\n  a. Dr. Sonal Man Singh\n  b. Justice Ranjan Gogoi\n  c. Tenzing Bodosa\n  d. Elvis Ali Hazarika\nList-II (Awards):\n  1. Assam Baibhav\n  2. Assam Gaurav\n  3. Assam Saurav\n  4. Srimanta Sankardev",
   "options": {
    "A": "a-4, b-1, c-2, d-3",
    "B": "a-3, b-1, c-2, d-4",
@@ -2008,11 +2006,9 @@
   "subtopic": "",
   "match": true,
   "flags": [
-   "match_unverified"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-Stenographer-2024-STENO-Grade-I-paper-2025/q074.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -2024,7 +2020,7 @@
   "context": null,
   "question": "Name the person from Assam who took part in the Dandi March' led by Mahatma Gandhi in the year 1930.",
   "options": {
-   "A": "ALiladhar Barua",
+   "A": "Liladhar Barua",
    "B": "Tarun Ram Phukan",
    "C": "Gopinath Bordoloi",
    "D": "Gomdhar Konwar"
@@ -2200,7 +2196,7 @@
   "options": {
    "A": "Only 1 is correct",
    "B": "Only 2 is correct",
-   "C": "CBoth 1 and 2 are correct",
+   "C": "Both 1 and 2 are correct",
    "D": "Both 2 and 3 are correct"
   },
   "answer": "A",
@@ -2229,7 +2225,7 @@
   "options": {
    "A": "Both 1 and 2 are correct",
    "B": "Both 2 and 3 are correct",
-   "C": "CBoth 3 and 4 are correct",
+   "C": "Both 3 and 4 are correct",
    "D": "1, 2 and 4 are correct"
   },
   "answer": "D",
@@ -2718,8 +2714,13 @@
   "paper": "STENO-Grade-I-paper-2025",
   "q_no": 100,
   "context": null,
-  "question": "He abandoned his family. saved pleased supported (Dencouraged *\nSTNO/GAD/I/25/4/34-D 16 T25-25×4",
-  "options": {},
+  "question": "Choose the word which is opposite in meaning to the underlined word. He [abandoned] his family.",
+  "options": {
+   "A": "saved",
+   "B": "pleased",
+   "C": "supported",
+   "D": "encouraged"
+  },
   "answer": "C",
   "answer_text": null,
   "answer_note": null,
@@ -2732,12 +2733,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-Stenographer-2024-STENO-Grade-I-paper-2025/q100.webp",
-   "images/APSC-Stenographer-2024-STENO-Grade-I-paper-2025/q100-1.webp"
-  ],
+  "images": [],
   "in_site": true
  }
 ]

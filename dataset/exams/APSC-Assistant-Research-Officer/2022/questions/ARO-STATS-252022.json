@@ -98,7 +98,7 @@
    "A": "in percentage",
    "B": "a fraction",
    "C": "an integer",
-   "D": "DNone of the above"
+   "D": "None of the above"
   },
   "answer": "C",
   "answer_text": null,
@@ -214,7 +214,7 @@
    "A": "cubes",
    "B": "spheres",
    "C": "pictograms",
-   "D": "DAll of the above"
+   "D": "All of the above"
   },
   "answer": "C",
   "answer_text": null,
@@ -665,7 +665,7 @@
    "A": "independent variable",
    "B": "regressor",
    "C": "explanatory variable",
-   "D": "DAll of the above"
+   "D": "All of the above"
   },
   "answer": "D",
   "answer_text": null,
@@ -914,9 +914,11 @@
   "subtopic": "",
   "match": true,
   "flags": [
-   "reocr"
+   "symbols"
   ],
-  "images": [],
+  "images": [
+   "images/APSC-Assistant-Research-Officer-2022-ARO-STATS-252022/q031.webp"
+  ],
   "in_site": true
  },
  {
@@ -1666,9 +1668,11 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "reocr"
+   "symbols"
   ],
-  "images": [],
+  "images": [
+   "images/APSC-Assistant-Research-Officer-2022-ARO-STATS-252022/q057.webp"
+  ],
   "in_site": true
  },
  {
@@ -2928,7 +2932,7 @@
    "A": "Ministry of Planning and Development",
    "B": "Ministry of Finance",
    "C": "Ministry of Human Resource Development",
-   "D": "Ministry of Statistics and Program Implementation STAT/ARO/III/24/29-A 15 SEAL STAT/ARO/III/24/29-A 16 24T—10×4"
+   "D": "Ministry of Statistics and Program Implementation"
   },
   "answer": "D",
   "answer_text": null,
@@ -2942,13 +2946,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "match_unverified"
+   "image_dropped_checked"
   ],
-  "images": [
-   "images/APSC-Assistant-Research-Officer-2022-ARO-STATS-252022/q100.webp",
-   "images/APSC-Assistant-Research-Officer-2022-ARO-STATS-252022/q100-1.webp",
-   "images/APSC-Assistant-Research-Officer-2022-ARO-STATS-252022/q100-2.webp"
-  ],
+  "images": [],
   "in_site": true
  }
 ]

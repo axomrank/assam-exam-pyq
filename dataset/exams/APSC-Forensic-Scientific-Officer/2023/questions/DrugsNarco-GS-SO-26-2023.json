@@ -1206,7 +1206,7 @@
    "A": "India",
    "B": "China",
    "C": "Rome",
-   "D": "DEgypt"
+   "D": "Egypt"
   },
   "answer": "D",
   "answer_text": null,
@@ -2014,8 +2014,13 @@
   "paper": "DrugsNarco-GS-SO-26-2023",
   "q_no": 70,
   "context": null,
-  "question": "A media service offered directly to the viewers via the Internet is known as\n) satellite TV broadcast cable",
-  "options": {},
+  "question": "A media service offered directly to the viewers via the Internet is known as",
+  "options": {
+   "A": "satellite TV",
+   "B": "broadcast",
+   "C": "cable",
+   "D": "over-the-top"
+  },
   "answer": "D",
   "answer_text": null,
   "answer_note": null,
@@ -2028,11 +2033,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-Forensic-Scientific-Officer-2023-DrugsNarco-GS-SO-26-2023/q070.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -2704,8 +2707,13 @@
   "paper": "DrugsNarco-GS-SO-26-2023",
   "q_no": 93,
   "context": null,
-  "question": "Pick the correct option : How she do that to us! ) would ) must ) shall Dcould",
-  "options": {},
+  "question": "Pick the correct option :\nHow ____ she do that to us!",
+  "options": {
+   "A": "would",
+   "B": "must",
+   "C": "shall",
+   "D": "could"
+  },
   "answer": "D",
   "answer_text": null,
   "answer_note": null,
@@ -2718,11 +2726,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-Forensic-Scientific-Officer-2023-DrugsNarco-GS-SO-26-2023/q093.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -2906,8 +2912,13 @@
   "paper": "DrugsNarco-GS-SO-26-2023",
   "q_no": 100,
   "context": null,
-  "question": "For the following sentence, choose the correct homophone for the missing word : My grandmother is an historian. )imminent ( immanent eminent\n(D) None of the above\nSORFSL/DN/24/57-A 16 24T-150×4",
-  "options": {},
+  "question": "For the following sentence, choose the correct homophone for the missing word :\nMy grandmother is an ____ historian.",
+  "options": {
+   "A": "imminent",
+   "B": "immanent",
+   "C": "eminent",
+   "D": "None of the above"
+  },
   "answer": "C",
   "answer_text": null,
   "answer_note": null,
@@ -2920,12 +2931,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-Forensic-Scientific-Officer-2023-DrugsNarco-GS-SO-26-2023/q100.webp",
-   "images/APSC-Forensic-Scientific-Officer-2023-DrugsNarco-GS-SO-26-2023/q100-1.webp"
-  ],
+  "images": [],
   "in_site": true
  }
 ]

@@ -738,7 +738,7 @@
    "A": "Only (i) and (iii)",
    "B": "Only (ii) and (iii)",
    "C": "Only(i),(ii) and (iii)",
-   "D": "DOnly(i),(iii) and (iv)"
+   "D": "Only(i),(iii) and (iv)"
   },
   "answer": "D",
   "answer_text": null,
@@ -1200,7 +1200,7 @@
   "question": "Pointing to a photograph, a man says, \"She is the daughter of my grandfather's only son\". How is the girl in the photograph related to the man?",
   "options": {
    "A": "Mother",
-   "B": "BAunt",
+   "B": "Aunt",
    "C": "Sister",
    "D": "ousin"
   },
@@ -1988,12 +1988,12 @@
   "paper": "GS-and-General-English-JE-Civil-PWD-05-2025",
   "q_no": 70,
   "context": null,
-  "question": "With regard to the Autonomous\nCouncils of Assam, consider the\nfollowing :\nAssertion :\nAutonomous Councils are self-\ngoverning tribal administrative\nbodies with legislative, executive\nand judicial powers under\nthe Sixth Schedule of the\nConstitution.\nReason (R):\nThe Governor of Assam is\nauthorized to take over the\nfunctioningof Autonomous\nCouncils, if holding of election\nis found to be impractical.\nWhich of the following is correct in\nrespect of the above?\nBoth and (R) are correct\nand (R) is the correct explanation\nof\nBoth and (R) are correct but\n(R) is not the correct explana-\ntion of\nis correct but (R) is not\ncorrect\nis not correct but (R)is\ncorrect",
+  "question": "With regard to the Autonomous Councils of Assam, consider the following :\nAssertion (A) : Autonomous Councils are self-governing tribal administrative bodies with legislative, executive and judicial powers under the Sixth Schedule of the Constitution.\nReason (R) : The Governor of Assam is authorized to take over the functioning of Autonomous Councils, if holding of election is found to be impractical.\nWhich of the following is correct in respect of the above?",
   "options": {
-   "A": "",
-   "B": "",
-   "C": "",
-   "D": ""
+   "A": "Both (A) and (R) are correct and (R) is the correct explanation of (A)",
+   "B": "Both (A) and (R) are correct but (R) is not the correct explanation of (A)",
+   "C": "(A) is correct but (R) is not correct",
+   "D": "(A) is not correct but (R) is correct"
   },
   "answer": "B",
   "answer_text": null,
@@ -2007,12 +2007,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete",
-   "options_repeat"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-JE-PWD-Civil-2025-GS-and-General-English-JE-Civil-PWD-05-2025/q070.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -2862,12 +2859,12 @@
   "paper": "GS-and-General-English-JE-Civil-PWD-05-2025",
   "q_no": 100,
   "context": null,
-  "question": "Who among the following Indians is not a recipient of Nobel Prize?\n(A) Rabindranath Tagore\n(Abhijit Banerjee\n(C) Amartya Sen\n(DC.N. R. Rao",
+  "question": "Who among the following Indians is not a recipient of Nobel Prize?",
   "options": {
-   "A": "**",
-   "B": "EJ/DPW/I/25/4/45-A 23 T25—1850×4",
-   "C": "",
-   "D": "T"
+   "A": "Rabindranath Tagore",
+   "B": "Abhijit Banerjee",
+   "C": "Amartya Sen",
+   "D": "C. N. R. Rao"
   },
   "answer": "D",
   "answer_text": null,
@@ -2881,14 +2878,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete",
-   "match_unverified"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-JE-PWD-Civil-2025-GS-and-General-English-JE-Civil-PWD-05-2025/q100.webp",
-   "images/APSC-JE-PWD-Civil-2025-GS-and-General-English-JE-Civil-PWD-05-2025/q100-1.webp",
-   "images/APSC-JE-PWD-Civil-2025-GS-and-General-English-JE-Civil-PWD-05-2025/q100-2.webp"
-  ],
+  "images": [],
   "in_site": true
  }
 ]

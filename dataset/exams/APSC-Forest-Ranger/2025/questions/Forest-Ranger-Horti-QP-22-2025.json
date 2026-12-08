@@ -1833,8 +1833,13 @@
   "paper": "Forest-Ranger-Horti-QP-22-2025",
   "q_no": 64,
   "context": null,
-  "question": "Diploid chromosome number of rose is\n(A) 18\n(B28\nC) 14",
-  "options": {},
+  "question": "Diploid chromosome number of rose is\n(A) 18",
+  "options": {
+   "A": "28",
+   "B": "14",
+   "C": "22",
+   "D": "RF/HORCL-26/62-A 1"
+  },
   "answer": "C",
   "answer_text": null,
   "answer_note": null,
@@ -1847,11 +1852,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-Forest-Ranger-2025-Forest-Ranger-Horti-QP-22-2025/q064.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -2876,8 +2879,13 @@
   "paper": "Forest-Ranger-Horti-QP-22-2025",
   "q_no": 100,
   "context": null,
-  "question": "Spray drying technique is used for obtaining\nfruit pulp\nfruit juice\n(C) fruit juice powder\n(D) All of the above\nRF/HORCL-26/62-A 15 [ P.T.O. RF/HORCL-26/62-A 16 26T—200×4",
-  "options": {},
+  "question": "Spray drying technique is used for obtaining",
+  "options": {
+   "A": "fruit pulp",
+   "B": "fruit juice",
+   "C": "fruit juice powder",
+   "D": "All of the above"
+  },
   "answer": "C",
   "answer_text": null,
   "answer_note": null,
@@ -2890,13 +2898,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-Forest-Ranger-2025-Forest-Ranger-Horti-QP-22-2025/q100.webp",
-   "images/APSC-Forest-Ranger-2025-Forest-Ranger-Horti-QP-22-2025/q100-1.webp",
-   "images/APSC-Forest-Ranger-2025-Forest-Ranger-Horti-QP-22-2025/q100-2.webp"
-  ],
+  "images": [],
   "in_site": true
  }
 ]

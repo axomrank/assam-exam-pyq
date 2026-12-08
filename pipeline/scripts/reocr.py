@@ -59,23 +59,33 @@ def ocr_region(job):
 
 if __name__ == '__main__':
     lim = int(sys.argv[sys.argv.index('--limit') + 1]) if '--limit' in sys.argv else None
+    IDS = set(open(sys.argv[sys.argv.index('--ids') + 1]).read().split()) if '--ids' in sys.argv else None
     SUB = subjects(); jobs = collections.defaultdict(list); n = 0
     for f in sorted(glob.glob(DS + 'exams/*/*/questions/*.json')):
-        Q = [q for q in json.load(open(f)) if q['images'] and q['text_source'] == 'ocr' and not q['has_visual'] and SUB.get(q['id']) not in SKIP_SUBJ]
+        Q = [q for q in json.load(open(f)) if q['images'] and q['text_source'] == 'ocr' and not q['has_visual'] and (SUB.get(q['id']) not in SKIP_SUBJ or IDS is not None)]
         if not Q: continue
         e, c = f.split('/')[-4:-2]; p = os.path.basename(f)[:-5]; pdf = f'{DS}exams/{e}/{c}/papers/{p}.pdf'
         r = R.parse_paper(pdf)
         if not r: continue
         P, sizes = r
         for q in Q:
+            if IDS is not None and q['id'] not in IDS: continue
             if q['q_no'] in P and (lim is None or n < lim):
-                jobs[pdf].append((q['id'], q['q_no'], P[q['q_no']]['boxes'], sizes)); n += 1
+                bx = list(P[q['q_no']]['boxes'])
+                if IDS is not None:  # extend the last column segment down to the next question (option rows OCR lost)
+                    pg, x0, y0, x1, y1 = bx[-1]; hh = statistics.median(b[4] - b[2] for b in bx) or 30
+                    nx = P.get(q['q_no'] + 1)
+                    nb = nx['boxes'][0] if nx else None
+                    y2 = nb[2] - 4 if nb and nb[0] == pg and nb[2] > y1 and abs(nb[1] - x0) < 6 * hh else y1 + 9 * hh
+                    w, h = sizes[pg]
+                    bx.append((pg, x0, y1, max(x1, x0 + .3 * w), min(h, y2)))
+                jobs[pdf].append((q['id'], q['q_no'], bx, sizes)); n += 1
     print('questions', n, 'papers', len(jobs), flush=True)
     res = {}
     with ProcessPoolExecutor(6) as ex:
         for i, o in enumerate(ex.map(ocr_region, jobs.items()), 1):
             res.update(o)
             if i % 10 == 0: print(i, len(jobs), 'recovered', len(res), flush=True)
-    old = json.load(open(OUT)) if os.path.exists(OUT) and lim is None else {}
+    old = json.load(open(OUT)) if os.path.exists(OUT) and (lim is None or IDS is not None) else {}
     old.update(res); json.dump(old, open(OUT, 'w'), ensure_ascii=False, indent=0)
     print('recovered', len(res), 'of', n)

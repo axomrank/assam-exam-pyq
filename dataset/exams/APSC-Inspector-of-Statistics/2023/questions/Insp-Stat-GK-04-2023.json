@@ -493,9 +493,11 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "reocr"
+   "symbols"
   ],
-  "images": [],
+  "images": [
+   "images/APSC-Inspector-of-Statistics-2023-Insp-Stat-GK-04-2023/q017.webp"
+  ],
   "in_site": true
  },
  {
@@ -740,7 +742,7 @@
   "question": "Statement : Government has spoiled many top-ranking financial institutions by appointing bureaucrats as directors of these institutions. Conclusions : I. Government should appoint directors of the financial institutes taking into consideration the expertize of the person in the area of finance. II. The director of the financial institute should have expertize commensurate with the financial work carried out by the institute.\nChoose the correct answer :",
   "options": {
    "A": "Neither I nor II follows",
-   "B": "BBoth I and ⅡI follow",
+   "B": "Both I and ⅡI follow",
    "C": "Only conclusion I follows",
    "D": "Only conclusion II follows"
   },
@@ -2459,7 +2461,7 @@
    "A": "promote digital transactions in rural areas with a focus on empowering women",
    "B": "promote entrepreneurship in rural areas with a focus on rural employment",
    "C": "promote strengthening of cooperatives in rural areas with a focus on empowering women",
-   "D": "DAll of the above"
+   "D": "All of the above"
   },
   "answer": "A",
   "answer_text": null,

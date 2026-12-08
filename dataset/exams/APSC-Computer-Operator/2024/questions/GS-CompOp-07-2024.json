@@ -35,8 +35,13 @@
   "paper": "GS-CompOp-07-2024",
   "q_no": 2,
   "context": null,
-  "question": "Choose the right option to complete the following sentence : They solved the problem. () hardliest (B) hard hardy (D) hardlier",
-  "options": {},
+  "question": "Choose the right option to complete the following sentence :\nThey solved the ____ problem.",
+  "options": {
+   "A": "hardliest",
+   "B": "hard",
+   "C": "hardy",
+   "D": "hardlier"
+  },
   "answer": "B",
   "answer_text": null,
   "answer_note": null,
@@ -49,11 +54,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-Computer-Operator-2024-GS-CompOp-07-2024/q002.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -210,8 +213,13 @@
   "paper": "GS-CompOp-07-2024",
   "q_no": 8,
   "context": null,
-  "question": "Pick out the correct preposition to fill in the blank : The information is available the Internet.\n(A) on : (B) in upon (D) at",
-  "options": {},
+  "question": "Pick out the correct preposition to fill in the blank :\nThe information is available ____ the Internet.",
+  "options": {
+   "A": "on",
+   "B": "in",
+   "C": "upon",
+   "D": "at"
+  },
   "answer": "A",
   "answer_text": null,
   "answer_note": null,
@@ -224,11 +232,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-Computer-Operator-2024-GS-CompOp-07-2024/q008.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -238,8 +244,13 @@
   "paper": "GS-CompOp-07-2024",
   "q_no": 9,
   "context": null,
-  "question": "Select the right word to complete the following sentence : Every cloud has a lining.\n(A) blue white silver ) golden",
-  "options": {},
+  "question": "Select the right word to complete the following sentence :\nEvery cloud has a ____ lining.",
+  "options": {
+   "A": "blue",
+   "B": "white",
+   "C": "silver",
+   "D": "golden"
+  },
   "answer": "C",
   "answer_text": null,
   "answer_note": null,
@@ -252,11 +263,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-Computer-Operator-2024-GS-CompOp-07-2024/q009.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -328,8 +337,13 @@
   "paper": "GS-CompOp-07-2024",
   "q_no": 12,
   "context": null,
-  "question": "Insert the correct preposition : Mr. Das is unfit the post.\n(A) in : (B) of for (D) with",
-  "options": {},
+  "question": "Insert the correct preposition :\nMr. Das is unfit ____ the post.",
+  "options": {
+   "A": "in",
+   "B": "of",
+   "C": "for",
+   "D": "with"
+  },
   "answer": "C",
   "answer_text": null,
   "answer_note": null,
@@ -342,11 +356,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-Computer-Operator-2024-GS-CompOp-07-2024/q012.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -1731,8 +1743,13 @@
   "paper": "GS-CompOp-07-2024",
   "q_no": 60,
   "context": null,
-  "question": "During boosting, the operating system checks every peripheral unit. This procedure is known as ) POST BIOS ) BUS (D) CHKDSK",
-  "options": {},
+  "question": "During boosting, the operating system checks every peripheral unit. This procedure is known as",
+  "options": {
+   "A": "POST",
+   "B": "BIOS",
+   "C": "BUS",
+   "D": "CHKDSK"
+  },
   "answer": "A",
   "answer_text": null,
   "answer_note": null,
@@ -1745,11 +1762,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-Computer-Operator-2024-GS-CompOp-07-2024/q060.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -2346,12 +2361,12 @@
   "paper": "GS-CompOp-07-2024",
   "q_no": 81,
   "context": null,
-  "question": "Consider the following pairs. Which of the pairs does/do not match? Sportsperson Name of Sports",
+  "question": "Consider the following pairs. Which of the pairs does/do not match?\nSportsperson - Name of Sports\n(i) Ashmita Chaliha - Lawn tennis\n(ii) Jamuna Boro - Wrestling\n(iii) Jintimani Kalita - Cricket\n(iv) Nayanmoni Saikia - Lawn Bowls\nSelect the correct option from the codes given below.",
   "options": {
-   "A": "i) Ashmita Chaliha Lawn tennis",
-   "B": "ii) Jamuna Boro Wrestling",
-   "C": "iiiJintimani Kalita Cricket",
-   "D": "iν) Nayanmoni Saikia Lawn Bowls Select the correct option from the codes given below. ) (i) only )(i) and (ii) only )(i), (ii) and (ii) only i), (ii), (ii) and (iv)"
+   "A": "(i) only",
+   "B": "(i) and (ii) only",
+   "C": "(i), (ii) and (iii) only",
+   "D": "(i), (ii), (iii) and (iv)"
   },
   "answer": "B",
   "answer_text": null,
@@ -2365,12 +2380,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "symbols",
-   "match_unverified"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-Computer-Operator-2024-GS-CompOp-07-2024/q081.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -2907,12 +2919,12 @@
   "paper": "GS-CompOp-07-2024",
   "q_no": 100,
   "context": null,
-  "question": "Consider the following statements in relation to the National Clean Air Programme (NCAP) : I. The NCAP was launched in 2019 to cut the concentration of atmospheric particulate matter (PM) by 2024 only in non-attainment cities and million plus cities. II. The objective of the NCAP was revised to include the highly polluted peri-urban areas and\nselect villages.\nWhich of the statements given above is/are correct?\n(A) I only (II only",
+  "question": "Consider the following statements in relation to the National Clean Air Programme (NCAP) :\nI. The NCAP was launched in 2019 to cut the concentration of atmospheric particulate matter (PM) by 2024 only in non-attainment cities and million plus cities.\nII. The objective of the NCAP was revised to include the highly polluted peri-urban areas and select villages.\nWhich of the statements given above is/are correct?",
   "options": {
-   "A": "Both I and II",
-   "B": "Neither I nor II",
-   "C": "OPMOC/OFC/I/24/1-A 15 [ P.T.O.",
-   "D": "OPMOC/OFC/I/24/1-A 16 T25-4525×4"
+   "A": "I only",
+   "B": "II only",
+   "C": "Both I and II",
+   "D": "Neither I nor II"
   },
   "answer": "A",
   "answer_text": null,
@@ -2926,13 +2938,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "match_unverified"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-Computer-Operator-2024-GS-CompOp-07-2024/q100.webp",
-   "images/APSC-Computer-Operator-2024-GS-CompOp-07-2024/q100-1.webp",
-   "images/APSC-Computer-Operator-2024-GS-CompOp-07-2024/q100-2.webp"
-  ],
+  "images": [],
   "in_site": true
  }
 ]

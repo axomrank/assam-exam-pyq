@@ -37,12 +37,17 @@
   "paper": "BTR-Graduate-Teacher",
   "q_no": 2,
   "context": null,
-  "question": "The Nalanda University was founded by\n(A) Samudra Gupta BaiK\n(B) Chandra Gupta ${.\n(C) Kumar Gupta HRT Harsh Vardhana",
-  "options": {},
-  "answer": null,
+  "question": "The Nalanda University was founded by ______.",
+  "options": {
+   "A": "Samudra Gupta",
+   "B": "Chandra Gupta",
+   "C": "Kumar Gupta",
+   "D": "Harsh Vardhana"
+  },
+  "answer": "C",
   "answer_text": null,
   "answer_note": null,
-  "answer_source": null,
+  "answer_source": "ai_answer",
   "has_visual": false,
   "text_source": "ocr",
   "page": 3,
@@ -51,12 +56,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete",
-   "symbols"
+   "reocr"
   ],
-  "images": [
-   "images/TET-cum-Recruitment-2024-BTR-Graduate-Teacher/q002.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -340,12 +342,17 @@
   "paper": "BTR-Graduate-Teacher",
   "q_no": 12,
   "context": null,
-  "question": "Which species is NOT a significant resident of Raimona National Park? GH ERREH SR S T -ST? N Dhole (Indian Wild Dog) (HRR T)\nBengal Tiger\n(C) Gaur (Indian Bison) TR (HRCIR CEH)\n(D). Golden Langur (",
-  "options": {},
-  "answer": null,
+  "question": "Which species is NOT a significant resident of Raimona National Park?",
+  "options": {
+   "A": "Dhole (Indian Wild Dog)",
+   "B": "Bengal Tiger",
+   "C": "Gaur (Indian Bison)",
+   "D": "Golden Langur"
+  },
+  "answer": "A",
   "answer_text": null,
   "answer_note": null,
-  "answer_source": null,
+  "answer_source": "ai_answer",
   "has_visual": false,
   "text_source": "ocr",
   "page": 6,
@@ -354,11 +361,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete"
+   "reocr"
   ],
-  "images": [
-   "images/TET-cum-Recruitment-2024-BTR-Graduate-Teacher/q012.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -418,9 +423,11 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "reocr"
+   "symbols"
   ],
-  "images": [],
+  "images": [
+   "images/TET-cum-Recruitment-2024-BTR-Graduate-Teacher/q014.webp"
+  ],
   "in_site": true
  },
  {
@@ -490,12 +497,17 @@
   "paper": "BTR-Graduate-Teacher",
   "q_no": 17,
   "context": null,
-  "question": "In which year was Kaziranga declared a Tiger Reserve under the Central Government's Project Tiger? NRR ROR GG CERARST GRST CER ROTHE RIC IGH? BN N B\nUS 2005\n(B). 2007\n(C) 1974",
-  "options": {},
-  "answer": null,
+  "question": "In which year was Kaziranga declared a Tiger Reserve under the Central Government's Project Tiger?",
+  "options": {
+   "A": "2005",
+   "B": "2007",
+   "C": "1974",
+   "D": "1985"
+  },
+  "answer": "A",
   "answer_text": null,
   "answer_note": null,
-  "answer_source": null,
+  "answer_source": "ai_answer",
   "has_visual": false,
   "text_source": "ocr",
   "page": 7,
@@ -504,11 +516,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete"
+   "reocr"
   ],
-  "images": [
-   "images/TET-cum-Recruitment-2024-BTR-Graduate-Teacher/q017.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -975,12 +985,17 @@
   "paper": "BTR-Graduate-Teacher",
   "q_no": 37,
   "context": null,
-  "question": "What major event destroyed the main Shiva temple at Deoparbat? $3\\s\n(B) Poodd\n(C) Earthquake in 1897 p ∠861 1987\n(D) War 19p12 -",
-  "options": {},
-  "answer": null,
+  "question": "What major event destroyed the main Shiva temple at Deoparbat?",
+  "options": {
+   "A": "Fire",
+   "B": "Flood",
+   "C": "Earthquake in 1897",
+   "D": "War"
+  },
+  "answer": "C",
   "answer_text": null,
   "answer_note": null,
-  "answer_source": null,
+  "answer_source": "ai_answer",
   "has_visual": false,
   "text_source": "ocr",
   "page": 13,
@@ -989,12 +1004,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete",
-   "symbols"
+   "reocr"
   ],
-  "images": [
-   "images/TET-cum-Recruitment-2024-BTR-Graduate-Teacher/q037.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -1064,40 +1076,12 @@
   "paper": "BTR-Graduate-Teacher",
   "q_no": 41,
   "context": null,
-  "question": "What is the significance of Kamakhya Temple in Hinduism? RHROT\nIt is a temple for worshiping Lord Vishnu It is an ancient Shakti Peeth associated with Tantrik Shaktism\n(C) It is the birthplace of Sikhism\n(D) It is a Buddhist pilgrimage site D 1 1",
-  "options": {},
-  "answer": null,
-  "answer_text": null,
-  "answer_note": null,
-  "answer_source": null,
-  "has_visual": false,
-  "text_source": "ocr",
-  "page": 14,
-  "series": null,
-  "subject": "",
-  "topic": "",
-  "subtopic": "",
-  "flags": [
-   "options_incomplete"
-  ],
-  "images": [
-   "images/TET-cum-Recruitment-2024-BTR-Graduate-Teacher/q041.webp"
-  ],
-  "in_site": true
- },
- {
-  "id": "TET-cum-Recruitment-2024-BTR-Graduate-Teacher-Q042",
-  "exam": "TET-cum-Recruitment",
-  "cycle": "2024",
-  "paper": "BTR-Graduate-Teacher",
-  "q_no": 42,
-  "context": null,
-  "question": "What unique feature does the Basisthashram have?\n(A) It is built entirely from stone\n(B) It is the hermitage of sage Vashisht\nue It houses the largest statue of Lord Vishnu\n(D) It is located on a hilltop\n43. Which rivulets meet at Basisthashram? K IR",
+  "question": "What is the significance of Kamakhya Temple in Hinduism?",
   "options": {
-   "A": "Ganga and Yamuna",
-   "B": "8 Brahmaputra and Teesta",
-   "C": "Sandhya, Lalita, and Kanta 2E, C 3R T",
-   "D": "Sarania and Dighalipukhuri T"
+   "A": "It is a temple for worshiping Lord Vishnu",
+   "B": "It is an ancient Shakti Peeth associated with Tantrik Shaktism",
+   "C": "It is the birthplace of Sikhism",
+   "D": "It is a Buddhist pilgrimage site"
   },
   "answer": "B",
   "answer_text": null,
@@ -1111,12 +1095,40 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "match_unverified"
+   "reocr"
   ],
-  "images": [
-   "images/TET-cum-Recruitment-2024-BTR-Graduate-Teacher/q042.webp",
-   "images/TET-cum-Recruitment-2024-BTR-Graduate-Teacher/q042-1.webp"
+  "images": [],
+  "in_site": true
+ },
+ {
+  "id": "TET-cum-Recruitment-2024-BTR-Graduate-Teacher-Q042",
+  "exam": "TET-cum-Recruitment",
+  "cycle": "2024",
+  "paper": "BTR-Graduate-Teacher",
+  "q_no": 42,
+  "context": null,
+  "question": "What unique feature does the Basisthashram have?",
+  "options": {
+   "A": "It is built entirely from stone",
+   "B": "It is the hermitage of sage Vashisht",
+   "C": "It houses the largest statue of Lord Vishnu",
+   "D": "It is located on a hilltop"
+  },
+  "answer": "B",
+  "answer_text": null,
+  "answer_note": null,
+  "answer_source": "ai_answer",
+  "has_visual": false,
+  "text_source": "ocr",
+  "page": 14,
+  "series": null,
+  "subject": "",
+  "topic": "",
+  "subtopic": "",
+  "flags": [
+   "reocr"
   ],
+  "images": [],
   "in_site": true
  },
  {
@@ -1186,12 +1198,17 @@
   "paper": "BTR-Graduate-Teacher",
   "q_no": 47,
   "context": null,
-  "question": "Which of the following is NOT a traditional Assamese dish? TER RTRR GF RSTTCU? OC S E O ?\n(A) Masor Tenga\n(B) Khar 2T Dosa RA2 CHTQT\n(D) Pitha",
-  "options": {},
-  "answer": null,
+  "question": "Which of the following is NOT a traditional Assamese dish?",
+  "options": {
+   "A": "Masor Tenga",
+   "B": "Khar",
+   "C": "Dosa",
+   "D": "Pitha"
+  },
+  "answer": "C",
   "answer_text": null,
   "answer_note": null,
-  "answer_source": null,
+  "answer_source": "ai_answer",
   "has_visual": false,
   "text_source": "ocr",
   "page": 16,
@@ -1200,11 +1217,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete"
+   "reocr"
   ],
-  "images": [
-   "images/TET-cum-Recruitment-2024-BTR-Graduate-Teacher/q047.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -1306,12 +1321,17 @@
   "paper": "BTR-Graduate-Teacher",
   "q_no": 51,
   "context": null,
-  "question": "What is preserved in the Bengenaati Satra? - REHERCFR G?\n(A) Ancient manuscripts TGTH 3REIET FRE EREGISR (B The royal gold umbrella and Ahom king's robe TCTE CTIT QG WIFF URET UTA (Q\n(C) Masks and musical instruments Religious scriptures ERHR ER R",
-  "options": {},
-  "answer": null,
+  "question": "What is preserved in the Bengenaati Satra?",
+  "options": {
+   "A": "Ancient manuscripts",
+   "B": "The royal gold umbrella and Ahom king's robe",
+   "C": "Masks and musical instruments",
+   "D": "Religious scriptures"
+  },
+  "answer": "B",
   "answer_text": null,
   "answer_note": null,
-  "answer_source": null,
+  "answer_source": "ai_answer",
   "has_visual": false,
   "text_source": "ocr",
   "page": 17,
@@ -1320,11 +1340,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete"
+   "reocr"
   ],
-  "images": [
-   "images/TET-cum-Recruitment-2024-BTR-Graduate-Teacher/q051.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -1384,9 +1402,11 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "reocr"
+   "symbols"
   ],
-  "images": [],
+  "images": [
+   "images/TET-cum-Recruitment-2024-BTR-Graduate-Teacher/q053.webp"
+  ],
   "in_site": true
  },
  {
@@ -1459,12 +1479,17 @@
   "paper": "BTR-Graduate-Teacher",
   "q_no": 56,
   "context": null,
-  "question": "Which of the following is considered the state festival of Assam? b ch 1 9l\nEAY Bihu Durga Puja 1aj Baisakhi\nEid $\\ara{{}$ $5ra$",
-  "options": {},
-  "answer": null,
+  "question": "Which of the following is considered the state festival of Assam?",
+  "options": {
+   "A": "Bihu",
+   "B": "Durga Puja",
+   "C": "Baisakhi",
+   "D": "Eid"
+  },
+  "answer": "A",
   "answer_text": null,
   "answer_note": null,
-  "answer_source": null,
+  "answer_source": "ai_answer",
   "has_visual": false,
   "text_source": "ocr",
   "page": 19,
@@ -1473,12 +1498,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete",
-   "symbols"
+   "reocr"
   ],
-  "images": [
-   "images/TET-cum-Recruitment-2024-BTR-Graduate-Teacher/q056.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -1759,12 +1781,17 @@
   "paper": "BTR-Graduate-Teacher",
   "q_no": 68,
   "context": null,
-  "question": "The flowers in the garden are beautiful. very B much\n(C) too more",
-  "options": {},
-  "answer": null,
+  "question": "The flowers in the garden are ____ beautiful.",
+  "options": {
+   "A": "very",
+   "B": "much",
+   "C": "too",
+   "D": "more"
+  },
+  "answer": "A",
   "answer_text": null,
   "answer_note": null,
-  "answer_source": null,
+  "answer_source": "ai_answer",
   "has_visual": false,
   "text_source": "ocr",
   "page": 21,
@@ -1773,11 +1800,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete"
+   "reocr"
   ],
-  "images": [
-   "images/TET-cum-Recruitment-2024-BTR-Graduate-Teacher/q068.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -2484,12 +2509,17 @@
   "paper": "BTR-Graduate-Teacher",
   "q_no": 94,
   "context": null,
-  "question": "Idealism is a philosophical approach that argues that are the only true reality, and the only thing worth knowing. T 2 2 R OK DD LG\nIdeas\nETA\nB. Experiences ch|2\nC. Observations\nD. Physical objects 2HGR",
-  "options": {},
-  "answer": null,
+  "question": "Idealism is a philosophical approach that argues that ________ are the only true reality, and the only thing worth knowing.",
+  "options": {
+   "A": "Ideas",
+   "B": "Experiences",
+   "C": "Observations",
+   "D": "Physical objects"
+  },
+  "answer": "A",
   "answer_text": null,
   "answer_note": null,
-  "answer_source": null,
+  "answer_source": "ai_answer",
   "has_visual": false,
   "text_source": "ocr",
   "page": 24,
@@ -2498,11 +2528,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete"
+   "reocr"
   ],
-  "images": [
-   "images/TET-cum-Recruitment-2024-BTR-Graduate-Teacher/q094.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -2946,12 +2974,17 @@
   "paper": "BTR-Graduate-Teacher",
   "q_no": 114,
   "context": null,
-  "question": "Dialectic method of inquiry was introduced by Socrates\nB. Plato ,2\nC. Aristotle URACCC 12225\nD. John Dewey ${ G",
-  "options": {},
-  "answer": null,
+  "question": "Dialectic method of inquiry was introduced by ____.",
+  "options": {
+   "A": "Socrates",
+   "B": "Plato",
+   "C": "Aristotle",
+   "D": "John Dewey"
+  },
+  "answer": "A",
   "answer_text": null,
   "answer_note": null,
-  "answer_source": null,
+  "answer_source": "ai_answer",
   "has_visual": false,
   "text_source": "ocr",
   "page": 30,
@@ -2960,12 +2993,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete",
-   "symbols"
+   "reocr"
   ],
-  "images": [
-   "images/TET-cum-Recruitment-2024-BTR-Graduate-Teacher/q114.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -3220,12 +3250,17 @@
   "paper": "BTR-Graduate-Teacher",
   "q_no": 126,
   "context": null,
-  "question": "To compile the information into a pattern and propose a plan is called I b tl e t ch\nA. Analyzing EGRER\nB. Evaluating R LELR\nc. Synthesizing Originating",
-  "options": {},
-  "answer": null,
+  "question": "To compile the information into a pattern and propose a plan is called ____.",
+  "options": {
+   "A": "Analyzing",
+   "B": "Evaluating",
+   "C": "Synthesizing",
+   "D": "Originating"
+  },
+  "answer": "C",
   "answer_text": null,
   "answer_note": null,
-  "answer_source": null,
+  "answer_source": "ai_answer",
   "has_visual": false,
   "text_source": "ocr",
   "page": 34,
@@ -3234,11 +3269,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete"
+   "reocr"
   ],
-  "images": [
-   "images/TET-cum-Recruitment-2024-BTR-Graduate-Teacher/q126.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -3248,8 +3281,13 @@
   "paper": "BTR-Graduate-Teacher",
   "q_no": 127,
   "context": null,
-  "question": "According to Mark Smith, the first step in curriculum development is Diagnosis of needs\nB. Formulation of objectives\nC. Selection of content\nD. Selection of learning experiences",
-  "options": {},
+  "question": "According to Mark Smith, the first step in curriculum development is 50M13 11414 414",
+  "options": {
+   "A": "L RA D R R B Diagnosis of needs SETTRRFT-R",
+   "B": "Formulation of objectives",
+   "C": "Selection of content",
+   "D": "Selection of learning experiences"
+  },
   "answer": null,
   "answer_text": null,
   "answer_note": null,
@@ -3262,11 +3300,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete"
+   "reocr"
   ],
-  "images": [
-   "images/TET-cum-Recruitment-2024-BTR-Graduate-Teacher/q127.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -3631,9 +3667,11 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "reocr"
+   "symbols"
   ],
-  "images": [],
+  "images": [
+   "images/TET-cum-Recruitment-2024-BTR-Graduate-Teacher/q140.webp"
+  ],
   "in_site": true
  }
 ]

@@ -2835,12 +2835,12 @@
   "paper": "Paper",
   "q_no": 92,
   "context": null,
-  "question": "Fatal",
+  "question": "Choose the correct synonyms:\nFatal",
   "options": {
    "A": "Terrible",
-   "B": "Deadly√",
+   "B": "Deadly",
    "C": "Poisonous",
-   "D": "DWrong"
+   "D": "Wrong"
   },
   "answer": "B",
   "answer_text": null,
@@ -2854,13 +2854,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "question_short",
-   "math"
+   "reocr"
   ],
-  "images": [
-   "images/Forest-Guard-2021-Paper/q092.webp",
-   "images/Forest-Guard-2021-Paper/q092-1.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -2870,12 +2866,12 @@
   "paper": "Paper",
   "q_no": 93,
   "context": null,
-  "question": "Good\n(A) acceptable√",
+  "question": "Choose the correct synonyms:\nGood",
   "options": {
-   "A": "Bbad",
-   "B": "Cpoor",
-   "C": "weak",
-   "D": "Choose the correct antonyms:"
+   "A": "acceptable",
+   "B": "bad",
+   "C": "poor",
+   "D": "weak"
   },
   "answer": "A",
   "answer_text": null,
@@ -2889,12 +2885,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "math",
-   "match_unverified"
+   "reocr"
   ],
-  "images": [
-   "images/Forest-Guard-2021-Paper/q093.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -2904,9 +2897,9 @@
   "paper": "Paper",
   "q_no": 94,
   "context": null,
-  "question": "Confess",
+  "question": "Choose the correct antonyms:\nConfess",
   "options": {
-   "A": "Deny√",
+   "A": "Deny",
    "B": "Refuse",
    "C": "Contest",
    "D": "Contend"
@@ -2923,13 +2916,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "question_short",
-   "math"
+   "reocr"
   ],
-  "images": [
-   "images/Forest-Guard-2021-Paper/q094.webp",
-   "images/Forest-Guard-2021-Paper/q094-1.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -2939,12 +2928,12 @@
   "paper": "Paper",
   "q_no": 95,
   "context": null,
-  "question": "Opportunity\n(A) Proper time",
+  "question": "Choose the correct antonyms:\nOpportunity",
   "options": {
-   "A": "High time",
-   "B": "Improper time",
-   "C": "Misfortune√",
-   "D": "Choose the correct word :"
+   "A": "Proper time",
+   "B": "High time",
+   "C": "Improper time",
+   "D": "Misfortune"
   },
   "answer": "C",
   "answer_text": null,
@@ -2958,12 +2947,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "math",
-   "match_unverified"
+   "reocr"
   ],
-  "images": [
-   "images/Forest-Guard-2021-Paper/q095.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {

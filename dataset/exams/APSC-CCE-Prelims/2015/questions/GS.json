@@ -267,12 +267,12 @@
   "paper": "GS",
   "q_no": 11,
   "context": null,
-  "question": "What wasthe theme of the19th NationalYouth Festival held in Guwahati in January, 2015?\n(A) Youth for spirited India\nYouth for sustainable development\n(C) Youth for vibrant India\n(D) Youth for clean, green and progressive India\n12. In which year was the EDUSAT programme launched?",
+  "question": "What was the theme of the 19th National Youth Festival held in Guwahati in January, 2015?",
   "options": {
-   "A": "2005",
-   "B": "2000",
-   "C": "1998",
-   "D": "2004"
+   "A": "Youth for spirited India",
+   "B": "Youth for sustainable development",
+   "C": "Youth for vibrant India",
+   "D": "Youth for clean, green and progressive India"
   },
   "answer": "A",
   "answer_text": null,
@@ -286,11 +286,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "match_unverified"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-CCE-Prelims-2015-GS/q011.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -447,8 +445,13 @@
   "paper": "GS",
   "q_no": 19,
   "context": null,
-  "question": "The firstnovel by Rajanikanta Bordoloi was\n(A) Nirmal Bhakat Dandua Droh",
-  "options": {},
+  "question": "The first novel by Rajanikanta Bordoloi was",
+  "options": {
+   "A": "Nirmal Bhakat",
+   "B": "Miri Jiyori",
+   "C": "Manomati",
+   "D": "Dandua Droh"
+  },
   "answer": "A",
   "answer_text": null,
   "answer_note": null,
@@ -461,11 +464,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-CCE-Prelims-2015-GS/q019.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -741,7 +742,7 @@
   "question": "Who among the following kings was credited with establishing the equivalent of a modern postal delivery system in India?",
   "options": {
    "A": "Humayun",
-   "B": "BAshoka",
+   "B": "Ashoka",
    "C": "QuliQutub Shah",
    "D": "SherShah Suri"
   },
@@ -767,8 +768,13 @@
   "paper": "GS",
   "q_no": 31,
   "context": null,
-  "question": "In which year was Srimanta Sankardeva born?\n) 1568\n(D) 1475",
-  "options": {},
+  "question": "In which year was Srimanta Sankardeva born?",
+  "options": {
+   "A": "1568",
+   "B": "1455",
+   "C": "1449",
+   "D": "1475 C"
+  },
   "answer": "A",
   "answer_text": null,
   "answer_note": null,
@@ -781,11 +787,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-CCE-Prelims-2015-GS/q031.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -856,7 +860,7 @@
   "question": "Which of the following institutions was not founded Mahatma Gandhi?",
   "options": {
    "A": "Sabarmati Ashram",
-   "B": "BSevagram Ashram",
+   "B": "Sevagram Ashram",
    "C": "Visva-Bharati",
    "D": "Phoenix Ashram"
   },
@@ -887,7 +891,7 @@
    "A": "Bal Gangadhar Tilak",
    "B": "Dadabhai Naoroji",
    "C": "Jawaharlal Nehru",
-   "D": "DChittaranjan Das"
+   "D": "Chittaranjan Das"
   },
   "answer": "B",
   "answer_text": null,
@@ -1062,7 +1066,7 @@
   "options": {
    "A": "North",
    "B": "North-East",
-   "C": "CNorth-West",
+   "C": "North-West",
    "D": "West"
   },
   "answer": "B",
@@ -1497,8 +1501,13 @@
   "paper": "GS",
   "q_no": 61,
   "context": null,
-  "question": "Which one of the following departments is responsible for the preparation and presentation of the Union Budget to the Parliament?\n) Finance Expenditure\nEconomic Affairs",
-  "options": {},
+  "question": "Which one of the following departments is responsible for the preparation and presentation of the Union Budget to the Parliament?",
+  "options": {
+   "A": "Finance",
+   "B": "Revenue",
+   "C": "Expenditure",
+   "D": "Economic Affair"
+  },
   "answer": "A",
   "answer_text": null,
   "answer_note": null,
@@ -1511,11 +1520,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-CCE-Prelims-2015-GS/q061.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -1672,12 +1679,17 @@
   "paper": "GS",
   "q_no": 67,
   "context": null,
-  "question": "The most essential feature of the Parliamentary form of Government is the\n)sovereignty of the Parliament\nwritten Constitution\n) accountability of the Executive to the Legislature",
-  "options": {},
-  "answer": null,
+  "question": "The most essential feature of the Parliamentary form of Government is the",
+  "options": {
+   "A": "sovereignty of the Parliament",
+   "B": "written Constitution",
+   "C": "accountability of the Executive to the Legislature",
+   "D": "independent judiciary"
+  },
+  "answer": "C",
   "answer_text": null,
   "answer_note": null,
-  "answer_source": null,
+  "answer_source": "ai_answer",
   "has_visual": false,
   "text_source": "ocr",
   "page": 12,
@@ -1686,11 +1698,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-CCE-Prelims-2015-GS/q067.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -1702,7 +1712,7 @@
   "context": null,
   "question": "If in an election to a State Legislative Assembly the candidate who is declared elected loses his deposit, then it means that\n(A) polling was very poor\ntheelectionwasfor a multimember constituency\nthe elected candidate's victory over his nearest rival was very marginal\n() a very large number of candidates contested in the election 6.TropicalstormEtau' caused extensive and destructive floods recently in which of the following countries?",
   "options": {
-   "A": "AAustralia",
+   "A": "Australia",
    "B": "China",
    "C": "Japan",
    "D": "Sri Lanka"
@@ -1878,7 +1888,7 @@
   "options": {
    "A": "Wuhan",
    "B": "Seoul",
-   "C": "CHong Kong",
+   "C": "Hong Kong",
    "D": "Beijing"
   },
   "answer": "A",

@@ -6,8 +6,13 @@
   "paper": "GS-GE-JE-PWD-10-2024",
   "q_no": 1,
   "context": null,
-  "question": "Which of the following statements about the Aditya-Ll Mission is not true? I. Aditya Ll is India's first solar mission launched by ISRO. II. The spacecraft was placed in a halo orbit around the Sun- Earth L1 point. III. It takes 221 days to complete a revolution around Lagrangian L1 point. IV. The spacecraft has completed its first halo orbit on June 2, 2024.\nChoose the incorrect option from below.\n(A) I and III (II only II and IV III and IV",
-  "options": {},
+  "question": "Which of the following statements about the Aditya-Ll Mission is not true? I. Aditya Ll is India's first solar mission launched by ISRO. II. The spacecraft was placed in a halo orbit around the Sun- Earth L1 point. III. It takes 221 days to complete a revolution around Lagrangian L1 point. IV. The spacecraft has completed its first halo orbit on June 2, 2024.\nChoose the incorrect option from below.",
+  "options": {
+   "A": "I and III",
+   "B": "II only",
+   "C": "II and IV",
+   "D": "III and IV"
+  },
   "answer": "D",
   "answer_text": null,
   "answer_note": null,
@@ -20,11 +25,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-JE-PWD-Mechanical-2024-GS-GE-JE-PWD-10-2024/q001.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -125,12 +128,12 @@
   "paper": "GS-GE-JE-PWD-10-2024",
   "q_no": 5,
   "context": null,
-  "question": "Given below are two statements. One is labelled as Assertion (A) and the other is labelled as Reason (R) :\nAssertion (A) : The Indian men hockey team's final position was 7th at the 15th edition of the Men's FIH Hockey World Cup, 2023 held in India.",
+  "question": "Given below are two statements. One is labelled as Assertion (A) and the other is labelled as Reason (R) :\nAssertion (A) : The Indian men hockey team's final position was 7th at the 15th edition of the Men's FIH Hockey World Cup, 2023 held in India.\nReason (R) : They defeated New Zealand in the crossover match.\nChoose the correct option.",
   "options": {
-   "A": "Reason (R) : They defeated New Zealand in the crossover match. Choose the correct option.",
-   "B": "Both (A) and (R)are true",
-   "C": "is true but (R) is false",
-   "D": "is false but (R) is true Both A)andRare false"
+   "A": "Both (A) and (R) are true",
+   "B": "(A) is true but (R) is false",
+   "C": "(A) is false but (R) is true",
+   "D": "Both (A) and (R) are false"
   },
   "answer": "C",
   "answer_text": null,
@@ -144,11 +147,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "match_unverified"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-JE-PWD-Mechanical-2024-GS-GE-JE-PWD-10-2024/q005.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -2843,12 +2844,12 @@
   "paper": "GS-GE-JE-PWD-10-2024",
   "q_no": 100,
   "context": null,
-  "question": "Which of the following is not one of the pillars of the 'Amrit Kaal'?\n(A) Our women power",
+  "question": "Which of the following is not one of the pillars of the 'Amrit Kaal'?",
   "options": {
-   "A": "Our agricultural strength Our youth power",
-   "B": "Our nuclear power",
-   "C": "JE/PWD/GS/II/24/24-A 15 [ P.T.O.",
-   "D": "JE/PWD/GS/II/24/24-A 16 T25-725×4"
+   "A": "Our women power",
+   "B": "Our agricultural strength",
+   "C": "Our youth power",
+   "D": "Our nuclear power"
   },
   "answer": "B",
   "answer_text": null,
@@ -2862,13 +2863,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "match_unverified"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-JE-PWD-Mechanical-2024-GS-GE-JE-PWD-10-2024/q100.webp",
-   "images/APSC-JE-PWD-Mechanical-2024-GS-GE-JE-PWD-10-2024/q100-1.webp",
-   "images/APSC-JE-PWD-Mechanical-2024-GS-GE-JE-PWD-10-2024/q100-2.webp"
-  ],
+  "images": [],
   "in_site": true
  }
 ]

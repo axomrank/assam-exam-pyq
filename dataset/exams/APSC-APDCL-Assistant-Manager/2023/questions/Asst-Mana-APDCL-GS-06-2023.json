@@ -385,10 +385,10 @@
   "context": null,
   "question": "He asked had we taken our tea.",
   "options": {
-   "A": "whether we taken whether we took whether we have taken",
-   "B": "whether we had taken",
-   "C": "Choose the correct answer from the options given and fill in the blanks",
-   "D": "Question Nos. 15 and 16) :"
+   "A": "whether we taken",
+   "B": "whether we took",
+   "C": "whether we have taken",
+   "D": "whether we had taken"
   },
   "answer": "D",
   "answer_text": null,
@@ -402,11 +402,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "match_unverified"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-APDCL-Assistant-Manager-2023-Asst-Mana-APDCL-GS-06-2023/q014.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -715,7 +713,7 @@
    "A": "Biomass",
    "B": "Kerosene",
    "C": "Petroleum",
-   "D": "DCoal"
+   "D": "Coal"
   },
   "answer": "A",
   "answer_text": null,
@@ -1178,12 +1176,12 @@
   "paper": "Asst-Mana-APDCL-GS-06-2023",
   "q_no": 41,
   "context": null,
-  "question": "Identify the correct statement from the following :\n(A) The purest form of iron is stainless steel.",
+  "question": "Identify the correct statement from the following :",
   "options": {
-   "A": "The purest form of iron is wrought iron.",
-   "B": "The purest form of iron is cast iron.",
-   "C": "The purest form of iron is pig iron.",
-   "D": "Choose the correct antonyms of the following from the options given (Question Nos. 4245) :"
+   "A": "The purest form of iron is stainless steel.",
+   "B": "The purest form of iron is wrought iron.",
+   "C": "The purest form of iron is cast iron.",
+   "D": "The purest form of iron is pig iron."
   },
   "answer": "B",
   "answer_text": null,
@@ -1197,12 +1195,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "match_unverified"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-APDCL-Assistant-Manager-2023-Asst-Mana-APDCL-GS-06-2023/q041.webp",
-   "images/APSC-APDCL-Assistant-Manager-2023-Asst-Mana-APDCL-GS-06-2023/q041-1.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -1965,12 +1960,12 @@
   "paper": "Asst-Mana-APDCL-GS-06-2023",
   "q_no": 67,
   "context": null,
-  "question": "Who taught her to dance?\n(A) Who was she taught to dance?",
+  "question": "Who taught her to dance?",
   "options": {
-   "A": "By whom was she taught to dance?",
-   "B": "By whom she was taught to dance?",
-   "C": "She was taught to dance by who?",
-   "D": "Spelling Test (Question Nos. 68-70) : Choose the correctly spelt word :"
+   "A": "Who was she taught to dance?",
+   "B": "By whom was she taught to dance?",
+   "C": "By whom she was taught to dance?",
+   "D": "She was taught to dance by who?"
   },
   "answer": "B",
   "answer_text": null,
@@ -1984,11 +1979,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "match_unverified"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-APDCL-Assistant-Manager-2023-Asst-Mana-APDCL-GS-06-2023/q067.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -2027,12 +2020,12 @@
   "paper": "Asst-Mana-APDCL-GS-06-2023",
   "q_no": 70,
   "context": null,
-  "question": "",
+  "question": "Spelling Test (Question Nos. 68-70): Choose the correctly spelt word :",
   "options": {
    "A": "Tatitive",
    "B": "Tentitive",
    "C": "Tentaitive",
-   "D": "Tentative Spot the grammatical errors in the given sentences (Question Nos. 71-76) : Ad"
+   "D": "Tentative"
   },
   "answer": "D",
   "answer_text": null,
@@ -2046,12 +2039,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "question_short"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-APDCL-Assistant-Manager-2023-Asst-Mana-APDCL-GS-06-2023/q070.webp",
-   "images/APSC-APDCL-Assistant-Manager-2023-Asst-Mana-APDCL-GS-06-2023/q070-1.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -2061,8 +2051,13 @@
   "paper": "Asst-Mana-APDCL-GS-06-2023",
   "q_no": 71,
   "context": null,
-  "question": "They spent the whole night\n(A) : (B)",
-  "options": {},
+  "question": "They spent the whole night fighting against the fire.",
+  "options": {
+   "A": "They spent",
+   "B": "the whole night",
+   "C": "fighting against",
+   "D": "the fire."
+  },
   "answer": "C",
   "answer_text": null,
   "answer_note": null,
@@ -2075,11 +2070,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-APDCL-Assistant-Manager-2023-Asst-Mana-APDCL-GS-06-2023/q071.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -2117,8 +2110,13 @@
   "paper": "Asst-Mana-APDCL-GS-06-2023",
   "q_no": 73,
   "context": null,
-  "question": "At a time which most firms\n(A) to raise money, we succeeded\n(C)",
-  "options": {},
+  "question": "At a time which most firms were finding it difficult to raise money, we succeeded in raising the necessary funds.",
+  "options": {
+   "A": "At a time which most firms",
+   "B": "were finding it difficult",
+   "C": "to raise money, we succeeded",
+   "D": "in raising the necessary funds."
+  },
   "answer": "A",
   "answer_text": null,
   "answer_note": null,
@@ -2131,11 +2129,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-APDCL-Assistant-Manager-2023-Asst-Mana-APDCL-GS-06-2023/q073.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -2145,8 +2141,13 @@
   "paper": "Asst-Mana-APDCL-GS-06-2023",
   "q_no": 74,
   "context": null,
-  "question": "He sent me twenty invites\n(A)",
-  "options": {},
+  "question": "He sent me twenty invites in the last six months, until I agreed to come.",
+  "options": {
+   "A": "He sent me twenty invites",
+   "B": "in the last six months,",
+   "C": "until I agreed to come.",
+   "D": "No error"
+  },
   "answer": "A",
   "answer_text": null,
   "answer_note": null,
@@ -2159,11 +2160,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-APDCL-Assistant-Manager-2023-Asst-Mana-APDCL-GS-06-2023/q074.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -2259,11 +2258,11 @@
   "paper": "Asst-Mana-APDCL-GS-06-2023",
   "q_no": 78,
   "context": null,
-  "question": "",
+  "question": "Passage Completion (Question Nos. 77-84): Choose the word that fits blank (78) in the passage: Anyone studying the culture of India needs to study India's oral traditions of which (77) ____ is an important part. Folklore pervades (78) ____ and families in communities as the symbolic language of the (79) ____ parts of the people. Wherever people live, folklore (80) ____; new jokes, proverbs, rhymes, tales and songs (81) ____ in the oral tradition. Verbal folklore has specific (82) ____ such as proverbs, riddles, tales, songs, etc. On the other hand, non-verbal modes (83) ____ dances, games, floor or wall designs, etc. Every kind of Indian cultural (84) ____ is indebted to oral traditions.",
   "options": {
    "A": "childhood",
    "B": "infancy",
-   "C": "playgrounds 183d",
+   "C": "playgrounds",
    "D": "nurseries"
   },
   "answer": "A",
@@ -2278,11 +2277,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "question_short"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-APDCL-Assistant-Manager-2023-Asst-Mana-APDCL-GS-06-2023/q078.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -2292,7 +2289,7 @@
   "paper": "Asst-Mana-APDCL-GS-06-2023",
   "q_no": 79,
   "context": null,
-  "question": "",
+  "question": "Passage Completion (Question Nos. 77-84): Choose the word that fits blank (79) in the passage: Anyone studying the culture of India needs to study India's oral traditions of which (77) ____ is an important part. Folklore pervades (78) ____ and families in communities as the symbolic language of the (79) ____ parts of the people. Wherever people live, folklore (80) ____; new jokes, proverbs, rhymes, tales and songs (81) ____ in the oral tradition. Verbal folklore has specific (82) ____ such as proverbs, riddles, tales, songs, etc. On the other hand, non-verbal modes (83) ____ dances, games, floor or wall designs, etc. Every kind of Indian cultural (84) ____ is indebted to oral traditions.",
   "options": {
    "A": "non-literate",
    "B": "primitive",
@@ -2311,11 +2308,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "question_short"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-APDCL-Assistant-Manager-2023-Asst-Mana-APDCL-GS-06-2023/q079.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -2325,7 +2320,7 @@
   "paper": "Asst-Mana-APDCL-GS-06-2023",
   "q_no": 80,
   "context": null,
-  "question": "",
+  "question": "Passage Completion (Question Nos. 77-84): Choose the word that fits blank (80) in the passage: Anyone studying the culture of India needs to study India's oral traditions of which (77) ____ is an important part. Folklore pervades (78) ____ and families in communities as the symbolic language of the (79) ____ parts of the people. Wherever people live, folklore (80) ____; new jokes, proverbs, rhymes, tales and songs (81) ____ in the oral tradition. Verbal folklore has specific (82) ____ such as proverbs, riddles, tales, songs, etc. On the other hand, non-verbal modes (83) ____ dances, games, floor or wall designs, etc. Every kind of Indian cultural (84) ____ is indebted to oral traditions.",
   "options": {
    "A": "grows",
    "B": "exists",
@@ -2344,11 +2339,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "question_short"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-APDCL-Assistant-Manager-2023-Asst-Mana-APDCL-GS-06-2023/q080.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -2358,7 +2351,7 @@
   "paper": "Asst-Mana-APDCL-GS-06-2023",
   "q_no": 81,
   "context": null,
-  "question": "",
+  "question": "Passage Completion (Question Nos. 77-84): Choose the word that fits blank (81) in the passage: Anyone studying the culture of India needs to study India's oral traditions of which (77) ____ is an important part. Folklore pervades (78) ____ and families in communities as the symbolic language of the (79) ____ parts of the people. Wherever people live, folklore (80) ____; new jokes, proverbs, rhymes, tales and songs (81) ____ in the oral tradition. Verbal folklore has specific (82) ____ such as proverbs, riddles, tales, songs, etc. On the other hand, non-verbal modes (83) ____ dances, games, floor or wall designs, etc. Every kind of Indian cultural (84) ____ is indebted to oral traditions.",
   "options": {
    "A": "spread",
    "B": "grow",
@@ -2377,11 +2370,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "question_short"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-APDCL-Assistant-Manager-2023-Asst-Mana-APDCL-GS-06-2023/q081.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -2391,7 +2382,7 @@
   "paper": "Asst-Mana-APDCL-GS-06-2023",
   "q_no": 82,
   "context": null,
-  "question": "",
+  "question": "Passage Completion (Question Nos. 77-84): Choose the word that fits blank (82) in the passage: Anyone studying the culture of India needs to study India's oral traditions of which (77) ____ is an important part. Folklore pervades (78) ____ and families in communities as the symbolic language of the (79) ____ parts of the people. Wherever people live, folklore (80) ____; new jokes, proverbs, rhymes, tales and songs (81) ____ in the oral tradition. Verbal folklore has specific (82) ____ such as proverbs, riddles, tales, songs, etc. On the other hand, non-verbal modes (83) ____ dances, games, floor or wall designs, etc. Every kind of Indian cultural (84) ____ is indebted to oral traditions.",
   "options": {
    "A": "ideas",
    "B": "genres",
@@ -2410,11 +2401,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "question_short"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-APDCL-Assistant-Manager-2023-Asst-Mana-APDCL-GS-06-2023/q082.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -2656,12 +2645,12 @@
   "paper": "Asst-Mana-APDCL-GS-06-2023",
   "q_no": 92,
   "context": null,
-  "question": "Divide and rule has always been the motto\nQ. by consensus\nR. who never govern\nS. of imperial rulers",
+  "question": "Divide and rule has always been\nP. the motto\nQ. by consensus\nR. who never govern\nS. of imperial rulers",
   "options": {
    "A": "PSRQ",
-   "B": "SPQR )SRQP",
-   "C": "PQRS",
-   "D": "Transformation (Question Nos. 93-96) : Choose the correct alternative from the four choices given against each question :"
+   "B": "SPQR",
+   "C": "SRQP",
+   "D": "PQRS"
   },
   "answer": "A",
   "answer_text": null,
@@ -2675,12 +2664,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "match_unverified"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-APDCL-Assistant-Manager-2023-Asst-Mana-APDCL-GS-06-2023/q092.webp",
-   "images/APSC-APDCL-Assistant-Manager-2023-Asst-Mana-APDCL-GS-06-2023/q092-1.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {

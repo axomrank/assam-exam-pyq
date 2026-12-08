@@ -454,12 +454,12 @@
   "paper": "AE-Mecha-WRD-GS-GE-Paper-II-15-2025",
   "q_no": 16,
   "context": null,
-  "question": "The world's first institute for\nresearch on tea was established in\nJorhat Sibsagar\nGolaghat Dibrugarh",
+  "question": "The world's first institute for research on tea was established in",
   "options": {
-   "A": "",
-   "B": "",
-   "C": "",
-   "D": ""
+   "A": "Jorhat",
+   "B": "Sibsagar",
+   "C": "Golaghat",
+   "D": "Dibrugarh"
   },
   "answer": "A",
   "answer_text": null,
@@ -473,12 +473,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete",
-   "options_repeat"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-AE-WRD-Mechanical-2025-AE-Mecha-WRD-GS-GE-Paper-II-15-2025/q016.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -693,8 +690,13 @@
   "paper": "AE-Mecha-WRD-GS-GE-Paper-II-15-2025",
   "q_no": 24,
   "context": null,
-  "question": "'Du Aspa, Sih Aspa' was introduced by\n(A) Jahangir (B) Shah Jahan Akbar ()Aurangzeb",
-  "options": {},
+  "question": "'Du Aspa, Sih Aspa' was introduced by",
+  "options": {
+   "A": "Jahangir",
+   "B": "Shah Jahan",
+   "C": "Akbar",
+   "D": "Aurangzeb"
+  },
   "answer": "A",
   "answer_text": null,
   "answer_note": null,
@@ -707,11 +709,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-AE-WRD-Mechanical-2025-AE-Mecha-WRD-GS-GE-Paper-II-15-2025/q024.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -895,8 +895,13 @@
   "paper": "AE-Mecha-WRD-GS-GE-Paper-II-15-2025",
   "q_no": 31,
   "context": null,
-  "question": "The best known musical work of Raja Man Singh of Gwalior was ()Sangitasiromoni Baburnama )Man Kautuhal",
-  "options": {},
+  "question": "The best known musical work of Raja Man Singh of Gwalior was",
+  "options": {
+   "A": "Sangitasiromoni",
+   "B": "Baburnama",
+   "C": "Man Kautuhal",
+   "D": "Fatwa-e-Alamgiri"
+  },
   "answer": "C",
   "answer_text": null,
   "answer_note": null,
@@ -909,11 +914,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-AE-WRD-Mechanical-2025-AE-Mecha-WRD-GS-GE-Paper-II-15-2025/q031.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -1889,8 +1892,13 @@
   "paper": "AE-Mecha-WRD-GS-GE-Paper-II-15-2025",
   "q_no": 66,
   "context": null,
-  "question": "The game of Sagol Kangjei originated in\n) Tripura Mizoram\nManipur Nagaland",
-  "options": {},
+  "question": "The game of Sagol Kangjei originated in",
+  "options": {
+   "A": "Tripura",
+   "B": "Mizoram",
+   "C": "Manipur",
+   "D": "Nagaland"
+  },
   "answer": "C",
   "answer_text": null,
   "answer_note": null,
@@ -1903,11 +1911,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-AE-WRD-Mechanical-2025-AE-Mecha-WRD-GS-GE-Paper-II-15-2025/q066.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -1975,12 +1981,12 @@
   "paper": "AE-Mecha-WRD-GS-GE-Paper-II-15-2025",
   "q_no": 69,
   "context": null,
-  "question": "As of July 2025, the Indian\nConstitution has been amended by\nhow many times?",
+  "question": "As of July 2025, the Indian Constitution has been amended by how many times?",
   "options": {
    "A": "104 times",
    "B": "106 times",
    "C": "101 times",
-   "D": "96 times EAM/DWR/II/25/11/43-A 11"
+   "D": "96 times"
   },
   "answer": "B",
   "answer_text": null,
@@ -1994,11 +2000,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "match_unverified"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-AE-WRD-Mechanical-2025-AE-Mecha-WRD-GS-GE-Paper-II-15-2025/q069.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -2677,8 +2681,13 @@
   "paper": "AE-Mecha-WRD-GS-GE-Paper-II-15-2025",
   "q_no": 93,
   "context": null,
-  "question": "Assam has numbers of Wildlife Sanctuaries and numbers of National Parks as of August, 2025.\n(A) 18, 3 20, 3 ) 17, 8 (D) 18, 2",
-  "options": {},
+  "question": "Assam has ____ numbers of Wildlife Sanctuaries and ____ numbers of National Parks as of August, 2025.",
+  "options": {
+   "A": "18, 3",
+   "B": "20, 3",
+   "C": "17, 8",
+   "D": "18, 2"
+  },
   "answer": "C",
   "answer_text": null,
   "answer_note": null,
@@ -2691,11 +2700,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-AE-WRD-Mechanical-2025-AE-Mecha-WRD-GS-GE-Paper-II-15-2025/q093.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -2879,12 +2886,12 @@
   "paper": "AE-Mecha-WRD-GS-GE-Paper-II-15-2025",
   "q_no": 100,
   "context": null,
-  "question": "At COP26 India's decarbonization target includes\n(A) decarbonizing energy to 50% and achieving 500 GW of fossil fuel-free generating capacity by 2030",
+  "question": "At COP26 India's decarbonization target includes",
   "options": {
-   "A": "decarbonizing energy to 50% and achieving 700 GW of fossil fuel-free generating capacity by 2050",
-   "B": "decarbonizing energy to 80% and achieving 500 GW of fossil fuel-free generating capacity by 2030",
-   "C": "decarbonizing energy to 60% and achieving 700 GW of fossil fuel-free generating capacity by 2050",
-   "D": "EAM/DWR/II/25/11/43-A 16 26T-500×4"
+   "A": "decarbonizing energy to 50% and achieving 500 GW of fossil fuel-free generating capacity by 2030",
+   "B": "decarbonizing energy to 50% and achieving 700 GW of fossil fuel-free generating capacity by 2050",
+   "C": "decarbonizing energy to 80% and achieving 500 GW of fossil fuel-free generating capacity by 2030",
+   "D": "decarbonizing energy to 60% and achieving 700 GW of fossil fuel-free generating capacity by 2050"
   },
   "answer": "A",
   "answer_text": null,
@@ -2898,12 +2905,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "match_unverified"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-AE-WRD-Mechanical-2025-AE-Mecha-WRD-GS-GE-Paper-II-15-2025/q100.webp",
-   "images/APSC-AE-WRD-Mechanical-2025-AE-Mecha-WRD-GS-GE-Paper-II-15-2025/q100-1.webp"
-  ],
+  "images": [],
   "in_site": true
  }
 ]

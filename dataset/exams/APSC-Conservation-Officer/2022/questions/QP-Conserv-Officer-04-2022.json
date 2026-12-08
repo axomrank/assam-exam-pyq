@@ -2627,7 +2627,7 @@
   "options": {
    "A": "West Bengal",
    "B": "Bihar",
-   "C": "CAssam",
+   "C": "Assam",
    "D": "Tripura"
   },
   "answer": "C",
@@ -2681,8 +2681,13 @@
   "paper": "QP-Conserv-Officer-04-2022",
   "q_no": 93,
   "context": null,
-  "question": "In January 2023, the Government of India has decided to nominate the Royal Burial sites on Moidams of Charaideo for the UNESCO World Heritage Status recognition in the cultural category. How many Moidams are located in Charaideo for recognition as a World Heritage Site?\n(A) 75\n(B) 90\n(C) 126",
-  "options": {},
+  "question": "In January 2023, the Government of India has decided to nominate the Royal Burial sites on Moidams of Charaideo for the UNESCO World Heritage Status recognition in the cultural category. How many Moidams are located in Charaideo for recognition as a World Heritage Site?",
+  "options": {
+   "A": "75",
+   "B": "90",
+   "C": "126",
+   "D": "219"
+  },
   "answer": "B",
   "answer_text": null,
   "answer_note": null,
@@ -2695,11 +2700,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-Conservation-Officer-2022-QP-Conserv-Officer-04-2022/q093.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -2859,7 +2862,7 @@
    "A": "Gujarat",
    "B": "Uttarakhand",
    "C": "Haryana",
-   "D": "DBihar"
+   "D": "Bihar"
   },
   "answer": "A",
   "answer_text": null,
@@ -2883,12 +2886,12 @@
   "paper": "QP-Conserv-Officer-04-2022",
   "q_no": 100,
   "context": null,
-  "question": "Consider the following facts about the eminent poet and Jnanpith awardee Nilmani Phukan who passed away on 19th January, 2023:\nI. Nilmani Phukan is the third Assamese to be awarded with the Jnanpith Award.\nII. He was conferred with the Sahitya Akademi Award in Assamese in 1981 for his poetry collection, Kavita.\nIII. He was conferred with the Padma Shri by the Government of India in 1990.\nIV. He was popularly known as Bagmibor'.\nWhich of the above fact/facts is/are not correct?",
+  "question": "Consider the following facts about the eminent poet and Jnanpith awardee Nilmani Phukan who passed away on 19th January, 2023 :\nI. Nilmani Phukan is the third Assamese to be awarded with the Jnanpith Award.\nII. He was conferred with the Sahitya Akademi Award in Assamese in 1981 for his poetry collection, Kavita.\nIII. He was conferred with the Padma Shri by the Government of India in 1990.\nIV. He was popularly known as 'Bagmibor'.\nWhich of the above fact/facts is/are not correct?",
   "options": {
    "A": "III and IV are not correct",
    "B": "III is not correct",
-   "C": "I and III are not correct IV is not correct",
-   "D": "COF/ITFCD/I/23/99-A 16 T23—25×4"
+   "C": "I and III are not correct",
+   "D": "IV is not correct"
   },
   "answer": "D",
   "answer_text": null,
@@ -2902,12 +2905,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "match_unverified"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-Conservation-Officer-2022-QP-Conserv-Officer-04-2022/q100.webp",
-   "images/APSC-Conservation-Officer-2022-QP-Conserv-Officer-04-2022/q100-1.webp"
-  ],
+  "images": [],
   "in_site": true
  }
 ]

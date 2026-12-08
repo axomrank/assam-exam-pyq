@@ -1505,8 +1505,13 @@
   "paper": "Exam-Paper-ADO-Agri-ADVT-09-25",
   "q_no": 53,
   "context": null,
-  "question": "Which of the following is a C4 type of plant? ) Rice Wheat\nC) Soybean Maize",
-  "options": {},
+  "question": "Which of the following is a C4 type of plant?",
+  "options": {
+   "A": "Rice",
+   "B": "Wheat",
+   "C": "Soybean",
+   "D": "Maize"
+  },
   "answer": "D",
   "answer_text": null,
   "answer_note": null,
@@ -1519,11 +1524,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-Agricultural-Development-Officer-2025-Exam-Paper-ADO-Agri-ADVT-09-25/q053.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -1707,8 +1710,13 @@
   "paper": "Exam-Paper-ADO-Agri-ADVT-09-25",
   "q_no": 60,
   "context": null,
-  "question": "Foot-and-mouth disease is caused by bacteria ( fungi virus parasite",
-  "options": {},
+  "question": "Foot-and-mouth disease is caused by",
+  "options": {
+   "A": "bacteria",
+   "B": "fungi",
+   "C": "virus",
+   "D": "parasite"
+  },
   "answer": "C",
   "answer_text": null,
   "answer_note": null,
@@ -1721,11 +1729,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-Agricultural-Development-Officer-2025-Exam-Paper-ADO-Agri-ADVT-09-25/q060.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -2261,10 +2267,10 @@
   "context": null,
   "question": "Free-living nitrogen-fixing bacteria is",
   "options": {
-   "A": "AAzospirillum",
+   "A": "Azospirillum",
    "B": "Azotobacter",
    "C": "VAM",
-   "D": "DAzolla"
+   "D": "Azolla"
   },
   "answer": "B",
   "answer_text": null,
@@ -2322,7 +2328,7 @@
    "A": "To make plants more resistant to herbicides",
    "B": "To improve plant growth and development",
    "C": "To produce specific proteins for pharmaceutical use",
-   "D": "DAll of the above"
+   "D": "All of the above"
   },
   "answer": "D",
   "answer_text": null,
@@ -2723,12 +2729,12 @@
   "paper": "Exam-Paper-ADO-Agri-ADVT-09-25",
   "q_no": 95,
   "context": null,
-  "question": "Which of the following plant diseases are caused by fungal pathogen?\n1. Black heart of potato\n2. Clubroot of cabbage\n3. Sheath blight of rice\n4. Rice tungro\nSelect the correct answer using the\ncodes given below.\n(1 and 2 only\n(2 and 3 only\n2 and 4\n(D1, 2 and 3\n96. Which of the following statements are true for soil organic matter?\n1. The maintenance of optimum soil organic matter is of great practical importance as crop productivity is largely governed by the organic matter content of soil.\n2. The soil organic matter content is mostly influenced by quantity rather than source and method of application.\n3. The content and functions of organic matter are promoted by favourable soil conditions.\n4. The burning of crop residues increases organic matter content in soil.\nSelect the correct answer using the\ncodes given below.",
+  "question": "Which of the following plant diseases are caused by fungal pathogen?\n1. Black heart of potato\n2. Clubroot of cabbage\n3. Sheath blight of rice\n4. Rice tungro\nSelect the correct answer using the codes given below.",
   "options": {
    "A": "1 and 2 only",
-   "B": "1 and 3 only",
-   "C": "1 and 4",
-   "D": "D1, 2 and 3"
+   "B": "2 and 3 only",
+   "C": "2 and 4",
+   "D": "1, 2 and 3"
   },
   "answer": "B",
   "answer_text": null,
@@ -2742,11 +2748,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "match_unverified"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-Agricultural-Development-Officer-2025-Exam-Paper-ADO-Agri-ADVT-09-25/q095.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -2872,12 +2876,12 @@
   "paper": "Exam-Paper-ADO-Agri-ADVT-09-25",
   "q_no": 100,
   "context": null,
-  "question": "In photosynthesis, the phase of light reaction accomplishes\n1. photolysis of water\n2. evolution of oxygen\n3. production of energy-rich compounds\n4. reduction of carbon dioxide\nSelect the correct answer using the\ncodes given below.",
+  "question": "In photosynthesis, the phase of light reaction accomplishes\n1. photolysis of water\n2. evolution of oxygen\n3. production of energy-rich compounds\n4. reduction of carbon dioxide\nSelect the correct answer using the codes given below.",
   "options": {
    "A": "1 and 3 only",
-   "B": "1, 2 and 3 2, 3 and 4",
-   "C": "1, 2 and 4",
-   "D": "DAO/AG/II/25/7/12-A 16 26T-460×4"
+   "B": "1, 2 and 3",
+   "C": "2, 3 and 4",
+   "D": "1, 2 and 4"
   },
   "answer": "B",
   "answer_text": null,
@@ -2891,12 +2895,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "match_unverified"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-Agricultural-Development-Officer-2025-Exam-Paper-ADO-Agri-ADVT-09-25/q100.webp",
-   "images/APSC-Agricultural-Development-Officer-2025-Exam-Paper-ADO-Agri-ADVT-09-25/q100-1.webp"
-  ],
+  "images": [],
   "in_site": true
  }
 ]

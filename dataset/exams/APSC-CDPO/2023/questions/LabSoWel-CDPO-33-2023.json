@@ -810,11 +810,10 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "possibly_merged"
+   "possibly_merged",
+   "reocr"
   ],
-  "images": [
-   "images/APSC-CDPO-2023-LabSoWel-CDPO-33-2023/q028.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -2044,8 +2043,13 @@
   "paper": "LabSoWel-CDPO-33-2023",
   "q_no": 71,
   "context": null,
-  "question": "The occupier has obligation of maintaining an ambulance room where more than workers are working in a factory, as per the Factories Act, 1948.\n(A) 100\n(B) 50\nC) 1000",
-  "options": {},
+  "question": "The occupier has obligation of maintaining an ambulance room where more than workers are working in a factory, as per the Factories Act, 1948.",
+  "options": {
+   "A": "100",
+   "B": "50",
+   "C": "1000",
+   "D": "500"
+  },
   "answer": "D",
   "answer_text": null,
   "answer_note": null,
@@ -2058,11 +2062,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-CDPO-2023-LabSoWel-CDPO-33-2023/q071.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -2072,8 +2074,13 @@
   "paper": "LabSoWel-CDPO-33-2023",
   "q_no": 72,
   "context": null,
-  "question": "The canteen should be maintained and provided by the occupier to workers if their numbers exceed under the Factories act, 1948.\n(A) 5000\n(B) 250\n(C) 1000",
-  "options": {},
+  "question": "The canteen should be maintained and provided by the occupier to workers if their numbers exceed _____ under the Factories act, 1948.",
+  "options": {
+   "A": "5000",
+   "B": "250",
+   "C": "1000",
+   "D": "100"
+  },
   "answer": "B",
   "answer_text": null,
   "answer_note": null,
@@ -2086,11 +2093,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-CDPO-2023-LabSoWel-CDPO-33-2023/q072.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -2883,8 +2888,13 @@
   "paper": "LabSoWel-CDPO-33-2023",
   "q_no": 100,
   "context": null,
-  "question": "The Employees' Provident Fund Organization (EPFO) announced the interest rate for the Financial Year 2023-24 for provident fund deposits as\n(A) 8·15%\n8·10%\n8·25%\nD8·50%\nLSW/OPDC/24/15-A 16 T25-25×4",
-  "options": {},
+  "question": "The Employees' Provident Fund Organization (EPFO) announced the interest rate for the Financial Year 2023-24 for provident fund deposits as",
+  "options": {
+   "A": "8.15%",
+   "B": "8.10%",
+   "C": "8.25%",
+   "D": "8.50%"
+  },
   "answer": "C",
   "answer_text": null,
   "answer_note": null,
@@ -2897,12 +2907,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-CDPO-2023-LabSoWel-CDPO-33-2023/q100.webp",
-   "images/APSC-CDPO-2023-LabSoWel-CDPO-33-2023/q100-1.webp"
-  ],
+  "images": [],
   "in_site": true
  }
 ]

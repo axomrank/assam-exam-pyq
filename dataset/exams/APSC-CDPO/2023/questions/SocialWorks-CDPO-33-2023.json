@@ -1172,7 +1172,7 @@
   "paper": "SocialWorks-CDPO-33-2023",
   "q_no": 41,
   "context": null,
-  "question": "Match the following Government schemes with their respective domains and sectors : List—I List—II (DAY-NRLM (i) Rural Employment\n(b) DDU-GKY iiDigital Literacy\nc) MGNREGA (ii) Skill Development\n(d) PMGDISHA (iv) Sustainable Livelihood\nSelect the correct answer using the\ncodes given below.",
+  "question": "Match the following Government schemes with their respective domains and sectors :\nList-I:\n  a. DAY-NRLM\n  b. DDU-GKY\n  c. MGNREGA\n  d. PMGDISHA\nList-II:\n  i. Rural Employment\n  ii. Digital Literacy\n  iii. Skill Development\n  iv. Sustainable Livelihood\nSelect the correct answer using the codes given below.",
   "options": {
    "A": "a-iv, b-iii, c-i, d-ii",
    "B": "a-iii, b-iv, c-i, d-ii",
@@ -1191,11 +1191,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "match_unverified"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-CDPO-2023-SocialWorks-CDPO-33-2023/q041.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -2887,12 +2885,12 @@
   "paper": "SocialWorks-CDPO-33-2023",
   "q_no": 100,
   "context": null,
-  "question": "Which institute publishes the journal, Perspectives in Social Work?\n(A) Tata Institute of Social Sciences",
+  "question": "Which institute publishes the journal, Perspectives in Social Work?",
   "options": {
-   "A": "College of Social Work, Nirmala Niketan",
-   "B": "Department of Social Work, Visva Bharati",
-   "C": "Indore School of Social Work SOW/OPDC/24/18-A 15 [ P.T.O.",
-   "D": "SOW/OPDC/24/18-A 16 T25-365×4"
+   "A": "Tata Institute of Social Sciences",
+   "B": "College of Social Work, Nirmala Niketan",
+   "C": "Department of Social Work, Visva Bharati",
+   "D": "Indore School of Social Work"
   },
   "answer": "B",
   "answer_text": null,
@@ -2906,13 +2904,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "match_unverified"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-CDPO-2023-SocialWorks-CDPO-33-2023/q100.webp",
-   "images/APSC-CDPO-2023-SocialWorks-CDPO-33-2023/q100-1.webp",
-   "images/APSC-CDPO-2023-SocialWorks-CDPO-33-2023/q100-2.webp"
-  ],
+  "images": [],
   "in_site": true
  }
 ]

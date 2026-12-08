@@ -1224,8 +1224,13 @@
   "paper": "Bio-GS-JSO-26-2023",
   "q_no": 44,
   "context": null,
-  "question": "How many numbers of chromosome pairs are present in man?\n(A) 46",
-  "options": {},
+  "question": "How many numbers of chromosome pairs are present in man?",
+  "options": {
+   "A": "46",
+   "B": "23",
+   "C": "36",
+   "D": "32"
+  },
   "answer": "B",
   "answer_text": null,
   "answer_note": null,
@@ -1238,11 +1243,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-Forensic-Scientific-Officer-2023-Bio-GS-JSO-26-2023/q044.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -2827,7 +2830,7 @@
    "A": "Hydroplane",
    "B": "Revert",
    "C": "Transition",
-   "D": "DHover"
+   "D": "Hover"
   },
   "answer": "D",
   "answer_text": null,
@@ -2851,12 +2854,12 @@
   "paper": "Bio-GS-JSO-26-2023",
   "q_no": 100,
   "context": null,
-  "question": "Choose the correct spelling for the\nmissing word in the following\nsentence :\nThe first time Wendy drove her new\ncar into town, all of her friends were",
+  "question": "Choose the correct spelling for the missing word in the following sentence :\nThe first time Wendy drove her new car into town, all of her friends were ____.",
   "options": {
    "A": "jellous",
    "B": "jealous",
    "C": "jealuse",
-   "D": "jeolous SEAL JSOMFL/BIOL/24/61-A 16 24T-195×4"
+   "D": "jeolous"
   },
   "answer": "B",
   "answer_text": null,
@@ -2870,12 +2873,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "match_unverified"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-Forensic-Scientific-Officer-2023-Bio-GS-JSO-26-2023/q100.webp",
-   "images/APSC-Forensic-Scientific-Officer-2023-Bio-GS-JSO-26-2023/q100-1.webp"
-  ],
+  "images": [],
   "in_site": true
  }
 ]

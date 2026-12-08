@@ -64,12 +64,12 @@
   "paper": "Paper",
   "q_no": 10,
   "context": null,
-  "question": "(D) Rule\nPavement, roadway, concrete",
+  "question": "Pavement, roadway, concrete",
   "options": {
    "A": "Street",
    "B": "Beach",
    "C": "Park",
-   "D": "Border Each of the following questions consists of a word printed in capital letters, followed by four words or phrases. Select the word or phrase that is most closely opposite in meaning to the capitalized word."
+   "D": "Border"
   },
   "answer": "A",
   "answer_text": null,
@@ -83,11 +83,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "possibly_merged"
+   "reocr"
   ],
-  "images": [
-   "images/Gauhati-High-Court-JAA-2023-Paper/q010.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -97,7 +95,7 @@
   "paper": "Paper",
   "q_no": 11,
   "context": null,
-  "question": "AMORTISE",
+  "question": "Select the word or phrase that is most closely opposite in meaning to the capitalized word: AMORTISE",
   "options": {
    "A": "Loosen",
    "B": "Denounce",
@@ -116,11 +114,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "question_short"
+   "reocr"
   ],
-  "images": [
-   "images/Gauhati-High-Court-JAA-2023-Paper/q011.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -163,11 +159,11 @@
   "paper": "Paper",
   "q_no": 13,
   "context": null,
-  "question": "UNALLOYED",
+  "question": "Select the word or phrase that is most closely opposite in meaning to the capitalized word: UNALLOYED",
   "options": {
    "A": "Destabilized",
    "B": "Unregulated",
-   "C": "(i)() Assimilated dal 24",
+   "C": "Assimilated",
    "D": "Adulterated"
   },
   "answer": "D",
@@ -182,11 +178,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "question_short"
+   "reocr"
   ],
-  "images": [
-   "images/Gauhati-High-Court-JAA-2023-Paper/q013.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -196,7 +190,7 @@
   "paper": "Paper",
   "q_no": 14,
   "context": null,
-  "question": "MINATORY",
+  "question": "Select the word or phrase that is most closely opposite in meaning to the capitalized word: MINATORY",
   "options": {
    "A": "Reassuring",
    "B": "Genuine",
@@ -215,11 +209,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "question_short"
+   "reocr"
   ],
-  "images": [
-   "images/Gauhati-High-Court-JAA-2023-Paper/q014.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -229,12 +221,12 @@
   "paper": "Paper",
   "q_no": 15,
   "context": null,
-  "question": "EPICURE",
+  "question": "Select the word or phrase that is most closely opposite in meaning to the capitalized word: EPICURE",
   "options": {
    "A": "A person ignorant about art.",
    "B": "A person dedicated to a cause.",
    "C": "A person motivated by greed.",
-   "D": "A person indifferent to food. In the following questions a word is given in capital letters followed by four alternative words, marked a-d. You have to select a word that is opposite in meaning to the word given in capital letters:"
+   "D": "A person indifferent to food."
   },
   "answer": "D",
   "answer_text": null,
@@ -248,12 +240,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "possibly_merged",
-   "question_short"
+   "reocr"
   ],
-  "images": [
-   "images/Gauhati-High-Court-JAA-2023-Paper/q015.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -295,7 +284,7 @@
   "paper": "Paper",
   "q_no": 17,
   "context": null,
-  "question": "IMPLICATE",
+  "question": "Select the word or phrase that is most closely opposite in meaning to the capitalized word: IMPLICATE",
   "options": {
    "A": "Involve",
    "B": "Exonerate",
@@ -314,11 +303,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "question_short"
+   "reocr"
   ],
-  "images": [
-   "images/Gauhati-High-Court-JAA-2023-Paper/q017.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -328,17 +315,17 @@
   "paper": "Paper",
   "q_no": 18,
   "context": null,
-  "question": "AMICABLE\nDangerous\nCriminal\nUnfriendly",
+  "question": "Select the word or phrase that is most closely opposite in meaning to the capitalized word: AMICABLE",
   "options": {
-   "A": "",
-   "B": "",
-   "C": "",
-   "D": ""
+   "A": "Dangerous",
+   "B": "Criminal",
+   "C": "Unfriendly",
+   "D": "Compensatory"
   },
-  "answer": null,
+  "answer": "C",
   "answer_text": null,
   "answer_note": null,
-  "answer_source": null,
+  "answer_source": "ai_answer",
   "has_visual": false,
   "text_source": "ocr",
   "page": 4,
@@ -347,12 +334,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete",
-   "options_repeat"
+   "reocr"
   ],
-  "images": [
-   "images/Gauhati-High-Court-JAA-2023-Paper/q018.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -730,17 +714,17 @@
   "paper": "Paper",
   "q_no": 31,
   "context": null,
-  "question": "The so-called civilized humanracehas...and ill-treated small and large\nAbused......supremacy\nMisu.......power\nCruelty.......altruism",
+  "question": "Pick out the most effective pair of words from the given pair to make the sentences meaningfully complete. The so-called civilized human race has.............and ill-treated small and large animals in an attempt to prove its..............",
   "options": {
-   "A": "",
-   "B": "",
-   "C": "",
-   "D": ""
+   "A": "Abused........supremacy",
+   "B": "Misuse..........power",
+   "C": "Cruelty..........altruism",
+   "D": "Advocated.........worthlessness"
   },
-  "answer": null,
+  "answer": "A",
   "answer_text": null,
   "answer_note": null,
-  "answer_source": null,
+  "answer_source": "ai_answer",
   "has_visual": false,
   "text_source": "ocr",
   "page": 5,
@@ -749,12 +733,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete",
-   "options_repeat"
+   "reocr"
   ],
-  "images": [
-   "images/Gauhati-High-Court-JAA-2023-Paper/q031.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -764,17 +745,17 @@
   "paper": "Paper",
   "q_no": 32,
   "context": null,
-  "question": "Advocated.......worthlessness\nWith large classes,it is difficult for teachers to...….regularessay type questions\nfor homework because.….…long answers wouldtaketoo much time.\n(Consider..…..writing\nEvaluate..…….marking\nRevalue....concise",
+  "question": "Pick out the most effective pair of words from the given pair to make the sentences meaningfully complete. With large classes, it is difficult for teachers to.........regular essay type questions for homework because............long answers would take too much time.",
   "options": {
-   "A": "",
-   "B": "",
-   "C": "",
-   "D": ""
+   "A": "Consider.......writing",
+   "B": "Evaluate.......marking",
+   "C": "Revalue........concise",
+   "D": "Pursue..........feeling"
   },
-  "answer": null,
+  "answer": "B",
   "answer_text": null,
   "answer_note": null,
-  "answer_source": null,
+  "answer_source": "ai_answer",
   "has_visual": false,
   "text_source": "ocr",
   "page": 5,
@@ -783,12 +764,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete",
-   "options_repeat"
+   "reocr"
   ],
-  "images": [
-   "images/Gauhati-High-Court-JAA-2023-Paper/q032.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -798,17 +776,17 @@
   "paper": "Paper",
   "q_no": 33,
   "context": null,
-  "question": "Pursu.......feeling\nIndia's.....over the past half century since independence has been unique\nand........in m...ways.\nThinkin...feeling\nVictor........celebrating\nRegress.......praiseworthy",
+  "question": "Pick out the most effective pair of words from the given pair to make the sentences meaningfully complete. India's............over the past half century since independence has been unique and..............in many ways.",
   "options": {
-   "A": "",
-   "B": "",
-   "C": "",
-   "D": ""
+   "A": "Thinking.......feeling",
+   "B": "Victory.........celebrating",
+   "C": "Regress.........praiseworthy",
+   "D": "Development....commendable"
   },
-  "answer": null,
+  "answer": "D",
   "answer_text": null,
   "answer_note": null,
-  "answer_source": null,
+  "answer_source": "ai_answer",
   "has_visual": false,
   "text_source": "ocr",
   "page": 5,
@@ -817,12 +795,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete",
-   "options_repeat"
+   "reocr"
   ],
-  "images": [
-   "images/Gauhati-High-Court-JAA-2023-Paper/q033.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -861,17 +836,17 @@
   "paper": "Paper",
   "q_no": 41,
   "context": null,
-  "question": "",
+  "question": "Fill in the numbered blank 41 in the passage with the most suitable word. Passage: In all compositions....41....is the most....42...virtue. You should write in a simple and.......43......manner. The choice of words should be...........44........Try not to use........45.........words merely because they are..........46.........Do not allow poetic images or.........47...........to spoil the grace of good style. It is no longer........48.........to stuff your compositions with too many.........49.........or proverbs especially if their relevance is.........50.....",
   "options": {
    "A": "flourish",
    "B": "simplicity",
    "C": "reserve",
    "D": "deserve"
   },
-  "answer": null,
+  "answer": "B",
   "answer_text": null,
   "answer_note": null,
-  "answer_source": null,
+  "answer_source": "ai_answer",
   "has_visual": false,
   "text_source": "ocr",
   "page": 6,
@@ -880,11 +855,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "question_short"
+   "reocr"
   ],
-  "images": [
-   "images/Gauhati-High-Court-JAA-2023-Paper/q041.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -894,17 +867,17 @@
   "paper": "Paper",
   "q_no": 42,
   "context": null,
-  "question": "",
+  "question": "Fill in the numbered blank 42 in the passage with the most suitable word. Passage: In all compositions....41....is the most....42...virtue. You should write in a simple and.......43......manner. The choice of words should be...........44........Try not to use........45.........words merely because they are..........46.........Do not allow poetic images or.........47...........to spoil the grace of good style. It is no longer........48.........to stuff your compositions with too many.........49.........or proverbs especially if their relevance is.........50.....",
   "options": {
    "A": "described",
    "B": "hidden",
    "C": "depicted",
    "D": "admired"
   },
-  "answer": null,
+  "answer": "D",
   "answer_text": null,
   "answer_note": null,
-  "answer_source": null,
+  "answer_source": "ai_answer",
   "has_visual": false,
   "text_source": "ocr",
   "page": 6,
@@ -913,11 +886,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "question_short"
+   "reocr"
   ],
-  "images": [
-   "images/Gauhati-High-Court-JAA-2023-Paper/q042.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -927,17 +898,17 @@
   "paper": "Paper",
   "q_no": 43,
   "context": null,
-  "question": "",
+  "question": "Fill in the numbered blank 43 in the passage with the most suitable word. Passage: In all compositions....41....is the most....42...virtue. You should write in a simple and.......43......manner. The choice of words should be...........44........Try not to use........45.........words merely because they are..........46.........Do not allow poetic images or.........47...........to spoil the grace of good style. It is no longer........48.........to stuff your compositions with too many.........49.........or proverbs especially if their relevance is.........50.....",
   "options": {
    "A": "showy",
    "B": "ornamental",
    "C": "beautiful",
    "D": "straightforward"
   },
-  "answer": null,
+  "answer": "D",
   "answer_text": null,
   "answer_note": null,
-  "answer_source": null,
+  "answer_source": "ai_answer",
   "has_visual": false,
   "text_source": "ocr",
   "page": 6,
@@ -946,11 +917,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "question_short"
+   "reocr"
   ],
-  "images": [
-   "images/Gauhati-High-Court-JAA-2023-Paper/q043.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -960,17 +929,17 @@
   "paper": "Paper",
   "q_no": 44,
   "context": null,
-  "question": "quick\thaphazard\teasy\tdiscriminating\nPage 5 of 13\n\t\nGoogle lay",
+  "question": "Fill in the numbered blank 44 in the passage with the most suitable word. Passage: In all compositions....41....is the most....42...virtue. You should write in a simple and.......43......manner. The choice of words should be...........44........Try not to use........45.........words merely because they are..........46.........Do not allow poetic images or.........47...........to spoil the grace of good style. It is no longer........48.........to stuff your compositions with too many.........49.........or proverbs especially if their relevance is.........50.....",
   "options": {
-   "A": "",
-   "B": "",
-   "C": "",
-   "D": ""
+   "A": "quick",
+   "B": "haphazard",
+   "C": "easy",
+   "D": "discriminating"
   },
-  "answer": null,
+  "answer": "D",
   "answer_text": null,
   "answer_note": null,
-  "answer_source": null,
+  "answer_source": "ai_answer",
   "has_visual": false,
   "text_source": "ocr",
   "page": 6,
@@ -979,13 +948,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete",
-   "options_repeat"
+   "reocr"
   ],
-  "images": [
-   "images/Gauhati-High-Court-JAA-2023-Paper/q044.webp",
-   "images/Gauhati-High-Court-JAA-2023-Paper/q044-1.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -995,17 +960,17 @@
   "paper": "Paper",
   "q_no": 45,
   "context": null,
-  "question": "",
+  "question": "Fill in the numbered blank 45 in the passage with the most suitable word. Passage: In all compositions....41....is the most....42...virtue. You should write in a simple and.......43......manner. The choice of words should be...........44........Try not to use........45.........words merely because they are..........46.........Do not allow poetic images or.........47...........to spoil the grace of good style. It is no longer........48.........to stuff your compositions with too many.........49.........or proverbs especially if their relevance is.........50.....",
   "options": {
    "A": "grammar",
    "B": "poetry",
    "C": "difficult",
    "D": "short"
   },
-  "answer": null,
+  "answer": "C",
   "answer_text": null,
   "answer_note": null,
-  "answer_source": null,
+  "answer_source": "ai_answer",
   "has_visual": false,
   "text_source": "ocr",
   "page": 7,
@@ -1014,11 +979,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "question_short"
+   "reocr"
   ],
-  "images": [
-   "images/Gauhati-High-Court-JAA-2023-Paper/q045.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -1028,17 +991,17 @@
   "paper": "Paper",
   "q_no": 46,
   "context": null,
-  "question": "",
+  "question": "Fill in the numbered blank 46 in the passage with the most suitable word. Passage: In all compositions....41....is the most....42...virtue. You should write in a simple and.......43......manner. The choice of words should be...........44........Try not to use........45.........words merely because they are..........46.........Do not allow poetic images or.........47...........to spoil the grace of good style. It is no longer........48.........to stuff your compositions with too many.........49.........or proverbs especially if their relevance is.........50.....",
   "options": {
    "A": "literary",
    "B": "distinct",
    "C": "clear",
    "D": "familiar"
   },
-  "answer": null,
+  "answer": "A",
   "answer_text": null,
   "answer_note": null,
-  "answer_source": null,
+  "answer_source": "ai_answer",
   "has_visual": false,
   "text_source": "ocr",
   "page": 7,
@@ -1047,11 +1010,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "question_short"
+   "reocr"
   ],
-  "images": [
-   "images/Gauhati-High-Court-JAA-2023-Paper/q046.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -1095,17 +1056,17 @@
   "paper": "Paper",
   "q_no": 48,
   "context": null,
-  "question": "",
+  "question": "Fill in the numbered blank 48 in the passage with the most suitable word. Passage: In all compositions....41....is the most....42...virtue. You should write in a simple and.......43......manner. The choice of words should be...........44........Try not to use........45.........words merely because they are..........46.........Do not allow poetic images or.........47...........to spoil the grace of good style. It is no longer........48.........to stuff your compositions with too many.........49.........or proverbs especially if their relevance is.........50.....",
   "options": {
    "A": "common",
    "B": "uncommon",
    "C": "simple",
    "D": "fashionable"
   },
-  "answer": null,
+  "answer": "D",
   "answer_text": null,
   "answer_note": null,
-  "answer_source": null,
+  "answer_source": "ai_answer",
   "has_visual": false,
   "text_source": "ocr",
   "page": 7,
@@ -1114,11 +1075,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "question_short"
+   "reocr"
   ],
-  "images": [
-   "images/Gauhati-High-Court-JAA-2023-Paper/q048.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -1128,17 +1087,17 @@
   "paper": "Paper",
   "q_no": 49,
   "context": null,
-  "question": "",
+  "question": "Fill in the numbered blank 49 in the passage with the most suitable word. Passage: In all compositions....41....is the most....42...virtue. You should write in a simple and.......43......manner. The choice of words should be...........44........Try not to use........45.........words merely because they are..........46.........Do not allow poetic images or.........47...........to spoil the grace of good style. It is no longer........48.........to stuff your compositions with too many.........49.........or proverbs especially if their relevance is.........50.....",
   "options": {
    "A": "authors",
    "B": "quotations",
    "C": "examples",
    "D": "philosophies"
   },
-  "answer": null,
+  "answer": "B",
   "answer_text": null,
   "answer_note": null,
-  "answer_source": null,
+  "answer_source": "ai_answer",
   "has_visual": false,
   "text_source": "ocr",
   "page": 7,
@@ -1147,11 +1106,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "question_short"
+   "reocr"
   ],
-  "images": [
-   "images/Gauhati-High-Court-JAA-2023-Paper/q049.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -1161,17 +1118,17 @@
   "paper": "Paper",
   "q_no": 50,
   "context": null,
-  "question": "",
+  "question": "Fill in the numbered blank 50 in the passage with the most suitable word. Passage: In all compositions....41....is the most....42...virtue. You should write in a simple and.......43......manner. The choice of words should be...........44........Try not to use........45.........words merely because they are..........46.........Do not allow poetic images or.........47...........to spoil the grace of good style. It is no longer........48.........to stuff your compositions with too many.........49.........or proverbs especially if their relevance is.........50.....",
   "options": {
    "A": "distinct",
    "B": "clear",
    "C": "doubtful",
-   "D": "doubtless GENERAL KNOWLEDGE INCLUDING COMPUTER KNOWLEDGE"
+   "D": "doubtless"
   },
-  "answer": null,
+  "answer": "C",
   "answer_text": null,
   "answer_note": null,
-  "answer_source": null,
+  "answer_source": "ai_answer",
   "has_visual": false,
   "text_source": "ocr",
   "page": 7,
@@ -1180,11 +1137,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "question_short"
+   "reocr"
   ],
-  "images": [
-   "images/Gauhati-High-Court-JAA-2023-Paper/q050.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {

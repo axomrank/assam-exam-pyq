@@ -98,7 +98,7 @@
    "A": "Plato",
    "B": "Anaximander",
    "C": "Socrates",
-   "D": "DProtagoras"
+   "D": "Protagoras"
   },
   "answer": "C",
   "answer_text": null,
@@ -270,7 +270,7 @@
   "question": "Svatah Prmnyavda is not accepted by",
   "options": {
    "A": "Prva-Mimms",
-   "B": "BNyya Vaieika",
+   "B": "Nyya Vaieika",
    "C": "Advaita Vednta",
    "D": "Visitdvaita Vednta"
   },
@@ -474,10 +474,10 @@
   "context": null,
   "question": "Which of the following is not recognized by the Advaitins as a grade of reality?",
   "options": {
-   "A": "AKlpanika",
+   "A": "Klpanika",
    "B": "Pramrthika",
    "C": "Vyvahrika",
-   "D": "DPrtibhsika"
+   "D": "Prtibhsika"
   },
   "answer": "A",
   "answer_text": null,
@@ -622,7 +622,7 @@
    "A": "Republic",
    "B": "Nicomachean Ethics",
    "C": "Ethics",
-   "D": "DOn Nature"
+   "D": "On Nature"
   },
   "answer": "A",
   "answer_text": null,
@@ -972,7 +972,7 @@
    "A": "Spinoza",
    "B": "Descartes",
    "C": "Leibniz",
-   "D": "DHume"
+   "D": "Hume"
   },
   "answer": "B",
   "answer_text": null,
@@ -1088,7 +1088,7 @@
    "A": "Impressions",
    "B": "Reflections",
    "C": "Concepts",
-   "D": "DLaws"
+   "D": "Laws"
   },
   "answer": "A",
   "answer_text": null,
@@ -1117,7 +1117,7 @@
    "A": "Ethics is a normative science.",
    "B": "Ethics is not the science of God.",
    "C": "Ethics is concerned with human conduct.",
-   "D": "DNone of the above"
+   "D": "None of the above"
   },
   "answer": "B",
   "answer_text": null,
@@ -1172,7 +1172,7 @@
   "context": null,
   "question": "Find out the statement from the following which is not false :",
   "options": {
-   "A": "ABentham recognizes only quantitative distinction Jo pleasure.",
+   "A": "Bentham recognizes only quantitative distinction Jo pleasure.",
    "B": "Mill recognizes only quantitative distinction of pleasure.",
    "C": "Bentham recognizes qualitative distinction of pleasure.",
    "D": "Mill does not recognize qualitative distinction of pleasure."
@@ -1375,7 +1375,7 @@
   "context": null,
   "question": "Who among the following advocated the concept of Triratna (Three Gems)?",
   "options": {
-   "A": "ABuddhism",
+   "A": "Buddhism",
    "B": "Jainism",
    "C": "Vednta",
    "D": "Nyya"
@@ -1433,7 +1433,7 @@
   "context": null,
   "question": "According to Crvka, which of the following is regarded as the highest goal?",
   "options": {
-   "A": "AMeditation",
+   "A": "Meditation",
    "B": "Performing rituals",
    "C": "Pleasure",
    "D": "Sacrifice"
@@ -1668,7 +1668,7 @@
    "A": "Swami Dayananda",
    "B": "Raja Ram Mohan Roy",
    "C": "Swami Vivekananda",
-   "D": "DMahatma Gandhi"
+   "D": "Mahatma Gandhi"
   },
   "answer": "C",
   "answer_text": null,
@@ -1986,10 +1986,10 @@
   "context": null,
   "question": "Select the correct rule of inference from the following :",
   "options": {
-   "A": "V q ∼ p ∴ ∼ q",
-   "B": "q qr ∴∼",
-   "C": "( q · (r s) s ∴qvr",
-   "D": "· (b ) (α) pr ∴ q V s"
+   "A": "p ∨ q / ~p / ∴ ~q",
+   "B": "p ⊃ q / q ⊃ r / ∴ p ⊃ ~r",
+   "C": "(p ⊃ q) · (r ⊃ s) / p ∨ s / ∴ q ∨ r",
+   "D": "(p ⊃ q) · (r ⊃ s) / p ∨ r / ∴ q ∨ s"
   },
   "answer": "D",
   "answer_text": null,
@@ -2003,12 +2003,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "symbols",
-   "low_confidence"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-CDPO-2023-Philosophy-CDPO-33-2023/q069.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -2780,7 +2777,7 @@
   "context": null,
   "question": "Ramanuja's theory of causation is known as",
   "options": {
-   "A": "AVivartavda",
+   "A": "Vivartavda",
    "B": "Prakrti Parinmavda",
    "C": "Brahma Parinmavda",
    "D": "Asatkryavda"
@@ -2841,7 +2838,7 @@
    "A": "Nyyabhya",
    "B": "Nyyastra",
    "C": "Nyyakusumñjali",
-   "D": "DNyyadarsana"
+   "D": "Nyyadarsana"
   },
   "answer": "B",
   "answer_text": null,
@@ -2894,12 +2891,12 @@
   "paper": "Philosophy-CDPO-33-2023",
   "q_no": 100,
   "context": null,
-  "question": "(p q) is the symbolic form of conditional statement which means\n) if p\n( if p or q\n) if p then q\nD p and q",
+  "question": "(p ⊃ q) is the symbolic form of conditional statement which means",
   "options": {
-   "A": "PHI/OPDC/24/17-A *",
-   "B": "15 [ P.T.O.",
-   "C": "PHI/OPDC/24/17-A",
-   "D": "16 T25-190×4"
+   "A": "if p",
+   "B": "if p or q",
+   "C": "if p then q",
+   "D": "p and q"
   },
   "answer": "C",
   "answer_text": null,
@@ -2913,13 +2910,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "match_unverified"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-CDPO-2023-Philosophy-CDPO-33-2023/q100.webp",
-   "images/APSC-CDPO-2023-Philosophy-CDPO-33-2023/q100-1.webp",
-   "images/APSC-CDPO-2023-Philosophy-CDPO-33-2023/q100-2.webp"
-  ],
+  "images": [],
   "in_site": true
  }
 ]

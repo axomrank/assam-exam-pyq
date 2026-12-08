@@ -1347,7 +1347,7 @@
    "A": "Collective bargaining",
    "B": "Arbitration",
    "C": "Conciliation",
-   "D": "DAdjudication"
+   "D": "Adjudication"
   },
   "answer": "B",
   "answer_text": null,
@@ -1463,7 +1463,7 @@
    "A": "house rent allowance",
    "B": "travelling allowance",
    "C": "dearness allowance",
-   "D": "DAll of the above"
+   "D": "All of the above"
   },
   "answer": "B",
   "answer_text": null,
@@ -1578,7 +1578,7 @@
   "options": {
    "A": "Appointing a devil's advocate",
    "B": "Avoidance",
-   "C": "CAuthoritative command",
+   "C": "Authoritative command",
    "D": "Superordinate goals"
   },
   "answer": "A",
@@ -2212,8 +2212,13 @@
   "paper": "Asst-Manager-APGCL-HR-11-2023",
   "q_no": 77,
   "context": null,
-  "question": "As per the provision of the Industrial Employment (Standing Orders) Act, 1946, if any workman is suspended by the employer, the employer shall pay to such workman subsistence allowance at the rate of of the wages which the workman was entitled to immediately preceding the date of such suspension for the first 90 days of suspension.\n(A) 75% (B) 50% 60% D70%",
-  "options": {},
+  "question": "As per the provision of the Industrial Employment (Standing Orders) Act, 1946, if any workman is suspended by the employer, the employer shall pay to such workman subsistence allowance at the rate of ____ of the wages which the workman was entitled to immediately preceding the date of such suspension for the first 90 days of suspension.",
+  "options": {
+   "A": "75%",
+   "B": "50%",
+   "C": "60%",
+   "D": "70%"
+  },
   "answer": "B",
   "answer_text": null,
   "answer_note": null,
@@ -2226,11 +2231,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-APGCL-Assistant-Manager-2023-Asst-Manager-APGCL-HR-11-2023/q077.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -2327,8 +2330,13 @@
   "paper": "Asst-Manager-APGCL-HR-11-2023",
   "q_no": 81,
   "context": null,
-  "question": "The maximum limit of tax-exempted gratuity payable under the Payment ofGratuity Act, 1972 is () 10 lakh (B) 15 lakh 20 lakh 30 lakh",
-  "options": {},
+  "question": "The maximum limit of tax-exempted gratuity payable under the Payment of Gratuity Act, 1972 is",
+  "options": {
+   "A": "₹ 10 lakh",
+   "B": "₹ 15 lakh",
+   "C": "₹ 20 lakh",
+   "D": "₹ 30 lakh"
+  },
   "answer": "C",
   "answer_text": null,
   "answer_note": null,
@@ -2341,11 +2349,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-APGCL-Assistant-Manager-2023-Asst-Manager-APGCL-HR-11-2023/q081.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -2471,11 +2477,11 @@
   "paper": "Asst-Manager-APGCL-HR-11-2023",
   "q_no": 86,
   "context": null,
-  "question": "Which of the following statements is/are correct about the wages that may be paid to the inter-State migrant workers? (I) They must be paid not less than the wages fixed under the Minimum Wages Act, 1948.",
+  "question": "Which of the following statements is/are correct about the wages that may be paid to the inter-State migrant workers?\n(I) They must be paid not less than the wages fixed under the Minimum Wages Act, 1948.\n(II) The wages under the Section must be paid in cash.\nSelect the correct option.",
   "options": {
-   "A": "II) The wages under the Section must be paid in cash. Select the correct option.",
-   "B": "Only (Il)",
-   "C": "Only (II) Both (I) and (II)",
+   "A": "Only (I)",
+   "B": "Only (II)",
+   "C": "Both (I) and (II)",
    "D": "None of the above"
   },
   "answer": "C",
@@ -2490,11 +2496,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "match_unverified"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-APGCL-Assistant-Manager-2023-Asst-Manager-APGCL-HR-11-2023/q086.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -2593,8 +2597,13 @@
   "paper": "Asst-Manager-APGCL-HR-11-2023",
   "q_no": 90,
   "context": null,
-  "question": "The maximum amount of gratuity payable under the Payment of Gratuity Act, 1972 is\n(A)5,00,000 (B) 7,50,000 0'00'() 000'09'0()",
-  "options": {},
+  "question": "The maximum amount of gratuity payable under the Payment of Gratuity Act, 1972 is",
+  "options": {
+   "A": "₹5,00,000",
+   "B": "₹7,50,000",
+   "C": "₹10,50,000",
+   "D": "₹10,00,000"
+  },
   "answer": "D",
   "answer_text": null,
   "answer_note": null,
@@ -2607,11 +2616,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-APGCL-Assistant-Manager-2023-Asst-Manager-APGCL-HR-11-2023/q090.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -2653,7 +2660,7 @@
   "question": "Under the Employees' Provident Fund and Miscellaneous Provisions Act, 1952, Insurance Fund' means",
   "options": {
    "A": "Unit-Linked Insurance Plan",
-   "B": "BDeposit-Linked Insurance Plan",
+   "B": "Deposit-Linked Insurance Plan",
    "C": "Employees' Group Accident Insurance",
    "D": "Medical Insurance Fund"
   },
@@ -2739,7 +2746,7 @@
   "context": null,
   "question": "Which Fundamental Right in the Indian Constitution prohibits trafficking, forced labour and children working under 14 years of age?",
   "options": {
-   "A": "ARight to Equality",
+   "A": "Right to Equality",
    "B": "Right to Freedom",
    "C": "Right against Exploitation",
    "D": "Right to Freedom of Religion"
@@ -2771,7 +2778,7 @@
    "A": "salary administration",
    "B": "compensation",
    "C": "supplementary compensation",
-   "D": "DNone of the above"
+   "D": "None of the above"
   },
   "answer": "A",
   "answer_text": null,
@@ -2882,12 +2889,12 @@
   "paper": "Asst-Manager-APGCL-HR-11-2023",
   "q_no": 100,
   "context": null,
-  "question": "encompasses a collection of planned change interventions built on humanistic-democratic values that seek to improve organizational effectiveness and employee wellbeing.\n(A) Action research",
+  "question": "_____ encompasses a collection of planned change interventions built on humanistic-democratic values that seek to improve organizational effectiveness and employee wellbeing.",
   "options": {
-   "A": "Process consultation",
-   "B": "Organizational development",
-   "C": "Change management AM/APGCL/II/23/4-A 15 [ P.T.O.",
-   "D": "AM/APGCL/II/23/4-A 16 24T-125×4"
+   "A": "Action research",
+   "B": "Process consultation",
+   "C": "Organizational development",
+   "D": "Change management"
   },
   "answer": "C",
   "answer_text": null,
@@ -2901,13 +2908,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "match_unverified"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-APGCL-Assistant-Manager-2023-Asst-Manager-APGCL-HR-11-2023/q100.webp",
-   "images/APSC-APGCL-Assistant-Manager-2023-Asst-Manager-APGCL-HR-11-2023/q100-1.webp",
-   "images/APSC-APGCL-Assistant-Manager-2023-Asst-Manager-APGCL-HR-11-2023/q100-2.webp"
-  ],
+  "images": [],
   "in_site": true
  }
 ]

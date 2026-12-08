@@ -224,13 +224,8 @@
   "paper": "Home-Guards-Paper-II-QP-02-2026",
   "q_no": 8,
   "context": null,
-  "question": "Do as directed : 2×5=10\n(a) The weather was so that we cancelled the picnic.\nChoose the correct word from the options to fill in the blank. (inclement/clement/genial/lenient)\n(b) His to help surprised everyone (reluctancy). Fill in the blank with the correct form of the word given in the brackets.\n(c) Which of the following words is nearest in meaning to 'meticulous'?",
-  "options": {
-   "A": "areless/Hasty/Vague/Precise)",
-   "B": "The scientist made a big discovery in the lab. Replace the underlined word with a more accurate one.",
-   "C": "e) She made a decision without thinking. Choose the correct option from the following to fill in the blank. (fast/quick/rapid/hasty)",
-   "D": "26T/100 (Jn un)"
-  },
+  "question": "Do as directed : 2x5=10\n(a) The weather was so ____ that we cancelled the picnic.\nChoose the correct word from the options to fill in the blank.\n(inclement/clement/genial/lenient)\n(b) His ____ to help surprised everyone (reluctancy).\nFill in the blank with the correct form of the word given in the brackets.\n(c) Which of the following words is nearest in meaning to 'meticulous'?\n(Careless/Hasty/Vague/Precise)\n(d) The scientist made a big discovery in the lab.\nReplace the underlined word with a more accurate one.\n(e) She made a ____ decision without thinking.\nChoose the correct option from the following to fill in the blank.\n(fast/quick/rapid/hasty)",
+  "options": {},
   "answer": null,
   "answer_text": null,
   "answer_note": null,
@@ -243,13 +238,10 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "math",
-   "low_confidence",
-   "match_unverified"
+   "options_incomplete",
+   "reocr"
   ],
-  "images": [
-   "images/APSC-Home-Guards-Class-I-2026-Home-Guards-Paper-II-QP-02-2026/q008.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -259,7 +251,7 @@
   "paper": "Home-Guards-Paper-II-QP-02-2026",
   "q_no": 9,
   "context": null,
-  "question": "Provide the correct modal auxiliaries for the following : 1×2=2\n(a) It_rain tonight. ( possibility)\n(b) __you play the piano? ( ability)",
+  "question": "Provide the correct modal auxiliaries for the following : 1x2=2\n(a) It ____ rain tonight. (possibility)\n(b) ____ you play the piano? (ability)",
   "options": {},
   "answer": null,
   "answer_text": null,
@@ -274,11 +266,9 @@
   "subtopic": "",
   "flags": [
    "options_incomplete",
-   "math"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-Home-Guards-Class-I-2026-Home-Guards-Paper-II-QP-02-2026/q009.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -288,13 +278,8 @@
   "paper": "Home-Guards-Paper-II-QP-02-2026",
   "q_no": 10,
   "context": null,
-  "question": "Attempt any three from the following : 1×3=3\n(a) students were present in the class today.\nChoose the correct determiner from the following to fill in the blank. ( Few, A few, The few)\n(b) We don't have any information/ informations about them. ( Choose the correct option )\n(c) Give the opposite gender for-vixen, ram. 1½/2+½2=1$",
-  "options": {
-   "A": "Make sentence with—as fit as a fiddle.",
-   "B": "e) Let the work be done.",
-   "C": "hange into active voice)",
-   "D": "26T—5360/100 GH-SG"
-  },
+  "question": "Attempt any three from the following : 1x3=3\n(a) ____ students were present in the class today.\nChoose the correct determiner from the following to fill in the blank.\n(Few, A few, The few)\n(b) We don't have any information/informations about them.\n(Choose the correct option)\n(c) Give the opposite gender for-vixen, ram. 1/2+1/2=1\n(d) Make sentence with-as fit as a fiddle.\n(e) Let the work be done.\n(Change into active voice)",
+  "options": {},
   "answer": null,
   "answer_text": null,
   "answer_note": null,
@@ -307,13 +292,10 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "symbols",
-   "math",
-   "match_unverified"
+   "options_incomplete",
+   "reocr"
   ],
-  "images": [
-   "images/APSC-Home-Guards-Class-I-2026-Home-Guards-Paper-II-QP-02-2026/q010.webp"
-  ],
+  "images": [],
   "in_site": true
  }
 ]

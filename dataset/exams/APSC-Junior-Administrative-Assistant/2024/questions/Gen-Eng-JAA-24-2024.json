@@ -6,7 +6,7 @@
   "paper": "Gen-Eng-JAA-24-2024",
   "q_no": 1,
   "context": null,
-  "question": "Prepare a report as a correspondent of a newspaper on any one of the following topics : 20\n(a) Tree felling in the urban areas of your State\n(b) Celebration of a literary festival\n(c) Flash floods in Guwahati and the plight of its citizens",
+  "question": "Attempt any one of the following :\n(a) Prepare a report as a correspondent of a newspaper on any one of the following topics:\n  (a) Tree felling in the urban areas of your State\n  (b) Celebration of a literary festival\n  (c) Flash floods in Guwahati and the plight of its citizens",
   "options": {},
   "answer": null,
   "answer_text": null,
@@ -20,11 +20,10 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete"
+   "options_incomplete",
+   "reocr"
   ],
-  "images": [
-   "images/APSC-Junior-Administrative-Assistant-2024-Gen-Eng-JAA-24-2024/q001.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -61,9 +60,7 @@
   "images": [
    "images/APSC-Junior-Administrative-Assistant-2024-Gen-Eng-JAA-24-2024/q002.webp",
    "images/APSC-Junior-Administrative-Assistant-2024-Gen-Eng-JAA-24-2024/q002-1.webp",
-   "images/APSC-Junior-Administrative-Assistant-2024-Gen-Eng-JAA-24-2024/q002-2.webp",
-   "images/APSC-Junior-Administrative-Assistant-2024-Gen-Eng-JAA-24-2024/q002-3.webp",
-   "images/APSC-Junior-Administrative-Assistant-2024-Gen-Eng-JAA-24-2024/q002-4.webp"
+   "images/APSC-Junior-Administrative-Assistant-2024-Gen-Eng-JAA-24-2024/q002-2.webp"
   ],
   "in_site": true
  },
@@ -196,13 +193,8 @@
   "paper": "Gen-Eng-JAA-24-2024",
   "q_no": 7,
   "context": null,
-  "question": "Change the voice of the following : 2×5=10\n(a) The company hired new employees.\n(b) My mother is preparing the meal.",
-  "options": {
-   "A": "Fire burnt the shed to ashes.",
-   "B": "This book must be read by every student.",
-   "C": "e) They knew that their king would never rest till he understood the matter. * * *",
-   "D": "26T-360/18 AAJ/SPA/I/25/8"
-  },
+  "question": "Change the voice of the following :\n(a) The company hired new employees.\n(b) My mother is preparing the meal.\n(c) Fire burnt the shed to ashes.\n(d) This book must be read by every student.\n(e) They knew that their king would never rest till he understood the matter.",
+  "options": {},
   "answer": null,
   "answer_text": null,
   "answer_note": null,
@@ -215,12 +207,10 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "math",
-   "match_unverified"
+   "options_incomplete",
+   "reocr"
   ],
-  "images": [
-   "images/APSC-Junior-Administrative-Assistant-2024-Gen-Eng-JAA-24-2024/q007.webp"
-  ],
+  "images": [],
   "in_site": true
  }
 ]

@@ -363,13 +363,8 @@
   "paper": "25-2025-SCR-QP-ENG",
   "q_no": 13,
   "context": null,
-  "question": "Change as directed : 5\n(a) I love tea but also drink coffee. (Change into a simple sentence)\n(b) In spite of his poverty, he is honest. (Change into a complex sentence)\n(c) Unless you work hard you will not get good results. (Change into a compound sentence)\n(d) My father was a schoolteacher.",
-  "options": {
-   "A": "hange into a question)",
-   "B": "e) Please give me a glass of water.",
-   "C": "hange into an interrogative sentence)",
-   "D": "26T-15000/87 ENGH/CSR/03/26"
-  },
+  "question": "Change as directed:\n  (a) I love tea but also drink coffee. (Change into a simple sentence)\n  (b) In spite of his poverty, he is honest. (Change into a complex sentence)\n  (c) Unless you work hard you will not get good results. (Change into a compound sentence)\n  (d) My father was a schoolteacher. (Change into a question)\n  (e) Please give me a glass of water. (Change into an interrogative sentence)",
+  "options": {},
   "answer": null,
   "answer_text": null,
   "answer_note": null,
@@ -382,11 +377,10 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "match_unverified"
+   "options_incomplete",
+   "reocr"
   ],
-  "images": [
-   "images/APSC-Soil-Conservation-Ranger-2025-25-2025-SCR-QP-ENG/q013.webp"
-  ],
+  "images": [],
   "in_site": true
  }
 ]

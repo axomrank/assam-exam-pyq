@@ -1148,8 +1148,13 @@
   "paper": "Expl-GS-SO-26-2023",
   "q_no": 40,
   "context": null,
-  "question": "The melting point of copper is degree Celsius.\n(A) 1083\n) 1288",
-  "options": {},
+  "question": "The melting point of copper is degree Celsius.",
+  "options": {
+   "A": "1083",
+   "B": "666",
+   "C": "1288",
+   "D": "450"
+  },
   "answer": "A",
   "answer_text": null,
   "answer_note": null,
@@ -1162,11 +1167,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-Forensic-Scientific-Officer-2023-Expl-GS-SO-26-2023/q040.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -1555,12 +1558,12 @@
   "paper": "Expl-GS-SO-26-2023",
   "q_no": 54,
   "context": null,
-  "question": "Consider the following statements and select the correct answer from the codes given below : I. The Chakshu facility is recent addition in the National Health Portal of the Ministry of Health and Family Welfare, the Government of India. II. The Chakshu facility is recent addition in the Sanchar Saathi Portal of the Department of Telecommunication, the Government of India. III. The Chakshu facility in the National Health Portal deals with eye donations. IV. The Chakshu facility on Sanchar Saathi Portal facilitates reporting of suspected fraud communications.\nCodes :\nA) I only I and III",
+  "question": "Consider the following statements and select the correct answer from the codes given below :\nI. The Chakshu facility is recent addition in the National Health Portal of the Ministry of Health and Family Welfare, the Government of India.\nII. The Chakshu facility is recent addition in the Sanchar Saathi Portal of the Department of Telecommunication, the Government of India.\nIII. The Chakshu facility in the National Health Portal deals with eye donations.\nIV. The Chakshu facility on Sanchar Saathi Portal facilitates reporting of suspected fraud communications.",
   "options": {
-   "A": "II and IV II only 55. Consider the following statements and select the correct answer from the codes given below : I. The project iRASTE is an artificial intelligence powered project towards improving road safety. II. The project iRASTE is a collaborative initiative among the government, industry and the academia. III. The project iRASTE has been implemented in pilot basis in Nagpur and Telangana. IV. India was awarded the eminent GovTech Prize instituted by the Government of UAE at the World Government Summit in February, 2024 in the category 'AI-Powered Government Services' for its innovative iRASTE Project. Codes :",
-   "B": "All statements are correct I and II I and III",
-   "C": "I and IV",
-   "D": "9 [ P.T.O."
+   "A": "I only",
+   "B": "I and III",
+   "C": "II and IV",
+   "D": "II only"
   },
   "answer": "C",
   "answer_text": null,
@@ -1574,12 +1577,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "possibly_merged",
-   "match_unverified"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-Forensic-Scientific-Officer-2023-Expl-GS-SO-26-2023/q054.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -1734,12 +1734,12 @@
   "paper": "Expl-GS-SO-26-2023",
   "q_no": 60,
   "context": null,
-  "question": "Consider the following statements and select the correct answer from the codes given below :\nI. Manipuri dance is one of the primary classical dance forms of India.\nII. Manipuri dance is anchored in the Vaishnava faith of the Meiteis of Manipur. III. A Manipuri danseuse never establishes eye contact with the audience.\nIV. The pung, a drum and a flute are the principal instruments used in Manipuri dance.\nCodes :\n(A) All statements are correct\nI, II and III\n(C) I, II and IV\n(D I and II\n61. Consider the following statements and select the correct answer from the codes given below : I. The Simon Commission arrived in the undivided India in the year, 1927. II. The Simon Commission was a group of seven British MPs under the Chairmanship of Lord John Simon. III. The mandate of Simon Commission was to study constitutional reforms in India under the British rule. IV. Clement Attlee who would later become the Prime Minister of the United Kingdom was a member of the Commission.\nCodes :\n(A) I and II",
+  "question": "Consider the following statements and select the correct answer from the codes given below :\nI. Manipuri dance is one of the primary classical dance forms of India.\nII. Manipuri dance is anchored in the Vaishnava faith of the Meiteis of Manipur.\nIII. A Manipuri danseuse never establishes eye contact with the audience.\nIV. The pung, a drum and a flute are the principal instruments used in Manipuri dance.",
   "options": {
-   "A": "II and III",
-   "B": "III and IV",
-   "C": "All statements are true",
-   "D": "11 [ P.T.O."
+   "A": "All statements are correct",
+   "B": "I, II and III",
+   "C": "I, II and IV",
+   "D": "I and II"
   },
   "answer": "A",
   "answer_text": null,
@@ -1753,11 +1753,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "match_unverified"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-Forensic-Scientific-Officer-2023-Expl-GS-SO-26-2023/q060.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -2086,12 +2084,12 @@
   "paper": "Expl-GS-SO-26-2023",
   "q_no": 72,
   "context": null,
-  "question": "Consider the following statements and select the correct answer from the codes given below :\nI. Botox is a brand of botulinum toxin created by the company Allergen in 1991.\nII. Botulinum toxin is produced by bacterium Clostridium botulinum. III. Botox is used to reduce the face wrinkles.\nIV. Botulism is caused by a toxin called botulinum toxin.\nCodes :\n(A) I only\nII only\nI and III\n(D) All statements are correct\n73. Consider the following statements and select the correct answer from the codes given below :\nI. Atmospheric rivers are narrow corridors of water vapour in the atmosphere.\nII. Atmospheric rivers are typically several kilometers long.\nIII. Atmospheric rivers are typically several thousand kilometers long.\nIV. Atmospheric rivers carry water vapour from the arctic to the tropics.\nCodes :\n(A) I and II",
+  "question": "Consider the following statements and select the correct answer from the codes given below :\nI. Botox is a brand of botulinum toxin created by the company Allergen in 1991.\nII. Botulinum toxin is produced by bacterium Clostridium botulinum.\nIII. Botox is used to reduce the face wrinkles.\nIV. Botulism is caused by a toxin called botulinum toxin.",
   "options": {
-   "A": "I and III",
-   "B": "I and IV",
-   "C": "I, II and IV",
-   "D": "15 [ P.T.O."
+   "A": "I only",
+   "B": "II only",
+   "C": "I and III",
+   "D": "All statements are correct"
   },
   "answer": "D",
   "answer_text": null,
@@ -2105,11 +2103,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "match_unverified"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-Forensic-Scientific-Officer-2023-Expl-GS-SO-26-2023/q072.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -2297,12 +2293,12 @@
   "paper": "Expl-GS-SO-26-2023",
   "q_no": 79,
   "context": null,
-  "question": "Consider the following statements and select the correct answer from the codes given below :\nI. The maximum length of continuous silk thread (10 micrometres in diameter) that can be drawn from a single cocoon is 3 to 9 metres.\nII. The maximum length of continuous silk thread (10 micrometres in diameter) that can be drawn from a single cocoon is 30 to 90 metres. III. The maximum length of continuous silk thread (10 micrometres in diameter) that can be drawn from a single cocoon is 300 to 900 metres.\nIV. The maximum length continuous silk thread (10 micrometres in diameter) that can be drawn from a single cocoon is 3000 to 9000 metres.\nCodes :\n(A) I only II only III only IV only\n80. Consider the following statements and select the correct answer from the codes given below : I. A choke coil is used in an AC electrical circuit to regulate the current. II. A choke coil is used in a DC electrical circuit to regulate the current. III. A choke coil works on the principle of electrostatic induction. IV. A choke coil works on the principle of electromagnetic induction.\nCodes :",
+  "question": "Consider the following statements and select the correct answer from the codes given below :\nI. The maximum length of continuous silk thread (10 micrometres in diameter) that can be drawn from a single cocoon is 3 to 9 metres.\nII. The maximum length of continuous silk thread (10 micrometres in diameter) that can be drawn from a single cocoon is 30 to 90 metres.\nIII. The maximum length of continuous silk thread (10 micrometres in diameter) that can be drawn from a single cocoon is 300 to 900 metres.\nIV. The maximum length of continuous silk thread (10 micrometres in diameter) that can be drawn from a single cocoon is 3000 to 9000 metres.",
   "options": {
-   "A": "I and IV",
-   "B": "II and III",
-   "C": "II and IV",
-   "D": "I only"
+   "A": "I only",
+   "B": "II only",
+   "C": "III only",
+   "D": "IV only"
   },
   "answer": "C",
   "answer_text": null,
@@ -2316,11 +2312,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "match_unverified"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-Forensic-Scientific-Officer-2023-Expl-GS-SO-26-2023/q079.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -2506,12 +2500,12 @@
   "paper": "Expl-GS-SO-26-2023",
   "q_no": 86,
   "context": null,
-  "question": "Consider the following statements and select the correct answer from the codes given below :\nI. The main constituent hydro-carbons in LPG (Liquefied Petroleum Gas) are butane and propane.\nII. LPG (Liquefied Petroleum Gas) is odourless, colourless and heavier than air. III. LPG (Liquefied Petroleum Gas) is pungent smelling, colourless and lighter than air.\nIV. Ethyl mercaptan is the odorant added to LPG (Liquefied Petroleum Gas) so that a gas leak may be detected.\nCodes :\n(A) I and IV\nI, II and III\nI, II and IV\nI only\n87. Consider the following statements and select the correct answer from the codes given below :\nI. Sulphuric acid is known as the oil of vitriol.\nII. Aqueous ammonia is known as the oil of vitriol.\nIII. Sodium hydroxide is known as the oil of vitriol.\nIV. Oxalic acid is known as the oil of vitriol.\nCodes :\nI only",
+  "question": "Consider the following statements and select the correct answer from the codes given below :\nI. The main constituent hydrocarbons in LPG (Liquefied Petroleum Gas) are butane and propane.\nII. LPG (Liquefied Petroleum Gas) is odourless, colourless and heavier than air.\nIII. LPG (Liquefied Petroleum Gas) is pungent smelling, colourless and lighter than air.\nIV. Ethyl mercaptan is the odorant added to LPG (Liquefied Petroleum Gas) so that a gas leak may be detected.",
   "options": {
-   "A": "II only",
-   "B": "III only",
-   "C": "IV only",
-   "D": "19 [ P.T.O."
+   "A": "I and IV",
+   "B": "I, II and III",
+   "C": "I, II and IV",
+   "D": "I only"
   },
   "answer": "C",
   "answer_text": null,
@@ -2525,11 +2519,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "match_unverified"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-Forensic-Scientific-Officer-2023-Expl-GS-SO-26-2023/q086.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -2918,8 +2910,13 @@
   "paper": "Expl-GS-SO-26-2023",
   "q_no": 100,
   "context": null,
-  "question": "The synonym for 'indomitable' is justifiable\ninvincible\nincredible accessible\nSOFS/EXPL/24/54-A 23 [ P.T.O. SOFS/EXPL/24/54-A 24 24T-140×4",
-  "options": {},
+  "question": "Find the suitable synonym for 'indomitable'.",
+  "options": {
+   "A": "justifiable",
+   "B": "invincible",
+   "C": "incredible",
+   "D": "accessible"
+  },
   "answer": "B",
   "answer_text": null,
   "answer_note": null,
@@ -2932,13 +2929,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-Forensic-Scientific-Officer-2023-Expl-GS-SO-26-2023/q100.webp",
-   "images/APSC-Forensic-Scientific-Officer-2023-Expl-GS-SO-26-2023/q100-1.webp",
-   "images/APSC-Forensic-Scientific-Officer-2023-Expl-GS-SO-26-2023/q100-2.webp"
-  ],
+  "images": [],
   "in_site": true
  }
 ]

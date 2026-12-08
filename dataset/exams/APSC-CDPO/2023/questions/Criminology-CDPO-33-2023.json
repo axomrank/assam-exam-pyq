@@ -214,7 +214,7 @@
    "A": "Sigmund Freud",
    "B": "John Dollard",
    "C": "Storr",
-   "D": "DLorenz"
+   "D": "Lorenz"
   },
   "answer": "A",
   "answer_text": null,
@@ -1044,11 +1044,10 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "possibly_merged"
+   "possibly_merged",
+   "reocr"
   ],
-  "images": [
-   "images/APSC-CDPO-2023-Criminology-CDPO-33-2023/q036.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -2890,12 +2889,12 @@
   "paper": "Criminology-CDPO-33-2023",
   "q_no": 100,
   "context": null,
-  "question": "Deviance is defined as\n(A) behaviour that departs from all moral and social norms",
+  "question": "Deviance is defined as",
   "options": {
-   "A": "behaviour that departs from social norm but is not always criminal",
-   "B": "behaviour that departs from social norm but is criminal",
-   "C": "behaviour that departs from both social and criminal norms",
-   "D": "CRI/OPDC/24/11-A 23 T25-25×4"
+   "A": "behaviour that departs from all moral and social norms",
+   "B": "behaviour that departs from social norm but is not always criminal",
+   "C": "behaviour that departs from social norm but is criminal",
+   "D": "behaviour that departs from both social and criminal norms"
   },
   "answer": "B",
   "answer_text": null,
@@ -2909,12 +2908,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "match_unverified"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-CDPO-2023-Criminology-CDPO-33-2023/q100.webp",
-   "images/APSC-CDPO-2023-Criminology-CDPO-33-2023/q100-1.webp"
-  ],
+  "images": [],
   "in_site": true
  }
 ]

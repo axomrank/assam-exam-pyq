@@ -1091,8 +1091,13 @@
   "paper": "Paper-II-Part-II-Accountancy-AAO-AEGCL",
   "q_no": 39,
   "context": null,
-  "question": "For a product, Prime Cost is 20 per unit; Works Overhead is 20% of Prime Cost and Administrative Overhead is 25% of Works Cost. If Profit is 25% on Selling Price, what will be the Selling Price per unit?\nA) 20\n) 60",
-  "options": {},
+  "question": "For a product, Prime Cost is 20 per unit; Works Overhead is 20% of Prime Cost and Administrative Overhead is 25% of Works Cost. If Profit is 25% on Selling Price, what will be the Selling Price per unit?",
+  "options": {
+   "A": "20",
+   "B": "40",
+   "C": "60",
+   "D": "80"
+  },
   "answer": "B",
   "answer_text": null,
   "answer_note": null,
@@ -1105,11 +1110,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-AEGCL-Assistant-Accounts-Officer-2024-Paper-II-Part-II-Accountancy-AAO-AEGCL/q039.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -1353,12 +1356,12 @@
   "paper": "Paper-II-Part-II-Accountancy-AAO-AEGCL",
   "q_no": 48,
   "context": null,
-  "question": "Bill discounted but not matured' is a\ncurrent liability\nnon-current liability\nthird-party liability\ncontingent liability",
+  "question": "'Bill discounted but not matured' is a",
   "options": {
-   "A": "",
-   "B": "",
-   "C": "",
-   "D": ""
+   "A": "current liability",
+   "B": "non-current liability",
+   "C": "third-party liability",
+   "D": "contingent liability"
   },
   "answer": "D",
   "answer_text": null,
@@ -1372,12 +1375,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete",
-   "options_repeat"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-AEGCL-Assistant-Accounts-Officer-2024-Paper-II-Part-II-Accountancy-AAO-AEGCL/q048.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -1739,7 +1739,7 @@
   "context": null,
   "question": "Which of the following items is included in the definition of inventory as per AS-2?",
   "options": {
-   "A": "ALiving animals of a trader who purchases and sales horses",
+   "A": "Living animals of a trader who purchases and sales horses",
    "B": "Loose tools of a factory",
    "C": "Apple of a fruit dealer",
    "D": "Paddy of a paddy dealer"
@@ -2206,7 +2206,7 @@
    "A": "Cash",
    "B": "Bank",
    "C": "Investment",
-   "D": "DStock"
+   "D": "Stock"
   },
   "answer": "B",
   "answer_text": null,

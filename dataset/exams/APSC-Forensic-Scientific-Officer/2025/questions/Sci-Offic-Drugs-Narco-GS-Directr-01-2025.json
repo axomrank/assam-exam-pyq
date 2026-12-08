@@ -6,8 +6,13 @@
   "paper": "Sci-Offic-Drugs-Narco-GS-Directr-01-2025",
   "q_no": 1,
   "context": null,
-  "question": "What is the chemical formula for phosphine gas?\nA) P2H3\nPH2O3\n)PH3",
-  "options": {},
+  "question": "What is the chemical formula for phosphine gas?",
+  "options": {
+   "A": "P2H3",
+   "B": "PH2O3",
+   "C": "PH3",
+   "D": "P2O5"
+  },
   "answer": null,
   "answer_text": null,
   "answer_note": null,
@@ -20,11 +25,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-Forensic-Scientific-Officer-2025-Sci-Offic-Drugs-Narco-GS-Directr-01-2025/q001.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -125,8 +128,13 @@
   "paper": "Sci-Offic-Drugs-Narco-GS-Directr-01-2025",
   "q_no": 5,
   "context": null,
-  "question": "What is the wavelength of yellow colour?\n(A) 530 nm 580 nm\nC) 620 nm ) 700 nm",
-  "options": {},
+  "question": "What is the wavelength of yellow colour?",
+  "options": {
+   "A": "530 nm",
+   "B": "580 nm",
+   "C": "620 nm",
+   "D": "700 nm"
+  },
   "answer": null,
   "answer_text": null,
   "answer_note": null,
@@ -139,11 +147,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-Forensic-Scientific-Officer-2025-Sci-Offic-Drugs-Narco-GS-Directr-01-2025/q005.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -360,12 +366,12 @@
   "paper": "Sci-Offic-Drugs-Narco-GS-Directr-01-2025",
   "q_no": 13,
   "context": null,
-  "question": "The first observation of the photoelectric effect was made by whom of the following scientists?\n(A) Albert Einstein",
+  "question": "The first observation of the photoelectric effect was made by whom of the following scientists?",
   "options": {
-   "A": "Heinrich Hertz",
-   "B": "Robert Williams",
-   "C": "John Dicosta",
-   "D": "SO/DFS/D&N/25/9/30-A"
+   "A": "Albert Einstein",
+   "B": "Heinrich Hertz",
+   "C": "Robert Williams",
+   "D": "John Dicosta"
   },
   "answer": "A",
   "answer_text": null,
@@ -379,11 +385,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "match_unverified"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-Forensic-Scientific-Officer-2025-Sci-Offic-Drugs-Narco-GS-Directr-01-2025/q013.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -625,12 +629,12 @@
   "paper": "Sci-Offic-Drugs-Narco-GS-Directr-01-2025",
   "q_no": 22,
   "context": null,
-  "question": "Which of the following alcohols is also known as methylated spirit?\n(A) Absolute alcohol",
+  "question": "Which of the following alcohols is also known as methylated spirit?",
   "options": {
-   "A": "Rectified spirit",
-   "B": "Caffeinated alcohol",
-   "C": "Denatured alcohol",
-   "D": "SO/DFS/D&N/25/9/30-A"
+   "A": "Absolute alcohol",
+   "B": "Rectified spirit",
+   "C": "Caffeinated alcohol",
+   "D": "Denatured alcohol"
   },
   "answer": "D",
   "answer_text": null,
@@ -644,11 +648,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "match_unverified"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-Forensic-Scientific-Officer-2025-Sci-Offic-Drugs-Narco-GS-Directr-01-2025/q022.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -892,12 +894,12 @@
   "paper": "Sci-Offic-Drugs-Narco-GS-Directr-01-2025",
   "q_no": 31,
   "context": null,
-  "question": "Which part of the poppy plant contains morphine?\n(A) Leaves Flowers ) Seeds Roots\nSO/DFS/D&N/25/9/30-A\n3. Which of the following is not a part of golden crescent?",
+  "question": "Which part of the poppy plant contains morphine?",
   "options": {
-   "A": "Afghanistan",
-   "B": "Pakistan",
-   "C": "Iran",
-   "D": "Burma (Myanmar)"
+   "A": "Leaves",
+   "B": "Flowers",
+   "C": "Seeds",
+   "D": "Roots"
   },
   "answer": "C",
   "answer_text": null,
@@ -911,11 +913,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "match_unverified"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-Forensic-Scientific-Officer-2025-Sci-Offic-Drugs-Narco-GS-Directr-01-2025/q031.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -1099,12 +1099,12 @@
   "paper": "Sci-Offic-Drugs-Narco-GS-Directr-01-2025",
   "q_no": 39,
   "context": null,
-  "question": "Fisher-Morris test is a chemical test used for the detection of which of the following drugs?\n(A) Methaqualone",
+  "question": "Fisher-Morris test is a chemical test used for the detection of which of the following drugs?",
   "options": {
-   "A": "LSD",
-   "B": "Methamphetamine",
-   "C": "THC",
-   "D": "SO/DFS/D&N/25/9/30-A"
+   "A": "Methaqualone",
+   "B": "LSD",
+   "C": "Methamphetamine",
+   "D": "THC"
   },
   "answer": "A",
   "answer_text": null,
@@ -1118,11 +1118,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "match_unverified"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-Forensic-Scientific-Officer-2025-Sci-Offic-Drugs-Narco-GS-Directr-01-2025/q039.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -1132,8 +1130,13 @@
   "paper": "Sci-Offic-Drugs-Narco-GS-Directr-01-2025",
   "q_no": 40,
   "context": null,
-  "question": "Which of the following is not a principal peak at m/z for methamphetamine?\n(A) 58 B 91\nC) 59",
-  "options": {},
+  "question": "Which of the following is not a methamphetamine?",
+  "options": {
+   "A": "58",
+   "B": "91",
+   "C": "59",
+   "D": "25"
+  },
   "answer": "D",
   "answer_text": null,
   "answer_note": null,
@@ -1146,11 +1149,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-Forensic-Scientific-Officer-2025-Sci-Offic-Drugs-Narco-GS-Directr-01-2025/q040.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -1194,7 +1195,7 @@
    "A": "Prussian blue test",
    "B": "Thiocyanate test",
    "C": "Fujiwara test",
-   "D": "DScott test"
+   "D": "Scott test"
   },
   "answer": "A",
   "answer_text": null,
@@ -1336,12 +1337,12 @@
   "paper": "Sci-Offic-Drugs-Narco-GS-Directr-01-2025",
   "q_no": 47,
   "context": null,
-  "question": "Cholera-like disease is mimicked by\nwhich of the following poisons?\nBromide",
+  "question": "Cholera-like disease is mimicked by which of the following poisons?",
   "options": {
-   "A": "Arsenic",
-   "B": "Zinc",
-   "C": "Iodide",
-   "D": "SO/DFS/D&N/25/9/30-A"
+   "A": "Bromide",
+   "B": "Arsenic",
+   "C": "Zinc",
+   "D": "Iodide"
   },
   "answer": "B",
   "answer_text": null,
@@ -1355,11 +1356,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "match_unverified"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-Forensic-Scientific-Officer-2025-Sci-Offic-Drugs-Narco-GS-Directr-01-2025/q047.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -1369,8 +1368,13 @@
   "paper": "Sci-Offic-Drugs-Narco-GS-Directr-01-2025",
   "q_no": 48,
   "context": null,
-  "question": "Which of the following is not a characteristic m/z ion peak of endosulfan insecticide in mass spectrometry?\n(A) 195\nB 36\n) 237",
-  "options": {},
+  "question": "Which of the following is not a characteristic m/z ion peak of endosulfan insecticide in mass spectrometry?",
+  "options": {
+   "A": "195",
+   "B": "36",
+   "C": "237",
+   "D": "25"
+  },
   "answer": "D",
   "answer_text": null,
   "answer_note": null,
@@ -1383,11 +1387,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-Forensic-Scientific-Officer-2025-Sci-Offic-Drugs-Narco-GS-Directr-01-2025/q048.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -1513,12 +1515,12 @@
   "paper": "Sci-Offic-Drugs-Narco-GS-Directr-01-2025",
   "q_no": 53,
   "context": null,
-  "question": "Pick the correct preposition from the options given below to complete the following sentence : Sentence : my mother, all the members of my family went to see the trade fair yesterday.",
+  "question": "Pick the correct preposition from the options given below to complete the following sentence: ____ my mother, all the members of my family went to see the trade fair yesterday.",
   "options": {
-   "A": "Besides Beside",
-   "B": "Apart",
-   "C": "long",
-   "D": "SO/DFS/D&N/25/9/30-A"
+   "A": "Besides",
+   "B": "Beside",
+   "C": "Apart",
+   "D": "Along"
   },
   "answer": "A",
   "answer_text": null,
@@ -1532,11 +1534,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "match_unverified"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-Forensic-Scientific-Officer-2025-Sci-Offic-Drugs-Narco-GS-Directr-01-2025/q053.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -1811,12 +1811,12 @@
   "paper": "Sci-Offic-Drugs-Narco-GS-Directr-01-2025",
   "q_no": 63,
   "context": null,
-  "question": "Pick a word from the options that can replace the phrase given below : Phrase : To sail around\n(A) Circumstance",
+  "question": "Pick a word from the options that can replace the phrase given below: Phrase: To sail around",
   "options": {
-   "A": "Circumscribe",
-   "B": "Circle",
-   "C": "Circumnavigate",
-   "D": "SO/DFS/D&N/25/9/30-A"
+   "A": "Circumstance",
+   "B": "Circumscribe",
+   "C": "Circle",
+   "D": "Circumnavigate"
   },
   "answer": "D",
   "answer_text": null,
@@ -1830,11 +1830,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "match_unverified"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-Forensic-Scientific-Officer-2025-Sci-Offic-Drugs-Narco-GS-Directr-01-2025/q063.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -1962,12 +1960,12 @@
   "paper": "Sci-Offic-Drugs-Narco-GS-Directr-01-2025",
   "q_no": 68,
   "context": null,
-  "question": "Which of the following statements about the process of election of the President of India is not correct?\n(A) The President of India is indirectly elected by an electoral college consisting of elected representative of both houses of Parliament and the State legislature.",
+  "question": "Which of the following statements about the process of election of the President of India is not correct?",
   "options": {
-   "A": "The President of India is elected by means of 'single non-transferable vote' system.",
-   "B": "Article 58 of the Constitution of India lays down the principal qualifications to be eligible for selection as the President of India.",
-   "C": "A person must be a citizen of India and at least 35 years of age to be eligible for election as the President of India.",
-   "D": "SO/DFS/D&N/25/9/30-A"
+   "A": "The President of India is indirectly elected by an electoral college consisting of elected representative of both houses of Parliament and the State legislature.",
+   "B": "The President of India is elected by means of 'single non-transferable vote' system.",
+   "C": "Article 58 of the Constitution of India lays down the principal qualifications to be eligible for selection as the President of India.",
+   "D": "A person must be a citizen of India and at least 35 years of age to be eligible for election as the President of India."
   },
   "answer": "B",
   "answer_text": null,
@@ -1981,11 +1979,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "match_unverified"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-Forensic-Scientific-Officer-2025-Sci-Offic-Drugs-Narco-GS-Directr-01-2025/q068.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -2084,12 +2080,12 @@
   "paper": "Sci-Offic-Drugs-Narco-GS-Directr-01-2025",
   "q_no": 72,
   "context": null,
-  "question": "Consider the following statements about 'Paik system' of the Ahom rule :\n(i) Momai Tamuli Barbarua formalized the Paik system during Swargadeo Pratap Singha's rule.\n(ii) Paik system was a coercive socio-administrative arrangement where adult males were obliged to serve the State in exchange of land for cultivation.\n(iii) Some Paiks like Chamua Paiks were not required to serve as manual labour.\nChoose the correct answer.\n(A) Only (i) is correct",
+  "question": "Consider the following statements about 'Paik system' of the Ahom rule:\n(i) Momai Tamuli Barbarua formalized the Paik system during Swargadeo Pratap Singha's rule.\n(ii) Paik system was a coercive socio-administrative arrangement where adult males were obliged to serve the State in exchange of land for cultivation.\n(iii) Some Paiks like Chamua Paiks were not required to serve as manual labour.\nChoose the correct answer.",
   "options": {
-   "A": "Only (i) and (ii) are correct",
-   "B": "Only (ii) and (iii) are correct",
-   "C": "All the statements are correct",
-   "D": "SO/DFS/D&N/25/9/30-A 11"
+   "A": "Only (i) is correct",
+   "B": "Only (i) and (ii) are correct",
+   "C": "Only (ii) and (iii) are correct",
+   "D": "All the statements are correct"
   },
   "answer": "D",
   "answer_text": null,
@@ -2103,11 +2099,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "match_unverified"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-Forensic-Scientific-Officer-2025-Sci-Offic-Drugs-Narco-GS-Directr-01-2025/q072.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -2264,12 +2258,12 @@
   "paper": "Sci-Offic-Drugs-Narco-GS-Directr-01-2025",
   "q_no": 78,
   "context": null,
-  "question": "Consider the following statements about G20 :\n(i) African Union (AU) is the 21st member of G20.\n(ii) G20 was originally formed for global economic stability and to prevent financial crisis.\n(iii) The next summit of G20 will be held in South Africa in 2025.\nChoose the correct answer.\n(A) Only (i) is correct",
+  "question": "Consider the following statements about G20:\n(i) African Union (AU) is the 21st member of G20.\n(ii) G20 was originally formed for global economic stability and to prevent financial crisis.\n(iii) The next summit of G20 will be held in South Africa in 2025.\nChoose the correct answer.",
   "options": {
-   "A": "Only (ii) is correct",
-   "B": "Only (ij) and (ii) are correct",
-   "C": "All the statements are correct",
-   "D": "SO/DFS/D&N/25/9/30-A"
+   "A": "Only (i) is correct",
+   "B": "Only (ii) is correct",
+   "C": "Only (i) and (ii) are correct",
+   "D": "All the statements are correct"
   },
   "answer": "D",
   "answer_text": null,
@@ -2283,11 +2277,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "match_unverified"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-Forensic-Scientific-Officer-2025-Sci-Offic-Drugs-Narco-GS-Directr-01-2025/q078.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -2649,12 +2641,12 @@
   "paper": "Sci-Offic-Drugs-Narco-GS-Directr-01-2025",
   "q_no": 91,
   "context": null,
-  "question": "Which one of the following is a common material used in the construction of superconducting magnets for maglev trains?\n(A)Copper-zinc alloy",
+  "question": "Which one of the following is a common material used in the construction of superconducting magnets for maglev trains?",
   "options": {
-   "A": "Calcium oxide-strontium oxide composites",
-   "B": "Yttrium barium copper oxide",
-   "C": "Silicon-magnesium-boron composites",
-   "D": "SO/DFS/D&N/25/9/30-A"
+   "A": "Copper-zinc alloy",
+   "B": "Calcium oxide-strontium oxide composites",
+   "C": "Yttrium barium copper oxide",
+   "D": "Silicon-magnesium-boron composites"
   },
   "answer": "C",
   "answer_text": null,
@@ -2668,11 +2660,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "match_unverified"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-Forensic-Scientific-Officer-2025-Sci-Offic-Drugs-Narco-GS-Directr-01-2025/q091.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -2713,7 +2703,7 @@
   "context": null,
   "question": "In biology, which one of the following is known as the powerhouse of a cell?",
   "options": {
-   "A": "AProtoplasm",
+   "A": "Protoplasm",
    "B": "Mitochondria",
    "C": "Chromosome",
    "D": "Gene"
@@ -2856,12 +2846,12 @@
   "paper": "Sci-Offic-Drugs-Narco-GS-Directr-01-2025",
   "q_no": 98,
   "context": null,
-  "question": "Which one of the following vitamins helps in blood clotting?\n(A) Vitamin B12",
+  "question": "Which one of the following vitamins helps in blood clotting?",
   "options": {
-   "A": "Vitamin P",
-   "B": "Vitamin E",
-   "C": "Vitamin K",
-   "D": "SO/DFS/D&N/25/9/30-A 15"
+   "A": "Vitamin B12",
+   "B": "Vitamin P",
+   "C": "Vitamin E",
+   "D": "Vitamin K"
   },
   "answer": "D",
   "answer_text": null,
@@ -2875,11 +2865,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "match_unverified"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-Forensic-Scientific-Officer-2025-Sci-Offic-Drugs-Narco-GS-Directr-01-2025/q098.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -2894,7 +2882,7 @@
    "A": "(i) and (ii) are correct",
    "B": "(ii) and (iii) are correct",
    "C": "iii) and (iv) are correct",
-   "D": "DOnly (i) is correct"
+   "D": "Only (i) is correct"
   },
   "answer": "A",
   "answer_text": null,
@@ -2918,12 +2906,12 @@
   "paper": "Sci-Offic-Drugs-Narco-GS-Directr-01-2025",
   "q_no": 100,
   "context": null,
-  "question": "India's first fast breeder nuclear\nreactor for generation of electricity\nis situated in",
+  "question": "India's first fast breeder nuclear reactor for generation of electricity is situated in",
   "options": {
    "A": "Kaiga",
    "B": "Kalpakkam",
    "C": "Kudankulam",
-   "D": "Kota SEAL SO/DFS/D&N/25/9/30-A 16 26T-70×4"
+   "D": "Kota"
   },
   "answer": "B",
   "answer_text": null,
@@ -2937,12 +2925,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "match_unverified"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-Forensic-Scientific-Officer-2025-Sci-Offic-Drugs-Narco-GS-Directr-01-2025/q100.webp",
-   "images/APSC-Forensic-Scientific-Officer-2025-Sci-Offic-Drugs-Narco-GS-Directr-01-2025/q100-1.webp"
-  ],
+  "images": [],
   "in_site": true
  }
 ]

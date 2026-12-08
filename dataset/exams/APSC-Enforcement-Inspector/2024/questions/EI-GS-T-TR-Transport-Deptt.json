@@ -2790,12 +2790,12 @@
   "paper": "EI-GS-T-TR-Transport-Deptt",
   "q_no": 96,
   "context": null,
-  "question": "Consider the following statements and select the correct answer from the codes given below :\n(i) Blockchain is a public digital ledger that is used to record transaction across many computers in a network.\n(ii) Blockchain technology has eliminated the possibility of tampering of records.\n(iii) Blockchain technology works for cryptocurrency systems only.\n(iv) Blockchain began with a person named Kim Su-ho.\n: capos\n(A) (i) only\n(B) (i) and (ii) only\n(C) (ii) and (iii) only\n(D) All statements are correct\n97. Consider the following statements and select the correct answer from the code's given below :\n(i) In cyber security parlance, a keylogger is a person who handles the keys to the server room.\n(ii) In cyber security parlance, a keylogger may be a software.\n(iii) In cyber security parlance, a keylogger may be a hardware.\n(iv) A keylogger keeps track of and records the keystrokes one type in an infected computer.\nCodes :\n(A) (i)",
+  "question": "Consider the following statements and select the correct answer from the codes given below :\n(i) Blockchain is a public digital ledger that is used to record transaction across many computers in a network.\n(ii) Blockchain technology has eliminated the possibility of tampering of records.\n(iii) Blockchain technology works for cryptocurrency systems only.\n(iv) Blockchain began with a person named Kim Su-ho.",
   "options": {
-   "A": "(ii) and (iv) only",
-   "B": "(iii) and (iv) only",
-   "C": "(ii), (ii) and (iv)",
-   "D": "21 [ P.T.O."
+   "A": "(i) only",
+   "B": "(i) and (ii) only",
+   "C": "(ii) and (iii) only",
+   "D": "All statements are correct"
   },
   "answer": "B",
   "answer_text": null,
@@ -2809,11 +2809,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "match_unverified"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-Enforcement-Inspector-2024-EI-GS-T-TR-Transport-Deptt/q096.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {

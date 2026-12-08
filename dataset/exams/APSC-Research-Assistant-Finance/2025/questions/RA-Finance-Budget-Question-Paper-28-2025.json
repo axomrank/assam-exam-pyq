@@ -1931,12 +1931,12 @@
   "paper": "RA-Finance-Budget-Question-Paper-28-2025",
   "q_no": 68,
   "context": null,
-  "question": "Assam is facing a significant concern over college dropouts, with a a dropout rate of 10·5% in higher secondary schools, ranking third in the country. The main reasons for this include poverty, lack of nearby educational institutions, and early marriage, particularly among girls. The state's efforts to address this issue include initiatives like Samagra Shiksha and the National Education Policy 2020, which promote free education and vocational training.\nIdentify the reason for college dropout in Assam.\n(A) Lack of interest in studies\nPoverty and financial constraints\nPoor infrastructure\n()Lack of job opportunities\n69. Identify the gerund in the following sentence :\nReading is her favourite pastime.\n)Reading",
+  "question": "Assam is facing a significant concern over college dropouts, with a dropout rate of 10.5% in higher secondary schools, ranking third in the country. The main reasons for this include poverty, lack of nearby educational institutions, and early marriage, particularly among girls. The state's efforts to address this issue include initiatives like Samagra Shiksha and the National Education Policy 2020, which promote free education and vocational training.\n  Identify the reason for college dropout in Assam.",
   "options": {
-   "A": "her",
-   "B": "favourite",
-   "C": "pastime",
-   "D": "13 [ P.T.O."
+   "A": "Lack of interest in studies",
+   "B": "Poverty and financial constraints",
+   "C": "Poor infrastructure",
+   "D": "Lack of job opportunities"
   },
   "answer": "B",
   "answer_text": null,
@@ -1950,11 +1950,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "match_unverified"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-Research-Assistant-Finance-2025-RA-Finance-Budget-Question-Paper-28-2025/q068.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -1964,12 +1962,12 @@
   "paper": "RA-Finance-Budget-Question-Paper-28-2025",
   "q_no": 69,
   "context": null,
-  "question": "Identify the gerund in the following\nsentence :\nReading is her favourite pastime.\n)Reading\n(her\nfavourite\npastime",
+  "question": "Identify the gerund in the following sentence: Reading is her favourite pastime.",
   "options": {
-   "A": "",
-   "B": "",
-   "C": "",
-   "D": ""
+   "A": "Reading",
+   "B": "her",
+   "C": "favourite",
+   "D": "pastime"
   },
   "answer": "A",
   "answer_text": null,
@@ -1983,12 +1981,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete",
-   "options_repeat"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-Research-Assistant-Finance-2025-RA-Finance-Budget-Question-Paper-28-2025/q069.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -2602,11 +2597,10 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "possibly_merged"
+   "possibly_merged",
+   "reocr"
   ],
-  "images": [
-   "images/APSC-Research-Assistant-Finance-2025-RA-Finance-Budget-Question-Paper-28-2025/q090.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -2877,12 +2871,12 @@
   "paper": "RA-Finance-Budget-Question-Paper-28-2025",
   "q_no": 100,
   "context": "direction from the Union\nGovernment",
-  "question": "Which of the following statements correctly evaluates the impact of GST 2·0 reforms proposed in recent policy discourse?\n(A) It ignores services sector\n() It increases multiplicity of rates\n() A two-rate structure with simplified compliance",
+  "question": "Which of the following statements correctly evaluates the impact of GST 2.0 reforms proposed in recent policy discourse?",
   "options": {
-   "A": "It raises compliance burden",
-   "B": "RAB-F/I/26/7/95-A 21 [ P.T.O.",
-   "C": "RAB-F/I/26/7/95-A 23 [ P.T.O.",
-   "D": "RAB-F/I/26/7/95-A 24 26T-385×4"
+   "A": "It ignores services sector",
+   "B": "It increases multiplicity of rates",
+   "C": "A two-rate structure with simplified compliance",
+   "D": "It raises compliance burden"
   },
   "answer": "C",
   "answer_text": null,
@@ -2896,14 +2890,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "match_unverified"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-Research-Assistant-Finance-2025-RA-Finance-Budget-Question-Paper-28-2025/q100.webp",
-   "images/APSC-Research-Assistant-Finance-2025-RA-Finance-Budget-Question-Paper-28-2025/q100-1.webp",
-   "images/APSC-Research-Assistant-Finance-2025-RA-Finance-Budget-Question-Paper-28-2025/q100-2.webp",
-   "images/APSC-Research-Assistant-Finance-2025-RA-Finance-Budget-Question-Paper-28-2025/q100-3.webp"
-  ],
+  "images": [],
   "in_site": true
  }
 ]

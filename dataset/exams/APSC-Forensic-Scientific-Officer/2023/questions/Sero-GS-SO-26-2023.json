@@ -301,7 +301,7 @@
    "A": "Alec Jeffreys",
    "B": "Karl Landsteiner",
    "C": "James Marsh",
-   "D": "DMathieu Orfila"
+   "D": "Mathieu Orfila"
   },
   "answer": "B",
   "answer_text": null,
@@ -1550,7 +1550,7 @@
    "A": "West Khasi Hills district",
    "B": "East Khasi Hills district",
    "C": "East Garo Hills district",
-   "D": "DRi Bhoi district"
+   "D": "Ri Bhoi district"
   },
   "answer": "B",
   "answer_text": null,
@@ -2561,7 +2561,7 @@
   "context": null,
   "question": "An excellent fuel which burns without smoke is the biogas. What is the main constituent of it?",
   "options": {
-   "A": "AHydrogen",
+   "A": "Hydrogen",
    "B": "Carbon dioxide",
    "C": "Methane",
    "D": "Oxygen"
@@ -2880,12 +2880,12 @@
   "paper": "Sero-GS-SO-26-2023",
   "q_no": 100,
   "context": null,
-  "question": "Complete the sentence with the correct option : Lena asked,",
+  "question": "Complete the sentence with the correct option :\nLena asked, ____",
   "options": {
-   "A": "\"Where had I been yesterday?\" \"Where she had been yesterday?\"",
-   "B": "\"Where she was the day before?\"",
-   "C": "\"Where she could be the day before?\" SORFSL/SER/24/60-A 15 [ P.T.O. *",
-   "D": "SORFSL/SER/24/60-A 16 24T-90×4"
+   "A": "\"Where had I been yesterday?\"",
+   "B": "\"Where she had been yesterday?\"",
+   "C": "\"Where she was the day before?\"",
+   "D": "\"Where she could be the day before?\""
   },
   "answer": "A",
   "answer_text": null,
@@ -2899,13 +2899,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "match_unverified"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-Forensic-Scientific-Officer-2023-Sero-GS-SO-26-2023/q100.webp",
-   "images/APSC-Forensic-Scientific-Officer-2023-Sero-GS-SO-26-2023/q100-1.webp",
-   "images/APSC-Forensic-Scientific-Officer-2023-Sero-GS-SO-26-2023/q100-2.webp"
-  ],
+  "images": [],
   "in_site": true
  }
 ]

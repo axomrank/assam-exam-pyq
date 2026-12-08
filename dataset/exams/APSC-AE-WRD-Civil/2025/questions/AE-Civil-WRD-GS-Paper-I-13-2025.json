@@ -388,12 +388,12 @@
   "paper": "AE-Civil-WRD-GS-Paper-I-13-2025",
   "q_no": 14,
   "context": null,
-  "question": "Meanders are the features formed by\n(i) oceans\n(ii) glaciers\n(ii) rivers ivstreams",
+  "question": "Meanders are the features formed by\n(i) oceans\n(ii) glaciers\n(iii) rivers\n(iv) streams",
   "options": {
-   "A": "Choose the correct answer from the codes given below.",
-   "B": "i) and (ii) only",
-   "C": "ii) and (iii) only i) and v) only",
-   "D": "i)(ii),(ii)and (iv)"
+   "A": "(i) and (ii) only",
+   "B": "(ii) and (iii) only",
+   "C": "(iii) and (iv) only",
+   "D": "(i), (ii), (iii) and (iv)"
   },
   "answer": "C",
   "answer_text": null,
@@ -407,11 +407,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "match_unverified"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-AE-WRD-Civil-2025-AE-Civil-WRD-GS-Paper-I-13-2025/q014.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -891,12 +889,12 @@
   "paper": "AE-Civil-WRD-GS-Paper-I-13-2025",
   "q_no": 31,
   "context": null,
-  "question": "Some of the highly flood-prone river basins are listed below :\n(i) The Brahmaputra\n(ii) The Ganges (iii The Indus\n(iv) The Narmada\nChoose the correct sequence of descending order of intensity of flooding in the river basins from the following codes.\n(i)(ii),(iiiiv)\n(iii)ii))v)\n(ii),),(iii),v)\n(ii),(i),(v),(ii\n32. Which of the following methods and approaches is/are used to estimate floods?\n(i) Flood routing\n(ii) Flood frequency analysis\n(iii) Unit hydrograph\n(iv) Watershed models\nChoose the correct answer from the\ncodes given below.\n)(ii) only",
+  "question": "Some of the highly flood-prone river basins are listed below:\n(i) The Brahmaputra\n(ii) The Ganges\n(iii) The Indus\n(iv) The Narmada\nChoose the correct sequence of descending order of intensity of flooding in the river basins from the following codes.",
   "options": {
-   "A": "ii) and ii) only",
-   "B": "ii), (iii) and v) only",
-   "C": "i)(ii),(iii)and(v)",
-   "D": "9 [ P.T.O."
+   "A": "(i), (ii), (iii), (iv)",
+   "B": "(iii), (ii), (i), (iv)",
+   "C": "(ii), (i), (iii), (iv)",
+   "D": "(ii), (i), (iv), (iii)"
   },
   "answer": "A",
   "answer_text": null,
@@ -910,11 +908,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "match_unverified"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-AE-WRD-Civil-2025-AE-Civil-WRD-GS-Paper-I-13-2025/q031.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -953,12 +949,12 @@
   "paper": "AE-Civil-WRD-GS-Paper-I-13-2025",
   "q_no": 33,
   "context": null,
-  "question": "Which of the following are earth embankments that help in the protection from floods?\n(i) Levee\n(ii) Groyne\n(ii) Guide banks",
+  "question": "Which of the following are earth embankments that help in the protection from floods?\n(i) Levee\n(ii) Groyne\n(iii) Guide banks\n(iv) Dyke",
   "options": {
-   "A": "v Dyke Choose the correct answer from the codes given below.",
-   "B": "i) and (ii) only",
-   "C": "i) and (iii) only ii) and iv) only",
-   "D": "and v only"
+   "A": "(i) and (ii) only",
+   "B": "(i) and (iii) only",
+   "C": "(ii) and (iv) only",
+   "D": "(i) and (iv) only"
   },
   "answer": "D",
   "answer_text": null,
@@ -972,11 +968,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "match_unverified"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-AE-WRD-Civil-2025-AE-Civil-WRD-GS-Paper-I-13-2025/q033.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -1015,12 +1009,12 @@
   "paper": "AE-Civil-WRD-GS-Paper-I-13-2025",
   "q_no": 35,
   "context": null,
-  "question": "Which of the following are non-precipitation floods?\n(i) Urban flood\n(ii) Flash flood (ii Coastal flood (iv Ice jam flood",
+  "question": "Which of the following are non-precipitation floods?\n(i) Urban flood\n(ii) Flash flood\n(iii) Coastal flood\n(iv) Ice jam flood",
   "options": {
-   "A": "Choose the correct answer from the codes given below.",
-   "B": "i) and (ii) only ii) and i) only",
-   "C": "iii) and iv) only",
-   "D": "i)andiv) only"
+   "A": "(i) and (ii) only",
+   "B": "(ii) and (iii) only",
+   "C": "(iii) and (iv) only",
+   "D": "(i) and (iv) only"
   },
   "answer": "C",
   "answer_text": null,
@@ -1034,11 +1028,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "match_unverified"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-AE-WRD-Civil-2025-AE-Civil-WRD-GS-Paper-I-13-2025/q035.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -1048,12 +1040,12 @@
   "paper": "AE-Civil-WRD-GS-Paper-I-13-2025",
   "q_no": 36,
   "context": null,
-  "question": "What are the major causes of flooding?\n(i) Urban development\n(ii) Climate patterns",
+  "question": "What are the major causes of flooding?\n(i) Urban development\n(ii) Climate patterns\n(iii) Flood zoning\n(iv) Flood barriers",
   "options": {
-   "A": "ii) Flood zoning Flood barriers Choose the correct answer from the codes given below. i) and (ii) only",
-   "B": "ii) and ii) only",
-   "C": "i),(ii) and v) only",
-   "D": "ii),(iii) and v) only"
+   "A": "(i) and (ii) only",
+   "B": "(ii) and (iii) only",
+   "C": "(i), (ii) and (iv) only",
+   "D": "(ii), (iii) and (iv) only"
   },
   "answer": "A",
   "answer_text": null,
@@ -1067,11 +1059,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "match_unverified"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-AE-WRD-Civil-2025-AE-Civil-WRD-GS-Paper-I-13-2025/q036.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -1081,12 +1071,12 @@
   "paper": "AE-Civil-WRD-GS-Paper-I-13-2025",
   "q_no": 37,
   "context": null,
-  "question": "Which of the following organizations are directly associated with flood management in Assam?\n(i) The Assam State Disaster Management Authority\n(ii)The Water Resources Department of the Government of Assam",
+  "question": "Which of the following organizations are directly associated with flood management in Assam?\n(i) The Assam State Disaster Management Authority\n(ii)The Water Resources Department of the Government of Assam\n(iii) The Flood and River Erosion Management Agency of Assam\n(iv) The North Eastern Council\nChoose the correct answer from the\ncodes given below.",
   "options": {
-   "A": "ii) The Flood and River Erosion Management Agency of Assam",
-   "B": "iv) The North Eastern Council Choose the correct answer from the codes given below.",
-   "C": "i) and ii) only",
-   "D": "i) and (iii) only i), (ii) and (iii) only ii),(ii)and vonly"
+   "A": "(i) and (ii) only",
+   "B": "i)and (iii) only",
+   "C": ", (ii) and i) only",
+   "D": "ii)(iii)and(ivonly"
   },
   "answer": "C",
   "answer_text": null,
@@ -1100,11 +1090,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "match_unverified"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-AE-WRD-Civil-2025-AE-Civil-WRD-GS-Paper-I-13-2025/q037.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -1320,12 +1308,12 @@
   "paper": "AE-Civil-WRD-GS-Paper-I-13-2025",
   "q_no": 45,
   "context": null,
-  "question": "Climatological disasters are severe\nand larger events caused by long-\nterm variations in climate patterns,\nsome of these are\n(i) blizzard\n(ii) hurricane\n(iii) tsunami\niv drought\nChoose the correct answer from the\ncodes given below.",
+  "question": "Climatological disasters are severe and larger events caused by long-term variations in climate patterns, some of these are\n(i) blizzard\n(ii) hurricane\n(iii) tsunami\n(iv) drought",
   "options": {
    "A": "(i) and (ii) only",
-   "B": "(i) and (ii) only",
+   "B": "(i) and (iii) only",
    "C": "(i), (ii) and (iii) only",
-   "D": "(ii)and iv) only"
+   "D": "(i), (ii) and (iv) only"
   },
   "answer": "D",
   "answer_text": null,
@@ -1339,11 +1327,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_repeat"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-AE-WRD-Civil-2025-AE-Civil-WRD-GS-Paper-I-13-2025/q045.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -1382,12 +1368,12 @@
   "paper": "AE-Civil-WRD-GS-Paper-I-13-2025",
   "q_no": 47,
   "context": null,
-  "question": "The tropical cyclone Remal, the first cyclonic storm of the 2024 North Indian Ocean cyclone season, mainly affected\n(i) West Bengal\n(ii) Odisha\n(iii Assam\n(iv Mizoram\nChoose the correct answer from the\ncodes given below.\n(i), (ii) and iv) only\n(i),(ii) and v) only\n(ii),(iii) and v) only\n(i)(ii),(ii)andiv)\n48. Considering the Assam Flood Hazard Atlas, IS Code 8835 : 1978 stipulates that the drains are broadly classified into the following categories according to the purpose for which these are constructed. Match the following List :\nTypes of Purpose of Construction Drains\na. Cunnette 1. A small drain constructed in the bed of main drain at level lower than the normal bed levels of the main drain of carrying\ndischarge without allowing it to spread across the entire section of the main drain\nb. Link 2. Subcatchment into the drains outfall drain\nc. Outfall 3. To drain the water by drains connecting borrow pits along roads, railway lines, etc.\nd. Ditch 4. Drains into a nullah or a drains river from a particular catchment.\nChoose the correct answer from the\ncodes given below.\n(A) a b c d 2 3 4 1",
+  "question": "The tropical cyclone Remal, the first cyclonic storm of the 2024 North Indian Ocean cyclone season, mainly affected\n(i) West Bengal\n(ii) Odisha\n(iii) Assam\n(iv) Mizoram",
   "options": {
-   "A": "a b c d 1 4 3 2",
-   "B": "a b c d 1 2 4 3",
-   "C": "a b c d 3 4 2 1",
-   "D": "13 [ P.T.O."
+   "A": "(i), (ii) and (iv) only",
+   "B": "(i), (iii) and (iv) only",
+   "C": "(ii), (iii) and (iv) only",
+   "D": "(i), (ii), (iii) and (iv)"
   },
   "answer": "B",
   "answer_text": null,
@@ -1401,11 +1387,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "match_unverified"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-AE-WRD-Civil-2025-AE-Civil-WRD-GS-Paper-I-13-2025/q047.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -2953,7 +2937,7 @@
    "A": "I always lie.",
    "B": "I occasionally lie.",
    "C": "I always speak the truth.",
-   "D": "I occasionally speak the truth. EAC/DWR/I/25/8/16-A 23 SEAL EAC/DWR/I/25/8/16-A 24 26T-910×4"
+   "D": "I occasionally speak the truth"
   },
   "answer": "B",
   "answer_text": null,

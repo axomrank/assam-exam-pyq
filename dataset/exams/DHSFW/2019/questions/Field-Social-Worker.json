@@ -96,7 +96,7 @@
   "question": "Which of the following is the deepest lake in the world?",
   "options": {
    "A": "Caspian Sea",
-   "B": "BBaikal",
+   "B": "Baikal",
    "C": "Tanganyika",
    "D": "Victoria"
   },
@@ -125,7 +125,7 @@
   "question": "What is the capital of Canada? Ottawa Montreal\nToronto\nDetroit\n11/ What is the currency of Bangladesh?",
   "options": {
    "A": "Ringgit",
-   "B": "BRupee",
+   "B": "Rupee",
    "C": "Rupiah",
    "D": "Taka"
   },
@@ -151,12 +151,17 @@
   "paper": "Field-Social-Worker",
   "q_no": 12,
   "context": null,
-  "question": "Baghdad is situated on the bank of + (A) Tigris river Thames river\nSeine river\nDarling river\n/6",
-  "options": {},
-  "answer": null,
+  "question": "Baghdad is situated on the bank of",
+  "options": {
+   "A": "Tigris river",
+   "B": "Thames river",
+   "C": "Seine river",
+   "D": "Darling river"
+  },
+  "answer": "A",
   "answer_text": null,
   "answer_note": null,
-  "answer_source": null,
+  "answer_source": "ai_answer",
   "has_visual": false,
   "text_source": "ocr",
   "page": 3,
@@ -165,11 +170,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete"
+   "reocr"
   ],
-  "images": [
-   "images/DHSFW-2019-Field-Social-Worker/q012.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -326,12 +329,17 @@
   "paper": "Field-Social-Worker",
   "q_no": 19,
   "context": null,
-  "question": "Bandipur National Park is situated in +y) Tamil Nadu\n(B) Karnataka\n(C) Kerala\n(D) Maharashtra",
-  "options": {},
-  "answer": null,
+  "question": "Bandipur National Park is situated in",
+  "options": {
+   "A": "Tamil Nadu",
+   "B": "Karnataka",
+   "C": "Kerala",
+   "D": "Maharashtra"
+  },
+  "answer": "B",
   "answer_text": null,
   "answer_note": null,
-  "answer_source": null,
+  "answer_source": "ai_answer",
   "has_visual": false,
   "text_source": "ocr",
   "page": 4,
@@ -340,11 +348,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete"
+   "reocr"
   ],
-  "images": [
-   "images/DHSFW-2019-Field-Social-Worker/q019.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -412,12 +418,17 @@
   "paper": "Field-Social-Worker",
   "q_no": 22,
   "context": null,
-  "question": "Which of the following is the capital of + Andaman and Nicobar Islands? Kavaratti B Puducherry (cPort Blair\n(D) Silvassa",
-  "options": {},
-  "answer": null,
+  "question": "Which of the following is the capital of Andaman and Nicobar Islands?",
+  "options": {
+   "A": "Kavaratti",
+   "B": "Puducherry",
+   "C": "Port Blair",
+   "D": "Silvassa"
+  },
+  "answer": "C",
   "answer_text": null,
   "answer_note": null,
-  "answer_source": null,
+  "answer_source": "ai_answer",
   "has_visual": false,
   "text_source": "ocr",
   "page": 4,
@@ -426,11 +437,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete"
+   "reocr"
   ],
-  "images": [
-   "images/DHSFW-2019-Field-Social-Worker/q022.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -620,12 +629,17 @@
   "paper": "Field-Social-Worker",
   "q_no": 30,
   "context": null,
-  "question": "Where is Barabati Stadium situated? + A) Bhubaneswar Kanpur ) Cuttack Mumbai",
-  "options": {},
-  "answer": null,
+  "question": "Where is Barabati Stadium situated?",
+  "options": {
+   "A": "Bhubaneswar",
+   "B": "Kanpur",
+   "C": "Cuttack",
+   "D": "Mumbai"
+  },
+  "answer": "C",
   "answer_text": null,
   "answer_note": null,
-  "answer_source": null,
+  "answer_source": "ai_answer",
   "has_visual": false,
   "text_source": "ocr",
   "page": 5,
@@ -634,11 +648,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete"
+   "reocr"
   ],
-  "images": [
-   "images/DHSFW-2019-Field-Social-Worker/q030.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -648,12 +660,12 @@
   "paper": "Field-Social-Worker",
   "q_no": 31,
   "context": null,
-  "question": "Who was the first man to go into space?\n(A) Valentina Tereshkova Yuri Gagarin Aleksei Leonov (Neil Armstrong\n32. Who was the first woman to conquer Mount Everest?",
+  "question": "Who was the first man to go into space?",
   "options": {
-   "A": "Arti Pradhan",
-   "B": "Bechendri Pal",
-   "C": "Junko Tabei",
-   "D": "Nawang Gombu"
+   "A": "Valentina Tereshkova",
+   "B": "Yuri Gagarin",
+   "C": "Aleksei Leonov",
+   "D": "Neil Armstrong"
   },
   "answer": "B",
   "answer_text": null,
@@ -667,11 +679,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "match_unverified"
+   "reocr"
   ],
-  "images": [
-   "images/DHSFW-2019-Field-Social-Worker/q031.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -739,12 +749,17 @@
   "paper": "Field-Social-Worker",
   "q_no": 37,
   "context": null,
-  "question": "The antonym of 'elegant' is () beautiful 18 tricky ) tidy () Crude",
-  "options": {},
-  "answer": null,
+  "question": "The antonym of 'elegant' is",
+  "options": {
+   "A": "beautiful",
+   "B": "tricky",
+   "C": "tidy",
+   "D": "crude"
+  },
+  "answer": "D",
   "answer_text": null,
   "answer_note": null,
-  "answer_source": null,
+  "answer_source": "ai_answer",
   "has_visual": false,
   "text_source": "ocr",
   "page": 6,
@@ -753,11 +768,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete"
+   "reocr"
   ],
-  "images": [
-   "images/DHSFW-2019-Field-Social-Worker/q037.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -796,12 +809,17 @@
   "paper": "Field-Social-Worker",
   "q_no": 39,
   "context": null,
-  "question": "What is the opposite gender of 'cob? MOS (v) Pen Doe Ewe\n/6 Section-B English",
-  "options": {},
-  "answer": null,
+  "question": "What is the opposite gender of 'cob'?",
+  "options": {
+   "A": "Sow",
+   "B": "Pen",
+   "C": "Doe",
+   "D": "Ewe"
+  },
+  "answer": "B",
   "answer_text": null,
   "answer_note": null,
-  "answer_source": null,
+  "answer_source": "ai_answer",
   "has_visual": false,
   "text_source": "ocr",
   "page": 6,
@@ -810,11 +828,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete"
+   "reocr"
   ],
-  "images": [
-   "images/DHSFW-2019-Field-Social-Worker/q039.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -998,8 +1014,13 @@
   "paper": "Field-Social-Worker",
   "q_no": 46,
   "context": null,
-  "question": "Complete the following English proverb : + Beggars can't be X(A) rich happier teachers (DY choosers",
-  "options": {},
+  "question": "Complete the following English proverb : Beggars can't be",
+  "options": {
+   "A": "X(A) rich",
+   "B": "happier",
+   "C": "teachers",
+   "D": "choosers"
+  },
   "answer": null,
   "answer_text": null,
   "answer_note": null,
@@ -1012,11 +1033,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete"
+   "reocr"
   ],
-  "images": [
-   "images/DHSFW-2019-Field-Social-Worker/q046.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -1113,12 +1132,17 @@
   "paper": "Field-Social-Worker",
   "q_no": 50,
   "context": null,
-  "question": "What is the superlative form of 'shy?\n(A) Shyest Shiest\n(C) Most shy Shyiest",
-  "options": {},
-  "answer": null,
+  "question": "What is the superlative form of 'shy'?",
+  "options": {
+   "A": "Shyest",
+   "B": "Shiest",
+   "C": "Most shy",
+   "D": "Shyiest"
+  },
+  "answer": "A",
   "answer_text": null,
   "answer_note": null,
-  "answer_source": null,
+  "answer_source": "ai_answer",
   "has_visual": false,
   "text_source": "ocr",
   "page": 7,
@@ -1127,11 +1151,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete"
+   "reocr"
   ],
-  "images": [
-   "images/DHSFW-2019-Field-Social-Worker/q050.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -1141,12 +1163,17 @@
   "paper": "Field-Social-Worker",
   "q_no": 51,
   "context": null,
-  "question": "Complete the following idiom : + 'At the drop of a X(A) stone (BY hat ) leaf building",
-  "options": {},
-  "answer": null,
+  "question": "Complete the following idiom: 'At the drop of a ____'",
+  "options": {
+   "A": "stone",
+   "B": "hat",
+   "C": "leaf",
+   "D": "building"
+  },
+  "answer": "B",
   "answer_text": null,
   "answer_note": null,
-  "answer_source": null,
+  "answer_source": "ai_answer",
   "has_visual": false,
   "text_source": "ocr",
   "page": 7,
@@ -1155,11 +1182,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete"
+   "reocr"
   ],
-  "images": [
-   "images/DHSFW-2019-Field-Social-Worker/q051.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -1256,12 +1281,17 @@
   "paper": "Field-Social-Worker",
   "q_no": 56,
   "context": null,
-  "question": "Complete the following sentence using correct preposition : te I will be back___6 o'clock.'\nuo (v)/ () in () by under\nd. /6",
-  "options": {},
-  "answer": null,
+  "question": "Complete the following sentence using correct preposition: 'I will be back_____6 o'clock.'",
+  "options": {
+   "A": "on",
+   "B": "in",
+   "C": "by",
+   "D": "under"
+  },
+  "answer": "C",
   "answer_text": null,
   "answer_note": null,
-  "answer_source": null,
+  "answer_source": "ai_answer",
   "has_visual": false,
   "text_source": "ocr",
   "page": 8,
@@ -1270,11 +1300,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete"
+   "reocr"
   ],
-  "images": [
-   "images/DHSFW-2019-Field-Social-Worker/q056.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -1373,8 +1401,13 @@
   "paper": "Field-Social-Worker",
   "q_no": 60,
   "context": null,
-  "question": "What is the adverb form of adjective hard?\n) Hardly Hardy Hard\n(DHardest Section-C Mathematics",
-  "options": {},
+  "question": "What is the adverb form of adjective hard? Hardly Hardy\nHard\n(Hardest\nSection-C\nMathematics",
+  "options": {
+   "A": "is 64? 65. The hypotenuse of a is 13 cm long. If one sides is 5 cm in leng of the third side?",
+   "B": "12 cm",
+   "C": "6 cm )10 cm",
+   "D": "9 cm"
+  },
   "answer": null,
   "answer_text": null,
   "answer_note": null,
@@ -1387,12 +1420,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete"
+   "reocr"
   ],
-  "images": [
-   "images/DHSFW-2019-Field-Social-Worker/q060.webp",
-   "images/DHSFW-2019-Field-Social-Worker/q060-1.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -2446,7 +2476,7 @@
    "A": "Nephew",
    "B": "Husband Son",
    "C": "Cousin",
-   "D": "DSon"
+   "D": "Son"
   },
   "answer": "C",
   "answer_text": null,

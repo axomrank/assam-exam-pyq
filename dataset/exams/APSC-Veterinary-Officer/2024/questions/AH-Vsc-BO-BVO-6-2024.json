@@ -446,7 +446,7 @@
    "A": "2",
    "B": "4",
    "C": "18",
-   "D": "3 [ P.T.O."
+   "D": "36"
   },
   "answer": "A",
   "answer_text": null,
@@ -460,11 +460,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "match_unverified"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-Veterinary-Officer-2024-AH-Vsc-BO-BVO-6-2024/q016.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -1727,7 +1725,7 @@
   "context": null,
   "question": "The circle of Willis supplies blood to\nwhich of the following organs?",
   "options": {
-   "A": "AHeart",
+   "A": "Heart",
    "B": "Liver",
    "C": "Lungs",
    "D": "Brain"
@@ -2897,7 +2895,7 @@
    "A": "Monkeypox",
    "B": "Buffalopox",
    "C": "Chickenpox",
-   "D": "Orf virus SEAL VO/AHVD/24/20-A 16 T25—130×4"
+   "D": "Orf virus"
   },
   "answer": "C",
   "answer_text": null,
@@ -2911,12 +2909,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "match_unverified"
+   "image_dropped_checked"
   ],
-  "images": [
-   "images/APSC-Veterinary-Officer-2024-AH-Vsc-BO-BVO-6-2024/q100.webp",
-   "images/APSC-Veterinary-Officer-2024-AH-Vsc-BO-BVO-6-2024/q100-1.webp"
-  ],
+  "images": [],
   "in_site": true
  }
 ]

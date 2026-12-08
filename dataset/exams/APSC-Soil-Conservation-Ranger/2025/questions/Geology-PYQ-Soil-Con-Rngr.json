@@ -1409,7 +1409,7 @@
    "A": "Assam-Arakan Basin",
    "B": "Vindhyan Basin",
    "C": "Bombay Offshore Basin",
-   "D": "DGondwana Basin"
+   "D": "Gondwana Basin"
   },
   "answer": "C",
   "answer_text": null,
@@ -2860,12 +2860,12 @@
   "paper": "Geology-PYQ-Soil-Con-Rngr",
   "q_no": 100,
   "context": null,
-  "question": "The degree of partial melting primarily controls\n(A) pressure of metamorphism",
+  "question": "The degree of partial melting primarily controls",
   "options": {
-   "A": "type of tectonic deformation",
-   "B": "composition of melt",
-   "C": "isotopic resetting GELY/CSR/03/26/83-A 15 [P.T.O.",
-   "D": "GELY/CSR/03/26/83-A 16 26T-165×4"
+   "A": "pressure of metamorphism",
+   "B": "type of tectonic deformation",
+   "C": "composition of melt",
+   "D": "isotopic resetting"
   },
   "answer": "C",
   "answer_text": null,
@@ -2879,13 +2879,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "match_unverified"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-Soil-Conservation-Ranger-2025-Geology-PYQ-Soil-Con-Rngr/q100.webp",
-   "images/APSC-Soil-Conservation-Ranger-2025-Geology-PYQ-Soil-Con-Rngr/q100-1.webp",
-   "images/APSC-Soil-Conservation-Ranger-2025-Geology-PYQ-Soil-Con-Rngr/q100-2.webp"
-  ],
+  "images": [],
   "in_site": true
  }
 ]

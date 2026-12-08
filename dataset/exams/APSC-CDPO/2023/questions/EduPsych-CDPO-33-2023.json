@@ -2560,12 +2560,12 @@
   "paper": "EduPsych-CDPO-33-2023",
   "q_no": 89,
   "context": null,
-  "question": "Read each of the following statements - Assertion (A) and\nReason (R), and indicate your answer using code given below :\nAssertion (A) : Forgetting of everyday events in young people is not an indication of a poor memory.\nReason (R) : Ineffective encoding due to failure to attend an event while it is happening results in failure to remember.\nCode :\n(A) Both (A) and (R) are true, and\n(R) is the correct explanation of",
+  "question": "Read each of the following statements - Assertion (A) and Reason (R), and indicate your answer using code given below :\nAssertion (A) :\nForgetting of everyday events in young people is not an indication of a poor memory.\nReason (R) :\nIneffective encoding due to failure to attend an event while it is happening results in failure to remember.\nCode :",
   "options": {
-   "A": "",
-   "B": "Both (A) and (R) are true, but ( is not the correct explanation of (A)",
+   "A": "Both (A) and (R) are true, and (R) is the correct explanation of (A)",
+   "B": "Both (A) and (R) are true, but (R) is not the correct explanation of (A)",
    "C": "(A) is true, but (R) is false",
-   "D": "is false, but (R) is true"
+   "D": "(A) is false, but (R) is true"
   },
   "answer": "A",
   "answer_text": null,
@@ -2579,11 +2579,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-CDPO-2023-EduPsych-CDPO-33-2023/q089.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -2883,12 +2881,12 @@
   "paper": "EduPsych-CDPO-33-2023",
   "q_no": 100,
   "context": null,
-  "question": "Which is known as the organized\nform of perception?",
+  "question": "Which is known as the organized form of perception?",
   "options": {
    "A": "Sensation",
    "B": "Imagination",
    "C": "Conception",
-   "D": "Perception EDP/OPDC/24/13-A 15 SEAL EDP/OPDC/24/13-A 16 T25-360×4"
+   "D": "Perception"
   },
   "answer": "C",
   "answer_text": null,
@@ -2902,13 +2900,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "match_unverified"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-CDPO-2023-EduPsych-CDPO-33-2023/q100.webp",
-   "images/APSC-CDPO-2023-EduPsych-CDPO-33-2023/q100-1.webp",
-   "images/APSC-CDPO-2023-EduPsych-CDPO-33-2023/q100-2.webp"
-  ],
+  "images": [],
   "in_site": true
  }
 ]

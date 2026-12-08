@@ -325,12 +325,12 @@
   "paper": "Asst-Mana-HR-GS-APDCL-07-2023",
   "q_no": 12,
   "context": null,
-  "question": "Choose the appropriate conjunction to fill in the blank in the following sentence : you run, you will not overtake him.\n(A) Until",
+  "question": "Choose the appropriate conjunction to fill in the blank in the following sentence: ____ you run, you will not overtake him.",
   "options": {
-   "A": "Unless",
-   "B": "Don't",
-   "C": "Faster",
-   "D": "3 A P.T.O."
+   "A": "Until",
+   "B": "Unless",
+   "C": "Don't",
+   "D": "Faster"
   },
   "answer": "A",
   "answer_text": null,
@@ -344,11 +344,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "match_unverified"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-APDCL-Assistant-Manager-HR-2023-Asst-Mana-HR-GS-APDCL-07-2023/q012.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -561,12 +559,12 @@
   "paper": "Asst-Mana-HR-GS-APDCL-07-2023",
   "q_no": 20,
   "context": null,
-  "question": "Choose the correct active form of the given sentence : Has the villa been occupied by them?\n(A) Are they occupying the villa? (BHave they occupied the villa?\nDid they occupy the villa?\n(D) Had they occupied the villa?\nDirection (for Question Nos. 21-26) : In the following passage, there are blanks, each of which has been numbered. Four words for each blank have been mentioned against the number below the passage.\nChoose the correct alternatives to fill in the blanks in the context of the passage :",
+  "question": "Choose the correct active form of the given sentence: Has the villa been occupied by them?",
   "options": {
-   "A": "It is difficult to find a person who would put in a good word for the kind of bureaucracy we have in India. (21) the attainment of the Independence, India,",
-   "B": "22) from time-to-time, several power committees or commissions to",
-   "C": "23) administration. In spite of all this, the impression (24) that the",
-   "D": "Indian variety of bureaucracy has been slow and slothful. Fact is that the (25) of bureaucracy happens to be (26) the same all over the world."
+   "A": "Are they occupying the villa?",
+   "B": "Have they occupied the villa?",
+   "C": "Did they occupy the villa?",
+   "D": "Had they occupied the villa?"
   },
   "answer": "B",
   "answer_text": null,
@@ -580,11 +578,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "match_unverified"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-APDCL-Assistant-Manager-HR-2023-Asst-Mana-HR-GS-APDCL-07-2023/q020.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -594,17 +590,17 @@
   "paper": "Asst-Mana-HR-GS-APDCL-07-2023",
   "q_no": 21,
   "context": null,
-  "question": "",
+  "question": "Passage (Question Nos. 21-26): It is difficult to find a person who would put in a good word for the kind of bureaucracy we have in India. (21) ____ the attainment of the Independence, India, (22) ____ from time-to-time, several power committees or commissions to (23) ____ administration. In spite of all this, the impression (24) ____ that the Indian variety of bureaucracy has been slow and slothful. Fact is that the (25) ____ of bureaucracy happens to be (26) ____ the same all over the world. Choose the correct alternative to fill in blank (21).",
   "options": {
    "A": "Till",
    "B": "Since",
    "C": "With",
    "D": "From"
   },
-  "answer": null,
+  "answer": "B",
   "answer_text": null,
   "answer_note": null,
-  "answer_source": null,
+  "answer_source": "ai_answer",
   "has_visual": false,
   "text_source": "ocr",
   "page": 5,
@@ -613,11 +609,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "question_short"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-APDCL-Assistant-Manager-HR-2023-Asst-Mana-HR-GS-APDCL-07-2023/q021.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -655,17 +649,17 @@
   "paper": "Asst-Mana-HR-GS-APDCL-07-2023",
   "q_no": 23,
   "context": null,
-  "question": "",
+  "question": "Passage (Question Nos. 21-26): It is difficult to find a person who would put in a good word for the kind of bureaucracy we have in India. (21) ____ the attainment of the Independence, India, (22) ____ from time-to-time, several power committees or commissions to (23) ____ administration. In spite of all this, the impression (24) ____ that the Indian variety of bureaucracy has been slow and slothful. Fact is that the (25) ____ of bureaucracy happens to be (26) ____ the same all over the world. Choose the correct alternative to fill in blank (23).",
   "options": {
    "A": "reform",
    "B": "revive",
    "C": "perform",
    "D": "transform"
   },
-  "answer": null,
+  "answer": "A",
   "answer_text": null,
   "answer_note": null,
-  "answer_source": null,
+  "answer_source": "ai_answer",
   "has_visual": false,
   "text_source": "ocr",
   "page": 5,
@@ -674,11 +668,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "question_short"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-APDCL-Assistant-Manager-HR-2023-Asst-Mana-HR-GS-APDCL-07-2023/q023.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -688,17 +680,17 @@
   "paper": "Asst-Mana-HR-GS-APDCL-07-2023",
   "q_no": 24,
   "context": null,
-  "question": "",
+  "question": "Passage (Question Nos. 21-26): It is difficult to find a person who would put in a good word for the kind of bureaucracy we have in India. (21) ____ the attainment of the Independence, India, (22) ____ from time-to-time, several power committees or commissions to (23) ____ administration. In spite of all this, the impression (24) ____ that the Indian variety of bureaucracy has been slow and slothful. Fact is that the (25) ____ of bureaucracy happens to be (26) ____ the same all over the world. Choose the correct alternative to fill in blank (24).",
   "options": {
    "A": "subsists",
    "B": "consists",
    "C": "insists",
    "D": "persists"
   },
-  "answer": null,
+  "answer": "D",
   "answer_text": null,
   "answer_note": null,
-  "answer_source": null,
+  "answer_source": "ai_answer",
   "has_visual": false,
   "text_source": "ocr",
   "page": 5,
@@ -707,11 +699,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "question_short"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-APDCL-Assistant-Manager-HR-2023-Asst-Mana-HR-GS-APDCL-07-2023/q024.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -2876,7 +2866,7 @@
   "options": {
    "A": "6 1oo. A bridge was to be constructed within 10 days by 15 labourers. After working for 8 days, 5 labourers left. The number of days required next by the remaining labourers to complete the work is",
    "B": "3 days 4 days 5 days",
-   "C": "6 days AMHR/APDCL/II/23/134-D 19 Q-EES IORA[P.T.O.",
+   "C": "6 days Q-EES IORA",
    "D": "AMHR/APDCL/II/23/134-D 20 F\\EOT23-230×4"
   },
   "answer": null,

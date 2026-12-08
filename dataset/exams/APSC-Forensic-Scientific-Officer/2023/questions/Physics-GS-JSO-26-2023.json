@@ -25,9 +25,11 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "reocr"
+   "symbols"
   ],
-  "images": [],
+  "images": [
+   "images/APSC-Forensic-Scientific-Officer-2023-Physics-GS-JSO-26-2023/q001.webp"
+  ],
   "in_site": true
  },
  {
@@ -685,7 +687,7 @@
    "A": "Mercury fulminate was used in the Forsyth scent-bottle priming system introduced around 1806, but was highly sensitive and liable to spontaneous explosion.",
    "B": "In 1807, Forsyth introduced a priming compound containing potassium chlorate, sulfur and charcoal, which was more stable than mercury fulminate but corrosive.",
    "C": "The first real percussion cap containing mercury fulminate was introduced by Joshua Shaw in 1814, but it was later replaced by a mixture with potassium chlorate due to unpredictability.",
-   "D": "The 1873 standard US military priming compound was a mixture of mercury fulminate, potassium chlorate, glass dust, and gum arabic, but did not suffer from any major draw-backs."
+   "D": "The 1873 standard US military priming compound was a mixture of mercury fulminate, potassium chlorate, glass dust, and gum arabic, but did not suffer from any major drawbacks."
   },
   "answer": "D",
   "answer_text": null,
@@ -699,11 +701,10 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "possibly_merged"
+   "possibly_merged",
+   "reocr"
   ],
-  "images": [
-   "images/APSC-Forensic-Scientific-Officer-2023-Physics-GS-JSO-26-2023/q024.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -1531,7 +1532,7 @@
   "context": null,
   "question": "Who won the Wimbledon 2023 Men's final?",
   "options": {
-   "A": "ANovak Djokovic",
+   "A": "Novak Djokovic",
    "B": "Rafael Nadal",
    "C": "Carlos Alcaraz",
    "D": "None of them"
@@ -2903,12 +2904,12 @@
   "paper": "Physics-GS-JSO-26-2023",
   "q_no": 100,
   "context": null,
-  "question": "Choose the most appropriately punctuated sentence.\n(A) How did you come here?\n(B) How did you, come here?",
+  "question": "Choose the most appropriately punctuated sentence.",
   "options": {
-   "A": "How did you come here.",
-   "B": "How! Did you come here?",
-   "C": "JSOMFL/PHY/24/63-A 21 [ P.T.O.",
-   "D": "JSOMFL/PHY/24/63-A 23 24T—90×4"
+   "A": "How did you come here?",
+   "B": "How did you, come here?",
+   "C": "How did you come here.",
+   "D": "How! Did you come here?"
   },
   "answer": "A",
   "answer_text": null,
@@ -2922,13 +2923,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "match_unverified"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-Forensic-Scientific-Officer-2023-Physics-GS-JSO-26-2023/q100.webp",
-   "images/APSC-Forensic-Scientific-Officer-2023-Physics-GS-JSO-26-2023/q100-1.webp",
-   "images/APSC-Forensic-Scientific-Officer-2023-Physics-GS-JSO-26-2023/q100-2.webp"
-  ],
+  "images": [],
   "in_site": true
  }
 ]

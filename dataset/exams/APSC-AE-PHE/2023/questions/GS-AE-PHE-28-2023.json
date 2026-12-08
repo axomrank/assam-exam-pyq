@@ -124,12 +124,12 @@
   "paper": "GS-AE-PHE-28-2023",
   "q_no": 5,
   "context": null,
-  "question": "Regarding the Central Vista Project,\nwhich of the following statements are correct? I. The Central Vista Project is a massive redevelopment project in New Delhi that includes the construction of the new Parliament House and the reconstruction of several other government buildings and public spaces. II. The Government of India has undertaken the project, and it is expected to be completed by 2026. III. The new Parliament building is a triangular-shaped house located next to the old Parliament House in New Delhi. The new building houses the Lok Sabha and the Rajya Sabha, as well as other offices and facilities for members of the Parliament and staff. IV. The new Parliament building has a Constitutional Hall at its core.\nSelect the correct answer using the\ncodes given below. ) I, II and III only (II, III and IV only I, II and IV only (I, II, III and IV\n6. Regarding the Peace Agreement,\nwhich of the following statements are correct? I. The Government of India and the Government of Manipur signed a Peace Agreement with United National Liberation Front (UNLF) of Manipur on 29th November, 2023. II. The agreement was signed in Imphal, the capital of Manipur. III. The UNLF is the oldest valley-based armed group of Manipur. IV. It is for the first time that a valley-based Manipuri armed group has agreed to return to mainstream by abjuring violence and agreeing to honour the Constitution of India and the laws of land.",
+  "question": "Regarding the Central Vista Project, which of the following statements are correct?\nI. The Central Vista Project is a massive redevelopment project in New Delhi that includes the construction of the new Parliament House and the reconstruction of several other government buildings and public spaces.\nII. The Government of India has undertaken the project, and it is expected to be completed by 2026.\nIII. The new Parliament building is a triangular-shaped house located next to the old Parliament House in New Delhi. The new building houses the Lok Sabha and the Rajya Sabha, as well as other offices and facilities for members of the Parliament and staff.\nIV. The new Parliament building has a Constitutional Hall at its core.",
   "options": {
-   "A": "Select the correct answer using the codes given below.",
-   "B": "I, II and III only I, III and IV only II, III and IV only",
-   "C": "I, II, III and IV",
-   "D": "3 [ P.T.O."
+   "A": "I, II and III only",
+   "B": "II, III and IV only",
+   "C": "I, II and IV only",
+   "D": "I, II, III and IV"
   },
   "answer": "D",
   "answer_text": null,
@@ -143,11 +143,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "match_unverified"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-AE-PHE-2023-GS-AE-PHE-28-2023/q005.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -157,12 +155,12 @@
   "paper": "GS-AE-PHE-28-2023",
   "q_no": 6,
   "context": null,
-  "question": "opening the Booklet. In case of any discrepancy, please report the same to the Invigilator.",
+  "question": "Regarding the Peace Agreement, which of the following statements are correct?\nI. The Government of India and the Government of Manipur signed a Peace Agreement with United National Liberation Front (UNLF) of Manipur on 29th November, 2023.\nII. The agreement was signed in Imphal, the capital of Manipur.\nIII. The UNLF is the oldest valley-based armed group of Manipur.\nIV. It is for the first time that a valley-based Manipuri armed group has agreed to return to mainstream by abjuring violence and agreeing to honour the Constitution of India and the laws of land.",
   "options": {
-   "A": "",
-   "B": "",
-   "C": "",
-   "D": ""
+   "A": "I, II and III only",
+   "B": "I, III and IV only",
+   "C": "II, III and IV only",
+   "D": "I, II, III and IV"
   },
   "answer": "B",
   "answer_text": null,
@@ -176,12 +174,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete",
-   "options_repeat"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-AE-PHE-2023-GS-AE-PHE-28-2023/q006.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -225,12 +220,12 @@
   "paper": "GS-AE-PHE-28-2023",
   "q_no": 8,
   "context": null,
-  "question": "Which of the following statements are correct related to the 19th Asian Games, 2023?\nI. With a haul of 107 medals that included 28 gold, 38 silver and 41 bronze medals, India set a new benchmark for themselves at the Asian Games, 2023 in Hangzhou, the People's Republic of China.\nII. India became the fourth country after China, Japan and the Republic of Korea to win 100 or more medals in a single edition of the Asian Games. III. At the Asian Games in Jakarta, Indonesia, India returned with 70 medals, including a haul of 16 gold medals. It was India's previous best medal haul. IV. The 18th Asian Games were held in the year 2019.\nSelect the correct answer using the\ncodes given below.\n() I, II and III only I, II and IV only I, III and IV only (I, II, III and IV\n9. Which of the following statements related to ICC Men's World Cup Cricket held in India in the year 2023 are not correct?",
+  "question": "Which of the following statements are correct related to the 19th Asian Games, 2023?\nI. With a haul of 107 medals that included 28 gold, 38 silver and 41 bronze medals, India set a new benchmark for themselves at the Asian Games, 2023 in Hangzhou, the People's Republic of China.\nII. India became the fourth country after China, Japan and the Republic of Korea to win 100 or more medals in a single edition of the Asian Games.\nIII. At the Asian Games in Jakarta, Indonesia, India returned with 70 medals, including a haul of 16 gold medals. It was India's previous best medal haul.\nIV. The 18th Asian Games were held in the year 2019.",
   "options": {
-   "A": "I. Glenn Maxwell holds the record for the highest number of sixes in the ICC Cricket World Cup, 2023. 2 II. David Warner of Australia scored a double century in the ICC World Cup, 2023. III. India's final score in ICC Cricket World Cup final, 2023 played at Ahmedabad was 241. IV. Virat Kohli of India earned the title 'Player of the Tournament' in the ICC Cricket World Cup, 2023.",
-   "B": "Select the correct answer using the codes given below.",
-   "C": "I and II only II and III only II, III and IV",
-   "D": "I, II and III"
+   "A": "I, II and III only",
+   "B": "I, II and IV only",
+   "C": "I, III and IV only",
+   "D": "I, II, III and IV"
   },
   "answer": "A",
   "answer_text": null,
@@ -244,12 +239,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "possibly_merged",
-   "match_unverified"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-AE-PHE-2023-GS-AE-PHE-28-2023/q008.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -259,12 +251,12 @@
   "paper": "GS-AE-PHE-28-2023",
   "q_no": 9,
   "context": null,
-  "question": "of the candidate inside the Examination Hall/Room, even if on off mode, shall be liable for confiscation.\nNo candidate shall have in his/her possession inside the Examination Hall/Room any book, notebook or loose",
+  "question": "Which of the following statements related to ICC Men's World Cup Cricket held in India in the year 2023 are not correct?\nI. Glenn Maxwell holds the record for the highest number of sixes in the ICC Cricket World Cup, 2023.\nII. David Warner of Australia scored a double century in the ICC World Cup, 2023.\nIII. India's final score in ICC Cricket World Cup final, 2023 played at Ahmedabad was 241.\nIV. Virat Kohli of India earned the title 'Player of the Tournament' in the ICC Cricket World Cup, 2023.",
   "options": {
-   "A": "",
-   "B": "",
-   "C": "",
-   "D": ""
+   "A": "I and II only",
+   "B": "II and III only",
+   "C": "II, III and IV",
+   "D": "I, II and III"
   },
   "answer": "D",
   "answer_text": null,
@@ -278,12 +270,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete",
-   "options_repeat"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-AE-PHE-2023-GS-AE-PHE-28-2023/q009.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -439,7 +428,7 @@
   "paper": "GS-AE-PHE-28-2023",
   "q_no": 15,
   "context": null,
-  "question": "Choose the correct order of the following dynasties of Delhi Sultanate : I. Slave dynasty II. Tughlaq dynasty III. Lodi dynasty IV. Khilji dynasty\nSelect the correct answer using the\ncodes given below.",
+  "question": "Choose the correct order of the following dynasties of Delhi Sultanate:\nI. Slave dynasty\nII. Tughlaq dynasty\nIII. Lodi dynasty\nIV. Khilji dynasty",
   "options": {
    "A": "I, IV, II, III",
    "B": "I, II, III, IV",
@@ -458,11 +447,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "match_unverified"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-AE-PHE-2023-GS-AE-PHE-28-2023/q015.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -649,12 +636,12 @@
   "paper": "GS-AE-PHE-28-2023",
   "q_no": 22,
   "context": null,
-  "question": "Match ListI with List-II :\nList-I:\n  a. Joydam Festival\n  b. Ali-Aye-Ligang\n  c. Wanshuwa\n  d. Rongker Select the correct answer using the codes given below.\n  (A) a b c 2 3 1\nList-II:\n  1. Tiwa\n  2. Deuri\n  3. Mishing\n  4. Karbi d 4",
+  "question": "Match List-I with List-II:\nList-I:\n  a. Joydam Festival\n  b. Ali-Aye-Ligang\n  c. Wanshuwa\n  d. Rongker\nList-II:\n  1. Tiwa\n  2. Deuri\n  3. Mishing\n  4. Karbi",
   "options": {
-   "A": "a b c d 3 2 4 1",
-   "B": "a b c d 2 3 4 1",
-   "C": "a b c d 4 3 1 2",
-   "D": "7 [P.T.O."
+   "A": "a-2, b-3, c-1, d-4",
+   "B": "a-3, b-2, c-4, d-1",
+   "C": "a-2, b-3, c-4, d-1",
+   "D": "a-4, b-3, c-1, d-2"
   },
   "answer": "A",
   "answer_text": null,
@@ -668,11 +655,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "match_unverified"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-AE-PHE-2023-GS-AE-PHE-28-2023/q022.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -682,12 +667,12 @@
   "paper": "GS-AE-PHE-28-2023",
   "q_no": 23,
   "context": null,
-  "question": "Choose the correct order of the following events of Assam history : I. Ahom King Sukapha established his capital at Charaideo. II. Chutiya King Ratnadhwajpal established his capital at Sadiya. III. Brahmapala established Pala dynasty in Kamarupa. IV. The first Muslim invasion carried out by Bakhtiyar Khilji was thwarted.\nSelect the correct answer using the\ncodes given below.",
+  "question": "Choose the correct order of the following events of Assam history:\nI. Ahom King Sukapha established his capital at Charaideo.\nII. Chutiya King Ratnadhwajpal established his capital at Sadiya.\nIII. Brahmapala established Pala dynasty in Kamarupa.\nIV. The first Muslim invasion carried out by Bakhtiyar Khilji was thwarted.",
   "options": {
    "A": "III, IV, II, I",
-   "B": "IV, III, II I",
+   "B": "IV, III, II, I",
    "C": "I, II, III, IV",
-   "D": "I, III, IV, I"
+   "D": "II, III, IV, I"
   },
   "answer": "A",
   "answer_text": null,
@@ -701,11 +686,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "match_unverified"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-AE-PHE-2023-GS-AE-PHE-28-2023/q023.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -831,11 +814,11 @@
   "paper": "GS-AE-PHE-28-2023",
   "q_no": 28,
   "context": null,
-  "question": "Which of the following statements is/are correct?",
+  "question": "Which of the following statements is/are correct?\nI. The State of Assam accounts for nearly 7% of India's total geographical area.\nII. Assam's longitude lies at 88°25' E to 96° E and latitude at 24°5' N to 28° N and temperature varies from 6 °C to 38 °C.",
   "options": {
-   "A": "I. The State of Assam accounts for nearly 7% of India's total geographical area. II. Assam's longitude lies at 88°25' E to 96° E and latitude at 24°5'N to 28°N and temperature varies from 6 °C to 38 °C.",
-   "B": "Select the correct answer using the codes given below.",
-   "C": "I only II only Both I and II",
+   "A": "I only",
+   "B": "II only",
+   "C": "Both I and II",
    "D": "Neither I nor II"
   },
   "answer": "B",
@@ -850,12 +833,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "possibly_merged",
-   "match_unverified"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-AE-PHE-2023-GS-AE-PHE-28-2023/q028.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -1338,12 +1318,12 @@
   "paper": "GS-AE-PHE-28-2023",
   "q_no": 45,
   "context": null,
-  "question": "Which of the following statements are correct?",
+  "question": "Which of the following statements are correct?\nI. By the year 1890, leaders such as Bepin Chandra Pal, Bal Gangadhar Tilak and Lala Lajpat Rai emphasized the importance of self-reliance. They argued that people must rely on their own strength, not on the 'good' intentions of the government.\nII. Lala Lajpat Rai was a nationalist from Punjab. He was one of the leading members of the group which was critical of the politics of petitions. He was also an active member of the Arya Samaj.\nIII. Bepin Chandra Pal raised the slogan, \"Freedom is my birthright and I shall have it !\".",
   "options": {
-   "A": "I. By the year 1890, leaders such as Bepin Chandra Pal, Bal Gangadhar Tilak and Lala Lajpat Rai emphasized the importance of self-reliance. They argued that people must rely on their own strength, not on the 'good' intentions of the government.",
-   "B": "II. Lala Lajpat Rai was a nationalist from Punjab. He was one of the leading members of the group which was critical of the politics of petitions. He was also an active member of the Arya Samaj. III. Bepin Chandra Pal raised the slogan, \"Freedom is my birthright and I shall have it !\". Select the correct answer using the codes given below.",
-   "C": "I, II and III I and II only",
-   "D": "I and III only II and III only"
+   "A": "I, II and III",
+   "B": "I and II only",
+   "C": "I and III only",
+   "D": "II and III only"
   },
   "answer": "B",
   "answer_text": null,
@@ -1357,12 +1337,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "possibly_merged",
-   "match_unverified"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-AE-PHE-2023-GS-AE-PHE-28-2023/q045.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -2552,8 +2529,13 @@
   "paper": "GS-AE-PHE-28-2023",
   "q_no": 86,
   "context": null,
-  "question": "How many languages are recognized by the Indian Constitution as Scheduled Languages?\n(A) 22\n(B) 24\n(C) 18",
-  "options": {},
+  "question": "How many languages are recognized by the Indian Constitution as Scheduled Languages?",
+  "options": {
+   "A": "22",
+   "B": "24",
+   "C": "18",
+   "D": "26"
+  },
   "answer": "A",
   "answer_text": null,
   "answer_note": null,
@@ -2566,11 +2548,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-AE-PHE-2023-GS-AE-PHE-28-2023/q086.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -2910,11 +2890,11 @@
   "paper": "GS-AE-PHE-28-2023",
   "q_no": 98,
   "context": null,
-  "question": "Regarding Borgeet, which of the following statements is not correct?",
+  "question": "Regarding Borgeet, which of the following statements is not correct?\nI. Borgeet is an Indian devotional and folk song. These were written by Srimanta Sankardev and Madhavdev in the 15th and 16th centuries.\nII. Borgeets are literary creations and are commonly utilized as prayers at Satras and Naamghars.\nIII. Apart from modest spiritual phrases, Borgeet is linked with exceptionally exquisite classical music.\nIV. The music of Borgeet is similar to Hindustani Classical music but have a distinct flavour.",
   "options": {
-   "A": "I. Borgeet is an Indian devotional and folk song. These were written by Srimanta Sankar-dev and Madhavdev in the 15th and 16th centuries. II. Borgeets are literary creations and are commonly utilized as prayers at Satras and Naamghars. III. Apart from modest spiritual phrases, Borgeet is linked with exceptionally exquisite classical music. IV. The music of Borgeet is similar to Hindustani Classical music but have a distinct flavour.",
-   "B": "Select the correct answer using the codes given below.",
-   "C": "I I III",
+   "A": "I",
+   "B": "II",
+   "C": "III",
    "D": "None of I, II, III and IV"
   },
   "answer": "D",
@@ -2929,12 +2909,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "possibly_merged",
-   "match_unverified"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-AE-PHE-2023-GS-AE-PHE-28-2023/q098.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -2973,12 +2950,12 @@
   "paper": "GS-AE-PHE-28-2023",
   "q_no": 100,
   "context": null,
-  "question": "Which of the following statements\nare not correct?\nI. Yakshagana is a folk dance\nfrom Tamil Nadu.\nII. Nati is a folk dance from the\nState of Himachal Pradesh.\nIII. Lavani is a traditional dance of\nGujarat.\nIV. Garba is a folk dance from the\nState of Rajasthan.\nSelect the correct answer using the\ncodes given below.",
+  "question": "Which of the following statements are not correct?\nI. Yakshagana is a folk dance from Tamil Nadu.\nII. Nati is a folk dance from the State of Himachal Pradesh.\nIII. Lavani is a traditional dance of Gujarat.\nIV. Garba is a folk dance from the State of Rajasthan.",
   "options": {
    "A": "I and II only",
    "B": "I, II and III",
    "C": "I, II and IV",
-   "D": "I, III and IV SEAL * 24 24T-1725×4 AE/PHE/GS/I/24/33-A"
+   "D": "I, III and IV"
   },
   "answer": "D",
   "answer_text": null,
@@ -2992,12 +2969,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "match_unverified"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-AE-PHE-2023-GS-AE-PHE-28-2023/q100.webp",
-   "images/APSC-AE-PHE-2023-GS-AE-PHE-28-2023/q100-1.webp"
-  ],
+  "images": [],
   "in_site": true
  }
 ]

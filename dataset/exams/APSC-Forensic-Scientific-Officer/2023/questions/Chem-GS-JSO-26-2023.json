@@ -69,7 +69,7 @@
   "question": "2-Electron, 3-centre bond is found in",
   "options": {
    "A": "H2O",
-   "B": "BCl3",
+   "B": "Cl3",
    "C": "Al2(CH3)6",
    "D": "NH3"
   },
@@ -715,7 +715,7 @@
    "A": "lack powder",
    "B": "TNT",
    "C": "Potassium nitrate",
-   "D": "DBarium nitrate"
+   "D": "Barium nitrate"
   },
   "answer": "B",
   "answer_text": null,
@@ -1791,7 +1791,7 @@
   "context": null,
   "question": "Pandit Birju Maharaj was associated with the dance form",
   "options": {
-   "A": "AKathakali",
+   "A": "Kathakali",
    "B": "Kuchipudi",
    "C": "Kathak",
    "D": "Mohiniattam"
@@ -2239,7 +2239,7 @@
    "A": "Snake",
    "B": "Earthworm",
    "C": "Monkey",
-   "D": "DHuman"
+   "D": "Human"
   },
   "answer": "B",
   "answer_text": null,
@@ -2379,8 +2379,13 @@
   "paper": "Chem-GS-JSO-26-2023",
   "q_no": 84,
   "context": null,
-  "question": "After four cycles of PCR, how many DNA duplexes can be produced from one DNA duplex?\n(A) 4\n(B) 8\nC) 16",
-  "options": {},
+  "question": "After four cycles of PCR, how many DNA duplexes can be produced from one DNA duplex?",
+  "options": {
+   "A": "4",
+   "B": "8",
+   "C": "16",
+   "D": "32"
+  },
   "answer": "C",
   "answer_text": null,
   "answer_note": null,
@@ -2393,11 +2398,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-Forensic-Scientific-Officer-2023-Chem-GS-JSO-26-2023/q084.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -2844,12 +2847,12 @@
   "paper": "Chem-GS-JSO-26-2023",
   "q_no": 100,
   "context": null,
-  "question": "Choose the appropriate indirect speech of the given sentence : Priya said, \"I am going to college just now.\"",
+  "question": "Choose the appropriate indirect speech of the given sentence :\nPriya said, \"I am going to college just now.\"",
   "options": {
    "A": "Priya said that she was going to college just now.",
-   "B": "Priya asked that she was going to college just then. () Priya said that she was going to college just then.",
-   "C": "Priya asked that she was going to college just now.",
-   "D": "JSOMFL/CHE/24/62-A 16 24T-155×4"
+   "B": "Priya asked that she was going to college just then.",
+   "C": "Priya said that she was going to college just then.",
+   "D": "Priya asked that she was going to college just now."
   },
   "answer": "C",
   "answer_text": null,
@@ -2863,12 +2866,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "match_unverified"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-Forensic-Scientific-Officer-2023-Chem-GS-JSO-26-2023/q100.webp",
-   "images/APSC-Forensic-Scientific-Officer-2023-Chem-GS-JSO-26-2023/q100-1.webp"
-  ],
+  "images": [],
   "in_site": true
  }
 ]

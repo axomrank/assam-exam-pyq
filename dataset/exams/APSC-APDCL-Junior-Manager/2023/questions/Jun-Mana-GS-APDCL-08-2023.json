@@ -358,12 +358,12 @@
   "paper": "Jun-Mana-GS-APDCL-08-2023",
   "q_no": 14,
   "context": null,
-  "question": "Tokyo is one of the highly populated\ncity in the world.\nThe underlined words can be\nreplaced by\npopulated cities\npopulated city\nmore populated city\nmost populated city",
+  "question": "Tokyo is one of the highly populated city in the world. The underlined words (highly populated city) can be replaced by",
   "options": {
-   "A": "",
-   "B": "",
-   "C": "",
-   "D": ""
+   "A": "populated cities",
+   "B": "populated city",
+   "C": "more populated city",
+   "D": "most populated city"
   },
   "answer": "A",
   "answer_text": null,
@@ -377,12 +377,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete",
-   "options_repeat"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-APDCL-Junior-Manager-2023-Jun-Mana-GS-APDCL-08-2023/q014.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -831,8 +828,13 @@
   "paper": "Jun-Mana-GS-APDCL-08-2023",
   "q_no": 30,
   "context": null,
-  "question": "The practice of having many wives is polyandry(bigamy () polygamy (D) monogamy",
-  "options": {},
+  "question": "The practice of having many wives is",
+  "options": {
+   "A": "polyandry",
+   "B": "bigamy",
+   "C": "polygamy",
+   "D": "monogamy"
+  },
   "answer": "C",
   "answer_text": null,
   "answer_note": null,
@@ -845,11 +847,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-APDCL-Junior-Manager-2023-Jun-Mana-GS-APDCL-08-2023/q030.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -892,12 +892,12 @@
   "paper": "Jun-Mana-GS-APDCL-08-2023",
   "q_no": 32,
   "context": null,
-  "question": "The branch of Physics that deals\nwith heat and temperature and their\nrelation to energy and work is\nGeophysics\nMechanics\nAtomic physics\n(D)Thermodynamics",
+  "question": "The branch of Physics that deals with heat and temperature and their relation to energy and work is",
   "options": {
-   "A": "",
-   "B": "",
-   "C": "",
-   "D": ""
+   "A": "Geophysics",
+   "B": "Mechanics",
+   "C": "Atomic physics",
+   "D": "Thermodynamics"
   },
   "answer": "D",
   "answer_text": null,
@@ -911,12 +911,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete",
-   "options_repeat"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-APDCL-Junior-Manager-2023-Jun-Mana-GS-APDCL-08-2023/q032.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -984,12 +981,12 @@
   "paper": "Jun-Mana-GS-APDCL-08-2023",
   "q_no": 35,
   "context": null,
-  "question": "The Boolean algebra was discovered\nby\nGeorge Boole\nharles Babbage\nAugusta Ada Byron\nHerman Hollerith",
+  "question": "The Boolean algebra was discovered by",
   "options": {
-   "A": "",
-   "B": "",
-   "C": "",
-   "D": ""
+   "A": "George Boole",
+   "B": "Charles Babbage",
+   "C": "Augusta Ada Byron",
+   "D": "Herman Hollerith"
   },
   "answer": "A",
   "answer_text": null,
@@ -1003,12 +1000,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete",
-   "options_repeat"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-APDCL-Junior-Manager-2023-Jun-Mana-GS-APDCL-08-2023/q035.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -1399,12 +1393,12 @@
   "paper": "Jun-Mana-GS-APDCL-08-2023",
   "q_no": 49,
   "context": null,
-  "question": "Consider the following statements and select the correct option :\n1. Neeraj Chopra is a 3000m steeplechase specialist.\n2. Avinash Sable is a javelin thrower.\n3. Mira Chanu is an Olympic medalist wrestler.",
+  "question": "Consider the following statements and select the correct option :\n1. Neeraj Chopra is a 3000 m steeplechase specialist.\n2. Avinash Sable is a javelin thrower.\n3. Mira Chanu is an Olympic medalist wrestler.\n4. Umran Malik is a fastbowler with a speed of 150 kmph.",
   "options": {
-   "A": "4. Umran Malik is a fastbowler with a speed of 150 kmph..",
-   "B": "Only 1 (Only 4",
-   "C": "1, 2 and 3 (D) 1 and 2",
-   "D": "7 [ P.T.O."
+   "A": "Only 1",
+   "B": "Only 4",
+   "C": "1, 2 and 3",
+   "D": "1 and 2"
   },
   "answer": "B",
   "answer_text": null,
@@ -1418,11 +1412,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "match_unverified"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-APDCL-Junior-Manager-2023-Jun-Mana-GS-APDCL-08-2023/q049.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -2016,8 +2008,13 @@
   "paper": "Jun-Mana-GS-APDCL-08-2023",
   "q_no": 71,
   "context": null,
-  "question": "The synonym of impeccable' is ) upright harmless inoffensive )flawless",
-  "options": {},
+  "question": "The synonym of 'impeccable' is",
+  "options": {
+   "A": "upright",
+   "B": "harmless",
+   "C": "inoffensive",
+   "D": "flawless"
+  },
   "answer": "D",
   "answer_text": null,
   "answer_note": null,
@@ -2030,11 +2027,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-APDCL-Junior-Manager-2023-Jun-Mana-GS-APDCL-08-2023/q071.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -2194,7 +2189,7 @@
    "A": "He was refused admission by the Principal.",
    "B": "Admission was refused to him by the Principal.",
    "C": "Only (A) is correct",
-   "D": "DBoth (A) and(B)are correct"
+   "D": "Both (A) and(B)are correct"
   },
   "answer": "D",
   "answer_text": null,
@@ -2626,8 +2621,13 @@
   "paper": "Jun-Mana-GS-APDCL-08-2023",
   "q_no": 92,
   "context": null,
-  "question": "The correct synonym of infirm' is\n(A) nervous (B) timid weak steady",
-  "options": {},
+  "question": "The correct synonym of 'infirm' is",
+  "options": {
+   "A": "nervous",
+   "B": "timid",
+   "C": "weak",
+   "D": "steady"
+  },
   "answer": "C",
   "answer_text": null,
   "answer_note": null,
@@ -2640,11 +2640,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-APDCL-Junior-Manager-2023-Jun-Mana-GS-APDCL-08-2023/q092.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -2861,12 +2859,12 @@
   "paper": "Jun-Mana-GS-APDCL-08-2023",
   "q_no": 100,
   "context": null,
-  "question": "Choose the correct meaning of the idiom in the following sentence : The Headmaster was called on the carpet for the poor performance of the students in the HSLC examination.\n(A) chastised or rebuked\npunished )questioned criticized",
+  "question": "Choose the correct meaning of the idiom in the following sentence: The Headmaster was called on the carpet for the poor performance of the students in the HSLC examination.",
   "options": {
-   "A": "JM/APDCL/II/23/132-C",
-   "B": "15 [ P.T.O.",
-   "C": "JM/APDCL/III/23/132-C",
-   "D": "16 T23655×4"
+   "A": "chastised or rebuked",
+   "B": "punished",
+   "C": "questioned",
+   "D": "criticized"
   },
   "answer": "A",
   "answer_text": null,
@@ -2880,13 +2878,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "match_unverified"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-APDCL-Junior-Manager-2023-Jun-Mana-GS-APDCL-08-2023/q100.webp",
-   "images/APSC-APDCL-Junior-Manager-2023-Jun-Mana-GS-APDCL-08-2023/q100-1.webp",
-   "images/APSC-APDCL-Junior-Manager-2023-Jun-Mana-GS-APDCL-08-2023/q100-2.webp"
-  ],
+  "images": [],
   "in_site": true
  }
 ]

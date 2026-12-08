@@ -802,8 +802,13 @@
   "paper": "Res-Office-09-2023",
   "q_no": 28,
   "context": null,
-  "question": "Which of the following places is associated with magic and sorcery? )Tezpur Mayong\n(C) Lakhimpur (D) Jorhat",
-  "options": {},
+  "question": "Which of the following places is associated with magic and sorcery?",
+  "options": {
+   "A": "Tezpur",
+   "B": "Mayong",
+   "C": "Lakhimpur",
+   "D": "Jorhat"
+  },
   "answer": "B",
   "answer_text": null,
   "answer_note": null,
@@ -816,11 +821,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-Research-Officer-RRSC-2023-Res-Office-09-2023/q028.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -2825,8 +2828,13 @@
   "paper": "Res-Office-09-2023",
   "q_no": 97,
   "context": null,
-  "question": "Which of the following was not authored by Dr. Lila Gogoi?\nDokait Kon\n() Bishes Ki Likhim\nGiti Patrika",
-  "options": {},
+  "question": "Which of the following was not authored by Dr. Lila Gogoi?",
+  "options": {
+   "A": "Horogor Mukuta",
+   "B": "Dokait Kon",
+   "C": "Bishes Ki Likhim",
+   "D": "Giti Patrika"
+  },
   "answer": "D",
   "answer_text": null,
   "answer_note": null,
@@ -2839,11 +2847,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-Research-Officer-RRSC-2023-Res-Office-09-2023/q097.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {

@@ -6,12 +6,17 @@
   "paper": "Paper",
   "q_no": 1,
   "context": null,
-  "question": "Where the Under-20 IAAF World Athletics event 2018 was conducted? A Russia B Finland C",
-  "options": {},
-  "answer": null,
+  "question": "Where the Under-20 IAAF World Athletics event 2018 was conducted?",
+  "options": {
+   "A": "Russia",
+   "B": "Finland",
+   "C": "London",
+   "D": "Sydney"
+  },
+  "answer": "B",
   "answer_text": null,
   "answer_note": null,
-  "answer_source": null,
+  "answer_source": "ai_answer",
   "has_visual": false,
   "text_source": "ocr",
   "page": 1,
@@ -20,11 +25,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete"
+   "reocr"
   ],
-  "images": [
-   "images/Gauhati-High-Court-JAA-2018-Paper/q001.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -34,12 +37,17 @@
   "paper": "Paper",
   "q_no": 2,
   "context": null,
-  "question": "Hima Das, the World Under- 20 IAAF Champion in 400 meters race , belongs to - A Nagaon district of B Kamrup district C Assam of Assam",
-  "options": {},
-  "answer": null,
+  "question": "Hima Das, the World Under- 20 IAAF Champion in 400 meters race , belongs to -",
+  "options": {
+   "A": "Nagaon district of Assam",
+   "B": "Kamrup district of Assam",
+   "C": "Dibrugarh district of Assam",
+   "D": "Cachar district of Assam"
+  },
+  "answer": "A",
   "answer_text": null,
   "answer_note": null,
-  "answer_source": null,
+  "answer_source": "ai_answer",
   "has_visual": false,
   "text_source": "ocr",
   "page": 1,
@@ -48,11 +56,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete"
+   "reocr"
   ],
-  "images": [
-   "images/Gauhati-High-Court-JAA-2018-Paper/q002.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -62,12 +68,17 @@
   "paper": "Paper",
   "q_no": 3,
   "context": null,
-  "question": "Who is the President of Croatia? A Margaret Graber B Vladimir Putin C",
-  "options": {},
-  "answer": null,
+  "question": "Who is the President of Croatia?",
+  "options": {
+   "A": "Margaret Graber",
+   "B": "Vladimir Putin",
+   "C": "Kolinda Graber Kitarovic",
+   "D": "Isabel Martinez"
+  },
+  "answer": "C",
   "answer_text": null,
   "answer_note": null,
-  "answer_source": null,
+  "answer_source": "ai_answer",
   "has_visual": false,
   "text_source": "ocr",
   "page": 1,
@@ -76,11 +87,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete"
+   "reocr"
   ],
-  "images": [
-   "images/Gauhati-High-Court-JAA-2018-Paper/q003.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -90,12 +99,17 @@
   "paper": "Paper",
   "q_no": 4,
   "context": null,
-  "question": "Who is the first woman President of any independent country of the world? A Elisabeth Domotien B Sirimavo C Bandarnaike",
-  "options": {},
-  "answer": null,
+  "question": "Who is the first woman President of any independent country of the world?",
+  "options": {
+   "A": "Elisabeth Domotien",
+   "B": "Sirimavo Bandarnaike",
+   "C": "Margaret Thatcher",
+   "D": "Isabel Martinez"
+  },
+  "answer": "D",
   "answer_text": null,
   "answer_note": null,
-  "answer_source": null,
+  "answer_source": "ai_answer",
   "has_visual": false,
   "text_source": "ocr",
   "page": 1,
@@ -104,11 +118,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete"
+   "reocr"
   ],
-  "images": [
-   "images/Gauhati-High-Court-JAA-2018-Paper/q004.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -118,12 +130,17 @@
   "paper": "Paper",
   "q_no": 5,
   "context": null,
-  "question": "What is the State Bird of Assam ? A Sarus Crane B White winged Duck",
-  "options": {},
-  "answer": null,
+  "question": "What is the State Bird of Assam ?",
+  "options": {
+   "A": "Sarus Crane",
+   "B": "White winged Duck",
+   "C": "House Sparrow",
+   "D": "Great Hornbill"
+  },
+  "answer": "B",
   "answer_text": null,
   "answer_note": null,
-  "answer_source": null,
+  "answer_source": "ai_answer",
   "has_visual": false,
   "text_source": "ocr",
   "page": 1,
@@ -132,11 +149,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete"
+   "reocr"
   ],
-  "images": [
-   "images/Gauhati-High-Court-JAA-2018-Paper/q005.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -146,12 +161,17 @@
   "paper": "Paper",
   "q_no": 6,
   "context": null,
-  "question": "Who is the captain of French football team? A Hugo LLoris B Luka Modric",
-  "options": {},
-  "answer": null,
+  "question": "Who is the captain of French football team?",
+  "options": {
+   "A": "Hugo LLoris",
+   "B": "Luka Modric",
+   "C": "Ivan Rakitic",
+   "D": "Harry Kane"
+  },
+  "answer": "A",
   "answer_text": null,
   "answer_note": null,
-  "answer_source": null,
+  "answer_source": "ai_answer",
   "has_visual": false,
   "text_source": "ocr",
   "page": 1,
@@ -160,11 +180,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete"
+   "reocr"
   ],
-  "images": [
-   "images/Gauhati-High-Court-JAA-2018-Paper/q006.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -174,12 +192,17 @@
   "paper": "Paper",
   "q_no": 7,
   "context": null,
-  "question": "When did French team win its last football World Cup? A 2006 B 2002",
-  "options": {},
-  "answer": null,
+  "question": "When did French team win its last football World Cup?",
+  "options": {
+   "A": "2006",
+   "B": "2002",
+   "C": "1998",
+   "D": "1994"
+  },
+  "answer": "C",
   "answer_text": null,
   "answer_note": null,
-  "answer_source": null,
+  "answer_source": "ai_answer",
   "has_visual": false,
   "text_source": "ocr",
   "page": 1,
@@ -188,11 +211,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete"
+   "reocr"
   ],
-  "images": [
-   "images/Gauhati-High-Court-JAA-2018-Paper/q007.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -202,12 +223,17 @@
   "paper": "Paper",
   "q_no": 8,
   "context": null,
-  "question": "Kylian Mbappe is a footballer of which of the following national team? A Germany B France",
-  "options": {},
-  "answer": null,
+  "question": "Kylian Mbappe is a footballer of which of the following national team?",
+  "options": {
+   "A": "Germany",
+   "B": "France",
+   "C": "Argentina",
+   "D": "Croatia"
+  },
+  "answer": "B",
   "answer_text": null,
   "answer_note": null,
-  "answer_source": null,
+  "answer_source": "ai_answer",
   "has_visual": false,
   "text_source": "ocr",
   "page": 1,
@@ -216,11 +242,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete"
+   "reocr"
   ],
-  "images": [
-   "images/Gauhati-High-Court-JAA-2018-Paper/q008.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -230,8 +254,13 @@
   "paper": "Paper",
   "q_no": 9,
   "context": null,
-  "question": "Who is the director of the Judicial Academy, Assam? A Justice A. C. B Justice H. Roy C Upadhayay",
-  "options": {},
+  "question": "Who is the director of the Judicial Academy, Assam?",
+  "options": {
+   "A": "Justice A. C. Upadhayay",
+   "B": "Justice H. Roy",
+   "C": "Justice A.K. Goswami",
+   "D": "Justice U.Bhuyan"
+  },
   "answer": null,
   "answer_text": null,
   "answer_note": null,
@@ -244,11 +273,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete"
+   "reocr"
   ],
-  "images": [
-   "images/Gauhati-High-Court-JAA-2018-Paper/q009.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -258,8 +285,13 @@
   "paper": "Paper",
   "q_no": 10,
   "context": null,
-  "question": "Who is the President of Assam Sahitya Sabha? A Imran Shah B Dhrubajyoti Bora C",
-  "options": {},
+  "question": "Who is the President of Assam Sahitya Sabha ?",
+  "options": {
+   "A": "Imran Shah",
+   "B": "Dhrubajyoti Bora",
+   "C": "Parmananda Rajbongshi",
+   "D": "Rongbong Teron"
+  },
   "answer": null,
   "answer_text": null,
   "answer_note": null,
@@ -272,11 +304,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete"
+   "reocr"
   ],
-  "images": [
-   "images/Gauhati-High-Court-JAA-2018-Paper/q010.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -286,12 +316,17 @@
   "paper": "Paper",
   "q_no": 11,
   "context": null,
-  "question": "In which district of Assam, the Pobitora Wildlife Sanctuary is situated? A Morigaon B Golaghat C",
-  "options": {},
-  "answer": null,
+  "question": "In which district of Assam, the Pobitora Wildlife Sanctuary is situated?",
+  "options": {
+   "A": "Morigaon",
+   "B": "Golaghat",
+   "C": "Goalpara",
+   "D": "Kokrajhar"
+  },
+  "answer": "A",
   "answer_text": null,
   "answer_note": null,
-  "answer_source": null,
+  "answer_source": "ai_answer",
   "has_visual": false,
   "text_source": "ocr",
   "page": 1,
@@ -300,11 +335,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete"
+   "reocr"
   ],
-  "images": [
-   "images/Gauhati-High-Court-JAA-2018-Paper/q011.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -314,12 +347,17 @@
   "paper": "Paper",
   "q_no": 12,
   "context": null,
-  "question": "Who directed the film 'Titanic? A Steven Spielberg B James Cameron C",
-  "options": {},
-  "answer": null,
+  "question": "Who directed the film 'Titanic'?",
+  "options": {
+   "A": "Steven Spielberg",
+   "B": "James Cameron",
+   "C": "Christopher Nolan",
+   "D": "Martin Scorsese"
+  },
+  "answer": "B",
   "answer_text": null,
   "answer_note": null,
-  "answer_source": null,
+  "answer_source": "ai_answer",
   "has_visual": false,
   "text_source": "ocr",
   "page": 1,
@@ -328,11 +366,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete"
+   "reocr"
   ],
-  "images": [
-   "images/Gauhati-High-Court-JAA-2018-Paper/q012.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -342,12 +378,17 @@
   "paper": "Paper",
   "q_no": 13,
   "context": null,
-  "question": "The 'Arjuna Award' is given to recognize outstanding achievement in which of the following streams? A Social Work B Sports C",
-  "options": {},
-  "answer": null,
+  "question": "The 'Arjuna Award' is given to recognize outstanding achievement in which of the following streams?",
+  "options": {
+   "A": "Social Work",
+   "B": "Sports",
+   "C": "Drama",
+   "D": "Literacy"
+  },
+  "answer": "B",
   "answer_text": null,
   "answer_note": null,
-  "answer_source": null,
+  "answer_source": "ai_answer",
   "has_visual": false,
   "text_source": "ocr",
   "page": 1,
@@ -356,11 +397,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete"
+   "reocr"
   ],
-  "images": [
-   "images/Gauhati-High-Court-JAA-2018-Paper/q013.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -370,12 +409,17 @@
   "paper": "Paper",
   "q_no": 14,
   "context": null,
-  "question": "In which state Sepahijala Wildlife Century is situated- A Arunachal Pradesh B Assam C",
-  "options": {},
-  "answer": null,
+  "question": "In which state Sepahijala Wildlife Century is situated-",
+  "options": {
+   "A": "Arunachal Pradesh",
+   "B": "Assam",
+   "C": "Nagaland",
+   "D": "Tripura"
+  },
+  "answer": "D",
   "answer_text": null,
   "answer_note": null,
-  "answer_source": null,
+  "answer_source": "ai_answer",
   "has_visual": false,
   "text_source": "ocr",
   "page": 1,
@@ -384,11 +428,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete"
+   "reocr"
   ],
-  "images": [
-   "images/Gauhati-High-Court-JAA-2018-Paper/q014.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -398,12 +440,17 @@
   "paper": "Paper",
   "q_no": 15,
   "context": null,
-  "question": "Who was the captain of Indian Football team in the 1948 Summer Olympics? A Nirmal Chetri B Talimaren Ao C London D\nDibrugarh D district of Assam\nKolinda Graber D Kitarovic\nMargaret D Thatcher\nHouse Sparrow D\nIvan Rakitic D\n1998 D\nArgentina Justice A.K. D Goswami\nParmananda D Rajbongshi\nGoalpara D\nChristopher NolanD D\nNagaland D\nSubrata D Bhattacharyya Duration: Two hours Total Marks: 100+ 20=120 Sydney\nCachar district of Assam\nIsabel Martinez\nIsabel Martinez\nGreat Hornbill\nHarry Kane\n1994\nCroatia\nJustice U.Bhuyan\nRongbong Teron\nKokrajhar\nMartin Scorsese\nLiteracy\nTripura\nGauranga Biswas Test Prime ALL EXAMS, ONE SUBSCRIPTION\n70,000+ Personalised Unlimited Mock Tests Report Card Re-Attempt 600+ Previous Year 500% Exam Covered Papers Refund\nZ IBPS NABARD\n. NDIAN RA ATTEMPT FREE MOCK NOW Lh2epp",
-  "options": {},
-  "answer": null,
+  "question": "Who was the captain of Indian Football team in the 1948 Summer Olympics?",
+  "options": {
+   "A": "Nirmal Chetri",
+   "B": "Talimaren Ao",
+   "C": "Subrata Bhattacharyya",
+   "D": "Gauranga Biswas"
+  },
+  "answer": "B",
   "answer_text": null,
   "answer_note": null,
-  "answer_source": null,
+  "answer_source": "ai_answer",
   "has_visual": false,
   "text_source": "ocr",
   "page": 1,
@@ -412,14 +459,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete",
-   "math"
+   "reocr"
   ],
-  "images": [
-   "images/Gauhati-High-Court-JAA-2018-Paper/q015.webp",
-   "images/Gauhati-High-Court-JAA-2018-Paper/q015-1.webp",
-   "images/Gauhati-High-Court-JAA-2018-Paper/q015-2.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -429,12 +471,17 @@
   "paper": "Paper",
   "q_no": 16,
   "context": null,
-  "question": "Where is the headquarters of United Nations Organisation? A New York B Washington C",
-  "options": {},
-  "answer": null,
+  "question": "Where is the headquarters of United Nations Organisation?",
+  "options": {
+   "A": "New York",
+   "B": "Washington",
+   "C": "Geneva",
+   "D": "London"
+  },
+  "answer": "A",
   "answer_text": null,
   "answer_note": null,
-  "answer_source": null,
+  "answer_source": "ai_answer",
   "has_visual": false,
   "text_source": "ocr",
   "page": 3,
@@ -443,11 +490,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete"
+   "reocr"
   ],
-  "images": [
-   "images/Gauhati-High-Court-JAA-2018-Paper/q016.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -457,12 +502,17 @@
   "paper": "Paper",
   "q_no": 17,
   "context": null,
-  "question": "\"God of Small Things\" was written by whom? A Leo Tolstoy 8 Arundhati Roy C",
-  "options": {},
-  "answer": null,
+  "question": "'God of Small Things' was written by whom?",
+  "options": {
+   "A": "Leo Tolstoy",
+   "B": "Arundhati Roy",
+   "C": "Justice Krishna Iyer",
+   "D": "Pranoy Roy"
+  },
+  "answer": "B",
   "answer_text": null,
   "answer_note": null,
-  "answer_source": null,
+  "answer_source": "ai_answer",
   "has_visual": false,
   "text_source": "ocr",
   "page": 3,
@@ -471,11 +521,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete"
+   "reocr"
   ],
-  "images": [
-   "images/Gauhati-High-Court-JAA-2018-Paper/q017.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -485,12 +533,17 @@
   "paper": "Paper",
   "q_no": 18,
   "context": null,
-  "question": "In which state the 'Serchhip' city is situated - A Nagaland B Mizoram C",
-  "options": {},
-  "answer": null,
+  "question": "In which state the 'Serchhip' city is situated -",
+  "options": {
+   "A": "Nagaland",
+   "B": "Mizoram",
+   "C": "Arunachal Pradesh",
+   "D": "Manipur"
+  },
+  "answer": "B",
   "answer_text": null,
   "answer_note": null,
-  "answer_source": null,
+  "answer_source": "ai_answer",
   "has_visual": false,
   "text_source": "ocr",
   "page": 3,
@@ -499,11 +552,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete"
+   "reocr"
   ],
-  "images": [
-   "images/Gauhati-High-Court-JAA-2018-Paper/q018.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -513,12 +564,17 @@
   "paper": "Paper",
   "q_no": 19,
   "context": null,
-  "question": "Who is the author of the Novel \"A Suitable Boy\" ? A Khuswant Singh B Arundhati Roy C",
-  "options": {},
-  "answer": null,
+  "question": "Who is the author of the Novel \"A Suitable Boy\" ?",
+  "options": {
+   "A": "Khuswant Singh",
+   "B": "Arundhati Roy",
+   "C": "Vikram Seth",
+   "D": "Amartya Sen"
+  },
+  "answer": "C",
   "answer_text": null,
   "answer_note": null,
-  "answer_source": null,
+  "answer_source": "ai_answer",
   "has_visual": false,
   "text_source": "ocr",
   "page": 3,
@@ -527,11 +583,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete"
+   "reocr"
   ],
-  "images": [
-   "images/Gauhati-High-Court-JAA-2018-Paper/q019.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -541,12 +595,17 @@
   "paper": "Paper",
   "q_no": 20,
   "context": null,
-  "question": "Who was the only Indian to win the Noble prize in Literature- A J.C. Ghosh B Rabindra Nath C Tagore",
-  "options": {},
-  "answer": null,
+  "question": "Who was the only Indian to win the Noble prize in Literature-",
+  "options": {
+   "A": "J.C. Ghosh",
+   "B": "Rabindra Nath Tagore",
+   "C": "Vikram Sarabhai",
+   "D": "Mother Teresa"
+  },
+  "answer": "B",
   "answer_text": null,
   "answer_note": null,
-  "answer_source": null,
+  "answer_source": "ai_answer",
   "has_visual": false,
   "text_source": "ocr",
   "page": 3,
@@ -555,11 +614,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete"
+   "reocr"
   ],
-  "images": [
-   "images/Gauhati-High-Court-JAA-2018-Paper/q020.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -569,12 +626,17 @@
   "paper": "Paper",
   "q_no": 21,
   "context": null,
-  "question": "What is the state animal of Assam? A Tiger B Indian rhinocerosC",
-  "options": {},
-  "answer": null,
+  "question": "What is the state animal of Assam?",
+  "options": {
+   "A": "Tiger",
+   "B": "Indian rhinoceros",
+   "C": "Indian Bison",
+   "D": "Hoolock Gibbon"
+  },
+  "answer": "B",
   "answer_text": null,
   "answer_note": null,
-  "answer_source": null,
+  "answer_source": "ai_answer",
   "has_visual": false,
   "text_source": "ocr",
   "page": 3,
@@ -583,11 +645,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete"
+   "reocr"
   ],
-  "images": [
-   "images/Gauhati-High-Court-JAA-2018-Paper/q021.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -597,12 +657,17 @@
   "paper": "Paper",
   "q_no": 22,
   "context": null,
-  "question": "Who invented computer? A Charles Babbage B Bill Gates C",
-  "options": {},
-  "answer": null,
+  "question": "Who invented computer?",
+  "options": {
+   "A": "Charles Babbage",
+   "B": "Bill Gates",
+   "C": "Charles Washington",
+   "D": "Steve Jobs"
+  },
+  "answer": "A",
   "answer_text": null,
   "answer_note": null,
-  "answer_source": null,
+  "answer_source": "ai_answer",
   "has_visual": false,
   "text_source": "ocr",
   "page": 3,
@@ -611,11 +676,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete"
+   "reocr"
   ],
-  "images": [
-   "images/Gauhati-High-Court-JAA-2018-Paper/q022.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -625,12 +688,17 @@
   "paper": "Paper",
   "q_no": 23,
   "context": null,
-  "question": "Which of the following is not a computer input device ? A Keyboard B TouchScreen C",
-  "options": {},
-  "answer": null,
+  "question": "Which of the following is not a computer input device ?",
+  "options": {
+   "A": "Keyboard",
+   "B": "TouchScreen",
+   "C": "Computer Mouse",
+   "D": "Printer"
+  },
+  "answer": "D",
   "answer_text": null,
   "answer_note": null,
-  "answer_source": null,
+  "answer_source": "ai_answer",
   "has_visual": false,
   "text_source": "ocr",
   "page": 3,
@@ -639,11 +707,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete"
+   "reocr"
   ],
-  "images": [
-   "images/Gauhati-High-Court-JAA-2018-Paper/q023.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -653,12 +719,17 @@
   "paper": "Paper",
   "q_no": 24,
   "context": null,
-  "question": "What is the full form of RAM? A Relevant Access B Rapid Access Memory C Memory",
-  "options": {},
-  "answer": null,
+  "question": "What is the full form of RAM?",
+  "options": {
+   "A": "Relevant Access Memory",
+   "B": "Rapid Access Memory",
+   "C": "Random Access Memory",
+   "D": "Random Alternative Memory"
+  },
+  "answer": "C",
   "answer_text": null,
   "answer_note": null,
-  "answer_source": null,
+  "answer_source": "ai_answer",
   "has_visual": false,
   "text_source": "ocr",
   "page": 3,
@@ -667,11 +738,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete"
+   "reocr"
   ],
-  "images": [
-   "images/Gauhati-High-Court-JAA-2018-Paper/q024.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -710,12 +779,17 @@
   "paper": "Paper",
   "q_no": 27,
   "context": null,
-  "question": "WWW stands for A World Width Web B White World Web",
-  "options": {},
-  "answer": null,
+  "question": "WWW stands for ?",
+  "options": {
+   "A": "World Width Web",
+   "B": "White World Web",
+   "C": "World White Web",
+   "D": "World Wide Web"
+  },
+  "answer": "D",
   "answer_text": null,
   "answer_note": null,
-  "answer_source": null,
+  "answer_source": "ai_answer",
   "has_visual": false,
   "text_source": "ocr",
   "page": 3,
@@ -724,11 +798,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete"
+   "reocr"
   ],
-  "images": [
-   "images/Gauhati-High-Court-JAA-2018-Paper/q027.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -738,12 +810,17 @@
   "paper": "Paper",
   "q_no": 28,
   "context": null,
-  "question": "ISP stands for A Internet Service B International Provider Service Provider",
-  "options": {},
-  "answer": null,
+  "question": "ISP stands for",
+  "options": {
+   "A": "Internet Service Provider",
+   "B": "International Service Provider",
+   "C": "Internet Service Presentation",
+   "D": "International Service Presenter"
+  },
+  "answer": "A",
   "answer_text": null,
   "answer_note": null,
-  "answer_source": null,
+  "answer_source": "ai_answer",
   "has_visual": false,
   "text_source": "ocr",
   "page": 3,
@@ -752,11 +829,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete"
+   "reocr"
   ],
-  "images": [
-   "images/Gauhati-High-Court-JAA-2018-Paper/q028.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -766,12 +841,17 @@
   "paper": "Paper",
   "q_no": 29,
   "context": null,
-  "question": "Collection of 1024 bytes is A 1GB B 1MB C",
-  "options": {},
-  "answer": null,
+  "question": "Collection of 1024 bytes is",
+  "options": {
+   "A": "1GB",
+   "B": "1MB",
+   "C": "1KB",
+   "D": "1TB"
+  },
+  "answer": "C",
   "answer_text": null,
   "answer_note": null,
-  "answer_source": null,
+  "answer_source": "ai_answer",
   "has_visual": false,
   "text_source": "ocr",
   "page": 3,
@@ -780,11 +860,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete"
+   "reocr"
   ],
-  "images": [
-   "images/Gauhati-High-Court-JAA-2018-Paper/q029.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -794,12 +872,17 @@
   "paper": "Paper",
   "q_no": 30,
   "context": null,
-  "question": ".. is a process in which a user sends computer information from his computer to another computer through Modem. A Downloading B Uploading C\nChoose the correct synonym ( question number 31 to 40)",
-  "options": {},
-  "answer": null,
+  "question": "...................................... is a process in which a user sends computer information from his computer to another computer through Modem.",
+  "options": {
+   "A": "Downloading",
+   "B": "Uploading",
+   "C": "Streaming",
+   "D": "Networking"
+  },
+  "answer": "B",
   "answer_text": null,
   "answer_note": null,
-  "answer_source": null,
+  "answer_source": "ai_answer",
   "has_visual": false,
   "text_source": "ocr",
   "page": 3,
@@ -808,11 +891,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete"
+   "reocr"
   ],
-  "images": [
-   "images/Gauhati-High-Court-JAA-2018-Paper/q030.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -850,12 +931,17 @@
   "paper": "Paper",
   "q_no": 32,
   "context": null,
-  "question": "Pious A Afraid B Religious C",
-  "options": {},
-  "answer": null,
+  "question": "Choose the correct synonym: Pious",
+  "options": {
+   "A": "Afraid",
+   "B": "Religious",
+   "C": "Fateful",
+   "D": "Peaceful"
+  },
+  "answer": "B",
   "answer_text": null,
   "answer_note": null,
-  "answer_source": null,
+  "answer_source": "ai_answer",
   "has_visual": false,
   "text_source": "ocr",
   "page": 3,
@@ -864,11 +950,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete"
+   "reocr"
   ],
-  "images": [
-   "images/Gauhati-High-Court-JAA-2018-Paper/q032.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -878,12 +962,17 @@
   "paper": "Paper",
   "q_no": 33,
   "context": null,
-  "question": "Abolish A Finish B Cancel C Gooe Play Page 2 of 7\nGeneva D London\nJustice Krishna Iyer D Pranoy Roy\nArunachal D Manipur Pradesh\nVikram Seth D Amartya Sen\nVikram Sarabhai D Mother Teresa\nIndian Bison D Hoolock Gibbon\nCharles D Steve Jobs Washington\nComputer Mouse D Printer\nRandom Access D Random Memory Alternative Memory Rapid Only D Review Only Memory Memory . is a group of independent computers attached to one another through communication Website D Video Conferencing World WhiteWeb World Wide Web\nInternet Service D International Presentation Service Presenter 1KB D 1TB\nStreaming D Networking\nDiffer D Advance\nFateful D Peaceful\nComplete D Allow Lh2epp",
-  "options": {},
-  "answer": null,
+  "question": "Choose the correct synonym: Abolish",
+  "options": {
+   "A": "Finish",
+   "B": "Cancel",
+   "C": "Complete",
+   "D": "Allow"
+  },
+  "answer": "B",
   "answer_text": null,
   "answer_note": null,
-  "answer_source": null,
+  "answer_source": "ai_answer",
   "has_visual": false,
   "text_source": "ocr",
   "page": 3,
@@ -892,12 +981,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete"
+   "reocr"
   ],
-  "images": [
-   "images/Gauhati-High-Court-JAA-2018-Paper/q033.webp",
-   "images/Gauhati-High-Court-JAA-2018-Paper/q033-1.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -907,12 +993,17 @@
   "paper": "Paper",
   "q_no": 34,
   "context": null,
-  "question": "Abandon A Cherish",
-  "options": {},
-  "answer": null,
+  "question": "Choose the correct synonym: Abandon",
+  "options": {
+   "A": "Cherish",
+   "B": "Enlarge",
+   "C": "Forsake",
+   "D": "Keep"
+  },
+  "answer": "C",
   "answer_text": null,
   "answer_note": null,
-  "answer_source": null,
+  "answer_source": "ai_answer",
   "has_visual": false,
   "text_source": "ocr",
   "page": 4,
@@ -921,11 +1012,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete"
+   "reocr"
   ],
-  "images": [
-   "images/Gauhati-High-Court-JAA-2018-Paper/q034.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -963,12 +1052,17 @@
   "paper": "Paper",
   "q_no": 36,
   "context": null,
-  "question": "Busy A Fast",
-  "options": {},
-  "answer": null,
+  "question": "Choose the correct synonym: Busy",
+  "options": {
+   "A": "Fast",
+   "B": "Lazy",
+   "C": "Diligent",
+   "D": "Occupied"
+  },
+  "answer": "D",
   "answer_text": null,
   "answer_note": null,
-  "answer_source": null,
+  "answer_source": "ai_answer",
   "has_visual": false,
   "text_source": "ocr",
   "page": 4,
@@ -977,12 +1071,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete",
-   "question_short"
+   "reocr"
   ],
-  "images": [
-   "images/Gauhati-High-Court-JAA-2018-Paper/q036.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -992,12 +1083,17 @@
   "paper": "Paper",
   "q_no": 37,
   "context": null,
-  "question": "Duplicity A Clever",
-  "options": {},
-  "answer": null,
+  "question": "Choose the correct synonym: Duplicity",
+  "options": {
+   "A": "Clever",
+   "B": "Deceit",
+   "C": "Repetition",
+   "D": "Original"
+  },
+  "answer": "B",
   "answer_text": null,
   "answer_note": null,
-  "answer_source": null,
+  "answer_source": "ai_answer",
   "has_visual": false,
   "text_source": "ocr",
   "page": 4,
@@ -1006,11 +1102,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete"
+   "reocr"
   ],
-  "images": [
-   "images/Gauhati-High-Court-JAA-2018-Paper/q037.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -1020,12 +1114,17 @@
   "paper": "Paper",
   "q_no": 38,
   "context": null,
-  "question": "Relevant A Important",
-  "options": {},
-  "answer": null,
+  "question": "Choose the correct synonym: Relevant",
+  "options": {
+   "A": "Important",
+   "B": "Pertinent",
+   "C": "Similar",
+   "D": "Significant"
+  },
+  "answer": "B",
   "answer_text": null,
   "answer_note": null,
-  "answer_source": null,
+  "answer_source": "ai_answer",
   "has_visual": false,
   "text_source": "ocr",
   "page": 4,
@@ -1034,11 +1133,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete"
+   "reocr"
   ],
-  "images": [
-   "images/Gauhati-High-Court-JAA-2018-Paper/q038.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -1076,12 +1173,17 @@
   "paper": "Paper",
   "q_no": 40,
   "context": null,
-  "question": "Eventually A Initially",
-  "options": {},
-  "answer": null,
+  "question": "Choose the correct synonym: Eventually",
+  "options": {
+   "A": "Initially",
+   "B": "Quickly",
+   "C": "Ultimately",
+   "D": "Suddenly"
+  },
+  "answer": "C",
   "answer_text": null,
   "answer_note": null,
-  "answer_source": null,
+  "answer_source": "ai_answer",
   "has_visual": false,
   "text_source": "ocr",
   "page": 4,
@@ -1090,11 +1192,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete"
+   "reocr"
   ],
-  "images": [
-   "images/Gauhati-High-Court-JAA-2018-Paper/q040.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -1104,12 +1204,17 @@
   "paper": "Paper",
   "q_no": 41,
   "context": null,
-  "question": "Glory A Debasement",
-  "options": {},
-  "answer": null,
+  "question": "Choose the correct antonym: Glory",
+  "options": {
+   "A": "Debasement",
+   "B": "Ugly",
+   "C": "Unhappy",
+   "D": "Splendour"
+  },
+  "answer": "A",
   "answer_text": null,
   "answer_note": null,
-  "answer_source": null,
+  "answer_source": "ai_answer",
   "has_visual": false,
   "text_source": "ocr",
   "page": 4,
@@ -1118,11 +1223,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete"
+   "reocr"
   ],
-  "images": [
-   "images/Gauhati-High-Court-JAA-2018-Paper/q041.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -1132,12 +1235,17 @@
   "paper": "Paper",
   "q_no": 42,
   "context": null,
-  "question": "Difference A Acceptance",
-  "options": {},
-  "answer": null,
+  "question": "Choose the correct antonym: Difference",
+  "options": {
+   "A": "Acceptance",
+   "B": "Dissimilarity",
+   "C": "Discrimination",
+   "D": "Resemblance"
+  },
+  "answer": "D",
   "answer_text": null,
   "answer_note": null,
-  "answer_source": null,
+  "answer_source": "ai_answer",
   "has_visual": false,
   "text_source": "ocr",
   "page": 4,
@@ -1146,11 +1254,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete"
+   "reocr"
   ],
-  "images": [
-   "images/Gauhati-High-Court-JAA-2018-Paper/q042.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -1160,12 +1266,17 @@
   "paper": "Paper",
   "q_no": 43,
   "context": null,
-  "question": "Superiority A Inferiority",
-  "options": {},
-  "answer": null,
+  "question": "Choose the correct antonym: Superiority",
+  "options": {
+   "A": "Inferiority",
+   "B": "Similarity",
+   "C": "Seniority",
+   "D": "Urbanity"
+  },
+  "answer": "A",
   "answer_text": null,
   "answer_note": null,
-  "answer_source": null,
+  "answer_source": "ai_answer",
   "has_visual": false,
   "text_source": "ocr",
   "page": 4,
@@ -1174,11 +1285,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete"
+   "reocr"
   ],
-  "images": [
-   "images/Gauhati-High-Court-JAA-2018-Paper/q043.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -1188,12 +1297,17 @@
   "paper": "Paper",
   "q_no": 44,
   "context": null,
-  "question": "Obscure A Pedantic",
-  "options": {},
-  "answer": null,
+  "question": "Choose the correct antonym: Obscure",
+  "options": {
+   "A": "Pedantic",
+   "B": "Explicit",
+   "C": "Obnoxious",
+   "D": "Implicit"
+  },
+  "answer": "B",
   "answer_text": null,
   "answer_note": null,
-  "answer_source": null,
+  "answer_source": "ai_answer",
   "has_visual": false,
   "text_source": "ocr",
   "page": 4,
@@ -1202,11 +1316,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete"
+   "reocr"
   ],
-  "images": [
-   "images/Gauhati-High-Court-JAA-2018-Paper/q044.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -1216,12 +1328,17 @@
   "paper": "Paper",
   "q_no": 45,
   "context": null,
-  "question": "Repulsive A Distasteful",
-  "options": {},
-  "answer": null,
+  "question": "Choose the correct antonym: Repulsive",
+  "options": {
+   "A": "Distasteful",
+   "B": "Alluring",
+   "C": "Compulsive",
+   "D": "Submissive"
+  },
+  "answer": "B",
   "answer_text": null,
   "answer_note": null,
-  "answer_source": null,
+  "answer_source": "ai_answer",
   "has_visual": false,
   "text_source": "ocr",
   "page": 4,
@@ -1230,11 +1347,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete"
+   "reocr"
   ],
-  "images": [
-   "images/Gauhati-High-Court-JAA-2018-Paper/q045.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -1244,12 +1359,17 @@
   "paper": "Paper",
   "q_no": 46,
   "context": null,
-  "question": "Ambiguous A Injqnog",
-  "options": {},
-  "answer": null,
+  "question": "Choose the correct antonym: Ambiguous",
+  "options": {
+   "A": "Doubtful",
+   "B": "Confusing",
+   "C": "Clear",
+   "D": "Hiding"
+  },
+  "answer": "C",
   "answer_text": null,
   "answer_note": null,
-  "answer_source": null,
+  "answer_source": "ai_answer",
   "has_visual": false,
   "text_source": "ocr",
   "page": 4,
@@ -1258,11 +1378,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete"
+   "reocr"
   ],
-  "images": [
-   "images/Gauhati-High-Court-JAA-2018-Paper/q046.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -1300,12 +1418,17 @@
   "paper": "Paper",
   "q_no": 48,
   "context": null,
-  "question": "Genuine A Artificial",
-  "options": {},
-  "answer": null,
+  "question": "Choose the correct antonym: Genuine",
+  "options": {
+   "A": "Artificial",
+   "B": "Synthetic",
+   "C": "Natural",
+   "D": "Original"
+  },
+  "answer": "A",
   "answer_text": null,
   "answer_note": null,
-  "answer_source": null,
+  "answer_source": "ai_answer",
   "has_visual": false,
   "text_source": "ocr",
   "page": 4,
@@ -1314,11 +1437,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete"
+   "reocr"
   ],
-  "images": [
-   "images/Gauhati-High-Court-JAA-2018-Paper/q048.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -1356,12 +1477,17 @@
   "paper": "Paper",
   "q_no": 50,
   "context": null,
-  "question": "Amicable A Friendly",
-  "options": {},
-  "answer": null,
+  "question": "Choose the correct antonym: Amicable",
+  "options": {
+   "A": "Friendly",
+   "B": "Pleasant",
+   "C": "Hostile",
+   "D": "Mediation"
+  },
+  "answer": "C",
   "answer_text": null,
   "answer_note": null,
-  "answer_source": null,
+  "answer_source": "ai_answer",
   "has_visual": false,
   "text_source": "ocr",
   "page": 4,
@@ -1370,11 +1496,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete"
+   "reocr"
   ],
-  "images": [
-   "images/Gauhati-High-Court-JAA-2018-Paper/q050.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -1384,12 +1508,17 @@
   "paper": "Paper",
   "q_no": 51,
   "context": null,
-  "question": "A Desiese",
-  "options": {},
-  "answer": null,
+  "question": "Choose the correctly spelt word from the available options:",
+  "options": {
+   "A": "Desiese",
+   "B": "Disease",
+   "C": "Diesese",
+   "D": "Diesease"
+  },
+  "answer": "B",
   "answer_text": null,
   "answer_note": null,
-  "answer_source": null,
+  "answer_source": "ai_answer",
   "has_visual": false,
   "text_source": "ocr",
   "page": 4,
@@ -1398,12 +1527,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete",
-   "question_short"
+   "reocr"
   ],
-  "images": [
-   "images/Gauhati-High-Court-JAA-2018-Paper/q051.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -1413,12 +1539,17 @@
   "paper": "Paper",
   "q_no": 52,
   "context": null,
-  "question": "A Bureau",
-  "options": {},
-  "answer": null,
+  "question": "Choose the correctly spelt word from the available options:",
+  "options": {
+   "A": "Bureau",
+   "B": "Beureau",
+   "C": "Beaurau",
+   "D": "Buroue"
+  },
+  "answer": "A",
   "answer_text": null,
   "answer_note": null,
-  "answer_source": null,
+  "answer_source": "ai_answer",
   "has_visual": false,
   "text_source": "ocr",
   "page": 4,
@@ -1427,12 +1558,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete",
-   "question_short"
+   "reocr"
   ],
-  "images": [
-   "images/Gauhati-High-Court-JAA-2018-Paper/q052.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -1442,12 +1570,17 @@
   "paper": "Paper",
   "q_no": 53,
   "context": null,
-  "question": "A Harassment",
-  "options": {},
-  "answer": null,
+  "question": "Choose the correctly spelt word from the available options:",
+  "options": {
+   "A": "Harassment",
+   "B": "Harrassment",
+   "C": "Herassment",
+   "D": "Herrassment"
+  },
+  "answer": "A",
   "answer_text": null,
   "answer_note": null,
-  "answer_source": null,
+  "answer_source": "ai_answer",
   "has_visual": false,
   "text_source": "ocr",
   "page": 4,
@@ -1456,11 +1589,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete"
+   "reocr"
   ],
-  "images": [
-   "images/Gauhati-High-Court-JAA-2018-Paper/q053.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -1498,12 +1629,17 @@
   "paper": "Paper",
   "q_no": 55,
   "context": null,
-  "question": "A Ladger",
-  "options": {},
-  "answer": null,
+  "question": "Choose the correctly spelt word from the available options:",
+  "options": {
+   "A": "Ladger",
+   "B": "Ledger",
+   "C": "Ledjer",
+   "D": "Legder"
+  },
+  "answer": "B",
   "answer_text": null,
   "answer_note": null,
-  "answer_source": null,
+  "answer_source": "ai_answer",
   "has_visual": false,
   "text_source": "ocr",
   "page": 4,
@@ -1512,12 +1648,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete",
-   "question_short"
+   "reocr"
   ],
-  "images": [
-   "images/Gauhati-High-Court-JAA-2018-Paper/q055.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -1527,11 +1660,11 @@
   "paper": "Paper",
   "q_no": 56,
   "context": null,
-  "question": "A Possessed B Enlarge C\nB Average C\nB Lazy C\nB Deceit C\nB Pertinent C\nB Desirable C\nB Quickly C\nChoose the correct antonym ( question number 41 to 50) B Ugly C\nB Dissimilarity C\nB\n8 Explicit\nB Alluring Confusing\nB Lenient\nB Synthetic C\nB Poor C\nB Pleasant C\nChoose the correct spelling from the available options( question number 51 to 60)- B Disease C B Beureau C B Harrassment C B Admisible C B Ledger C B Posessed C Forsake\nPoetry\nDiligent\nRepetition\nSimilar\nAdvisable\nUltimately\nUnhappy\nDiscrimination\nSeniority\nObnoxious\nCompulsive\nClear\nTolerant\nNatural\nExtravagant\nHostile\nDiesese Beaurau Herassment Addmissible Ledjer Possesed Gooe Play Page 3 of 7\nD Keep\nD Insignificant\nD Occupied\nD Original\nD Significant\nD Beneficial\nD Suddenly\nD Splendour\nD Resemblance\nD Urbanity\nD Implicit\nD Submissive Hiding\nD Plastic\nD Original\nD Happy\nD Mediation\nD Diesease D Buroue",
+  "question": "Choose the correctly spelt word from the available options:",
   "options": {
-   "A": "Herrassment",
-   "B": "Admissible",
-   "C": "Legder",
+   "A": "Possessed",
+   "B": "Posessed",
+   "C": "Possesed",
    "D": "Posesed"
   },
   "answer": "B",
@@ -1546,11 +1679,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "match_unverified"
+   "reocr"
   ],
-  "images": [
-   "images/Gauhati-High-Court-JAA-2018-Paper/q056.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -1588,12 +1719,17 @@
   "paper": "Paper",
   "q_no": 58,
   "context": null,
-  "question": "A Scurrilious B Scurrilous C Scurilous",
-  "options": {},
-  "answer": null,
+  "question": "Choose the correctly spelt word from the available options:",
+  "options": {
+   "A": "Scurrilious",
+   "B": "Scurrilous",
+   "C": "Scurilous",
+   "D": "Scurrilus"
+  },
+  "answer": "B",
   "answer_text": null,
   "answer_note": null,
-  "answer_source": null,
+  "answer_source": "ai_answer",
   "has_visual": false,
   "text_source": "ocr",
   "page": 5,
@@ -1602,11 +1738,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete"
+   "reocr"
   ],
-  "images": [
-   "images/Gauhati-High-Court-JAA-2018-Paper/q058.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -1616,12 +1750,17 @@
   "paper": "Paper",
   "q_no": 59,
   "context": null,
-  "question": "A Eminance B Eminience C Eminence",
-  "options": {},
-  "answer": null,
+  "question": "Choose the correctly spelt word from the available options:",
+  "options": {
+   "A": "Eminance",
+   "B": "Eminience",
+   "C": "Eminence",
+   "D": "Emenence"
+  },
+  "answer": "C",
   "answer_text": null,
   "answer_note": null,
-  "answer_source": null,
+  "answer_source": "ai_answer",
   "has_visual": false,
   "text_source": "ocr",
   "page": 5,
@@ -1630,11 +1769,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete"
+   "reocr"
   ],
-  "images": [
-   "images/Gauhati-High-Court-JAA-2018-Paper/q059.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -1672,12 +1809,17 @@
   "paper": "Paper",
   "q_no": 61,
   "context": null,
-  "question": "What is the plural form of 'Knife' -\nA. Knifes : B. Knives : C. Knivies",
-  "options": {},
-  "answer": null,
+  "question": "What is the plural form of 'Knife' –",
+  "options": {
+   "A": "Knifes",
+   "B": "Knives",
+   "C": "Knivies",
+   "D": "Knifies"
+  },
+  "answer": "B",
   "answer_text": null,
   "answer_note": null,
-  "answer_source": null,
+  "answer_source": "ai_answer",
   "has_visual": false,
   "text_source": "ocr",
   "page": 5,
@@ -1686,11 +1828,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete"
+   "reocr"
   ],
-  "images": [
-   "images/Gauhati-High-Court-JAA-2018-Paper/q061.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -1700,12 +1840,17 @@
   "paper": "Paper",
   "q_no": 62,
   "context": null,
-  "question": "What is the plural form of \"'Phenomenon' -\nA. Phenomena : B. Phenomenons C. Phenomenones",
-  "options": {},
-  "answer": null,
+  "question": "What is the plural form of 'Phenomenon' -",
+  "options": {
+   "A": "Phenomena",
+   "B": "Phenomenons",
+   "C": "Phenomenones",
+   "D": "Phenomenas"
+  },
+  "answer": "A",
   "answer_text": null,
   "answer_note": null,
-  "answer_source": null,
+  "answer_source": "ai_answer",
   "has_visual": false,
   "text_source": "ocr",
   "page": 5,
@@ -1714,11 +1859,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete"
+   "reocr"
   ],
-  "images": [
-   "images/Gauhati-High-Court-JAA-2018-Paper/q062.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -1757,12 +1900,17 @@
   "paper": "Paper",
   "q_no": 64,
   "context": null,
-  "question": "The train .....at Delhi Railway Station 3 hours late.\nA. has arrived : B. arrived : C. had arrived",
-  "options": {},
-  "answer": null,
+  "question": "Fill up the blank with most appropriate tense: The train ..........at Delhi Railway Station 3 hours late.",
+  "options": {
+   "A": "has arrived",
+   "B": "arrived",
+   "C": "had arrived",
+   "D": "was arriving"
+  },
+  "answer": "B",
   "answer_text": null,
   "answer_note": null,
-  "answer_source": null,
+  "answer_source": "ai_answer",
   "has_visual": false,
   "text_source": "ocr",
   "page": 5,
@@ -1771,11 +1919,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete"
+   "reocr"
   ],
-  "images": [
-   "images/Gauhati-High-Court-JAA-2018-Paper/q064.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -1785,12 +1931,17 @@
   "paper": "Paper",
   "q_no": 65,
   "context": null,
-  "question": "I .....in Guwahati since I was a child.\nA. lived : B. was living C. did lived",
-  "options": {},
-  "answer": null,
+  "question": "Fill up the blank with most appropriate tense: I ........in Guwahati since I was a child.",
+  "options": {
+   "A": "lived",
+   "B": "was living",
+   "C": "did lived",
+   "D": "have been living"
+  },
+  "answer": "D",
   "answer_text": null,
   "answer_note": null,
-  "answer_source": null,
+  "answer_source": "ai_answer",
   "has_visual": false,
   "text_source": "ocr",
   "page": 5,
@@ -1799,11 +1950,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete"
+   "reocr"
   ],
-  "images": [
-   "images/Gauhati-High-Court-JAA-2018-Paper/q065.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -1813,12 +1962,17 @@
   "paper": "Paper",
   "q_no": 66,
   "context": null,
-  "question": "After living Nagaon, we..... on to Guwahati without stopping.\nA. had driven : B. drove : C. Were driving",
-  "options": {},
-  "answer": null,
+  "question": "Fill up the blank with most appropriate tense: After living Nagaon, we.......... on to Guwahati without stopping.",
+  "options": {
+   "A": "had driven",
+   "B": "drove",
+   "C": "Were driving",
+   "D": "have driven"
+  },
+  "answer": "B",
   "answer_text": null,
   "answer_note": null,
-  "answer_source": null,
+  "answer_source": "ai_answer",
   "has_visual": false,
   "text_source": "ocr",
   "page": 5,
@@ -1827,11 +1981,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete"
+   "reocr"
   ],
-  "images": [
-   "images/Gauhati-High-Court-JAA-2018-Paper/q066.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -1841,12 +1993,17 @@
   "paper": "Paper",
   "q_no": 67,
   "context": null,
-  "question": "He......to school yesterday.\nA. walked : B. has been walking has walked",
-  "options": {},
-  "answer": null,
+  "question": "Fill up the blank with most appropriate tense: He........to school yesterday.",
+  "options": {
+   "A": "walked",
+   "B": "has been walking",
+   "C": "has walked",
+   "D": "walk"
+  },
+  "answer": "A",
   "answer_text": null,
   "answer_note": null,
-  "answer_source": null,
+  "answer_source": "ai_answer",
   "has_visual": false,
   "text_source": "ocr",
   "page": 5,
@@ -1855,11 +2012,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete"
+   "reocr"
   ],
-  "images": [
-   "images/Gauhati-High-Court-JAA-2018-Paper/q067.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -1869,12 +2024,17 @@
   "paper": "Paper",
   "q_no": 68,
   "context": null,
-  "question": "The woman .... a new book this morning.\nA. buy : B. bought : buyed",
-  "options": {},
-  "answer": null,
+  "question": "Fill up the blank with most appropriate tense: The woman ......... a new book this morning.",
+  "options": {
+   "A": "buy",
+   "B": "bought",
+   "C": "buyed",
+   "D": "purchase"
+  },
+  "answer": "B",
   "answer_text": null,
   "answer_note": null,
-  "answer_source": null,
+  "answer_source": "ai_answer",
   "has_visual": false,
   "text_source": "ocr",
   "page": 5,
@@ -1883,11 +2043,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete"
+   "reocr"
   ],
-  "images": [
-   "images/Gauhati-High-Court-JAA-2018-Paper/q068.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -1897,12 +2055,17 @@
   "paper": "Paper",
   "q_no": 69,
   "context": null,
-  "question": "She ...... mojito this morning.\nA. drank : B, drink : C. dranked",
-  "options": {},
-  "answer": null,
+  "question": "Fill up the blank with most appropriate tense: She ........ mojito this morning.",
+  "options": {
+   "A": "drank",
+   "B": "drink",
+   "C": "dranked",
+   "D": "drunk"
+  },
+  "answer": "A",
   "answer_text": null,
   "answer_note": null,
-  "answer_source": null,
+  "answer_source": "ai_answer",
   "has_visual": false,
   "text_source": "ocr",
   "page": 5,
@@ -1911,11 +2074,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete"
+   "reocr"
   ],
-  "images": [
-   "images/Gauhati-High-Court-JAA-2018-Paper/q069.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -1956,12 +2117,17 @@
   "paper": "Paper",
   "q_no": 71,
   "context": null,
-  "question": "I will write a letter to you tentatively\nA. Involving : B. Indicating C. Guiding",
-  "options": {},
-  "answer": null,
+  "question": "Fill up the blanks with most appropriate word: I will write a letter to you tentatively ..................the dates of the programme.",
+  "options": {
+   "A": "Involving",
+   "B": "Indicating",
+   "C": "Guiding",
+   "D": "Alleging"
+  },
+  "answer": "B",
   "answer_text": null,
   "answer_note": null,
-  "answer_source": null,
+  "answer_source": "ai_answer",
   "has_visual": false,
   "text_source": "ocr",
   "page": 5,
@@ -1970,11 +2136,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete"
+   "reocr"
   ],
-  "images": [
-   "images/Gauhati-High-Court-JAA-2018-Paper/q071.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -1984,12 +2148,17 @@
   "paper": "Paper",
   "q_no": 72,
   "context": null,
-  "question": "How much did it .. . to reach Dibrugarh by car.\nA. Cost : B. Charge C. Fare",
-  "options": {},
-  "answer": null,
+  "question": "Fill up the blanks with most appropriate word: How much did it ..................... to reach Dibrugarh by car.",
+  "options": {
+   "A": "Cost",
+   "B": "Charge",
+   "C": "Fare",
+   "D": "Rent"
+  },
+  "answer": "A",
   "answer_text": null,
   "answer_note": null,
-  "answer_source": null,
+  "answer_source": "ai_answer",
   "has_visual": false,
   "text_source": "ocr",
   "page": 5,
@@ -1998,11 +2167,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete"
+   "reocr"
   ],
-  "images": [
-   "images/Gauhati-High-Court-JAA-2018-Paper/q072.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -2041,12 +2208,17 @@
   "paper": "Paper",
   "q_no": 75,
   "context": null,
-  "question": "There are ... . views on the question of giving bonus to the employees.\nA. Divergent : B. Independent C. Sympathetic",
-  "options": {},
-  "answer": null,
+  "question": "Fill up the blanks with most appropriate word: There are ...................... views on the question of giving bonus to the employees.",
+  "options": {
+   "A": "Divergent",
+   "B": "Independent",
+   "C": "Sympathetic",
+   "D": "Modest"
+  },
+  "answer": "A",
   "answer_text": null,
   "answer_note": null,
-  "answer_source": null,
+  "answer_source": "ai_answer",
   "has_visual": false,
   "text_source": "ocr",
   "page": 5,
@@ -2055,11 +2227,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete"
+   "reocr"
   ],
-  "images": [
-   "images/Gauhati-High-Court-JAA-2018-Paper/q075.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -2069,12 +2239,17 @@
   "paper": "Paper",
   "q_no": 76,
   "context": null,
-  "question": "The.... is woring on wood.\nA. Artist : B. Artisan C. Artefact",
-  "options": {},
-  "answer": null,
+  "question": "Fill up the blanks with most appropriate word: The............ is working on wood.",
+  "options": {
+   "A": "Artist",
+   "B": "Artisan",
+   "C": "Artefact",
+   "D": "Artiste"
+  },
+  "answer": "B",
   "answer_text": null,
   "answer_note": null,
-  "answer_source": null,
+  "answer_source": "ai_answer",
   "has_visual": false,
   "text_source": "ocr",
   "page": 5,
@@ -2083,11 +2258,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete"
+   "reocr"
   ],
-  "images": [
-   "images/Gauhati-High-Court-JAA-2018-Paper/q076.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -2212,12 +2385,17 @@
   "paper": "Paper",
   "q_no": 81,
   "context": null,
-  "question": "Animal, that feeds on grass. A Graminivorous B Herbivorous",
-  "options": {},
-  "answer": null,
+  "question": "Choose the appropriate one word substitution: Animal, that feeds on grass.",
+  "options": {
+   "A": "Graminivorous",
+   "B": "Herbivorous",
+   "C": "Carnivorous",
+   "D": "Omnivorous"
+  },
+  "answer": "A",
   "answer_text": null,
   "answer_note": null,
-  "answer_source": null,
+  "answer_source": "ai_answer",
   "has_visual": false,
   "text_source": "ocr",
   "page": 6,
@@ -2226,11 +2404,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete"
+   "reocr"
   ],
-  "images": [
-   "images/Gauhati-High-Court-JAA-2018-Paper/q081.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -2240,12 +2416,17 @@
   "paper": "Paper",
   "q_no": 82,
   "context": null,
-  "question": "Government by a small group of all powerful persons A Autocracy B oligarchy",
-  "options": {},
-  "answer": null,
+  "question": "Choose the appropriate one word substitution: Government by a small group of all powerful persons",
+  "options": {
+   "A": "Autocracy",
+   "B": "oligarchy",
+   "C": "Anarchy",
+   "D": "Monarchy"
+  },
+  "answer": "B",
   "answer_text": null,
   "answer_note": null,
-  "answer_source": null,
+  "answer_source": "ai_answer",
   "has_visual": false,
   "text_source": "ocr",
   "page": 6,
@@ -2254,11 +2435,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete"
+   "reocr"
   ],
-  "images": [
-   "images/Gauhati-High-Court-JAA-2018-Paper/q082.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -2268,12 +2447,17 @@
   "paper": "Paper",
   "q_no": 83,
   "context": null,
-  "question": "A remedy for all diseases A Antiseptic B Narcotic",
-  "options": {},
-  "answer": null,
+  "question": "Choose the appropriate one word substitution: A remedy for all diseases",
+  "options": {
+   "A": "Antiseptic",
+   "B": "Narcotic",
+   "C": "Panacea",
+   "D": "Alcohol"
+  },
+  "answer": "C",
   "answer_text": null,
   "answer_note": null,
-  "answer_source": null,
+  "answer_source": "ai_answer",
   "has_visual": false,
   "text_source": "ocr",
   "page": 6,
@@ -2282,11 +2466,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete"
+   "reocr"
   ],
-  "images": [
-   "images/Gauhati-High-Court-JAA-2018-Paper/q083.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -2296,12 +2478,17 @@
   "paper": "Paper",
   "q_no": 84,
   "context": null,
-  "question": "A folding umbrella generally used by ladies A Parasol B Aviary\nComplete the Series (Q. No. 85-90)",
-  "options": {},
-  "answer": null,
+  "question": "Choose the appropriate one word substitution: A folding umbrella generally used by ladies",
+  "options": {
+   "A": "Parasol",
+   "B": "Aviary",
+   "C": "Umbrella",
+   "D": "Brolley"
+  },
+  "answer": "D",
   "answer_text": null,
   "answer_note": null,
-  "answer_source": null,
+  "answer_source": "ai_answer",
   "has_visual": false,
   "text_source": "ocr",
   "page": 6,
@@ -2310,11 +2497,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete"
+   "reocr"
   ],
-  "images": [
-   "images/Gauhati-High-Court-JAA-2018-Paper/q084.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -2436,12 +2621,17 @@
   "paper": "Paper",
   "q_no": 89,
   "context": null,
-  "question": "Look at this series: 200,250,220,270,240,.. A 260 B 290",
-  "options": {},
-  "answer": null,
+  "question": "Complete the Series: Look at this series: 200,250,220,270,240,......... What number should come next",
+  "options": {
+   "A": "260",
+   "B": "290",
+   "C": "210",
+   "D": "280"
+  },
+  "answer": "B",
   "answer_text": null,
   "answer_note": null,
-  "answer_source": null,
+  "answer_source": "ai_answer",
   "has_visual": false,
   "text_source": "ocr",
   "page": 6,
@@ -2450,11 +2640,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete"
+   "reocr"
   ],
-  "images": [
-   "images/Gauhati-High-Court-JAA-2018-Paper/q089.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -2661,12 +2849,17 @@
   "paper": "Paper",
   "q_no": 97,
   "context": null,
-  "question": "Car A AC B Wheels",
-  "options": {},
-  "answer": null,
+  "question": "Choose the word that is the most essential part of the underlined word: Car",
+  "options": {
+   "A": "AC",
+   "B": "Wheels",
+   "C": "Driver",
+   "D": "Boot"
+  },
+  "answer": "B",
   "answer_text": null,
   "answer_note": null,
-  "answer_source": null,
+  "answer_source": "ai_answer",
   "has_visual": false,
   "text_source": "ocr",
   "page": 7,
@@ -2675,11 +2868,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete"
+   "reocr"
   ],
-  "images": [
-   "images/Gauhati-High-Court-JAA-2018-Paper/q097.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -2717,12 +2908,17 @@
   "paper": "Paper",
   "q_no": 99,
   "context": null,
-  "question": "Champion A Running B Swiming",
-  "options": {},
-  "answer": null,
+  "question": "Choose the word that is the most essential part of the underlined word: Champion",
+  "options": {
+   "A": "Running",
+   "B": "Swiming",
+   "C": "Winning",
+   "D": "Singing"
+  },
+  "answer": "C",
   "answer_text": null,
   "answer_note": null,
-  "answer_source": null,
+  "answer_source": "ai_answer",
   "has_visual": false,
   "text_source": "ocr",
   "page": 7,
@@ -2731,11 +2927,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete"
+   "reocr"
   ],
-  "images": [
-   "images/Gauhati-High-Court-JAA-2018-Paper/q099.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -2745,12 +2939,17 @@
   "paper": "Paper",
   "q_no": 100,
   "context": null,
-  "question": "Court A Computer 8 Judges ASSAMESE SECTION:\n101.0.0. A B",
-  "options": {},
-  "answer": null,
+  "question": "Choose the word that is the most essential part of the underlined word: Court",
+  "options": {
+   "A": "Computer",
+   "B": "Judges",
+   "C": "Books",
+   "D": "Bar"
+  },
+  "answer": "B",
   "answer_text": null,
   "answer_note": null,
-  "answer_source": null,
+  "answer_source": "ai_answer",
   "has_visual": false,
   "text_source": "ocr",
   "page": 7,
@@ -2759,11 +2958,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete"
+   "reocr"
   ],
-  "images": [
-   "images/Gauhati-High-Court-JAA-2018-Paper/q100.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {

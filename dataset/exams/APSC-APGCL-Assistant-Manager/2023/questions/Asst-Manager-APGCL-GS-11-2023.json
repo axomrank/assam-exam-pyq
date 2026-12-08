@@ -93,12 +93,12 @@
   "paper": "Asst-Manager-APGCL-GS-11-2023",
   "q_no": 4,
   "context": null,
-  "question": "One the new scheme is that it might actually just those applicants that it was intended to encourage. ( feature of, attract",
+  "question": "One ____ the new scheme is that it might actually ____ just those applicants that it was intended to encourage.",
   "options": {
-   "A": "problem with, induce",
-   "B": "highlight of, stimulate",
-   "C": "drawback of, daunt",
-   "D": "Choose the correct alternatives for the underlined portions to improve the sentences (Question Nos. 5 to 8) : eaf B9O"
+   "A": "feature of, attract",
+   "B": "problem with, induce",
+   "C": "highlight of, stimulate",
+   "D": "drawback of, daunt"
   },
   "answer": "D",
   "answer_text": null,
@@ -112,11 +112,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "match_unverified"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-APGCL-Assistant-Manager-2023-Asst-Manager-APGCL-GS-11-2023/q004.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -329,12 +327,12 @@
   "paper": "Asst-Manager-APGCL-GS-11-2023",
   "q_no": 12,
   "context": null,
-  "question": "Had you not reached in time",
+  "question": "Identify the part with error in the sentence: Had you not reached in time we will have lost our lives.",
   "options": {
-   "A": "",
-   "B": "we will have lost our lives.",
-   "C": "",
-   "D": "LesH"
+   "A": "Had you",
+   "B": "not reached in time",
+   "C": "we will have",
+   "D": "lost our lives."
   },
   "answer": "C",
   "answer_text": null,
@@ -348,12 +346,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete",
-   "options_repeat"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-APGCL-Assistant-Manager-2023-Asst-Manager-APGCL-GS-11-2023/q012.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -363,12 +358,12 @@
   "paper": "Asst-Manager-APGCL-GS-11-2023",
   "q_no": 13,
   "context": null,
-  "question": "Mausumi sings very sweet",
+  "question": "Identify the part with error in the sentence: Mausumi sings very sweet when she is in a good mood.",
   "options": {
-   "A": "",
-   "B": "when she is in a good mood.",
-   "C": "",
-   "D": ""
+   "A": "Mausumi sings",
+   "B": "very sweet",
+   "C": "when she is",
+   "D": "in a good mood."
   },
   "answer": "B",
   "answer_text": null,
@@ -382,12 +377,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete",
-   "options_repeat"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-APGCL-Assistant-Manager-2023-Asst-Manager-APGCL-GS-11-2023/q013.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -397,12 +389,12 @@
   "paper": "Asst-Manager-APGCL-GS-11-2023",
   "q_no": 14,
   "context": null,
-  "question": "The government employees\n(A)\nwent doors to doors in a bid to",
+  "question": "Identify the part with error in the sentence: The government employees went doors to doors in a bid to collect some data.",
   "options": {
-   "A": "",
-   "B": "",
-   "C": "collect some data.",
-   "D": ""
+   "A": "The government employees",
+   "B": "went doors to doors",
+   "C": "in a bid to",
+   "D": "collect some data."
   },
   "answer": "B",
   "answer_text": null,
@@ -416,12 +408,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete",
-   "options_repeat"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-APGCL-Assistant-Manager-2023-Asst-Manager-APGCL-GS-11-2023/q014.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -431,12 +420,12 @@
   "paper": "Asst-Manager-APGCL-GS-11-2023",
   "q_no": 15,
   "context": null,
-  "question": "If you have loan him a book\n(A)\nhe will lend it to someone else",
+  "question": "Identify the part with error in the sentence: If you have loan him a book he will lend it to someone else and you will never get it back.",
   "options": {
-   "A": "and you will never get it back.",
-   "B": "",
-   "C": "",
-   "D": "Select the synonyms (Question Nos."
+   "A": "If you have loan him a book",
+   "B": "he will lend it to someone else",
+   "C": "and you will never",
+   "D": "get it back."
   },
   "answer": "A",
   "answer_text": null,
@@ -450,13 +439,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete",
-   "options_repeat"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-APGCL-Assistant-Manager-2023-Asst-Manager-APGCL-GS-11-2023/q015.webp",
-   "images/APSC-APGCL-Assistant-Manager-2023-Asst-Manager-APGCL-GS-11-2023/q015-1.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -647,8 +632,13 @@
   "paper": "Asst-Manager-APGCL-GS-11-2023",
   "q_no": 24,
   "context": null,
-  "question": "A group of fish is called (10yi (A)collageo)\n(B) school\n(C) tour : q army",
-  "options": {},
+  "question": "A group of fish is called ____.",
+  "options": {
+   "A": "collage",
+   "B": "school",
+   "C": "tour",
+   "D": "army"
+  },
   "answer": "B",
   "answer_text": null,
   "answer_note": null,
@@ -661,11 +651,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-APGCL-Assistant-Manager-2023-Asst-Manager-APGCL-GS-11-2023/q024.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -2821,12 +2809,12 @@
   "paper": "Asst-Manager-APGCL-GS-11-2023",
   "q_no": 98,
   "context": null,
-  "question": "Which of the following statements is false regarding Vijay Divas?\n(A) It takes place on 17 December.\n(B) It marks the day of surrender by Pakistani troops in the Indo-Pak War of 1971.\n(C) It is also commemorated in Bangladesh as Bijoy Dibos.\n(D) The day is marked bypaying tribute to the armed forces for their contributions to maintain peace and national security. dates : Day\na. Me-Dam-Me-Phi\nb.Rabha Divas\nc.Silpi Divas .Lachit Divas\ncodes given below.\n(A) a b 2 4\n(B) a b 2 3\n(C) a b 3 1\n(D) a b 4 3\nfields they are known for : Name of persons\na. Jatin Goswami\nb. Parveen Sultana\nc. Dipak Sarma\nd. Jahnu Barua\ncodes given below.",
+  "question": "Which of the following statements is false regarding Vijay Divas?",
   "options": {
-   "A": "a b 3 1",
-   "B": "b 1 2",
-   "C": "a b 2 3",
-   "D": "a b 3 4"
+   "A": "It takes place on 17 December.",
+   "B": "It marks the day of surrender by Pakistani troops in the Indo-Pak War of 1971.",
+   "C": "It is also commemorated in Bangladesh as Bijoy Dibos.",
+   "D": "The day is marked by paying tribute to the armed forces for their contributions to maintain peace and national security."
   },
   "answer": "A",
   "answer_text": null,
@@ -2840,11 +2828,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "match_unverified"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-APGCL-Assistant-Manager-2023-Asst-Manager-APGCL-GS-11-2023/q098.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -2891,7 +2877,7 @@
   "options": {
    "A": "b c d 1 2 3 4",
    "B": "a b c d 2 3 4 1",
-   "C": "a b c d 3 4 d1 2 AM/APGCL/III/23/5-A 19 A-B\\ECOMJOO|P.T.O.",
+   "C": "a b c d 3 4 d1 2 A-B\\ECOMJOO|",
    "D": "AM/APGCL/III/23/5-A 20 A-218I24T-350×4"
   },
   "answer": "A",

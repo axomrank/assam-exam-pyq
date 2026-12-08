@@ -2329,8 +2329,13 @@
   "paper": "GS",
   "q_no": 98,
   "context": null,
-  "question": "Chief Ministers of all the States are the ex officio members of the\na) Finance Commission\n(b) Planning Commission Interstate Council\n(d) National Development Council",
-  "options": {},
+  "question": "Chief Ministers of all the States are the ex officio members of the",
+  "options": {
+   "A": "Finance Commission",
+   "B": "Planning Commission",
+   "C": "Interstate Council",
+   "D": "National Development Council"
+  },
   "answer": null,
   "answer_text": null,
   "answer_note": null,
@@ -2343,11 +2348,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-CCE-Prelims-2016-GS/q098.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {

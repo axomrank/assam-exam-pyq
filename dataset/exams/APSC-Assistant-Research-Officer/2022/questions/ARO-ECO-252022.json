@@ -679,12 +679,12 @@
   "paper": "ARO-ECO-252022",
   "q_no": 24,
   "context": null,
-  "question": "If nominal GDP for the current year\nis 1,500 crore and real GDP is\n1,300 crore, what is the value of\nGDP deflator?\n86·7\n110\n115",
+  "question": "If nominal GDP for the current year is ₹ 1,500 crore and real GDP is ₹ 1,300 crore, what is the value of GDP deflator?",
   "options": {
-   "A": "",
-   "B": "",
-   "C": "",
-   "D": ""
+   "A": "86.7",
+   "B": "110",
+   "C": "115",
+   "D": "120"
   },
   "answer": "C",
   "answer_text": null,
@@ -698,12 +698,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete",
-   "options_repeat"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-Assistant-Research-Officer-2022-ARO-ECO-252022/q024.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -1413,7 +1410,7 @@
   "context": null,
   "question": "Muli, Dalu, Khang, Kaligoda and Pecha are the names of which species found in Assam?",
   "options": {
-   "A": "ABamboo",
+   "A": "Bamboo",
    "B": "Pulses",
    "C": "Citrus fruits",
    "D": "Pineapples"
@@ -2178,10 +2175,10 @@
   "context": null,
   "question": "The short-run shutdown point of a perfectly competitive firm is determined when",
   "options": {
-   "A": "APrice = AVC",
+   "A": "Price = AVC",
    "B": "Price < AVC",
    "C": "Price > AVC",
-   "D": "DPrice = AC"
+   "D": "Price = AC"
   },
   "answer": "A",
   "answer_text": null,
@@ -2354,8 +2351,13 @@
   "paper": "ARO-ECO-252022",
   "q_no": 81,
   "context": null,
-  "question": "As per the Human Development Report 2021-2022, what is the HDI rank of India?\n(A) 131",
-  "options": {},
+  "question": "As per the Human Development Report 2021-2022, what is the HDI rank of India?",
+  "options": {
+   "A": "131",
+   "B": "132",
+   "C": "150",
+   "D": "151"
+  },
   "answer": "B",
   "answer_text": null,
   "answer_note": null,
@@ -2368,11 +2370,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-Assistant-Research-Officer-2022-ARO-ECO-252022/q081.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -2912,8 +2912,13 @@
   "paper": "ARO-ECO-252022",
   "q_no": 100,
   "context": null,
-  "question": "The upper portion of the kinked demand curve is relatively\n)more elastic\nmore inelastic\nless elastic\n(Dless inelastic\nECO/ARO/IV/24/30-A 19 [ P.T.O. C\nECO/ARO/IV/24/30-A 20 24T—25×4",
-  "options": {},
+  "question": "The upper portion of the kinked demand curve is relatively",
+  "options": {
+   "A": "more elastic",
+   "B": "more inelastic",
+   "C": "less elastic",
+   "D": "less inelastic"
+  },
   "answer": "A",
   "answer_text": null,
   "answer_note": null,
@@ -2926,13 +2931,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-Assistant-Research-Officer-2022-ARO-ECO-252022/q100.webp",
-   "images/APSC-Assistant-Research-Officer-2022-ARO-ECO-252022/q100-1.webp",
-   "images/APSC-Assistant-Research-Officer-2022-ARO-ECO-252022/q100-2.webp"
-  ],
+  "images": [],
   "in_site": true
  }
 ]

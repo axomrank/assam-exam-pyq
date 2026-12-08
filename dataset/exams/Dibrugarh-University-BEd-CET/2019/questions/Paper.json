@@ -238,17 +238,17 @@
   "paper": "Paper",
   "q_no": 10,
   "context": null,
-  "question": "One blank page is attached with the Question Booklet for Rough Works. Do not detach\nthe pages for rough work from the Question Booklet.",
+  "question": "\"Harry _____ the matter at length.\"",
   "options": {
-   "A": "",
-   "B": "",
-   "C": "",
-   "D": ""
+   "A": "discussed about",
+   "B": "discussed upon",
+   "C": "discussed over",
+   "D": "discussed"
   },
-  "answer": null,
+  "answer": "D",
   "answer_text": null,
   "answer_note": null,
-  "answer_source": null,
+  "answer_source": "ai_answer",
   "has_visual": false,
   "text_source": "ocr",
   "page": 1,
@@ -257,12 +257,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete",
-   "options_repeat"
+   "reocr"
   ],
-  "images": [
-   "images/Dibrugarh-University-BEd-CET-2019-Paper/q010.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -272,17 +269,17 @@
   "paper": "Paper",
   "q_no": 11,
   "context": null,
-  "question": "In which of the following groups of North Eastern States, noneof the states share an international boundary withChina?\n(A) Assam, Meghalaya, Mizoram, IV.Jallianwalla Bagh Massacre Sikkim\n(B) Arunachal Pradesh, Manipur, Nagaland, Assam\n(C) Sikkim, Manipur, Arunachal Pradesh, Assam\n(D) Meghalaya, Assam, Manipur, Mizoram\nBEd CET 2019/C Gooe Play\n1.The list of Olympians and Sports are given as — List of Olympians Sports I. Dipankar Bhattacharjee a. Boxing II. Shiva Thapa b. Archery III. Bombayla Devi c. Badminton IV. Somdev Devvarman d. Lawn Tennis Find the correct match from below.\n(A) I− b, II-a, III- d, IV- c\n(B) I- c, II - b, III-a, IV-d\n(C) I− c, II− a, III− b, IV− d",
+  "question": "In which of the following groups of North Eastern States, none of the states share an international boundary with China?",
   "options": {
-   "A": "I− c, II− d, III− b, IV− a The list of events of Indian National Movement and their years of occurrence are given as — , List of events Years of occurrence I. Non-cooperation Movement a.1919 II.Dandi March b. 1931 III.Gandhi-Irwin Pact c. 1930 d.1920 Find the correct match from below. ; (A) I-, II-c,' III-b,IV-a () I-c, II-b, I-a, IV−d",
-   "B": "I- d, II- b, III-c, IV-a",
-   "C": "I- a, II-d, III-b, IV-c Scanned with CamScanner",
-   "D": "Lh2epp"
+   "A": "Assam, Meghalaya, Mizoram, Sikkim",
+   "B": "Arunachal Pradesh, Manipur, Nagaland, Assam",
+   "C": "Sikkim, Manipur, Arunachal Pradesh, Assam",
+   "D": "Meghalaya, Assam, Manipur, Mizoram"
   },
-  "answer": null,
+  "answer": "D",
   "answer_text": null,
   "answer_note": null,
-  "answer_source": null,
+  "answer_source": "ai_answer",
   "has_visual": false,
   "text_source": "ocr",
   "page": 4,
@@ -291,13 +288,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "symbols",
-   "possibly_merged"
+   "reocr"
   ],
-  "images": [
-   "images/Dibrugarh-University-BEd-CET-2019-Paper/q011.webp",
-   "images/Dibrugarh-University-BEd-CET-2019-Paper/q011-1.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -332,9 +325,7 @@
   "images": [
    "images/Dibrugarh-University-BEd-CET-2019-Paper/q013.webp",
    "images/Dibrugarh-University-BEd-CET-2019-Paper/q013-1.webp",
-   "images/Dibrugarh-University-BEd-CET-2019-Paper/q013-2.webp",
-   "images/Dibrugarh-University-BEd-CET-2019-Paper/q013-3.webp",
-   "images/Dibrugarh-University-BEd-CET-2019-Paper/q013-4.webp"
+   "images/Dibrugarh-University-BEd-CET-2019-Paper/q013-2.webp"
   ],
   "in_site": true
  },
@@ -813,12 +804,12 @@
   "paper": "Paper",
   "q_no": 31,
   "context": null,
-  "question": "Which one of thefollowing pairs is odd to the others ?.\n(A) Nirmala Sitharaman, Smriti Irani\n(B) Harsimrat Kaur Badal, Smriti Irani.\n(C) Renuka Singh, Nirmala Sitharaman\n(D) Sumitra Mahajan, Renuka Singh\n7 [ P.T.O: Scanned with CamScanner\n3. Which of the following is not correct in case of the Right to Education Act, 2009?",
+  "question": "Which one of the following pairs is odd to the others?",
   "options": {
-   "A": "It describes free and compulsory education for children between the age of 5 to 14 years in India under Article 21A of the Constitution of India",
-   "B": "It describes the modalities of the importance of free and compulsory education for children between the age of 6 to 14 years in India under Article 21A of the Constitution of India",
-   "C": "It describes the modalities of the importance of free and compulsory education for children between the age of 6 to 14 years in India under Article 21 of the Constitution of India",
-   "D": "It describes the modalities of the importance of free and compulsory education for children between the age of 5 to 14 years in India under Article 21 of the Constitution of India"
+   "A": "Nirmala Sitharaman, Smriti Irani",
+   "B": "Harsimrat Kaur Badal, Smriti Irani",
+   "C": "Renuka Singh, Nirmala Sitharaman",
+   "D": "Sumitra Mahajan, Renuka Singh"
   },
   "answer": "D",
   "answer_text": null,
@@ -832,12 +823,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "match_unverified"
+   "reocr"
   ],
-  "images": [
-   "images/Dibrugarh-University-BEd-CET-2019-Paper/q031.webp",
-   "images/Dibrugarh-University-BEd-CET-2019-Paper/q031-1.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -1500,17 +1488,17 @@
   "paper": "Paper",
   "q_no": 62,
   "context": null,
-  "question": "Match the following () Desert i) Sky\n(b)River : (ii) Boulders",
+  "question": "Match the following —\nList-I:\n  (a) Desert\n  (b) River\n  (c) Mountain\n  (d) Clouds\nList-II:\n  (i) Sky\n  (ii) Boulders\n  (iii) Flood\n  (iv) Famine",
   "options": {
-   "A": "Mountain wich: (iii) Flood",
-   "B": "Clouds (iv) Famine",
-   "C": "a)-)-i)-ii)-v)",
-   "D": "-ii),)- iv)-ii)d)-i) -(p) ) -qΔ() a)-iib)-iic)-iv)-i)"
+   "A": "(a)-(i), (b)-(ii), (c)-(iii), (d)-(iv)",
+   "B": "(a)-(iii), (b)-(iv), (c)-(ii), (d)-(i)",
+   "C": "(a)-(iv), (b)-(iii), (c)-(ii), (d)-(i)",
+   "D": "(a)-(ii), (b)-(ii), (c)-(iv), (d)-(ii)"
   },
-  "answer": null,
+  "answer": "C",
   "answer_text": null,
   "answer_note": null,
-  "answer_source": null,
+  "answer_source": "ai_answer",
   "has_visual": false,
   "text_source": "ocr",
   "page": 12,
@@ -1519,11 +1507,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "low_confidence"
+   "reocr"
   ],
-  "images": [
-   "images/Dibrugarh-University-BEd-CET-2019-Paper/q062.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -1582,9 +1568,11 @@
   "subtopic": "",
   "flags": [
    "possibly_merged",
-   "reocr"
+   "symbols"
   ],
-  "images": [],
+  "images": [
+   "images/Dibrugarh-University-BEd-CET-2019-Paper/q065.webp"
+  ],
   "in_site": true
  },
  {

@@ -653,12 +653,12 @@
   "paper": "Inspt-of-Schools-GS-07-2025",
   "q_no": 23,
   "context": null,
-  "question": "Which of the following pairs is/are incorrect? I. DIKSHA—Digital Infrastructure for Knowledge Sharing II. PARAKH-Performance Assessment, Review, and Aptitude for Knowledge for Holistic Development III. SARTHAQ—Student and Teacher's Holistic Approach through Quality Education IV. NISHTHA-National Initiative for School Heads' and Teachers' Holistic Advancement",
+  "question": "Which of the following pairs is/are incorrect?\nI. DIKSHA-Digital Infrastructure for Knowledge Sharing\nII. PARAKH-Performance Assessment, Review, and Aptitude for Knowledge for Holistic Development\nIII. SARTHAQ-Student and Teacher's Holistic Approach through Quality Education\nIV. NISHTHA-National Initiative for School Heads' and Teachers' Holistic Advancement\nSelect the correct answer using the codes given below.",
   "options": {
-   "A": "Select the correct answer using the codes given below.",
-   "B": "Only I",
-   "C": "Only II and III Only I and III",
-   "D": ". Only III and IV"
+   "A": "Only I",
+   "B": "Only II and III",
+   "C": "Only I and III",
+   "D": "Only III and IV"
   },
   "answer": "B",
   "answer_text": null,
@@ -672,11 +672,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "match_unverified"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-Inspector-of-Schools-2025-Inspt-of-Schools-GS-07-2025/q023.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -691,7 +689,7 @@
    "A": "Only I and II",
    "B": "Only I and III",
    "C": "Only I, II and III",
-   "D": "DOnly I, II and IV"
+   "D": "Only I, II and IV"
   },
   "answer": "D",
   "answer_text": null,
@@ -1357,12 +1355,12 @@
   "paper": "Inspt-of-Schools-GS-07-2025",
   "q_no": 47,
   "context": null,
-  "question": "Consider the following pairs of Forests and Districts of their location : Forests Districts",
+  "question": "Consider the following pairs of Forests and Districts of their location :\nI. Jaipur Reserve Forest - Sivasagar\nII. Nambor Reserve Forest - Goalpara\nIII. Burha Mayong - Morigaon\nHow many of the above pairs is/are incorrect?",
   "options": {
-   "A": "I. Jaipur Reserve Forest Sivasagar",
-   "B": "II. Nambor Reserve Forest Goalpara",
-   "C": "III. Burha Mayong Morigaon How many of the above pairs is/are incorrect? ) Only one Only two Only three None",
-   "D": "11 [ P.T.O."
+   "A": "Only one",
+   "B": "Only two",
+   "C": "Only three",
+   "D": "None"
   },
   "answer": "B",
   "answer_text": null,
@@ -1376,11 +1374,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "match_unverified"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-Inspector-of-Schools-2025-Inspt-of-Schools-GS-07-2025/q047.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -1419,8 +1415,13 @@
   "paper": "Inspt-of-Schools-GS-07-2025",
   "q_no": 49,
   "context": null,
-  "question": "Consider the following pairs of Literary Works and Authors :\nLiterary Works Authors I. Ram Navami Gunabhiram Barua II. Kaniyar Kirtan Hemchandra Barua III. Gyanmalini Mafizuddin Ahmed Hazarika IV. Omar Tirtha Jatindranath Duwara\nHow many of the above pairs is/are correct?\nOnly one Only two Only three All four",
-  "options": {},
+  "question": "Consider the following pairs of Literary Works and Authors :\nI. Ram Navami - Gunabhiram Barua\nII. Kaniyar Kirtan - Hemchandra Barua\nIII. Gyanmalini - Mafizuddin Ahmed Hazarika\nIV. Omar Tirtha - Jatindranath Duwara\nHow many of the above pairs is/are correct?",
+  "options": {
+   "A": "Only one",
+   "B": "Only two",
+   "C": "Only three",
+   "D": "All four"
+  },
   "answer": "D",
   "answer_text": null,
   "answer_note": null,
@@ -1433,11 +1434,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-Inspector-of-Schools-2025-Inspt-of-Schools-GS-07-2025/q049.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -1563,8 +1562,13 @@
   "paper": "Inspt-of-Schools-GS-07-2025",
   "q_no": 54,
   "context": null,
-  "question": "What can be the impact of excessive use of nitrogenous fertilizers in agriculture? Proliferation of nitrogen-fixing microorganisms in soil can occur. II. Increase in the acidity of soil can take place. III. Leaching of nitrate to the groundwater can occur.\nSelect the correct answer using the\ncodes given below. Only I and III Only II Only II and III I, II and III",
-  "options": {},
+  "question": "What can be the impact of excessive use of nitrogenous fertilizers in agriculture?\nI. Proliferation of nitrogen-fixing microorganisms in soil can occur.\nII. Increase in the acidity of soil can take place.\nIII. Leaching of nitrate to the groundwater can occur.\nSelect the correct answer using the codes given below.",
+  "options": {
+   "A": "Only I and III",
+   "B": "Only II",
+   "C": "Only II and III",
+   "D": "I, II and III"
+  },
   "answer": "C",
   "answer_text": null,
   "answer_note": null,
@@ -1577,11 +1581,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-Inspector-of-Schools-2025-Inspt-of-Schools-GS-07-2025/q054.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -1709,11 +1711,11 @@
   "paper": "Inspt-of-Schools-GS-07-2025",
   "q_no": 59,
   "context": null,
-  "question": "Consider the following statements : I. A Government Servant must be suspended by the competent authority if an FIR is filed against him/her. II. Suspension is a minor form of punishment.",
+  "question": "Consider the following statements :\nI. A Government Servant must be suspended by the competent authority if an FIR is filed against him/her.\nII. Suspension is a minor form of punishment.\nIII. A Government Servant who is detained in custody, whether on a criminal charge or otherwise, for a period exceeding seventy-two hours shall be deemed to have been suspended with effect from the date of such detention, by an order of the Appointing Authority and shall remain under suspension until further orders.\nWhich of the statements given above is/are incorrect?",
   "options": {
-   "A": "III. A Government Servant who is detained in custody, whether on a criminal charge or otherwise, for a period exceeding seventy-two hours shall be deemed to have been suspended with effect from the date of such detention, by an order of the Appointing Authority and shall remain under suspension until further orders.",
-   "B": "Which of the statements s given above is/are incorrect?",
-   "C": "Only I Only II Only II and III",
+   "A": "Only I",
+   "B": "Only II",
+   "C": "Only II and III",
    "D": "I, II and III"
   },
   "answer": "D",
@@ -1728,11 +1730,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "possibly_merged"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-Inspector-of-Schools-2025-Inspt-of-Schools-GS-07-2025/q059.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -2065,12 +2065,12 @@
   "paper": "Inspt-of-Schools-GS-07-2025",
   "q_no": 71,
   "context": null,
-  "question": "Which of the following pairs of Abbreviations and their Full Forms are incorrect?\nAbbreviations Full Forms",
+  "question": "Which of the following pairs of Abbreviations and their Full Forms are incorrect?\nI. AYUSH - Ayurveda, Yoga and Nutrition, Unani, Siddha and Homeopathy\nII. CBCS - Choice Based Credit System\nIII. CWSN - Children with Special Needs\nIV. ICT - Information and Computer Technology\nSelect the correct answer using the codes given below.",
   "options": {
-   "A": "I. AYUSH Ayurveda, Yoga and Nutrition, Unani, Siddha and Homeopathy",
-   "B": "II. CBCS Choice Based Credit System",
-   "C": "III. CWSN Children with Special Needs",
-   "D": "IV. ICT Information and Computer Technology Select the correct answer using the codes given below. Only I and II Only I and IV Only II and III () Only II and IV"
+   "A": "Only I and II",
+   "B": "Only I and IV",
+   "C": "Only II and III",
+   "D": "Only II and IV"
   },
   "answer": "B",
   "answer_text": null,
@@ -2084,11 +2084,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "match_unverified"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-Inspector-of-Schools-2025-Inspt-of-Schools-GS-07-2025/q071.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -2098,12 +2096,12 @@
   "paper": "Inspt-of-Schools-GS-07-2025",
   "q_no": 72,
   "context": null,
-  "question": "Which of the following pairs of Abbreviations and their Full Forms is/are correct?\nAbbreviations Full Forms",
+  "question": "Which of the following pairs of Abbreviations and their Full Forms is/are correct?\nI. ISL - Indian Sign Language\nII. MERU - Multidisciplinary Education and Research Universities\nIII. SWAYAM - Study Webs of Active-Learning for Young Aspiring Minds\nIV. UDISE - Uniform District Information System for Education\nSelect the correct answer using the codes given below.",
   "options": {
-   "A": "I. ISL Indian Sign Language",
-   "B": "II. MERU Multidisciplinary Eduçation and Research Universities",
-   "C": "III. SWAYAM Study Webs of Active- Learning for Young Aspiring Minds",
-   "D": "IV. UDISE Uniform District Information System for Education Select the correct answer using the codes given below. ) Only I Only I and II Only I, II and III I, II, III and IV"
+   "A": "Only I",
+   "B": "Only I and II",
+   "C": "Only I, II and III",
+   "D": "I, II, III and IV"
   },
   "answer": "C",
   "answer_text": null,
@@ -2117,11 +2115,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "match_unverified"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-Inspector-of-Schools-2025-Inspt-of-Schools-GS-07-2025/q072.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -2370,7 +2366,7 @@
    "A": "Only I",
    "B": "Only II",
    "C": "Both I and II",
-   "D": "DNeither I nor II"
+   "D": "Neither I nor II"
   },
   "answer": "B",
   "answer_text": null,
@@ -2568,10 +2564,10 @@
   "paper": "Inspt-of-Schools-GS-07-2025",
   "q_no": 88,
   "context": null,
-  "question": "Consider the following statements : I. The provisions of the Assam Services (Discipline and Appeal) Rules, 1964 are not applicable to a Government Servant who has ceased to be in Government service.",
+  "question": "Answer Question Nos. 86-88 based on the Assam Services (Discipline and Appeal) Rules, 1964.\nConsider the following statements :\nI. The provisions of the Assam Services (Discipline and Appeal) Rules, 1964 are not applicable to a Government Servant who has ceased to be in Government service.\nII. No appeal shall be entertained unless it is submitted within a period of three months from the date on which the appellant receives a copy of the order appealed against, unless the appellate authority is satisfied that the appellant had sufficient reasons for not submitting the appeal in time.\nWhich of the statements given above is/are incorrect?",
   "options": {
-   "A": "II. No appeal shall be entertained unless it is submitted within a period of three months from the date on which the appellant receives a copy of the order appealed against, unless the appellate authority is satisfied that the appellant had sufficient reasons for not submitting the appeal in time. Which of the statements given above is/are incorrect?",
-   "B": "Only I Only II",
+   "A": "Only I",
+   "B": "Only II",
    "C": "Both I and II",
    "D": "Neither I nor II"
   },
@@ -2587,11 +2583,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "possibly_merged"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-Inspector-of-Schools-2025-Inspt-of-Schools-GS-07-2025/q088.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -2925,7 +2919,7 @@
    "A": "Only I",
    "B": "Only II",
    "C": "Both I and II",
-   "D": "Neither I nor II SEAL SI/ESA/I/25/9/27-B 24 26T-250×4"
+   "D": "Neither I nor II"
   },
   "answer": "C",
   "answer_text": null,
@@ -2939,12 +2933,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "match_unverified"
+   "image_dropped_checked"
   ],
-  "images": [
-   "images/APSC-Inspector-of-Schools-2025-Inspt-of-Schools-GS-07-2025/q100.webp",
-   "images/APSC-Inspector-of-Schools-2025-Inspt-of-Schools-GS-07-2025/q100-1.webp"
-  ],
+  "images": [],
   "in_site": true
  }
 ]

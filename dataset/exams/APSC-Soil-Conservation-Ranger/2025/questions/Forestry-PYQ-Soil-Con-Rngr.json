@@ -2891,12 +2891,12 @@
   "paper": "Forestry-PYQ-Soil-Con-Rngr",
   "q_no": 100,
   "context": null,
-  "question": "The data used to represent the features on ground by a grid of cells (pixels) in GIS, where each cell contains a value is called\n(A) raster data\n(vector data",
+  "question": "The data used to represent the features on ground by a grid of cells (pixels) in GIS, where each cell contains a value is called",
   "options": {
-   "A": "attribute data",
-   "B": "None of the above",
-   "C": "FRESY/CSR/03/26/84-A 15 [ P.T.O.",
-   "D": "FRESY/CSR/03/26/84-A 16 26T-725×4"
+   "A": "raster data",
+   "B": "vector data",
+   "C": "attribute data",
+   "D": "None of the above"
   },
   "answer": "A",
   "answer_text": null,
@@ -2910,13 +2910,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "match_unverified"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-Soil-Conservation-Ranger-2025-Forestry-PYQ-Soil-Con-Rngr/q100.webp",
-   "images/APSC-Soil-Conservation-Ranger-2025-Forestry-PYQ-Soil-Con-Rngr/q100-1.webp",
-   "images/APSC-Soil-Conservation-Ranger-2025-Forestry-PYQ-Soil-Con-Rngr/q100-2.webp"
-  ],
+  "images": [],
   "in_site": true
  }
 ]

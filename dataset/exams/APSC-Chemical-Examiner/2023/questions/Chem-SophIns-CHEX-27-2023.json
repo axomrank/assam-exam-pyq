@@ -869,9 +869,11 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "reocr"
+   "symbols"
   ],
-  "images": [],
+  "images": [
+   "images/APSC-Chemical-Examiner-2023-Chem-SophIns-CHEX-27-2023/q029.webp"
+  ],
   "in_site": true
  },
  {
@@ -1000,7 +1002,7 @@
   "question": "For the electrochemical cell Ag/AgCl/MCl (O·01 M)/ MCI (0·02 M)/AgCl/Ag\nthe junction potential is highest when M † is",
   "options": {
    "A": "H+",
-   "B": "BLi+",
+   "B": "Li+",
    "C": "Na+",
    "D": "K+"
   },
@@ -2249,12 +2251,12 @@
   "paper": "Chem-SophIns-CHEX-27-2023",
   "q_no": 76,
   "context": null,
-  "question": "76. List-I gives the names of some alkaloids and List-II gives the names of the class of alkaloid to which they belong. Match List-I and List-II and give the correct match from the codes given below : List-I (Alkaloid):\n  a. (+) Coniine\n  b. Atropine\n  c. () Cocaine\n  d. () Quinine\nList-II (Class):\n  1. Cinchona alkaloid\n  2. Hemlock alkaloid\n  3. Solanaceous alkaloid\n  4.Coca alkaloid\nCodes :",
+  "question": "List-I gives the names of some alkaloids and List-II gives the names of the class of alkaloid to which they belong. Match List-I and List-II and give the correct match from the codes given below :\nList-I (Alkaloid):\n  a. (+) Coniine\n  b. Atropine\n  c. (-) Cocaine\n  d. (-) Quinine\nList-II (Class):\n  1. Cinchona alkaloid\n  2. Hemlock alkaloid\n  3. Solanaceous alkaloid\n  4. Coca alkaloid",
   "options": {
    "A": "a-1, b-3, c-2, d-4",
    "B": "a-2, b-3, c-1, d-4",
    "C": "a-2, b-3, c-4, d-1",
-   "D": "a-1, b-2, C-4, d-3"
+   "D": "a-1, b-2, c-4, d-3"
   },
   "answer": "C",
   "answer_text": null,
@@ -2269,11 +2271,9 @@
   "subtopic": "",
   "match": true,
   "flags": [
-   "match_unverified"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-Chemical-Examiner-2023-Chem-SophIns-CHEX-27-2023/q076.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -2959,12 +2959,12 @@
   "paper": "Chem-SophIns-CHEX-27-2023",
   "q_no": 100,
   "context": null,
-  "question": "In inorganic salt analysis, the NO3 anion radical is detected by a test known as the 'brown ring test'. The brown ring is obtained due to the formation of",
+  "question": "In inorganic salt analysis, the NO3- anion radical is detected by a test known as the 'brown ring test'. The brown ring is obtained due to the formation of",
   "options": {
    "A": "[Fe(NO)3(H2O)2]SO4",
    "B": "H2Fe(CN)6·6NO",
-   "C": "[Fe(H2O)5 NO]SO4 (FeSO4·3HNO3 CHEX/CHSOIN/I/24/52-A 19 [ P.T.O.",
-   "D": "CHEX/CHSOIN/I/24/52-A 20 24T—30×4"
+   "C": "[Fe(H2O)5 NO]SO4",
+   "D": "FeSO4·3HNO3"
   },
   "answer": "C",
   "answer_text": null,
@@ -2978,13 +2978,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "match_unverified"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-Chemical-Examiner-2023-Chem-SophIns-CHEX-27-2023/q100.webp",
-   "images/APSC-Chemical-Examiner-2023-Chem-SophIns-CHEX-27-2023/q100-1.webp",
-   "images/APSC-Chemical-Examiner-2023-Chem-SophIns-CHEX-27-2023/q100-2.webp"
-  ],
+  "images": [],
   "in_site": true
  }
 ]

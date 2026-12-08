@@ -306,17 +306,17 @@
   "paper": "Paper",
   "q_no": 11,
   "context": null,
-  "question": "The name of ArjunaAwardees, 2020and their sports are given as (D) PMKVY Scheme Name of Arjuna Awardees, 2020\nList-I:\n  a. Sandesh Jhingan\n  b. Lovlina Borgohain\n  c. Madhurika Patkar\n  d. Chirag Shetty\nList-II:\n  I. Boxing\n  II. Table Tennis\n  III. Badminton\n  Sports\nFind the correct match - IV. Football",
+  "question": "The name of Arjuna Awardees, 2020 and their sports are given as —\nList-I (Name of Arjuna Awardees, 2020):\n  a. Sandesh Jhingan\n  b. Lovlina Borgohain\n  c. Madhurika Patkar\n  d. Chirag Shetty\nList-II (Sports):\n  I. Boxing\n  II. Table Tennis\n  III. Badminton\n  IV. Football\nFind the correct match.",
   "options": {
-   "A": "a—II, b-IV, c-III, d-I",
-   "B": "a-II, b-I, c—III, d—IV",
+   "A": "a-II, b-IV, c-III, d-I",
+   "B": "a-II, b-I, c-III, d-IV",
    "C": "a-IV, b-III, c-I, d-II",
-   "D": "BED/A"
+   "D": "a-IV, b-I, c-II, d-III"
   },
-  "answer": null,
+  "answer": "D",
   "answer_text": null,
   "answer_note": null,
-  "answer_source": null,
+  "answer_source": "ai_answer",
   "has_visual": false,
   "text_source": "ocr",
   "page": 4,
@@ -326,11 +326,9 @@
   "subtopic": "",
   "match": true,
   "flags": [
-   "match_unverified"
+   "reocr"
   ],
-  "images": [
-   "images/Dibrugarh-University-BEd-CET-2020-Paper/q011.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -340,8 +338,13 @@
   "paper": "Paper",
   "q_no": 12,
   "context": null,
-  "question": "Articles of Indian Constitution and their related subject matters are given as — Articles of Indian Constitution\na. Article 29 (1) rat b. Article 15\nc. Article 351\nd. Article 21(A) Find the_correct match : lic (A) a—IV, bI. c—II, d—III\n(C) a-IV, b-III, c-I, d—II\n13. Goals (SDGs) ?\nof II. There are total 17 SDGs. III. SDGs are formulated only for developing countries. IV. The target year to achieve SDGs is 2030, Find the correct option : () I, II, III & IV () II, III & IV",
-  "options": {},
+  "question": "Articles of Indian Constitution and their related subject matters are given as — Articles of Indian Constitution Related subject matters\nList-I:\n  a. Article 29\n  b. Article 15\n  c. Article 351\n  d. Article 21(A)\nList-II:\n  I. Promotion of Hindi language\n  (1) rat\n  II. Language safeguard\n  III. Right to Education\n  IV. Prohibition of discrimination\nFind the_correct match :",
+  "options": {
+   "A": "lic , (A) a—IV, b-I. c—II, d—III",
+   "B": "a-II, b-I, c—IV, d—III",
+   "C": "a-IV, b-III, c-I, d—II",
+   "D": "a—II, b—IV, c—I, d—III"
+  },
   "answer": null,
   "answer_text": null,
   "answer_note": null,
@@ -354,11 +357,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete"
+   "reocr"
   ],
-  "images": [
-   "images/Dibrugarh-University-BEd-CET-2020-Paper/q012.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -368,17 +369,17 @@
   "paper": "Paper",
   "q_no": 13,
   "context": null,
-  "question": "Use of calculators and cell phones (mobiles) or any other electronic gadgets are STRiCTLY\nPROHiBITED inside the examination hall during the Examination hours.",
+  "question": "Which of the statements are correct regarding Sustainable Development Goals (SDGs)?\n  I. SGDs are formulated and implemented by United Nations Organization.\n  II. There are total 17 SDGs.\n  III. SDGs are formulated only for developing countries.\n  IV. The target year to achieve SDGs is 2030.\nFind the correct option.",
   "options": {
-   "A": "",
-   "B": "",
-   "C": "",
-   "D": ""
+   "A": "I, II, III & IV",
+   "B": "I, II & IV",
+   "C": "II, III & IV",
+   "D": "I & IV only"
   },
-  "answer": null,
+  "answer": "B",
   "answer_text": null,
   "answer_note": null,
-  "answer_source": null,
+  "answer_source": "ai_answer",
   "has_visual": false,
   "text_source": "ocr",
   "page": 1,
@@ -387,12 +388,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete",
-   "options_repeat"
+   "reocr"
   ],
-  "images": [
-   "images/Dibrugarh-University-BEd-CET-2020-Paper/q013.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -489,12 +487,17 @@
   "paper": "Paper",
   "q_no": 17,
   "context": null,
-  "question": "Names of Persons and the name of their autobiography are given as Name of the Persons Autobiography\na. L. K. Advani : I. Long Walk to Freedom\nb. Nelson Mandela : II. Freedom in Exile\nc. Barack Obama_ : III. My Country My Life\nd. Dalai Lama . Dreams From My Father Find the correct match —\n(A) a-I, b-IV, c—III, d-II (B a-I, b-III, c-II, d-IV a-III, b-I, c—IV, d—II (D) a—III, b-IV, c—II, d-I",
-  "options": {},
-  "answer": null,
+  "question": "Names of Persons and the name of their autobiography are given as —\nList-I (Name of the Persons):\n  a. L. K. Advani\n  b. Nelson Mandela\n  c. Barack Obama\n  d. Dalai Lama\nList-II (Autobiography):\n  I. Long Walk to Freedom\n  II. Freedom in Exile\n  III. My Country My Life\n  IV. Dreams From My Father\nFind the correct match.",
+  "options": {
+   "A": "a-I, b-IV, c-III, d-II",
+   "B": "a-I, b-III, c-II, d-IV",
+   "C": "a-III, b-I, c-IV, d-II",
+   "D": "a-III, b-IV, c-II, d-I"
+  },
+  "answer": "C",
   "answer_text": null,
   "answer_note": null,
-  "answer_source": null,
+  "answer_source": "ai_answer",
   "has_visual": false,
   "text_source": "ocr",
   "page": 6,
@@ -503,11 +506,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete"
+   "reocr"
   ],
-  "images": [
-   "images/Dibrugarh-University-BEd-CET-2020-Paper/q017.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -575,12 +576,17 @@
   "paper": "Paper",
   "q_no": 20,
   "context": null,
-  "question": "Who authored thebook, \"India WinsFreedom\"?\n(A) APJ Abdul Kalam\n(C) Jawaharlal Nehru : (R)Maulana Abul Kalam Azad\n(D) Mahatma Gandhi",
-  "options": {},
-  "answer": null,
+  "question": "Who authored the book, \"India Wins Freedom\"?",
+  "options": {
+   "A": "APJ Abdul Kalam",
+   "B": "Maulana Abul Kalam Azad",
+   "C": "Jawaharlal Nehru",
+   "D": "Mahatma Gandhi"
+  },
+  "answer": "B",
   "answer_text": null,
   "answer_note": null,
-  "answer_source": null,
+  "answer_source": "ai_answer",
   "has_visual": false,
   "text_source": "ocr",
   "page": 6,
@@ -589,11 +595,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete"
+   "reocr"
   ],
-  "images": [
-   "images/Dibrugarh-University-BEd-CET-2020-Paper/q020.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -748,17 +752,17 @@
   "paper": "Paper",
   "q_no": 27,
   "context": null,
-  "question": "d",
+  "question": "The most appropriate meaning of learning is —",
   "options": {
-   "A": "inculcation ofknowledge",
-   "B": "modificationofbehavior",
+   "A": "inculcation of knowledge",
+   "B": "modification of behavior",
    "C": "personal adjustment",
-   "D": "acquisition ofskills"
+   "D": "acquisition of skills"
   },
-  "answer": null,
+  "answer": "B",
   "answer_text": null,
   "answer_note": null,
-  "answer_source": null,
+  "answer_source": "ai_answer",
   "has_visual": false,
   "text_source": "ocr",
   "page": 7,
@@ -767,11 +771,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "question_short"
+   "reocr"
   ],
-  "images": [
-   "images/Dibrugarh-University-BEd-CET-2020-Paper/q027.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -1434,8 +1436,13 @@
   "paper": "Paper",
   "q_no": 54,
   "context": null,
-  "question": "If 'air' is called 'green', 'green' is called 'red', 'red' is called 'sea', 'sea' is called 'blue', 'blue' is called 'water' and water' is called 'pink', then what is the colour of grass ?\n(A) Green uda (B) Air\n(C) Red : ()Pink",
-  "options": {},
+  "question": "If 'air'is called 'green', 'green' is called 'red', 'red' is called 'sea', 'sea' is called 'blue', 'blue' is called 'water' and \"water' is called 'pink', then what is the colour of grass ?",
+  "options": {
+   "A": "Green",
+   "B": "Air",
+   "C": "Red",
+   "D": "Pink"
+  },
   "answer": null,
   "answer_text": null,
   "answer_note": null,
@@ -1448,11 +1455,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete"
+   "reocr"
   ],
-  "images": [
-   "images/Dibrugarh-University-BEd-CET-2020-Paper/q054.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -1758,17 +1763,17 @@
   "paper": "Paper",
   "q_no": 66,
   "context": null,
-  "question": "Find the correct form of the words to use in the sentence — She sang the song It was performed and was an almost performance.\n(A) Beautifully, exquisitely, perfectly\n(B) Beautiful, exquisite, perfect\n(C) Beautifully, exquisitely, perfect\n(D) Beautiful, exquisite, perfectly\nRead the passage and answer the four questions given below — connect. It was a straightforward equation: we drew roughly 3,000 calories each Until a hundred years ago, as humans, we had a simple, uncomplicated biological per capita has grown to 1,o0,000 calories. We still need only 3,000 calories of energy out of the Earth for our food and life's sustenance. Today that number to nourish life itself. Allthe rest ofthis energyiswhatwe extractfrom the Earth for everythingelse besides keeping ourselves alive.In some countries, each like the Us;this percapitamumber runs at over 2,00,0oocalories. Some of us We fret over what we could and should really be doing to soften this abuse are concerned about this. is sustainable development? How can it be started in our homes? Beyond the of resources. Little things fox us in the welter of things that we get to read. What ceremonial planting of green and getting people to run marathons of various\nitry : after a few uses. [ P.T.O. BED/A Test Previous Year Prime Papers PDF PRACTICE MORE, SCORE HIGHER!\nFree PDF 25,000+ PDF's\nHigh-Quality | Exam-Wise | Updated Regularly\nATTEMPT AS MOCK Turn PDFs into real exam experience. Analyze. Improve. Succeed. Topic-wise & Download & Exam-wise PDFs Study Offline AVAILABLE IN",
+  "question": "Find the correct form of the words to use in the sentence —\nShe sang the song _______. It was _______ performed and was an almost _______ performance.",
   "options": {
-   "A": "E",
-   "B": "Banking SSC Railway Teaching on",
-   "C": "Bihar UP Punjab WB Odisha DOWNLOAD THE APP Previous Year Papers PDF Search Banking JAIIB & CAIIB SSC Railways April 2026 11th Apr (Shift: 1) HINDI RBI Assistant Pre 2026 Mem... 100 Ques 60 Mins 11th Apr (Shift: 1) ENGLISH RBI Assistant Pre 2026 Mem... 100 Ques 60 Mins 11th Apr (Shift: 2) HINDI RBI Assistant Pre 2026 Mem... 100 Ques 60 Mins MONAY CNOO 11th Apr (Shift: 2) ENGLISH RBI Assistant Pre 2026 Mem... 100 Ques 60 Mins February 2026 22nd Feb (Shift: 1) ENGLISH BOB Office Assistant MBT (... Attempt as Mock Smart Analysis & Track Score & Performance UGC Agriculture Nursing Anih TN AP & Telangana Haryana Golay",
-   "D": "However, there's actually quite a bit more than you and I can do without any compromise on comfort, with very little as cost incurred, with financial savings footprint and its disastrous consequences, not merely in terms of our own behaviour as consumers, but really in terms of the impact on the environment that we make. (Building green and thinking green)"
+   "A": "Beautifully, exquisitely, perfectly",
+   "B": "Beautiful, exquisite, perfect",
+   "C": "Beautifully, exquisitely, perfect",
+   "D": "Beautiful, exquisite, perfectly"
   },
-  "answer": null,
+  "answer": "C",
   "answer_text": null,
   "answer_note": null,
-  "answer_source": null,
+  "answer_source": "ai_answer",
   "has_visual": false,
   "text_source": "ocr",
   "page": 13,
@@ -1777,14 +1782,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "possibly_merged",
-   "low_confidence"
+   "reocr"
   ],
-  "images": [
-   "images/Dibrugarh-University-BEd-CET-2020-Paper/q066.webp",
-   "images/Dibrugarh-University-BEd-CET-2020-Paper/q066-1.webp",
-   "images/Dibrugarh-University-BEd-CET-2020-Paper/q066-2.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -1852,12 +1852,17 @@
   "paper": "Paper",
   "q_no": 69,
   "context": null,
-  "question": "Which one of the following statements cannot be inferred from the passage?\n(B) Only runningmarathonsofvariouslengths do not help.\n(D) A lot many years before, our association with the Nature was quite simple.",
-  "options": {},
-  "answer": null,
+  "question": "Read the passage carefully and choose the correct option in each of the questions from Question No. 66 to Question No. 70.\nEarth's Temperatures\n\nUntil a hundred years ago, as humans, we had a simple, uncomplicated biological connect. It was a straightforward equation: we drew roughly 3,000 calories each of energy out of the Earth for our food and life's sustenance. Today that number per capita has grown to 1,00,000 calories. We still need only 3,000 calories each to nourish life itself. All the rest of this energy is what we extract from the Earth for everything else besides keeping ourselves alive. In some countries, like the US; this per capita number runs at over 2,00,000 calories. Some of us are concerned about this.\n\nWe fret over what we could and should really be doing to soften this abuse of resources. Little things fox us in the welter of things that we get to read. What is sustainable development? How can it be started in our homes? Beyond the ceremonial planting of green and getting people to run marathons of various lengths in support of the environment, is theremore that we can add to the abstract value of \"sustainability\"? What are the little things we can do in our day-to-day lives, to reduce demand for things that people make and market? Of course, we know that it helps to avoid a plastic bag when you can use a newspaper bag, or a brown bag, or even a jute bag which you can use for many more years, unlike a plastic bag which you throw away in less than a week or after a few uses.\n\nHowever, there's actually quite a bit more than you and I can do without any compromise on comfort, with very little as cost incurred, with financial savings that you can gain on energy and water use, and with solutions that are very feasible and within your reach. It is possible to understand our ecological footprint and its disastrous consequences, not merely in terms of our own behaviour as consumers, but really in terms of the impact on the environment that we make. (Building green and thinking green)\n\nWhich one of the following statements cannot be inferred from the passage?",
+  "options": {
+   "A": "There are many little things we can do to save our Earth.",
+   "B": "Only running marathons of various lengths do not help.",
+   "C": "We do not depend on the Earth for our food and life sustenance.",
+   "D": "A lot many years before, our association with the Nature was quite simple."
+  },
+  "answer": "C",
   "answer_text": null,
   "answer_note": null,
-  "answer_source": null,
+  "answer_source": "ai_answer",
   "has_visual": false,
   "text_source": "ocr",
   "page": 15,
@@ -1866,11 +1871,10 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete"
+   "possibly_merged",
+   "reocr"
   ],
-  "images": [
-   "images/Dibrugarh-University-BEd-CET-2020-Paper/q069.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {

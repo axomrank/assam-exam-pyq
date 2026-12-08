@@ -141,9 +141,11 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "reocr"
+   "symbols"
   ],
-  "images": [],
+  "images": [
+   "images/APSC-Inspector-of-Statistics-2025-QP-Insp-Stat-GK-03-2025/q005.webp"
+  ],
   "in_site": true
  },
  {
@@ -340,7 +342,7 @@
   "options": {
    "A": "Uttar Pradesh",
    "B": "Gujarat",
-   "C": "CUttarakhand",
+   "C": "Uttarakhand",
    "D": "Pondicherry"
   },
   "answer": "A",

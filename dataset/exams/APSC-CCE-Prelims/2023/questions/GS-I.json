@@ -126,7 +126,7 @@
   "paper": "GS-I",
   "q_no": 5,
   "context": null,
-  "question": "Match the following institutions (List-I) with the years of their establishment (List-II) : List—I List-II\na. Cotton College : 1. 1901\nb. Gauhati University : 2.1969\nc. Assam Agricultural University 3.1948\nd. Tezpur University : 4.1994\nSelect the correct answer using the\ncodes given below.",
+  "question": "Match the following institutions (List-I) with the years of their establishment (List-II) :\nList-I:\n  a. Cotton College\n  b. Gauhati University\n  c. Assam Agricultural University\n  d. Tezpur University\nList-II:\n  1. 1901\n  2. 1969\n  3. 1948\n  4. 1994\nSelect the correct answer using the codes given below.",
   "options": {
    "A": "a-1, b-2, c-3, d-4",
    "B": "a-2, b-3, c-1, d-4",
@@ -145,11 +145,9 @@
   "topic": "Assam History",
   "subtopic": "Institutions of Assam",
   "flags": [
-   "match_unverified"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-CCE-Prelims-2023-GS-I/q005.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -275,12 +273,12 @@
   "paper": "GS-I",
   "q_no": 10,
   "context": null,
-  "question": "Which of the following pairs is/are incorrectly matched?\n(i) State bird of Assam Hornbill\n(ii) State animal of Assam : Rhino\n(iii) State flower of Assam : Sunflower",
+  "question": "Which of the following pairs is/are incorrectly matched?\n(i) State bird of Assam : Hornbill\n(ii) State animal of Assam : Rhino\n(iii) State flower of Assam : Sunflower\n(iv) State tree of Assam : Hollong\nSelect the correct answer using the codes given below.",
   "options": {
-   "A": "iv) State tree of Assam : Hollong Select the correct answer using the codes given below.",
-   "B": "(i) only",
-   "C": ") and (iii) only (ii) and (iii) only iii) and vonly",
-   "D": "BBDC-I-23/32-A (1)"
+   "A": "(i) only",
+   "B": "(i) and (iii) only",
+   "C": "(ii) and (iii) only",
+   "D": "(iii) and (iv) only"
   },
   "answer": "B",
   "answer_text": null,
@@ -294,11 +292,9 @@
   "topic": "Miscellaneous",
   "subtopic": "State symbols",
   "flags": [
-   "match_unverified"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-CCE-Prelims-2023-GS-I/q010.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -308,12 +304,12 @@
   "paper": "GS-I",
   "q_no": 11,
   "context": null,
-  "question": "Consider the following pairs : Places Events in the life of Buddha",
+  "question": "Consider the following pairs :\nPlaces : Events in the life of Buddha\n(i) Lumbini : Birth\n(ii) Sarnath : Dharmachakrapravartana\n(iii) Kushinagar : The Enlightenment\n(iv) Benaras : The Miracles\nSelect the correctly matched pairs using the codes given below.",
   "options": {
-   "A": "i) Lumbini : Birth",
-   "B": "ii) Sarnath : Dharmachakrapravartana",
-   "C": "iii) Kushinagar : The Enlightenment",
-   "D": "iv) Benaras : The Miracles Select the correctly matched pairs using the codes given below. (i) and (iv) only (i) and (ii) only (i) and (iii) only (i), (ii) and (iii) only"
+   "A": "(i) and (iv) only",
+   "B": "(i) and (ii) only",
+   "C": "(i) and (iii) only",
+   "D": "(i), (ii) and (iii) only"
   },
   "answer": "B",
   "answer_text": null,
@@ -327,11 +323,9 @@
   "topic": "Ancient India",
   "subtopic": "Life of Buddha",
   "flags": [
-   "match_unverified"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-CCE-Prelims-2023-GS-I/q011.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -432,12 +426,12 @@
   "paper": "GS-I",
   "q_no": 15,
   "context": null,
-  "question": "Consider the following statements\nregarding Article 226 of the\nConstitution of India :\n(i) Article 226 of the Constitution\nof India empowers a High Court\nto issue writs including habeas\ncorpus, mandamus, certiorari,\nprohibition and quo warranto\nfor the enforcement of the\nFundamental Rights of the\ncitizens and for any other\npurpose.\n(ii) The phrase for any other\npurposerefers to the\nenforcement of an ordinary\nlegal right. This implies that the\nwrit jurisdiction of the High\nCourt is wider than that of the\nSupreme Court.\n(iii) The Supreme Court can issue\nwrits only for the enforcement\nof the Fundamental Rights and\nnot for any other purpose, i.e.,\nit does not extend to a case\nwhere the breach of an ordinary\nlegal right is alleged.\n(ivThe High Court can issue writs\nto any person, authority and\ngovernment not only within its\nterritorial jurisdiction but also\noutside itset territorial\njurisdiction if the cause of\nactionariseswithin its\nterritorial jurisdiction.\nSelect the correct statements using\nthe codes given below.",
+  "question": "Consider the following statements regarding Article 226 of the Constitution of India :\n(i) Article 226 of the Constitution of India empowers a High Court to issue writs including habeas corpus, mandamus, certiorari, prohibition and quo warranto for the enforcement of the Fundamental Rights of the citizens and for any other purpose.\n(ii) The phrase 'for any other purpose' refers to the enforcement of an ordinary legal right. This implies that the writ jurisdiction of the High Court is wider than that of the Supreme Court.\n(iii) The Supreme Court can issue writs only for the enforcement of the Fundamental Rights and not for any other purpose, i.e., it does not extend to a case where the breach of an ordinary legal right is alleged.\n(iv) The High Court can issue writs to any person, authority and government not only within its territorial jurisdiction but also outside its territorial jurisdiction if the cause of action arises within its territorial jurisdiction.\nSelect the correct statements using the codes given below.",
   "options": {
    "A": "(i), (ii) and (iii) only",
-   "B": "ii and (iv only",
-   "C": "",
-   "D": "and (iii) only (i),(ii), (ii) and iv) ASE"
+   "B": "(iii) and (iv) only",
+   "C": "(i) and (iii) only",
+   "D": "(i), (ii), (iii) and (iv)"
   },
   "answer": "D",
   "answer_text": null,
@@ -451,11 +445,9 @@
   "topic": "Indian Constitution",
   "subtopic": "High Courts",
   "flags": [
-   "options_incomplete"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-CCE-Prelims-2023-GS-I/q015.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -1253,12 +1245,12 @@
   "paper": "GS-I",
   "q_no": 43,
   "context": null,
-  "question": "Match the following folk dance forms (List-I) with their corresponding communities of Assam (List-II) :\nList-I:\n  a. Hacha Kekan\n  b. Hanaghora\n  c. Bisuyo Jama Dance\n  d. Baidima Select the correct answer using the codes given below.\n  (A) a b c 2 4 3\nList-II:\n  1. Dimasa\n  2. Karbi\n  3. Rabha\n  4. Deuri d 1",
+  "question": "Match the following folk dance forms (List-I) with their corresponding communities of Assam (List-II) :\nList-I:\n  a. Hacha Kekan\n  b. Hanaghora\n  c. Bisuyo Jama Dance\n  d. Baidima\nList-II:\n  1. Dimasa\n  2. Karbi\n  3. Rabha\n  4. Deuri\nSelect the correct answer using the codes given below.",
   "options": {
-   "A": "a b o d 4 1 3 2",
-   "B": "a b c d 1 2 4 3",
-   "C": "a b c d 2 3 4 1",
-   "D": "BBDC-I-23/32-A (1)"
+   "A": "a-2, b-4, c-3, d-1",
+   "B": "a-4, b-1, c-3, d-2",
+   "C": "a-1, b-2, c-4, d-3",
+   "D": "a-2, b-3, c-4, d-1"
   },
   "answer": "D",
   "answer_text": null,
@@ -1273,11 +1265,9 @@
   "subtopic": "Folk dances of Assam",
   "match": true,
   "flags": [
-   "match_unverified"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-CCE-Prelims-2023-GS-I/q043.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -1287,12 +1277,12 @@
   "paper": "GS-I",
   "q_no": 44,
   "context": null,
-  "question": "Which of the following pairs is/are incorrectly matched?",
+  "question": "Which of the following pairs is/are incorrectly matched?\n(i) Finance Commission of India : Constitutional Body\n(ii) Securities and Exchange Board of India : Statutory Body\n(iii) NITI Aayog : Constitutional Body\n(iv) Reserve Bank of India : Statutory Body\nSelect the correct answer using the codes given below.",
   "options": {
-   "A": "i) Finance Commission : Constitutional of India Body",
-   "B": "ii) Securities and :Statutory Body Exchange Board of India",
-   "C": "iii) NITI Aayog :Constitutional Body",
-   "D": "iv) Reserve Bank of : Statutory Body India Select the correct answer using the codes given below. (i) and (ii) only (ii) andiv) only (iii) only (iv)only"
+   "A": "(i) and (iii) only",
+   "B": "(ii) and (iv) only",
+   "C": "(iii) only",
+   "D": "(iv) only"
   },
   "answer": "C",
   "answer_text": null,
@@ -1306,11 +1296,9 @@
   "topic": "Governance & Institutions",
   "subtopic": "Constitutional and statutory bodies",
   "flags": [
-   "match_unverified"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-CCE-Prelims-2023-GS-I/q044.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -2116,12 +2104,12 @@
   "paper": "GS-I",
   "q_no": 72,
   "context": null,
-  "question": "Which of the following names of the Agroclimatic Zones of Assam is/are not correct?\n(i) Upper Brahmaputra Valley",
+  "question": "Which of the following names of the Agroclimatic Zones of Assam is/are not correct?\n(i) Upper Brahmaputra Valley\n(ii) North Central Brahmaputra Valley\n(iii) Barail Zone\n(iv) Hill Zone\nSelect the correct answer using the codes given below.",
   "options": {
-   "A": "ii) North Central Brahmaputra Valley",
-   "B": "iii) Barail Zone vHill Zone Select the correct answer using the codes given below.",
-   "C": "(i) only iii) and v) only",
-   "D": "ii) only ii) and (ii) only"
+   "A": "(i) only",
+   "B": "(iii) and (iv) only",
+   "C": "(ii) only",
+   "D": "(ii) and (iii) only"
   },
   "answer": "D",
   "answer_text": null,
@@ -2135,11 +2123,9 @@
   "topic": "Assam Geography",
   "subtopic": "Agro-climatic zones",
   "flags": [
-   "match_unverified"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-CCE-Prelims-2023-GS-I/q072.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -2297,7 +2283,7 @@
   "paper": "GS-I",
   "q_no": 78,
   "context": null,
-  "question": "Match the following personalities (List-I) with the awards conferred on them (List-II) :\nList-I:\n  a. Pranab Jyoti Deka\n  b. Arup Kumar Dutta\n  c. Dr. Joyanti Chutia\n  d. Dr. Tiyathi Zameer\nList-II:\n  1.Sahitya Akademi Award Kalicharan Brahma Award\n  3. Shri Madhavdev Award\n  4. Sati Sadhani Award\nSelect the correct answer using the codes given below.",
+  "question": "Match the following personalities (List-I) with the awards conferred on them (List-II) :\nList-I:\n  a. Pranab Jyoti Deka\n  b. Arup Kumar Dutta\n  c. Dr. Joyanti Chutia\n  d. Dr. Tiyathi Zameer\nList-II:\n  1. Sahitya Akademi Award\n  2. Kalicharan Brahma Award\n  3. Shri Madhavdev Award\n  4. Sati Sadhani Award\nSelect the correct answer using the codes given below.",
   "options": {
    "A": "a-2, b-3, c-4, d-1",
    "B": "a-1, b-3, c-4, d-2",
@@ -2317,11 +2303,9 @@
   "subtopic": "Awards to personalities",
   "match": true,
   "flags": [
-   "match_unverified"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-CCE-Prelims-2023-GS-I/q078.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -2448,12 +2432,12 @@
   "paper": "GS-I",
   "q_no": 83,
   "context": null,
-  "question": "Match the following authors (List-I)\nwith the books written by them\n(List-II) :\nList—I\tList—II\na.Gunabhiram1. Asamiya Byakaran\nBaruah\nb. Harakanta 2. Asamiya Lorar Mitra\nSarma Baruah\nc. Anandaram 3. Ram Navami\nDhekial\nPhukan\nd. Hemchandra 4. Sadar Aminar\nBaruah\tAtmajibani\nSelect the correct answer using the\nar codes given below.",
+  "question": "Match the following authors (List-I) with the books written by them (List-II) :\nList-I:\n  a. Gunabhiram Baruah\n  b. Harakanta Sarma Baruah\n  c. Anandaram Dhekial Phukan\n  d. Hemchandra Baruah\nList-II:\n  1. Asamiya Byakaran\n  2. Asamiya Lorar Mitra\n  3. Ram Navami\n  4. Sadar Aminar Atmajibani\nSelect the correct answer using the codes given below.",
   "options": {
-   "A": "a b c d 4 3 2 1",
-   "B": "a b c d 3 1 2 4",
-   "C": "a b c d 3 4 2 1",
-   "D": "a b c d JOMU 4 2 1 3"
+   "A": "a-1, b-3, c-2, d-4",
+   "B": "a-3, b-1, c-4, d-2",
+   "C": "a-1, b-4, c-3, d-2",
+   "D": "a-3, b-4, c-1, d-2"
   },
   "answer": "C",
   "answer_text": null,
@@ -2467,11 +2451,9 @@
   "topic": "Books & Authors",
   "subtopic": "Books and authors",
   "flags": [
-   "match_unverified"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-CCE-Prelims-2023-GS-I/q083.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -2628,12 +2610,12 @@
   "paper": "GS-I",
   "q_no": 89,
   "context": null,
-  "question": "Consider the following statements :\n(i) MV Ganga Vilas is the world's longest river cruise covering over 51 days across 2 countries, 5 States and 27 river systems.\n(ii) Prime Minister Narendra Modi flagged off the cruise from Varanasi on 13th January, 2023.\nBBDC-I-23/32-A (1)\n(ii) The international cruise is being offered by Antara Luxury River Cruises who is operating since 2009.\n(iv) The cruise culminated its journey on 28th February in Sadiya.\nSelect the incorrect statement/ statements using the codes given below.\n() (ii) only\n(B) (iv) only\n(C) ) and (ii) only\n(D) ii) and (ii) only\n90. Which of the following dramas/ Ankiya Nats was/were not composed by Sankardev?\n(i) Kaliya Daman\n(ii) Patni Prasada\niiiKeli Gopal\n(iv) Arjun Bhanjan\nSelect the correct answer using the\ncodes given below.\n)(i) and (ii) only",
+  "question": "Consider the following statements :\n(i) MV Ganga Vilas is the world's longest river cruise covering over 51 days across 2 countries, 5 States and 27 river systems.\n(ii) Prime Minister Narendra Modi flagged off the cruise from Varanasi on 13th January, 2023.\n(iii) The international cruise is being offered by Antara Luxury River Cruises who is operating since 2009.\n(iv) The cruise culminated its journey on 28th February in Sadiya.\nSelect the incorrect statement/statements using the codes given below.",
   "options": {
-   "A": "ii) only",
-   "B": "ii) and (ii) only",
-   "C": "iv)only",
-   "D": "25 [ P.T.O."
+   "A": "(ii) only",
+   "B": "(iv) only",
+   "C": "(i) and (ii) only",
+   "D": "(ii) and (iii) only"
   },
   "answer": "B",
   "answer_text": null,
@@ -2647,11 +2629,9 @@
   "topic": "Current Affairs",
   "subtopic": "Inland waterways",
   "flags": [
-   "match_unverified"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-CCE-Prelims-2023-GS-I/q089.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {

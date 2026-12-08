@@ -911,8 +911,13 @@
   "paper": "Forest-Ranger-Comp-App-Sci-QP-22-2025",
   "q_no": 32,
   "context": null,
-  "question": "In a subnet mask 255.255.255.192, how many usable host addresses are available per subnet?\n(A) 62",
-  "options": {},
+  "question": "In a subnet mask 255.255.255.192, how many usable host addresses are available per subnet?",
+  "options": {
+   "A": "62",
+   "B": "64",
+   "C": "126",
+   "D": "128"
+  },
   "answer": "A",
   "answer_text": null,
   "answer_note": null,
@@ -925,11 +930,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-Forest-Ranger-2025-Forest-Ranger-Comp-App-Sci-QP-22-2025/q032.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -1797,8 +1800,13 @@
   "paper": "Forest-Ranger-Comp-App-Sci-QP-22-2025",
   "q_no": 62,
   "context": null,
-  "question": "The result of evaluating the postfix expression 654*+93/-is\n(A) 10\nB) 15",
-  "options": {},
+  "question": "The result of evaluating the postfix expression 654*+93/-is",
+  "options": {
+   "A": "10",
+   "B": "15",
+   "C": "23 25",
+   "D": "RF/COMAPCSC-26/69-A"
+  },
   "answer": "C",
   "answer_text": null,
   "answer_note": null,
@@ -1811,11 +1819,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-Forest-Ranger-2025-Forest-Ranger-Comp-App-Sci-QP-22-2025/q062.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -1885,8 +1891,13 @@
   "paper": "Forest-Ranger-Comp-App-Sci-QP-22-2025",
   "q_no": 65,
   "context": null,
-  "question": "Which HTTP status code indicates that the requested resource on the web has been permanently moved to a new URL?\nA) 200",
-  "options": {},
+  "question": "Which HTTP status code indicates that the requested resource on the web has been permanently moved to a new URL?",
+  "options": {
+   "A": "200",
+   "B": "301",
+   "C": "404",
+   "D": "500"
+  },
   "answer": "B",
   "answer_text": null,
   "answer_note": null,
@@ -1899,11 +1910,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-Forest-Ranger-2025-Forest-Ranger-Comp-App-Sci-QP-22-2025/q065.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -2516,9 +2525,11 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "reocr"
+   "symbols"
   ],
-  "images": [],
+  "images": [
+   "images/APSC-Forest-Ranger-2025-Forest-Ranger-Comp-App-Sci-QP-22-2025/q086.webp"
+  ],
   "in_site": true
  },
  {
@@ -2923,8 +2934,8 @@
   "options": {
    "A": "20",
    "B": "21",
-   "C": "RF/COMAPCSC-26/69-A 15 [ P.T.O.",
-   "D": "RF/COMAPCSC-26/69-A 16 26T—290×4"
+   "C": "80",
+   "D": "443"
   },
   "answer": "C",
   "answer_text": null,
@@ -2938,13 +2949,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "match_unverified"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-Forest-Ranger-2025-Forest-Ranger-Comp-App-Sci-QP-22-2025/q100.webp",
-   "images/APSC-Forest-Ranger-2025-Forest-Ranger-Comp-App-Sci-QP-22-2025/q100-1.webp",
-   "images/APSC-Forest-Ranger-2025-Forest-Ranger-Comp-App-Sci-QP-22-2025/q100-2.webp"
-  ],
+  "images": [],
   "in_site": true
  }
 ]

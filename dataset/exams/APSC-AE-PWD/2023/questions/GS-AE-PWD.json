@@ -2600,12 +2600,12 @@
   "paper": "GS-AE-PWD",
   "q_no": 90,
   "context": null,
-  "question": "Sort in ascending order (lower to higher) the final price of the item after giving discount as follows :\n(i) 50% off at 800\n(ii) 20% off at 540\n(iii) 5% off at 400\n(iv) 80% off at 2,200\nSelect the correct answer using the\ncodes given below.\ni),(ii),(ii),iv)\n(iii)iii)v)",
+  "question": "Sort in ascending order (lower to higher) the final price of the item after giving discount as follows:\n(i) 50% off at ₹800\n(ii) 20% off at ₹540\n(iii) 5% off at ₹400\n(iv) 80% off at ₹2,200",
   "options": {
-   "A": "ii), (ii), (iv), (i)",
-   "B": "iii)(i), (ii)iv)",
-   "C": "Read the passage carefully and answer Question Nos. 91, 92 and 93:",
-   "D": "Weather and climate are closely related, but they are not quite the same thing. In any particular location, some days may be hotter or cooler, clearer or cloudier, calmer or stormier than others. The ever-varying combination of winds, clouds, temperature and pressure is what we call weather. Climate is the long-term average of weather, which means it can change only on much longer time scales. The complexity of weather makes it difficult to predict, and at best, the local weather can be predicted only a week or so in advance. Scientists today have a very good understanding of the physical laws and mathematical equations that govern the behaviour and motion of atoms in the air, oceans and land. To understand why the weather is so unpredictable we must look at the nature of scientific prediction."
+   "A": "(i), (ii), (iii), (iv)",
+   "B": "(iii), (ii), (i), (iv)",
+   "C": "(ii), (iii), (iv), (i)",
+   "D": "(iii), (i), (ii), (iv)"
   },
   "answer": "D",
   "answer_text": null,
@@ -2619,11 +2619,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "possibly_merged"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-AE-PWD-2023-GS-AE-PWD/q090.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -2898,12 +2896,12 @@
   "paper": "GS-AE-PWD",
   "q_no": 100,
   "context": null,
-  "question": "India's Y. Nuklu Phom has been\nnamed the winner of Whitley Award,\n2021 for his conservational efforts in\nwhich Indian State?",
+  "question": "India's Y. Nuklu Phom has been named the winner of Whitley Award, 2021 for his conservational efforts in which Indian State?",
   "options": {
    "A": "Nagaland",
    "B": "Meghalaya",
    "C": "Sikkim",
-   "D": "Manipur space for rough work BRS AE/PWD/GS/II/24/51-A 19 SEAL AE/PWD/GS/II/24/51-A 20 A-IO\\ASYM 24T-700×4"
+   "D": "Manipur"
   },
   "answer": "A",
   "answer_text": null,
@@ -2917,14 +2915,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "symbols",
-   "match_unverified"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-AE-PWD-2023-GS-AE-PWD/q100.webp",
-   "images/APSC-AE-PWD-2023-GS-AE-PWD/q100-1.webp",
-   "images/APSC-AE-PWD-2023-GS-AE-PWD/q100-2.webp"
-  ],
+  "images": [],
   "in_site": true
  }
 ]

@@ -2892,12 +2892,12 @@
   "paper": "Forest-Ranger-Geology-QP-22-2025",
   "q_no": 100,
   "context": null,
-  "question": "Which of the following minerals is not correctly matched with their optical properties?\n(A) Albite : Biaxial ()\n(B)Zircon : Uniaxial (+)",
+  "question": "Which of the following minerals is not correctly matched with their optical properties?",
   "options": {
-   "A": "Muscovite : Biaxial (—)",
-   "B": "Quartz : Uniaxial (+)",
-   "C": "RF/GEOLY-26/67-A 15 [ P.T.O.",
-   "D": "RF/GEOLY-26/67-A 16 26T—260×4"
+   "A": "Albite : Biaxial (-)",
+   "B": "Zircon : Uniaxial (+)",
+   "C": "Muscovite : Biaxial (-)",
+   "D": "Quartz : Uniaxial (+)"
   },
   "answer": "A",
   "answer_text": null,
@@ -2911,13 +2911,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "match_unverified"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-Forest-Ranger-2025-Forest-Ranger-Geology-QP-22-2025/q100.webp",
-   "images/APSC-Forest-Ranger-2025-Forest-Ranger-Geology-QP-22-2025/q100-1.webp",
-   "images/APSC-Forest-Ranger-2025-Forest-Ranger-Geology-QP-22-2025/q100-2.webp"
-  ],
+  "images": [],
   "in_site": true
  }
 ]

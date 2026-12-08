@@ -6,12 +6,17 @@
   "paper": "Technical",
   "q_no": 1,
   "context": null,
-  "question": "What is the synonym of bright'? Clear [B] Brilliant [C] Frigid [D] Serene",
-  "options": {},
-  "answer": null,
+  "question": "What is the synonym of 'bright'?",
+  "options": {
+   "A": "Clear",
+   "B": "Brilliant",
+   "C": "Frigid",
+   "D": "Serene"
+  },
+  "answer": "B",
   "answer_text": null,
   "answer_note": null,
-  "answer_source": null,
+  "answer_source": "ai_answer",
   "has_visual": false,
   "text_source": "ocr",
   "page": 3,
@@ -20,11 +25,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete"
+   "reocr"
   ],
-  "images": [
-   "images/DHS-Grade-III-2022-Technical/q001.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -128,7 +131,7 @@
    "A": "house",
    "B": "workshop",
    "C": "heart",
-   "D": "kitchen CMN/T/22/3-C 3"
+   "D": "kitchen"
   },
   "answer": "B",
   "answer_text": null,
@@ -421,17 +424,17 @@
   "paper": "Technical",
   "q_no": 16,
   "context": null,
-  "question": "Subtract E -5 8 7\n-17 17",
+  "question": "Subtract (-3/8) from (-5/7).",
   "options": {
-   "A": "v| 28 19",
-   "B": "28 -19",
-   "C": "56",
-   "D": "56"
+   "A": "-17/28",
+   "B": "17/28",
+   "C": "19/56",
+   "D": "-19/56"
   },
-  "answer": null,
+  "answer": "D",
   "answer_text": null,
   "answer_note": null,
-  "answer_source": null,
+  "answer_source": "ai_answer",
   "has_visual": false,
   "text_source": "ocr",
   "page": 4,
@@ -440,11 +443,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_repeat"
+   "reocr"
   ],
-  "images": [
-   "images/DHS-Grade-III-2022-Technical/q016.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -1187,12 +1188,17 @@
   "paper": "Technical",
   "q_no": 42,
   "context": null,
-  "question": "Typhoid fever is a disease caused by /[A] virus [B] bacteria [C] protozoa [D] fungus",
-  "options": {},
-  "answer": null,
+  "question": "Typhoid fever is a disease caused by",
+  "options": {
+   "A": "virus",
+   "B": "bacteria",
+   "C": "protozoa",
+   "D": "fungus"
+  },
+  "answer": "B",
   "answer_text": null,
   "answer_note": null,
-  "answer_source": null,
+  "answer_source": "ai_answer",
   "has_visual": false,
   "text_source": "ocr",
   "page": 7,
@@ -1201,11 +1207,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete"
+   "reocr"
   ],
-  "images": [
-   "images/DHS-Grade-III-2022-Technical/q042.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -1302,8 +1306,13 @@
   "paper": "Technical",
   "q_no": 47,
   "context": null,
-  "question": "Mitochondria are present in which part of the cell? [A) Cell wall [B] Nucleus [C] Cytoplasm",
-  "options": {},
+  "question": "Mitochondria are present in which part of the cell?",
+  "options": {
+   "A": "Cell wall",
+   "B": "Nucleus",
+   "C": "Cytoplasm",
+   "D": "HD] Nucleolus"
+  },
   "answer": null,
   "answer_text": null,
   "answer_note": null,
@@ -1316,11 +1325,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete"
+   "reocr"
   ],
-  "images": [
-   "images/DHS-Grade-III-2022-Technical/q047.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {

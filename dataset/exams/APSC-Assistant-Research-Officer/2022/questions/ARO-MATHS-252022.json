@@ -325,9 +325,11 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "reocr"
+   "symbols"
   ],
-  "images": [],
+  "images": [
+   "images/APSC-Assistant-Research-Officer-2022-ARO-MATHS-252022/q010.webp"
+  ],
   "in_site": true
  },
  {
@@ -388,9 +390,11 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "reocr"
+   "symbols"
   ],
-  "images": [],
+  "images": [
+   "images/APSC-Assistant-Research-Officer-2022-ARO-MATHS-252022/q012.webp"
+  ],
   "in_site": true
  },
  {
@@ -419,9 +423,11 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "reocr"
+   "symbols"
   ],
-  "images": [],
+  "images": [
+   "images/APSC-Assistant-Research-Officer-2022-ARO-MATHS-252022/q014.webp"
+  ],
   "in_site": true
  },
  {
@@ -450,9 +456,11 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "reocr"
+   "symbols"
   ],
-  "images": [],
+  "images": [
+   "images/APSC-Assistant-Research-Officer-2022-ARO-MATHS-252022/q015.webp"
+  ],
   "in_site": true
  },
  {
@@ -481,9 +489,11 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "reocr"
+   "symbols"
   ],
-  "images": [],
+  "images": [
+   "images/APSC-Assistant-Research-Officer-2022-ARO-MATHS-252022/q016.webp"
+  ],
   "in_site": true
  },
  {
@@ -577,9 +587,11 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "reocr"
+   "symbols"
   ],
-  "images": [],
+  "images": [
+   "images/APSC-Assistant-Research-Officer-2022-ARO-MATHS-252022/q020.webp"
+  ],
   "in_site": true
  },
  {
@@ -820,8 +832,13 @@
   "paper": "ARO-MATHS-252022",
   "q_no": 28,
   "context": null,
-  "question": "The volume of the parallelepiped whose edges are a=2i-3j+4k, b = + 2j−k and c = 3i - j + 2k is\n(B) 5\n) -7\n(D) 7",
-  "options": {},
+  "question": "The volume of the parallelepiped whose edges are a = 2i - 3j + 4k, b = i + 2j - k and c = 3i - j + 2k is",
+  "options": {
+   "A": "-5",
+   "B": "5",
+   "C": "-7",
+   "D": "7"
+  },
   "answer": "D",
   "answer_text": null,
   "answer_note": null,
@@ -834,13 +851,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete",
-   "symbols",
-   "math"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-Assistant-Research-Officer-2022-ARO-MATHS-252022/q028.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -917,7 +930,7 @@
    "A": "0.6",
    "B": "B0.7",
    "C": "0.5",
-   "D": "DNone of the above"
+   "D": "None of the above"
   },
   "answer": "C",
   "answer_text": null,
@@ -1301,9 +1314,11 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "reocr"
+   "symbols"
   ],
-  "images": [],
+  "images": [
+   "images/APSC-Assistant-Research-Officer-2022-ARO-MATHS-252022/q043.webp"
+  ],
   "in_site": true
  },
  {
@@ -1650,9 +1665,11 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "reocr"
+   "symbols"
   ],
-  "images": [],
+  "images": [
+   "images/APSC-Assistant-Research-Officer-2022-ARO-MATHS-252022/q054.webp"
+  ],
   "in_site": true
  },
  {
@@ -1745,9 +1762,11 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "reocr"
+   "symbols"
   ],
-  "images": [],
+  "images": [
+   "images/APSC-Assistant-Research-Officer-2022-ARO-MATHS-252022/q057.webp"
+  ],
   "in_site": true
  },
  {
@@ -1930,9 +1949,11 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "reocr"
+   "symbols"
   ],
-  "images": [],
+  "images": [
+   "images/APSC-Assistant-Research-Officer-2022-ARO-MATHS-252022/q064.webp"
+  ],
   "in_site": true
  },
  {
@@ -1993,9 +2014,11 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "reocr"
+   "symbols"
   ],
-  "images": [],
+  "images": [
+   "images/APSC-Assistant-Research-Officer-2022-ARO-MATHS-252022/q066.webp"
+  ],
   "in_site": true
  },
  {
@@ -2266,9 +2289,11 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "reocr"
+   "symbols"
   ],
-  "images": [],
+  "images": [
+   "images/APSC-Assistant-Research-Officer-2022-ARO-MATHS-252022/q076.webp"
+  ],
   "in_site": true
  },
  {
@@ -2328,9 +2353,11 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "reocr"
+   "symbols"
   ],
-  "images": [],
+  "images": [
+   "images/APSC-Assistant-Research-Officer-2022-ARO-MATHS-252022/q078.webp"
+  ],
   "in_site": true
  },
  {
@@ -2417,9 +2444,11 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "reocr"
+   "symbols"
   ],
-  "images": [],
+  "images": [
+   "images/APSC-Assistant-Research-Officer-2022-ARO-MATHS-252022/q081.webp"
+  ],
   "in_site": true
  },
  {
@@ -2448,9 +2477,11 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "reocr"
+   "symbols"
   ],
-  "images": [],
+  "images": [
+   "images/APSC-Assistant-Research-Officer-2022-ARO-MATHS-252022/q082.webp"
+  ],
   "in_site": true
  },
  {
@@ -2479,9 +2510,11 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "reocr"
+   "symbols"
   ],
-  "images": [],
+  "images": [
+   "images/APSC-Assistant-Research-Officer-2022-ARO-MATHS-252022/q083.webp"
+  ],
   "in_site": true
  },
  {
@@ -2630,9 +2663,11 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "reocr"
+   "symbols"
   ],
-  "images": [],
+  "images": [
+   "images/APSC-Assistant-Research-Officer-2022-ARO-MATHS-252022/q088.webp"
+  ],
   "in_site": true
  },
  {
@@ -2982,7 +3017,7 @@
   "options": {
    "A": "n+1 = 1 y 13 $x_n}+$ $2xn $xn+1 = 12 $x_n}+$ y",
    "B": "$x_",
-   "C": "None of the above Here xn is the nth approximate of y. MATH/ARO/II/24/28-A 19 [ P.T.O.",
+   "C": "None of the above Here xn is the nth approximate of y",
    "D": "MATH/ARO/II/24/28-A 20 24T—15×4"
   },
   "answer": "D",

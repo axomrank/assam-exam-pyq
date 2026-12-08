@@ -1021,8 +1021,13 @@
   "paper": "25-2025-SCR-QP-Botany",
   "q_no": 36,
   "context": null,
-  "question": "How many ATP molecules are required to reduce one molecule of N2 to NH3 by nitrogenase?\n(A) 2\n(B) 8 ) 16",
-  "options": {},
+  "question": "How many ATP molecules are required to reduce one molecule of N2 to NH3 by nitrogenase?",
+  "options": {
+   "A": "2",
+   "B": "8",
+   "C": "16",
+   "D": "32"
+  },
   "answer": "C",
   "answer_text": null,
   "answer_note": null,
@@ -1035,11 +1040,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-Soil-Conservation-Ranger-2025-25-2025-SCR-QP-Botany/q036.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -2876,12 +2879,12 @@
   "paper": "25-2025-SCR-QP-Botany",
   "q_no": 100,
   "context": null,
-  "question": "The plant breeding method which is most effective to correct a specific defect in popular high-yielding variety is\n(A) backcross method",
+  "question": "The plant breeding method which is most effective to correct a specific defect in popular high-yielding variety is",
   "options": {
-   "A": "test cross method",
-   "B": "alternate cross method",
-   "C": "pedigree method",
-   "D": "BTNY/CSR/03/26/80-A 15 [P.T.O."
+   "A": "backcross method",
+   "B": "test cross method",
+   "C": "alternate cross method",
+   "D": "pedigree method"
   },
   "answer": "A",
   "answer_text": null,
@@ -2895,12 +2898,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "match_unverified"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-Soil-Conservation-Ranger-2025-25-2025-SCR-QP-Botany/q100.webp",
-   "images/APSC-Soil-Conservation-Ranger-2025-25-2025-SCR-QP-Botany/q100-1.webp"
-  ],
+  "images": [],
   "in_site": true
  }
 ]

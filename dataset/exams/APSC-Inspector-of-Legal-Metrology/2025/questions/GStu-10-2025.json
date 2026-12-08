@@ -327,8 +327,13 @@
   "paper": "GStu-10-2025",
   "q_no": 12,
   "context": null,
-  "question": "The 'Nomadic Elephant' is a joint military exercise conducted between India and which other country?\n(A) Sri Lanka (B) Bangladesh ) Mongolia (D) Indonesia",
-  "options": {},
+  "question": "The 'Nomadic Elephant' is a joint military exercise conducted between India and which other country?",
+  "options": {
+   "A": "Sri Lanka",
+   "B": "Bangladesh",
+   "C": "Mongolia",
+   "D": "Indonesia"
+  },
   "answer": "C",
   "answer_text": null,
   "answer_note": null,
@@ -341,11 +346,10 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete"
+   "options_incomplete",
+   "image_dropped_checked"
   ],
-  "images": [
-   "images/APSC-Inspector-of-Legal-Metrology-2025-GStu-10-2025/q012.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -965,8 +969,13 @@
   "paper": "GStu-10-2025",
   "q_no": 34,
   "context": null,
-  "question": "Which river in India crosses the Tropic of Cancer twice? Sabarmati (BMahi Godavari(D)Krishna",
-  "options": {},
+  "question": "Which river in India crosses the Tropic of Cancer twice?",
+  "options": {
+   "A": "Sabarmati",
+   "B": "Mahi",
+   "C": "Godavari",
+   "D": "Krishna"
+  },
   "answer": "B",
   "answer_text": null,
   "answer_note": null,
@@ -979,11 +988,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-Inspector-of-Legal-Metrology-2025-GStu-10-2025/q034.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -1490,12 +1497,12 @@
   "paper": "GStu-10-2025",
   "q_no": 53,
   "context": null,
-  "question": "In the context of India's external sector, which of the following scenarios would most likely lead to an appreciation of the Indian Rupee (INR) against the US Dollar (USD)?\n1. A significant increase in crude oil prices globally\n2. A substantial rise in Foreign Portfolio Investment (FPI) into Indian equity markets\n3. An increase in remittances from Non-Resident Indians (NRIs)\n4. The Reserve Bank of India selling US Dollars in the Foreign Exchange market\nSelect the correct answer from the\ncodes given below.\n(A) 1 and 2\n(2 and 3 only\n)1, 3 and 4\n2, 3 and 4\n54. Which of the following are the most prominent challenges impacting the long-term sustainability and growth of the Assam tea industry?\n1. Increasing competition from other tea-producing regions globally\n2. Impact of climate change leading to erratic weather patterns affecting tea production\n3. Labour issues including rising wages and concerns over working conditions\n4. Limited scope for value addition and diversification beyond bulk tea production\nSelect the correct answer from the\ncodes given below.",
+  "question": "In the context of India's external sector, which of the following scenarios would most likely lead to an appreciation of the Indian Rupee (INR) against the US Dollar (USD)?\n1. A significant increase in crude oil prices globally\n2. A substantial rise in Foreign Portfolio Investment (FPI) into Indian equity markets\n3. An increase in remittances from Non-Resident Indians (NRIs)\n4. The Reserve Bank of India selling US Dollars in the Foreign Exchange market\nSelect the correct answer from the codes given below.",
   "options": {
-   "A": "1 and 2 only",
+   "A": "1 and 2",
    "B": "2 and 3 only",
-   "C": "1, 2 and 3 only",
-   "D": "1, 2, 3 and 4"
+   "C": "1, 3 and 4",
+   "D": "2, 3 and 4"
   },
   "answer": "B",
   "answer_text": null,
@@ -1509,11 +1516,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "match_unverified"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-Inspector-of-Legal-Metrology-2025-GStu-10-2025/q053.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -1735,7 +1740,7 @@
   "options": {
    "A": "Arjun Lovlina Borgohain",
    "B": "rjun Hima Das",
-   "C": "CArjun Bhogeswar Baruah",
+   "C": "Arjun Bhogeswar Baruah",
    "D": "Arjun Monalisa Baruah Mehta"
   },
   "answer": "C",
@@ -1847,7 +1852,7 @@
   "paper": "GStu-10-2025",
   "q_no": 65,
   "context": null,
-  "question": "Match the players from List-I with the games in List-II :\nList-I:\n  a. Dr. Talimeren Ao 1. Lawn Ball\n  b. Rajesh Borah\n  c. Dipankar Bhattacharya\n  d. Nayanmoni Saikia\nList-—II:\n  2. Badminton\n  3. Football\n  4. Cricket\nSelect the correct answer using the codes given below.",
+  "question": "Match the players from List-I with the games in List-II :\nList-I:\n  a. Dr. Talimeren Ao\n  b. Rajesh Borah\n  c. Dipankar Bhattacharya\n  d. Nayanmoni Saikia\nList-II:\n  1. Lawn Ball\n  2. Badminton\n  3. Football\n  4. Cricket\nSelect the correct answer using the codes given below.",
   "options": {
    "A": "a-2, b-3, c-4, d-1",
    "B": "a-3, b-1, c-2, d-4",
@@ -1867,11 +1872,9 @@
   "subtopic": "",
   "match": true,
   "flags": [
-   "match_unverified"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-Inspector-of-Legal-Metrology-2025-GStu-10-2025/q065.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -2614,7 +2617,7 @@
   "paper": "GStu-10-2025",
   "q_no": 91,
   "context": null,
-  "question": "Match the idioms in ListI with their correct meaning given in List-—II:\nList-I:\n  a. To feather one's\n  b. To fight shy of\n  c. To fight with one's backs to the wall\n  d. Flogging the dead horse\nList-II:\n  1. To avoid own nest\n  2. To fight\n  3. To collect money often dishonestly\n  4.Try to revive interest in a subject which is out of date\n  desperately\nSelect the correct answer using the codes given below.",
+  "question": "Match the idioms in List-I with their correct meaning given in List-II :\nList-I:\n  a. To feather one's own nest\n  b. To fight shy of\n  c. To fight with one's backs to the wall\n  d. Flogging the dead horse\nList-II:\n  1. To avoid\n  2. To fight desperately\n  3. To collect money often dishonestly\n  4. Try to revive interest in a subject which is out of date\nSelect the correct answer using the codes given below.",
   "options": {
    "A": "a-2, b-1, c-4, d-3",
    "B": "a-1, b-2, c-3, d-4",
@@ -2634,11 +2637,9 @@
   "subtopic": "",
   "match": true,
   "flags": [
-   "match_unverified"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-Inspector-of-Legal-Metrology-2025-GStu-10-2025/q091.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -2892,9 +2893,9 @@
   "question": "Consider the following sentences : \"The Prime Minister made proposals. Some opposed the proposals. The majority supported them. The proposals were carried.\" Combine the sentences into one simple sentence.",
   "options": {
    "A": "The Prime Minister's proposals, opposed by some and supported by the majority, were carried.",
-   "B": "The Prime Minister's proposals which were opposed by some but supported by the majority, were carried. ) Though the Prime Minister's proposals were opposed by some, they were carried as the majority supported them.",
-   "C": "Opposing by some and supporting by the majority, the Prime Minister's proposals were carried. *",
-   "D": "LMI/FPCA/I/25/8/14-A 23 26T-1950×4"
+   "B": "The Prime Minister's proposals which were opposed by some but supported by the majority, were carried.",
+   "C": "Though the Prime Minister's proposals were opposed by some, they were carried as the majority supported them.",
+   "D": "Opposing by some and supporting by the majority, the Prime Minister's proposals were carried."
   },
   "answer": "A",
   "answer_text": null,
@@ -2908,13 +2909,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "possibly_merged",
-   "match_unverified"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-Inspector-of-Legal-Metrology-2025-GStu-10-2025/q100.webp",
-   "images/APSC-Inspector-of-Legal-Metrology-2025-GStu-10-2025/q100-1.webp"
-  ],
+  "images": [],
   "in_site": true
  }
 ]

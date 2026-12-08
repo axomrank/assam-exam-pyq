@@ -1602,8 +1602,13 @@
   "paper": "GS-MVI-08-2024",
   "q_no": 56,
   "context": null,
-  "question": "Now government servants have the day every Saturday.\n(A) out : (of ) off (D) since\nDirections (For Q. Nos. 57 and 58) : Fill in the blanks with appropriate words.",
-  "options": {},
+  "question": "Now government servants have the day _____ every Saturday.",
+  "options": {
+   "A": "out",
+   "B": "of",
+   "C": "off",
+   "D": "since"
+  },
   "answer": "C",
   "answer_text": null,
   "answer_note": null,
@@ -1616,11 +1621,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-Motor-Vehicle-Inspector-2024-GS-MVI-08-2024/q056.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -1692,8 +1695,13 @@
   "paper": "GS-MVI-08-2024",
   "q_no": 59,
   "context": null,
-  "question": "You are free,\n(A) isn't it? are you?\n(C) aren't you? (D) does he?",
-  "options": {},
+  "question": "You are free, _____",
+  "options": {
+   "A": "isn't it?",
+   "B": "are you?",
+   "C": "aren't you?",
+   "D": "does he?"
+  },
   "answer": "C",
   "answer_text": null,
   "answer_note": null,
@@ -1706,11 +1714,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-Motor-Vehicle-Inspector-2024-GS-MVI-08-2024/q059.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -2769,7 +2775,7 @@
   "paper": "GS-MVI-08-2024",
   "q_no": 96,
   "context": null,
-  "question": "",
+  "question": "Directions (For Q. Nos. 96 to 98): In the following questions some of the sentences have errors and some are correct. Find out which part of a sentence has an error, the number of that part is your answer. If a sentence is free from errors, then your answer is (D), i.e., No error.\n  Sentence: (A) Either Ram or (B) you is responsible (C) for this action.",
   "options": {
    "A": "Either Ram or",
    "B": "you is responsible",
@@ -2788,11 +2794,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "question_short"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-Motor-Vehicle-Inspector-2024-GS-MVI-08-2024/q096.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -2802,7 +2806,7 @@
   "paper": "GS-MVI-08-2024",
   "q_no": 97,
   "context": null,
-  "question": "",
+  "question": "Directions (For Q. Nos. 96 to 98): In the following questions some of the sentences have errors and some are correct. Find out which part of a sentence has an error, the number of that part is your answer. If a sentence is free from errors, then your answer is (D), i.e., No error.\n  Sentence: (A) Do you know (B) how old were you (C) when you came here?",
   "options": {
    "A": "Do you know",
    "B": "how old were you",
@@ -2821,11 +2825,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "question_short"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-Motor-Vehicle-Inspector-2024-GS-MVI-08-2024/q097.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -2835,7 +2837,7 @@
   "paper": "GS-MVI-08-2024",
   "q_no": 98,
   "context": null,
-  "question": "",
+  "question": "Directions (For Q. Nos. 96 to 98): In the following questions some of the sentences have errors and some are correct. Find out which part of a sentence has an error, the number of that part is your answer. If a sentence is free from errors, then your answer is (D), i.e., No error.\n  Sentence: (A) Two years passed (B) since (C) my cousin died.",
   "options": {
    "A": "Two years passed",
    "B": "since",
@@ -2854,11 +2856,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "question_short"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-Motor-Vehicle-Inspector-2024-GS-MVI-08-2024/q098.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -2897,12 +2897,12 @@
   "paper": "GS-MVI-08-2024",
   "q_no": 100,
   "context": null,
-  "question": "Which organism spreads Zika virus?\n(A) Mosquito",
+  "question": "Which organism spreads Zika virus?",
   "options": {
-   "A": "Pig",
-   "B": "Cow",
-   "C": "Bacteria in the gut",
-   "D": "VI/TRNS/GS/I/24/3-A 16 T25-575×4"
+   "A": "Mosquito",
+   "B": "Pig",
+   "C": "Cow",
+   "D": "Bacteria in the gut"
   },
   "answer": "A",
   "answer_text": null,
@@ -2916,12 +2916,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "match_unverified"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-Motor-Vehicle-Inspector-2024-GS-MVI-08-2024/q100.webp",
-   "images/APSC-Motor-Vehicle-Inspector-2024-GS-MVI-08-2024/q100-1.webp"
-  ],
+  "images": [],
   "in_site": true
  }
 ]

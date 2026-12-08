@@ -6,8 +6,13 @@
   "paper": "Chemistry-PYQ-Soil-Con-Rngr",
   "q_no": 1,
   "context": null,
-  "question": "Determine the crystal system having unit cell a≠b≠c and α=β=γ=90°. Tetragonal Triclinic ) Monoclinic )Orthorhombic",
-  "options": {},
+  "question": "Determine the crystal 1 system having unit cell a≠b≠c and α=β=γ=90°.",
+  "options": {
+   "A": "Tetragonal",
+   "B": "Triclinic",
+   "C": "Monoclinic",
+   "D": "Orthorhombic"
+  },
   "answer": "D",
   "answer_text": null,
   "answer_note": null,
@@ -20,12 +25,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete",
-   "math"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-Soil-Conservation-Ranger-2025-Chemistry-PYQ-Soil-Con-Rngr/q001.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -122,8 +124,13 @@
   "paper": "Chemistry-PYQ-Soil-Con-Rngr",
   "q_no": 5,
   "context": null,
-  "question": "Artificial rain is produced by seeding clouds with\n(A) AgNO3 KNO3 )CuSO4 AgI",
-  "options": {},
+  "question": "Artificial rain is produced by seeding clouds with",
+  "options": {
+   "A": "AgNO3",
+   "B": "KNO3",
+   "C": "CuSO4",
+   "D": "AgI"
+  },
   "answer": "D",
   "answer_text": null,
   "answer_note": null,
@@ -136,11 +143,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-Soil-Conservation-Ranger-2025-Chemistry-PYQ-Soil-Con-Rngr/q005.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -198,9 +203,11 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "reocr"
+   "symbols"
   ],
-  "images": [],
+  "images": [
+   "images/APSC-Soil-Conservation-Ranger-2025-Chemistry-PYQ-Soil-Con-Rngr/q007.webp"
+  ],
   "in_site": true
  },
  {
@@ -967,12 +974,12 @@
   "paper": "Chemistry-PYQ-Soil-Con-Rngr",
   "q_no": 33,
   "context": null,
-  "question": "Consider the following statements about Cr2+ and Mn3+ [atomic number of Cr = 24 and Mn= 25] :\n(i) Cr2+ is a reducing agent.\n(ii) Mn3+ is an oxidizing agent.\n(ii) Both Cr2+ and Mn³+ are reducing agents.",
+  "question": "Consider the following statements about Cr2+ and Mn3+ [atomic number of Cr = 24 and Mn = 25] :\n(i) Cr2+ is a reducing agent.\n(ii) Mn3+ is an oxidizing agent.\n(iii) Both Cr2+ and Mn3+ are reducing agents.\n(iv) When Cr2+ is used as a reducing agent, the chromium ion attains d5 electronic configuration.\nWhich of the above statements are correct?",
   "options": {
-   "A": "iv) When Cr2+ is used as a reducing agent, the chromium ion attains d5 electronic configuration.",
-   "B": "Which of the above statements are correct?",
-   "C": "(i) and (ii) (B) (i) and (ii)",
-   "D": "(ii) and (v) (D) (i) and (iv)"
+   "A": "(i) and (ii)",
+   "B": "(i) and (iii)",
+   "C": "(ii) and (iv)",
+   "D": "(i) and (iv)"
   },
   "answer": "A",
   "answer_text": null,
@@ -986,11 +993,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "math"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-Soil-Conservation-Ranger-2025-Chemistry-PYQ-Soil-Con-Rngr/q033.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -1375,9 +1380,11 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "reocr"
+   "symbols"
   ],
-  "images": [],
+  "images": [
+   "images/APSC-Soil-Conservation-Ranger-2025-Chemistry-PYQ-Soil-Con-Rngr/q046.webp"
+  ],
   "in_site": true
  },
  {
@@ -1536,12 +1543,17 @@
   "paper": "Chemistry-PYQ-Soil-Con-Rngr",
   "q_no": 52,
   "context": null,
-  "question": "Which of the following relationships between pressure (P) and average translational kinetic energy per unit volume (E) is true for an ideal gas?\n(A) P= 21 3 P=E\nC) P= E () P= 31 3 2",
-  "options": {},
-  "answer": null,
+  "question": "Which of the following relationships between pressure (P) and average translational kinetic energy per unit volume (E) is true for an ideal gas?",
+  "options": {
+   "A": "P = (2/3)E",
+   "B": "P = E",
+   "C": "P = E/3",
+   "D": "P = (3/2)E"
+  },
+  "answer": "A",
   "answer_text": null,
   "answer_note": null,
-  "answer_source": null,
+  "answer_source": "ai_answer",
   "has_visual": false,
   "text_source": "ocr",
   "page": 10,
@@ -1550,12 +1562,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete",
-   "math"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-Soil-Conservation-Ranger-2025-Chemistry-PYQ-Soil-Con-Rngr/q052.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -1565,8 +1574,13 @@
   "paper": "Chemistry-PYQ-Soil-Con-Rngr",
   "q_no": 53,
   "context": null,
-  "question": "During the extraction of iron, the slag produced is () MgSiO3 () FeSiO3\nC)CaSiO )CaCO3",
-  "options": {},
+  "question": "During the extraction of iron, the slag produced is",
+  "options": {
+   "A": "MgSiO3",
+   "B": "FeSiO3",
+   "C": "CaSiO",
+   "D": "CaCO3"
+  },
   "answer": "C",
   "answer_text": null,
   "answer_note": null,
@@ -1579,11 +1593,10 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete"
+   "options_incomplete",
+   "image_dropped_checked"
   ],
-  "images": [
-   "images/APSC-Soil-Conservation-Ranger-2025-Chemistry-PYQ-Soil-Con-Rngr/q053.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -1641,9 +1654,11 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "reocr"
+   "symbols"
   ],
-  "images": [],
+  "images": [
+   "images/APSC-Soil-Conservation-Ranger-2025-Chemistry-PYQ-Soil-Con-Rngr/q055.webp"
+  ],
   "in_site": true
  },
  {
@@ -1846,9 +1861,11 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "reocr"
+   "symbols"
   ],
-  "images": [],
+  "images": [
+   "images/APSC-Soil-Conservation-Ranger-2025-Chemistry-PYQ-Soil-Con-Rngr/q062.webp"
+  ],
   "in_site": true
  },
  {
@@ -1968,9 +1985,11 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "reocr"
+   "symbols"
   ],
-  "images": [],
+  "images": [
+   "images/APSC-Soil-Conservation-Ranger-2025-Chemistry-PYQ-Soil-Con-Rngr/q066.webp"
+  ],
   "in_site": true
  },
  {
@@ -2088,9 +2107,11 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "reocr"
+   "symbols"
   ],
-  "images": [],
+  "images": [
+   "images/APSC-Soil-Conservation-Ranger-2025-Chemistry-PYQ-Soil-Con-Rngr/q070.webp"
+  ],
   "in_site": true
  },
  {
@@ -2972,12 +2993,12 @@
   "paper": "Chemistry-PYQ-Soil-Con-Rngr",
   "q_no": 100,
   "context": null,
-  "question": "Which of the following polymers is\nbiodegradable?",
+  "question": "Which of the following polymers is biodegradable?",
   "options": {
    "A": "Polylactic acid",
    "B": "Polytetrafluoroethylene",
    "C": "Polyethylene terephthalate",
-   "D": "Bakelite SEAL CHMTR/CSR/03/26/81-A 16 26T-250×4"
+   "D": "Bakelite"
   },
   "answer": "A",
   "answer_text": null,
@@ -2991,12 +3012,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "match_unverified"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-Soil-Conservation-Ranger-2025-Chemistry-PYQ-Soil-Con-Rngr/q100.webp",
-   "images/APSC-Soil-Conservation-Ranger-2025-Chemistry-PYQ-Soil-Con-Rngr/q100-1.webp"
-  ],
+  "images": [],
   "in_site": true
  }
 ]

@@ -6,12 +6,17 @@
   "paper": "Paper",
   "q_no": 1,
   "context": null,
-  "question": "FIFA World Cup 2014 will be held at - Brazil China Australia France",
-  "options": {},
-  "answer": null,
+  "question": "FIFA World Cup 2014 will be held at -",
+  "options": {
+   "A": "Brazil",
+   "B": "China",
+   "C": "Australia",
+   "D": "France"
+  },
+  "answer": "A",
   "answer_text": null,
   "answer_note": null,
-  "answer_source": null,
+  "answer_source": "ai_answer",
   "has_visual": false,
   "text_source": "ocr",
   "page": 1,
@@ -20,11 +25,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete"
+   "reocr"
   ],
-  "images": [
-   "images/Gauhati-High-Court-JAA-2014-Paper/q001.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -34,12 +37,17 @@
   "paper": "Paper",
   "q_no": 2,
   "context": null,
-  "question": "Pankaj Adwani is related to which game? Tennis Shooting Snooker Badminton",
-  "options": {},
-  "answer": null,
+  "question": "Pankaj Adwani is related to which game?",
+  "options": {
+   "A": "Tennis",
+   "B": "Shooting",
+   "C": "Snooker",
+   "D": "Badminton"
+  },
+  "answer": "C",
   "answer_text": null,
   "answer_note": null,
-  "answer_source": null,
+  "answer_source": "ai_answer",
   "has_visual": false,
   "text_source": "ocr",
   "page": 1,
@@ -48,11 +56,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete"
+   "reocr"
   ],
-  "images": [
-   "images/Gauhati-High-Court-JAA-2014-Paper/q002.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -120,12 +126,17 @@
   "paper": "Paper",
   "q_no": 5,
   "context": null,
-  "question": "Which Mughal Ruler was a known Shayar (Urdu poet)? )Aurangzeb",
-  "options": {},
-  "answer": null,
+  "question": "Which Mughal Ruler was a known Shayar (Urdu poet)?",
+  "options": {
+   "A": "Bahadur Shah Jafar",
+   "B": "Shahjahan",
+   "C": "Jahangir",
+   "D": "Aurangzeb"
+  },
+  "answer": "A",
   "answer_text": null,
   "answer_note": null,
-  "answer_source": null,
+  "answer_source": "ai_answer",
   "has_visual": false,
   "text_source": "ocr",
   "page": 1,
@@ -134,11 +145,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete"
+   "reocr"
   ],
-  "images": [
-   "images/Gauhati-High-Court-JAA-2014-Paper/q005.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -148,12 +157,17 @@
   "paper": "Paper",
   "q_no": 6,
   "context": null,
-  "question": "Which one of the following Books is written by Vikram Seth? AThe Kite Runner The White Tiger A Suitable BoyShame",
-  "options": {},
-  "answer": null,
+  "question": "Which one of the following Books is written by Vikram Seth?",
+  "options": {
+   "A": "The Kite Runner",
+   "B": "The White Tiger",
+   "C": "A Suitable Boy",
+   "D": "Shame"
+  },
+  "answer": "C",
   "answer_text": null,
   "answer_note": null,
-  "answer_source": null,
+  "answer_source": "ai_answer",
   "has_visual": false,
   "text_source": "ocr",
   "page": 1,
@@ -162,11 +176,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete"
+   "reocr"
   ],
-  "images": [
-   "images/Gauhati-High-Court-JAA-2014-Paper/q006.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -176,12 +188,12 @@
   "paper": "Paper",
   "q_no": 7,
   "context": null,
-  "question": "Which term is NOT associated with the sport-Cricket?\nMid-on\tSlip\t)Third\tman\tCenter-forward\n8. Which City has the Mono-Rail transport facility?\nMumbai\tDelhi\tPatna\tBangalore\n9. Devyani Khobragade was recently in news, she is ---",
+  "question": "Which term is NOT associated with the sport-Cricket?",
   "options": {
-   "A": "An Actress",
-   "B": "A Badminton Champion",
-   "C": "Deputy Consul General 10. First sports person to be awarded Bharat Sourav Ganguli Page Test ALL ONE SUBSCRIPTION 70,000+ Personalised Mock Tests Report 600+ Previous Exam Covered Z IBPS MDIAN RA ATTEMPT",
-   "D": "A Police Officer Ratna is ---- 1 of 14 Prime EXAMS, Unlimited Card Re-Attempt Year 500% Papers Refund NABARD igikish FREE MOCK NOW"
+   "A": "Mid-on",
+   "B": "Slip",
+   "C": "Third man",
+   "D": "Center-forward"
   },
   "answer": "D",
   "answer_text": null,
@@ -195,11 +207,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "possibly_merged"
+   "reocr"
   ],
-  "images": [
-   "images/Gauhati-High-Court-JAA-2014-Paper/q007.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -209,12 +219,17 @@
   "paper": "Paper",
   "q_no": 8,
   "context": null,
-  "question": "Which City has the Mono-Rail transport facility? Mumbai Delhi Patna Bangalore",
-  "options": {},
-  "answer": null,
+  "question": "Which City has the Mono-Rail transport facility?",
+  "options": {
+   "A": "Mumbai",
+   "B": "Delhi",
+   "C": "Patna",
+   "D": "Bangalore"
+  },
+  "answer": "A",
   "answer_text": null,
   "answer_note": null,
-  "answer_source": null,
+  "answer_source": "ai_answer",
   "has_visual": false,
   "text_source": "ocr",
   "page": 1,
@@ -223,11 +238,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete"
+   "reocr"
   ],
-  "images": [
-   "images/Gauhati-High-Court-JAA-2014-Paper/q008.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -266,12 +279,17 @@
   "paper": "Paper",
   "q_no": 10,
   "context": null,
-  "question": "First sports person to be awarded Bharat Ratna is ---- Sourav Ganguli Page 1 of 14 Test Prime ALL EXAMS, ONE SUBSCRIPTION\n70,000+ Personalised Unlimited Mock Tests Report Card Re-Attempt 600+ Previous Year 500% Exam Covered Papers Refund\nZ IBPS NABARD\nMDIAN RA igikish\nATTEMPT FREE MOCK NOW",
-  "options": {},
-  "answer": null,
+  "question": "First sports person to be awarded Bharat Ratna is ----",
+  "options": {
+   "A": "Sourav Ganguli",
+   "B": "Dhyanchand",
+   "C": "Bichung Bhootiya",
+   "D": "Sachin Tendulkar"
+  },
+  "answer": "D",
   "answer_text": null,
   "answer_note": null,
-  "answer_source": null,
+  "answer_source": "ai_answer",
   "has_visual": false,
   "text_source": "ocr",
   "page": 1,
@@ -280,12 +298,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete"
+   "reocr"
   ],
-  "images": [
-   "images/Gauhati-High-Court-JAA-2014-Paper/q010.webp",
-   "images/Gauhati-High-Court-JAA-2014-Paper/q010-1.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -353,12 +368,17 @@
   "paper": "Paper",
   "q_no": 13,
   "context": null,
-  "question": "\"Earth Hour Day\", an energy saving initiative, is celebrated on....\nA) January 2 : March 8 April 1 March 29",
-  "options": {},
-  "answer": null,
+  "question": "'Earth Hour Day', an energy saving initiative, is celebrated on....",
+  "options": {
+   "A": "January 2",
+   "B": "March 8",
+   "C": "April 1",
+   "D": "March 29"
+  },
+  "answer": "D",
   "answer_text": null,
   "answer_note": null,
-  "answer_source": null,
+  "answer_source": "ai_answer",
   "has_visual": false,
   "text_source": "ocr",
   "page": 3,
@@ -367,11 +387,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete"
+   "reocr"
   ],
-  "images": [
-   "images/Gauhati-High-Court-JAA-2014-Paper/q013.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -381,12 +399,17 @@
   "paper": "Paper",
   "q_no": 14,
   "context": null,
-  "question": "ICC World T-20 Cup 2014 is being held in\nA) Sri Lanka South AfricaBangladesh India",
-  "options": {},
-  "answer": null,
+  "question": "ICC World T-20 Cup 2014 is being held in",
+  "options": {
+   "A": "Sri Lanka",
+   "B": "South Africa",
+   "C": "Bangladesh",
+   "D": "India"
+  },
+  "answer": "C",
   "answer_text": null,
   "answer_note": null,
-  "answer_source": null,
+  "answer_source": "ai_answer",
   "has_visual": false,
   "text_source": "ocr",
   "page": 3,
@@ -395,11 +418,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete"
+   "reocr"
   ],
-  "images": [
-   "images/Gauhati-High-Court-JAA-2014-Paper/q014.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -409,12 +430,17 @@
   "paper": "Paper",
   "q_no": 15,
   "context": null,
-  "question": "IC chips used in computers are usually made of\nA)Lead : Silicon C) Chromium Gold",
-  "options": {},
-  "answer": null,
+  "question": "IC chips used in computers are usually made of",
+  "options": {
+   "A": "Lead",
+   "B": "Silicon",
+   "C": "Chromium",
+   "D": "Gold"
+  },
+  "answer": "B",
   "answer_text": null,
   "answer_note": null,
-  "answer_source": null,
+  "answer_source": "ai_answer",
   "has_visual": false,
   "text_source": "ocr",
   "page": 3,
@@ -423,11 +449,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete"
+   "reocr"
   ],
-  "images": [
-   "images/Gauhati-High-Court-JAA-2014-Paper/q015.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -465,12 +489,17 @@
   "paper": "Paper",
   "q_no": 17,
   "context": null,
-  "question": "Grand Prix- F1 Champion, who met with an accident at a Ski Resort, is ..\nA) Michael Schumacher B) Sabastian Vettal C) Lee Chong Powell",
-  "options": {},
-  "answer": null,
+  "question": "Grand Prix- F1 Champion, who met with an accident at a Ski Resort, is ........",
+  "options": {
+   "A": "Michael Schumacher",
+   "B": "Sabastian Vettal",
+   "C": "Lee Chong",
+   "D": "Powell"
+  },
+  "answer": "A",
   "answer_text": null,
   "answer_note": null,
-  "answer_source": null,
+  "answer_source": "ai_answer",
   "has_visual": false,
   "text_source": "ocr",
   "page": 3,
@@ -479,11 +508,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete"
+   "reocr"
   ],
-  "images": [
-   "images/Gauhati-High-Court-JAA-2014-Paper/q017.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -524,12 +551,17 @@
   "paper": "Paper",
   "q_no": 19,
   "context": null,
-  "question": "The first Nuclear Powered Submarine of India is INS Trishul INS Arihant INS Virat INS Shatrunashak",
-  "options": {},
-  "answer": null,
+  "question": "The first Nuclear Powered Submarine of India is",
+  "options": {
+   "A": "INS Trishul",
+   "B": "INS Arihant",
+   "C": "INS Virat",
+   "D": "INS Shatrunashak"
+  },
+  "answer": "B",
   "answer_text": null,
   "answer_note": null,
-  "answer_source": null,
+  "answer_source": "ai_answer",
   "has_visual": false,
   "text_source": "ocr",
   "page": 3,
@@ -538,11 +570,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete"
+   "reocr"
   ],
-  "images": [
-   "images/Gauhati-High-Court-JAA-2014-Paper/q019.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -552,12 +582,17 @@
   "paper": "Paper",
   "q_no": 20,
   "context": null,
-  "question": "Who, also known as \"Madiba\" in South Africa, died in 2013?\nA) Nelson Mandela B) Hansi Cronje C) John Mandibar D Julius Nyarare",
-  "options": {},
-  "answer": null,
+  "question": "Who, also known as \"Madiba\" in South Africa, died in 2013?",
+  "options": {
+   "A": "Nelson Mandela",
+   "B": "Hansi Cronje",
+   "C": "John Mandibar",
+   "D": "Julius Nyarare"
+  },
+  "answer": "A",
   "answer_text": null,
   "answer_note": null,
-  "answer_source": null,
+  "answer_source": "ai_answer",
   "has_visual": false,
   "text_source": "ocr",
   "page": 3,
@@ -566,11 +601,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete"
+   "reocr"
   ],
-  "images": [
-   "images/Gauhati-High-Court-JAA-2014-Paper/q020.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -580,12 +613,17 @@
   "paper": "Paper",
   "q_no": 21,
   "context": null,
-  "question": "Who is the director of the film \"Life of Pi\"? A Gil Netter Ang Lee David WomarkAnita Nayar",
-  "options": {},
-  "answer": null,
+  "question": "Who is the director of the film \"Life of Pi\"?",
+  "options": {
+   "A": "Gil Netter",
+   "B": "Ang Lee",
+   "C": "David Womark",
+   "D": "Anita Nayar"
+  },
+  "answer": "B",
   "answer_text": null,
   "answer_note": null,
-  "answer_source": null,
+  "answer_source": "ai_answer",
   "has_visual": false,
   "text_source": "ocr",
   "page": 3,
@@ -594,11 +632,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete"
+   "reocr"
   ],
-  "images": [
-   "images/Gauhati-High-Court-JAA-2014-Paper/q021.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -608,12 +644,17 @@
   "paper": "Paper",
   "q_no": 22,
   "context": null,
-  "question": "Name the Mars Rover of NASA. Era Curiosity Discovery Challenger Page 2 of 14",
-  "options": {},
-  "answer": null,
+  "question": "Name the Mars Rover of NASA.",
+  "options": {
+   "A": "Era",
+   "B": "Curiosity",
+   "C": "Discovery",
+   "D": "Challenger"
+  },
+  "answer": "B",
   "answer_text": null,
   "answer_note": null,
-  "answer_source": null,
+  "answer_source": "ai_answer",
   "has_visual": false,
   "text_source": "ocr",
   "page": 3,
@@ -622,11 +663,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete"
+   "reocr"
   ],
-  "images": [
-   "images/Gauhati-High-Court-JAA-2014-Paper/q022.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -664,12 +703,17 @@
   "paper": "Paper",
   "q_no": 24,
   "context": null,
-  "question": "Kapilavastu Relics (fragment of Lord Buddha's bone), for the second time in 114 years, recently travelled from India to : China Sri Lanka Myanmar Japan",
-  "options": {},
-  "answer": null,
+  "question": "Kapilavastu Relics (fragment of Lord Buddha's bone), for the second time in 114 years, recently travelled from India to :",
+  "options": {
+   "A": "China",
+   "B": "Sri Lanka",
+   "C": "Myanmar",
+   "D": "Japan"
+  },
+  "answer": "B",
   "answer_text": null,
   "answer_note": null,
-  "answer_source": null,
+  "answer_source": "ai_answer",
   "has_visual": false,
   "text_source": "ocr",
   "page": 4,
@@ -678,11 +722,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete"
+   "reocr"
   ],
-  "images": [
-   "images/Gauhati-High-Court-JAA-2014-Paper/q024.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -721,12 +763,17 @@
   "paper": "Paper",
   "q_no": 26,
   "context": null,
-  "question": "\"Vishwaroopam\" is a 2013 Tamil spy thriller film written, directed and co- produced by ..... who also enacts the lead role- A Prakash Raj Rajni Kant Kamal Haasan Chiranveevi",
-  "options": {},
-  "answer": null,
+  "question": "\"Vishwaroopam\" is a 2013 Tamil spy thriller film written, directed and co- produced by .........................., who also enacts the lead role-",
+  "options": {
+   "A": "Prakash Raj",
+   "B": "Rajni Kant",
+   "C": "Kamal Haasan",
+   "D": "Chiranveevi"
+  },
+  "answer": "C",
   "answer_text": null,
   "answer_note": null,
-  "answer_source": null,
+  "answer_source": "ai_answer",
   "has_visual": false,
   "text_source": "ocr",
   "page": 4,
@@ -735,11 +782,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete"
+   "reocr"
   ],
-  "images": [
-   "images/Gauhati-High-Court-JAA-2014-Paper/q026.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -749,12 +794,17 @@
   "paper": "Paper",
   "q_no": 27,
   "context": null,
-  "question": "The first person to set foot on the Moon on July 20, 1969 and who died on August 25, 2012 was: ANevil Armstrong BNeil Armstrong Gagan Narang Michael Phelps",
-  "options": {},
-  "answer": null,
+  "question": "The first person to set foot on the Moon on July 20, 1969 and who died on August 25, 2012 was:",
+  "options": {
+   "A": "Nevil Armstrong",
+   "B": "Neil Armstrong",
+   "C": "Gagan Narang",
+   "D": "Michael Phelps"
+  },
+  "answer": "B",
   "answer_text": null,
   "answer_note": null,
-  "answer_source": null,
+  "answer_source": "ai_answer",
   "has_visual": false,
   "text_source": "ocr",
   "page": 4,
@@ -763,11 +813,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete"
+   "reocr"
   ],
-  "images": [
-   "images/Gauhati-High-Court-JAA-2014-Paper/q027.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -806,12 +854,17 @@
   "paper": "Paper",
   "q_no": 29,
   "context": null,
-  "question": "Sunita William spent.....days in space. 10 365 195 400",
-  "options": {},
-  "answer": null,
+  "question": "Sunita William spent.........days in space.",
+  "options": {
+   "A": "10",
+   "B": "365",
+   "C": "195",
+   "D": "400"
+  },
+  "answer": "C",
   "answer_text": null,
   "answer_note": null,
-  "answer_source": null,
+  "answer_source": "ai_answer",
   "has_visual": false,
   "text_source": "ocr",
   "page": 4,
@@ -820,11 +873,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete"
+   "reocr"
   ],
-  "images": [
-   "images/Gauhati-High-Court-JAA-2014-Paper/q029.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -834,12 +885,17 @@
   "paper": "Paper",
   "q_no": 30,
   "context": null,
-  "question": "World heritage committee declared which natural site in India as a World Heritage ite in July, 2012?\nA) The Nilgiris ) TheAravaliRangesC) Western Ghats Eastern Ghats",
-  "options": {},
-  "answer": null,
+  "question": "World heritage committee declared which natural site in India as a World Heritage site in July, 2012?",
+  "options": {
+   "A": "The Nilgiris",
+   "B": "The Aravali Ranges",
+   "C": "Western Ghats",
+   "D": "Eastern Ghats"
+  },
+  "answer": "C",
   "answer_text": null,
   "answer_note": null,
-  "answer_source": null,
+  "answer_source": "ai_answer",
   "has_visual": false,
   "text_source": "ocr",
   "page": 4,
@@ -848,11 +904,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete"
+   "reocr"
   ],
-  "images": [
-   "images/Gauhati-High-Court-JAA-2014-Paper/q030.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -862,12 +916,17 @@
   "paper": "Paper",
   "q_no": 31,
   "context": null,
-  "question": "Finacle is banking solutions software which was awarded \"Core Banking Technology\" provider of the year, award in July 2012. Finacle is from which software company? Wipro TCS Infosys Cognizant",
-  "options": {},
-  "answer": null,
+  "question": "Finacle is banking solutions software which was awarded \"Core Banking Technology\" provider of the year, award in July 2012. Finacle is from which software company?",
+  "options": {
+   "A": "Wipro",
+   "B": "TCS",
+   "C": "Infosys",
+   "D": "Cognizant"
+  },
+  "answer": "C",
   "answer_text": null,
   "answer_note": null,
-  "answer_source": null,
+  "answer_source": "ai_answer",
   "has_visual": false,
   "text_source": "ocr",
   "page": 4,
@@ -876,11 +935,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete"
+   "reocr"
   ],
-  "images": [
-   "images/Gauhati-High-Court-JAA-2014-Paper/q031.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -890,12 +947,17 @@
   "paper": "Paper",
   "q_no": 32,
   "context": null,
-  "question": "In which city was Osama Bin Laden killed in May 2011?\nA) Islamabad Abbottabad : )Faisalabad Peshawar",
-  "options": {},
-  "answer": null,
+  "question": "In which city was Osama Bin Laden killed in May 2011?",
+  "options": {
+   "A": "Islamabad",
+   "B": "Abbottabad",
+   "C": "Faisalabad",
+   "D": "Peshawar"
+  },
+  "answer": "B",
   "answer_text": null,
   "answer_note": null,
-  "answer_source": null,
+  "answer_source": "ai_answer",
   "has_visual": false,
   "text_source": "ocr",
   "page": 4,
@@ -904,11 +966,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete"
+   "reocr"
   ],
-  "images": [
-   "images/Gauhati-High-Court-JAA-2014-Paper/q032.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -918,12 +978,17 @@
   "paper": "Paper",
   "q_no": 33,
   "context": null,
-  "question": "Name the fair of Rajasthan that is famous for its camel trading event ) Maru mela Pushkar Mela ) Suraj Kund Mela Sonepur Mela",
-  "options": {},
-  "answer": null,
+  "question": "Name the fair of Rajasthan that is famous for its camel trading event",
+  "options": {
+   "A": "Maru mela",
+   "B": "Pushkar Mela",
+   "C": "Suraj Kund Mela",
+   "D": "Sonepur Mela"
+  },
+  "answer": "B",
   "answer_text": null,
   "answer_note": null,
-  "answer_source": null,
+  "answer_source": "ai_answer",
   "has_visual": false,
   "text_source": "ocr",
   "page": 4,
@@ -932,11 +997,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete"
+   "reocr"
   ],
-  "images": [
-   "images/Gauhati-High-Court-JAA-2014-Paper/q033.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -946,12 +1009,17 @@
   "paper": "Paper",
   "q_no": 34,
   "context": null,
-  "question": "The famour Akshrdham temple is situated in the city of -\nA) Jamnagar Gandhinagar )Jammu : Madurai Page 3 of 14",
-  "options": {},
-  "answer": null,
+  "question": "The famour Akshrdham temple is situated in the city of -",
+  "options": {
+   "A": "Jamnagar",
+   "B": "Gandhinagar",
+   "C": "Jammu",
+   "D": "Madurai"
+  },
+  "answer": "B",
   "answer_text": null,
   "answer_note": null,
-  "answer_source": null,
+  "answer_source": "ai_answer",
   "has_visual": false,
   "text_source": "ocr",
   "page": 4,
@@ -960,11 +1028,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete"
+   "reocr"
   ],
-  "images": [
-   "images/Gauhati-High-Court-JAA-2014-Paper/q034.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -974,12 +1040,17 @@
   "paper": "Paper",
   "q_no": 35,
   "context": null,
-  "question": "Ms. Aung San Suj Kyi, democracy icon, has been released from 20 years of home arrest in ....\nA) North Korea Myanmar Serbia : China",
-  "options": {},
-  "answer": null,
+  "question": "Ms. Aung San Suj Kyi, democracy icon, has been released from 20 years of home arrest in ......",
+  "options": {
+   "A": "North Korea",
+   "B": "Myanmar",
+   "C": "Serbia",
+   "D": "China"
+  },
+  "answer": "B",
   "answer_text": null,
   "answer_note": null,
-  "answer_source": null,
+  "answer_source": "ai_answer",
   "has_visual": false,
   "text_source": "ocr",
   "page": 5,
@@ -988,11 +1059,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete"
+   "reocr"
   ],
-  "images": [
-   "images/Gauhati-High-Court-JAA-2014-Paper/q035.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -1002,12 +1071,17 @@
   "paper": "Paper",
   "q_no": 36,
   "context": null,
-  "question": "The recent controversy between India and China is related to: Arabian Sea South China Sea C) Bay of Bengal D) Middle-East region",
-  "options": {},
-  "answer": null,
+  "question": "The recent controversy between India and China is related to:",
+  "options": {
+   "A": "Arabian Sea",
+   "B": "South China Sea",
+   "C": "Bay of Bengal",
+   "D": "Middle-East region"
+  },
+  "answer": "B",
   "answer_text": null,
   "answer_note": null,
-  "answer_source": null,
+  "answer_source": "ai_answer",
   "has_visual": false,
   "text_source": "ocr",
   "page": 5,
@@ -1016,11 +1090,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete"
+   "reocr"
   ],
-  "images": [
-   "images/Gauhati-High-Court-JAA-2014-Paper/q036.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -1030,12 +1102,17 @@
   "paper": "Paper",
   "q_no": 37,
   "context": null,
-  "question": "In which of the following states the Legislative Council has been dispensed with? Bihar Uttar Pradesh CWest Bengal Orissa",
-  "options": {},
-  "answer": null,
+  "question": "In which of the following states the Legislative Council has been dispensed with?",
+  "options": {
+   "A": "Bihar",
+   "B": "Uttar Pradesh",
+   "C": "West Bengal",
+   "D": "Orissa"
+  },
+  "answer": "D",
   "answer_text": null,
   "answer_note": null,
-  "answer_source": null,
+  "answer_source": "ai_answer",
   "has_visual": false,
   "text_source": "ocr",
   "page": 5,
@@ -1044,11 +1121,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete"
+   "reocr"
   ],
-  "images": [
-   "images/Gauhati-High-Court-JAA-2014-Paper/q037.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -1087,12 +1162,17 @@
   "paper": "Paper",
   "q_no": 39,
   "context": null,
-  "question": "Moller Manush, the film to win the \"Golden Peacock\" at the 41st International Film Festival of India was based on the life of which legendary 19th century folk singer and spiritual leader? Kabir Surjya Sen Kabir Suman Lalan Fakir",
-  "options": {},
-  "answer": null,
+  "question": "Moller Manush, the film to win the \"Golden Peacock\" at the 41st International Film Festival of India was based on the life of which legendary 19th century folk singer and spiritual leader?",
+  "options": {
+   "A": "Kabir",
+   "B": "Surjya Sen",
+   "C": "Kabir Suman",
+   "D": "Lalan Fakir"
+  },
+  "answer": "D",
   "answer_text": null,
   "answer_note": null,
-  "answer_source": null,
+  "answer_source": "ai_answer",
   "has_visual": false,
   "text_source": "ocr",
   "page": 5,
@@ -1101,11 +1181,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete"
+   "reocr"
   ],
-  "images": [
-   "images/Gauhati-High-Court-JAA-2014-Paper/q039.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -1179,12 +1257,17 @@
   "paper": "Paper",
   "q_no": 43,
   "context": null,
-  "question": "Which Gharana of classical singing did Late Pandit Bhimsen Joshi belong to?\nA) Ohrupad : Maihar : Kirana Etawah",
-  "options": {},
-  "answer": null,
+  "question": "Which Gharana of classical singing did Late Pandit Bhimsen Joshi belong to?",
+  "options": {
+   "A": "Ohrupad",
+   "B": "Maihar",
+   "C": "Kirana",
+   "D": "Etawah"
+  },
+  "answer": "C",
   "answer_text": null,
   "answer_note": null,
-  "answer_source": null,
+  "answer_source": "ai_answer",
   "has_visual": false,
   "text_source": "ocr",
   "page": 5,
@@ -1193,11 +1276,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete"
+   "reocr"
   ],
-  "images": [
-   "images/Gauhati-High-Court-JAA-2014-Paper/q043.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -1207,12 +1288,17 @@
   "paper": "Paper",
   "q_no": 44,
   "context": null,
-  "question": "14th March 2011 was the 80th Anniversary of the first Indian sound film (talkie), which movie was it? Jahan Ara Alam Ara NoorjehanTaj Mahal",
-  "options": {},
-  "answer": null,
+  "question": "14th March 2011 was the 80th Anniversary of the first Indian sound film (talkie), which movie was it?",
+  "options": {
+   "A": "Jahan Ara",
+   "B": "Alam Ara",
+   "C": "Noorjehan",
+   "D": "Taj Mahal"
+  },
+  "answer": "B",
   "answer_text": null,
   "answer_note": null,
-  "answer_source": null,
+  "answer_source": "ai_answer",
   "has_visual": false,
   "text_source": "ocr",
   "page": 5,
@@ -1221,11 +1307,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete"
+   "reocr"
   ],
-  "images": [
-   "images/Gauhati-High-Court-JAA-2014-Paper/q044.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -1235,8 +1319,13 @@
   "paper": "Paper",
   "q_no": 45,
   "context": null,
-  "question": "In which place in India the children get more evening time to play? Mumbai Bangalore Gauhati Kolkata",
-  "options": {},
+  "question": "In which place in India the children get more evening time to play?",
+  "options": {
+   "A": "Mumbai",
+   "B": "Bangalore",
+   "C": "Gauhati",
+   "D": "Kolkata"
+  },
   "answer": null,
   "answer_text": null,
   "answer_note": null,
@@ -1249,11 +1338,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete"
+   "reocr"
   ],
-  "images": [
-   "images/Gauhati-High-Court-JAA-2014-Paper/q045.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -1263,12 +1350,17 @@
   "paper": "Paper",
   "q_no": 46,
   "context": null,
-  "question": "With which of the following dance form are Madhvi Mudgal ,Indrani Rahman and Sonal Man Singh associated?\nA) Kathakali : Kathak : COddisi D)Bharat Natyam Page 4 of 14",
-  "options": {},
-  "answer": null,
+  "question": "With which of the following dance form are Madhvi Mudgal ,Indrani Rahman and Sonal Man Singh associated?",
+  "options": {
+   "A": "Kathakali",
+   "B": "Kathak",
+   "C": "Oddisi",
+   "D": "Bharat Natyam"
+  },
+  "answer": "B",
   "answer_text": null,
   "answer_note": null,
-  "answer_source": null,
+  "answer_source": "ai_answer",
   "has_visual": false,
   "text_source": "ocr",
   "page": 5,
@@ -1277,11 +1369,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete"
+   "reocr"
   ],
-  "images": [
-   "images/Gauhati-High-Court-JAA-2014-Paper/q046.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -1291,8 +1381,13 @@
   "paper": "Paper",
   "q_no": 47,
   "context": null,
-  "question": "The oldest rock system is found in -\nA) Deccan Traps B) Cuddapah System C) Dravidian System D)Archaen System",
-  "options": {},
+  "question": "The oldest rock system is found in -",
+  "options": {
+   "A": "Deccan Traps",
+   "B": "Cuddapah System",
+   "C": "Dravidian System",
+   "D": "Archaen System"
+  },
   "answer": null,
   "answer_text": null,
   "answer_note": null,
@@ -1305,11 +1400,10 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete"
+   "options_incomplete",
+   "image_dropped_checked"
   ],
-  "images": [
-   "images/Gauhati-High-Court-JAA-2014-Paper/q047.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -1319,12 +1413,17 @@
   "paper": "Paper",
   "q_no": 48,
   "context": null,
-  "question": "Who has been recently appointed as captain of Indian Women Cricket Team? Harmanpreet Kaur Mithali Raj CPoonam Rout Archana Das",
-  "options": {},
-  "answer": null,
+  "question": "Who has been recently appointed as captain of Indian Women Cricket Team?",
+  "options": {
+   "A": "Harmanpreet Kaur",
+   "B": "Mithali Raj",
+   "C": "Poonam Rout",
+   "D": "Archana Das"
+  },
+  "answer": "B",
   "answer_text": null,
   "answer_note": null,
-  "answer_source": null,
+  "answer_source": "ai_answer",
   "has_visual": false,
   "text_source": "ocr",
   "page": 6,
@@ -1333,11 +1432,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete"
+   "reocr"
   ],
-  "images": [
-   "images/Gauhati-High-Court-JAA-2014-Paper/q048.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -1347,12 +1444,17 @@
   "paper": "Paper",
   "q_no": 49,
   "context": null,
-  "question": "On 2nd October, 1959, \"Panchayati Raj\" introduced in India at which of the following places-\nA) Nagore, Rajasthan : Rajmundri, Andhra Pradesh CSitamarhi, Bihar Pune, Maharashtra",
-  "options": {},
-  "answer": null,
+  "question": "On 2nd October, 1959, \"Panchayati Raj\" introduced in India at which of the following places-",
+  "options": {
+   "A": "Nagore, Rajasthan",
+   "B": "Rajmundri, Andhra Pradesh",
+   "C": "Sitamarhi, Bihar",
+   "D": "Pune, Maharashtra"
+  },
+  "answer": "A",
   "answer_text": null,
   "answer_note": null,
-  "answer_source": null,
+  "answer_source": "ai_answer",
   "has_visual": false,
   "text_source": "ocr",
   "page": 6,
@@ -1361,11 +1463,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete"
+   "reocr"
   ],
-  "images": [
-   "images/Gauhati-High-Court-JAA-2014-Paper/q049.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -1375,12 +1475,17 @@
   "paper": "Paper",
   "q_no": 50,
   "context": null,
-  "question": "The cause of Tuberculosis is- Virus Bacteria Fungus Protozoan",
-  "options": {},
-  "answer": null,
+  "question": "The cause of Tuberculosis is-",
+  "options": {
+   "A": "Virus",
+   "B": "Bacteria",
+   "C": "Fungus",
+   "D": "Protozoan"
+  },
+  "answer": "B",
   "answer_text": null,
   "answer_note": null,
-  "answer_source": null,
+  "answer_source": "ai_answer",
   "has_visual": false,
   "text_source": "ocr",
   "page": 6,
@@ -1389,11 +1494,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete"
+   "reocr"
   ],
-  "images": [
-   "images/Gauhati-High-Court-JAA-2014-Paper/q050.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -1434,12 +1537,17 @@
   "paper": "Paper",
   "q_no": 52,
   "context": null,
-  "question": "Snake bite firstly affects which part of body\nA) Nervous system Brain : C) Blood circulation D) Lungs",
-  "options": {},
-  "answer": null,
+  "question": "Snake bite firstly affects which part of body",
+  "options": {
+   "A": "Nervous system",
+   "B": "Brain",
+   "C": "Blood circulation",
+   "D": "Lungs"
+  },
+  "answer": "A",
   "answer_text": null,
   "answer_note": null,
-  "answer_source": null,
+  "answer_source": "ai_answer",
   "has_visual": false,
   "text_source": "ocr",
   "page": 6,
@@ -1448,11 +1556,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete"
+   "reocr"
   ],
-  "images": [
-   "images/Gauhati-High-Court-JAA-2014-Paper/q052.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -1462,12 +1568,17 @@
   "paper": "Paper",
   "q_no": 53,
   "context": null,
-  "question": "Insulin is secreted by-\nA) Spleen : Gonads : C) Liver : Pancreas",
-  "options": {},
-  "answer": null,
+  "question": "Insulin is secreted by-",
+  "options": {
+   "A": "Spleen",
+   "B": "Gonads",
+   "C": "Liver",
+   "D": "Pancreas"
+  },
+  "answer": "D",
   "answer_text": null,
   "answer_note": null,
-  "answer_source": null,
+  "answer_source": "ai_answer",
   "has_visual": false,
   "text_source": "ocr",
   "page": 6,
@@ -1476,11 +1587,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete"
+   "reocr"
   ],
-  "images": [
-   "images/Gauhati-High-Court-JAA-2014-Paper/q053.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -1518,12 +1627,17 @@
   "paper": "Paper",
   "q_no": 55,
   "context": null,
-  "question": "What kind of tax is Value added Tax Direct Indirect Optional",
-  "options": {},
-  "answer": null,
+  "question": "What kind of tax is Value added Tax",
+  "options": {
+   "A": "Direct",
+   "B": "Indirect",
+   "C": "Optional",
+   "D": "Both (B) and (C)"
+  },
+  "answer": "B",
   "answer_text": null,
   "answer_note": null,
-  "answer_source": null,
+  "answer_source": "ai_answer",
   "has_visual": false,
   "text_source": "ocr",
   "page": 6,
@@ -1532,11 +1646,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete"
+   "reocr"
   ],
-  "images": [
-   "images/Gauhati-High-Court-JAA-2014-Paper/q055.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -1546,12 +1658,17 @@
   "paper": "Paper",
   "q_no": 56,
   "context": null,
-  "question": "Bombay Stock Exchange Index is known as? A Dow Jones B NICCI S & P-Sensex NASDAQ",
-  "options": {},
-  "answer": null,
+  "question": "Bombay Stock Exchange Index is known as?",
+  "options": {
+   "A": "Dow Jones",
+   "B": "NICCI",
+   "C": "S & P-Sensex",
+   "D": "NASDAQ"
+  },
+  "answer": "C",
   "answer_text": null,
   "answer_note": null,
-  "answer_source": null,
+  "answer_source": "ai_answer",
   "has_visual": false,
   "text_source": "ocr",
   "page": 6,
@@ -1560,11 +1677,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete"
+   "reocr"
   ],
-  "images": [
-   "images/Gauhati-High-Court-JAA-2014-Paper/q056.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -1574,12 +1689,17 @@
   "paper": "Paper",
   "q_no": 57,
   "context": null,
-  "question": "Under the Constitution of India, who is the guardian of fundamental Rights? Parliament B President Judiciary Cabinet",
-  "options": {},
-  "answer": null,
+  "question": "Under the Constitution of India, who is the guardian of fundamental Rights?",
+  "options": {
+   "A": "Parliament",
+   "B": "President",
+   "C": "Judiciary",
+   "D": "Cabinet"
+  },
+  "answer": "C",
   "answer_text": null,
   "answer_note": null,
-  "answer_source": null,
+  "answer_source": "ai_answer",
   "has_visual": false,
   "text_source": "ocr",
   "page": 6,
@@ -1588,11 +1708,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete"
+   "reocr"
   ],
-  "images": [
-   "images/Gauhati-High-Court-JAA-2014-Paper/q057.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -1602,12 +1720,17 @@
   "paper": "Paper",
   "q_no": 58,
   "context": null,
-  "question": "Which body in India does the regulation of Insurance Sector?\nA) D.F.H.I : C.I.I. : SEBI : I.R.D.A",
-  "options": {},
-  "answer": null,
+  "question": "Which body in India does the regulation of Insurance Sector?",
+  "options": {
+   "A": "D.F.H.I",
+   "B": "C.I.I.",
+   "C": "SEBI",
+   "D": "I.R.D.A"
+  },
+  "answer": "D",
   "answer_text": null,
   "answer_note": null,
-  "answer_source": null,
+  "answer_source": "ai_answer",
   "has_visual": false,
   "text_source": "ocr",
   "page": 6,
@@ -1616,11 +1739,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete"
+   "reocr"
   ],
-  "images": [
-   "images/Gauhati-High-Court-JAA-2014-Paper/q058.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -1659,8 +1780,13 @@
   "paper": "Paper",
   "q_no": 61,
   "context": null,
-  "question": "The recently released film 'Kai Po Che' is based on the novel-\nA)Lashkar B) The Loving Doll C) Two States D) The 3 Mistakes of My Life",
-  "options": {},
+  "question": "The recently released film 'Kai Po Che' is based on the novel-",
+  "options": {
+   "A": "Lashkar",
+   "B": "The Loving Doll",
+   "C": "Two States",
+   "D": "The 3 Mistakes of My Life"
+  },
   "answer": null,
   "answer_text": null,
   "answer_note": null,
@@ -1673,11 +1799,10 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete"
+   "options_incomplete",
+   "image_dropped_checked"
   ],
-  "images": [
-   "images/Gauhati-High-Court-JAA-2014-Paper/q061.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -1716,12 +1841,17 @@
   "paper": "Paper",
   "q_no": 63,
   "context": null,
-  "question": "Acid rain is due to air pollution by-\nA) Carbon dioxide : Carbon monoxide Methane\nD) Nitous oxide and Sulphur dioxide",
-  "options": {},
-  "answer": null,
+  "question": "Acid rain is due to air pollution by-",
+  "options": {
+   "A": "Carbon dioxide",
+   "B": "Carbon monoxide",
+   "C": "Methane",
+   "D": "Nitous oxide and Sulphur dioxide"
+  },
+  "answer": "D",
   "answer_text": null,
   "answer_note": null,
-  "answer_source": null,
+  "answer_source": "ai_answer",
   "has_visual": false,
   "text_source": "ocr",
   "page": 7,
@@ -1730,11 +1860,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete"
+   "reocr"
   ],
-  "images": [
-   "images/Gauhati-High-Court-JAA-2014-Paper/q063.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -1744,12 +1872,17 @@
   "paper": "Paper",
   "q_no": 64,
   "context": null,
-  "question": "The Chinese writers mention India by the name of-\nA) Fo-Kwo-ki Yin-tu : Si-Yu-Ki Sikia-Pono",
-  "options": {},
-  "answer": null,
+  "question": "The Chinese writers mention India by the name of-",
+  "options": {
+   "A": "Fo-Kwo-ki",
+   "B": "Yin-tu",
+   "C": "Si-Yu-Ki",
+   "D": "Sikia-Pono"
+  },
+  "answer": "B",
   "answer_text": null,
   "answer_note": null,
-  "answer_source": null,
+  "answer_source": "ai_answer",
   "has_visual": false,
   "text_source": "ocr",
   "page": 7,
@@ -1758,11 +1891,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete"
+   "reocr"
   ],
-  "images": [
-   "images/Gauhati-High-Court-JAA-2014-Paper/q064.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -1772,12 +1903,17 @@
   "paper": "Paper",
   "q_no": 65,
   "context": null,
-  "question": "The earliest occurrence of the mantra famous as Gayatri Mantra is found in the following text- A Bhagwad Gita Aharv eCRig Va Manusmriti",
-  "options": {},
-  "answer": null,
+  "question": "The earliest occurrence of the mantra famous as Gayatri Mantra is found in the following text-",
+  "options": {
+   "A": "Bhagwad Gita",
+   "B": "Atharva Veda",
+   "C": "Rig Veda",
+   "D": "Manusmriti"
+  },
+  "answer": "C",
   "answer_text": null,
   "answer_note": null,
-  "answer_source": null,
+  "answer_source": "ai_answer",
   "has_visual": false,
   "text_source": "ocr",
   "page": 7,
@@ -1786,11 +1922,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete"
+   "reocr"
   ],
-  "images": [
-   "images/Gauhati-High-Court-JAA-2014-Paper/q065.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -1800,12 +1934,17 @@
   "paper": "Paper",
   "q_no": 66,
   "context": null,
-  "question": "The 'Secretariat Building' of which State is known as 'Writer's Building? Assam West Bengal C) Maharashtra ) Karnataka",
-  "options": {},
-  "answer": null,
+  "question": "The 'Secretariat Building' of which State is known as 'Writer's Building'?",
+  "options": {
+   "A": "Assam",
+   "B": "West Bengal",
+   "C": "Maharashtra",
+   "D": "Karnataka"
+  },
+  "answer": "B",
   "answer_text": null,
   "answer_note": null,
-  "answer_source": null,
+  "answer_source": "ai_answer",
   "has_visual": false,
   "text_source": "ocr",
   "page": 7,
@@ -1814,11 +1953,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete"
+   "reocr"
   ],
-  "images": [
-   "images/Gauhati-High-Court-JAA-2014-Paper/q066.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -1857,12 +1994,17 @@
   "paper": "Paper",
   "q_no": 69,
   "context": null,
-  "question": "'Wings of fire' is a book authored by- Atal Behari Vajpayee Amit Chaudhary APJ Abdul Kalam Bharat Karnad",
-  "options": {},
-  "answer": null,
+  "question": "'Wings of fire' is a book authored by-",
+  "options": {
+   "A": "Atal Behari Vajpayee",
+   "B": "Amit Chaudhary",
+   "C": "APJ Abdul Kalam",
+   "D": "Bharat Karnad"
+  },
+  "answer": "C",
   "answer_text": null,
   "answer_note": null,
-  "answer_source": null,
+  "answer_source": "ai_answer",
   "has_visual": false,
   "text_source": "ocr",
   "page": 7,
@@ -1871,11 +2013,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete"
+   "reocr"
   ],
-  "images": [
-   "images/Gauhati-High-Court-JAA-2014-Paper/q069.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -1916,12 +2056,17 @@
   "paper": "Paper",
   "q_no": 71,
   "context": null,
-  "question": "The Chemical name of Laughing gas is?\nA) Nitrogen : Nitrous Oxide e C) Nitric Oxide D) Sulphur di Oxide",
-  "options": {},
-  "answer": null,
+  "question": "The Chemical name of Laughing gas is?",
+  "options": {
+   "A": "Nitrogen",
+   "B": "Nitrous Oxide",
+   "C": "Nitric Oxide",
+   "D": "Sulphur di Oxide"
+  },
+  "answer": "B",
   "answer_text": null,
   "answer_note": null,
-  "answer_source": null,
+  "answer_source": "ai_answer",
   "has_visual": false,
   "text_source": "ocr",
   "page": 7,
@@ -1930,11 +2075,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete"
+   "reocr"
   ],
-  "images": [
-   "images/Gauhati-High-Court-JAA-2014-Paper/q071.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -1944,8 +2087,13 @@
   "paper": "Paper",
   "q_no": 72,
   "context": null,
-  "question": "Cream gets separated from milk when it is churned because of- Page 6 of 14 Lh2eppv Google Pl\nA) Gravitational Force B) Cohesive Force C) Centrifugal force D) Frictional force",
-  "options": {},
+  "question": "Cream gets separated from milk when it is churned because of- Page 6 of 14 Lh2eppv Google Pl",
+  "options": {
+   "A": "Gravitational Force",
+   "B": "Cohesive Force",
+   "C": "Centrifugal force",
+   "D": "Frictional force"
+  },
   "answer": null,
   "answer_text": null,
   "answer_note": null,
@@ -1958,12 +2106,10 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete"
+   "options_incomplete",
+   "image_dropped_checked"
   ],
-  "images": [
-   "images/Gauhati-High-Court-JAA-2014-Paper/q072.webp",
-   "images/Gauhati-High-Court-JAA-2014-Paper/q072-1.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -1973,12 +2119,17 @@
   "paper": "Paper",
   "q_no": 73,
   "context": null,
-  "question": "Newton is a unit of Work Energy Force Acceleration",
-  "options": {},
-  "answer": null,
+  "question": "Newton is a unit of",
+  "options": {
+   "A": "Work",
+   "B": "Energy",
+   "C": "Force",
+   "D": "Acceleration"
+  },
+  "answer": "C",
   "answer_text": null,
   "answer_note": null,
-  "answer_source": null,
+  "answer_source": "ai_answer",
   "has_visual": false,
   "text_source": "ocr",
   "page": 8,
@@ -1987,11 +2138,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete"
+   "reocr"
   ],
-  "images": [
-   "images/Gauhati-High-Court-JAA-2014-Paper/q073.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -2030,12 +2179,17 @@
   "paper": "Paper",
   "q_no": 75,
   "context": null,
-  "question": "Which enzyme can catalyze the conversion of glucose to ethanol? Zymase Omvertase Maltase Diastase",
-  "options": {},
-  "answer": null,
+  "question": "Which enzyme can catalyze the conversion of glucose to ethanol?",
+  "options": {
+   "A": "Zymase",
+   "B": "Omvertase",
+   "C": "Maltase",
+   "D": "Diastase"
+  },
+  "answer": "A",
   "answer_text": null,
   "answer_note": null,
-  "answer_source": null,
+  "answer_source": "ai_answer",
   "has_visual": false,
   "text_source": "ocr",
   "page": 8,
@@ -2044,11 +2198,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete"
+   "reocr"
   ],
-  "images": [
-   "images/Gauhati-High-Court-JAA-2014-Paper/q075.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -2058,12 +2210,17 @@
   "paper": "Paper",
   "q_no": 76,
   "context": null,
-  "question": "Who, a National Best Actor awardee, has played the lead role in the film, Paan Singh Tomar? Irrfan Khan Farhan Akhtar Vinay PathakDSalman Khan",
-  "options": {},
-  "answer": null,
+  "question": "Who, a National Best Actor awardee, has played the lead role in the film, Paan Singh Tomar?",
+  "options": {
+   "A": "Irrfan Khan",
+   "B": "Farhan Akhtar",
+   "C": "Vinay Pathak",
+   "D": "Salman Khan"
+  },
+  "answer": "A",
   "answer_text": null,
   "answer_note": null,
-  "answer_source": null,
+  "answer_source": "ai_answer",
   "has_visual": false,
   "text_source": "ocr",
   "page": 8,
@@ -2072,11 +2229,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete"
+   "reocr"
   ],
-  "images": [
-   "images/Gauhati-High-Court-JAA-2014-Paper/q076.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -2115,12 +2270,17 @@
   "paper": "Paper",
   "q_no": 78,
   "context": null,
-  "question": "Zubin Mehta's concert in 2013 was held in Kashmir Jharkhand Tamil Nadu Delhi",
-  "options": {},
-  "answer": null,
+  "question": "Zubin Mehta's concert in 2013 was held in",
+  "options": {
+   "A": "Kashmir",
+   "B": "Jharkhand",
+   "C": "Tamil Nadu",
+   "D": "Delhi"
+  },
+  "answer": "A",
   "answer_text": null,
   "answer_note": null,
-  "answer_source": null,
+  "answer_source": "ai_answer",
   "has_visual": false,
   "text_source": "ocr",
   "page": 8,
@@ -2129,11 +2289,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete"
+   "reocr"
   ],
-  "images": [
-   "images/Gauhati-High-Court-JAA-2014-Paper/q078.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -2143,8 +2301,13 @@
   "paper": "Paper",
   "q_no": 79,
   "context": null,
-  "question": "Who is the new Governor of the RBI?\nA) Manikant Patel B) Lord Meghnad Desai C) Raghuram Rajan D)Nirupama Rao",
-  "options": {},
+  "question": "Who is the new Governor of the RBI?",
+  "options": {
+   "A": "Manikant Patel",
+   "B": "Lord Meghnad Desai",
+   "C": "Raghuram Rajan",
+   "D": "Nirupama Rao"
+  },
   "answer": null,
   "answer_text": null,
   "answer_note": null,
@@ -2157,11 +2320,10 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete"
+   "options_incomplete",
+   "image_dropped_checked"
   ],
-  "images": [
-   "images/Gauhati-High-Court-JAA-2014-Paper/q079.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -2171,12 +2333,17 @@
   "paper": "Paper",
   "q_no": 80,
   "context": null,
-  "question": "The normal temperature of the human body is- 98 degree C",
-  "options": {},
-  "answer": null,
+  "question": "The normal temperature of the human body is-",
+  "options": {
+   "A": "37 degree C",
+   "B": "98 degree C",
+   "C": "367 degree C",
+   "D": "none of the above"
+  },
+  "answer": "A",
   "answer_text": null,
   "answer_note": null,
-  "answer_source": null,
+  "answer_source": "ai_answer",
   "has_visual": false,
   "text_source": "ocr",
   "page": 8,
@@ -2185,11 +2352,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete"
+   "reocr"
   ],
-  "images": [
-   "images/Gauhati-High-Court-JAA-2014-Paper/q080.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -2227,12 +2392,17 @@
   "paper": "Paper",
   "q_no": 82,
   "context": null,
-  "question": "Light-year is the unit of- Energy Intensity Age Distance",
-  "options": {},
-  "answer": null,
+  "question": "Light-year is the unit of-",
+  "options": {
+   "A": "Energy",
+   "B": "Intensity",
+   "C": "Age",
+   "D": "Distance"
+  },
+  "answer": "D",
   "answer_text": null,
   "answer_note": null,
-  "answer_source": null,
+  "answer_source": "ai_answer",
   "has_visual": false,
   "text_source": "ocr",
   "page": 8,
@@ -2241,11 +2411,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete"
+   "reocr"
   ],
-  "images": [
-   "images/Gauhati-High-Court-JAA-2014-Paper/q082.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -2508,12 +2676,17 @@
   "paper": "Paper",
   "q_no": 92,
   "context": null,
-  "question": "If 'sky' is called' 'sea', 'sea' is called 'water', 'water' is called 'air', 'air' is called 'cloud' and 'cloud' is called 'river' then what do we drink when thirsty? Sky Air Water",
-  "options": {},
-  "answer": null,
+  "question": "If 'sky' is called' 'sea', 'sea' is called 'water', 'water' is called 'air', 'air' is called 'cloud' and 'cloud' is called 'river' then what do we drink when thirsty?",
+  "options": {
+   "A": "Sky",
+   "B": "Air",
+   "C": "Water",
+   "D": "Sea"
+  },
+  "answer": "B",
   "answer_text": null,
   "answer_note": null,
-  "answer_source": null,
+  "answer_source": "ai_answer",
   "has_visual": false,
   "text_source": "ocr",
   "page": 9,
@@ -2522,11 +2695,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete"
+   "reocr"
   ],
-  "images": [
-   "images/Gauhati-High-Court-JAA-2014-Paper/q092.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -2904,12 +3075,17 @@
   "paper": "Paper",
   "q_no": 106,
   "context": null,
-  "question": "What is the profession of E? Page 9 of 14 Lh2eppv Go Play\nALawyer Doctor Engineer Can-not be determined",
-  "options": {},
-  "answer": null,
+  "question": "There is a group of six persons A,B,C,D,E and F in a family. They are Psychologist, Manager, Lawyer, Jeweller, Doctor and Engineer. The doctor is the grandfather of F who is a Psychologist. The manager D is married to A. C, the Jeweller, is married to the lawyer. B is the mother of F and E. There are two married couples in the family. What is the profession of E?",
+  "options": {
+   "A": "Lawyer",
+   "B": "Doctor",
+   "C": "Engineer",
+   "D": "Can-not be determined"
+  },
+  "answer": "C",
   "answer_text": null,
   "answer_note": null,
-  "answer_source": null,
+  "answer_source": "ai_answer",
   "has_visual": false,
   "text_source": "ocr",
   "page": 10,
@@ -2918,12 +3094,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete"
+   "reocr"
   ],
-  "images": [
-   "images/Gauhati-High-Court-JAA-2014-Paper/q106.webp",
-   "images/Gauhati-High-Court-JAA-2014-Paper/q106-1.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -3130,12 +3303,12 @@
   "paper": "Paper",
   "q_no": 115,
   "context": null,
-  "question": "While traveling by a crowded bus you notice that an old lady having a small child in lap is standing as there is no seat for her to sit. What would you do?\nA) Ask the conductor to make a seat available for the lady",
+  "question": "While traveling by a crowded bus you notice that an old lady having a small child in lap is standing as there is no seat for her to sit. What would you do?",
   "options": {
-   "A": "Ask the lady to sit where you are sitting",
-   "B": "Ask the lady not to travel by the crowded bus",
-   "C": "Ask someone to offer his seat to the lady Page 10 of 14",
-   "D": "DIRECTIONS- In each of the following FIVE questions, a word printed in capital letters precedes four optional words or phrases. From these four optional words or phrases, pick the one most nearly opposite in meaning to the capitalized word."
+   "A": "Ask the conductor to make a seat available for the lady",
+   "B": "Ask the lady to sit where you are sitting",
+   "C": "Ask the lady not to travel by the crowded bus",
+   "D": "Ask someone to offer his seat to the lady"
   },
   "answer": "B",
   "answer_text": null,
@@ -3149,12 +3322,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "possibly_merged"
+   "reocr"
   ],
-  "images": [
-   "images/Gauhati-High-Court-JAA-2014-Paper/q115.webp",
-   "images/Gauhati-High-Court-JAA-2014-Paper/q115-1.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -3164,12 +3334,17 @@
   "paper": "Paper",
   "q_no": 116,
   "context": null,
-  "question": "PROTOTYPE canvass repeat duplicate original",
-  "options": {},
-  "answer": null,
+  "question": "Pick the one most nearly opposite in meaning to the capitalized word: PROTOTYPE",
+  "options": {
+   "A": "canvass",
+   "B": "repeat",
+   "C": "duplicate",
+   "D": "original"
+  },
+  "answer": "D",
   "answer_text": null,
   "answer_note": null,
-  "answer_source": null,
+  "answer_source": "ai_answer",
   "has_visual": false,
   "text_source": "ocr",
   "page": 12,
@@ -3178,11 +3353,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete"
+   "reocr"
   ],
-  "images": [
-   "images/Gauhati-High-Court-JAA-2014-Paper/q116.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -3192,12 +3365,17 @@
   "paper": "Paper",
   "q_no": 117,
   "context": null,
-  "question": "SCARCITY\nA) decision desert : plethora : deficiency",
-  "options": {},
-  "answer": null,
+  "question": "Pick the one most nearly opposite in meaning to the capitalized word: SCARCITY",
+  "options": {
+   "A": "decision",
+   "B": "desert",
+   "C": "plethora",
+   "D": "deficiency"
+  },
+  "answer": "C",
   "answer_text": null,
   "answer_note": null,
-  "answer_source": null,
+  "answer_source": "ai_answer",
   "has_visual": false,
   "text_source": "ocr",
   "page": 12,
@@ -3206,11 +3384,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete"
+   "reocr"
   ],
-  "images": [
-   "images/Gauhati-High-Court-JAA-2014-Paper/q117.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -3220,12 +3396,17 @@
   "paper": "Paper",
   "q_no": 118,
   "context": null,
-  "question": "MODESTY ostentation peering decoy coyness",
-  "options": {},
-  "answer": null,
+  "question": "Pick the one most nearly opposite in meaning to the capitalized word: MODESTY",
+  "options": {
+   "A": "ostentation",
+   "B": "peering",
+   "C": "decoy",
+   "D": "coyness"
+  },
+  "answer": "A",
   "answer_text": null,
   "answer_note": null,
-  "answer_source": null,
+  "answer_source": "ai_answer",
   "has_visual": false,
   "text_source": "ocr",
   "page": 12,
@@ -3234,11 +3415,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete"
+   "reocr"
   ],
-  "images": [
-   "images/Gauhati-High-Court-JAA-2014-Paper/q118.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -3248,12 +3427,17 @@
   "paper": "Paper",
   "q_no": 119,
   "context": null,
-  "question": "WHOLESALE total retail partial glutted",
-  "options": {},
-  "answer": null,
+  "question": "Pick the one most nearly opposite in meaning to the capitalized word: WHOLESALE",
+  "options": {
+   "A": "total",
+   "B": "retail",
+   "C": "partial",
+   "D": "glutted"
+  },
+  "answer": "B",
   "answer_text": null,
   "answer_note": null,
-  "answer_source": null,
+  "answer_source": "ai_answer",
   "has_visual": false,
   "text_source": "ocr",
   "page": 12,
@@ -3262,11 +3446,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete"
+   "reocr"
   ],
-  "images": [
-   "images/Gauhati-High-Court-JAA-2014-Paper/q119.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -3305,12 +3487,17 @@
   "paper": "Paper",
   "q_no": 121,
   "context": null,
-  "question": "QUOTE sight sigh sue cite",
-  "options": {},
-  "answer": null,
+  "question": "Pick the one most nearly similar in meaning to the capitalized word: QUOTE",
+  "options": {
+   "A": "sight",
+   "B": "sigh",
+   "C": "sue",
+   "D": "cite"
+  },
+  "answer": "D",
   "answer_text": null,
   "answer_note": null,
-  "answer_source": null,
+  "answer_source": "ai_answer",
   "has_visual": false,
   "text_source": "ocr",
   "page": 12,
@@ -3319,11 +3506,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete"
+   "reocr"
   ],
-  "images": [
-   "images/Gauhati-High-Court-JAA-2014-Paper/q121.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -3333,12 +3518,17 @@
   "paper": "Paper",
   "q_no": 122,
   "context": null,
-  "question": "INCARCERATE\nA) embodiment B) imprison : )release rash",
-  "options": {},
-  "answer": null,
+  "question": "Pick the one most nearly similar in meaning to the capitalized word: INCARCERATE",
+  "options": {
+   "A": "embodiment",
+   "B": "imprison",
+   "C": "release",
+   "D": "rash"
+  },
+  "answer": "B",
   "answer_text": null,
   "answer_note": null,
-  "answer_source": null,
+  "answer_source": "ai_answer",
   "has_visual": false,
   "text_source": "ocr",
   "page": 12,
@@ -3347,11 +3537,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete"
+   "reocr"
   ],
-  "images": [
-   "images/Gauhati-High-Court-JAA-2014-Paper/q122.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -3361,12 +3549,17 @@
   "paper": "Paper",
   "q_no": 123,
   "context": null,
-  "question": "CELLAR basement sub-basement bunker hold",
-  "options": {},
-  "answer": null,
+  "question": "Pick the one most nearly similar in meaning to the capitalized word: CELLAR",
+  "options": {
+   "A": "basement",
+   "B": "sub-basement",
+   "C": "bunker",
+   "D": "hold"
+  },
+  "answer": "A",
   "answer_text": null,
   "answer_note": null,
-  "answer_source": null,
+  "answer_source": "ai_answer",
   "has_visual": false,
   "text_source": "ocr",
   "page": 12,
@@ -3375,11 +3568,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete"
+   "reocr"
   ],
-  "images": [
-   "images/Gauhati-High-Court-JAA-2014-Paper/q123.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -3474,12 +3665,17 @@
   "paper": "Paper",
   "q_no": 127,
   "context": null,
-  "question": "Kaziranga : Rhino :: ? : Lion ACorbett Kanha",
-  "options": {},
-  "answer": null,
+  "question": "Kaziranga : Rhino :: ? : Lion",
+  "options": {
+   "A": "Corbett",
+   "B": "Kanha",
+   "C": "Gir",
+   "D": "Sunderbans"
+  },
+  "answer": "C",
   "answer_text": null,
   "answer_note": null,
-  "answer_source": null,
+  "answer_source": "ai_answer",
   "has_visual": false,
   "text_source": "ocr",
   "page": 13,
@@ -3488,11 +3684,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete"
+   "reocr"
   ],
-  "images": [
-   "images/Gauhati-High-Court-JAA-2014-Paper/q127.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -3502,12 +3696,17 @@
   "paper": "Paper",
   "q_no": 128,
   "context": null,
-  "question": "Constituent Assembly: Constitution:: Parliament : ? Statute Legislative bills",
-  "options": {},
-  "answer": null,
+  "question": "Constituent Assembly: Constitution:: Parliament : ?",
+  "options": {
+   "A": "Statute",
+   "B": "Legislative bills",
+   "C": "Speaker",
+   "D": "Prime Minister"
+  },
+  "answer": "A",
   "answer_text": null,
   "answer_note": null,
-  "answer_source": null,
+  "answer_source": "ai_answer",
   "has_visual": false,
   "text_source": "ocr",
   "page": 13,
@@ -3516,11 +3715,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete"
+   "reocr"
   ],
-  "images": [
-   "images/Gauhati-High-Court-JAA-2014-Paper/q128.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -3530,12 +3727,17 @@
   "paper": "Paper",
   "q_no": 129,
   "context": null,
-  "question": "Right: duty: Power:? Wrong Weak",
-  "options": {},
-  "answer": null,
+  "question": "Right: duty: Power:?",
+  "options": {
+   "A": "Wrong",
+   "B": "Weak",
+   "C": "Powerless",
+   "D": "Liability"
+  },
+  "answer": "D",
   "answer_text": null,
   "answer_note": null,
-  "answer_source": null,
+  "answer_source": "ai_answer",
   "has_visual": false,
   "text_source": "ocr",
   "page": 13,
@@ -3544,11 +3746,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete"
+   "reocr"
   ],
-  "images": [
-   "images/Gauhati-High-Court-JAA-2014-Paper/q129.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -3558,12 +3758,17 @@
   "paper": "Paper",
   "q_no": 130,
   "context": null,
-  "question": "Giant : Dwarf : Genius: ? Idiot Gentle DIRECTIONS- In next TEN Questions options to fill in the blanks.",
-  "options": {},
-  "answer": null,
+  "question": "Giant : Dwarf :: Genius: ?",
+  "options": {
+   "A": "Idiot",
+   "B": "Gentle",
+   "C": "Wicked",
+   "D": "Tiny"
+  },
+  "answer": "A",
   "answer_text": null,
   "answer_note": null,
-  "answer_source": null,
+  "answer_source": "ai_answer",
   "has_visual": false,
   "text_source": "ocr",
   "page": 13,
@@ -3572,11 +3777,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete"
+   "reocr"
   ],
-  "images": [
-   "images/Gauhati-High-Court-JAA-2014-Paper/q130.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -3614,12 +3817,17 @@
   "paper": "Paper",
   "q_no": 133,
   "context": null,
-  "question": "Only unselfish leaders can betray progress",
-  "options": {},
-  "answer": null,
+  "question": "Only unselfish leaders can ____ the people.",
+  "options": {
+   "A": "betray",
+   "B": "progress",
+   "C": "please",
+   "D": "inspire"
+  },
+  "answer": "D",
   "answer_text": null,
   "answer_note": null,
-  "answer_source": null,
+  "answer_source": "ai_answer",
   "has_visual": false,
   "text_source": "ocr",
   "page": 13,
@@ -3628,11 +3836,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete"
+   "reocr"
   ],
-  "images": [
-   "images/Gauhati-High-Court-JAA-2014-Paper/q133.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -3642,12 +3848,17 @@
   "paper": "Paper",
   "q_no": 134,
   "context": null,
-  "question": "He was arrested on a charge of theft but was later\nA) punished imprisoned",
-  "options": {},
-  "answer": null,
+  "question": "He was arrested on a charge of theft but was later ____ .",
+  "options": {
+   "A": "punished",
+   "B": "imprisoned",
+   "C": "abandoned",
+   "D": "released"
+  },
+  "answer": "D",
   "answer_text": null,
   "answer_note": null,
-  "answer_source": null,
+  "answer_source": "ai_answer",
   "has_visual": false,
   "text_source": "ocr",
   "page": 13,
@@ -3656,11 +3867,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete"
+   "reocr"
   ],
-  "images": [
-   "images/Gauhati-High-Court-JAA-2014-Paper/q134.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -3670,12 +3879,17 @@
   "paper": "Paper",
   "q_no": 135,
   "context": null,
-  "question": "I had a glass of lemon juice to stop prevent",
-  "options": {},
-  "answer": null,
+  "question": "I had a glass of lemon juice to ____ my thirst.",
+  "options": {
+   "A": "stop",
+   "B": "prevent",
+   "C": "quench",
+   "D": "remove"
+  },
+  "answer": "C",
   "answer_text": null,
   "answer_note": null,
-  "answer_source": null,
+  "answer_source": "ai_answer",
   "has_visual": false,
   "text_source": "ocr",
   "page": 13,
@@ -3684,11 +3898,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete"
+   "reocr"
   ],
-  "images": [
-   "images/Gauhati-High-Court-JAA-2014-Paper/q135.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -3698,12 +3910,17 @@
   "paper": "Paper",
   "q_no": 136,
   "context": null,
-  "question": "He is suffering. fever. )to from",
-  "options": {},
-  "answer": null,
+  "question": "He is suffering____fever .",
+  "options": {
+   "A": "to",
+   "B": "from",
+   "C": "with",
+   "D": "by"
+  },
+  "answer": "B",
   "answer_text": null,
   "answer_note": null,
-  "answer_source": null,
+  "answer_source": "ai_answer",
   "has_visual": false,
   "text_source": "ocr",
   "page": 13,
@@ -3712,11 +3929,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete"
+   "reocr"
   ],
-  "images": [
-   "images/Gauhati-High-Court-JAA-2014-Paper/q136.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -3726,12 +3941,17 @@
   "paper": "Paper",
   "q_no": 137,
   "context": null,
-  "question": "Ram is listening radio. from to Page 12 of 14 relationship to each other followed by another pairs of words. Select the word Fire Cigarette\nGir Sunderbans\nSpeaker D)Prime Minister\n) Powerless Liability\n)Wicked Tiny most suitable word from given\nhis success to his father's guidance.\nC) accounts attributes\nattains attends\nthe people. please inspire\nabandoned released\nmy thirst. quench remove\nwith by\nwith by LhzeppA Googl Play",
-  "options": {},
-  "answer": null,
+  "question": "Ram is listening ____radio.",
+  "options": {
+   "A": "from",
+   "B": "to",
+   "C": "with",
+   "D": "by"
+  },
+  "answer": "B",
   "answer_text": null,
   "answer_note": null,
-  "answer_source": null,
+  "answer_source": "ai_answer",
   "has_visual": false,
   "text_source": "ocr",
   "page": 13,
@@ -3740,12 +3960,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete"
+   "reocr"
   ],
-  "images": [
-   "images/Gauhati-High-Court-JAA-2014-Paper/q137.webp",
-   "images/Gauhati-High-Court-JAA-2014-Paper/q137-1.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -3755,12 +3972,17 @@
   "paper": "Paper",
   "q_no": 138,
   "context": null,
-  "question": "The executive power is vested President of India. )in with )to at",
-  "options": {},
-  "answer": null,
+  "question": "The executive power is vested____President of India.",
+  "options": {
+   "A": "in",
+   "B": "with",
+   "C": "to",
+   "D": "at"
+  },
+  "answer": "A",
   "answer_text": null,
   "answer_note": null,
-  "answer_source": null,
+  "answer_source": "ai_answer",
   "has_visual": false,
   "text_source": "ocr",
   "page": 14,
@@ -3769,11 +3991,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete"
+   "reocr"
   ],
-  "images": [
-   "images/Gauhati-High-Court-JAA-2014-Paper/q138.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -3783,12 +4003,17 @@
   "paper": "Paper",
   "q_no": 139,
   "context": null,
-  "question": "We get out life just what put in to it. with of )for to",
-  "options": {},
-  "answer": null,
+  "question": "We get out____life just what put in to it.",
+  "options": {
+   "A": "with",
+   "B": "of",
+   "C": "for",
+   "D": "to"
+  },
+  "answer": "B",
   "answer_text": null,
   "answer_note": null,
-  "answer_source": null,
+  "answer_source": "ai_answer",
   "has_visual": false,
   "text_source": "ocr",
   "page": 14,
@@ -3797,11 +4022,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete"
+   "reocr"
   ],
-  "images": [
-   "images/Gauhati-High-Court-JAA-2014-Paper/q139.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -3811,12 +4034,17 @@
   "paper": "Paper",
   "q_no": 140,
   "context": null,
-  "question": "A prudent man always avail himself opportunities provided . ) of with to for\nDirections: In next_TEN Questions, choose the word which best expresses the meaning of given statement",
-  "options": {},
-  "answer": null,
+  "question": "A prudent man always avail himself____opportunities provided .",
+  "options": {
+   "A": "of",
+   "B": "with",
+   "C": "to",
+   "D": "for"
+  },
+  "answer": "A",
   "answer_text": null,
   "answer_note": null,
-  "answer_source": null,
+  "answer_source": "ai_answer",
   "has_visual": false,
   "text_source": "ocr",
   "page": 14,
@@ -3825,11 +4053,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete"
+   "reocr"
   ],
-  "images": [
-   "images/Gauhati-High-Court-JAA-2014-Paper/q140.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -3867,12 +4093,17 @@
   "paper": "Paper",
   "q_no": 142,
   "context": null,
-  "question": "To help a wrongdoer and be an accessory to his crime: abate alibi abut abet",
-  "options": {},
-  "answer": null,
+  "question": "To help a wrongdoer and be an accessory to his crime:",
+  "options": {
+   "A": "abate",
+   "B": "alibi",
+   "C": "abut",
+   "D": "abet"
+  },
+  "answer": "D",
   "answer_text": null,
   "answer_note": null,
-  "answer_source": null,
+  "answer_source": "ai_answer",
   "has_visual": false,
   "text_source": "ocr",
   "page": 14,
@@ -3881,11 +4112,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete"
+   "reocr"
   ],
-  "images": [
-   "images/Gauhati-High-Court-JAA-2014-Paper/q142.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -3895,8 +4124,13 @@
   "paper": "Paper",
   "q_no": 143,
   "context": null,
-  "question": "Making up the mind to act after deliberate thought: copious conscious conscientious consensus",
-  "options": {},
+  "question": "Making up the mind to act after deliberate thought:",
+  "options": {
+   "A": "copious",
+   "B": "conscious",
+   "C": "conscientious",
+   "D": "consensus"
+  },
   "answer": null,
   "answer_text": null,
   "answer_note": null,
@@ -3909,11 +4143,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete"
+   "reocr"
   ],
-  "images": [
-   "images/Gauhati-High-Court-JAA-2014-Paper/q143.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -3951,12 +4183,17 @@
   "paper": "Paper",
   "q_no": 145,
   "context": null,
-  "question": "To defy with open contempt; disobey: flay B)filch flaunt",
-  "options": {},
-  "answer": null,
+  "question": "To defy with open contempt; disobey:",
+  "options": {
+   "A": "flay",
+   "B": "filch",
+   "C": "flout",
+   "D": "flaunt"
+  },
+  "answer": "C",
   "answer_text": null,
   "answer_note": null,
-  "answer_source": null,
+  "answer_source": "ai_answer",
   "has_visual": false,
   "text_source": "ocr",
   "page": 14,
@@ -3965,11 +4202,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete"
+   "reocr"
   ],
-  "images": [
-   "images/Gauhati-High-Court-JAA-2014-Paper/q145.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -4007,12 +4242,17 @@
   "paper": "Paper",
   "q_no": 147,
   "context": null,
-  "question": "A moment which is not appropriate or timed well: inept inopportune inane inebriate",
-  "options": {},
-  "answer": null,
+  "question": "A moment which is not appropriate or timed well:",
+  "options": {
+   "A": "inept",
+   "B": "inopportune",
+   "C": "inane",
+   "D": "inebriate"
+  },
+  "answer": "B",
   "answer_text": null,
   "answer_note": null,
-  "answer_source": null,
+  "answer_source": "ai_answer",
   "has_visual": false,
   "text_source": "ocr",
   "page": 14,
@@ -4021,11 +4261,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete"
+   "reocr"
   ],
-  "images": [
-   "images/Gauhati-High-Court-JAA-2014-Paper/q147.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -4035,12 +4273,17 @@
   "paper": "Paper",
   "q_no": 148,
   "context": null,
-  "question": "Rocks solidified by molten lava are: igneous basalt metamorphic granite",
-  "options": {},
-  "answer": null,
+  "question": "Rocks solidified by molten lava are:",
+  "options": {
+   "A": "igneous",
+   "B": "basalt",
+   "C": "metamorphic",
+   "D": "granite"
+  },
+  "answer": "A",
   "answer_text": null,
   "answer_note": null,
-  "answer_source": null,
+  "answer_source": "ai_answer",
   "has_visual": false,
   "text_source": "ocr",
   "page": 14,
@@ -4049,11 +4292,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete"
+   "reocr"
   ],
-  "images": [
-   "images/Gauhati-High-Court-JAA-2014-Paper/q148.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -4063,12 +4304,17 @@
   "paper": "Paper",
   "q_no": 149,
   "context": null,
-  "question": "A life story of a person written by another person? essay story autobiography biography",
-  "options": {},
-  "answer": null,
+  "question": "A life story of a person written by another person?",
+  "options": {
+   "A": "essay",
+   "B": "story",
+   "C": "autobiography",
+   "D": "biography"
+  },
+  "answer": "D",
   "answer_text": null,
   "answer_note": null,
-  "answer_source": null,
+  "answer_source": "ai_answer",
   "has_visual": false,
   "text_source": "ocr",
   "page": 14,
@@ -4077,11 +4323,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete"
+   "reocr"
   ],
-  "images": [
-   "images/Gauhati-High-Court-JAA-2014-Paper/q149.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -4091,12 +4335,17 @@
   "paper": "Paper",
   "q_no": 150,
   "context": null,
-  "question": "Fear of closed spaces.\nA) claustrophobia agoraphobia hallucination obsession. ******************* Page 13 of 14 Gooe Play\nA Page 14 of 14",
-  "options": {},
-  "answer": null,
+  "question": "Fear of closed spaces.",
+  "options": {
+   "A": "claustrophobia",
+   "B": "agoraphobia",
+   "C": "hallucination",
+   "D": "obsession."
+  },
+  "answer": "A",
   "answer_text": null,
   "answer_note": null,
-  "answer_source": null,
+  "answer_source": "ai_answer",
   "has_visual": false,
   "text_source": "ocr",
   "page": 14,
@@ -4105,12 +4354,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete"
+   "reocr"
   ],
-  "images": [
-   "images/Gauhati-High-Court-JAA-2014-Paper/q150.webp",
-   "images/Gauhati-High-Court-JAA-2014-Paper/q150-1.webp"
-  ],
+  "images": [],
   "in_site": true
  }
 ]

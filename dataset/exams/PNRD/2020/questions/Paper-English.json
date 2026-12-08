@@ -125,12 +125,17 @@
   "paper": "Paper-English",
   "q_no": 13,
   "context": null,
-  "question": "CANDID Anger Confident Critical Frank",
-  "options": {},
-  "answer": null,
+  "question": "Select the correct synonym: CANDID",
+  "options": {
+   "A": "Anger",
+   "B": "Confident",
+   "C": "Critical",
+   "D": "Frank"
+  },
+  "answer": "D",
   "answer_text": null,
   "answer_note": null,
-  "answer_source": null,
+  "answer_source": "ai_answer",
   "has_visual": false,
   "text_source": "ocr",
   "page": 2,
@@ -139,11 +144,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete"
+   "reocr"
   ],
-  "images": [
-   "images/PNRD-2020-Paper-English/q013.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -153,12 +156,17 @@
   "paper": "Paper-English",
   "q_no": 14,
   "context": "Question No. 11- 15 (?)\n8C\n1. SEVERE\naAcute\tDangerous\t16\nBad\tFlexible\t8\nINSURGENCY\nRebellion\tDebacle\nViolation\tControversy 2\n13: CANDID\nAnger\tConfident",
-  "question": "COLLATERAL aPathetic Tiresome\nc) Magnanimous dGuarantee",
-  "options": {},
-  "answer": null,
+  "question": "Select the correct synonym: COLLATERAL",
+  "options": {
+   "A": "Pathetic",
+   "B": "Tiresome",
+   "C": "Magnanimous",
+   "D": "Guarantee"
+  },
+  "answer": "D",
   "answer_text": null,
   "answer_note": null,
-  "answer_source": null,
+  "answer_source": "ai_answer",
   "has_visual": false,
   "text_source": "ocr",
   "page": 2,
@@ -167,11 +175,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete"
+   "reocr"
   ],
-  "images": [
-   "images/PNRD-2020-Paper-English/q014.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -210,12 +216,12 @@
   "paper": "Paper-English",
   "q_no": 20,
   "context": null,
-  "question": "If in the photo only Raju is wearing a red cap, then on entry we have\na) Anil - white , Raju- White, Gopi- red\nb) Anil white, Raju - red , Gopi- Red\nc) Anil - Red, Raju- red, Gopi- white dAnil - Red, Raju - white, Gopi - Red.",
+  "question": "If in the photo only Raju is wearing a red cap, then on entry we have",
   "options": {
-   "A": "If on entry all are waring red caps, then in photo we have a) Anil - Red, Raju - White,Gopi- white b) Anil - Red, Raju- Red, Gopi- Red c) Anil - white, Raju- Red, Gopi- white dAnil - red, Raju- Red, Gopi- white If in the photo Anil and Gopi both are wearing red caps, then on entry we have Anil - white, Raju- white, Gopi- Red Anil - white, Raju- Red, Gopi- white c) Anil - Red, Raju- Red, Gopi- white d) Anil - Red, Raju- white , Gopi- Red. Group B",
-   "B": "Who discovered the occurrence of Oil in Assam? Lieut R. Wilcox Major R. Wilcox Robert Bruce George Bruce.",
-   "C": "The first capital of the Ahom kingdom was established at aSaraighat Nagaon Charaideo Goalpara Rang Ghar was built by a) King Rajeshwar Singha King RudraSingha King PramattaSingha None of these",
-   "D": ". Which town of Assam is known as the \"City of Eternal Romance\"? aGuwahati ) Tezpur Garampani Golalghat."
+   "A": "Anil - white , Raju- White, Gopi- red",
+   "B": "Anil white, Raju - red , Gopi- Red",
+   "C": "Anil - Red, Raju- red, Gopi- white",
+   "D": "Anil - Red, Raju - white, Gopi - Red."
   },
   "answer": "D",
   "answer_text": null,
@@ -229,11 +235,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "possibly_merged"
+   "reocr"
   ],
-  "images": [
-   "images/PNRD-2020-Paper-English/q020.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -243,8 +247,13 @@
   "paper": "Paper-English",
   "q_no": 27,
   "context": null,
-  "question": "The 'Assam Day' is celebrated on 15th December ) 18th November 17th October 16th March. The Treaty of Yandaboo signed between East India Company and which one of the following-\na) Ahom King ) Chutiya King Kachari Kingd}King of Burma Who was the first editor of the Assamese periodical magazine, Jonaki?\na) Lakshminath Bezbaruah Anandaram Dhekial Phukan\nc) Ananda Chandra Agarwala Chandra kumar Agarwala\n0. Who compiled and published the first Assamese dictionary in 1867? Miles Bronson ) Nathan Brown Oliver Cutter\nd) Jaduram Dekabaruah",
-  "options": {},
+  "question": "The 'Assam Day' is celebrated on _____",
+  "options": {
+   "A": "15th December",
+   "B": "18th November",
+   "C": "17th October",
+   "D": "16th March."
+  },
   "answer": null,
   "answer_text": null,
   "answer_note": null,
@@ -257,12 +266,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete",
-   "symbols"
+   "reocr"
   ],
-  "images": [
-   "images/PNRD-2020-Paper-English/q027.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -301,12 +307,17 @@
   "paper": "Paper-English",
   "q_no": 33,
   "context": null,
-  "question": "Which city is famous for the Rock Garden? Raipur Chandigarh Jaisalmer )Kolkata.",
-  "options": {},
-  "answer": null,
+  "question": "Which city is famous for the Rock Garden?",
+  "options": {
+   "A": "Raipur",
+   "B": "Chandigarh",
+   "C": "Jaisalmer",
+   "D": "Kolkata."
+  },
+  "answer": "B",
   "answer_text": null,
   "answer_note": null,
-  "answer_source": null,
+  "answer_source": "ai_answer",
   "has_visual": false,
   "text_source": "ocr",
   "page": 4,
@@ -315,11 +326,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete"
+   "reocr"
   ],
-  "images": [
-   "images/PNRD-2020-Paper-English/q033.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -329,12 +338,17 @@
   "paper": "Paper-English",
   "q_no": 34,
   "context": null,
-  "question": "The Jallianwala Bagh massacre of 1919 occurred at Amritsar Nagpur Chandigarh Calcutta.",
-  "options": {},
-  "answer": null,
+  "question": "The Jallianwala Bagh massacre of 1919 occurred at ____",
+  "options": {
+   "A": "Amritsar",
+   "B": "Nagpur",
+   "C": "Chandigarh",
+   "D": "Calcutta."
+  },
+  "answer": "A",
   "answer_text": null,
   "answer_note": null,
-  "answer_source": null,
+  "answer_source": "ai_answer",
   "has_visual": false,
   "text_source": "ocr",
   "page": 4,
@@ -343,11 +357,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete"
+   "reocr"
   ],
-  "images": [
-   "images/PNRD-2020-Paper-English/q034.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -415,12 +427,17 @@
   "paper": "Paper-English",
   "q_no": 38,
   "context": null,
-  "question": "SECC stands for Socio Economic Caste Census. Socio Economic Community Census. Socio Economic and Cultural Committee.\nd. Socio Educational and Cultural x Committee.\nWhich of the following programmes are not implemented by Panchayat & Rural Development Department in Assam.\na)MGNREGA PMAY - G. PMGSY. dNSAP.",
-  "options": {},
-  "answer": null,
+  "question": "SECC stands for",
+  "options": {
+   "A": "Socio Economic Caste Census.",
+   "B": "Socio Economic Community Census.",
+   "C": "Socio Economic and Cultural Committee.",
+   "D": "Socio Educational and Cultural Committee."
+  },
+  "answer": "A",
   "answer_text": null,
   "answer_note": null,
-  "answer_source": null,
+  "answer_source": "ai_answer",
   "has_visual": false,
   "text_source": "ocr",
   "page": 4,
@@ -429,11 +446,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete"
+   "reocr"
   ],
-  "images": [
-   "images/PNRD-2020-Paper-English/q038.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -472,12 +487,17 @@
   "paper": "Paper-English",
   "q_no": 44,
   "context": null,
-  "question": "The Mahatma Gandhi National Rural Employment Guarantee Act came into force on\na)7th September, 2005 2nd February, 2006. 23rd August, 2005 None of the above.",
-  "options": {},
-  "answer": null,
+  "question": "The Mahatma Gandhi National Rural Employment Guarantee Act came into force on",
+  "options": {
+   "A": "7th September, 2005",
+   "B": "2nd February, 2006",
+   "C": "23rd August, 2005",
+   "D": "None of the above."
+  },
+  "answer": "B",
   "answer_text": null,
   "answer_note": null,
-  "answer_source": null,
+  "answer_source": "ai_answer",
   "has_visual": false,
   "text_source": "ocr",
   "page": 4,
@@ -486,11 +506,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete"
+   "reocr"
   ],
-  "images": [
-   "images/PNRD-2020-Paper-English/q044.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -558,12 +576,12 @@
   "paper": "Paper-English",
   "q_no": 51,
   "context": null,
-  "question": "Which musical instrument is called as the \"Queen of Musical Instrument\"?\na)Violin : Flute t. Veena Shehanai. In the world production of natural rubber, India ranks: second third",
+  "question": "Which musical instrument is called as the \"Queen of Musical Instrument\"?",
   "options": {
-   "A": "fourth Fifth. Which of the following states in India has the largest area under forests ? Himachal Pradesh Madhya Pradesh Assam Kerala.",
-   "B": "8④ Teak grows most abundantly in aAssam and Meghalaya the Himalayas Central India the WesternGhats. Who appoints / elects the Speaker of the Lok Sabha? Appointed by the President on the recommendations of the Prime Minister b) Elected by the members of the two houses at a joint sitting Appointed by the President Elected by the members of the Lok Sabha.",
-   "C": "body is brought to the surface of the moon, a) its mass will change both mass and weight will change s dh o its weight willchange same. 7. \"The presence of this pollutant has caused damage toTaj Mahal\" What is it?",
-   "D": "CO ) Radioactive waste CO"
+   "A": "Violin",
+   "B": "Flute",
+   "C": "Veena",
+   "D": "Shehanai."
   },
   "answer": "C",
   "answer_text": null,
@@ -577,12 +595,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "symbols",
-   "possibly_merged"
+   "reocr"
   ],
-  "images": [
-   "images/PNRD-2020-Paper-English/q051.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -592,12 +607,17 @@
   "paper": "Paper-English",
   "q_no": 58,
   "context": null,
-  "question": "Soda water contains- Nitrous acid Carbonic acid Carbon dioxide ) Sulphuric acid.",
-  "options": {},
-  "answer": null,
+  "question": "Soda water contains-",
+  "options": {
+   "A": "Nitrous acid",
+   "B": "Carbonic acid",
+   "C": "Carbon dioxide",
+   "D": "Sulphuric acid."
+  },
+  "answer": "B",
   "answer_text": null,
   "answer_note": null,
-  "answer_source": null,
+  "answer_source": "ai_answer",
   "has_visual": false,
   "text_source": "ocr",
   "page": 5,
@@ -606,11 +626,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete"
+   "reocr"
   ],
-  "images": [
-   "images/PNRD-2020-Paper-English/q058.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -620,12 +638,17 @@
   "paper": "Paper-English",
   "q_no": 59,
   "context": null,
-  "question": "In which country did Chess originate? aGreece ) England Australia India.",
-  "options": {},
-  "answer": null,
+  "question": "In which country did Chess originate?",
+  "options": {
+   "A": "Greece",
+   "B": "England",
+   "C": "Australia",
+   "D": "India."
+  },
+  "answer": "D",
   "answer_text": null,
   "answer_note": null,
-  "answer_source": null,
+  "answer_source": "ai_answer",
   "has_visual": false,
   "text_source": "ocr",
   "page": 5,
@@ -634,11 +657,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete"
+   "reocr"
   ],
-  "images": [
-   "images/PNRD-2020-Paper-English/q059.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -648,12 +669,17 @@
   "paper": "Paper-English",
   "q_no": 60,
   "context": null,
-  "question": "SAI stands for\na)Sportsperson and Atheletes of India Sports Authority of India Sports Association of India ) Sports Agents of India.",
-  "options": {},
-  "answer": null,
+  "question": "SAI stands for ____",
+  "options": {
+   "A": "Sportsperson and Atheletes of India",
+   "B": "Sports Authority of India",
+   "C": "Sports Association of India",
+   "D": "Sports Agents of India."
+  },
+  "answer": "B",
   "answer_text": null,
   "answer_note": null,
-  "answer_source": null,
+  "answer_source": "ai_answer",
   "has_visual": false,
   "text_source": "ocr",
   "page": 5,
@@ -662,11 +688,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete"
+   "reocr"
   ],
-  "images": [
-   "images/PNRD-2020-Paper-English/q060.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -676,12 +700,17 @@
   "paper": "Paper-English",
   "q_no": 61,
   "context": null,
-  "question": "Which of the following is not a member of SAARC? Sri Lanka ) Myanmar Bangladesh",
-  "options": {},
-  "answer": null,
+  "question": "Which of the following is not a member of SAARC?",
+  "options": {
+   "A": "Sri Lanka",
+   "B": "Myanmar",
+   "C": "Bangladesh",
+   "D": "India."
+  },
+  "answer": "B",
   "answer_text": null,
   "answer_note": null,
-  "answer_source": null,
+  "answer_source": "ai_answer",
   "has_visual": false,
   "text_source": "ocr",
   "page": 5,
@@ -690,11 +719,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete"
+   "reocr"
   ],
-  "images": [
-   "images/PNRD-2020-Paper-English/q061.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -733,12 +760,17 @@
   "paper": "Paper-English",
   "q_no": 68,
   "context": null,
-  "question": "Which festival celebrates Christ's rising from death? Easter Good Friday Christmas Easter Saturday.",
-  "options": {},
-  "answer": null,
+  "question": "Which festival celebrates Christ's rising from death?",
+  "options": {
+   "A": "Easter",
+   "B": "Good Friday",
+   "C": "Christmas",
+   "D": "Easter Saturday."
+  },
+  "answer": "A",
   "answer_text": null,
   "answer_note": null,
-  "answer_source": null,
+  "answer_source": "ai_answer",
   "has_visual": false,
   "text_source": "ocr",
   "page": 6,
@@ -747,11 +779,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete"
+   "reocr"
   ],
-  "images": [
-   "images/PNRD-2020-Paper-English/q068.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -761,12 +791,12 @@
   "paper": "Paper-English",
   "q_no": 69,
   "context": null,
-  "question": "\"At the stroke of midnight, when the world sleeps, India will awake to life and freedom\" was said by aDr.Rajendra Prasad Lord Mountbatten\nC) Pt. J. L Nehru None of the above\nWhich of the following States elects the maximum number of members to the Rajya Sabha? Uttar Pradesh Bihar West Bengal all are equal.\n7. Who/which of the following is the custodian of the Constitution of India ? ) The President of India )The Prime Minister of India The Lok Sabha Secretariat\nd)The Supreme Court of India. Who acts as the Chancellor of State Universities? 07\na) Governor Chief Minister\nc) Chief Justice of High Court",
+  "question": "\"At the stroke of midnight, when the world sleeps, India will awake to life and freedom\" was said by",
   "options": {
-   "A": "President. .Who is to conduct the elections to the Panchayats and Municipalities? a State Government Central Government c) State Election Commission d) Central Election Commission The President rule can be imposed for a period of a)3 months b6 months",
-   "B": "till the next election is held d) it depends upon the President's wish. 'Stand - up India' Scheme is associated with a)All small entrepreneurs",
-   "C": "SC/ST and women entrepreneur Only women entrepreneur Only entrepreneurs in Rural Areas. \"Ecomark\" is given to the Indian products that are a) pure and unadulterated",
-   "D": "rich in proteins environment friendly economically viable"
+   "A": "Dr.Rajendra Prasad",
+   "B": "Lord Mountbatten",
+   "C": "Pt. J. L. Nehru",
+   "D": "None of the above"
   },
   "answer": "D",
   "answer_text": null,
@@ -780,11 +810,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "possibly_merged"
+   "reocr"
   ],
-  "images": [
-   "images/PNRD-2020-Paper-English/q069.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -794,12 +822,17 @@
   "paper": "Paper-English",
   "q_no": 77,
   "context": null,
-  "question": "'Bhoodan Yojana', as a measure of gifting land by the rich landlords to the landless labourers, was started by\na) Acharya Vinoba Bhave ) Acharya Narendra Dev ) Raj Narain Medha Patkar",
-  "options": {},
-  "answer": null,
+  "question": "'Bhoodan Yojana', as a measure of gifting land by the rich landlords to the landless labourers, was started by",
+  "options": {
+   "A": "Acharya Vinoba Bhave",
+   "B": "Acharya Narendra Dev",
+   "C": "Raj Narain",
+   "D": "Medha Patkar"
+  },
+  "answer": "A",
   "answer_text": null,
   "answer_note": null,
-  "answer_source": null,
+  "answer_source": "ai_answer",
   "has_visual": false,
   "text_source": "ocr",
   "page": 6,
@@ -808,11 +841,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete"
+   "reocr"
   ],
-  "images": [
-   "images/PNRD-2020-Paper-English/q077.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -822,12 +853,17 @@
   "paper": "Paper-English",
   "q_no": 78,
   "context": null,
-  "question": "During solar eclipse,\na) the earth comes in between the Sun and the Moon the Moon comes in between the Sun and the Earth\nc) the Moon comes exactly half way between the Earth and the Sun dthe Sun comes in between the earth and the moon.",
-  "options": {},
-  "answer": null,
+  "question": "During solar eclipse,",
+  "options": {
+   "A": "the earth comes in between the Sun and the Moon",
+   "B": "the Moon comes in between the Sun and the Earth",
+   "C": "the Moon comes exactly half way between the Earth and the Sun",
+   "D": "the Sun comes in between the earth and the moon."
+  },
+  "answer": "B",
   "answer_text": null,
   "answer_note": null,
-  "answer_source": null,
+  "answer_source": "ai_answer",
   "has_visual": false,
   "text_source": "ocr",
   "page": 6,
@@ -836,11 +872,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete"
+   "reocr"
   ],
-  "images": [
-   "images/PNRD-2020-Paper-English/q078.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -850,12 +884,17 @@
   "paper": "Paper-English",
   "q_no": 79,
   "context": null,
-  "question": "Which of the following is the main constituent of biogas?\na) Mathane and carbon dioxide ) Methane and carbon monoxide\nc) Hydrogen and carbon dioxide Butane and carbon dioxide.",
-  "options": {},
-  "answer": null,
+  "question": "Which of the following is the main constituent of biogas?",
+  "options": {
+   "A": "Mathane and carbon dioxide",
+   "B": "Mathane and carbon monoxide",
+   "C": "Hydrogen and carbon dioxide",
+   "D": "Butane and carbon dioxide."
+  },
+  "answer": "A",
   "answer_text": null,
   "answer_note": null,
-  "answer_source": null,
+  "answer_source": "ai_answer",
   "has_visual": false,
   "text_source": "ocr",
   "page": 6,
@@ -864,12 +903,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete"
+   "reocr"
   ],
-  "images": [
-   "images/PNRD-2020-Paper-English/q079.webp",
-   "images/PNRD-2020-Paper-English/q079-1.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -879,12 +915,17 @@
   "paper": "Paper-English",
   "q_no": 80,
   "context": null,
-  "question": "Which one among the following is the richest source of vegetarian proteins? a Gram ) Wheat Soyabean Rice",
-  "options": {},
-  "answer": null,
+  "question": "Which one among the following is the richest source of vegetarian proteins?",
+  "options": {
+   "A": "Gram",
+   "B": "Wheat",
+   "C": "Soyabean",
+   "D": "Rice"
+  },
+  "answer": "C",
   "answer_text": null,
   "answer_note": null,
-  "answer_source": null,
+  "answer_source": "ai_answer",
   "has_visual": false,
   "text_source": "ocr",
   "page": 7,
@@ -893,11 +934,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete"
+   "reocr"
   ],
-  "images": [
-   "images/PNRD-2020-Paper-English/q080.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -907,8 +946,13 @@
   "paper": "Paper-English",
   "q_no": 81,
   "context": null,
-  "question": "The acronym HTML stands for\na) High Transfer Machine Language ) High Transmission Mark-up Language Hyper-Text Mark-up Language\nd) Hypermedia Mark-up Language.",
-  "options": {},
+  "question": "The acronym HTML stands for",
+  "options": {
+   "A": "a) High Transfer Machine Language",
+   "B": "High Transmission Mark-up Language",
+   "C": "Hyper-Text Mark-up Language",
+   "D": "d) Hypermedia Mark-up Language."
+  },
   "answer": null,
   "answer_text": null,
   "answer_note": null,
@@ -921,11 +965,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete"
+   "reocr"
   ],
-  "images": [
-   "images/PNRD-2020-Paper-English/q081.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -996,12 +1038,17 @@
   "paper": "Paper-English",
   "q_no": 94,
   "context": null,
-  "question": "Thermometer is a device used to measure\na) temperature heat specific heat latent heat\n5. The star twinkle in the night because\na) they emit light intermittently\nb) the star's atmosphere absorbs light intermittently\nc) the earth's atmosphere absorbs light intermittently d the refractive index of the air in atmosphere fluctuates.",
-  "options": {},
-  "answer": null,
+  "question": "Thermometer is a device used to measure",
+  "options": {
+   "A": "temperature",
+   "B": "heat",
+   "C": "specific heat",
+   "D": "latent heat"
+  },
+  "answer": "A",
   "answer_text": null,
   "answer_note": null,
-  "answer_source": null,
+  "answer_source": "ai_answer",
   "has_visual": false,
   "text_source": "ocr",
   "page": 7,
@@ -1010,11 +1057,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete"
+   "reocr"
   ],
-  "images": [
-   "images/PNRD-2020-Paper-English/q094.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -1053,8 +1098,13 @@
   "paper": "Paper-English",
   "q_no": 98,
   "context": null,
-  "question": "Which of the following white blood corpuscles produces antibodies\na) Neutrophil Lymphocyte Monocyte Basophil. Who won the Gold medal in Commonwealth Games, 2018 Badminton Women's Singles?\nP.V. Sindhu ) Chen Long )Li Xuerui ) SainaNehwal",
-  "options": {},
+  "question": "Which of the following white blood corpuscles produces antibodies\na) Neutrophil Lymphocyte Monocyte Basophil. B6 Who won the Gold medal in Commonwealth Games, 2018 Badminton Women's Singles ?\nP.V. Sindhu ) Chen Long )Li Xuerui d) SainaNehwal 100 Which Film is the winner of Best Feature Film Award of 65th National Film Awards 2018\na) Village Rockstars",
+  "options": {
+   "A": "b)Bhayanakam",
+   "B": "Nagar Kirtan",
+   "C": "d)Toilet Ek Prem Katha",
+   "D": "08"
+  },
   "answer": null,
   "answer_text": null,
   "answer_note": null,
@@ -1067,11 +1117,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete"
+   "reocr"
   ],
-  "images": [
-   "images/PNRD-2020-Paper-English/q098.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -1081,12 +1129,17 @@
   "paper": "Paper-English",
   "q_no": 100,
   "context": null,
-  "question": "Which Film is the winner of Best Feature Film Award of 65th National Film Awards 2018 aVillage Rockstars Bhayanakam Nagar Kirtan Toilet Ek Prem Katha",
-  "options": {},
-  "answer": null,
+  "question": "Which Film is the winner of Best Feature Film Award of 65th National Film Awards 2018",
+  "options": {
+   "A": "Village Rockstars",
+   "B": "Bhayanakam",
+   "C": "Nagar Kirtan",
+   "D": "Toilet Ek Prem Katha"
+  },
+  "answer": "A",
   "answer_text": null,
   "answer_note": null,
-  "answer_source": null,
+  "answer_source": "ai_answer",
   "has_visual": false,
   "text_source": "ocr",
   "page": 7,
@@ -1095,11 +1148,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete"
+   "reocr"
   ],
-  "images": [
-   "images/PNRD-2020-Paper-English/q100.webp"
-  ],
+  "images": [],
   "in_site": true
  }
 ]

@@ -2887,12 +2887,12 @@
   "paper": "General-Studies-General-English-14-2025",
   "q_no": 100,
   "context": null,
-  "question": "Complete the sentence with the appropriate preposition : There was a long queue of people the bus stop.",
+  "question": "Complete the sentence with the appropriate preposition :\nThere was a long queue of people ______ the bus stop.",
   "options": {
-   "A": "in B by at",
-   "B": "on",
-   "C": "CEJ/DRW/II/25/7/8-A 15 [ P.T.O.",
-   "D": "CEJ/DRW/II/25/7/8-A 16 26T—1500×4"
+   "A": "in",
+   "B": "by",
+   "C": "at",
+   "D": "on"
   },
   "answer": "C",
   "answer_text": null,
@@ -2906,13 +2906,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "match_unverified"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-JE-WRD-Civil-2025-General-Studies-General-English-14-2025/q100.webp",
-   "images/APSC-JE-WRD-Civil-2025-General-Studies-General-English-14-2025/q100-1.webp",
-   "images/APSC-JE-WRD-Civil-2025-General-Studies-General-English-14-2025/q100-2.webp"
-  ],
+  "images": [],
   "in_site": true
  }
 ]

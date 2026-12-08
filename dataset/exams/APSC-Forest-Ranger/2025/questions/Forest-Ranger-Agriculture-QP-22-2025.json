@@ -2895,8 +2895,8 @@
   "options": {
    "A": "2022",
    "B": "2021",
-   "C": "2023 2024 RF/AGRURE-26/66-A 15 [ P.T.O.",
-   "D": "RF/AGRURE-26/66-A 16 26T-585×4"
+   "C": "2023",
+   "D": "2024"
   },
   "answer": "C",
   "answer_text": null,
@@ -2910,13 +2910,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "match_unverified"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-Forest-Ranger-2025-Forest-Ranger-Agriculture-QP-22-2025/q100.webp",
-   "images/APSC-Forest-Ranger-2025-Forest-Ranger-Agriculture-QP-22-2025/q100-1.webp",
-   "images/APSC-Forest-Ranger-2025-Forest-Ranger-Agriculture-QP-22-2025/q100-2.webp"
-  ],
+  "images": [],
   "in_site": true
  }
 ]

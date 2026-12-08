@@ -301,7 +301,7 @@
    "A": "Dholavira",
    "B": "Bet Dwarka",
    "C": "Khirasara",
-   "D": "DLothal"
+   "D": "Lothal"
   },
   "answer": "D",
   "answer_text": null,
@@ -1083,11 +1083,11 @@
   "paper": "11-2025-jdo-qp",
   "q_no": 38,
   "context": null,
-  "question": "Consider the following statements : I. The Governor can pardon sentences inflicted by court-martial. II. The Governor canonly suspend, remit and commute a death sentence. III. The Governor can pardon death sentence.",
+  "question": "Consider the following statements :\nI. The Governor can pardon sentences inflicted by court-martial.\nII. The Governor can only suspend, remit and commute a death sentence.\nIII. The Governor can pardon death sentence.\nSelect the correct statement(s) from the codes given below.",
   "options": {
-   "A": "Select the correct statement(s) from the codes given below.",
-   "B": "I and II only",
-   "C": "III only II only",
+   "A": "I and II only",
+   "B": "III only",
+   "C": "II only",
    "D": "I, II and III"
   },
   "answer": "C",
@@ -1102,11 +1102,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "match_unverified"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-Junior-Development-Officer-2025-11-2025-jdo-qp/q038.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -1116,11 +1114,11 @@
   "paper": "11-2025-jdo-qp",
   "q_no": 39,
   "context": null,
-  "question": "Which of the following pairs is/are incorrectly matched? I. Adjournment: Period between first meeting of the Parliament and its dissolution II. Recess : Period between proro-gation and reassembly III. Dissolution : Need for fresh election to reconstitute the House of the people",
+  "question": "Which of the following pairs is/are incorrectly matched?\nI. Adjournment : Period between first meeting of the Parliament and its dissolution\nII. Recess : Period between prorogation and reassembly\nIII. Dissolution : Need for fresh election to reconstitute the House of the people\nIV. Prorogation : Termination of a session\nSelect the correct answer from the codes given below.",
   "options": {
-   "A": "IV. Prorogation : Termination of a session Select the correct answer from the codes given below.",
-   "B": "I only",
-   "C": "I and IV only III only",
+   "A": "I only",
+   "B": "I and IV only",
+   "C": "III only",
    "D": "I and II only"
   },
   "answer": "A",
@@ -1135,11 +1133,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "match_unverified"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-Junior-Development-Officer-2025-11-2025-jdo-qp/q039.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -1180,12 +1176,12 @@
   "paper": "11-2025-jdo-qp",
   "q_no": 41,
   "context": null,
-  "question": "Consider the following statements :\nI. The Union Territories are not\nrepresented in the Rajya Sabha.\nII. It is within the purview of the\nChief Election Commissioner\nto adjudicate the election\ndisputes.\nIII. According to the Constitution\nof India, the Parliament\nconsists of the Lok Sabha and\nthe Rajya Sabha only.\nWhich of the statements given above\nis/are correct?\nI only\nII and III only\nI and III only\nNone of I, II and III",
+  "question": "Consider the following statements :\nI. The Union Territories are not represented in the Rajya Sabha.\nII. It is within the purview of the Chief Election Commissioner to adjudicate the election disputes.\nIII. According to the Constitution of India, the Parliament consists of the Lok Sabha and the Rajya Sabha only.\nWhich of the statements given above is/are correct?",
   "options": {
-   "A": "",
-   "B": "",
-   "C": "",
-   "D": ""
+   "A": "I only",
+   "B": "II and III only",
+   "C": "I and III only",
+   "D": "None of I, II and III"
   },
   "answer": "D",
   "answer_text": null,
@@ -1199,12 +1195,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete",
-   "options_repeat"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-Junior-Development-Officer-2025-11-2025-jdo-qp/q041.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -1330,12 +1323,12 @@
   "paper": "11-2025-jdo-qp",
   "q_no": 46,
   "context": null,
-  "question": "Match List-I with List-II: List—I List—II",
+  "question": "Match List-I with List-II :\nList-I:\n  a. Uma Chetri\n  b. Jamuna Boro\n  c. Nayanmoni Saikia\n  d. Mithu Barua\nList-II:\n  1. Boxing\n  2. Cricket\n  3. Swimming\n  4. Lawn Bowls\nSelect the correct answer using the codes given below.",
   "options": {
-   "A": "a. Uma Chetri 1. Boxing b. Jamuna Boro 2. Cricket c. Nayanmoni Saikia 3. Swimming d. Mithu Barua 4Lawn Bowls Select the correct answer using the codes given below.",
-   "B": "a-1, b-2, c-3, d-4",
-   "C": "a-3,b4,c-2,d-1 )a-2, b-1, c-3, d−4",
-   "D": "a-2,b-1,c-4, d-3"
+   "A": "a-1, b-2, c-3, d-4",
+   "B": "a-3, b-4, c-2, d-1",
+   "C": "a-2, b-1, c-3, d-4",
+   "D": "a-2, b-1, c-4, d-3"
   },
   "answer": "D",
   "answer_text": null,
@@ -1349,12 +1342,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "symbols",
-   "match_unverified"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-Junior-Development-Officer-2025-11-2025-jdo-qp/q046.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -1422,12 +1412,12 @@
   "paper": "11-2025-jdo-qp",
   "q_no": 49,
   "context": null,
-  "question": "Consider the following pairs regarding the Chief Ministers of Assam and the political party they belonged to : I. Anwara Taimur: Asom Gana Parishad II. Golap Borbora : Janata Party III. Bimala Prasad : Indian National Chaliha Congress\nSelect the incorrect pair(s) from the codes given below.\n(A) I and II only (II only () I and III only\n(D) I only\n50. The autobiography of former Chief Justice of India, Shri Ranjan Gogoi is titled as\n(A) The Man and the Judge\n(B) Before Memory Fades\n(C) Justice for the Judge In Pursuit of Justice\n51. Maitri Ashram, later renamed as Kasturba Ashram, was established at Sarania Hills, Guwahati by\n(A) Amal Prabha Das",
+  "question": "Consider the following pairs regarding the Chief Ministers of Assam and the political party they belonged to :\nI. Anwara Taimur : Asom Gana Parishad\nII. Golap Borbora : Janata Party\nIII. Bimala Prasad Chaliha : Indian National Congress\nSelect the incorrect pair(s) from the codes given below.",
   "options": {
-   "A": "Vinoba Bhave",
-   "B": "Pushpalata Das",
-   "C": "Nellie Sengupta",
-   "D": "11 [ P.T.O."
+   "A": "I and II only",
+   "B": "II only",
+   "C": "I and III only",
+   "D": "I only"
   },
   "answer": "D",
   "answer_text": null,
@@ -1441,11 +1431,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "match_unverified"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-Junior-Development-Officer-2025-11-2025-jdo-qp/q049.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -2126,11 +2114,11 @@
   "paper": "11-2025-jdo-qp",
   "q_no": 73,
   "context": null,
-  "question": "Match books in List-I with their respective authors in List-II : List—I List-II\nList-I:\n  a. Ledolam\n  b. Abhimanyu\n  c. Moro Eta\n  d. Mayabritta\nList-II:\n  1. Mrinal Kalita\n  2. Juri Borah Borgohain\n  3. Dr. Rita Choudhury Sapon Ase\n  4. Dr. Rubul Mout\nSelect the correct answer using the\ncodes given below.",
+  "question": "Match books in List-I with their respective authors in List-II :\nList-I:\n  a. Ledolam\n  b. Abhimanyu\n  c. Moro Eta Sapon Ase\n  d. Mayabritta\nList-II:\n  1. Mrinal Kalita\n  2. Juri Borah Borgohain\n  3. Dr. Rita Choudhury\n  4. Dr. Rubul Mout\nSelect the correct answer using the codes given below.",
   "options": {
-   "A": "a-2,b-3,c-4,d-1",
-   "B": "-2,b-1, c-4, d-3",
-   "C": "a-1, b-2, c-3, d−4",
+   "A": "a-2, b-3, c-4, d-1",
+   "B": "a-2, b-1, c-4, d-3",
+   "C": "a-1, b-2, c-3, d-4",
    "D": "a-4, b-1, c-2, d-3"
   },
   "answer": "B",
@@ -2145,12 +2133,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "symbols",
-   "match_unverified"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-Junior-Development-Officer-2025-11-2025-jdo-qp/q073.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {

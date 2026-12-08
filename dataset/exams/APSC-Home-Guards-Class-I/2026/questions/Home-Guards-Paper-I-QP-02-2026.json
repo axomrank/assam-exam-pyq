@@ -534,8 +534,13 @@
   "paper": "Home-Guards-Paper-I-QP-02-2026",
   "q_no": 19,
   "context": null,
-  "question": "In a class of 50 students, 30 play cricket, 25 play football, and 10 play both. How many students play neither?\n(A)\n(B)\nC) 15",
-  "options": {},
+  "question": "In a class of 50 students, 30 play cricket, 25 play football, and 10 play both. How many students play neither?",
+  "options": {
+   "A": "5",
+   "B": "10",
+   "C": "15",
+   "D": "20"
+  },
   "answer": "A",
   "answer_text": null,
   "answer_note": null,
@@ -548,11 +553,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-Home-Guards-Class-I-2026-Home-Guards-Paper-I-QP-02-2026/q019.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -2083,7 +2086,7 @@
    "A": "The 24th Constitutional Amendment Act, 1971",
    "B": "The 42nd Constitutional Amendment Act, 1976",
    "C": "The 44th Constitutional Amendment Act, 1978",
-   "D": "DThe 52nd Constitutional Amendment Act, 1985"
+   "D": "The 52nd Constitutional Amendment Act, 1985"
   },
   "answer": "B",
   "answer_text": null,
@@ -2136,12 +2139,12 @@
   "paper": "Home-Guards-Paper-I-QP-02-2026",
   "q_no": 74,
   "context": null,
-  "question": "Match List-I and List-—II : List-I List—ⅡI\na.Article 32 1. Financial Emergency\nb. Article 356 2. Constitutional Remedies",
+  "question": "Match List-I and List-II :\nList-I:\n  a. Article 32\n  b. Article 356\n  c. Article 360\nList-II:\n  1. Financial Emergency\n  2. Constitutional Remedies\n  3. President's Rule\nSelect the correct answer using the codes given below.",
   "options": {
-   "A": "c. Article 360 3. President's Rule Select the correct answer using the codes given below.",
-   "B": "a b c 2 3 1",
-   "C": "a b c 3 2 1 )a b c 1 3 2 Da b c 2 1 3",
-   "D": "C-66/L-H 14"
+   "A": "a-2, b-3, c-1",
+   "B": "a-3, b-2, c-1",
+   "C": "a-1, b-3, c-2",
+   "D": "a-2, b-1, c-3"
   },
   "answer": "A",
   "answer_text": null,
@@ -2155,12 +2158,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "symbols",
-   "match_unverified"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-Home-Guards-Class-I-2026-Home-Guards-Paper-I-QP-02-2026/q074.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -2899,12 +2899,12 @@
   "paper": "Home-Guards-Paper-I-QP-02-2026",
   "q_no": 100,
   "context": null,
-  "question": "The 'sunset law' was associated with\nwhich of the following land revenue systems?\n(A) Ryotwari System",
+  "question": "The 'sunset law' was associated with which of the following land revenue systems?",
   "options": {
-   "A": "Mahalwari System",
-   "B": "Permanent Settlement ()Zabti System",
-   "C": "G-66/IL-HA 19 [ P.T.O.",
-   "D": "G-66/IL-HA 20 26T—1340×4"
+   "A": "Ryotwari System",
+   "B": "Mahalwari System",
+   "C": "Permanent Settlement",
+   "D": "Zabti System"
   },
   "answer": "C",
   "answer_text": null,
@@ -2918,13 +2918,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "match_unverified"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-Home-Guards-Class-I-2026-Home-Guards-Paper-I-QP-02-2026/q100.webp",
-   "images/APSC-Home-Guards-Class-I-2026-Home-Guards-Paper-I-QP-02-2026/q100-1.webp",
-   "images/APSC-Home-Guards-Class-I-2026-Home-Guards-Paper-I-QP-02-2026/q100-2.webp"
-  ],
+  "images": [],
   "in_site": true
  }
 ]

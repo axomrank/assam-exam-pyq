@@ -1926,8 +1926,13 @@
   "paper": "Sci-Offic-Bio-GS-Directorate-01-2025",
   "q_no": 68,
   "context": null,
-  "question": "Element X forms a chloride with the formula XCl2, which is a solid with a high melting point. X would most likely be in the same group of the periodic table as\n(A) Na\n(B) Mg ) A1",
-  "options": {},
+  "question": "Element X forms a chloride with the formula XCl2, which is a solid with a high melting point. X would most likely be in the same group of the periodic table as",
+  "options": {
+   "A": "Na",
+   "B": "Mg",
+   "C": "Al",
+   "D": "Si"
+  },
   "answer": "B",
   "answer_text": null,
   "answer_note": null,
@@ -1940,11 +1945,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-Forensic-Scientific-Officer-2025-Sci-Offic-Bio-GS-Directorate-01-2025/q068.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -2452,7 +2455,7 @@
   "question": "Two women officers gained national attention for leading the official media briefing on Operation Sindoor in May, 2025 were",
   "options": {
    "A": "Wing Commander Manjula Mandal and Colonel Anita Desai",
-   "B": "BWing Commander Vyomika Singh and Colonel Sofiya Qureshi",
+   "B": "Wing Commander Vyomika Singh and Colonel Sofiya Qureshi",
    "C": "Squadron Leader Priya Singh and Major Aditi Rao",
    "D": "Flight Lieutenant Neha Sharma and Lieutenant Colonel Rekha Patel"
   },
@@ -2855,12 +2858,12 @@
   "paper": "Sci-Offic-Bio-GS-Directorate-01-2025",
   "q_no": 100,
   "context": null,
-  "question": "What is the term for something that\nis certain to happen?",
+  "question": "What is the term for something that is certain to happen?",
   "options": {
    "A": "Inevitable",
    "B": "Invincible",
    "C": "Incorrigible",
-   "D": "Incredible SO/DFS/BIO/25/9/32-D 15 SEAL SO/DFS/BIO/25/9/32-D 16 26T—110×4"
+   "D": "Incredible"
   },
   "answer": "A",
   "answer_text": null,
@@ -2874,13 +2877,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "match_unverified"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-Forensic-Scientific-Officer-2025-Sci-Offic-Bio-GS-Directorate-01-2025/q100.webp",
-   "images/APSC-Forensic-Scientific-Officer-2025-Sci-Offic-Bio-GS-Directorate-01-2025/q100-1.webp",
-   "images/APSC-Forensic-Scientific-Officer-2025-Sci-Offic-Bio-GS-Directorate-01-2025/q100-2.webp"
-  ],
+  "images": [],
   "in_site": true
  }
 ]

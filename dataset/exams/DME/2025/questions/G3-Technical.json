@@ -532,8 +532,13 @@
   "paper": "G3-Technical",
   "q_no": 19,
   "context": null,
-  "question": "What is the [A] 4-25 [C] 6-5",
-  "options": {},
+  "question": "What is the square root of 12·25?",
+  "options": {
+   "A": "4·25",
+   "B": "2.25",
+   "C": "6.5",
+   "D": "3.5"
+  },
   "answer": null,
   "answer_text": null,
   "answer_note": null,
@@ -546,11 +551,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete"
+   "reocr"
   ],
-  "images": [
-   "images/DME-2025-G3-Technical/q019.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -1265,7 +1268,7 @@
    "A": "|B] 2",
    "B": "3",
    "C": ", 4",
-   "D": "D3T|A|/DME/2024/1-B"
+   "D": "D3T|A|/"
   },
   "answer": "D",
   "answer_text": null,

@@ -534,11 +534,11 @@
   "paper": "GS-I",
   "q_no": 19,
   "context": null,
-  "question": "Which of the following statements concerning Tinsukia district of Assam is/are correct?\n(i) It is the Easternmost district of Assam having surrounded by Arunachal Pradesh from three sides.\n(ii)It is an industrial district well-known for coal, oil and tea production.\nii)The Dhola-Sadiya Bridge, which is well-known as Bhupen Hazarika Setu, is constructed on the River Lohit located in this district.",
+  "question": "Which of the following statements concerning Tinsukia district of Assam is/are correct?\n(i) It is the Easternmost district of Assam having surrounded by Arunachal Pradesh from three sides.\n(ii) It is an industrial district well-known for coal, oil and tea production.\n(iii) The Dhola-Sadiya Bridge, which is well-known as Bhupen Hazarika Setu, is constructed on the River Lohit located in this district.\n(iv) The Maguri Motapung Beel is located in this district.\nSelect the correct answer using the codes given below.",
   "options": {
-   "A": "iv) The Maguri Motapung Beel is located in this district. Select the correct answer using the codes given below.",
-   "B": "(i) only i) and ii) only",
-   "C": "ii), (iii) and (iv) only",
+   "A": "(i) only",
+   "B": "(i) and (ii) only",
+   "C": "(ii), (iii) and (iv) only",
    "D": "All the statements are correct"
   },
   "answer": "D",
@@ -553,11 +553,9 @@
   "topic": "Assam Geography",
   "subtopic": "Districts of Assam",
   "flags": [
-   "match_unverified"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-CCE-Prelims-2024-GS-I/q019.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -656,12 +654,12 @@
   "paper": "GS-I",
   "q_no": 23,
   "context": null,
-  "question": "In India during 2001 to 2011, the number of census towns showed rapid growth (increased by a total of 2500 in number) compared to statutory towns (increased by about 250 in number). The rapid growth of census towns was because of\n(i) formation of municipal board/ committee and notified town area committee, etc.\n(ii) rapid growth of population leading to cross the minimum requirement of 5000 inhabi-tants to qualify as a town\n(iii) the town area becoming densely populated with more than 400 persons per square kilometre",
+  "question": "In India during 2001 to 2011, the number of census towns showed rapid growth (increased by a total of 2500 in number) compared to statutory towns (increased by about 250 in number). The rapid growth of census towns was because of\n(i) formation of municipal board/ committee and notified town area committee, etc.\n(ii) rapid growth of population leading to cross the minimum requirement of 5000 inhabi-tants to qualify as a town\n(iii) the town area becoming densely populated with more than 400 persons per square kilometre\n(iv) three-fourths of the male workforce found full-time jobs beyond agriculture activities\nSelect the correct answer using the\ncodes given below.",
   "options": {
-   "A": "v) three-fourths of the male workforce found full-time jobs beyond agriculture activities Select the correct answer using the codes given below.",
-   "B": "i), (ii) and (iii) only",
-   "C": "ii),iii)andivonly",
-   "D": "i), (iii) and (iv) only ivonly"
+   "A": "i), (ii) and (iii) only",
+   "B": "ii), (ii) and (iv) only",
+   "C": "i), (iii) and (iv) only",
+   "D": "ivonly"
   },
   "answer": "B",
   "answer_text": null,
@@ -675,11 +673,9 @@
   "topic": "Indian Geography",
   "subtopic": "Urbanisation",
   "flags": [
-   "match_unverified"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-CCE-Prelims-2024-GS-I/q023.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -689,11 +685,11 @@
   "paper": "GS-I",
   "q_no": 24,
   "context": null,
-  "question": "Rangsapara village, Goalpara district and Zion village, Dima Hasao district of Assam occupied the limelight in the last decade because\n(i) the villages were evaluated as the cleanest villages of the State",
+  "question": "Rangsapara village, Goalpara district and Zion village, Dima Hasao district of Assam occupied the limelight in the last decade because\n(i) the villages were evaluated as the cleanest villages of the State\n(ii) Rangsapara was evaluated as the cleanest, whereas all 25+ age group population of Zion had attained education level graduate and above\n(iii) Rangsapara village faced catastrophe caused by flash flood and Zion was devastated bylandslides\nSelect the correct answer from the options given below.",
   "options": {
-   "A": "ii) Rangsapara was evaluated as the cleanest, whereas all 25+ age group population of Zion had attained education level graduate and above",
-   "B": "iii) Rangsapara village faced catastrophe caused by flash flood and Zion was devastated by landslides Select the correct answer from the options given below. Only (i) is correct Only (ii) is correct Only (iii) is correct",
-   "C": "All are correct",
+   "A": "Only (i) is correct",
+   "B": "Only (ii) is correct Only (ii) is correct",
+   "C": "ll are correct",
    "D": "DUCN-I-24/43-A (1)"
   },
   "answer": "A",
@@ -708,12 +704,9 @@
   "topic": "Assam Geography",
   "subtopic": "Demography of Assam",
   "flags": [
-   "possibly_merged",
-   "match_unverified"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-CCE-Prelims-2024-GS-I/q024.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -1281,7 +1274,7 @@
   "context": null,
   "question": "Under which Article of the Indian Constitution, a special provision is made for the State of Assam?",
   "options": {
-   "A": "AArticle 371A",
+   "A": "Article 371A",
    "B": "Article 371C",
    "C": "Article 371B",
    "D": "Article 371D"
@@ -1485,12 +1478,12 @@
   "paper": "GS-I",
   "q_no": 51,
   "context": null,
-  "question": "51. List-I gives the names of satellites launched by ISRO and List-II gives the names of the types of satellites. Match List-I with List-II : List-I (Names of satellites) (Types of satellites):\n  a.RISAT-2BR2\n  b. Megha-Tropiques 2. Earth observation\n  c. AstroSat\n  d. Aditya-L1\nList-II:\n  1. Meteorological\n  3. Solar coronal observation\n  4.Study high-energy processes in binary star system\nSelect the correct answer using the codes given below.",
+  "question": "List-I gives the names of satellites launched by ISRO and List-II gives the names of the types of satellites. Match List-I with List-II :\nList-I (Names of satellites):\n  a. RISAT-2BR2\n  b. Megha-Tropiques\n  c. AstroSat\n  d. Aditya-L1\nList-II (Types of satellites):\n  1. Meteorological\n  2. Earth observation\n  3. Solar coronal observation\n  4. Study high-energy processes in binary star system\nSelect the correct answer using the codes given below.",
   "options": {
-   "A": "b c d 2 1 4 3",
-   "B": "a b c d 1 2 3 4",
-   "C": "a b c d 4 3 2 1",
-   "D": "a b c d 3 4 1 2"
+   "A": "a-2, b-1, c-4, d-3",
+   "B": "a-1, b-2, c-3, d-4",
+   "C": "a-4, b-3, c-2, d-1",
+   "D": "a-3, b-4, c-1, d-2"
   },
   "answer": "A",
   "answer_text": null,
@@ -1505,11 +1498,9 @@
   "subtopic": "ISRO satellites",
   "match": true,
   "flags": [
-   "match_unverified"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-CCE-Prelims-2024-GS-I/q051.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -1782,7 +1773,7 @@
   "paper": "GS-I",
   "q_no": 61,
   "context": null,
-  "question": "Match the following authors (List-I) with the books (List-II) :\nList-I:\n  a. Amartya Sen\n  b. Abhijit Banerjee and Esther Duflo\n  c. Jeffrey D. Sachs\n  d. Thomas Friedman\nList-II:\n  1. The End of Poverty:\n  2. The World is Flat\n  3. Poor Economics\n  4. Development as Freedom\n  Economic Possibilities for Our Time\nSelect the correct answer using the codes given below.",
+  "question": "Match the following authors (List-I) with the books (List-II) :\nList-I:\n  a. Amartya Sen\n  b. Abhijit Banerjee and Esther Duflo\n  c. Jeffrey D. Sachs\n  d. Thomas Friedman\nList-II:\n  1. The End of Poverty: Economic Possibilities for Our Time\n  2. The World is Flat\n  3. Poor Economics\n  4. Development as Freedom\nSelect the correct answer using the codes given below.",
   "options": {
    "A": "a-1, b-2, c-3, d-4",
    "B": "a-4, b-3, c-1, d-2",
@@ -1802,11 +1793,9 @@
   "subtopic": "Books and authors",
   "match": true,
   "flags": [
-   "match_unverified"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-CCE-Prelims-2024-GS-I/q061.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -1905,12 +1894,12 @@
   "paper": "GS-I",
   "q_no": 65,
   "context": null,
-  "question": "The criteria for identifying\nParticularlyVulnerable Tribal\nGroups (PVTGs) are\n(i) pre-agricultural level of\ntechnology\n(ii) low level of literacy\n(iii) economic backwardness\niva declining or stagnant\npopulation\nSelect the correct answer using the\ncodes given below.\n(A) (i) and (ii) only\n(B) (iii) andiv) only\n(C) (ii), (ii) and iv) only\n(D) (i), (ii), (ii) and (iv)\n6. The Social Development Index (SDI)\nis a composite index which considers\nimportant dimensions of social\ndevelopment such as\ndemographic parameters\n(ii) health indicators and educa-\ntional attainment\n(iii) basic amenities and economic\ndeprivation\n(iv) social deprivation parameters\nSelect the correct answer using the\ncodes given below.",
+  "question": "The criteria for identifying Particularly Vulnerable Tribal Groups (PVTGs) are\n(i) pre-agricultural level of technology\n(ii) low level of literacy\n(iii) economic backwardness\n(iv) a declining or stagnant population\nSelect the correct answer using the codes given below.",
   "options": {
    "A": "(i) and (ii) only",
-   "B": "iii) and iv) only",
-   "C": "(i), (ii) and (iii) only",
-   "D": "((i),(ii), (ii) and (iv)"
+   "B": "(iii) and (iv) only",
+   "C": "(ii), (iii) and (iv) only",
+   "D": "(i), (ii), (iii) and (iv)"
   },
   "answer": "D",
   "answer_text": null,
@@ -1924,11 +1913,9 @@
   "topic": "Governance & Institutions",
   "subtopic": "Tribal groups",
   "flags": [
-   "match_unverified"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-CCE-Prelims-2024-GS-I/q065.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -2120,7 +2107,7 @@
   "paper": "GS-I",
   "q_no": 73,
   "context": null,
-  "question": "Match List-I with List-II:\nList-I:\n  a. Mulch\n  b. Niche\n  c. Beta diversity\n  d. Upwelling\nList-II:\n  1. Variation in species composition across different habitats\n  2. Movement of nutrient-rich bottom water to ocean's surface\n  3. A protective cover on the ground, may be of dried leaves position of a species in an ecosystem\n  4. The functional role and\nSelect the correct answer using the codes given below.",
+  "question": "Match List-I with List-II :\nList-I:\n  a. Mulch\n  b. Niche\n  c. Beta diversity\n  d. Upwelling\nList-II:\n  1. Variation in species composition across different habitats\n  2. Movement of nutrient-rich bottom water to ocean's surface\n  3. A protective cover on the ground, may be of dried leaves\n  4. The functional role and position of a species in an ecosystem\nSelect the correct answer using the codes given below.",
   "options": {
    "A": "a-2, b-3, c-4, d-1",
    "B": "a-3, b-4, c-1, d-2",
@@ -2140,11 +2127,9 @@
   "subtopic": "Ecology terms",
   "match": true,
   "flags": [
-   "match_unverified"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-CCE-Prelims-2024-GS-I/q073.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -2241,8 +2226,13 @@
   "paper": "GS-I",
   "q_no": 77,
   "context": null,
-  "question": "Which of the following soil horizons is present in the soil of forests but absent in the cultivated fields? O horizon (B) A horizon () B horizon (D) Chorizon\nDUCN-I-24/43-A (1) 19",
-  "options": {},
+  "question": "Which of the following soil horizons is present in the soil of forests but absent in the cultivated fields?",
+  "options": {
+   "A": "O horizon",
+   "B": "A horizon",
+   "C": "B horizon",
+   "D": "C horizon"
+  },
   "answer": "A",
   "answer_text": null,
   "answer_note": null,
@@ -2255,11 +2245,9 @@
   "topic": "Physical Geography",
   "subtopic": "Soils",
   "flags": [
-   "options_incomplete"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-CCE-Prelims-2024-GS-I/q077.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {

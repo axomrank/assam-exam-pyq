@@ -1166,8 +1166,13 @@
   "paper": "JE-Soil-Civil-GK-QP-26-2025",
   "q_no": 41,
   "context": null,
-  "question": "The layers or horizons in a soil profile occur vertically in which of the following orders with increasing soil depth?\n(A) O-E-A-C-B-R\nB-O-A-R-C-E",
-  "options": {},
+  "question": "The layers or horizons in a soil profile occur vertically in which of the following orders with increasing soil depth?",
+  "options": {
+   "A": "O-E-A-C-B-R",
+   "B": "B-O-A-R-C-E",
+   "C": "O-A-E-B-C-R",
+   "D": "A-B-C-E-O-R"
+  },
   "answer": "C",
   "answer_text": null,
   "answer_note": null,
@@ -1180,11 +1185,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-JE-Soil-Conservation-2025-JE-Soil-Civil-GK-QP-26-2025/q041.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -1659,8 +1662,13 @@
   "paper": "JE-Soil-Civil-GK-QP-26-2025",
   "q_no": 58,
   "context": null,
-  "question": "In the Bodoland Territorial Council Legislative Assembly, how many members are nominated by the Governor of Assam from unrepresented communities?\n(A) 4\n(B) 6 () 8",
-  "options": {},
+  "question": "In the Bodoland Territorial Council Legislative Assembly, how many members are nominated by the Governor of Assamfrom unrepresented communities?",
+  "options": {
+   "A": "4",
+   "B": "6",
+   "C": "8",
+   "D": "10"
+  },
   "answer": "B",
   "answer_text": null,
   "answer_note": null,
@@ -1673,11 +1681,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-JE-Soil-Conservation-2025-JE-Soil-Civil-GK-QP-26-2025/q058.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -2096,7 +2102,7 @@
   "question": "According to the recent report, which National Park in India has the highest estimated tiger population as of 2024?",
   "options": {
    "A": "Corbett National Park",
-   "B": "BKaziranga National Park",
+   "B": "Kaziranga National Park",
    "C": "Bandipur National Park",
    "D": "Bandhavgarh National Park"
   },
@@ -2878,12 +2884,12 @@
   "paper": "JE-Soil-Civil-GK-QP-26-2025",
   "q_no": 100,
   "context": null,
-  "question": "Yatriker Yatra is the first Assamese translation of an English novel entitled\n) Born Free\n(B) A Journey to the Centre of the Earth",
+  "question": "Yatriker Yatra is the first Assamese translation of an English novel entitled",
   "options": {
-   "A": "The Pilgrim's Progress",
-   "B": "Far from the Madding Crowd",
-   "C": "EJ/RCO/I/26/7/97-A 15 [P.T.O. *",
-   "D": "EJ/RCO/I/26/7/97-A 16 26T-875×4"
+   "A": "Born Free",
+   "B": "A Journey to the Centre of the Earth",
+   "C": "The Pilgrim's Progress",
+   "D": "Far from the Madding Crowd"
   },
   "answer": "C",
   "answer_text": null,
@@ -2897,13 +2903,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "match_unverified"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-JE-Soil-Conservation-2025-JE-Soil-Civil-GK-QP-26-2025/q100.webp",
-   "images/APSC-JE-Soil-Conservation-2025-JE-Soil-Civil-GK-QP-26-2025/q100-1.webp",
-   "images/APSC-JE-Soil-Conservation-2025-JE-Soil-Civil-GK-QP-26-2025/q100-2.webp"
-  ],
+  "images": [],
   "in_site": true
  }
 ]

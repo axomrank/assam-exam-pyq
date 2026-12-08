@@ -75,12 +75,12 @@
   "paper": "Forest-Ranger-Chemistry-QP-22-2025",
   "q_no": 5,
   "context": null,
-  "question": "Use of eraser, blade, chemical whitener fluid to rectify any response is prohibited.\nPlease ensure that the Test Booklet has the required number of pages (20) and 100 questions immediately after",
+  "question": "The bonding responsible for linking the two strands that constitute DNA is",
   "options": {
-   "A": "",
-   "B": "",
-   "C": "",
-   "D": ""
+   "A": "phosphate linkage",
+   "B": "ionic bonding",
+   "C": "hydrogen bonding",
+   "D": "ion-dipole bonding"
   },
   "answer": "C",
   "answer_text": null,
@@ -94,12 +94,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete",
-   "options_repeat"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-Forest-Ranger-2025-Forest-Ranger-Chemistry-QP-22-2025/q005.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -191,9 +188,11 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "reocr"
+   "symbols"
   ],
-  "images": [],
+  "images": [
+   "images/APSC-Forest-Ranger-2025-Forest-Ranger-Chemistry-QP-22-2025/q008.webp"
+  ],
   "in_site": true
  },
  {
@@ -397,10 +396,10 @@
   "context": null,
   "question": "The bond order of NO is",
   "options": {
-   "A": "v) 3/2",
+   "A": "3/2",
    "B": "3",
    "C": "2",
-   "D": ""
+   "D": "5/2"
   },
   "answer": "D",
   "answer_text": null,
@@ -414,11 +413,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-Forest-Ranger-2025-Forest-Ranger-Chemistry-QP-22-2025/q016.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -505,9 +502,11 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "reocr"
+   "symbols"
   ],
-  "images": [],
+  "images": [
+   "images/APSC-Forest-Ranger-2025-Forest-Ranger-Chemistry-QP-22-2025/q019.webp"
+  ],
   "in_site": true
  },
  {
@@ -2521,9 +2520,11 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "reocr"
+   "symbols"
   ],
-  "images": [],
+  "images": [
+   "images/APSC-Forest-Ranger-2025-Forest-Ranger-Chemistry-QP-22-2025/q086.webp"
+  ],
   "in_site": true
  },
  {
@@ -2917,12 +2918,12 @@
   "paper": "Forest-Ranger-Chemistry-QP-22-2025",
   "q_no": 100,
   "context": null,
-  "question": "Choose the correct statement(s) :\n1. LiF is more soluble than LiClO4 in water.\n2. The standard reduction potential (E°) of Li is more negative than Na.\n3. The heat of hydration of Li+ (g) is greater than that of Na † (g)\n(A) Both 1 and 2 are correct\n(B) Both 2 and 3 are correct",
+  "question": "Choose the correct statement(s):\n1. LiF is more soluble than LiClO4 in water.\n2. The standard reduction potential (E°) of Li is more negative than Na.\n3. The heat of hydration of Li+ (g) is greater than that of Na+ (g).",
   "options": {
-   "A": "Both 1 and 3 are correct",
-   "B": "Only 3 is correct *≠*",
-   "C": "RF/CHEMY-26/58-A 610 A-8\\OS-YMP.T.O. *",
-   "D": "RF/CHEMY-26/58-A 20 26T-405×4"
+   "A": "Both 1 and 2 are correct",
+   "B": "Both 2 and 3 are correct",
+   "C": "Both 1 and 3 are correct",
+   "D": "Only 3 is correct"
   },
   "answer": "B",
   "answer_text": null,
@@ -2936,14 +2937,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "symbols",
-   "match_unverified"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-Forest-Ranger-2025-Forest-Ranger-Chemistry-QP-22-2025/q100.webp",
-   "images/APSC-Forest-Ranger-2025-Forest-Ranger-Chemistry-QP-22-2025/q100-1.webp",
-   "images/APSC-Forest-Ranger-2025-Forest-Ranger-Chemistry-QP-22-2025/q100-2.webp"
-  ],
+  "images": [],
   "in_site": true
  }
 ]

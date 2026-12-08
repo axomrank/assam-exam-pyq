@@ -1547,8 +1547,13 @@
   "paper": "Forest-Ranger-Vet-Sci-QP-22-2025",
   "q_no": 54,
   "context": null,
-  "question": "The percentage of methane in rumen is\n() 20 to 25\n25 to 28\nC) 30 to 40",
-  "options": {},
+  "question": "The percentage of methane in rumen is\n(A) 20 to 25",
+  "options": {
+   "A": "25 to 8",
+   "B": "30 to 40",
+   "C": "65",
+   "D": "RF/VETS26/72-B"
+  },
   "answer": "C",
   "answer_text": null,
   "answer_note": null,
@@ -1561,11 +1566,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-Forest-Ranger-2025-Forest-Ranger-Vet-Sci-QP-22-2025/q054.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {

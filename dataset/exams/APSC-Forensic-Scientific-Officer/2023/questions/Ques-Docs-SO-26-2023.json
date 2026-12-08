@@ -298,7 +298,7 @@
   "paper": "Ques-Docs-SO-26-2023",
   "q_no": 11,
   "context": null,
-  "question": "Match List—I with List—II and select the correct answer using the codes given below the lists :\nList-I:\n  a. Microprinting\n  b. Watermarks\n  c. Hologram\n  d. 88 optical characters\nList-II:\n  1. Passport\n  2. Stereomicroscope\n  3. 3-D laser-printed image Dandy Roll\nCodes :",
+  "question": "Match List-I with List-II and select the correct answer using the codes given below the lists :\nList-I:\n  a. Microprinting\n  b. Watermarks\n  c. Hologram\n  d. 88 optical characters\nList-II:\n  1. Passport\n  2. Stereomicroscope\n  3. 3-D laser-printed image\n  4. Dandy Roll",
   "options": {
    "A": "a-2, b-3, c-4, d-1",
    "B": "a-1, b-4, c-3, d-2",
@@ -318,11 +318,9 @@
   "subtopic": "",
   "match": true,
   "flags": [
-   "match_unverified"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-Forensic-Scientific-Officer-2023-Ques-Docs-SO-26-2023/q011.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -2449,12 +2447,12 @@
   "paper": "Ques-Docs-SO-26-2023",
   "q_no": 85,
   "context": null,
-  "question": "Gymnosperms show () flowers\n() nacked seeds\n() covered seeds\n(D) double fertilization\n97. Fill in the blank : The Delhi Art Gallery will be hosting a public exhibition of M. F. Husain's works and many art from across the country are expected to be in attendance.\n(A) aficionados\nauteurs\n() forerunners\n(denigrators\n98. Select the correct active form of the given sentence :\nRamesh might be promoted this year.\n(A) They might promote Ramesh this year.\n()They will promote Ramesh this year.\n(C) You may promote Ramesh this year.\n(D) They should have promoted Ramesh this year.\n99. Choose the appropriate indirect speech of the given sentence :\nThe receptionist said \"What can I do for you?\"\n(A) The receptionist asked what she can do for me.\n(B) The receptionist asked what she could do for me.\n(C) The receptionist asked what she can be doing for me.\n(D) The receptionist asked what could be done for me.\n100. Pick the sentence in the passive voice :\n(A) The teacher praised the students.\n(B) The students praised the teacher.",
+  "question": "Gymnosperms show",
   "options": {
-   "A": "The students were praised by the teacher.",
-   "B": "The teacher was praising the students.",
-   "C": "SORFSL/QD/24/56-A 21 [ P.T.O.",
-   "D": "SORFSL/QD/24/56-A 23 24T—150×4"
+   "A": "flowers",
+   "B": "nacked seeds",
+   "C": "covered seeds",
+   "D": "double fertilization"
   },
   "answer": "B",
   "answer_text": null,
@@ -2468,14 +2466,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "match_unverified"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-Forensic-Scientific-Officer-2023-Ques-Docs-SO-26-2023/q085.webp",
-   "images/APSC-Forensic-Scientific-Officer-2023-Ques-Docs-SO-26-2023/q085-1.webp",
-   "images/APSC-Forensic-Scientific-Officer-2023-Ques-Docs-SO-26-2023/q085-2.webp",
-   "images/APSC-Forensic-Scientific-Officer-2023-Ques-Docs-SO-26-2023/q085-3.webp"
-  ],
+  "images": [],
   "in_site": true
  }
 ]

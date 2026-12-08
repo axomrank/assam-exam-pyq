@@ -182,12 +182,12 @@
   "paper": "Sociology-CDPO-33-2023",
   "q_no": 7,
   "context": null,
-  "question": "Which of the following statements is/are not true? Symbolic interactionism is a framework for building theory that sees society as a product of everyday interaction of individuals.",
+  "question": "Which of the following statements is/are not true?\n(i) Symbolic interactionism is a framework for building theory that sees society as a product of everyday interaction of individuals.\n(ii) Humans interact with things based on meanings ascribed to those things.\n(iii) Symbolic interactionism focuses on how institutions work together to maintain order in society.\nSelect the correct answer using the codes given below.",
   "options": {
-   "A": "ii) Humans interact with things based on meanings ascribed to those things.",
-   "B": "iii) Symbolic interactionism focuses on how institutions work together to maintain order in society. Select the correct answer using the codes given below. Codes :",
-   "C": "(i) only. (i)and (ii)",
-   "D": "ii) only () (iii)"
+   "A": "(i) only",
+   "B": "(i) and (ii)",
+   "C": "(ii) only",
+   "D": "(iii)"
   },
   "answer": "D",
   "answer_text": null,
@@ -201,11 +201,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "match_unverified"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-CDPO-2023-Sociology-CDPO-33-2023/q007.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -273,11 +271,11 @@
   "paper": "Sociology-CDPO-33-2023",
   "q_no": 10,
   "context": null,
-  "question": "Which of the following statements is/are true?\ni)By the word positivism, Auguste Comte meant not only a philosophy of science but also a political philosophy.\n(ii) According to Comte, sciences emerged in strict order.\n(iii) According to Comte, one cannot draw parallel between the evolution of thought patterns in the entire history of humankind and in the history of an individual's development from infancy to adulthood.\nSelect the correct answer using the\ncodes given below.\nCodes :",
+  "question": "Which of the following statements is/are true?\n(i) By the word positivism, Auguste Comte meant not only a philosophy of science but also a political philosophy.\n(ii) According to Comte, sciences emerged in strict order.\n(iii) According to Comte, one cannot draw parallel between the evolution of thought patterns in the entire history of humankind and in the history of an individual's development from infancy to adulthood.\nSelect the correct answer using the codes given below.",
   "options": {
-   "A": "i) and (ii) only",
-   "B": "only",
-   "C": "i) and (ii) only",
+   "A": "(i) and (ii) only",
+   "B": "(i) only",
+   "C": "(i) and (iii) only",
    "D": "All of the above"
   },
   "answer": "A",
@@ -292,11 +290,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_repeat"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-CDPO-2023-Sociology-CDPO-33-2023/q010.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -687,12 +683,12 @@
   "paper": "Sociology-CDPO-33-2023",
   "q_no": 24,
   "context": null,
-  "question": "The term 'human ecology' was\ncoined by\nLouis Wirth\nCharles Darwin\nW. E. B. Du Bois\nRobert E. Park",
+  "question": "The term 'human ecology' was coined by",
   "options": {
-   "A": "",
-   "B": "",
-   "C": "",
-   "D": ""
+   "A": "Louis Wirth",
+   "B": "Charles Darwin",
+   "C": "W. E. B. Du Bois",
+   "D": "Robert E. Park"
   },
   "answer": "D",
   "answer_text": null,
@@ -706,12 +702,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete",
-   "options_repeat"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-CDPO-2023-Sociology-CDPO-33-2023/q024.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -1738,12 +1731,12 @@
   "paper": "Sociology-CDPO-33-2023",
   "q_no": 60,
   "context": null,
-  "question": "Which of the following statements\nis/are incorrect?\nAdaptation as a functional\nprerequisite implies generation\nand acquisition of resources\nfrom outside the system.\n(ii) Integration is that functional\nprerequisite which helps in\npattern maintenance and\ntension management.\n(iii The cultural system and its\nassociated institutions and\npractices constitute elements of\nintegration.\nSelect the correct answer using the\ncodes given below.\nCodes :",
+  "question": "Which of the following statements is/are incorrect?\n(i) Adaptation as a functional prerequisite implies generation and acquisition of resources from outside the system.\n(ii) Integration is that functional prerequisite which helps in pattern maintenance and tension management.\n(iii) The cultural system and its associated institutions and practices constitute elements of integration.\nSelect the correct answer using the codes given below.",
   "options": {
    "A": "(i) only",
-   "B": "and (ii)",
-   "C": "and (ii)",
-   "D": "(ii)only"
+   "B": "(i) and (ii)",
+   "C": "(i) and (iii)",
+   "D": "(ii) only"
   },
   "answer": "D",
   "answer_text": null,
@@ -1757,11 +1750,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_repeat"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-CDPO-2023-Sociology-CDPO-33-2023/q060.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -2916,7 +2907,7 @@
    "A": "Interview",
    "B": "Survey",
    "C": "Ethnography",
-   "D": "Participant observation SOC/OPDC/24/19-A 23 SEAL SOC/OPDC/24/19-A 24 T25-430×4"
+   "D": "Participant observation"
   },
   "answer": "A",
   "answer_text": null,
@@ -2930,13 +2921,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "match_unverified"
+   "image_dropped_checked"
   ],
-  "images": [
-   "images/APSC-CDPO-2023-Sociology-CDPO-33-2023/q100.webp",
-   "images/APSC-CDPO-2023-Sociology-CDPO-33-2023/q100-1.webp",
-   "images/APSC-CDPO-2023-Sociology-CDPO-33-2023/q100-2.webp"
-  ],
+  "images": [],
   "in_site": true
  }
 ]

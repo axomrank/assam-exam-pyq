@@ -8,8 +8,8 @@
   "context": null,
   "question": "The Orchid Research and Development Centre (ORDC) is situated at",
   "options": {
-   "A": "AGangtok",
-   "B": "BPune",
+   "A": "Gangtok",
+   "B": "Pune",
    "C": "Darjeeling",
    "D": "Bhalukpong"
   },
@@ -69,7 +69,7 @@
    "A": "Fe",
    "B": "N",
    "C": "Mn",
-   "D": "DCu"
+   "D": "Cu"
   },
   "answer": "B",
   "answer_text": null,
@@ -1055,7 +1055,7 @@
    "A": "Lettuce",
    "B": "Spinach",
    "C": "Chinese cabbage",
-   "D": "DAmaranthus"
+   "D": "Amaranthus"
   },
   "answer": "A",
   "answer_text": null,
@@ -1953,7 +1953,7 @@
   "options": {
    "A": "Tuber",
    "B": "Runner",
-   "C": "CBulb",
+   "C": "Bulb",
    "D": "Fruit"
   },
   "answer": "D",
@@ -2618,7 +2618,7 @@
   "context": null,
   "question": "Which of the following is not true?",
   "options": {
-   "A": "AMango-Drupe",
+   "A": "Mango-Drupe",
    "B": "Guava-Berry",
    "C": "Banana-Berry",
    "D": "Mandarin-Pome"
@@ -2650,7 +2650,7 @@
    "A": "Garlic",
    "B": "Onion",
    "C": "Bay leaf",
-   "D": "DCumin"
+   "D": "Cumin"
   },
   "answer": "D",
   "answer_text": null,
@@ -2706,7 +2706,7 @@
   "question": "CIMAP is located at",
   "options": {
    "A": "Lucknow",
-   "B": "BGuwahati",
+   "B": "Guwahati",
    "C": "New Delhi",
    "D": "Kohima"
   },
@@ -2848,12 +2848,12 @@
   "paper": "25-2025-SCR-QP-Horticulture",
   "q_no": 100,
   "context": null,
-  "question": "Tapioca cv. Sree Jaya was developed through\n(A) pure-line selection",
+  "question": "Tapioca cv. Sree Jaya was developed through",
   "options": {
-   "A": "lonal selection",
-   "B": "mutation breeding",
-   "C": "heterosis breeding",
-   "D": "HORCL/CSR/03/26/79-A 15 [P.T.O."
+   "A": "pure-line selection",
+   "B": "clonal selection",
+   "C": "mutation breeding",
+   "D": "heterosis breeding"
   },
   "answer": "B",
   "answer_text": null,
@@ -2867,12 +2867,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "match_unverified"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-Soil-Conservation-Ranger-2025-25-2025-SCR-QP-Horticulture/q100.webp",
-   "images/APSC-Soil-Conservation-Ranger-2025-25-2025-SCR-QP-Horticulture/q100-1.webp"
-  ],
+  "images": [],
   "in_site": true
  }
 ]

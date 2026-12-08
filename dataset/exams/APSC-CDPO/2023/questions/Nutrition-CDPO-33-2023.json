@@ -615,8 +615,13 @@
   "paper": "Nutrition-CDPO-33-2023",
   "q_no": 22,
   "context": null,
-  "question": "100 ml of breast milk gives kilocalories.\n(A) 50\n(B) 55 ) 67",
-  "options": {},
+  "question": "100 ml of breast milk gives kilocalories.",
+  "options": {
+   "A": "50",
+   "B": "55",
+   "C": "67",
+   "D": "78"
+  },
   "answer": "C",
   "answer_text": null,
   "answer_note": null,
@@ -629,11 +634,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-CDPO-2023-Nutrition-CDPO-33-2023/q022.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -1228,7 +1231,7 @@
    "A": "Vitamin A",
    "B": "Vitamin D",
    "C": "Vitamin E",
-   "D": "DVitamin K"
+   "D": "Vitamin K"
   },
   "answer": "B",
   "answer_text": null,
@@ -2881,12 +2884,12 @@
   "paper": "Nutrition-CDPO-33-2023",
   "q_no": 100,
   "context": null,
-  "question": "Foods that are low in __ hamper\nthe absorption of more iron in the\nbody.",
+  "question": "Foods that are low in _____ hamper the absorption of more iron in the body.",
   "options": {
-   "A": "vitamin C =",
+   "A": "vitamin C",
    "B": "vitamin E",
    "C": "vitamin K",
-   "D": "vitamin A NUT/OPDC/24/16-A 15 SEAL NUT/OPDC/24/16-A 16 T25—30×4"
+   "D": "vitamin A"
   },
   "answer": "A",
   "answer_text": null,
@@ -2900,14 +2903,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "math",
-   "match_unverified"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-CDPO-2023-Nutrition-CDPO-33-2023/q100.webp",
-   "images/APSC-CDPO-2023-Nutrition-CDPO-33-2023/q100-1.webp",
-   "images/APSC-CDPO-2023-Nutrition-CDPO-33-2023/q100-2.webp"
-  ],
+  "images": [],
   "in_site": true
  }
 ]

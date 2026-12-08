@@ -1381,8 +1381,13 @@
   "paper": "Eco-CDPO-33-2023",
   "q_no": 48,
   "context": null,
-  "question": "The mean of ten numbers is 58. If one of the numbers is 40, what is the mean of other nine?\n(A) 54\n) 60",
-  "options": {},
+  "question": "The mean of ten numbers is 58. If one of the numbers is 40, what is the mean of other nine?",
+  "options": {
+   "A": "54",
+   "B": "30",
+   "C": "60",
+   "D": "34"
+  },
   "answer": "C",
   "answer_text": null,
   "answer_note": null,
@@ -1395,11 +1400,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-CDPO-2023-Eco-CDPO-33-2023/q048.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -1583,8 +1586,13 @@
   "paper": "Eco-CDPO-33-2023",
   "q_no": 55,
   "context": null,
-  "question": "The sex ratio of India, according to 2011 Census, was\n(A) 943\n(B) 971\n(C) 843",
-  "options": {},
+  "question": "The sex ratio of India, according to 2011 Census, was",
+  "options": {
+   "A": "943",
+   "B": "971",
+   "C": "843",
+   "D": "953"
+  },
   "answer": "A",
   "answer_text": null,
   "answer_note": null,
@@ -1597,11 +1605,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-CDPO-2023-Eco-CDPO-33-2023/q055.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -1932,12 +1938,12 @@
   "paper": "Eco-CDPO-33-2023",
   "q_no": 68,
   "context": null,
-  "question": "If a card is chosen from a standard\ndeck of cards, what is the probability\nof getting a five or a seven?",
+  "question": "If a card is chosen from a standard deck of cards, what is the probability of getting a five or a seven?",
   "options": {
-   "A": "52",
-   "B": "26",
-   "C": "52",
-   "D": "169"
+   "A": "4/52",
+   "B": "1/26",
+   "C": "8/52",
+   "D": "1/169"
   },
   "answer": "C",
   "answer_text": null,
@@ -1951,11 +1957,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_repeat"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-CDPO-2023-Eco-CDPO-33-2023/q068.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -2876,12 +2880,12 @@
   "paper": "Eco-CDPO-33-2023",
   "q_no": 100,
   "context": null,
-  "question": "Public utilities are controlled by\nwhich of the following bodies?\n(A) Central Government\n(B) State Governments",
+  "question": "Public utilities are controlled by which of the following bodies?",
   "options": {
-   "A": "Local Bodies",
-   "B": "All of the above",
-   "C": "ECO/OPDC/24/12-A 15 [ P.T.O.",
-   "D": "ECO/OPDC/24/12-A 16 T25-650×4"
+   "A": "Central Government",
+   "B": "State Governments",
+   "C": "Local Bodies",
+   "D": "All of the above"
   },
   "answer": "D",
   "answer_text": null,
@@ -2895,13 +2899,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "match_unverified"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-CDPO-2023-Eco-CDPO-33-2023/q100.webp",
-   "images/APSC-CDPO-2023-Eco-CDPO-33-2023/q100-1.webp",
-   "images/APSC-CDPO-2023-Eco-CDPO-33-2023/q100-2.webp"
-  ],
+  "images": [],
   "in_site": true
  }
 ]

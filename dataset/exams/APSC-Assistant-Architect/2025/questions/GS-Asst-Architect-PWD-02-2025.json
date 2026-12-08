@@ -2511,7 +2511,7 @@
    "A": "Lily",
    "B": "Mark",
    "C": "Nina",
-   "D": "DOscar"
+   "D": "Oscar"
   },
   "answer": "B",
   "answer_text": null,
@@ -2883,12 +2883,12 @@
   "paper": "GS-Asst-Architect-PWD-02-2025",
   "q_no": 100,
   "context": null,
-  "question": "Greenland is a territory of which\nEuropean country?",
+  "question": "Greenland is a territory of which European country?",
   "options": {
    "A": "Denmark",
    "B": "Norway",
    "C": "Sweden",
-   "D": "Iceland ASAR/PDW/I/25/5/49-A 23 SEAL ASAR/PDW/I/25/5/49-A 24 T25—65×4"
+   "D": "Iceland"
   },
   "answer": "A",
   "answer_text": null,
@@ -2902,13 +2902,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "match_unverified"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-Assistant-Architect-2025-GS-Asst-Architect-PWD-02-2025/q100.webp",
-   "images/APSC-Assistant-Architect-2025-GS-Asst-Architect-PWD-02-2025/q100-1.webp",
-   "images/APSC-Assistant-Architect-2025-GS-Asst-Architect-PWD-02-2025/q100-2.webp"
-  ],
+  "images": [],
   "in_site": true
  }
 ]

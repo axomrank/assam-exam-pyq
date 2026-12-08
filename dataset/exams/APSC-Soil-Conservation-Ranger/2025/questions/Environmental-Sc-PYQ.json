@@ -238,12 +238,12 @@
   "paper": "Environmental-Sc-PYQ",
   "q_no": 9,
   "context": null,
-  "question": "Match the ecosystem service with the type of ecosystem value :\na. Climate regulation 1. Productive value use\nb. Bird watching 2. Consumptive use value",
+  "question": "Match the ecosystem service with the type of ecosystem value :\nList-I:\n  a. Climate regulation\n  b. Bird watching\n  c. Provision of timber\n  d. Provision of firewood\nList-II:\n  1. Productive value use\n  2. Consumptive use value\n  3. Functional value\n  4. Non-consumptive use value",
   "options": {
-   "A": "c. Provision of timber 3. Functional value",
-   "B": "d. Provision of 4. Non-consump-firewood tive use value",
-   "C": "a b c d 1 2 3 4 Ba b C d 2 1 3 4 )a b c d 4 3 2 1",
-   "D": "a b c d 3 4 1 2"
+   "A": "a-1, b-2, c-3, d-4",
+   "B": "a-2, b-1, c-3, d-4",
+   "C": "a-4, b-3, c-2, d-1",
+   "D": "a-3, b-4, c-1, d-2"
   },
   "answer": "D",
   "answer_text": null,
@@ -257,11 +257,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "match_unverified"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-Soil-Conservation-Ranger-2025-Environmental-Sc-PYQ/q009.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -623,7 +621,7 @@
   "options": {
    "A": "Uranium-238",
    "B": "aesium-137",
-   "C": "CStrontium-90",
+   "C": "Strontium-90",
    "D": "Thorium-232"
   },
   "answer": "C",
@@ -822,12 +820,12 @@
   "paper": "Environmental-Sc-PYQ",
   "q_no": 29,
   "context": null,
-  "question": "Match the following :\na. Cartagena Protocol 1. Wetlands\nb. Ramsar Convention 2. Migratory birds",
+  "question": "Match the following :\nList-I:\n  a. Cartagena Protocol\n  b. Ramsar Convention\n  c. Basel Convention\n  d. Bonn Convention\nList-II:\n  1. Wetlands\n  2. Migratory birds\n  3. Biosafety\n  4. Hazardous wastes",
   "options": {
-   "A": "c. Basel Convention 3. Biosafety",
-   "B": "d. Bonn Convention 4. Hazardous wastes",
-   "C": "a b c d 1 2 3 4",
-   "D": "a b c d 2 1 3 4 ) a b c d 4 3 2 1 ()a b c d 3 1 4 2"
+   "A": "a-1, b-2, c-3, d-4",
+   "B": "a-2, b-1, c-3, d-4",
+   "C": "a-4, b-3, c-2, d-1",
+   "D": "a-3, b-1, c-4, d-2"
   },
   "answer": "D",
   "answer_text": null,
@@ -841,11 +839,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "match_unverified"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-Soil-Conservation-Ranger-2025-Environmental-Sc-PYQ/q029.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -1439,12 +1435,12 @@
   "paper": "Environmental-Sc-PYQ",
   "q_no": 50,
   "context": null,
-  "question": "Match the national park with the animal it is famous for :",
+  "question": "Match the national park with the animal it is famous for :\nList-I:\n  a. Dachigam National Park\n  b. Kanha National Park\n  c. Periyar National Park\n  d. Dibru-Saikhowa National Park\nList-II:\n  1. Elephant\n  2. White-winged wood duck\n  3. Tiger\n  4. Hangul",
   "options": {
-   "A": "a. Dachigam National 1. Elephant Park",
-   "B": "b. Kanha National Park 2. White-winged wood duck c. Periyar National Park 3. Tiger d. Dibru-Saikhowa 4. Hangul National Park",
-   "C": "a b c d 4 3 1 2 Ba b c d 2 1 3 4 )a b c d 4 3 2 1",
-   "D": "a b c d 3 1 4 2"
+   "A": "a-4, b-3, c-1, d-2",
+   "B": "a-2, b-1, c-3, d-4",
+   "C": "a-4, b-3, c-2, d-1",
+   "D": "a-3, b-1, c-4, d-2"
   },
   "answer": "A",
   "answer_text": null,
@@ -1458,11 +1454,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "match_unverified"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-Soil-Conservation-Ranger-2025-Environmental-Sc-PYQ/q050.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -2895,12 +2889,12 @@
   "paper": "Environmental-Sc-PYQ",
   "q_no": 100,
   "context": null,
-  "question": "The most important cause for the loss of biodiversity is\n() global warming\nclimate change",
+  "question": "The most important cause for the loss of biodiversity is",
   "options": {
-   "A": "ozone depletion",
-   "B": "None of the above",
-   "C": "EVOSN/CSR/03/26/85-A 15 [P.T.O.",
-   "D": "EVOSN/CSR/03/26/85-A 16 26T-1360×4"
+   "A": "global warming",
+   "B": "climate change",
+   "C": "ozone depletion",
+   "D": "None of the above"
   },
   "answer": "D",
   "answer_text": null,
@@ -2914,13 +2908,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "match_unverified"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-Soil-Conservation-Ranger-2025-Environmental-Sc-PYQ/q100.webp",
-   "images/APSC-Soil-Conservation-Ranger-2025-Environmental-Sc-PYQ/q100-1.webp",
-   "images/APSC-Soil-Conservation-Ranger-2025-Environmental-Sc-PYQ/q100-2.webp"
-  ],
+  "images": [],
   "in_site": true
  }
 ]

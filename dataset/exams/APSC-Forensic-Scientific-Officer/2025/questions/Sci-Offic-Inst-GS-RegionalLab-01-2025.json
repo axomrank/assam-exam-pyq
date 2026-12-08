@@ -2902,12 +2902,12 @@
   "paper": "Sci-Offic-Inst-GS-RegionalLab-01-2025",
   "q_no": 100,
   "context": null,
-  "question": "Doklam' is an issue involving\n(A) India and China",
+  "question": "'Doklam' is an issue involving",
   "options": {
-   "A": "India and Bhutan",
-   "B": "India and Nepal",
-   "C": "India, Bhutan and China",
-   "D": "SO/RFSL/INST/25/9/34-D 16 26T—10×4"
+   "A": "India and China",
+   "B": "India and Bhutan",
+   "C": "India and Nepal",
+   "D": "India, Bhutan and China"
   },
   "answer": "D",
   "answer_text": null,
@@ -2921,12 +2921,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "match_unverified"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-Forensic-Scientific-Officer-2025-Sci-Offic-Inst-GS-RegionalLab-01-2025/q100.webp",
-   "images/APSC-Forensic-Scientific-Officer-2025-Sci-Offic-Inst-GS-RegionalLab-01-2025/q100-1.webp"
-  ],
+  "images": [],
   "in_site": true
  }
 ]

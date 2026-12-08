@@ -66,7 +66,7 @@
   "images": [
    "images/TET-2012-Paper-unverified/q002.webp"
   ],
-  "in_site": true
+  "in_site": false
  },
  {
   "id": "TET-2012-Paper-unverified-Q003",
@@ -134,7 +134,7 @@
   "images": [
    "images/TET-2012-Paper-unverified/q004.webp"
   ],
-  "in_site": true
+  "in_site": false
  },
  {
   "id": "TET-2012-Paper-unverified-Q005",
@@ -169,7 +169,7 @@
   "images": [
    "images/TET-2012-Paper-unverified/q005.webp"
   ],
-  "in_site": true
+  "in_site": false
  },
  {
   "id": "TET-2012-Paper-unverified-Q006",
@@ -203,7 +203,7 @@
   "images": [
    "images/TET-2012-Paper-unverified/q006.webp"
   ],
-  "in_site": true
+  "in_site": false
  },
  {
   "id": "TET-2012-Paper-unverified-Q007",
@@ -270,7 +270,7 @@
   "images": [
    "images/TET-2012-Paper-unverified/q008.webp"
   ],
-  "in_site": true
+  "in_site": false
  },
  {
   "id": "TET-2012-Paper-unverified-Q009",
@@ -305,7 +305,7 @@
   "images": [
    "images/TET-2012-Paper-unverified/q009.webp"
   ],
-  "in_site": true
+  "in_site": false
  },
  {
   "id": "TET-2012-Paper-unverified-Q010",
@@ -341,7 +341,7 @@
    "images/TET-2012-Paper-unverified/q010.webp",
    "images/TET-2012-Paper-unverified/q010-1.webp"
   ],
-  "in_site": true
+  "in_site": false
  },
  {
   "id": "TET-2012-Paper-unverified-Q012",
@@ -376,7 +376,7 @@
   "images": [
    "images/TET-2012-Paper-unverified/q012.webp"
   ],
-  "in_site": true
+  "in_site": false
  },
  {
   "id": "TET-2012-Paper-unverified-Q013",
@@ -410,7 +410,7 @@
   "images": [
    "images/TET-2012-Paper-unverified/q013.webp"
   ],
-  "in_site": true
+  "in_site": false
  },
  {
   "id": "TET-2012-Paper-unverified-Q014",
@@ -546,7 +546,7 @@
   "images": [
    "images/TET-2012-Paper-unverified/q017.webp"
   ],
-  "in_site": true
+  "in_site": false
  },
  {
   "id": "TET-2012-Paper-unverified-Q018",
@@ -718,7 +718,7 @@
   "images": [
    "images/TET-2012-Paper-unverified/q027.webp"
   ],
-  "in_site": true
+  "in_site": false
  },
  {
   "id": "TET-2012-Paper-unverified-Q028",
@@ -783,7 +783,7 @@
   "images": [
    "images/TET-2012-Paper-unverified/q032.webp"
   ],
-  "in_site": true
+  "in_site": false
  },
  {
   "id": "TET-2012-Paper-unverified-Q033",
@@ -915,7 +915,7 @@
   "images": [
    "images/TET-2012-Paper-unverified/q037.webp"
   ],
-  "in_site": true
+  "in_site": false
  },
  {
   "id": "TET-2012-Paper-unverified-Q038",
@@ -1439,7 +1439,7 @@
   "images": [
    "images/TET-2012-Paper-unverified/q061.webp"
   ],
-  "in_site": true
+  "in_site": false
  },
  {
   "id": "TET-2012-Paper-unverified-Q062",
@@ -1473,7 +1473,7 @@
   "images": [
    "images/TET-2012-Paper-unverified/q062.webp"
   ],
-  "in_site": true
+  "in_site": false
  },
  {
   "id": "TET-2012-Paper-unverified-Q063",
@@ -1507,7 +1507,7 @@
   "images": [
    "images/TET-2012-Paper-unverified/q063.webp"
   ],
-  "in_site": true
+  "in_site": false
  },
  {
   "id": "TET-2012-Paper-unverified-Q064",
@@ -1850,7 +1850,7 @@
   "images": [
    "images/TET-2012-Paper-unverified/q085.webp"
   ],
-  "in_site": true
+  "in_site": false
  },
  {
   "id": "TET-2012-Paper-unverified-Q086",
@@ -1942,7 +1942,7 @@
   "images": [
    "images/TET-2012-Paper-unverified/q088.webp"
   ],
-  "in_site": true
+  "in_site": false
  },
  {
   "id": "TET-2012-Paper-unverified-Q089",
@@ -1976,7 +1976,7 @@
   "images": [
    "images/TET-2012-Paper-unverified/q089.webp"
   ],
-  "in_site": true
+  "in_site": false
  },
  {
   "id": "TET-2012-Paper-unverified-Q090",
@@ -2013,12 +2013,17 @@
   "paper": "Paper-unverified",
   "q_no": 91,
   "context": null,
-  "question": "Choose the correct contracted form from the following options to fill in the blank : We — go out early in the morning tomorrow. •\n(a) willn't (b) willnt won't : wont",
-  "options": {},
-  "answer": null,
+  "question": "Choose the correct contracted form from the following options to fill in the blank : We ---- go out early in the morning tomorrow.",
+  "options": {
+   "A": "willn't",
+   "B": "willnt",
+   "C": "won't",
+   "D": "wont"
+  },
+  "answer": "C",
   "answer_text": null,
   "answer_note": null,
-  "answer_source": null,
+  "answer_source": "ai_answer",
   "has_visual": false,
   "text_source": "ocr",
   "page": 10,
@@ -2027,11 +2032,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete"
+   "reocr"
   ],
-  "images": [
-   "images/TET-2012-Paper-unverified/q091.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -2069,12 +2072,17 @@
   "paper": "Paper-unverified",
   "q_no": 93,
   "context": null,
-  "question": "Fill in the blank with the correct spelling of work given as option : The hotel can -300 tourists. eshe aaccomodate (bacomodate (cacommodate (accommodate",
-  "options": {},
-  "answer": null,
+  "question": "Fill in the blank with the correct spelling of work given as option : The hotel can —300 tourists.",
+  "options": {
+   "A": "accomodate",
+   "B": "acomodate",
+   "C": "acommodate",
+   "D": "accommodate"
+  },
+  "answer": "D",
   "answer_text": null,
   "answer_note": null,
-  "answer_source": null,
+  "answer_source": "ai_answer",
   "has_visual": false,
   "text_source": "ocr",
   "page": 10,
@@ -2083,11 +2091,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete"
+   "reocr"
   ],
-  "images": [
-   "images/TET-2012-Paper-unverified/q093.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -2154,8 +2160,13 @@
   "paper": "Paper-unverified",
   "q_no": 96,
   "context": null,
-  "question": "Choose the correct option to fill in the blank : Each page of any book on prose is divided into : paragraphs words\n(d) None of the above",
-  "options": {},
+  "question": "Choose the correct option to fill in the blank : uity and unity. Each page of any book on prose is divided into :",
+  "options": {
+   "A": "sentences",
+   "B": "paragraphs",
+   "C": "words",
+   "D": "None of the above"
+  },
   "answer": null,
   "answer_text": null,
   "answer_note": null,
@@ -2168,11 +2179,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete"
+   "reocr"
   ],
-  "images": [
-   "images/TET-2012-Paper-unverified/q096.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -2268,12 +2277,17 @@
   "paper": "Paper-unverified",
   "q_no": 100,
   "context": null,
-  "question": "The proper sequence of acquiring the skills of learning a language is :\n(a) listening-speaking-reading-writing\n(b) speaking-listening-reading-writing c)reading-writing-listening-speaking\n(d) listening-reading-speaking-writing.",
-  "options": {},
-  "answer": null,
+  "question": "The proper sequence of acquiring the skills of learning a language is :",
+  "options": {
+   "A": "listening-speaking-reading-writing",
+   "B": "speaking-listening-reading-writing",
+   "C": "reading-writing-listening-speaking",
+   "D": "listening-reading-speaking-writing"
+  },
+  "answer": "A",
   "answer_text": null,
   "answer_note": null,
-  "answer_source": null,
+  "answer_source": "ai_answer",
   "has_visual": false,
   "text_source": "ocr",
   "page": 11,
@@ -2282,11 +2296,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete"
+   "reocr"
   ],
-  "images": [
-   "images/TET-2012-Paper-unverified/q100.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -2414,8 +2426,13 @@
   "paper": "Paper-unverified",
   "q_no": 105,
   "context": null,
-  "question": "Choose the correct statement about curriculum. () Curriculum should be always rgi. () Curriculum should be teacher ce.\n(d) School curriculum should be framed only by the school teachers.",
-  "options": {},
+  "question": "Choose the correct statement about curriculum.",
+  "options": {
+   "A": "Curriculum should be always rigid.",
+   "B": "Curriculum should be teacher centred.",
+   "C": "Teacher should prepare his/her own scheme of teaching on the basis of the curriculum.",
+   "D": "School curriculum should be framed only by the school teachers."
+  },
   "answer": null,
   "answer_text": null,
   "answer_note": null,
@@ -2428,11 +2445,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete"
+   "reocr"
   ],
-  "images": [
-   "images/TET-2012-Paper-unverified/q105.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -2442,12 +2457,17 @@
   "paper": "Paper-unverified",
   "q_no": 106,
   "context": null,
-  "question": "Choose the correct option to complete the sentence : when I entered the room, she a book. reads read is reading (was reading",
-  "options": {},
-  "answer": null,
+  "question": "Choose the correct option to complete the sentence : when I entered the room, she ____ a book.",
+  "options": {
+   "A": "reads",
+   "B": "read",
+   "C": "is reading",
+   "D": "was reading"
+  },
+  "answer": "D",
   "answer_text": null,
   "answer_note": null,
-  "answer_source": null,
+  "answer_source": "ai_answer",
   "has_visual": false,
   "text_source": "ocr",
   "page": 12,
@@ -2456,11 +2476,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete"
+   "reocr"
   ],
-  "images": [
-   "images/TET-2012-Paper-unverified/q106.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -2499,12 +2517,17 @@
   "paper": "Paper-unverified",
   "q_no": 108,
   "context": null,
-  "question": "Choose the correct option of determiners : He was gone to study in European University.\na)a : (b) an : the om one",
-  "options": {},
-  "answer": null,
+  "question": "Choose the correct option of determiners : He was gone to study in ____ European University.",
+  "options": {
+   "A": "a",
+   "B": "an",
+   "C": "the",
+   "D": "one"
+  },
+  "answer": "A",
   "answer_text": null,
   "answer_note": null,
-  "answer_source": null,
+  "answer_source": "ai_answer",
   "has_visual": false,
   "text_source": "ocr",
   "page": 12,
@@ -2513,11 +2536,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete"
+   "reocr"
   ],
-  "images": [
-   "images/TET-2012-Paper-unverified/q108.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -2589,12 +2610,17 @@
   "paper": "Paper-unverified",
   "q_no": 111,
   "context": null,
-  "question": "Choose the appropriate preposition to fill in the blank in the following sentence : The nurse rushed out to call the doctor.\n(a)on : (b) in : for : d upon",
-  "options": {},
-  "answer": null,
+  "question": "Choose the appropriate preposition to fill in the blank in the following sentence : The nurse rushed out to call ____ the doctor.",
+  "options": {
+   "A": "on",
+   "B": "in",
+   "C": "for",
+   "D": "upon"
+  },
+  "answer": "C",
   "answer_text": null,
   "answer_note": null,
-  "answer_source": null,
+  "answer_source": "ai_answer",
   "has_visual": false,
   "text_source": "ocr",
   "page": 12,
@@ -2603,11 +2629,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete"
+   "reocr"
   ],
-  "images": [
-   "images/TET-2012-Paper-unverified/q111.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -2646,12 +2670,17 @@
   "paper": "Paper-unverified",
   "q_no": 113,
   "context": null,
-  "question": "Identify the adjective clause. ) I know the person as he came here.) I know the person coming here.\n(c) I know the person who came here. (d) I know the person and he came here.",
-  "options": {},
-  "answer": null,
+  "question": "Identify the adjective clause.",
+  "options": {
+   "A": "I know the person as he came here.",
+   "B": "I know the person coming here.",
+   "C": "I know the person who came here.",
+   "D": "I know the person and he came here."
+  },
+  "answer": "C",
   "answer_text": null,
   "answer_note": null,
-  "answer_source": null,
+  "answer_source": "ai_answer",
   "has_visual": false,
   "text_source": "ocr",
   "page": 12,
@@ -2660,11 +2689,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete"
+   "reocr"
   ],
-  "images": [
-   "images/TET-2012-Paper-unverified/q113.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -2790,12 +2817,17 @@
   "paper": "Paper-unverified",
   "q_no": 118,
   "context": null,
-  "question": "Choose the correct tag : He will come, • will he? (won't he? (c) can't he? (d shouldn't he?",
-  "options": {},
-  "answer": null,
+  "question": "He will come, ____.",
+  "options": {
+   "A": "will he?",
+   "B": "won't he?",
+   "C": "can't he?",
+   "D": "shouldn't he?"
+  },
+  "answer": "B",
   "answer_text": null,
   "answer_note": null,
-  "answer_source": null,
+  "answer_source": "ai_answer",
   "has_visual": false,
   "text_source": "ocr",
   "page": 13,
@@ -2804,11 +2836,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete"
+   "reocr"
   ],
-  "images": [
-   "images/TET-2012-Paper-unverified/q118.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -2906,7 +2936,7 @@
   "images": [
    "images/TET-2012-Paper-unverified/q121.webp"
   ],
-  "in_site": true
+  "in_site": false
  },
  {
   "id": "TET-2012-Paper-unverified-Q122",
@@ -3001,7 +3031,7 @@
   "images": [
    "images/TET-2012-Paper-unverified/q125.webp"
   ],
-  "in_site": true
+  "in_site": false
  },
  {
   "id": "TET-2012-Paper-unverified-Q126",
@@ -3098,7 +3128,7 @@
   "images": [
    "images/TET-2012-Paper-unverified/q129.webp"
   ],
-  "in_site": true
+  "in_site": false
  },
  {
   "id": "TET-2012-Paper-unverified-Q130",
@@ -3127,7 +3157,7 @@
   "images": [
    "images/TET-2012-Paper-unverified/q130.webp"
   ],
-  "in_site": true
+  "in_site": false
  },
  {
   "id": "TET-2012-Paper-unverified-Q131",
@@ -3196,7 +3226,7 @@
   "images": [
    "images/TET-2012-Paper-unverified/q132.webp"
   ],
-  "in_site": true
+  "in_site": false
  },
  {
   "id": "TET-2012-Paper-unverified-Q133",
@@ -3267,7 +3297,7 @@
   "images": [
    "images/TET-2012-Paper-unverified/q134.webp"
   ],
-  "in_site": true
+  "in_site": false
  },
  {
   "id": "TET-2012-Paper-unverified-Q135",
@@ -3371,7 +3401,7 @@
   "images": [
    "images/TET-2012-Paper-unverified/q137.webp"
   ],
-  "in_site": true
+  "in_site": false
  },
  {
   "id": "TET-2012-Paper-unverified-Q138",
@@ -3406,7 +3436,7 @@
   "images": [
    "images/TET-2012-Paper-unverified/q138.webp"
   ],
-  "in_site": true
+  "in_site": false
  },
  {
   "id": "TET-2012-Paper-unverified-Q139",
@@ -3509,7 +3539,7 @@
   "images": [
    "images/TET-2012-Paper-unverified/q143.webp"
   ],
-  "in_site": true
+  "in_site": false
  },
  {
   "id": "TET-2012-Paper-unverified-Q144",
@@ -3543,7 +3573,7 @@
   "images": [
    "images/TET-2012-Paper-unverified/q144.webp"
   ],
-  "in_site": true
+  "in_site": false
  },
  {
   "id": "TET-2012-Paper-unverified-Q145",
@@ -3612,7 +3642,7 @@
   "images": [
    "images/TET-2012-Paper-unverified/q147.webp"
   ],
-  "in_site": true
+  "in_site": false
  },
  {
   "id": "TET-2012-Paper-unverified-Q148",
@@ -3647,7 +3677,7 @@
   "images": [
    "images/TET-2012-Paper-unverified/q148.webp"
   ],
-  "in_site": true
+  "in_site": false
  },
  {
   "id": "TET-2012-Paper-unverified-Q149",
@@ -3682,7 +3712,7 @@
   "images": [
    "images/TET-2012-Paper-unverified/q149.webp"
   ],
-  "in_site": true
+  "in_site": false
  },
  {
   "id": "TET-2012-Paper-unverified-Q150",
@@ -3716,6 +3746,6 @@
   "images": [
    "images/TET-2012-Paper-unverified/q150.webp"
   ],
-  "in_site": true
+  "in_site": false
  }
 ]

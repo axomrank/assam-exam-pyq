@@ -571,9 +571,11 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "reocr"
+   "symbols"
   ],
-  "images": [],
+  "images": [
+   "images/APSC-Soil-Conservation-Ranger-2025-Physics-PYQ-Soil-Con-Rngr/q019.webp"
+  ],
   "in_site": true
  },
  {
@@ -660,9 +662,11 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "reocr"
+   "symbols"
   ],
-  "images": [],
+  "images": [
+   "images/APSC-Soil-Conservation-Ranger-2025-Physics-PYQ-Soil-Con-Rngr/q022.webp"
+  ],
   "in_site": true
  },
  {
@@ -752,9 +756,11 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "reocr"
+   "symbols"
   ],
-  "images": [],
+  "images": [
+   "images/APSC-Soil-Conservation-Ranger-2025-Physics-PYQ-Soil-Con-Rngr/q025.webp"
+  ],
   "in_site": true
  },
  {
@@ -1368,9 +1374,11 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "reocr"
+   "symbols"
   ],
-  "images": [],
+  "images": [
+   "images/APSC-Soil-Conservation-Ranger-2025-Physics-PYQ-Soil-Con-Rngr/q045.webp"
+  ],
   "in_site": true
  },
  {
@@ -1428,9 +1436,11 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "reocr"
+   "symbols"
   ],
-  "images": [],
+  "images": [
+   "images/APSC-Soil-Conservation-Ranger-2025-Physics-PYQ-Soil-Con-Rngr/q047.webp"
+  ],
   "in_site": true
  },
  {
@@ -1519,9 +1529,11 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "reocr"
+   "symbols"
   ],
-  "images": [],
+  "images": [
+   "images/APSC-Soil-Conservation-Ranger-2025-Physics-PYQ-Soil-Con-Rngr/q050.webp"
+  ],
   "in_site": true
  },
  {
@@ -1729,9 +1741,11 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "reocr"
+   "symbols"
   ],
-  "images": [],
+  "images": [
+   "images/APSC-Soil-Conservation-Ranger-2025-Physics-PYQ-Soil-Con-Rngr/q057.webp"
+  ],
   "in_site": true
  },
  {
@@ -1993,9 +2007,11 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "reocr"
+   "symbols"
   ],
-  "images": [],
+  "images": [
+   "images/APSC-Soil-Conservation-Ranger-2025-Physics-PYQ-Soil-Con-Rngr/q066.webp"
+  ],
   "in_site": true
  },
  {
@@ -2608,9 +2624,11 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "reocr"
+   "symbols"
   ],
-  "images": [],
+  "images": [
+   "images/APSC-Soil-Conservation-Ranger-2025-Physics-PYQ-Soil-Con-Rngr/q087.webp"
+  ],
   "in_site": true
  },
  {
@@ -2970,12 +2988,12 @@
   "paper": "Physics-PYQ-Soil-Con-Rngr",
   "q_no": 100,
   "context": null,
-  "question": "Which of the following is correct?\n(A) A molecule can have zero vibrational energy\n(B) A molecule can have zero rotational energy",
+  "question": "Which of the following is correct?",
   "options": {
-   "A": "Both vibrational and rotational energies can be zero",
-   "B": "None of the above",
-   "C": "PHSC/CSR/03/26/82-A 15 [P.T.O.",
-   "D": "PHSC/CSR/03/26/82-A 16 26T-160×4"
+   "A": "A molecule can have zero vibrational energy",
+   "B": "A molecule can have zero rotational energy",
+   "C": "Both vibrational and rotational energies can be zero",
+   "D": "None of the above"
   },
   "answer": "B",
   "answer_text": null,
@@ -2989,13 +3007,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "match_unverified"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-Soil-Conservation-Ranger-2025-Physics-PYQ-Soil-Con-Rngr/q100.webp",
-   "images/APSC-Soil-Conservation-Ranger-2025-Physics-PYQ-Soil-Con-Rngr/q100-1.webp",
-   "images/APSC-Soil-Conservation-Ranger-2025-Physics-PYQ-Soil-Con-Rngr/q100-2.webp"
-  ],
+  "images": [],
   "in_site": true
  }
 ]

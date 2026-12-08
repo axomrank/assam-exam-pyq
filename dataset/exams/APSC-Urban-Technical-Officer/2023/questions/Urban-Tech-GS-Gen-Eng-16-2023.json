@@ -6,10 +6,10 @@
   "paper": "Urban-Tech-GS-Gen-Eng-16-2023",
   "q_no": 1,
   "context": null,
-  "question": "'SAGAR SAMRIDDHI' is an online dredging monitoring system in order to accelerate Waste to Wealth' initiative of the Union Ministry of Ports, Shipping and Waterways (MoPSW). The system has been developed by National Technology Centre for Ports, Waterways and Coasts (NTCPWC), the technological arm of MoPSW. This system strengthens the Atmanirbhar Bharat and Make in India vision of Hon'ble PM Modi. The 'SAGAR SAMRIDDHI' system facilitates I. real time dredging progress report II. daily and monthly progress visualization III. dredger performance and downtime monitoring IV. easy location track data with snapshot of loading, uploading and idle time",
+  "question": "'SAGAR SAMRIDDHI' is an online dredging monitoring system in order to accelerate Waste to Wealth' initiative of the Union Ministry of Ports, Shipping and Waterways (MoPSW). The system has been developed by National Technology Centre for Ports, Waterways and Coasts (NTCPWC), the technological arm of MoPSW. This system strengthens the Atmanirbhar Bharat and Make in India vision of Hon'ble PM Modi. The 'SAGAR SAMRIDDHI' system facilitates I. real time dredging progress report II. daily and monthly progress visualization III. dredger performance and downtime monitoring IV. easy location track data with snapshot of loading, uploading and idle time Examine the statements given above and select the correct option with reference to the capabilities of 'SAGAR SAMRIDDHI'.",
   "options": {
-   "A": "Examine the statements given above and select the correct option with reference to the capabilities of 'SAGAR SAMRIDDHI'.",
-   "B": "I only II and III only",
+   "A": "I only",
+   "B": "II and III only",
    "C": "II and IV only",
    "D": "ll of the above"
   },
@@ -25,11 +25,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "match_unverified"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-Urban-Technical-Officer-2023-Urban-Tech-GS-Gen-Eng-16-2023/q001.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -453,12 +451,12 @@
   "paper": "Urban-Tech-GS-Gen-Eng-16-2023",
   "q_no": 16,
   "context": null,
-  "question": "Consider the following pairs : I. You Can Win : Shiv Khera II. The Magic of : David Schwartz Thinking Big III. Ikigai : H. G. Wells IV. Atomic Habits : James Clear\nWhich of the pairs given above is/are not correct?",
+  "question": "Consider the following pairs :\nI. You Can Win : Shiv Khera\nII. The Magic of Thinking Big : David Schwartz\nIII. Ikigai : H. G. Wells\nIV. Atomic Habits : James Clear\nWhich of the pairs given above is/are not correct?",
   "options": {
-   "A": "III only I and II only",
-   "B": "II and IV only",
-   "C": "None of the above",
-   "D": "5 { P.T.O."
+   "A": "III only",
+   "B": "I and II only",
+   "C": "II and IV only",
+   "D": "None of the above"
   },
   "answer": "A",
   "answer_text": null,
@@ -472,12 +470,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "symbols",
-   "match_unverified"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-Urban-Technical-Officer-2023-Urban-Tech-GS-Gen-Eng-16-2023/q016.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -1582,7 +1577,7 @@
    "A": "Rigveda",
    "B": "Yajurveda",
    "C": "Atharvaveda",
-   "D": "DAyurveda"
+   "D": "Ayurveda"
   },
   "answer": "D",
   "answer_text": null,
@@ -2169,8 +2164,13 @@
   "paper": "Urban-Tech-GS-Gen-Eng-16-2023",
   "q_no": 75,
   "context": null,
-  "question": "Choose the appropriate option that fills in the given sentence correctly. \"Smoking will never be given up, the tobacco industry thrives.\" () so that ( though as long as (D) as if",
-  "options": {},
+  "question": "Choose the appropriate option that fills in the given sentence correctly.",
+  "options": {
+   "A": "\"Smoking will never be given up, the tobacco industry thrives.\"",
+   "B": "so that",
+   "C": "though",
+   "D": "s long as (D) as if"
+  },
   "answer": "C",
   "answer_text": null,
   "answer_note": null,
@@ -2183,11 +2183,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-Urban-Technical-Officer-2023-Urban-Tech-GS-Gen-Eng-16-2023/q075.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -2458,7 +2456,7 @@
   "paper": "Urban-Tech-GS-Gen-Eng-16-2023",
   "q_no": 85,
   "context": null,
-  "question": "Match List-I with List—II :\nList-I:\n  a. The Muslim League observed the resignation of Congress Ministers as Deliverance Day\n  b. Death of Gopal Krishna Gokhale\n  c. Tilak sentenced to 6 years deportation on charges of sedition\n  d. All India strike over Rowlatt Bill\nList-II:\n  1. 22nd July, 1908\n  2. 19th February, 1915\n  3. 23rd March, 1918 4.6th April, 1919 5.22nd December, 1939\nSelect the correct option.",
+  "question": "Match List-I with List-II :\nList-I:\n  a. The Muslim League observed the resignation of Congress Ministers as Deliverance Day\n  b. Death of Gopal Krishna Gokhale\n  c. Tilak sentenced to 6 years deportation on charges of sedition\n  d. All India strike over Rowlatt Bill\nList-II:\n  1. 22nd July, 1908\n  2. 19th February, 1915\n  3. 23rd March, 1918\n  4. 6th April, 1919\n  5. 22nd December, 1939\nSelect the correct option.",
   "options": {
    "A": "a-5, b-2, c-1, d-4",
    "B": "a-4, b-3, c-2, d-1",
@@ -2478,11 +2476,9 @@
   "subtopic": "",
   "match": true,
   "flags": [
-   "match_unverified"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-Urban-Technical-Officer-2023-Urban-Tech-GS-Gen-Eng-16-2023/q085.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -2521,8 +2517,13 @@
   "paper": "Urban-Tech-GS-Gen-Eng-16-2023",
   "q_no": 87,
   "context": null,
-  "question": "Which of the following statements given below is/are not correct? I. Swami Vivekananda Assam Youth Empowerment (SVAYEM) Scheme is a flagship program by the Government of Assam to provide the financial support to the youths of Assam. II. Swami Vivekananda Assam Youth Empowerment (SVAYEM) Scheme is presently run by the Department of Industry and Commerce, Govt, of Assam. III. Swami Vivekananda Assam Youth Empowerment (SVAYEM) Scheme is run by the State Finance Department and aims to generate employment oppor-tunities. IV. Swami Vivekananda Assam Youth Empowerment (SVAYEM) Scheme was initiated by the Department of Industry and Commerce, Govt. of Assam.\nSelect the correct option.\n(A) I only (I and III only II only (II only",
-  "options": {},
+  "question": "Which of the following statements given below is/are not correct?\nI. Swami Vivekananda Assam Youth Empowerment (SVAYEM) Scheme is a flagship program by the Government of Assam to provide the financial support to the youths of Assam.\nII. Swami Vivekananda Assam Youth Empowerment (SVAYEM) Scheme is presently run by the Department of Industry and Commerce, Govt. of Assam.\nIII. Swami Vivekananda Assam Youth Empowerment (SVAYEM) Scheme is run by the State Finance Department and aims to generate employment opportunities.\nIV. Swami Vivekananda Assam Youth Empowerment (SVAYEM) Scheme was initiated by the Department of Industry and Commerce, Govt. of Assam.\nSelect the correct option.",
+  "options": {
+   "A": "I only",
+   "B": "I and III only",
+   "C": "II only",
+   "D": "III only"
+  },
   "answer": "C",
   "answer_text": null,
   "answer_note": null,
@@ -2535,11 +2536,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-Urban-Technical-Officer-2023-Urban-Tech-GS-Gen-Eng-16-2023/q087.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -2787,12 +2786,12 @@
   "paper": "Urban-Tech-GS-Gen-Eng-16-2023",
   "q_no": 96,
   "context": null,
-  "question": "Some women of Assam took part in the Civil Disobedience Movement very actively. To mobilize the girls in the National Movement, an organization namely the Mukti Sangha' was established by a few prominent and leading activists. Their fiery spirited i speeches encouraged many young minds to fight for 'Poorna Swaraj'. It was during this movement that at various places of Assam Nari Bahinis' or Women Squads were formed for carrying out various programmes of the movement. Examine the above statement and\nselect the one who was not related with the Mukti Sangha.\n(A) Pushpalata Das\n(B) Sarala Saxena\n(C) Punyaprava Barua\n(D) None of the above\n97. Kautilya, in Arthashastra, provided the detailed theory that described the entire rules and regulations for the administration of the State. This theory of Kautilya is also known as Saptanga Theory. According to Kautilya, there are seven elements of the State which are very important for the efficient and proper administration of the State. Examine the above statement and pick the odd one out with reference to the seven elements of the State according to Kautilya.\nI. Swami\nII. Danda\nIII. Kosha\nIV. Nyaya\nSelect the correct option.\n(A) I only",
+  "question": "Some women of Assam took part in the Civil Disobedience Movement very actively. To mobilize the girls in the National Movement, an organization namely the 'Mukti Sangha' was established by a few prominent and leading activists. Their fiery spirited speeches encouraged many young minds to fight for 'Poorna Swaraj'. It was during this movement that at various places of Assam 'Nari Bahinis' or Women Squads were formed for carrying out various programmes of the movement.\nExamine the above statement and select the one who was not related with the Mukti Sangha.",
   "options": {
-   "A": "III only",
-   "B": "IV only",
-   "C": "I and III only",
-   "D": "21 [ P.T.O."
+   "A": "Pushpalata Das",
+   "B": "Sarala Saxena",
+   "C": "Punyaprava Barua",
+   "D": "None of the above"
   },
   "answer": "D",
   "answer_text": null,
@@ -2806,11 +2805,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "match_unverified"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-Urban-Technical-Officer-2023-Urban-Tech-GS-Gen-Eng-16-2023/q096.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {

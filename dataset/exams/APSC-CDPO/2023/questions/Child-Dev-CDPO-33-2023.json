@@ -2782,7 +2782,7 @@
    "A": "active participation",
    "B": "dramatization",
    "C": "characters",
-   "D": "DAll of the above"
+   "D": "All of the above"
   },
   "answer": "A",
   "answer_text": null,
@@ -2811,7 +2811,7 @@
    "A": "active participation",
    "B": "dramatization",
    "C": "characters",
-   "D": "DAll of the above"
+   "D": "All of the above"
   },
   "answer": "D",
   "answer_text": null,
@@ -2896,9 +2896,9 @@
   "question": "Concept of time helps in development of",
   "options": {
    "A": "language",
-   "B": "mathematics writing reading",
-   "C": "CHD/OPDC/24/10-A 15 [ P.T.O.",
-   "D": "CHD/OPDC/24/10-A 16 T25—155×4"
+   "B": "mathematics",
+   "C": "writing",
+   "D": "reading"
   },
   "answer": "B",
   "answer_text": null,
@@ -2912,13 +2912,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "match_unverified"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-CDPO-2023-Child-Dev-CDPO-33-2023/q100.webp",
-   "images/APSC-CDPO-2023-Child-Dev-CDPO-33-2023/q100-1.webp",
-   "images/APSC-CDPO-2023-Child-Dev-CDPO-33-2023/q100-2.webp"
-  ],
+  "images": [],
   "in_site": true
  }
 ]

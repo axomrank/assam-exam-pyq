@@ -151,12 +151,12 @@
   "paper": "AM-AEGCL-GS-13-2023",
   "q_no": 6,
   "context": null,
-  "question": "opening the Booklet. In case of any discrepancy, please report the same to the Invigilator.\nNo candidate shall be admitted to the Examination Hall/Room 20 minutes after the commencement of the",
+  "question": "17, 44, 62, 53, ____",
   "options": {
-   "A": "",
-   "B": "",
-   "C": "",
-   "D": ""
+   "A": "66",
+   "B": "26",
+   "C": "29",
+   "D": "63"
   },
   "answer": "B",
   "answer_text": null,
@@ -170,12 +170,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete",
-   "options_repeat"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-AEGCL-Assistant-Manager-2023-AM-AEGCL-GS-13-2023/q006.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -2141,12 +2138,12 @@
   "paper": "AM-AEGCL-GS-13-2023",
   "q_no": 75,
   "context": null,
-  "question": "Which of the following vaccineused against infection?\n(A) Sinovac\n(B) Moderna",
+  "question": "Which of the following is mRNA vaccine used against COVID-19 infection?",
   "options": {
-   "A": "Sputnik",
-   "B": "Novavax with their Sobriquets 1. Sewali Kavi 2. Bihogi Kavi 3. Luit Konwar 4.Geeti Kavi Dhwani Kavi 6. Agni Kavi d e f 2 3 5 d e f 2 4 6 d e f 3 1 2 a d e f 1 6 4 ibmi ra is mRNA COVID-19 •",
-   "C": "Direction : In the following questions",
-   "D": "7679), choose the correct word which is similar in meaning to the word given below."
+   "A": "Sinovac",
+   "B": "Moderna",
+   "C": "Sputnik",
+   "D": "Novavax"
   },
   "answer": "B",
   "answer_text": null,
@@ -2160,13 +2157,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "possibly_merged",
-   "match_unverified"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-AEGCL-Assistant-Manager-2023-AM-AEGCL-GS-13-2023/q075.webp",
-   "images/APSC-AEGCL-Assistant-Manager-2023-AM-AEGCL-GS-13-2023/q075-1.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -2522,12 +2515,12 @@
   "paper": "AM-AEGCL-GS-13-2023",
   "q_no": 87,
   "context": null,
-  "question": "Hobson's choice\n(A) Excellent choice\n(B) No choice at all",
+  "question": "Hobson's choice",
   "options": {
-   "A": "First choice",
-   "B": "The lost choice",
-   "C": "Direction : In the following questions",
-   "D": "88-91), choose the correct spelling of the words given below."
+   "A": "Excellent choice",
+   "B": "No choice at all",
+   "C": "First choice",
+   "D": "The lost choice"
   },
   "answer": "B",
   "answer_text": null,
@@ -2541,11 +2534,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "match_unverified"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-AEGCL-Assistant-Manager-2023-AM-AEGCL-GS-13-2023/q087.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -2555,11 +2546,11 @@
   "paper": "AM-AEGCL-GS-13-2023",
   "q_no": 88,
   "context": null,
-  "question": "",
+  "question": "In the following questions (88-91), choose the correct spelling of the words given below.",
   "options": {
    "A": "Dansuese",
-   "B": "Danseus KewoLaGIm",
-   "C": "Danseuse Insibodo",
+   "B": "Danseus",
+   "C": "Danseuse",
    "D": "Densuace"
   },
   "answer": "C",
@@ -2574,11 +2565,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "question_short"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-AEGCL-Assistant-Manager-2023-AM-AEGCL-GS-13-2023/q088.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -2588,7 +2577,7 @@
   "paper": "AM-AEGCL-GS-13-2023",
   "q_no": 89,
   "context": null,
-  "question": "",
+  "question": "In the following questions (88-91), choose the correct spelling of the words given below.",
   "options": {
    "A": "Rihearsel",
    "B": "Riharsel",
@@ -2607,11 +2596,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "question_short"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-AEGCL-Assistant-Manager-2023-AM-AEGCL-GS-13-2023/q089.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -2621,7 +2608,7 @@
   "paper": "AM-AEGCL-GS-13-2023",
   "q_no": 90,
   "context": null,
-  "question": "",
+  "question": "In the following questions (88-91), choose the correct spelling of the words given below.",
   "options": {
    "A": "Massacar",
    "B": "Massacre",
@@ -2640,11 +2627,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "question_short"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-AEGCL-Assistant-Manager-2023-AM-AEGCL-GS-13-2023/q090.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -2654,7 +2639,7 @@
   "paper": "AM-AEGCL-GS-13-2023",
   "q_no": 91,
   "context": null,
-  "question": "",
+  "question": "In the following questions (88-91), choose the correct spelling of the words given below.",
   "options": {
    "A": "Sanctimonous",
    "B": "Sanctimonious",
@@ -2673,11 +2658,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "question_short"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-AEGCL-Assistant-Manager-2023-AM-AEGCL-GS-13-2023/q091.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -2687,12 +2670,12 @@
   "paper": "AM-AEGCL-GS-13-2023",
   "q_no": 92,
   "context": null,
-  "question": "Which one of the following collective nouns is not appropriate?\n(A) A flock of wolves",
+  "question": "Which one of the following collective nouns is not appropriate?",
   "options": {
-   "A": "A pride of lions ) A parliament of owls",
-   "B": "A dray ofsquirrels)",
-   "C": "Direction : In the following questions Direction : In the following questions",
-   "D": "93-96), choose the correct phrasal verb in the blanks."
+   "A": "A flock of wolves",
+   "B": "A pride of lions",
+   "C": "A parliament of owls",
+   "D": "A dray of squirrels"
   },
   "answer": "A",
   "answer_text": null,
@@ -2706,12 +2689,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "match_unverified"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-AEGCL-Assistant-Manager-2023-AM-AEGCL-GS-13-2023/q092.webp",
-   "images/APSC-AEGCL-Assistant-Manager-2023-AM-AEGCL-GS-13-2023/q092-1.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -2924,12 +2904,12 @@
   "paper": "AM-AEGCL-GS-13-2023",
   "q_no": 100,
   "context": null,
-  "question": "Pranita sings very well, ?\n(A) does she\n(B) doesn't she\n() isn't she\n(D)aren't she\n17 Q-IEVECCDJOP.T.O. \"oemoo adj ritiw exnsid odt ni Un joof-re) bicbosjfove'\nIomb un Nig s er dotnmont re ad (A) 10 (8)\nmon (0) rl (0)\nfoodoe, ant ovaal I fiw yort 8e M90\nsonie (A) no (8) iot (0) 1s:(0)\n10 folg 6 i bollertsup evid yoilt .ee bral\n70 :(A) e(8)\n(c) 0n6\n(D) to\n,Mlow Yiov egnie Atiasrl .Oo1 ode 890b (A)\nade tresob (8) ade snei (0)\nSde yny1s (d) diyrollol erb.ml noitosid hev (esidg joeroo ar) saoodo (ae-be) ineid, srs\nblids ont fol sllind ybotaup erinom ynsm 10) lo boggsib\nnwob hegasnb (8)\n(c) qigaReq ou",
+  "question": "Pranita sings very well, ____?",
   "options": {
-   "A": "qla68eq m nodi bas glil aid L ot bstiala aH pe codtons no Xisdms o) babioeh no-xlosd lool (A)",
-   "B": "' pook psck nJ (0) jook peck pol) awob Nood yool (0) Irbib alnoisq, aiH 8e EYB bus \"alnoisgbnerg. peame:cougicre: toods tag (A) j8g",
-   "C": "Ber sjouR no t98 (0) Io) das of buoiq'oot at olonu .t0 siuo bond adi brtan (80) elrvo bund (0) anjob fmed (d) AM/AEGCL/GS/23/11-D 19 a-E\\ESPOOOP.T.O.",
-   "D": "AM/AEGCL/GS/23/11-D 20 24T825×4"
+   "A": "does she",
+   "B": "doesn't she",
+   "C": "isn't she",
+   "D": "aren't she"
   },
   "answer": "B",
   "answer_text": null,
@@ -2943,16 +2923,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "symbols",
-   "low_confidence",
-   "match_unverified"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-AEGCL-Assistant-Manager-2023-AM-AEGCL-GS-13-2023/q100.webp",
-   "images/APSC-AEGCL-Assistant-Manager-2023-AM-AEGCL-GS-13-2023/q100-1.webp",
-   "images/APSC-AEGCL-Assistant-Manager-2023-AM-AEGCL-GS-13-2023/q100-2.webp",
-   "images/APSC-AEGCL-Assistant-Manager-2023-AM-AEGCL-GS-13-2023/q100-3.webp"
-  ],
+  "images": [],
   "in_site": true
  }
 ]

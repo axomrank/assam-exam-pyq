@@ -66,17 +66,17 @@
   "paper": "Paper",
   "q_no": 6,
   "context": null,
-  "question": "There are 100 (One hundred) questions in this Booklet, each carrying 1 (One) mark.\nEach question or incomplete statement is followed by 4 (Four) suggested answers—(A), (B), and (D).",
+  "question": "Which of the following celestial bodies is also known as Morning Star?",
   "options": {
-   "A": "",
-   "B": "",
-   "C": "",
-   "D": ""
+   "A": "Alpha Centauri",
+   "B": "Proxima Centauri",
+   "C": "Polestar",
+   "D": "Venus"
   },
-  "answer": null,
+  "answer": "D",
   "answer_text": null,
   "answer_note": null,
-  "answer_source": null,
+  "answer_source": "ai_answer",
   "has_visual": false,
   "text_source": "ocr",
   "page": 2,
@@ -85,12 +85,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete",
-   "options_repeat"
+   "reocr"
   ],
-  "images": [
-   "images/DHS-Grade-III-2021-Paper/q006.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -100,17 +97,17 @@
   "paper": "Paper",
   "q_no": 7,
   "context": null,
-  "question": "Mark the answer by darkening the appropriate circle in the OMR Answer Sheet using black ballpoint pen.\nMarking of more than one answer against any question will be treated as incorrect response and no",
+  "question": "Baikal Lake is situated in",
   "options": {
-   "A": "",
-   "B": "",
-   "C": "",
-   "D": ""
+   "A": "Russia",
+   "B": "Ethiopia",
+   "C": "South Africa",
+   "D": "Switzerland"
   },
-  "answer": null,
+  "answer": "A",
   "answer_text": null,
   "answer_note": null,
-  "answer_source": null,
+  "answer_source": "ai_answer",
   "has_visual": false,
   "text_source": "ocr",
   "page": 2,
@@ -119,12 +116,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete",
-   "options_repeat"
+   "reocr"
   ],
-  "images": [
-   "images/DHS-Grade-III-2021-Paper/q007.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -163,17 +157,17 @@
   "paper": "Paper",
   "q_no": 9,
   "context": null,
-  "question": "marked answer.\nNo part of the Question Booklet or the OMR Answer Sheet shall be detached or defaced under any",
+  "question": "Where is the world's largest desert lake situated?",
   "options": {
-   "A": "",
-   "B": "",
-   "C": "",
-   "D": ""
+   "A": "Asia",
+   "B": "Europe",
+   "C": "Africa",
+   "D": "Australia"
   },
-  "answer": null,
+  "answer": "C",
   "answer_text": null,
   "answer_note": null,
-  "answer_source": null,
+  "answer_source": "ai_answer",
   "has_visual": false,
   "text_source": "ocr",
   "page": 2,
@@ -182,12 +176,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete",
-   "options_repeat"
+   "reocr"
   ],
-  "images": [
-   "images/DHS-Grade-III-2021-Paper/q009.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -313,12 +304,12 @@
   "paper": "Paper",
   "q_no": 14,
   "context": null,
-  "question": "The Jagannath Temple is located in\n(A) Mathura\n(B) Vrindavan\n(C) Puri\n(D) Mount Abu\n/11 16.Dachigam National Park is situated in\n(A) Jammu and Kashmir\n(B) Karnataka\n(C) Uttarakhand\n(D) Tamil Nadu\n16. Which of the following is not a Kharif crop?\n(v) Rice\n(B) Linseed\n(C) Maize\n(D) Millet\n7. Who among the following is not a recipient of Bharat Ratna?\n(A) Rabindranath Tagore\n(B) Dr. Radhakrishnan\n(C) Pandit Ravishankar\n(D) C. V. Raman\n18. What is the capital of Lakshadweep?\n(A) Silvassa\n(B) Kozhikode\n(C) Kavaratti\n(D) Puducherry\n4 [ Contd. /1 9 The Headquarters of Central Railway is situated in",
+  "question": "The Jagannath Temple is located in",
   "options": {
-   "A": "Mumbai",
-   "B": "Jabalpur",
-   "C": "Bilaspur",
-   "D": "Gorakhpur"
+   "A": "Mathura",
+   "B": "Vrindavan",
+   "C": "Puri",
+   "D": "Mount Abu"
   },
   "answer": "C",
   "answer_text": null,
@@ -332,12 +323,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "match_unverified"
+   "reocr"
   ],
-  "images": [
-   "images/DHS-Grade-III-2021-Paper/q014.webp",
-   "images/DHS-Grade-III-2021-Paper/q014-1.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -378,10 +366,10 @@
   "context": null,
   "question": "What is the capital of Lakshadweep?",
   "options": {
-   "A": "Silvassa Mumbai appointed by the President of India",
-   "B": "Kozhikode Jabalpur",
-   "C": "Kavaratti nominated by the President of India Bilaspur",
-   "D": "Puducherry 4 [ Contd. /1 www..com 9 The Headquarters of Central Railway is The Vice President of India is situated in clected by the membcrs of both (v) the Houses of the Parliament selected by the Indian Cabinet Gorakhpur"
+   "A": "Silvassa",
+   "B": "Kozhikode",
+   "C": "Kavaratti",
+   "D": "Puducherry"
   },
   "answer": "C",
   "answer_text": null,
@@ -395,12 +383,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "possibly_merged"
+   "reocr"
   ],
-  "images": [
-   "images/DHS-Grade-III-2021-Paper/q018.webp",
-   "images/DHS-Grade-III-2021-Paper/q018-1.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {

@@ -1448,12 +1448,12 @@
   "paper": "JrInfoPR-19-2023",
   "q_no": 51,
   "context": null,
-  "question": "Consider the following statements and select the correct answer from the codes given below : I. The active ingredient of Milk of Magnesia is magnesium hydroxide. II. The active ingredient of Milk of Magnesia is magnesium oxide. III. Milk of Magnesia was patented by Charles H. Phillips in 1873. IV. Milk of Magnesia was named after the village where Charles\nH. Phillips was born.\nCodes :",
+  "question": "Consider the following statements and select the correct answer from the codes given below :\nI. The active ingredient of Milk of Magnesia is magnesium hydroxide.\nII. The active ingredient of Milk of Magnesia is magnesium oxide.\nIII. Milk of Magnesia was patented by Charles H. Phillips in 1873.\nIV. Milk of Magnesia was named after the village where Charles H. Phillips was born.",
   "options": {
    "A": "I and III only",
-   "B": "II and III III and IV only",
-   "C": "I, III and IV",
-   "D": "9 8ISASP.T.O."
+   "B": "II and III",
+   "C": "III and IV only",
+   "D": "I, III and IV"
   },
   "answer": "A",
   "answer_text": null,
@@ -1467,11 +1467,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "match_unverified"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-Junior-IPR-Officer-2023-JrInfoPR-19-2023/q051.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -1802,12 +1800,12 @@
   "paper": "JrInfoPR-19-2023",
   "q_no": 63,
   "context": null,
-  "question": "Who is the author of Asamiya Manuhar Itihas?\n(A) Dr. Nagen Saikia",
+  "question": "Who is the author of Asamiya Manuhar Itihas?",
   "options": {
-   "A": "Dr. Prafulla Chandra Mahanta",
-   "B": "Parag Kumar Das",
-   "C": "Dr. H. K. Borpujari",
-   "D": "11 8-1S|ES[P.T.O."
+   "A": "Dr. Nagen Saikia",
+   "B": "Dr. Prafulla Chandra Mahanta",
+   "C": "Parag Kumar Das",
+   "D": "Dr. H. K. Borpujari"
   },
   "answer": "A",
   "answer_text": null,
@@ -1821,11 +1819,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "match_unverified"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-Junior-IPR-Officer-2023-JrInfoPR-19-2023/q063.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -1924,8 +1920,13 @@
   "paper": "JrInfoPR-19-2023",
   "q_no": 67,
   "context": null,
-  "question": "Arrange the following rivers of bivPeninsularIndiaasoperthe modescending order of their lengths : I. Narmada II. Krishna I8 sioihA III. Godavari a0 sloihA IV. Mahanadi\nCodes : ep sloihA\n(A) III, I, II and IV mron (B) III, II, I and IV ra gnw(C) II, III, I andiIV agnolad (IV, III, II and I asdtasieg (A)",
-  "options": {},
+  "question": "Arrange the following rivers of biPeninsularIndiaasoperthe modescending order of their lengths : I. Narmada II. Krishna III. Godavari o0 sloihA IV. Mahanadi\nCodes : ep sloihA",
+  "options": {
+   "A": "III, I, II and IV",
+   "B": "mron (B) III, II, I and IV biol",
+   "C": "pjon Iu I 'II 'II ()",
+   "D": "IV, III, II and I"
+  },
   "answer": "B",
   "answer_text": null,
   "answer_note": null,
@@ -1938,11 +1939,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-Junior-IPR-Officer-2023-JrInfoPR-19-2023/q067.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -2012,12 +2011,12 @@
   "paper": "JrInfoPR-19-2023",
   "q_no": 70,
   "context": null,
-  "question": "Consider the following statements regarding different mediums of expression during the National Movement of India\nI. Jana Gana Mana' is the National JOSTIOO Anthem of India and the song was originally composed in Bengali as Bharoto Bhagyo Bidhata' by Rabindranath Tagore.\nII. The first stanza of 'Jana Gana Mana' was adopted by the Constituent Assembly of India as the National Anthem on January 26, 1950. III. Kesari is a Marathi newspaper that was founded on January 4, 1981, by Bal Gangadhar Tilak. IV. The Independent was an Allahabad-based newspaper that was started by Motilal Nehru in 1919.\nSelect the incorrect statement/ statements using the codes given below.\n(A) I and II only ()I, II and III only\n(A) 10\nC) I, II, III and IV\n(D) None of the above\n71. Consider the following statements regarding different soils in India : Eight different soils are found in India as per the Indian Council of Agricultural Research. II. Regular soil has maximum water-retention capacity. III. Alluvial soil is said to be the most productive soil in India. IV. Black soil does not require irrigation for agriculture as it retains water.\nSelect the correctstatement/ statements using the codes given below.\n(A) I only",
+  "question": "Consider the following statements regarding different mediums of expression during the National Movement of India :\nI. 'Jana Gana Mana' is the National Anthem of India and the song was originally composed in Bengali as 'Bharoto Bhagyo Bidhata' by Rabindranath Tagore.\nII. The first stanza of 'Jana Gana Mana' was adopted by the Constituent Assembly of India as the National Anthem on January 26, 1950.\nIII. Kesari is a Marathi newspaper that was founded on January 4, 1981, by Bal Gangadhar Tilak.\nIV. The Independent was an Allahabad-based newspaper that was started by Motilal Nehru in 1919.\nSelect the incorrect statement/statements using the codes given below.",
   "options": {
    "A": "I and II only",
-   "B": "I, II, III and IV",
-   "C": "None of the above",
-   "D": "13 [ P.T.O."
+   "B": "I, II and III only",
+   "C": "I, II, III and IV",
+   "D": "None of the above"
   },
   "answer": "D",
   "answer_text": null,
@@ -2031,11 +2030,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "match_unverified"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-Junior-IPR-Officer-2023-JrInfoPR-19-2023/q070.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -2397,12 +2394,12 @@
   "paper": "JrInfoPR-19-2023",
   "q_no": 83,
   "context": null,
-  "question": "Use appropriate article in the following sentence : Man, thou art wonderful animal. gabog\n(A) the : yIno A\n(B)",
+  "question": "Use appropriate article in the following sentence :\nMan, thou art ______ wonderful animal.",
   "options": {
-   "A": "an (O)",
-   "B": "None of the above",
-   "C": "",
-   "D": "15 -1S\\8S9P.T.O."
+   "A": "the",
+   "B": "a",
+   "C": "an",
+   "D": "None of the above"
   },
   "answer": "B",
   "answer_text": null,
@@ -2416,13 +2413,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete",
-   "symbols",
-   "match_unverified"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-Junior-IPR-Officer-2023-JrInfoPR-19-2023/q083.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -2900,12 +2893,12 @@
   "paper": "JrInfoPR-19-2023",
   "q_no": 100,
   "context": null,
-  "question": "Consider the following statements\nregarding 'Assam Sanskritik\nMahasangram' :\nI. With an aim to identify and\nencourage cultural talents at\ngrassroot level, theAssam\nSanskritik Mahasangram is\nbeing organized by Government\nof Assam.\nII Under the scheme, competitions\nare being organized in 6 (six)\ncategories, viz., Jyoti Sangeet,\nBishnu Rabha Geet, Bhupendra\nSangeet, Rabindra Sangeet,\nBihu Dance and Ethnic Dance\nin three age groups.\nIII. Cash awards will be given to\nwinners of each level.\nIV. The Grand Finale will be held\non 7th February, 2024 at\nSarusajai Stadium, Guwahati.\nSelect the correct answer using the\ncodes given below.",
+  "question": "Consider the following statements regarding 'Assam Sanskritik Mahasangram' :\nI. With an aim to identify and encourage cultural talents at grassroot level, the Assam Sanskritik Mahasangram is being organized by Government of Assam.\nII. Under the scheme, competitions are being organized in 6 (six) categories, viz., Jyoti Sangeet, Bishnu Rabha Geet, Bhupendra Sangeet, Rabindra Sangeet, Bihu Dance and Ethnic Dance in three age groups.\nIII. Cash awards will be given to winners of each level.\nIV. The Grand Finale will be held on 7th February, 2024 at Sarusajai Stadium, Guwahati.\nSelect the correct answer using the codes given below.",
   "options": {
    "A": "I only",
    "B": "I and III",
    "C": "I, II and IV",
-   "D": "III only, SEAL JIPRO/IPR/23/21-B 20 a-1\\8S24T165×4"
+   "D": "III only"
   },
   "answer": "C",
   "answer_text": null,
@@ -2919,14 +2912,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "symbols",
-   "match_unverified"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-Junior-IPR-Officer-2023-JrInfoPR-19-2023/q100.webp",
-   "images/APSC-Junior-IPR-Officer-2023-JrInfoPR-19-2023/q100-1.webp",
-   "images/APSC-Junior-IPR-Officer-2023-JrInfoPR-19-2023/q100-2.webp"
-  ],
+  "images": [],
   "in_site": true
  }
 ]

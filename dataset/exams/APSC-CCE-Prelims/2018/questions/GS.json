@@ -35,12 +35,12 @@
   "paper": "GS",
   "q_no": 2,
   "context": null,
-  "question": "Which Amendment incorporated the Fundamental Duties in the Indian Constitution?\n(A) 40th Amendment\n(B) 42nd Amendment\n(C) 44th Amendment\nNone of the above\n3. In India, who appoint(s) the District Judges?",
+  "question": "Which Amendment incorporated the Fundamental Duties in the Indian Constitution?",
   "options": {
-   "A": "The Governor",
-   "B": "The Judges of the High Court",
-   "C": "The Chief Minister",
-   "D": "The President"
+   "A": "40th Amendment",
+   "B": "42nd Amendment",
+   "C": "44th Amendment",
+   "D": "None of the above"
   },
   "answer": "B",
   "answer_text": null,
@@ -54,11 +54,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "match_unverified"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-CCE-Prelims-2018-GS/q002.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -188,15 +186,15 @@
   "context": null,
   "question": "What is the proportion of seats reserved for women as the Chairperson in the Gram Panchayat?",
   "options": {
-   "A": "",
-   "B": "3",
+   "A": "1/2",
+   "B": "1/3",
    "C": "2/3",
-   "D": ""
+   "D": "1/4"
   },
-  "answer": null,
+  "answer": "B",
   "answer_text": null,
   "answer_note": null,
-  "answer_source": null,
+  "answer_source": "ai_answer",
   "has_visual": false,
   "text_source": "ocr",
   "page": 3,
@@ -205,12 +203,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete",
-   "options_repeat"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-CCE-Prelims-2018-GS/q008.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -657,7 +652,7 @@
   "context": null,
   "question": "Which of the following Wildlife Sanctuaries is located in Udalguri district?",
   "options": {
-   "A": "AChakrashila",
+   "A": "Chakrashila",
    "B": "Bornadi",
    "C": "Amchang",
    "D": "Bura Chapori"
@@ -1006,12 +1001,12 @@
   "paper": "GS",
   "q_no": 36,
   "context": null,
-  "question": "Match List-I with List-II and select the correct answer using the codes given below the Lists :\nList-I:\n  a. PMMY\n  b. PMRY\n  c. PMGSY\n  (A)\nList-II:\n  1. Self-employment scheme\n  2. Scheme for funding non-corporate, non-farm sector scheme forhousing road connectivity for rural India a b c d\n  3. Credit-link subsidy PMAY\n  1 3 4 2",
+  "question": "Match List-I with List-II and select the correct answer using the codes given below the Lists:\nList-I:\n  a. PMMY\n  b. PMRY\n  c. PMGSY\n  d. PMAY\nList-II:\n  1. Self-employment scheme\n  2. Scheme for funding non-corporate, non-farm sector\n  3. Credit-link subsidy scheme for housing\n  4. Scheme for all-weather road connectivity for rural India",
   "options": {
-   "A": "a q c d 2 1 4 3",
-   "B": "a b C d 2 1 3 4",
-   "C": "a b c d 3 4 1 2 7 [ P.T.O. Scanned by CamScanner",
-   "D": "Lh2eppV"
+   "A": "a-1, b-3, c-4, d-2",
+   "B": "a-2, b-1, c-4, d-3",
+   "C": "a-2, b-1, c-3, d-4",
+   "D": "a-3, b-4, c-1, d-2"
   },
   "answer": "A",
   "answer_text": null,
@@ -1026,12 +1021,9 @@
   "subtopic": "",
   "match": true,
   "flags": [
-   "match_unverified"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-CCE-Prelims-2018-GS/q036.webp",
-   "images/APSC-CCE-Prelims-2018-GS/q036-1.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -1099,12 +1091,12 @@
   "paper": "GS",
   "q_no": 39,
   "context": null,
-  "question": "Match List—I with ListI and select the correct answer using thecodes given below the Lists :\nList-I:\n  a. Saubhagya Yojana\n  b. Ujjwala Yojana\n  c. Bharatmala Pariyojana\n  d. UDAN\nList-II:\n  1. Free LPG connection to the poor household electrification\n  2. Universal\n  3. Ude Desh Ka Aam Naagrik\n  4. Umbrella Programme for Highways",
+  "question": "Match List-I with List-II and select the correct answer using the codes given below the Lists:\nList-I:\n  a. Saubhagya Yojana\n  b. Ujjwala Yojana\n  c. Bharatmala Pariyojana\n  d. UDAN\nList-II:\n  1. Free LPG connection to the poor\n  2. Universal household electrification\n  3. Ude Desh Ka Aam Naagrik\n  4. Umbrella Programme for Highways",
   "options": {
-   "A": "Codes :",
-   "B": "a b c d 4 3 1 2 a c 2 1 4 3",
-   "C": "a b c d 2 4 1 3",
-   "D": "a b c d 2 1 3 4"
+   "A": "a-4, b-3, c-1, d-2",
+   "B": "a-2, b-1, c-4, d-3",
+   "C": "a-2, b-4, c-1, d-3",
+   "D": "a-2, b-1, c-3, d-4"
   },
   "answer": "B",
   "answer_text": null,
@@ -1119,11 +1111,9 @@
   "subtopic": "",
   "match": true,
   "flags": [
-   "match_unverified"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-CCE-Prelims-2018-GS/q039.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -1895,8 +1885,13 @@
   "paper": "GS",
   "q_no": 67,
   "context": null,
-  "question": "What does JICF stand for in the context of JICA and the NE Region?\n) Joint India Coordination Forum for development of North-Eastern Region\n) Japan-India Coordination Forum development of North-Eastern Region\nJoint Asia Coordination Forum for development of North-Eastern Region",
-  "options": {},
+  "question": "What does JICF stand for in the context of JICA and the NE Region?",
+  "options": {
+   "A": "Joint India Coordination Forum for development of North-Eastern Region",
+   "B": "Japan-India Coordination Forum for development of North-Eastern Region",
+   "C": "Joint Asia Coordination Forum for development of North-Eastern Region",
+   "D": "None of the above"
+  },
   "answer": null,
   "answer_text": null,
   "answer_note": null,
@@ -1909,11 +1904,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-CCE-Prelims-2018-GS/q067.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -2039,12 +2032,17 @@
   "paper": "GS",
   "q_no": 73,
   "context": null,
-  "question": "Which social networking giant has partnered with National Commission for Women (NCW) to offer digital literacy programme for women?\n(A) Skype\n(B) Facebook- Twitter Linkedin",
-  "options": {},
-  "answer": null,
+  "question": "Which social networking giant has partnered with National Commission for Women (NCW) to offer digital literacy programme for women?",
+  "options": {
+   "A": "Skype",
+   "B": "Facebook",
+   "C": "Twitter",
+   "D": "Linkedin"
+  },
+  "answer": "B",
   "answer_text": null,
   "answer_note": null,
-  "answer_source": null,
+  "answer_source": "ai_answer",
   "has_visual": false,
   "text_source": "ocr",
   "page": 13,
@@ -2053,11 +2051,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-CCE-Prelims-2018-GS/q073.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -2619,8 +2615,13 @@
   "paper": "GS",
   "q_no": 96,
   "context": null,
-  "question": "Who was the first editor of Jonaki?\n(A) Lakshminath Bezbaruah\n(B) Chandra Kumar Agarwalla\n(C) Hemchandra Goswami",
-  "options": {},
+  "question": "Who was the first editor of Jonaki?",
+  "options": {
+   "A": "Lakshminath Bezbaruah",
+   "B": "Chandra Kumar Agarwalla",
+   "C": "Hemchandra Goswami",
+   "D": "Ratneswar Mahanta"
+  },
   "answer": null,
   "answer_text": null,
   "answer_note": null,
@@ -2633,11 +2634,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-CCE-Prelims-2018-GS/q096.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -2705,12 +2704,17 @@
   "paper": "GS",
   "q_no": 99,
   "context": null,
-  "question": "Who among the following was the first recipient of the Assam Valley Literary Award?\n(A) Homen Borgohain\n(C) Bhabendra Nath Saikia\n() NilamPhukan",
-  "options": {},
-  "answer": null,
+  "question": "Who among the following was the first recipient of the Assam Valley Literary Award?",
+  "options": {
+   "A": "Homen Borgohain",
+   "B": "Nabakanta Barua",
+   "C": "Bhabendra Nath Saikia",
+   "D": "Nilamoni Phukan"
+  },
+  "answer": "A",
   "answer_text": null,
   "answer_note": null,
-  "answer_source": null,
+  "answer_source": "ai_answer",
   "has_visual": false,
   "text_source": "ocr",
   "page": 17,
@@ -2719,11 +2723,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-CCE-Prelims-2018-GS/q099.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {

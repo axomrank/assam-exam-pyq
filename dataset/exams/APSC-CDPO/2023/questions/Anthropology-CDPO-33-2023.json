@@ -1318,7 +1318,7 @@
    "A": "Kroeber",
    "B": "Boas",
    "C": "Kluckhohn",
-   "D": "DHutton"
+   "D": "Hutton"
   },
   "answer": "C",
   "answer_text": null,
@@ -1579,7 +1579,7 @@
    "A": "comperative study of different cultures",
    "B": "descriptive account of an ethnic group",
    "C": "evolution of culture",
-   "D": "DAll of the above"
+   "D": "All of the above"
   },
   "answer": "B",
   "answer_text": null,
@@ -2594,7 +2594,7 @@
    "A": "Africa",
    "B": "China",
    "C": "Belgium",
-   "D": "DEgypt"
+   "D": "Egypt"
   },
   "answer": "C",
   "answer_text": null,
@@ -2882,12 +2882,12 @@
   "paper": "Anthropology-CDPO-33-2023",
   "q_no": 100,
   "context": null,
-  "question": "In small, egalitarian societies, part-\ntime magico-religious specialists are\nknown as",
+  "question": "In small, egalitarian societies, part-time magico-religious specialists are known as",
   "options": {
    "A": "priests",
    "B": "shamans",
    "C": "witch doctor",
-   "D": "medicine man ANT/OPDC/24/9-A 15 SEAL ANT/OPDC/24/9-A 16 T25—125×4"
+   "D": "medicine man"
   },
   "answer": "B",
   "answer_text": null,
@@ -2901,13 +2901,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "match_unverified"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-CDPO-2023-Anthropology-CDPO-33-2023/q100.webp",
-   "images/APSC-CDPO-2023-Anthropology-CDPO-33-2023/q100-1.webp",
-   "images/APSC-CDPO-2023-Anthropology-CDPO-33-2023/q100-2.webp"
-  ],
+  "images": [],
   "in_site": true
  }
 ]

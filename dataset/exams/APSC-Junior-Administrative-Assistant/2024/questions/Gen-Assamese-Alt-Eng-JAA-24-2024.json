@@ -6,7 +6,7 @@
   "paper": "Gen-Assamese-Alt-Eng-JAA-24-2024",
   "q_no": 1,
   "context": null,
-  "question": "Attempt any one of the following : 10\n(a) Prepare a report as a correspondent of a leading newspaper on the need for skill-based education in the present time.\n(b) As the Cultural Secretary of your batch, write a report on the recently concluded Cultural Fest organized in your institute.",
+  "question": "Attempt any one of the following :\n(a) Prepare a report as a correspondent of a leading newspaper on the need for skill-based education in the present time.\n(b) As the Cultural Secretary of your batch, write a report on the recently concluded Cultural Fest organized in your institute.",
   "options": {},
   "answer": null,
   "answer_text": null,
@@ -20,11 +20,10 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete"
+   "options_incomplete",
+   "reocr"
   ],
-  "images": [
-   "images/APSC-Junior-Administrative-Assistant-2024-Gen-Assamese-Alt-Eng-JAA-24-2024/q001.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {

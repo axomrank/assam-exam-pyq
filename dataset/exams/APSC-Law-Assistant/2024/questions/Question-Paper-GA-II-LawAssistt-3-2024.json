@@ -40,8 +40,13 @@
   "paper": "Question-Paper-GA-II-LawAssistt-3-2024",
   "q_no": 2,
   "context": null,
-  "question": "Consider the following statements regarding 'Sengol'. Which of the following statements are correct?\n1. This is the same 'Sengol' that was accepted by the first Prime Minister of India from the priests of Tamil Nadu on the night of 14th August, 1947.\n2. It then symbolized transfer of power from the British, now it is a symbol of Amrit Kaal.",
-  "options": {},
+  "question": "Consider the following statements regarding 'Sengol'. Which of the following statements are correct?\n  1. This is the same 'Sengol' that was accepted by the first Prime Minister of India from the priests of Tamil Nadu on the night of 14th August, 1947.\n  2. It then symbolized transfer of power from the British, now it is a symbol of Amrit Kaal.\n  3. So long it was kept in the National Museum, New Delhi.\n  4. Prime Minister Shri Narendra Modi received it and installed it in the new Parliament building on 28th May, 2023.",
+  "options": {
+   "A": "1, 2 and 4 only",
+   "B": "1, 3 and 4 only",
+   "C": "2, 3 and 4 only",
+   "D": "1, 2, 3 and 4"
+  },
   "answer": "A",
   "answer_text": null,
   "answer_note": null,
@@ -54,11 +59,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-Law-Assistant-2024-Question-Paper-GA-II-LawAssistt-3-2024/q002.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -68,8 +71,13 @@
   "paper": "Question-Paper-GA-II-LawAssistt-3-2024",
   "q_no": 3,
   "context": null,
-  "question": "So long it was kept in the National Museum, New Delhi.",
-  "options": {},
+  "question": "Sikhna Jwhwlao is the name of the newest _____ declared by the Government of Assam.",
+  "options": {
+   "A": "Industrial Estate",
+   "B": "National Park",
+   "C": "Food Park",
+   "D": "Capital Region"
+  },
   "answer": "B",
   "answer_text": null,
   "answer_note": null,
@@ -82,11 +90,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-Law-Assistant-2024-Question-Paper-GA-II-LawAssistt-3-2024/q003.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -96,7 +102,7 @@
   "paper": "Question-Paper-GA-II-LawAssistt-3-2024",
   "q_no": 4,
   "context": null,
-  "question": "Prime Minister Shri Narendra Modi received it and installed it in the new Parliament building on 28th May, 2023.\nSelect the correct answer from the\ncodes given below.\n(A) 1, 2 and 4 only\n(B) 1, 3 and 4 only\nC)2, 3 and 4 only\n(D1, 2, 3 and 4\n3. Sikhna Jwhwlao is the name of the newest declared by the Government of Assam.\n(A)Industrial Estate\nNational Park\nFood Park\nCapital Region\n4. Charaideo Maidam has been officially recognized as a UNESCO World Heritage Site in the cultural category. Observe the following statements :\n1. The first Ahom King 'Chao-lung-Siu-ka-pha' was buried at Charaideo Maidam.\n2. Charaideo means 'a shining town situated on the hilltop'.\n3. It was the last capital of the Ahoms.\n4. It has a vast collection of 'maidam'-burial mounds of the ruling Ahom Kings and members of the Ahom royalty.\nSelect the correct answer from the\ncodes given below.",
+  "question": "Charaideo Maidam has been officially recognized as a UNESCO World Heritage Site in the cultural category. Observe the following statements:\n  1. The first Ahom King 'Chao-lung-Siu-ka-pha' was buried at Charaideo Maidam.\n  2. Charaideo means 'a shining town situated on the hilltop'.\n  3. It was the last capital of the Ahoms.\n  4. It has a vast collection of 'maidam'-burial mounds of the ruling Ahom Kings and members of the Ahom royalty.\nSelect the correct answer from the codes given below.",
   "options": {
    "A": "1, 2, 3 and 4",
    "B": "1, 2 and 4 only",
@@ -115,12 +121,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "match_unverified"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-Law-Assistant-2024-Question-Paper-GA-II-LawAssistt-3-2024/q004.webp",
-   "images/APSC-Law-Assistant-2024-Question-Paper-GA-II-LawAssistt-3-2024/q004-1.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -246,12 +249,12 @@
   "paper": "Question-Paper-GA-II-LawAssistt-3-2024",
   "q_no": 9,
   "context": null,
-  "question": "The Government of Assam introduced a scheme called 'Jibondinga'. The aim of the scheme is\n(A) to identify a network of major tributaries of the Brahmaputra river that can be used as navigable waterways\n(B) to provide one time financial relief to those boatmen who lost their business due to construction of bridges over the river Brahmaputra\n(C) to provide safe, secure and sustainable river transport system in the State\n(D) to provide state-of-the-art equipments for fishing to fishermen who operate in the major rivers of Assam\n10. Consider the following statements concerning green hydrogen. Which of the following statements is/are correct?\n1. It can be produced by electrolysis of water using nuclear energy.\n2. The first green hydrogen pilot plant was commissioned by Oil India Limited at Jorhat.\n3. Green hydrogen can be used as a fuel in an internal combustion engine.\n4. It will give no emission pollution as water will be the only by-product of combustion.\nSelect the correct answer from the\ncodes given below.",
+  "question": "The Government of Assam introduced a scheme called 'Jibondinga'. The aim of the scheme is",
   "options": {
-   "A": "1 and 3",
-   "B": "2 and 4 only",
-   "C": "1, 2 and 4 only",
-   "D": "1 only"
+   "A": "to identify a network of major tributaries of the Brahmaputra river that can be used as navigable waterways",
+   "B": "to provide one time financial relief to those boatmen who lost their business due to construction of bridges over the river Brahmaputra",
+   "C": "to provide safe, secure and sustainable river transport system in the State",
+   "D": "to provide state-of-the-art equipments for fishing to fishermen who operate in the major rivers of Assam"
   },
   "answer": "C",
   "answer_text": null,
@@ -265,11 +268,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "match_unverified"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-Law-Assistant-2024-Question-Paper-GA-II-LawAssistt-3-2024/q009.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -346,12 +347,12 @@
   "paper": "Question-Paper-GA-II-LawAssistt-3-2024",
   "q_no": 12,
   "context": null,
-  "question": "Consider the following statements about Sangam literature in ancient South India. Which of the following statements is/are correct? Sangam poems are devoid of any reference to material culture.\n2. The social classification of Varna was known to Sangam poets.\n3. Sangam poems have no reference to warrior ethics.\n4. Sangam literature refers to magical forces as irrational.\nSelect the correct answer from the\ncodes given below.\n(A) 1, 2, 3 and 4\n(2, 3 and 4 only\n3 and 4 only\n2 only\n13. Consider the following statements about Quit India Movement. Which of the following statements is/are not correct?\n1. It broke out in August 1942.\n2. Ahmedabad Textile Mills went on strike for more than three months.\n3. The Muslim League and the Hindu Maha Sabha actively participated in the Movement.\n4. The Communist Party did not support the Movement.\nSelect the correct answer from the\ncodes given below.\n2 only",
+  "question": "Consider the following statements about Sangam literature in ancient South India. Which of the following statements is/are correct?\n  1. Sangam poems are devoid of any reference to material culture.\n  2. The social classification of Varna was known to Sangam poets.\n  3. Sangam poems have no reference to warrior ethics.\n  4. Sangam literature refers to magical forces as irrational.",
   "options": {
-   "A": "2 and 4",
-   "B": "3 only",
-   "C": "3 and 4",
-   "D": "5 [ P.T.O."
+   "A": "1, 2, 3 and 4",
+   "B": "2, 3 and 4 only",
+   "C": "3 and 4 only",
+   "D": "2 only"
   },
   "answer": "D",
   "answer_text": null,
@@ -365,11 +366,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "match_unverified"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-Law-Assistant-2024-Question-Paper-GA-II-LawAssistt-3-2024/q012.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -439,12 +438,12 @@
   "paper": "Question-Paper-GA-II-LawAssistt-3-2024",
   "q_no": 16,
   "context": null,
-  "question": "Consider the following Assertion (A) and Reason (R) :\nAssertion (A) : The Partition of Bengal in 1905 brought to end the moderates' role in the Indian Freedom Movement.\nReason (R) : The Surat Session of Indian National Congress separated the extremists from the moderates.\nSelect the correct answer from the\ncodes given below.\n(A) Both (A) and (R) are true and (R) is the correct explanation of (A)\n(B) Both (A) and (R) are true but (R) is not the correct explanation of (A)\n(A) is true but (R)is false\nA) is false but (R) is true\n17. Consider the following statements about the Lahore Session of the Indian National Congress held in 1929. Which of the following statements are correct?\n1. The baton of leadership of the Congress was passed on to the younger generation.\n2. The Indian Flag was hoisted for the first time during the inauguration of the Session.\n3. The Session passed the resolution of Purna Swaraj.\n4. The Session resolved to end the Satyagraha Movement.\nSelect the correct answer from the\ncodes given below.",
+  "question": "Consider the following Assertion (A) and Reason (R):\n  Assertion (A): The Partition of Bengal in 1905 brought to end the moderates' role in the Indian Freedom Movement.\n  Reason (R): The Surat Session of Indian National Congress separated the extremists from the moderates.",
   "options": {
-   "A": "1 and 3",
-   "B": "2 and 3",
-   "C": "2 and 4",
-   "D": "1 and 4"
+   "A": "Both (A) and (R) are true and (R) is the correct explanation of (A)",
+   "B": "Both (A) and (R) are true but (R) is not the correct explanation of (A)",
+   "C": "(A) is true but (R) is false",
+   "D": "(A) is false but (R) is true"
   },
   "answer": "D",
   "answer_text": null,
@@ -458,11 +457,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "match_unverified"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-Law-Assistant-2024-Question-Paper-GA-II-LawAssistt-3-2024/q016.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -530,12 +527,12 @@
   "paper": "Question-Paper-GA-II-LawAssistt-3-2024",
   "q_no": 19,
   "context": null,
-  "question": "Consider the following statements : The Cripps Mission (1942) failed to appease all the parties involved because 1. the proposal for Princely States to opt out of the Indian Union was not accepted 2. the proposal did not include the jurisdiction of Indian Union over the Portuguese colonies 3. the concept of dominion status for India was not accepted 4. the proposal was silent on the issue of financial compensation to the proposed Indian Union Select the correct answer from the codes given below.\nList-I:\n  (A) (2 and 3\n  C) 2 and 4 . During the Indian National Movement, Ghadar Party was formed in the year 1913. Consider the following statements about the Ghadar Party. Which of the following statements are correct?\n  (A)\nList-II:\n  1. It was formed by Mahatma Gandhi with the help of Indians living in South Africa. 2. It was formed by expatriate Indians in the United States. 3. The party's aim was to overthrow the British rule by an armed struggle. 4. Mahatma Gandhi was not in favour of armed struggle and resigned, and Netaji Subhas Chandra Bose was selected leader of the Party. Select the correct answer from the codes given below.\n  1 and 3\n  3 and 4\n  1 and 2",
+  "question": "Consider the following statements: The Cripps Mission (1942) failed to appease all the parties involved because\n  1. the proposal for Princely States to opt out of the Indian Union was not accepted\n  2. the proposal did not include the jurisdiction of Indian Union over the Portuguese colonies\n  3. the concept of dominion status for India was not accepted\n  4. the proposal was silent on the issue of financial compensation to the proposed Indian Union",
   "options": {
-   "A": "2 and 3 only",
-   "B": "1, 3 and 4",
-   "C": "2, 3 and 4",
-   "D": "7 [ P.T.O."
+   "A": "1 and 3",
+   "B": "2 and 3",
+   "C": "3 and 4",
+   "D": "2 and 4"
   },
   "answer": "A",
   "answer_text": null,
@@ -549,11 +546,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "match_unverified"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-Law-Assistant-2024-Question-Paper-GA-II-LawAssistt-3-2024/q019.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -714,12 +709,12 @@
   "paper": "Question-Paper-GA-II-LawAssistt-3-2024",
   "q_no": 26,
   "context": null,
-  "question": "Arrange the following anti-British Uprisings in Assam in chronological order :\n1. Patharughat Uprising\n2. Phulaguri Uprising\n3. Rangiya Uprising\nSelect the correct answer from the\ncodes given below.\nA) 1-2-3\n2-3-1\nC2-1-3\n3-1-2\n27. Match List-I with List-II : List-I List-II (Event) (Year)\na. Treaty of Yandabo : 1. 1846\nb. First Assamese Magazine 2. 1826 Orunodoi\nc. Establishment of Assam 3. 2005 Medical College\nd. Annulment of the IMDT 4. 1947 Act, 1983 by the Supreme Court\nSelect the correct answer from the\ncodes given below.\n(A) a b c d 2 1 3 4",
+  "question": "Arrange the following anti-British Uprisings in Assam in chronological order:\n  1. Patharughat Uprising\n  2. Phulaguri Uprising\n  3. Rangiya Uprising",
   "options": {
-   "A": "a b c d 2 1 4 3",
-   "B": "a b c d 4 3 1 2",
-   "C": "a b c d 3 2 1 4",
-   "D": "9 [ P.T.O."
+   "A": "1-2-3",
+   "B": "2-3-1",
+   "C": "2-1-3",
+   "D": "3-1-2"
   },
   "answer": "B",
   "answer_text": null,
@@ -733,11 +728,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "match_unverified"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-Law-Assistant-2024-Question-Paper-GA-II-LawAssistt-3-2024/q026.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -921,12 +914,12 @@
   "paper": "Question-Paper-GA-II-LawAssistt-3-2024",
   "q_no": 33,
   "context": null,
-  "question": "Which of the following statements are correct about Assam's physical regions and rivers? 1. It has three principal regions : the Brahmaputra river valley, the Barak river valley and the hilly region between Meghalaya and Nagaland. 2. It has two principal physical regions : the Surma river valley and the Patkai hills. 3. The Brahmaputra river is an antecedent river that crosses higher altitudes in Arunachal Pradesh. 4. The Barak river is a braided river that creates the flood plain of the Barak valley. Select the correct answer from the codes given below.\nList-I:\n  (A) 2 and 4 C1 and 3\n  D) 34. What are the names of the hills that are originally parts of the South Indian Plateau system and are eroded and dissected by numerous rivers in Assam?\n  (A)\nList-II:\n  1. Karbi Anglong hills 2. Dima Hasao hills 3. North Bank hills 4. Patkai hills Select the correct answer from the codes given below.\n  1 and 2\n  3 and 4\n  1 and 2",
+  "question": "Which of the following statements are correct about Assam's physical regions and rivers?\n  1. It has three principal regions: the Brahmaputra river valley, the Barak river valley and the hilly region between Meghalaya and Nagaland.\n  2. It has two principal physical regions: the Surma river valley and the Patkai hills.\n  3. The Brahmaputra river is an antecedent river that crosses higher altitudes in Arunachal Pradesh.\n  4. The Barak river is a braided river that creates the flood plain of the Barak valley.",
   "options": {
-   "A": "2 and 3",
-   "B": "3 and 4",
-   "C": "1 and 4",
-   "D": "11 [ P.T.O."
+   "A": "1 and 2",
+   "B": "2 and 4",
+   "C": "1 and 3",
+   "D": "3 and 4"
   },
   "answer": "C",
   "answer_text": null,
@@ -940,11 +933,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "match_unverified"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-Law-Assistant-2024-Question-Paper-GA-II-LawAssistt-3-2024/q033.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -1015,12 +1006,12 @@
   "paper": "Question-Paper-GA-II-LawAssistt-3-2024",
   "q_no": 36,
   "context": null,
-  "question": "Consider the following statements regarding Terrace farming :\n1. This type of farming reduces soil erosion and enhances water conservation.\n2. It eliminates grassy waterways and eliminates growth of weeds.\n3. Terrace farming is the same as bunding.\n4. It reduces investment by farmers as it is easier and maintenance is not labour intensive.\nSelect the correct answer from the\ncodes given below.\n(A) 1 and 4\n(1 and 2\nC)2, 3 and 4\n(3 and 4 only\n37. Match List-I with List-II : List-I List-II (Wildlife (District of Sanctuary) Assam)\na. Garampani Wildlife 1. Jorhat Sanctuary\nb. Chakrashila Wildlife 2. Tinsukia Sanctuary\nc. Bherjan-Borajan- 3. Kokrajhar Padumoni Wildlife Sanctuary\nd. Hollongapar Wildlife 4. Karbi Anglong Sanctuary\nSelect the correct answer from the\ncodes given below.",
+  "question": "Consider the following statements regarding Terrace farming:\n  1. This type of farming reduces soil erosion and enhances water conservation.\n  2. It eliminates grassy waterways and eliminates growth of weeds.\n  3. Terrace farming is the same as bunding.\n  4. It reduces investment by farmers as it is easier and maintenance is not labour intensive.",
   "options": {
-   "A": "b c d 2 3 4 1",
-   "B": "a b c d 1 4 3 2",
-   "C": "a b c d 3 2 1 4",
-   "D": "b c d 4 3 2 1"
+   "A": "1 and 4",
+   "B": "1 and 2",
+   "C": "2, 3 and 4",
+   "D": "3 and 4 only"
   },
   "answer": "B",
   "answer_text": null,
@@ -1034,11 +1025,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "match_unverified"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-Law-Assistant-2024-Question-Paper-GA-II-LawAssistt-3-2024/q036.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -1107,12 +1096,12 @@
   "paper": "Question-Paper-GA-II-LawAssistt-3-2024",
   "q_no": 39,
   "context": null,
-  "question": "The man-elephant conflict is increasing in Assam. To reduce such incidence of this conflict, elephant herds should be confined to their habitat by\n1. building fences and creating beehives at regular intervals\n2. building walls electrified by very high voltage alternative current\n3. surrounding their habitat using chilli ropes and chilli smoke\n4. establishing human settlements and villages around their habitat\nSelect the correct answer from the\ncodes given below.\n(A) 1 and 2 only\nB3 and 4\n(C) 1 and 3 only\n(D1, 2 and 3\n40. Which one of the following is a popular breeding ground in Assam for the Bengal florican?\n(A) Motapung in Tinsukia district",
+  "question": "The man-elephant conflict is increasing in Assam. To reduce such incidence of this conflict, elephant herds should be confined to their habitat by\n  1. building fences and creating beehives at regular intervals\n  2. building walls electrified by very high voltage alternative current\n  3. surrounding their habitat using chilli ropes and chilli smoke\n  4. establishing human settlements and villages around their habitat",
   "options": {
-   "A": "Jatinga in Dima Hasao district",
-   "B": "Pobitora in Morigaon district",
-   "C": "Kokilabari in Baksa district",
-   "D": "13 [ P.T.O."
+   "A": "1 and 2 only",
+   "B": "3 and 4",
+   "C": "1 and 3 only",
+   "D": "1, 2 and 3"
   },
   "answer": "C",
   "answer_text": null,
@@ -1126,11 +1115,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "match_unverified"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-Law-Assistant-2024-Question-Paper-GA-II-LawAssistt-3-2024/q039.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -1550,12 +1537,12 @@
   "paper": "Question-Paper-GA-II-LawAssistt-3-2024",
   "q_no": 54,
   "context": null,
-  "question": "The following statements are related to a doyen of Assamese literature :\n1. He worked in a firm engaged in logging business.\n2. He was the chairman of the municipality of the place where he stayed for a considerable period.\n3. His immortal writings in Assamese were done while staying in that place.\n4. His house, in that place, has been renovated by active cooperation of his home government and the government of that State. Identify the person and the place from the following.\n(A) Jnanadabhiram Barua and Kolkata\n(B) Lakshminath Bezbarua and Sambalpur\n()Gunabhiram Barua and Patna\n(DSyed Abdul Malik and Delhi\n55. The following sports personalities of Assam represented India at the International level. Which of the following pairs of sports personality and sports event given below are correctly matched? Sports Sports personality event\na. Susan Das Choudhury 1. Tennis\nb. Joydip Das : 2. Shooting\nc. Dipankar Bhattacharjee 3. Badminton\nd. Ankushita Boro : 4. Boxing\nSelect the correct answer from the\ncodes given below.",
+  "question": "The following statements are related to a doyen of Assamese literature:\n  1. He worked in a firm engaged in logging business.\n  2. He was the chairman of the municipality of the place where he stayed for a considerable period.\n  3. His immortal writings in Assamese were done while staying in that place.\n  4. His house, in that place, has been renovated by active cooperation of his home government and the government of that State.\nIdentify the person and the place from the following.",
   "options": {
-   "A": "a and b only",
-   "B": "and d only C a, b and c only",
-   "C": "a, b, c and d",
-   "D": "17 [ P.T.O."
+   "A": "Jnanadabhiram Barua and Kolkata",
+   "B": "Lakshminath Bezbarua and Sambalpur",
+   "C": "Gunabhiram Barua and Patna",
+   "D": "Syed Abdul Malik and Delhi"
   },
   "answer": "B",
   "answer_text": null,
@@ -1569,11 +1556,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "match_unverified"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-Law-Assistant-2024-Question-Paper-GA-II-LawAssistt-3-2024/q054.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -2114,12 +2099,12 @@
   "paper": "Question-Paper-GA-II-LawAssistt-3-2024",
   "q_no": 73,
   "context": null,
-  "question": "The following well-known environ-mentalists of Assam have been conferred with prestigious national and International recognition :\n1. Jadav Payeng-Padma Shri\n2. Bibhuti Prasad Lahkar—IUCN World Heritage Hero Award\n3. Purnima Devi Barman— Whitley Award\n4. Bibhab Talukdar—IUCN Species Survival Commission Chair's CitationAward\nArrange the correct chronology of the year of the awards received by the environmentalists from the\ncodes given below.\nA) 1-2-3-4\n4−12-3\n3-2-4-1\n2-3-1-4\n74. The environment of Assam is ideal for tea cultivation. Consider the following statements. Which of the following statements is/are correct?\n1. Tea cultivated areas are usually flood-free areas.\n2. Humidity is essential for tea cultivation.\n3. Winter condition is the most ideal for tea growth.\n4. To avoid constant sunlight, shade trees are an integral part of tea growing areas.\nSelect the correct answer from the\ncodes given below.",
+  "question": "The following well-known environmentalists of Assam have been conferred with prestigious national and International recognition:\n  1. Jadav Payeng—Padma Shri\n  2. Bibhuti Prasad Lahkar—IUCN World Heritage Hero Award\n  3. Purnima Devi Barman—Whitley Award\n  4. Bibhab Talukdar—IUCN Species Survival Commission Chair's Citation Award\nArrange the correct chronology of the year of the awards received by the environmentalists from the codes given below.",
   "options": {
-   "A": "1 only",
-   "B": "B2",
-   "C": "3",
-   "D": "1 and 4"
+   "A": "1-2-3-4",
+   "B": "4-1-2-3",
+   "C": "3-2-4-1",
+   "D": "2-3-1-4"
   },
   "answer": "B",
   "answer_text": null,
@@ -2133,12 +2118,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "symbols",
-   "match_unverified"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-Law-Assistant-2024-Question-Paper-GA-II-LawAssistt-3-2024/q073.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -2300,7 +2282,7 @@
    "A": "Cutting of grasslands",
    "B": "Felling of old trees",
    "C": "Controlled burning",
-   "D": "Special forest practices AL/DWL/II/25/5/48-A 24"
+   "D": "Special forest practices"
   },
   "answer": "C",
   "answer_text": null,
@@ -2802,11 +2784,11 @@
   "paper": "Question-Paper-GA-II-LawAssistt-3-2024",
   "q_no": 96,
   "context": null,
-  "question": "One of the renowned Assamese poets of the early 14th century was Kaviraja Madhava Kandali.\nWhich of the following observations regarding him are correct?\n1. He translated the Ramayana and this translation is known as Saptakanda Ramayana.\n2. He beloniged to the post- Shankara era.\n3. Another of his significant work is the narrative poem, Devajit.\n4. His patron was the Koch King Naranarayana.\nSelect the correct answer from the\ncodes given below.\n(A) 1, 2 and 3\n(1, 3 and 4\nC1 and 3 only\n(2 and 4\n97. Consider the following statements :\n1. Mathuradas Burha Aata and his group of weavers wore the Madhubani Vastra.\n2. Gopal was the leader of the group that wore the Vrindavani Vastra.\n3. The Vrindavani Vastra depicted the scenes from the Ramayana.\n4. The Vrindavani Vastra depicted the scenes from the Krishna Lila.\nSelect the correct answer from the\ncodes given below.",
+  "question": "One of the renowned Assamese poets of the early 14th century was Kaviraja Madhava Kandali. Which of the following observations regarding him are correct?\n  1. He translated the Ramayana and this translation is known as Saptakanda Ramayana.\n  2. He belonged to the post-Shankara era.\n  3. Another of his significant work is the narrative poem, Devajit.\n  4. His patron was the Koch King Naranarayana.",
   "options": {
    "A": "1 and 3 only",
    "B": "2 and 4",
-   "C": "C1, 2 and 3",
+   "C": "1, 2 and 3",
    "D": "4 only"
   },
   "answer": "C",
@@ -2821,11 +2803,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "match_unverified"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-Law-Assistant-2024-Question-Paper-GA-II-LawAssistt-3-2024/q096.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
