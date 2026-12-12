@@ -182,7 +182,9 @@ if __name__ == '__main__':
     files = sorted(glob.glob(DS + 'exams/*/*/questions/*.json'))
     todo = [(f, json.load(open(f))) for f in files]
     if '--new' in sys.argv:
+        SKIP = set(json.load(open(B + 'pipeline/pdf_only.json')))  # written-answer papers: PDF kept for download, no question records
         for k in NEW:
+            if k in SKIP: continue
             e, c, p = k.split('/'); f = f'{DS}exams/{e}/{c}/questions/{p}.json'
             if f not in files: todo.append((f, []))
     for f, old in todo:

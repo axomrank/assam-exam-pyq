@@ -12,11 +12,11 @@
 - **Start with [`questions.csv`](questions.csv).** Per-paper JSON files are the canonical data
 - Analysis built from this data: [ADRE](https://blog.axomrank.com/adre-previous-year-questions-analysis/) and [APSC](https://blog.axomrank.com/apsc-cce-prelims-previous-year-questions-analysis/)
 
-## Full dataset: 219 papers, 19,219 questions, analysis dashboard
+## Full dataset: 194 papers, 18,853 questions, analysis dashboard
 
 Alongside the curated bank above, this repository holds a wider set built from every Assam paper that could be found:
 
-- **[`dataset/`](dataset/)**: 219 papers from 77 exams and posts (2012–2026), with original PDFs, official keys, extracted text and one JSON file per paper. See [`dataset/README.md`](dataset/README.md)
+- **[`dataset/`](dataset/)**: 194 MCQ papers from 77 exams and posts (2012–2026), with original PDFs, official keys, extracted text and one JSON file per paper. See [`dataset/README.md`](dataset/README.md)
 - **[`dataset/assam_pyq_all_questions.csv`](dataset/assam_pyq_all_questions.csv)** and **[`dataset/assam_pyq.sqlite`](dataset/assam_pyq.sqlite)**: every question in one table, with subject → topic → subtopic → sub-subtopic, question-format flags, complexity, and importance and depth scores
 - **[`dashboard/`](dashboard/)**: interactive analysis of what is asked most and how deeply, with deep dives into History, Geography and Polity. Live at **[https://pyq.axomrank.com/dashboard](https://pyq.axomrank.com/dashboard/)**, or run locally with `python -m http.server -d dashboard`
 - **[`practice/`](practice/)**: a mobile-friendly site to attempt any paper, live at [https://pyq.axomrank.com/practice](https://pyq.axomrank.com/practice/)
