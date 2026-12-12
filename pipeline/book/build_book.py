@@ -239,7 +239,7 @@ def write_subject(unit, subject, slug, scope, qs, ex):
     title = f'{subject} previous-year questions'
     page = [head(f'{title} | AxomRank PYQ book',
                  f'{len(qs):,} {subject} questions from Assam recruitment exams, arranged by topic with answers.',
-                 f'book/{slug}.html', extra='<link rel="stylesheet" href="book.css">\n'),
+                 f'book/{slug}.html', extra='<link rel="stylesheet" href="book.css">\n' + KATEX),
             bar('book'),
             '<main class="axr-main bk">',
             f'<p class="axr-eyebrow"><a href="./">Question bank</a> · Chapter {unit} · {escape(scope)} papers</p>',
@@ -282,6 +282,13 @@ def write_index(meta, total):
             f'<div class="axr-tiles">{v}</div>', ''.join(parts), '</main>', foot(), '</body>\n</html>\n']
     (OUT / 'index.html').write_text('\n'.join(page))
 
+
+# formulas are stored as LaTeX between \( and \); KaTeX renders them on screen and in print
+KATEX = ('<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css">\n'
+         '<script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.js"></script>\n'
+         '<script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/contrib/auto-render.min.js" '
+         'onload="renderMathInElement(document.body,{delimiters:[{left:\'\\\\(\',right:\'\\\\)\',display:false},'
+         '{left:\'\\\\[\',right:\'\\\\]\',display:true}],throwOnError:false})"></script>\n')
 
 BOOK_CSS = '''/* AxomRank PYQ book: screen and print */
 .bk-tools{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 24px}
