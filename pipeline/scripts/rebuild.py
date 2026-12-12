@@ -1,9 +1,9 @@
-"""Rebuild dataset/questions.csv, dataset/catalog.csv and practice/data + practice/img from
+"""Rebuild dataset/questions.csv, dataset/catalog.csv and site/practice/data + site/practice/img from
 dataset/exams/*/*/questions/*.json (the canonical records).
 usage: .venv/bin/python rebuild.py"""
 import json, re, os, csv, glob, shutil, collections, sys
 sys.path.insert(0, os.path.dirname(__file__))
-B = str(__import__('pathlib').Path(__file__).resolve().parents[2]) + '/'; DS = B + 'dataset/'; ST = B + 'practice/'
+B = str(__import__('pathlib').Path(__file__).resolve().parents[2]) + '/'; DS = B + 'dataset/'; ST = B + 'site/practice/'
 from apply_reparse import NEW
 OLDCAT = {p['id']: p for p in json.loads(re.sub(r'^window.PYQ_CATALOG=|;\s*$', '', open(ST + 'data/catalog.js').read()))}
 OLDPUB = {(r['exam'], r['cycle'], r['paper']): r for r in csv.DictReader(open(DS + 'catalog.csv'))}

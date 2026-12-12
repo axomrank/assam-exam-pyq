@@ -1,0 +1,1 @@
+PYQ_PAPER("T-science-biology-health-nutrition-and-disease-2",{"questions":[{"k":"Gauhati-High-Court-JAA-2012-Paper:11","n":1,"q":"Saliva helps in the digestion of —","o":{"A":"Fats","B":"Starch","C":"Proteins","D":"Vitamins"},"a":"B","s":"answered by Claude from general knowledge, not an official key","src":"Gauhati High Court JAA 2012 · Paper · Q11"}]});

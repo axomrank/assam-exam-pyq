@@ -1,0 +1,3032 @@
+{
+ "subjects": [
+  {
+   "unit": 1,
+   "subject": "Mathematics",
+   "slug": "01-mathematics",
+   "scope": "General",
+   "count": 1867,
+   "answered": 1792,
+   "topics": [
+    {
+     "name": "Number System",
+     "count": 463,
+     "subtopics": [
+      {
+       "name": "Number types",
+       "count": 52
+      },
+      {
+       "name": "Divisibility and factors",
+       "count": 46
+      },
+      {
+       "name": "HCF and LCM",
+       "count": 37
+      },
+      {
+       "name": "Fractions and decimals",
+       "count": 137
+      },
+      {
+       "name": "Simplification",
+       "count": 31
+      },
+      {
+       "name": "Powers, roots and surds",
+       "count": 107
+      },
+      {
+       "name": "Number representation",
+       "count": 28
+      },
+      {
+       "name": "General",
+       "count": 25
+      }
+     ]
+    },
+    {
+     "name": "Arithmetic",
+     "count": 872,
+     "subtopics": [
+      {
+       "name": "Percentage",
+       "count": 175
+      },
+      {
+       "name": "Profit, loss and discount",
+       "count": 69
+      },
+      {
+       "name": "Simple and compound interest",
+       "count": 48
+      },
+      {
+       "name": "Ratio and proportion",
+       "count": 184
+      },
+      {
+       "name": "Averages",
+       "count": 53
+      },
+      {
+       "name": "Ages",
+       "count": 54
+      },
+      {
+       "name": "Time and work",
+       "count": 76
+      },
+      {
+       "name": "Time, speed and distance",
+       "count": 108
+      },
+      {
+       "name": "Unitary method",
+       "count": 31
+      },
+      {
+       "name": "General",
+       "count": 74
+      }
+     ]
+    },
+    {
+     "name": "Algebra",
+     "count": 144,
+     "subtopics": [
+      {
+       "name": "Linear equations",
+       "count": 33
+      },
+      {
+       "name": "Quadratic equations",
+       "count": 11
+      },
+      {
+       "name": "Polynomials and identities",
+       "count": 25
+      },
+      {
+       "name": "Sets, relations and functions",
+       "count": 59
+      },
+      {
+       "name": "Matrices and determinants",
+       "count": 2
+      },
+      {
+       "name": "Sequences and progressions",
+       "count": 5
+      },
+      {
+       "name": "Inequalities",
+       "count": 4
+      },
+      {
+       "name": "General",
+       "count": 5
+      }
+     ]
+    },
+    {
+     "name": "Geometry and Mensuration",
+     "count": 318,
+     "subtopics": [
+      {
+       "name": "Lines and angles",
+       "count": 28
+      },
+      {
+       "name": "Triangles",
+       "count": 29
+      },
+      {
+       "name": "Quadrilaterals and polygons",
+       "count": 49
+      },
+      {
+       "name": "Circles",
+       "count": 10
+      },
+      {
+       "name": "Coordinate geometry",
+       "count": 6
+      },
+      {
+       "name": "Mensuration 2D",
+       "count": 119
+      },
+      {
+       "name": "Mensuration 3D",
+       "count": 66
+      },
+      {
+       "name": "General",
+       "count": 11
+      }
+     ]
+    },
+    {
+     "name": "Trigonometry",
+     "count": 19,
+     "subtopics": [
+      {
+       "name": "Trigonometric ratios and identities",
+       "count": 15
+      },
+      {
+       "name": "Heights and distances",
+       "count": 4
+      }
+     ]
+    },
+    {
+     "name": "Statistics and Probability",
+     "count": 51,
+     "subtopics": [
+      {
+       "name": "Mean, median and mode",
+       "count": 25
+      },
+      {
+       "name": "Dispersion",
+       "count": 5
+      },
+      {
+       "name": "Probability",
+       "count": 14
+      },
+      {
+       "name": "Permutations and combinations",
+       "count": 5
+      },
+      {
+       "name": "Graphs and data",
+       "count": 2
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "unit": 2,
+   "subject": "English",
+   "slug": "02-english",
+   "scope": "General",
+   "count": 1680,
+   "answered": 1632,
+   "topics": [
+    {
+     "name": "Grammar",
+     "count": 816,
+     "subtopics": [
+      {
+       "name": "Articles",
+       "count": 29
+      },
+      {
+       "name": "Prepositions",
+       "count": 93
+      },
+      {
+       "name": "Verbs and tenses",
+       "count": 141
+      },
+      {
+       "name": "Subject-verb agreement",
+       "count": 3
+      },
+      {
+       "name": "Modals",
+       "count": 3
+      },
+      {
+       "name": "Conjunctions",
+       "count": 10
+      },
+      {
+       "name": "Pronouns",
+       "count": 14
+      },
+      {
+       "name": "Parts of speech",
+       "count": 37
+      },
+      {
+       "name": "Degrees of comparison",
+       "count": 38
+      },
+      {
+       "name": "Question tags",
+       "count": 11
+      },
+      {
+       "name": "Voice",
+       "count": 37
+      },
+      {
+       "name": "Narration",
+       "count": 21
+      },
+      {
+       "name": "Sentence transformation",
+       "count": 21
+      },
+      {
+       "name": "Mixed grammar",
+       "count": 358
+      }
+     ]
+    },
+    {
+     "name": "Vocabulary",
+     "count": 543,
+     "subtopics": [
+      {
+       "name": "Synonyms",
+       "count": 146
+      },
+      {
+       "name": "Antonyms",
+       "count": 109
+      },
+      {
+       "name": "Idioms and phrases",
+       "count": 71
+      },
+      {
+       "name": "One-word substitution",
+       "count": 53
+      },
+      {
+       "name": "Collective nouns",
+       "count": 24
+      },
+      {
+       "name": "Spelling",
+       "count": 54
+      },
+      {
+       "name": "Word formation",
+       "count": 10
+      },
+      {
+       "name": "General",
+       "count": 76
+      }
+     ]
+    },
+    {
+     "name": "Reading Comprehension",
+     "count": 166,
+     "subtopics": [
+      {
+       "name": "Passage-based questions",
+       "count": 149
+      },
+      {
+       "name": "Poems and literature",
+       "count": 7
+      },
+      {
+       "name": "Figures of speech",
+       "count": 5
+      },
+      {
+       "name": "General",
+       "count": 5
+      }
+     ]
+    },
+    {
+     "name": "Usage and Sentence Structure",
+     "count": 155,
+     "subtopics": [
+      {
+       "name": "Error spotting",
+       "count": 58
+      },
+      {
+       "name": "Sentence improvement",
+       "count": 26
+      },
+      {
+       "name": "Sentence arrangement",
+       "count": 48
+      },
+      {
+       "name": "Sentence completion",
+       "count": 7
+      },
+      {
+       "name": "General",
+       "count": 16
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "unit": 3,
+   "subject": "Geography",
+   "slug": "03-geography",
+   "scope": "General",
+   "count": 1421,
+   "answered": 1411,
+   "topics": [
+    {
+     "name": "Physical Geography",
+     "count": 151,
+     "subtopics": [
+      {
+       "name": "Earth and the universe",
+       "count": 45
+      },
+      {
+       "name": "Earth's motions, latitudes and time",
+       "count": 14
+      },
+      {
+       "name": "Interior of the Earth and rocks",
+       "count": 2
+      },
+      {
+       "name": "Landforms and tectonics",
+       "count": 40
+      },
+      {
+       "name": "Atmosphere and climate",
+       "count": 47
+      },
+      {
+       "name": "Oceans",
+       "count": 3
+      }
+     ]
+    },
+    {
+     "name": "Indian Geography",
+     "count": 627,
+     "subtopics": [
+      {
+       "name": "Physiography of India",
+       "count": 102
+      },
+      {
+       "name": "Rivers and lakes of India",
+       "count": 87
+      },
+      {
+       "name": "Climate, soils and vegetation of India",
+       "count": 34
+      },
+      {
+       "name": "Agriculture and resources",
+       "count": 85
+      },
+      {
+       "name": "Industry, transport and infrastructure",
+       "count": 19
+      },
+      {
+       "name": "Population and census",
+       "count": 27
+      },
+      {
+       "name": "States, cities and boundaries",
+       "count": 76
+      },
+      {
+       "name": "North-East India",
+       "count": 192
+      },
+      {
+       "name": "General",
+       "count": 5
+      }
+     ]
+    },
+    {
+     "name": "Assam Geography",
+     "count": 426,
+     "subtopics": [
+      {
+       "name": "Rivers and wetlands of Assam",
+       "count": 127
+      },
+      {
+       "name": "Protected areas of Assam",
+       "count": 76
+      },
+      {
+       "name": "Resources and economy of Assam",
+       "count": 67
+      },
+      {
+       "name": "Districts, towns and places",
+       "count": 141
+      },
+      {
+       "name": "Physiography and climate of Assam",
+       "count": 9
+      },
+      {
+       "name": "General",
+       "count": 6
+      }
+     ]
+    },
+    {
+     "name": "World Geography",
+     "count": 217,
+     "subtopics": [
+      {
+       "name": "Continents and countries",
+       "count": 146
+      },
+      {
+       "name": "World rivers, mountains and deserts",
+       "count": 36
+      },
+      {
+       "name": "Oceans, seas and islands",
+       "count": 31
+      },
+      {
+       "name": "Grasslands, people and resources",
+       "count": 4
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "unit": 4,
+   "subject": "Polity",
+   "slug": "04-polity",
+   "scope": "General",
+   "count": 1378,
+   "answered": 1367,
+   "topics": [
+    {
+     "name": "Indian Constitution",
+     "count": 361,
+     "subtopics": [
+      {
+       "name": "Making of the Constitution",
+       "count": 52
+      },
+      {
+       "name": "Preamble and features",
+       "count": 52
+      },
+      {
+       "name": "Schedules, parts and articles",
+       "count": 78
+      },
+      {
+       "name": "Citizenship",
+       "count": 9
+      },
+      {
+       "name": "Fundamental Rights",
+       "count": 90
+      },
+      {
+       "name": "Directive Principles",
+       "count": 10
+      },
+      {
+       "name": "Fundamental Duties",
+       "count": 5
+      },
+      {
+       "name": "Amendments",
+       "count": 37
+      },
+      {
+       "name": "Emergency provisions",
+       "count": 4
+      },
+      {
+       "name": "General",
+       "count": 24
+      }
+     ]
+    },
+    {
+     "name": "Union Government",
+     "count": 291,
+     "subtopics": [
+      {
+       "name": "President and Vice-President",
+       "count": 105
+      },
+      {
+       "name": "Prime Minister and Council of Ministers",
+       "count": 14
+      },
+      {
+       "name": "Parliament",
+       "count": 113
+      },
+      {
+       "name": "Judiciary",
+       "count": 53
+      },
+      {
+       "name": "General",
+       "count": 6
+      }
+     ]
+    },
+    {
+     "name": "State and Local Government",
+     "count": 28,
+     "subtopics": [
+      {
+       "name": "Governor and state executive",
+       "count": 6
+      },
+      {
+       "name": "State legislature",
+       "count": 3
+      },
+      {
+       "name": "Panchayati Raj",
+       "count": 16
+      },
+      {
+       "name": "Special provisions and autonomous councils",
+       "count": 2
+      },
+      {
+       "name": "General",
+       "count": 1
+      }
+     ]
+    },
+    {
+     "name": "Constitutional and Statutory Bodies",
+     "count": 122,
+     "subtopics": [
+      {
+       "name": "Election Commission and elections",
+       "count": 27
+      },
+      {
+       "name": "Comptroller and Auditor General",
+       "count": 2
+      },
+      {
+       "name": "Public Service Commissions",
+       "count": 2
+      },
+      {
+       "name": "Finance Commission",
+       "count": 15
+      },
+      {
+       "name": "Human rights and welfare commissions",
+       "count": 13
+      },
+      {
+       "name": "NITI Aayog, CBI, Lokpal and statutory bodies",
+       "count": 63
+      }
+     ]
+    },
+    {
+     "name": "Governance and Public Policy",
+     "count": 416,
+     "subtopics": [
+      {
+       "name": "Government schemes and missions",
+       "count": 330
+      },
+      {
+       "name": "Acts and laws",
+       "count": 67
+      },
+      {
+       "name": "Public administration and e-governance",
+       "count": 5
+      },
+      {
+       "name": "Media and ethics",
+       "count": 4
+      },
+      {
+       "name": "General",
+       "count": 10
+      }
+     ]
+    },
+    {
+     "name": "Assam Administration",
+     "count": 43,
+     "subtopics": [
+      {
+       "name": "Assam government and legislature",
+       "count": 34
+      },
+      {
+       "name": "Districts and administrative units",
+       "count": 3
+      },
+      {
+       "name": "Assam Accord and identity issues",
+       "count": 4
+      },
+      {
+       "name": "General",
+       "count": 2
+      }
+     ]
+    },
+    {
+     "name": "International Relations",
+     "count": 117,
+     "subtopics": [
+      {
+       "name": "United Nations and agencies",
+       "count": 69
+      },
+      {
+       "name": "Regional and economic groupings",
+       "count": 42
+      },
+      {
+       "name": "India's foreign relations",
+       "count": 3
+      },
+      {
+       "name": "General",
+       "count": 3
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "unit": 5,
+   "subject": "Reasoning",
+   "slug": "05-reasoning",
+   "scope": "General",
+   "count": 1266,
+   "answered": 1218,
+   "topics": [
+    {
+     "name": "Verbal Reasoning",
+     "count": 719,
+     "subtopics": [
+      {
+       "name": "Analogy",
+       "count": 102
+      },
+      {
+       "name": "Classification (odd one out)",
+       "count": 281
+      },
+      {
+       "name": "Series",
+       "count": 111
+      },
+      {
+       "name": "Coding-decoding",
+       "count": 141
+      },
+      {
+       "name": "Alphabet test",
+       "count": 26
+      },
+      {
+       "name": "Word arrangement",
+       "count": 11
+      },
+      {
+       "name": "General",
+       "count": 47
+      }
+     ]
+    },
+    {
+     "name": "Logical and Analytical Reasoning",
+     "count": 458,
+     "subtopics": [
+      {
+       "name": "Blood relations",
+       "count": 90
+      },
+      {
+       "name": "Direction sense",
+       "count": 83
+      },
+      {
+       "name": "Ranking and order",
+       "count": 38
+      },
+      {
+       "name": "Seating and arrangement",
+       "count": 15
+      },
+      {
+       "name": "Calendar",
+       "count": 34
+      },
+      {
+       "name": "Clock",
+       "count": 22
+      },
+      {
+       "name": "Syllogism",
+       "count": 22
+      },
+      {
+       "name": "Statements and conclusions",
+       "count": 67
+      },
+      {
+       "name": "Mathematical operations",
+       "count": 3
+      },
+      {
+       "name": "Venn diagrams",
+       "count": 2
+      },
+      {
+       "name": "Inequalities",
+       "count": 4
+      },
+      {
+       "name": "Number puzzles",
+       "count": 14
+      },
+      {
+       "name": "General",
+       "count": 64
+      }
+     ]
+    },
+    {
+     "name": "Non-Verbal Reasoning",
+     "count": 89,
+     "subtopics": [
+      {
+       "name": "Mirror and water images",
+       "count": 3
+      },
+      {
+       "name": "Paper folding and cutting",
+       "count": 7
+      },
+      {
+       "name": "Counting figures",
+       "count": 2
+      },
+      {
+       "name": "Cubes and dice",
+       "count": 20
+      },
+      {
+       "name": "Figure series and analogy",
+       "count": 57
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "unit": 6,
+   "subject": "History",
+   "slug": "06-history",
+   "scope": "General",
+   "count": 1113,
+   "answered": 1103,
+   "topics": [
+    {
+     "name": "Assam History",
+     "count": 524,
+     "subtopics": [
+      {
+       "name": "Ancient Assam (Kamarupa)",
+       "count": 86
+      },
+      {
+       "name": "Ahom kingdom",
+       "count": 227
+      },
+      {
+       "name": "Koch and other kingdoms",
+       "count": 61
+      },
+      {
+       "name": "Colonial Assam",
+       "count": 23
+      },
+      {
+       "name": "Freedom struggle in Assam",
+       "count": 104
+      },
+      {
+       "name": "General",
+       "count": 23
+      }
+     ]
+    },
+    {
+     "name": "Ancient India",
+     "count": 131,
+     "subtopics": [
+      {
+       "name": "Prehistory and Indus Valley",
+       "count": 24
+      },
+      {
+       "name": "Vedic period",
+       "count": 13
+      },
+      {
+       "name": "Buddhism and Jainism",
+       "count": 30
+      },
+      {
+       "name": "Mahajanapadas and the Mauryas",
+       "count": 21
+      },
+      {
+       "name": "Post-Mauryan and Gupta age",
+       "count": 22
+      },
+      {
+       "name": "South Indian kingdoms",
+       "count": 5
+      },
+      {
+       "name": "General",
+       "count": 16
+      }
+     ]
+    },
+    {
+     "name": "Medieval India",
+     "count": 62,
+     "subtopics": [
+      {
+       "name": "Delhi Sultanate",
+       "count": 14
+      },
+      {
+       "name": "Mughal Empire",
+       "count": 35
+      },
+      {
+       "name": "Vijayanagara, Bahmani and Marathas",
+       "count": 3
+      },
+      {
+       "name": "Bhakti and Sufi movements",
+       "count": 5
+      },
+      {
+       "name": "Rajputs and regional powers",
+       "count": 2
+      },
+      {
+       "name": "General",
+       "count": 3
+      }
+     ]
+    },
+    {
+     "name": "Modern India and the Freedom Struggle",
+     "count": 391,
+     "subtopics": [
+      {
+       "name": "European traders and British expansion",
+       "count": 11
+      },
+      {
+       "name": "British administration and policies",
+       "count": 59
+      },
+      {
+       "name": "Revolt of 1857",
+       "count": 11
+      },
+      {
+       "name": "Social and religious reform",
+       "count": 16
+      },
+      {
+       "name": "Early nationalism and the Congress",
+       "count": 59
+      },
+      {
+       "name": "Gandhian movements",
+       "count": 97
+      },
+      {
+       "name": "Revolutionaries and the INA",
+       "count": 13
+      },
+      {
+       "name": "Towards independence and partition",
+       "count": 10
+      },
+      {
+       "name": "Freedom fighters and leaders",
+       "count": 37
+      },
+      {
+       "name": "General",
+       "count": 78
+      }
+     ]
+    },
+    {
+     "name": "World History",
+     "count": 5,
+     "subtopics": [
+      {
+       "name": "Revolutions",
+       "count": 1
+      },
+      {
+       "name": "World Wars and international order",
+       "count": 4
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "unit": 7,
+   "subject": "Pedagogy",
+   "slug": "07-pedagogy",
+   "scope": "General",
+   "count": 835,
+   "answered": 791,
+   "topics": [
+    {
+     "name": "Child Development",
+     "count": 334,
+     "subtopics": [
+      {
+       "name": "Growth and developmental stages",
+       "count": 116
+      },
+      {
+       "name": "Cognitive development theories",
+       "count": 10
+      },
+      {
+       "name": "Moral and psychosocial development",
+       "count": 5
+      },
+      {
+       "name": "Learning theories",
+       "count": 38
+      },
+      {
+       "name": "Intelligence and creativity",
+       "count": 79
+      },
+      {
+       "name": "Personality",
+       "count": 38
+      },
+      {
+       "name": "Motivation and emotion",
+       "count": 15
+      },
+      {
+       "name": "Language and thought",
+       "count": 1
+      },
+      {
+       "name": "Gender and social context",
+       "count": 5
+      },
+      {
+       "name": "Learning and memory",
+       "count": 14
+      },
+      {
+       "name": "General",
+       "count": 13
+      }
+     ]
+    },
+    {
+     "name": "Inclusive Education",
+     "count": 36,
+     "subtopics": [
+      {
+       "name": "Children with special needs",
+       "count": 20
+      },
+      {
+       "name": "Learning disabilities",
+       "count": 3
+      },
+      {
+       "name": "Gifted and disadvantaged learners",
+       "count": 7
+      },
+      {
+       "name": "Inclusion policy and practice",
+       "count": 6
+      }
+     ]
+    },
+    {
+     "name": "Teaching and Learning Methods",
+     "count": 391,
+     "subtopics": [
+      {
+       "name": "Teaching methods and approaches",
+       "count": 170
+      },
+      {
+       "name": "Teaching skills and microteaching",
+       "count": 4
+      },
+      {
+       "name": "Classroom practice and management",
+       "count": 133
+      },
+      {
+       "name": "Subject pedagogy",
+       "count": 23
+      },
+      {
+       "name": "Education policies and frameworks",
+       "count": 56
+      },
+      {
+       "name": "Philosophy and sociology of education",
+       "count": 5
+      }
+     ]
+    },
+    {
+     "name": "Assessment and Evaluation",
+     "count": 74,
+     "subtopics": [
+      {
+       "name": "Continuous and comprehensive evaluation",
+       "count": 67
+      },
+      {
+       "name": "Tests and measurement",
+       "count": 5
+      },
+      {
+       "name": "Diagnosis and remedial teaching",
+       "count": 2
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "unit": 8,
+   "subject": "Science",
+   "slug": "08-science",
+   "scope": "General",
+   "count": 783,
+   "answered": 774,
+   "topics": [
+    {
+     "name": "Physics",
+     "count": 237,
+     "subtopics": [
+      {
+       "name": "Units and measurement",
+       "count": 31
+      },
+      {
+       "name": "Motion, force and gravitation",
+       "count": 53
+      },
+      {
+       "name": "Work, energy and power",
+       "count": 26
+      },
+      {
+       "name": "Properties of matter and fluids",
+       "count": 10
+      },
+      {
+       "name": "Heat and thermodynamics",
+       "count": 15
+      },
+      {
+       "name": "Waves, sound and light",
+       "count": 41
+      },
+      {
+       "name": "Electricity and magnetism",
+       "count": 35
+      },
+      {
+       "name": "Modern physics",
+       "count": 6
+      },
+      {
+       "name": "General",
+       "count": 20
+      }
+     ]
+    },
+    {
+     "name": "Chemistry",
+     "count": 157,
+     "subtopics": [
+      {
+       "name": "Matter and its states",
+       "count": 22
+      },
+      {
+       "name": "Atomic structure and periodic table",
+       "count": 19
+      },
+      {
+       "name": "Chemical reactions and bonding",
+       "count": 16
+      },
+      {
+       "name": "Acids, bases and salts",
+       "count": 26
+      },
+      {
+       "name": "Metals and non-metals",
+       "count": 22
+      },
+      {
+       "name": "Carbon and organic chemistry",
+       "count": 28
+      },
+      {
+       "name": "Chemistry in everyday life",
+       "count": 3
+      },
+      {
+       "name": "General",
+       "count": 21
+      }
+     ]
+    },
+    {
+     "name": "Biology",
+     "count": 291,
+     "subtopics": [
+      {
+       "name": "Cell biology and genetics",
+       "count": 69
+      },
+      {
+       "name": "Plant life",
+       "count": 37
+      },
+      {
+       "name": "Animal diversity and classification",
+       "count": 1
+      },
+      {
+       "name": "Human body",
+       "count": 78
+      },
+      {
+       "name": "Health, nutrition and disease",
+       "count": 101
+      },
+      {
+       "name": "Microorganisms and biotechnology",
+       "count": 2
+      },
+      {
+       "name": "General",
+       "count": 3
+      }
+     ]
+    },
+    {
+     "name": "Science and Technology",
+     "count": 98,
+     "subtopics": [
+      {
+       "name": "Space technology",
+       "count": 57
+      },
+      {
+       "name": "Defence technology",
+       "count": 28
+      },
+      {
+       "name": "Nuclear and energy technology",
+       "count": 8
+      },
+      {
+       "name": "Emerging technologies",
+       "count": 2
+      },
+      {
+       "name": "Inventions and discoveries",
+       "count": 1
+      },
+      {
+       "name": "General",
+       "count": 2
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "unit": 9,
+   "subject": "Art & Culture",
+   "slug": "09-art-culture",
+   "scope": "General",
+   "count": 747,
+   "answered": 740,
+   "topics": [
+    {
+     "name": "Assam Culture",
+     "count": 570,
+     "subtopics": [
+      {
+       "name": "Neo-Vaishnavism and satras",
+       "count": 94
+      },
+      {
+       "name": "Festivals and dances",
+       "count": 57
+      },
+      {
+       "name": "Music, cinema and theatre",
+       "count": 71
+      },
+      {
+       "name": "Literature and language",
+       "count": 153
+      },
+      {
+       "name": "Crafts and textiles",
+       "count": 104
+      },
+      {
+       "name": "Monuments and religious places",
+       "count": 47
+      },
+      {
+       "name": "Communities and traditions",
+       "count": 35
+      },
+      {
+       "name": "General",
+       "count": 9
+      }
+     ]
+    },
+    {
+     "name": "Indian Culture",
+     "count": 177,
+     "subtopics": [
+      {
+       "name": "Classical and folk dances of India",
+       "count": 32
+      },
+      {
+       "name": "Music and musical instruments",
+       "count": 9
+      },
+      {
+       "name": "Festivals and traditions of India",
+       "count": 40
+      },
+      {
+       "name": "Architecture and monuments",
+       "count": 52
+      },
+      {
+       "name": "Painting and crafts",
+       "count": 7
+      },
+      {
+       "name": "Religion and philosophy",
+       "count": 3
+      },
+      {
+       "name": "Indian literature and languages",
+       "count": 21
+      },
+      {
+       "name": "General",
+       "count": 13
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "unit": 10,
+   "subject": "General Awareness",
+   "slug": "10-general-awareness",
+   "scope": "General",
+   "count": 741,
+   "answered": 737,
+   "topics": [
+    {
+     "name": "Sports",
+     "count": 248,
+     "subtopics": [
+      {
+       "name": "Olympics and multi-sport events",
+       "count": 66
+      },
+      {
+       "name": "Cricket",
+       "count": 38
+      },
+      {
+       "name": "Football",
+       "count": 27
+      },
+      {
+       "name": "Hockey",
+       "count": 8
+      },
+      {
+       "name": "Racquet sports",
+       "count": 33
+      },
+      {
+       "name": "Athletics and other sports",
+       "count": 23
+      },
+      {
+       "name": "Trophies, terms and venues",
+       "count": 24
+      },
+      {
+       "name": "Sportspersons of Assam",
+       "count": 15
+      },
+      {
+       "name": "General",
+       "count": 14
+      }
+     ]
+    },
+    {
+     "name": "Awards and Honours",
+     "count": 180,
+     "subtopics": [
+      {
+       "name": "National awards",
+       "count": 34
+      },
+      {
+       "name": "Sports awards",
+       "count": 15
+      },
+      {
+       "name": "Literature, film and arts awards",
+       "count": 59
+      },
+      {
+       "name": "International awards",
+       "count": 26
+      },
+      {
+       "name": "Assam awards",
+       "count": 19
+      },
+      {
+       "name": "General",
+       "count": 27
+      }
+     ]
+    },
+    {
+     "name": "Books and Authors",
+     "count": 105,
+     "subtopics": [
+      {
+       "name": "Books by Indian authors",
+       "count": 80
+      },
+      {
+       "name": "Books by Assamese authors",
+       "count": 23
+      },
+      {
+       "name": "General",
+       "count": 2
+      }
+     ]
+    },
+    {
+     "name": "Important Days and Events",
+     "count": 23,
+     "subtopics": [
+      {
+       "name": "National days",
+       "count": 8
+      },
+      {
+       "name": "International days",
+       "count": 12
+      },
+      {
+       "name": "Assam days",
+       "count": 3
+      }
+     ]
+    },
+    {
+     "name": "Personalities",
+     "count": 60,
+     "subtopics": [
+      {
+       "name": "Famous Indians",
+       "count": 52
+      },
+      {
+       "name": "Firsts and records",
+       "count": 4
+      },
+      {
+       "name": "Famous people of Assam",
+       "count": 1
+      },
+      {
+       "name": "General",
+       "count": 3
+      }
+     ]
+    },
+    {
+     "name": "Current Affairs",
+     "count": 71,
+     "subtopics": [
+      {
+       "name": "National current affairs",
+       "count": 38
+      },
+      {
+       "name": "International current affairs",
+       "count": 25
+      },
+      {
+       "name": "Assam current affairs",
+       "count": 3
+      },
+      {
+       "name": "General",
+       "count": 5
+      }
+     ]
+    },
+    {
+     "name": "Organisations and Miscellaneous",
+     "count": 54,
+     "subtopics": [
+      {
+       "name": "Headquarters and organisations",
+       "count": 14
+      },
+      {
+       "name": "Symbols, mottos and nicknames",
+       "count": 4
+      },
+      {
+       "name": "Miscellaneous facts",
+       "count": 36
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "unit": 11,
+   "subject": "Environment",
+   "slug": "11-environment",
+   "scope": "General",
+   "count": 321,
+   "answered": 319,
+   "topics": [
+    {
+     "name": "Ecology and Environment",
+     "count": 321,
+     "subtopics": [
+      {
+       "name": "Ecology and ecosystems",
+       "count": 58
+      },
+      {
+       "name": "Biodiversity and conservation",
+       "count": 144
+      },
+      {
+       "name": "Pollution",
+       "count": 41
+      },
+      {
+       "name": "Climate change and global issues",
+       "count": 63
+      },
+      {
+       "name": "Natural resources and disasters",
+       "count": 15
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "unit": 12,
+   "subject": "Economy",
+   "slug": "12-economy",
+   "scope": "General",
+   "count": 279,
+   "answered": 278,
+   "topics": [
+    {
+     "name": "Indian Economy",
+     "count": 127,
+     "subtopics": [
+      {
+       "name": "Planning and development",
+       "count": 54
+      },
+      {
+       "name": "Budget and fiscal policy",
+       "count": 60
+      },
+      {
+       "name": "Sectors of the economy",
+       "count": 2
+      },
+      {
+       "name": "External sector and trade",
+       "count": 10
+      },
+      {
+       "name": "General",
+       "count": 1
+      }
+     ]
+    },
+    {
+     "name": "Banking and Finance",
+     "count": 81,
+     "subtopics": [
+      {
+       "name": "Reserve Bank and monetary policy",
+       "count": 42
+      },
+      {
+       "name": "Banks and financial inclusion",
+       "count": 33
+      },
+      {
+       "name": "Markets and insurance",
+       "count": 3
+      },
+      {
+       "name": "General",
+       "count": 3
+      }
+     ]
+    },
+    {
+     "name": "Economic Concepts",
+     "count": 44,
+     "subtopics": [
+      {
+       "name": "Micro and macro concepts",
+       "count": 39
+      },
+      {
+       "name": "Economic terms and organisations",
+       "count": 5
+      }
+     ]
+    },
+    {
+     "name": "Assam Economy",
+     "count": 27,
+     "subtopics": [
+      {
+       "name": "Assam's economy and budget",
+       "count": 27
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "unit": 13,
+   "subject": "Computer",
+   "slug": "13-computer",
+   "scope": "General",
+   "count": 179,
+   "answered": 175,
+   "topics": [
+    {
+     "name": "Computer Fundamentals",
+     "count": 179,
+     "subtopics": [
+      {
+       "name": "Hardware and memory",
+       "count": 39
+      },
+      {
+       "name": "Software and operating systems",
+       "count": 47
+      },
+      {
+       "name": "MS Office and productivity tools",
+       "count": 19
+      },
+      {
+       "name": "Internet and networks",
+       "count": 59
+      },
+      {
+       "name": "Cyber security",
+       "count": 4
+      },
+      {
+       "name": "History and generations of computers",
+       "count": 1
+      },
+      {
+       "name": "Emerging technology",
+       "count": 8
+      },
+      {
+       "name": "General",
+       "count": 2
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "unit": 14,
+   "subject": "Aptitude",
+   "slug": "14-aptitude",
+   "scope": "General",
+   "count": 96,
+   "answered": 95,
+   "topics": [
+    {
+     "name": "Communication and Interpersonal Skills",
+     "count": 47,
+     "subtopics": [
+      {
+       "name": "Communication skills",
+       "count": 39
+      },
+      {
+       "name": "Interpersonal skills",
+       "count": 8
+      }
+     ]
+    },
+    {
+     "name": "Decision Making",
+     "count": 34,
+     "subtopics": [
+      {
+       "name": "Situational judgement",
+       "count": 29
+      },
+      {
+       "name": "Problem solving and decision making",
+       "count": 5
+      }
+     ]
+    },
+    {
+     "name": "Data Interpretation",
+     "count": 15,
+     "subtopics": [
+      {
+       "name": "Tables and charts",
+       "count": 15
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "unit": 15,
+   "subject": "Commerce",
+   "slug": "15-commerce",
+   "scope": "General",
+   "count": 91,
+   "answered": 91,
+   "topics": [
+    {
+     "name": "Accounting",
+     "count": 16,
+     "subtopics": [
+      {
+       "name": "Basics of accounting",
+       "count": 16
+      }
+     ]
+    },
+    {
+     "name": "Business Studies",
+     "count": 7,
+     "subtopics": [
+      {
+       "name": "Business organisation",
+       "count": 7
+      }
+     ]
+    },
+    {
+     "name": "Finance and Insurance",
+     "count": 31,
+     "subtopics": [
+      {
+       "name": "Finance, banking and insurance",
+       "count": 31
+      }
+     ]
+    },
+    {
+     "name": "Marketing and Management",
+     "count": 37,
+     "subtopics": [
+      {
+       "name": "Principles of management",
+       "count": 19
+      },
+      {
+       "name": "Marketing",
+       "count": 18
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "unit": 16,
+   "subject": "Driving",
+   "slug": "16-driving",
+   "scope": "General",
+   "count": 70,
+   "answered": 70,
+   "topics": [
+    {
+     "name": "Traffic Rules and Motor Law",
+     "count": 70,
+     "subtopics": [
+      {
+       "name": "Road signs and signals",
+       "count": 7
+      },
+      {
+       "name": "Rules of the road",
+       "count": 33
+      },
+      {
+       "name": "Motor Vehicles Act and documents",
+       "count": 22
+      },
+      {
+       "name": "Vehicle mechanics and safety",
+       "count": 7
+      },
+      {
+       "name": "General",
+       "count": 1
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "unit": 17,
+   "subject": "Agriculture & Allied",
+   "slug": "17-agriculture-allied",
+   "scope": "Specialist",
+   "count": 1084,
+   "answered": 1084,
+   "topics": [
+    {
+     "name": "Agriculture",
+     "count": 308,
+     "subtopics": [
+      {
+       "name": "Agronomy and cropping systems",
+       "count": 73
+      },
+      {
+       "name": "Soil science and fertility",
+       "count": 83
+      },
+      {
+       "name": "Water management and irrigation",
+       "count": 2
+      },
+      {
+       "name": "Plant breeding, genetics and biotechnology",
+       "count": 23
+      },
+      {
+       "name": "Plant protection",
+       "count": 57
+      },
+      {
+       "name": "Agricultural economics, extension and policy",
+       "count": 68
+      },
+      {
+       "name": "Agricultural engineering and farm power",
+       "count": 2
+      }
+     ]
+    },
+    {
+     "name": "Environmental Science",
+     "count": 209,
+     "subtopics": [
+      {
+       "name": "Ecology and ecosystems",
+       "count": 23
+      },
+      {
+       "name": "Biodiversity and conservation",
+       "count": 34
+      },
+      {
+       "name": "Pollution and its control",
+       "count": 46
+      },
+      {
+       "name": "Climate change and atmosphere",
+       "count": 37
+      },
+      {
+       "name": "Environmental laws, policies and impact assessment",
+       "count": 9
+      },
+      {
+       "name": "Natural resources and disaster management",
+       "count": 60
+      }
+     ]
+    },
+    {
+     "name": "Forestry",
+     "count": 187,
+     "subtopics": [
+      {
+       "name": "Silviculture and forest regeneration",
+       "count": 20
+      },
+      {
+       "name": "Forest mensuration and management",
+       "count": 17
+      },
+      {
+       "name": "Forest policy, laws and governance",
+       "count": 9
+      },
+      {
+       "name": "Forest ecology, types and biodiversity",
+       "count": 58
+      },
+      {
+       "name": "Forest botany, wood science and utilization",
+       "count": 83
+      }
+     ]
+    },
+    {
+     "name": "Horticulture",
+     "count": 189,
+     "subtopics": [
+      {
+       "name": "Fruit crops",
+       "count": 56
+      },
+      {
+       "name": "Vegetable crops",
+       "count": 27
+      },
+      {
+       "name": "Floriculture and landscape gardening",
+       "count": 41
+      },
+      {
+       "name": "Plantation crops, spices and medicinal plants",
+       "count": 4
+      },
+      {
+       "name": "Propagation and nursery management",
+       "count": 12
+      },
+      {
+       "name": "Orchard and crop management",
+       "count": 35
+      },
+      {
+       "name": "Post-harvest technology and processing",
+       "count": 10
+      },
+      {
+       "name": "Horticultural institutions, schemes and statistics",
+       "count": 4
+      }
+     ]
+    },
+    {
+     "name": "Veterinary Science",
+     "count": 191,
+     "subtopics": [
+      {
+       "name": "Veterinary anatomy and physiology",
+       "count": 56
+      },
+      {
+       "name": "Animal nutrition and feeding",
+       "count": 16
+      },
+      {
+       "name": "Animal breeding, genetics and reproduction",
+       "count": 15
+      },
+      {
+       "name": "Livestock production and management",
+       "count": 40
+      },
+      {
+       "name": "Animal diseases and pathology",
+       "count": 16
+      },
+      {
+       "name": "Parasitology and veterinary public health",
+       "count": 8
+      },
+      {
+       "name": "Veterinary pharmacology and toxicology",
+       "count": 12
+      },
+      {
+       "name": "Veterinary extension, surgery and legislation",
+       "count": 9
+      },
+      {
+       "name": "General",
+       "count": 19
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "unit": 18,
+   "subject": "Forensic Science",
+   "slug": "18-forensic-science",
+   "scope": "Specialist",
+   "count": 986,
+   "answered": 986,
+   "topics": [
+    {
+     "name": "Forensic Biology and Serology",
+     "count": 382,
+     "subtopics": [
+      {
+       "name": "Blood, semen and body fluids",
+       "count": 46
+      },
+      {
+       "name": "DNA profiling and molecular biology",
+       "count": 86
+      },
+      {
+       "name": "Hair, fibres and tissue examination",
+       "count": 26
+      },
+      {
+       "name": "Forensic entomology, botany and microbiology",
+       "count": 46
+      },
+      {
+       "name": "Basic sciences and common paper items",
+       "count": 178
+      }
+     ]
+    },
+    {
+     "name": "Forensic Chemistry and Explosives",
+     "count": 138,
+     "subtopics": [
+      {
+       "name": "Explosives and explosions",
+       "count": 35
+      },
+      {
+       "name": "Fire and arson investigation",
+       "count": 16
+      },
+      {
+       "name": "Instrumental and analytical techniques",
+       "count": 39
+      },
+      {
+       "name": "Trace evidence and crime scene practice",
+       "count": 12
+      },
+      {
+       "name": "Basic sciences and common paper items",
+       "count": 36
+      }
+     ]
+    },
+    {
+     "name": "Forensic Physics and Ballistics",
+     "count": 141,
+     "subtopics": [
+      {
+       "name": "Firearms and ballistics",
+       "count": 15
+      },
+      {
+       "name": "Tool marks, impressions and failure analysis",
+       "count": 11
+      },
+      {
+       "name": "Forensic audio, voice and signal analysis",
+       "count": 20
+      },
+      {
+       "name": "Physical evidence materials and measurement",
+       "count": 29
+      },
+      {
+       "name": "Basic sciences and common paper items",
+       "count": 66
+      }
+     ]
+    },
+    {
+     "name": "Forensic Toxicology and Drugs",
+     "count": 255,
+     "subtopics": [
+      {
+       "name": "Principles of toxicology",
+       "count": 31
+      },
+      {
+       "name": "Alcohol and volatile poisons",
+       "count": 15
+      },
+      {
+       "name": "Pesticides and environmental toxicants",
+       "count": 8
+      },
+      {
+       "name": "Narcotics, psychotropics and drug analysis",
+       "count": 42
+      },
+      {
+       "name": "Analytical chemistry for toxicology",
+       "count": 12
+      },
+      {
+       "name": "Basic sciences and common paper items",
+       "count": 147
+      }
+     ]
+    },
+    {
+     "name": "Questioned Documents",
+     "count": 70,
+     "subtopics": [
+      {
+       "name": "Handwriting and signatures",
+       "count": 12
+      },
+      {
+       "name": "Inks, paper and writing materials",
+       "count": 11
+      },
+      {
+       "name": "Printing, typewriting and currency",
+       "count": 7
+      },
+      {
+       "name": "Legal and procedural aspects of documents",
+       "count": 2
+      },
+      {
+       "name": "Basic sciences and common paper items",
+       "count": 38
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "unit": 19,
+   "subject": "Economics & Statistics",
+   "slug": "19-economics-statistics",
+   "scope": "Specialist",
+   "count": 976,
+   "answered": 973,
+   "topics": [
+    {
+     "name": "Economics",
+     "count": 220,
+     "subtopics": [
+      {
+       "name": "Microeconomics",
+       "count": 51
+      },
+      {
+       "name": "Macroeconomics and national income",
+       "count": 28
+      },
+      {
+       "name": "Money, banking and inflation",
+       "count": 24
+      },
+      {
+       "name": "International trade and finance",
+       "count": 19
+      },
+      {
+       "name": "Public finance",
+       "count": 23
+      },
+      {
+       "name": "Indian economy and development",
+       "count": 31
+      },
+      {
+       "name": "Economic statistics and econometrics",
+       "count": 42
+      },
+      {
+       "name": "General",
+       "count": 2
+      }
+     ]
+    },
+    {
+     "name": "Mathematics",
+     "count": 398,
+     "subtopics": [
+      {
+       "name": "Algebra",
+       "count": 147
+      },
+      {
+       "name": "Real analysis and metric spaces",
+       "count": 28
+      },
+      {
+       "name": "Complex analysis",
+       "count": 5
+      },
+      {
+       "name": "Calculus and integration",
+       "count": 40
+      },
+      {
+       "name": "Differential equations",
+       "count": 10
+      },
+      {
+       "name": "Analytical geometry and vector algebra",
+       "count": 45
+      },
+      {
+       "name": "Mechanics, numerical methods and operations research",
+       "count": 13
+      },
+      {
+       "name": "Quantitative aptitude and arithmetic",
+       "count": 110
+      }
+     ]
+    },
+    {
+     "name": "Statistics",
+     "count": 358,
+     "subtopics": [
+      {
+       "name": "Descriptive statistics",
+       "count": 49
+      },
+      {
+       "name": "Correlation, regression and association",
+       "count": 25
+      },
+      {
+       "name": "Probability theory",
+       "count": 83
+      },
+      {
+       "name": "Probability distributions",
+       "count": 46
+      },
+      {
+       "name": "Estimation theory",
+       "count": 22
+      },
+      {
+       "name": "Testing of hypothesis",
+       "count": 14
+      },
+      {
+       "name": "Sample surveys",
+       "count": 21
+      },
+      {
+       "name": "Design of experiments",
+       "count": 15
+      },
+      {
+       "name": "Time series and index numbers",
+       "count": 18
+      },
+      {
+       "name": "Demography and vital statistics",
+       "count": 16
+      },
+      {
+       "name": "Quality control and operations research",
+       "count": 13
+      },
+      {
+       "name": "Numerical and computational methods",
+       "count": 36
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "unit": 20,
+   "subject": "Physical Sciences",
+   "slug": "20-physical-sciences",
+   "scope": "Specialist",
+   "count": 910,
+   "answered": 909,
+   "topics": [
+    {
+     "name": "Chemistry",
+     "count": 359,
+     "subtopics": [
+      {
+       "name": "Atomic structure and chemical bonding",
+       "count": 32
+      },
+      {
+       "name": "Physical chemistry",
+       "count": 70
+      },
+      {
+       "name": "Organic chemistry",
+       "count": 67
+      },
+      {
+       "name": "Inorganic chemistry",
+       "count": 41
+      },
+      {
+       "name": "Analytical and environmental chemistry",
+       "count": 36
+      },
+      {
+       "name": "General",
+       "count": 113
+      }
+     ]
+    },
+    {
+     "name": "Geology",
+     "count": 201,
+     "subtopics": [
+      {
+       "name": "Mineralogy and petrology",
+       "count": 85
+      },
+      {
+       "name": "Stratigraphy and economic geology",
+       "count": 41
+      },
+      {
+       "name": "Structural geology and geomorphology",
+       "count": 57
+      },
+      {
+       "name": "Palaeontology and fossils",
+       "count": 9
+      },
+      {
+       "name": "General",
+       "count": 9
+      }
+     ]
+    },
+    {
+     "name": "Physics",
+     "count": 350,
+     "subtopics": [
+      {
+       "name": "Mechanics",
+       "count": 62
+      },
+      {
+       "name": "Heat and thermodynamics",
+       "count": 24
+      },
+      {
+       "name": "Optics and waves",
+       "count": 37
+      },
+      {
+       "name": "Electricity and magnetism",
+       "count": 104
+      },
+      {
+       "name": "Modern physics",
+       "count": 39
+      },
+      {
+       "name": "Solid state and electronics",
+       "count": 13
+      },
+      {
+       "name": "Mathematical methods and statistics",
+       "count": 23
+      },
+      {
+       "name": "General",
+       "count": 48
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "unit": 21,
+   "subject": "Social Sciences",
+   "slug": "21-social-sciences",
+   "scope": "Specialist",
+   "count": 580,
+   "answered": 580,
+   "topics": [
+    {
+     "name": "Anthropology",
+     "count": 98,
+     "subtopics": [
+      {
+       "name": "Archaeology and prehistory",
+       "count": 19
+      },
+      {
+       "name": "Physical anthropology",
+       "count": 21
+      },
+      {
+       "name": "Social and cultural anthropology",
+       "count": 27
+      },
+      {
+       "name": "Anthropological theory",
+       "count": 6
+      },
+      {
+       "name": "Economic and political anthropology",
+       "count": 3
+      },
+      {
+       "name": "General",
+       "count": 22
+      }
+     ]
+    },
+    {
+     "name": "Criminology",
+     "count": 97,
+     "subtopics": [
+      {
+       "name": "Theories of crime",
+       "count": 21
+      },
+      {
+       "name": "Penology and criminal justice",
+       "count": 45
+      },
+      {
+       "name": "Victimology and crime statistics",
+       "count": 5
+      },
+      {
+       "name": "Juvenile delinquency",
+       "count": 16
+      },
+      {
+       "name": "Criminal typology and offences",
+       "count": 5
+      },
+      {
+       "name": "General",
+       "count": 5
+      }
+     ]
+    },
+    {
+     "name": "Labour and Social Welfare",
+     "count": 106,
+     "subtopics": [
+      {
+       "name": "Labour welfare and law",
+       "count": 51
+      },
+      {
+       "name": "Industrial disputes and trade unions",
+       "count": 16
+      },
+      {
+       "name": "Social welfare programmes",
+       "count": 14
+      },
+      {
+       "name": "Wages, bonus and employment",
+       "count": 14
+      },
+      {
+       "name": "Labour policy and movements",
+       "count": 8
+      },
+      {
+       "name": "General",
+       "count": 3
+      }
+     ]
+    },
+    {
+     "name": "Philosophy",
+     "count": 104,
+     "subtopics": [
+      {
+       "name": "Western philosophy and logic",
+       "count": 48
+      },
+      {
+       "name": "Indian philosophy",
+       "count": 20
+      },
+      {
+       "name": "Ethics and moral philosophy",
+       "count": 10
+      },
+      {
+       "name": "Metaphysics and epistemology",
+       "count": 7
+      },
+      {
+       "name": "Political and social philosophy",
+       "count": 6
+      },
+      {
+       "name": "General",
+       "count": 13
+      }
+     ]
+    },
+    {
+     "name": "Social Work",
+     "count": 74,
+     "subtopics": [
+      {
+       "name": "Social work methods",
+       "count": 29
+      },
+      {
+       "name": "Social welfare agencies and fields",
+       "count": 13
+      },
+      {
+       "name": "Social work research and evaluation",
+       "count": 10
+      },
+      {
+       "name": "Social work values and history",
+       "count": 1
+      },
+      {
+       "name": "General",
+       "count": 21
+      }
+     ]
+    },
+    {
+     "name": "Sociology",
+     "count": 101,
+     "subtopics": [
+      {
+       "name": "Classical and modern social theory",
+       "count": 50
+      },
+      {
+       "name": "Social stratification and institutions",
+       "count": 32
+      },
+      {
+       "name": "Social change and social problems",
+       "count": 5
+      },
+      {
+       "name": "Research methods in sociology",
+       "count": 3
+      },
+      {
+       "name": "General",
+       "count": 11
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "unit": 22,
+   "subject": "Commerce & Management",
+   "slug": "22-commerce-management",
+   "scope": "Specialist",
+   "count": 378,
+   "answered": 378,
+   "topics": [
+    {
+     "name": "Accountancy",
+     "count": 194,
+     "subtopics": [
+      {
+       "name": "Financial accounting principles",
+       "count": 84
+      },
+      {
+       "name": "Partnership and company accounts",
+       "count": 42
+      },
+      {
+       "name": "Cost and management accounting",
+       "count": 25
+      },
+      {
+       "name": "Audit and taxation",
+       "count": 23
+      },
+      {
+       "name": "Ratio and cash flow analysis",
+       "count": 15
+      },
+      {
+       "name": "Insurance and bank accounts",
+       "count": 3
+      },
+      {
+       "name": "General",
+       "count": 2
+      }
+     ]
+    },
+    {
+     "name": "Human Resource Management",
+     "count": 184,
+     "subtopics": [
+      {
+       "name": "HR planning and recruitment",
+       "count": 9
+      },
+      {
+       "name": "Training and development",
+       "count": 6
+      },
+      {
+       "name": "Performance appraisal and compensation",
+       "count": 32
+      },
+      {
+       "name": "Industrial relations and labour law",
+       "count": 68
+      },
+      {
+       "name": "Organisational behaviour and leadership",
+       "count": 29
+      },
+      {
+       "name": "General",
+       "count": 40
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "unit": 23,
+   "subject": "Education & Child Development",
+   "slug": "23-education-child-development",
+   "scope": "Specialist",
+   "count": 376,
+   "answered": 376,
+   "topics": [
+    {
+     "name": "Child Development",
+     "count": 108,
+     "subtopics": [
+      {
+       "name": "Stages of child development",
+       "count": 36
+      },
+      {
+       "name": "Theories of child development",
+       "count": 7
+      },
+      {
+       "name": "Child health and nutrition programmes",
+       "count": 32
+      },
+      {
+       "name": "Children with special needs and learning disorders",
+       "count": 6
+      },
+      {
+       "name": "General",
+       "count": 27
+      }
+     ]
+    },
+    {
+     "name": "Education and Psychology",
+     "count": 105,
+     "subtopics": [
+      {
+       "name": "Learning theories and conditioning",
+       "count": 21
+      },
+      {
+       "name": "Intelligence and personality",
+       "count": 27
+      },
+      {
+       "name": "Motivation and attention",
+       "count": 26
+      },
+      {
+       "name": "Education system and curriculum",
+       "count": 12
+      },
+      {
+       "name": "General",
+       "count": 19
+      }
+     ]
+    },
+    {
+     "name": "Home Science",
+     "count": 47,
+     "subtopics": [
+      {
+       "name": "Textile fibres and fabrics",
+       "count": 9
+      },
+      {
+       "name": "Dyeing, printing and garments",
+       "count": 2
+      },
+      {
+       "name": "Housing, interior and household management",
+       "count": 4
+      },
+      {
+       "name": "Extension and family development",
+       "count": 10
+      },
+      {
+       "name": "Food science and cookery",
+       "count": 8
+      },
+      {
+       "name": "General",
+       "count": 14
+      }
+     ]
+    },
+    {
+     "name": "Nutrition",
+     "count": 116,
+     "subtopics": [
+      {
+       "name": "Macronutrients and energy",
+       "count": 37
+      },
+      {
+       "name": "Micronutrients and vitamins",
+       "count": 24
+      },
+      {
+       "name": "Nutrient deficiency diseases",
+       "count": 20
+      },
+      {
+       "name": "Community and clinical nutrition",
+       "count": 19
+      },
+      {
+       "name": "General",
+       "count": 16
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "unit": 24,
+   "subject": "Life Sciences",
+   "slug": "24-life-sciences",
+   "scope": "Specialist",
+   "count": 290,
+   "answered": 290,
+   "topics": [
+    {
+     "name": "Botany",
+     "count": 181,
+     "subtopics": [
+      {
+       "name": "Plant diversity and taxonomy",
+       "count": 24
+      },
+      {
+       "name": "Plant anatomy and morphology",
+       "count": 12
+      },
+      {
+       "name": "Plant physiology and metabolism",
+       "count": 20
+      },
+      {
+       "name": "Reproduction and embryology",
+       "count": 20
+      },
+      {
+       "name": "Ecology and economic botany",
+       "count": 11
+      },
+      {
+       "name": "Cell biology and genetics",
+       "count": 55
+      },
+      {
+       "name": "Bacteria, viruses and origin of life",
+       "count": 11
+      },
+      {
+       "name": "General",
+       "count": 28
+      }
+     ]
+    },
+    {
+     "name": "Zoology",
+     "count": 109,
+     "subtopics": [
+      {
+       "name": "Animal diversity and taxonomy",
+       "count": 27
+      },
+      {
+       "name": "Animal physiology",
+       "count": 25
+      },
+      {
+       "name": "Genetics and evolution",
+       "count": 19
+      },
+      {
+       "name": "Developmental biology and ecology",
+       "count": 13
+      },
+      {
+       "name": "Human and animal reproduction",
+       "count": 4
+      },
+      {
+       "name": "General",
+       "count": 21
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "unit": 25,
+   "subject": "Computer Science",
+   "slug": "25-computer-science",
+   "scope": "Specialist",
+   "count": 99,
+   "answered": 99,
+   "topics": [
+    {
+     "name": "Computer Application",
+     "count": 99,
+     "subtopics": [
+      {
+       "name": "Computer fundamentals and number systems",
+       "count": 19
+      },
+      {
+       "name": "Programming and data structures",
+       "count": 32
+      },
+      {
+       "name": "Databases and SQL",
+       "count": 2
+      },
+      {
+       "name": "Operating systems and processes",
+       "count": 5
+      },
+      {
+       "name": "Computer networks and internet",
+       "count": 24
+      },
+      {
+       "name": "Cyber security and cryptography",
+       "count": 3
+      },
+      {
+       "name": "Software engineering and web technology",
+       "count": 8
+      },
+      {
+       "name": "Computer hardware and peripherals",
+       "count": 1
+      },
+      {
+       "name": "General",
+       "count": 5
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "unit": 26,
+   "subject": "Law",
+   "slug": "26-law",
+   "scope": "Specialist",
+   "count": 93,
+   "answered": 93,
+   "topics": [
+    {
+     "name": "Law",
+     "count": 93,
+     "subtopics": [
+      {
+       "name": "Constitutional law and fundamental rights",
+       "count": 9
+      },
+      {
+       "name": "Contract law",
+       "count": 10
+      },
+      {
+       "name": "Criminal law and penal code",
+       "count": 15
+      },
+      {
+       "name": "Law of evidence",
+       "count": 8
+      },
+      {
+       "name": "Family, succession and property law",
+       "count": 28
+      },
+      {
+       "name": "Labour, industrial and regulatory law",
+       "count": 6
+      },
+      {
+       "name": "International law and human rights",
+       "count": 1
+      },
+      {
+       "name": "Land revenue and administrative law",
+       "count": 6
+      },
+      {
+       "name": "General",
+       "count": 10
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "unit": 27,
+   "subject": "Civil Engineering",
+   "slug": "27-civil-engineering",
+   "scope": "Specialist",
+   "count": 79,
+   "answered": 79,
+   "topics": [
+    {
+     "name": "Civil Engineering",
+     "count": 79,
+     "subtopics": [
+      {
+       "name": "Irrigation and hydraulic structures",
+       "count": 4
+      },
+      {
+       "name": "Fluid mechanics and hydrology",
+       "count": 7
+      },
+      {
+       "name": "Structural mechanics and design",
+       "count": 16
+      },
+      {
+       "name": "Soil mechanics and foundations",
+       "count": 7
+      },
+      {
+       "name": "Surveying",
+       "count": 6
+      },
+      {
+       "name": "Building materials and construction",
+       "count": 8
+      },
+      {
+       "name": "Highways and environmental engineering",
+       "count": 7
+      },
+      {
+       "name": "General questions in the paper",
+       "count": 24
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

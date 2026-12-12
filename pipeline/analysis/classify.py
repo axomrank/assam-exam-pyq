@@ -68,7 +68,7 @@ def best_special(text, disc):
     return best
 
 # paper titles from the site catalog
-cat = json.loads(re.sub(r'^window.PYQ_CATALOG=|;\s*$', '', open(B + 'practice/data/catalog.js').read()))
+cat = json.loads(re.sub(r'^window.PYQ_CATALOG=|;\s*$', '', open(B + 'site/practice/data/catalog.js').read()))
 TITLE = {(c['exam'], c['cycle'], c['id']): c['title'] for c in cat}
 def pid(e, c, p):
     return re.sub(r'[^A-Za-z0-9-]+', '-', f'{e}-{c}-{p}')

@@ -1,9 +1,12 @@
-name: Publish dashboard and practice site
+name: Publish pyq.axomrank.com
 
+# site/ is the whole website: hub, practice, book, download and dashboard.
+# The original PDFs stay in dataset/ and are linked through raw.githubusercontent.com;
+# the book PDFs are release assets.
 on:
   push:
     branches: [main]
-    paths: ['dashboard/**', 'practice/**', '.github/workflows/pages.yml']
+    paths: ['site/**', '.github/workflows/pages.yml']
   workflow_dispatch:
 
 permissions:
@@ -24,20 +27,11 @@ jobs:
     steps:
       - uses: actions/checkout@v4
         with:
-          sparse-checkout: |
-            dashboard
-            practice
-      - name: Assemble site
-        run: |
-          mkdir _site
-          cp -r dashboard practice _site/
-          cat > _site/index.html <<'HTML'
-          <!doctype html><meta charset="utf-8"><title>Assam PYQ</title>
-          <meta http-equiv="refresh" content="0; url=dashboard/">
-          <p><a href="dashboard/">Analysis dashboard</a> · <a href="practice/">Practice papers</a></p>
-          HTML
-          touch _site/.nojekyll
+          sparse-checkout: site
+      - run: touch site/.nojekyll
       - uses: actions/configure-pages@v5
       - uses: actions/upload-pages-artifact@v3
+        with:
+          path: site
       - id: deployment
         uses: actions/deploy-pages@v4

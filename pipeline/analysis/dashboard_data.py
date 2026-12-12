@@ -1,9 +1,9 @@
-"""Compact export of the classified questions for the interactive dashboard (dashboard/data.js)."""
+"""Compact export of the classified questions for the interactive dashboard (site/dashboard/data.js)."""
 import json, sqlite3, sys
 import pandas as pd
 
 B = str(__import__('pathlib').Path(__file__).resolve().parents[2]) + '/'
-OUT = sys.argv[1] if len(sys.argv) > 1 else B + 'dashboard/data.js'
+OUT = sys.argv[1] if len(sys.argv) > 1 else B + 'site/dashboard/data.js'
 con = sqlite3.connect(B + 'dataset/assam_pyq.sqlite')
 q = pd.read_sql("select * from questions where status='classified'", con).fillna('')
 
