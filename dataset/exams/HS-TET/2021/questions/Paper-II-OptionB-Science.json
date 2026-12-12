@@ -6,12 +6,12 @@
   "paper": "Paper-II-OptionB-Science",
   "q_no": 1,
   "context": null,
-  "question": "The wavelength λe of an electron and λp of a photon of same energy E are related by :\nλ ∝ 1",
+  "question": "The wavelength \\(\\lambda_e\\) of an electron and \\(\\lambda_p\\) of a photon of same energy E are related by :",
   "options": {
-   "A": "p λe",
-   "B": "λ ∝λ² p e",
-   "C": "λ ∝ λ p e",
-   "D": "λ ∝ λ p e"
+   "A": "\\(\\lambda_p \\propto \\frac{1}{\\sqrt{\\lambda_e}}\\)",
+   "B": "\\(\\lambda_p \\propto \\lambda_e^{2}\\)",
+   "C": "\\(\\lambda_p \\propto \\lambda_e\\)",
+   "D": "\\(\\lambda_p \\propto \\sqrt{\\lambda_e}\\)"
   },
   "answer": "A",
   "answer_text": null,
@@ -25,13 +25,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_repeat",
-   "symbols",
-   "needs_review"
+   "reocr"
   ],
-  "images": [
-   "images/HS-TET-2021-Paper-II-OptionB-Science/q001.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -222,10 +218,10 @@
   "paper": "Paper-II-OptionB-Science",
   "q_no": 8,
   "context": null,
-  "question": "A long straight wire of radius r carries a steady current i. The current is uniformly distributed\nacross its cross-section. The ratio of the magnetic field at r and 2r is :\n1\t1",
+  "question": "A long straight wire of radius r carries a steady current i. The current is uniformly distributed across its cross-section. The ratio of the magnetic field at \\(\\frac{r}{2}\\) and 2r is :",
   "options": {
-   "A": "2",
-   "B": "4",
+   "A": "\\(\\frac{1}{2}\\)",
+   "B": "\\(\\frac{1}{4}\\)",
    "C": "4",
    "D": "1"
   },
@@ -241,12 +237,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_repeat",
-   "needs_review"
+   "reocr"
   ],
-  "images": [
-   "images/HS-TET-2021-Paper-II-OptionB-Science/q008.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -256,12 +249,12 @@
   "paper": "Paper-II-OptionB-Science",
   "q_no": 9,
   "context": null,
-  "question": "An electromagnetic wave going through vacuum is denoted by E= E₀ sin(kx− ωt). Which of\nthe following is independent of wavelength ?\nk",
+  "question": "An electromagnetic wave going through vacuum is denoted by \\(E=E_{0}\\sin(kx-\\omega t)\\). Which of the following is independent of wavelength ?",
   "options": {
-   "A": "k OHT-21/ P-II/ Option-B/ A",
-   "B": "ω 10",
-   "C": "ω",
-   "D": "kω"
+   "A": "\\(k\\)",
+   "B": "\\(\\omega\\)",
+   "C": "\\(\\frac{k}{\\omega}\\)",
+   "D": "\\(k\\omega\\)"
   },
   "answer": "C",
   "answer_text": null,
@@ -275,13 +268,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "symbols",
-   "math",
-   "needs_review"
+   "reocr"
   ],
-  "images": [
-   "images/HS-TET-2021-Paper-II-OptionB-Science/q009.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -478,12 +467,12 @@
   "paper": "Paper-II-OptionB-Science",
   "q_no": 16,
   "context": null,
-  "question": "In a concave mirror, an object is placed at a distance d₁ from the focus and the real is formed\nat a distance d₂ from the focus. Then the focal length of the mirror is :\nd1 + d2\td₁",
+  "question": "In a concave mirror, an object is placed at a distance \\(d_{1}\\) from the focus and the real is formed at a distance \\(d_{2}\\) from the focus. Then the focal length of the mirror is :",
   "options": {
-   "A": "d ₁d ₂ OHT-21/ P-II/ Option-B/ A",
-   "B": "d₁d₂ 16",
-   "C": "₂",
-   "D": "d₂"
+   "A": "\\(\\sqrt{d_{1}d_{2}}\\)",
+   "B": "\\(d_{1}d_{2}\\)",
+   "C": "\\(\\frac{d_{1}+d_{2}}{2}\\)",
+   "D": "\\(\\sqrt{\\frac{d_{1}}{d_{2}}}\\)"
   },
   "answer": "B",
   "answer_text": null,
@@ -497,11 +486,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "needs_review"
+   "reocr"
   ],
-  "images": [
-   "images/HS-TET-2021-Paper-II-OptionB-Science/q016.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -571,12 +558,12 @@
   "paper": "Paper-II-OptionB-Science",
   "q_no": 19,
   "context": null,
-  "question": "Which of the follow ing adiabatic relation betw een Pressure(P), Volume(V) and\nTemperature (T) is correct ?\n(i) PVγ= const.\n(ii) T γVγ⁻ ¹= const.\n(iii) P¹⁻ γTγ= const.",
+  "question": "Which of the following adiabatic relation between Pressure(P), Volume(V) and Temperature (T) is correct ?\n(i) \\(PV^{\\gamma}= \\text{const.}\\)\n(ii) \\(T^{\\gamma}V^{\\gamma-1}= \\text{const.}\\)\n(iii) \\(P^{1-\\gamma}T^{\\gamma}= \\text{const.}\\)",
   "options": {
    "A": "(i) only",
    "B": "(i) and (ii) only",
    "C": "(i) and (iii) only",
-   "D": "(i), (ii) and (iii) all 18"
+   "D": "(i), (ii) and (iii) all"
   },
   "answer": "D",
   "answer_text": null,
@@ -590,13 +577,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "symbols",
-   "math",
-   "needs_review"
+   "reocr"
   ],
-  "images": [
-   "images/HS-TET-2021-Paper-II-OptionB-Science/q019.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -640,12 +623,12 @@
   "paper": "Paper-II-OptionB-Science",
   "q_no": 21,
   "context": null,
-  "question": "If ve is the escape velocity of a body from the earth’s surface and vo is the orbital velocity of a\nsatellite revolving close to earth’s surface, then which of the following relation is correct ?",
+  "question": "If \\(v_{e}\\) is the escape velocity of a body from the earth's surface and \\(v_{o}\\) is the orbital velocity of a satellite revolving close to earth's surface, then which of the following relation is correct ?",
   "options": {
-   "A": "v = v e o OHT-21/ P-II/ Option-B/ A",
-   "B": "v = 2v e o 20",
-   "C": "ve = vo 2",
-   "D": "vo = ve"
+   "A": "\\(v_{e}=v_{o}\\)",
+   "B": "\\(v_{e}=\\sqrt{2}v_{o}\\)",
+   "C": "\\(v_{e}=\\frac{v_{o}}{\\sqrt{2}}\\)",
+   "D": "\\(v_{o}=\\sqrt{v_{e}}\\)"
   },
   "answer": "C",
   "answer_text": null,
@@ -659,12 +642,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "math",
-   "needs_review"
+   "reocr"
   ],
-  "images": [
-   "images/HS-TET-2021-Paper-II-OptionB-Science/q021.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -705,10 +685,10 @@
   "context": null,
   "question": "The minimum velocity at the lowest point for looping a vertical loop will be :\n(g → Acceleration due to gravity, r → Radius of the circle)",
   "options": {
-   "A": "gr",
-   "B": "2gr",
-   "C": "3gr",
-   "D": "5gr"
+   "A": "\\(\\sqrt{gr}\\)",
+   "B": "\\(\\sqrt{2gr}\\)",
+   "C": "\\(\\sqrt{3gr}\\)",
+   "D": "\\(\\sqrt{5gr}\\)"
   },
   "answer": "D",
   "answer_text": null,
@@ -722,11 +702,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "needs_review"
+   "reocr"
   ],
-  "images": [
-   "images/HS-TET-2021-Paper-II-OptionB-Science/q023.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -861,12 +839,12 @@
   "paper": "Paper-II-OptionB-Science",
   "q_no": 28,
   "context": null,
-  "question": "Which of the following statement is false ?\nL",
+  "question": "Which of the following statement is false ?",
   "options": {
-   "A": "Q factor of a series LCR circuit is RC XL",
-   "B": "Phase angle φ of a series LR circuit is tan φ = R X",
-   "C": "Phase angle φ of a series RC circuit is tan φ = C R π",
-   "D": "In a capacitive a.c. circuit the voltage lags behind the current by a phase of 2"
+   "A": "Q factor of a series LCR circuit is \\(\\sqrt{\\frac{L}{RC}}\\)",
+   "B": "Phase angle \\(\\phi\\) of a series LR circuit is \\(\\tan\\phi=\\frac{X_{L}}{R}\\)",
+   "C": "Phase angle \\(\\phi\\) of a series RC circuit is \\(\\tan\\phi=\\frac{X_{C}}{R}\\)",
+   "D": "In a capacitive a.c. circuit the voltage lags behind the current by a phase of \\(\\frac{\\pi}{2}\\)"
   },
   "answer": "A",
   "answer_text": null,
@@ -880,13 +858,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "symbols",
-   "math",
-   "needs_review"
+   "reocr"
   ],
-  "images": [
-   "images/HS-TET-2021-Paper-II-OptionB-Science/q028.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -925,12 +899,12 @@
   "paper": "Paper-II-OptionB-Science",
   "q_no": 30,
   "context": null,
-  "question": "Total K.E. of a sphere of mass m rolling with velocity v is :\n7 mv²\t5mv²\t7 mv²\t10mv²",
+  "question": "Total K.E. of a sphere of mass m rolling with velocity v is :",
   "options": {
-   "A": "10",
-   "B": "6",
-   "C": "5",
-   "D": "7"
+   "A": "\\(\\frac{7}{10}mv^{2}\\)",
+   "B": "\\(\\frac{5}{6}mv^{2}\\)",
+   "C": "\\(\\frac{7}{5}mv^{2}\\)",
+   "D": "\\(\\frac{10}{7}mv^{2}\\)"
   },
   "answer": "A",
   "answer_text": null,
@@ -944,11 +918,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "needs_review"
+   "reocr"
   ],
-  "images": [
-   "images/HS-TET-2021-Paper-II-OptionB-Science/q030.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -1085,12 +1057,12 @@
   "paper": "Paper-II-OptionB-Science",
   "q_no": 35,
   "context": null,
-  "question": "A car covers one-third of its journey with speed ‘a’, next one-third with speed ‘b’ and the last\none-third with speed ‘c’. The average speed of the body during the entire journey will be :\nabc\t3abc\tabc\t3abc",
+  "question": "A car covers one-third of its journey with speed 'a', next one-third with speed 'b' and the last one-third with speed 'c'. The average speed of the body during the entire journey will be :",
   "options": {
-   "A": "2 2 2 a +b +c",
-   "B": "a+b+c",
-   "C": "ab+bc+ac",
-   "D": "ab+bc+ac"
+   "A": "\\(\\frac{abc}{a^{2}+b^{2}+c^{2}}\\)",
+   "B": "\\(\\frac{3abc}{a+b+c}\\)",
+   "C": "\\(\\frac{abc}{ab+bc+ac}\\)",
+   "D": "\\(\\frac{3abc}{ab+bc+ac}\\)"
   },
   "answer": "D",
   "answer_text": null,
@@ -1104,12 +1076,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_repeat",
-   "needs_review"
+   "reocr"
   ],
-  "images": [
-   "images/HS-TET-2021-Paper-II-OptionB-Science/q035.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -1119,12 +1088,12 @@
   "paper": "Paper-II-OptionB-Science",
   "q_no": 36,
   "context": null,
-  "question": "The probability of survival of a radioactive nucleus for one mean life is :\n1\t1\tlog2\tlog 2",
+  "question": "The probability of survival of a radioactive nucleus for one mean life is :",
   "options": {
-   "A": "e",
-   "B": "¹− e",
-   "C": "e",
-   "D": "1− e"
+   "A": "\\(\\frac{1}{e}\\)",
+   "B": "\\(1-\\frac{1}{e}\\)",
+   "C": "\\(\\frac{\\log 2}{e}\\)",
+   "D": "\\(1-\\frac{\\log 2}{e}\\)"
   },
   "answer": "A",
   "answer_text": null,
@@ -1138,13 +1107,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_repeat",
-   "symbols",
-   "needs_review"
+   "reocr"
   ],
-  "images": [
-   "images/HS-TET-2021-Paper-II-OptionB-Science/q036.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -1216,17 +1181,17 @@
   "paper": "Paper-II-OptionB-Science",
   "q_no": 39,
   "context": null,
-  "question": "Two similar coils of radius R, are lying concentrically with their planes at right angles to each\nother. The currents flowing in them are I and 2I respectively. The resultant magnetic field at\nthe centre will be :\n5µ₀I\t3µ ₀I\tµ ₀I\tµ ₀I",
+  "question": "Two similar coils of radius R, are lying concentrically with their planes at right angles to each other. The currents flowing in them are I and 2I respectively. The resultant magnetic field at the centre will be :",
   "options": {
-   "A": "₂R",
-   "B": "2R",
-   "C": "2R",
-   "D": "R"
+   "A": "\\(\\frac{\\sqrt{5}\\mu_{0}I}{2R}\\)",
+   "B": "\\(\\frac{3\\mu_{0}I}{2R}\\)",
+   "C": "\\(\\frac{\\mu_{0}I}{2R}\\)",
+   "D": "\\(\\frac{\\mu_{0}I}{R}\\)"
   },
-  "answer": null,
+  "answer": "A",
   "answer_text": null,
   "answer_note": null,
-  "answer_source": null,
+  "answer_source": "ai_answer",
   "has_visual": true,
   "text_source": "pdf_text",
   "page": 35,
@@ -1235,13 +1200,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_repeat",
-   "symbols",
-   "needs_review"
+   "reocr"
   ],
-  "images": [
-   "images/HS-TET-2021-Paper-II-OptionB-Science/q039.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -1251,12 +1212,12 @@
   "paper": "Paper-II-OptionB-Science",
   "q_no": 40,
   "context": null,
-  "question": "1 2\n\u00010E\nThe dimension of 2\tis :\n\n(where e ₀ - permittivity of free space, E - electric field)",
+  "question": "The dimension of \\(\\frac{1}{2}\\epsilon_{0}E^{2}\\) is :\n(where \\(\\epsilon_{0}\\) - permittivity of free space, E - electric field)",
   "options": {
-   "A": "⁻ ¹]",
-   "B": "²T⁻ ²]",
-   "C": "⁻ ¹T⁻ ²]",
-   "D": "²T⁻ ¹]"
+   "A": "\\([MLT^{-1}]\\)",
+   "B": "\\([ML^{2}T^{-2}]\\)",
+   "C": "\\([ML^{-1}T^{-2}]\\)",
+   "D": "\\([ML^{2}T^{-1}]\\)"
   },
   "answer": "C",
   "answer_text": null,
@@ -1270,12 +1231,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "symbols",
-   "needs_review"
+   "reocr"
   ],
-  "images": [
-   "images/HS-TET-2021-Paper-II-OptionB-Science/q040.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -1559,12 +1517,12 @@
   "paper": "Paper-II-OptionB-Science",
   "q_no": 50,
   "context": null,
-  "question": "Two slits in Young’s experiment have width in the ratio 1 : 25. The ratio of intensity at the\nImax\nmaxima and minima in the interference pattern Imin is :\n4\t9\t121\t49",
+  "question": "Two slits in Young's experiment have width in the ratio 1 : 25. The ratio of intensity at the maxima and minima in the interference pattern \\(\\frac{I_{\\max}}{I_{\\min}}\\) is :",
   "options": {
-   "A": "9",
-   "B": "4",
-   "C": "49",
-   "D": "121"
+   "A": "\\(\\frac{4}{9}\\)",
+   "B": "\\(\\frac{9}{4}\\)",
+   "C": "\\(\\frac{121}{49}\\)",
+   "D": "\\(\\frac{49}{121}\\)"
   },
   "answer": "B",
   "answer_text": null,
@@ -1578,11 +1536,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "needs_review"
+   "reocr"
   ],
-  "images": [
-   "images/HS-TET-2021-Paper-II-OptionB-Science/q050.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -1592,12 +1548,12 @@
   "paper": "Paper-II-OptionB-Science",
   "q_no": 51,
   "context": "PART - II : Chem ist ry",
-  "question": "At a temperature of 298 K, the emf of the galvanic cell mentioned below is (E⁰= 1.1 V) :\nZn(s) \u0001 Zn²⁺ (10⁻ ³M)\u0001 Cu²⁺ (0.1M) \u0001Cu(s)",
+  "question": "At a temperature of 298 K, the emf of the galvanic cell mentioned below is \\((E^{0}= 1.1\\ \\text{V})\\) :\n\\(\\text{Zn(s)}\\ \\text{Zn}^{2+}(10^{-3}\\ \\text{M})\\,||\\,\\text{Cu}^{2+}(0.1\\ \\text{M})\\ \\text{Cu(s)}\\)",
   "options": {
-   "A": "− 1.0 V",
-   "B": "− 2.3 V",
-   "C": "1.159 V",
-   "D": "2.4 V"
+   "A": "\\(-1.0\\ \\text{V}\\)",
+   "B": "\\(-2.3\\ \\text{V}\\)",
+   "C": "\\(1.159\\ \\text{V}\\)",
+   "D": "\\(2.4\\ \\text{V}\\)"
   },
   "answer": "C",
   "answer_text": null,
@@ -1611,13 +1567,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "symbols",
-   "math",
-   "needs_review"
+   "reocr"
   ],
-  "images": [
-   "images/HS-TET-2021-Paper-II-OptionB-Science/q051.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -1898,10 +1850,10 @@
   "context": null,
   "question": "The correct set of quantum numbers for 4d orbital is :",
   "options": {
-   "A": "n = 4, l = 2, ml= + 1, ms= +¹₂",
-   "B": "n = 4, l = 4, ml= − 4, ms= + ¹₂",
-   "C": "n = 4, l = 3, ml= + 4, ms= +¹₂",
-   "D": "n = 3, l = 2, ml= − 2, ms= + ¹₂"
+   "A": "\\(n=4,\\ l=2,\\ m_{l}=+1,\\ m_{s}=+\\frac{1}{2}\\)",
+   "B": "\\(n=4,\\ l=4,\\ m_{l}=-4,\\ m_{s}=+\\frac{1}{2}\\)",
+   "C": "\\(n=4,\\ l=3,\\ m_{l}=+4,\\ m_{s}=+\\frac{1}{2}\\)",
+   "D": "\\(n=3,\\ l=2,\\ m_{l}=-2,\\ m_{s}=+\\frac{1}{2}\\)"
   },
   "answer": "A",
   "answer_text": null,
@@ -1915,13 +1867,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "symbols",
-   "math",
-   "needs_review"
+   "reocr"
   ],
-  "images": [
-   "images/HS-TET-2021-Paper-II-OptionB-Science/q061.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -1989,12 +1937,12 @@
   "paper": "Paper-II-OptionB-Science",
   "q_no": 64,
   "context": null,
-  "question": "For the reaction 2Cl(g) → Cl₂(g), the signs of ∆H and ∆S are :",
+  "question": "For the reaction \\(2\\text{Cl(g)} \\rightarrow \\text{Cl}_{2}\\text{(g)}\\), the signs of \\(\\Delta H\\) and \\(\\Delta S\\) are :",
   "options": {
-   "A": "∆S − ve ; ∆H − ve",
-   "B": "∆S + ve ; ∆H − ve",
-   "C": "∆S − ve ; ∆H + ve",
-   "D": "∆S + ve ; ∆H + ve"
+   "A": "\\(\\Delta S\\) - ve ; \\(\\Delta H\\) - ve",
+   "B": "\\(\\Delta S\\) + ve ; \\(\\Delta H\\) - ve",
+   "C": "\\(\\Delta S\\) - ve ; \\(\\Delta H\\) + ve",
+   "D": "\\(\\Delta S\\) + ve ; \\(\\Delta H\\) + ve"
   },
   "answer": "A",
   "answer_text": null,
@@ -2008,12 +1956,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "symbols",
-   "needs_review"
+   "reocr"
   ],
-  "images": [
-   "images/HS-TET-2021-Paper-II-OptionB-Science/q064.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -2145,12 +2090,12 @@
   "paper": "Paper-II-OptionB-Science",
   "q_no": 69,
   "context": null,
-  "question": "For a reaction x → y, the rate of the reaction increases two times if the concentration of the\nreactant increases four times. The order of the reaction is :",
+  "question": "For a reaction \\(x\\rightarrow y\\), the rate of the reaction increases two times if the concentration of the reactant increases four times. The order of the reaction is :",
   "options": {
-   "A": "0",
-   "B": "¹₂",
-   "C": "1",
-   "D": "2"
+   "A": "\\(0\\)",
+   "B": "\\(\\frac{1}{2}\\)",
+   "C": "\\(1\\)",
+   "D": "\\(2\\)"
   },
   "answer": "B",
   "answer_text": null,
@@ -2164,12 +2109,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "symbols",
-   "needs_review"
+   "reocr"
   ],
-  "images": [
-   "images/HS-TET-2021-Paper-II-OptionB-Science/q069.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -2241,10 +2183,10 @@
   "context": null,
   "question": "Correct order of bond energy is :",
   "options": {
-   "A": "N ≡ N > C ≡ C > O = O",
-   "B": "O = O > N ≡ N > C ≡ C",
-   "C": "C ≡ C > N ≡ N > O = O",
-   "D": "N ≡ N > O = O > C ≡ C"
+   "A": "\\(\\text{N}\\equiv\\text{N}>\\text{C}\\equiv\\text{C}>\\text{O}=\\text{O}\\)",
+   "B": "\\(\\text{O}=\\text{O}>\\text{N}\\equiv\\text{N}>\\text{C}\\equiv\\text{C}\\)",
+   "C": "\\(\\text{C}\\equiv\\text{C}>\\text{N}\\equiv\\text{N}>\\text{O}=\\text{O}\\)",
+   "D": "\\(\\text{N}\\equiv\\text{N}>\\text{O}=\\text{O}>\\text{C}\\equiv\\text{C}\\)"
   },
   "answer": "A",
   "answer_text": null,
@@ -2258,13 +2200,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "symbols",
-   "math",
-   "needs_review"
+   "reocr"
   ],
-  "images": [
-   "images/HS-TET-2021-Paper-II-OptionB-Science/q072.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -2361,12 +2299,12 @@
   "paper": "Paper-II-OptionB-Science",
   "q_no": 76,
   "context": null,
-  "question": "Product of the following reaction is :\nMe₂CuLi+ CH ₃CH ₂Br → ?",
+  "question": "Product of the following reaction is :\n\\(\\text{Me}_{2}\\text{CuLi}+\\text{CH}_{3}\\text{CH}_{2}\\text{Br}\\rightarrow ?\\)",
   "options": {
-   "A": "CH ₃CH ₂CH ₃",
-   "B": "CH ₂= CH ₂",
-   "C": "CH ₃− CH= CH ₂",
-   "D": "CH ₃− CH ₃"
+   "A": "\\(\\text{CH}_{3}\\text{CH}_{2}\\text{CH}_{3}\\)",
+   "B": "\\(\\text{CH}_{2}=\\text{CH}_{2}\\)",
+   "C": "\\(\\text{CH}_{3}-\\text{CH}=\\text{CH}_{2}\\)",
+   "D": "\\(\\text{CH}_{3}-\\text{CH}_{3}\\)"
   },
   "answer": "A",
   "answer_text": null,
@@ -2380,13 +2318,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "symbols",
-   "math",
-   "needs_review"
+   "reocr"
   ],
-  "images": [
-   "images/HS-TET-2021-Paper-II-OptionB-Science/q076.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -2543,12 +2477,12 @@
   "paper": "Paper-II-OptionB-Science",
   "q_no": 82,
   "context": null,
-  "question": "Hybridized orbitals used by nitrogen in NO⁺ ₂, NO⁻₃ and NH⁺₄ are respectively :",
+  "question": "Hybridized orbitals used by nitrogen in \\(\\text{NO}_{2}^{+}\\), \\(\\text{NO}_{3}^{-}\\) and \\(\\text{NH}_{4}^{+}\\) are respectively :",
   "options": {
-   "A": "sp, sp³, sp²",
-   "B": "sp, sp², sp³",
-   "C": "sp², sp, sp³",
-   "D": "sp², sp³, sp³"
+   "A": "sp, sp\\(^{3}\\), sp\\(^{2}\\)",
+   "B": "sp, sp\\(^{2}\\), sp\\(^{3}\\)",
+   "C": "sp\\(^{2}\\), sp, sp\\(^{3}\\)",
+   "D": "sp\\(^{2}\\), sp\\(^{3}\\), sp\\(^{3}\\)"
   },
   "answer": "B",
   "answer_text": null,
@@ -2562,11 +2496,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "needs_review"
+   "reocr"
   ],
-  "images": [
-   "images/HS-TET-2021-Paper-II-OptionB-Science/q082.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -2788,17 +2720,17 @@
   "paper": "Paper-II-OptionB-Science",
   "q_no": 90,
   "context": null,
-  "question": "Compound that does not form blue colour for nitrogen in the Lassaigne’s test is :",
+  "question": "Compound that does not form blue colour for nitrogen in the Lassaigne's test is :",
   "options": {
    "A": "Aniline",
    "B": "Glycine",
    "C": "Hydrazine",
-   "D": ""
+   "D": "Urea"
   },
-  "answer": null,
+  "answer": "C",
   "answer_text": null,
   "answer_note": null,
-  "answer_source": null,
+  "answer_source": "ai_answer",
   "has_visual": true,
   "text_source": "pdf_text",
   "page": 61,
@@ -2807,11 +2739,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete"
+   "reocr"
   ],
-  "images": [
-   "images/HS-TET-2021-Paper-II-OptionB-Science/q090.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -4630,7 +4560,7 @@
   "paper": "Paper-II-OptionB-Science",
   "q_no": 153,
   "context": null,
-  "question": "d\tx =\n(log tan) ?\ndx",
+  "question": "\\(\\frac{d}{dx}(\\log \\tan x)=\\) ?",
   "options": {
    "A": "2sec 2x",
    "B": "2cosec 2x",
@@ -4649,12 +4579,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "math",
-   "needs_review"
+   "reocr"
   ],
-  "images": [
-   "images/HS-TET-2021-Paper-II-OptionB-Science/q153.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -4910,12 +4837,12 @@
   "paper": "Paper-II-OptionB-Science",
   "q_no": 162,
   "context": null,
-  "question": "An experiment can result in only 3 mutually exclusive events A, B and C. If P(A)= 2P(B)=\n3P(C), then the value of P(A) is :\n6\t5\t9\t8",
+  "question": "An experiment can result in only 3 mutually exclusive events A, B and C. If \\(P(A)=2P(B)=3P(C)\\), then the value of P(A) is :",
   "options": {
-   "A": "11",
-   "B": "11",
-   "C": "11",
-   "D": "11"
+   "A": "\\(\\frac{6}{11}\\)",
+   "B": "\\(\\frac{5}{11}\\)",
+   "C": "\\(\\frac{9}{11}\\)",
+   "D": "\\(\\frac{8}{11}\\)"
   },
   "answer": "A",
   "answer_text": null,
@@ -4929,13 +4856,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_repeat",
-   "math",
-   "needs_review"
+   "reocr"
   ],
-  "images": [
-   "images/HS-TET-2021-Paper-II-OptionB-Science/q162.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -4945,7 +4868,7 @@
   "paper": "Paper-II-OptionB-Science",
   "q_no": 163,
   "context": null,
-  "question": "5\t1\t1\nIf P(A∪B)=, P(A∩B)= and P(A C)=, then P(A) is :\n6\t3\t2",
+  "question": "If \\(P(A\\cup B)=\\frac{5}{6}\\), \\(P(A\\cap B)=\\frac{1}{3}\\) and \\(P(A^{C})=\\frac{1}{2}\\), then P(A) is :",
   "options": {
    "A": "1",
    "B": "0.25",
@@ -4964,13 +4887,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "symbols",
-   "math",
-   "needs_review"
+   "reocr"
   ],
-  "images": [
-   "images/HS-TET-2021-Paper-II-OptionB-Science/q163.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -4980,12 +4899,12 @@
   "paper": "Paper-II-OptionB-Science",
   "q_no": 164,
   "context": null,
-  "question": "If one root of a quadratic equation is 2 + 5, then the quadratic equation is :",
+  "question": "If one root of a quadratic equation is \\(2+\\sqrt{5}\\), then the quadratic equation is :",
   "options": {
-   "A": "x²− 4x− 1= 0",
-   "B": "x²+ 4x− 1= 0",
-   "C": "x²− 4x= − 1",
-   "D": "x²+ 4x+ 1= 0"
+   "A": "\\(x^{2}-4x-1=0\\)",
+   "B": "\\(x^{2}+4x-1=0\\)",
+   "C": "\\(x^{2}-4x=-1\\)",
+   "D": "\\(x^{2}+4x+1=0\\)"
   },
   "answer": "A",
   "answer_text": null,
@@ -4999,13 +4918,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "symbols",
-   "math",
-   "needs_review"
+   "reocr"
   ],
-  "images": [
-   "images/HS-TET-2021-Paper-II-OptionB-Science/q164.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -5015,11 +4930,11 @@
   "paper": "Paper-II-OptionB-Science",
   "q_no": 165,
   "context": null,
-  "question": "The value of sin 128.sin 488.sin 548 is :\n1\t1\t1",
+  "question": "The value of sin 12 .sin 48 .sin 54 is :",
   "options": {
-   "A": "4 OHT-21/ P-II/ Option-B/ A",
-   "B": "8 92",
-   "C": "2",
+   "A": "\\(\\frac{1}{4}\\)",
+   "B": "\\(\\frac{1}{8}\\)",
+   "C": "\\(\\frac{1}{2}\\)",
    "D": "1"
   },
   "answer": "B",
@@ -5034,11 +4949,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "needs_review"
+   "reocr"
   ],
-  "images": [
-   "images/HS-TET-2021-Paper-II-OptionB-Science/q165.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -5113,12 +5026,12 @@
   "paper": "Paper-II-OptionB-Science",
   "q_no": 168,
   "context": null,
-  "question": "A fair coin is tossed 100 times. The probability of getting tails an odd number of times is :\n1\t1\t8\t1",
+  "question": "A fair coin is tossed 100 times. The probability of getting tails an odd number of times is :",
   "options": {
-   "A": "2",
-   "B": "8",
-   "C": "3",
-   "D": "4"
+   "A": "\\(\\frac{1}{2}\\)",
+   "B": "\\(\\frac{1}{8}\\)",
+   "C": "\\(\\frac{8}{3}\\)",
+   "D": "\\(\\frac{1}{4}\\)"
   },
   "answer": "A",
   "answer_text": null,
@@ -5132,11 +5045,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "needs_review"
+   "reocr"
   ],
-  "images": [
-   "images/HS-TET-2021-Paper-II-OptionB-Science/q168.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -5146,12 +5057,12 @@
   "paper": "Paper-II-OptionB-Science",
   "q_no": 169,
   "context": null,
-  "question": "1\tdz\nIf y=, then = ?\na− z\tdy",
+  "question": "If \\(y=\\frac{1}{a-z}\\), then \\(\\frac{dz}{dy}=\\) ?",
   "options": {
-   "A": "(z− a)² OHT-21/ P-II/ Option-B/ A",
-   "B": "− (z− a)² 94",
-   "C": "(z+ a)²",
-   "D": "− (z+ a)²"
+   "A": "\\((z-a)^{2}\\)",
+   "B": "\\(-(z-a)^{2}\\)",
+   "C": "\\((z+a)^{2}\\)",
+   "D": "\\(-(z+a)^{2}\\)"
   },
   "answer": "A",
   "answer_text": null,
@@ -5165,13 +5076,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "symbols",
-   "math",
-   "needs_review"
+   "reocr"
   ],
-  "images": [
-   "images/HS-TET-2021-Paper-II-OptionB-Science/q169.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -5213,12 +5120,12 @@
   "paper": "Paper-II-OptionB-Science",
   "q_no": 171,
   "context": null,
-  "question": "1\t3\t11\nIf A and B are any two events such that P(A) =, P(B) = and P(A ∪B)=, then\n3\t4\t12\nP(A C| B) is :\n2\t1\t7\t2",
+  "question": "If A and B are any two events such that \\(P(A)=\\frac{1}{3}\\), \\(P(B)=\\frac{3}{4}\\) and \\(P(A\\cup B)=\\frac{11}{12}\\), then \\(P(A^{C}\\mid B)\\) is :",
   "options": {
-   "A": "₉",
-   "B": "12",
-   "C": "₉",
-   "D": "₇"
+   "A": "\\(\\frac{2}{9}\\)",
+   "B": "\\(\\frac{1}{12}\\)",
+   "C": "\\(\\frac{7}{9}\\)",
+   "D": "\\(\\frac{2}{7}\\)"
   },
   "answer": "C",
   "answer_text": null,
@@ -5232,14 +5139,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_repeat",
-   "symbols",
-   "math",
-   "needs_review"
+   "reocr"
   ],
-  "images": [
-   "images/HS-TET-2021-Paper-II-OptionB-Science/q171.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -5338,17 +5240,17 @@
   "paper": "Paper-II-OptionB-Science",
   "q_no": 175,
   "context": null,
-  "question": "A line through A(− 5,− 4) meets lines x+ 3y+ 2= 0, 2x+ y+ 4= 0 and x− y− 5= 0 at B, C\n15 ² 10 ² 6 ²\nand D respectively. If + =, then the equation of the line is :\nAB AC AD",
+  "question": "A line through A(-5,-4) meets lines x+3y+2=0, 2x+y+4=0 and x-y-5=0 at B, C and D respectively. If \\(\\left(\\frac{15}{AB}\\right)^{2}+\\left(\\frac{10}{AC}\\right)^{2}=\\left(\\frac{6}{AD}\\right)^{2}\\), then the equation of the line is :",
   "options": {
-   "A": "2x+ 3y+ 22= 0",
-   "B": "5x− 4y+ 7= 0",
-   "C": "3x− 2y+ 3= 0",
-   "D": "4x− 5y+ 1= 0"
+   "A": "2x+3y+22=0",
+   "B": "5x-4y+7=0",
+   "C": "3x-2y+3=0",
+   "D": "4x-5y+1=0"
   },
-  "answer": null,
+  "answer": "A",
   "answer_text": null,
   "answer_note": null,
-  "answer_source": null,
+  "answer_source": "ai_answer",
   "has_visual": true,
   "text_source": "pdf_text",
   "page": 98,
@@ -5357,13 +5259,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "symbols",
-   "math",
-   "needs_review"
+   "reocr"
   ],
-  "images": [
-   "images/HS-TET-2021-Paper-II-OptionB-Science/q175.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -5496,12 +5394,12 @@
   "paper": "Paper-II-OptionB-Science",
   "q_no": 180,
   "context": null,
-  "question": "If ω (≠ 1) is a cube root of unity and (1+ ω)⁷= A+ Bω, then A and B are respectively :",
+  "question": "If \\(\\omega\\) (\\(\\neq 1\\)) is a cube root of unity and \\((1+\\omega)^{7}=A+B\\omega\\), then A and B are respectively :",
   "options": {
    "A": "0, 1",
    "B": "1, 1",
    "C": "1, 0",
-   "D": "− 1, 1"
+   "D": "-1, 1"
   },
   "answer": "B",
   "answer_text": null,
@@ -5515,13 +5413,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "symbols",
-   "math",
-   "needs_review"
+   "reocr"
   ],
-  "images": [
-   "images/HS-TET-2021-Paper-II-OptionB-Science/q180.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -5531,11 +5425,11 @@
   "paper": "Paper-II-OptionB-Science",
   "q_no": 181,
   "context": null,
-  "question": "If A is known to hit the target in 2 out of 5 shots whereas B is known to hit the target 3 out of\n4 shots, then find the probability of the target being hit when both A and B try.\n17\t6\t11",
+  "question": "If A is known to hit the target in 2 out of 5 shots whereas B is known to hit the target 3 out of 4 shots, then find the probability of the target being hit when both A and B try.",
   "options": {
-   "A": "20",
-   "B": "20",
-   "C": "20",
+   "A": "\\(\\frac{17}{20}\\)",
+   "B": "\\(\\frac{6}{20}\\)",
+   "C": "\\(\\frac{11}{20}\\)",
    "D": "None of the above"
   },
   "answer": "A",
@@ -5550,12 +5444,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_repeat",
-   "needs_review"
+   "reocr"
   ],
-  "images": [
-   "images/HS-TET-2021-Paper-II-OptionB-Science/q181.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -5625,12 +5516,12 @@
   "paper": "Paper-II-OptionB-Science",
   "q_no": 184,
   "context": null,
-  "question": "An urn ‘A’ contains 2 white and 4 black balls. Another urn ‘B’ contains 5 white and 7 black\nballs. A ball drawn from ‘A’ is white and is transferred to ‘B’. Then the probability of\ndrawing a white ball from ‘B’ is :\n1\t6\t1\t2",
+  "question": "An urn 'A' contains 2 white and 4 black balls. Another urn 'B' contains 5 white and 7 black balls. A ball drawn from 'A' is white and is transferred to 'B'. Then the probability of drawing a white ball from 'B' is :",
   "options": {
-   "A": "6",
-   "B": "13",
-   "C": "13",
-   "D": "13"
+   "A": "\\(\\frac{1}{6}\\)",
+   "B": "\\(\\frac{6}{13}\\)",
+   "C": "\\(\\frac{1}{13}\\)",
+   "D": "\\(\\frac{2}{13}\\)"
   },
   "answer": "B",
   "answer_text": null,
@@ -5644,12 +5535,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_repeat",
-   "needs_review"
+   "reocr"
   ],
-  "images": [
-   "images/HS-TET-2021-Paper-II-OptionB-Science/q184.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -5659,7 +5547,7 @@
   "paper": "Paper-II-OptionB-Science",
   "q_no": 185,
   "context": null,
-  "question": "₂ dy ²\nIf y= a sin x+ b cos x, then y + is a :\ndx",
+  "question": "If \\(y=a\\sin x+b\\cos x\\), then \\(y^{2}+\\left(\\frac{dy}{dx}\\right)^{2}\\) is a :",
   "options": {
    "A": "function of x",
    "B": "function of y",
@@ -5678,12 +5566,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "math",
-   "needs_review"
+   "reocr"
   ],
-  "images": [
-   "images/HS-TET-2021-Paper-II-OptionB-Science/q185.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -5693,12 +5578,12 @@
   "paper": "Paper-II-OptionB-Science",
   "q_no": 186,
   "context": null,
-  "question": "What is the probability that a 4-digit number formed by using 3, 9, 2 and 7 without repetition\nis divisible by 33 ?\n1\t1\t1\t1",
+  "question": "What is the probability that a 4-digit number formed by using 3, 9, 2 and 7 without repetition is divisible by 33 ?",
   "options": {
-   "A": "₂",
-   "B": "₃",
-   "C": "₄",
-   "D": "₆"
+   "A": "\\(\\frac{1}{2}\\)",
+   "B": "\\(\\frac{1}{3}\\)",
+   "C": "\\(\\frac{1}{4}\\)",
+   "D": "\\(\\frac{1}{6}\\)"
   },
   "answer": "B",
   "answer_text": null,
@@ -5712,11 +5597,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "needs_review"
+   "reocr"
   ],
-  "images": [
-   "images/HS-TET-2021-Paper-II-OptionB-Science/q186.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -5744,10 +5627,10 @@
   "subject": "",
   "topic": "",
   "subtopic": "",
-  "flags": [],
-  "images": [
-   "images/HS-TET-2021-Paper-II-OptionB-Science/q187.webp"
+  "flags": [
+   "reocr"
   ],
+  "images": [],
   "in_site": true
  },
  {
@@ -5757,7 +5640,7 @@
   "paper": "Paper-II-OptionB-Science",
   "q_no": 188,
   "context": null,
-  "question": "If 4 = x+ x+ x+...∞, then the value of x will be :",
+  "question": "If \\(4=\\sqrt{x+\\sqrt{x+\\sqrt{x+\\ldots\\infty}}}\\), then the value of x will be :",
   "options": {
    "A": "20",
    "B": "16",
@@ -5776,13 +5659,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "symbols",
-   "math",
-   "needs_review"
+   "reocr"
   ],
-  "images": [
-   "images/HS-TET-2021-Paper-II-OptionB-Science/q188.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -5879,12 +5758,12 @@
   "paper": "Paper-II-OptionB-Science",
   "q_no": 192,
   "context": null,
-  "question": "An urn, ‘U₁’ contains 2 white and 3 black balls and another urn, ‘U₂’ contains 3 white and\n4 black balls. One urn is selected at random and a ball is drawn from it. If the ball drawn is\nfound black, then the probability that the ‘U₂’ urn is chosen is :\n4\t3\t20\t21",
+  "question": "An urn, 'U\\(_{1}\\)' contains 2 white and 3 black balls and another urn, 'U\\(_{2}\\)' contains 3 white and 4 black balls. One urn is selected at random and a ball is drawn from it. If the ball drawn is found black, then the probability that the 'U\\(_{2}\\)' urn is chosen is :",
   "options": {
-   "A": "7 OHT-21/ P-II/ Option-B/ A",
-   "B": "7 106",
-   "C": "41",
-   "D": "41"
+   "A": "\\(\\frac{4}{7}\\)",
+   "B": "\\(\\frac{3}{7}\\)",
+   "C": "\\(\\frac{20}{41}\\)",
+   "D": "\\(\\frac{21}{41}\\)"
   },
   "answer": "C",
   "answer_text": null,
@@ -5898,12 +5777,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_repeat",
-   "needs_review"
+   "reocr"
   ],
-  "images": [
-   "images/HS-TET-2021-Paper-II-OptionB-Science/q192.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -5913,11 +5789,11 @@
   "paper": "Paper-II-OptionB-Science",
   "q_no": 193,
   "context": null,
-  "question": "If f (x)= x tan⁻ ¹ x, then the value of f 9(1) is :\nπ\t1 π\t1 π",
+  "question": "If \\(f(x)=x\\tan^{-1}x\\), then the value of \\(f(1)\\) is :",
   "options": {
-   "A": "1+ 4",
-   "B": "+ 2 4",
-   "C": "− 2 4",
+   "A": "\\(1+\\frac{\\pi}{4}\\)",
+   "B": "\\(\\frac{1}{2}+\\frac{\\pi}{4}\\)",
+   "C": "\\(\\frac{1}{2}-\\frac{\\pi}{4}\\)",
    "D": "2"
   },
   "answer": "B",
@@ -5932,13 +5808,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "symbols",
-   "math",
-   "needs_review"
+   "reocr"
   ],
-  "images": [
-   "images/HS-TET-2021-Paper-II-OptionB-Science/q193.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -5948,12 +5820,12 @@
   "paper": "Paper-II-OptionB-Science",
   "q_no": 194,
   "context": null,
-  "question": "− 12\t24\nIf cosA =\tand cot B =, then sin (A+ B) is :\n13\t17\n− 24\t− 36\t36",
+  "question": "If \\(\\cos A=\\frac{-12}{13}\\) and \\(\\cot B=\\frac{24}{17}\\), then \\(\\sin(A+B)\\) is :",
   "options": {
-   "A": "25",
-   "B": "325",
+   "A": "\\(-\\frac{24}{25}\\)",
+   "B": "\\(-\\frac{36}{325}\\)",
    "C": "1",
-   "D": "325"
+   "D": "\\(\\frac{36}{325}\\)"
   },
   "answer": "D",
   "answer_text": null,
@@ -5967,14 +5839,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_repeat",
-   "symbols",
-   "math",
-   "needs_review"
+   "reocr"
   ],
-  "images": [
-   "images/HS-TET-2021-Paper-II-OptionB-Science/q194.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -5984,12 +5851,12 @@
   "paper": "Paper-II-OptionB-Science",
   "q_no": 195,
   "context": null,
-  "question": "If sin α sin β− cos α cos β+ 1= 0, then the value of 1+ cot α tan β is :",
+  "question": "If \\(\\sin\\alpha\\sin\\beta-\\cos\\alpha\\cos\\beta+1=0\\), then the value of \\(1+\\cot\\alpha\\tan\\beta\\) is :",
   "options": {
    "A": "0",
    "B": "1",
-   "C": "− 1",
-   "D": "+ ¹₂"
+   "C": "-1",
+   "D": "\\(+\\frac{1}{2}\\)"
   },
   "answer": "A",
   "answer_text": null,
@@ -6003,13 +5870,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "symbols",
-   "math",
-   "needs_review"
+   "reocr"
   ],
-  "images": [
-   "images/HS-TET-2021-Paper-II-OptionB-Science/q195.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -6050,12 +5913,12 @@
   "paper": "Paper-II-OptionB-Science",
   "q_no": 197,
   "context": null,
-  "question": "If α and β are the roots of x²+ P= 0 where P is a prime, then which equation has the roots\n1\t1\nα and β ?\n1 1\t1 1\n+ = 0\tx₂\tx₂\t− = 0",
+  "question": "If \\(\\alpha\\) and \\(\\beta\\) are the roots of \\(x^{2}+P=0\\) where P is a prime, then which equation has the roots \\(\\frac{1}{\\alpha}\\) and \\(\\frac{1}{\\beta}\\) ?",
   "options": {
-   "A": "x2 P",
-   "B": "P + 1= 0",
-   "C": "P − 1= 0",
-   "D": "x2 P"
+   "A": "\\(\\frac{1}{x^{2}}+\\frac{1}{P}=0\\)",
+   "B": "\\(Px^{2}+1=0\\)",
+   "C": "\\(Px^{2}-1=0\\)",
+   "D": "\\(\\frac{1}{x^{2}}-\\frac{1}{P}=0\\)"
   },
   "answer": "B",
   "answer_text": null,
@@ -6069,14 +5932,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_repeat",
-   "symbols",
-   "math",
-   "needs_review"
+   "reocr"
   ],
-  "images": [
-   "images/HS-TET-2021-Paper-II-OptionB-Science/q197.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -6086,12 +5944,12 @@
   "paper": "Paper-II-OptionB-Science",
   "q_no": 198,
   "context": null,
-  "question": "tan A\tsin(A− B)\nIf\t= x, then the value of\tis :\ntan B\tsin (A+ B)\nx\tx− 1\tx+ 1",
+  "question": "If \\(\\frac{\\tan A}{\\tan B}=x\\), then the value of \\(\\frac{\\sin(A-B)}{\\sin(A+B)}\\) is :",
   "options": {
-   "A": "x− 1",
+   "A": "\\(\\frac{x}{x-1}\\)",
    "B": "2x",
-   "C": "x+ 1",
-   "D": "x− 1"
+   "C": "\\(\\frac{x-1}{x+1}\\)",
+   "D": "\\(\\frac{x+1}{x-1}\\)"
   },
   "answer": "D",
   "answer_text": null,
@@ -6105,15 +5963,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_repeat",
-   "symbols",
-   "math",
-   "needs_review"
+   "reocr"
   ],
-  "images": [
-   "images/HS-TET-2021-Paper-II-OptionB-Science/q198.webp",
-   "images/HS-TET-2021-Paper-II-OptionB-Science/q198-1.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -6123,12 +5975,12 @@
   "paper": "Paper-II-OptionB-Science",
   "q_no": 199,
   "context": null,
-  "question": "sinα− sinγ\nIf α, β, γ are in AP, then\tis :\ncosγ− cosα",
+  "question": "If \\(\\alpha, \\beta, \\gamma\\) are in AP, then \\(\\frac{\\sin\\alpha-\\sin\\gamma}{\\cos\\gamma-\\cos\\alpha}\\) is :",
   "options": {
-   "A": "sin α",
-   "B": "sin β",
-   "C": "cot β",
-   "D": "cot γ"
+   "A": "\\(\\sin\\alpha\\)",
+   "B": "\\(\\sin\\beta\\)",
+   "C": "\\(\\cot\\beta\\)",
+   "D": "\\(\\cot\\gamma\\)"
   },
   "answer": "C",
   "answer_text": null,
@@ -6142,12 +5994,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "symbols",
-   "needs_review"
+   "reocr"
   ],
-  "images": [
-   "images/HS-TET-2021-Paper-II-OptionB-Science/q199.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {

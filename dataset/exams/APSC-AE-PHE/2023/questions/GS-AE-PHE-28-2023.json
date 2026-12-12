@@ -1675,8 +1675,13 @@
   "paper": "GS-AE-PHE-28-2023",
   "q_no": 57,
   "context": null,
-  "question": "If P denotes '+', R denotes *', S denotes ' and T denotes '÷', then what will be the value of 5R9P7S9T3P6?\n(A) 55",
-  "options": {},
+  "question": "If P denotes '+', R denotes 'x', S denotes '-' and T denotes '+', then what will be the value of 5R9P7S9T3P6?",
+  "options": {
+   "A": "55",
+   "B": "54",
+   "C": "39",
+   "D": "128"
+  },
   "answer": "A",
   "answer_text": null,
   "answer_note": null,
@@ -1689,11 +1694,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-AE-PHE-2023-GS-AE-PHE-28-2023/q057.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {

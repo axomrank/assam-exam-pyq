@@ -2265,12 +2265,12 @@
   "paper": "11-2025-jdo-qp",
   "q_no": 78,
   "context": null,
-  "question": "How many pillars are needed to\nconstruct a bridge of 300 metres\nlong if the pillars are at a distance of\n12. 5 metres each?\n22\n25\nNone of the above",
+  "question": "How many pillars are needed to construct a bridge of 300 metres long if the pillars are at a distance of 12.5 metres each?",
   "options": {
-   "A": "",
-   "B": "",
-   "C": "",
-   "D": ""
+   "A": "22",
+   "B": "24",
+   "C": "25",
+   "D": "None of the above"
   },
   "answer": "C",
   "answer_text": null,
@@ -2284,12 +2284,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete",
-   "options_repeat"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-Junior-Development-Officer-2025-11-2025-jdo-qp/q078.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {

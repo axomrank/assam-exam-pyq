@@ -2127,10 +2127,10 @@
   "context": null,
   "question": "What is the principal cation of the extracellular fluid (mEq/L)?",
   "options": {
-   "A": "Na+",
-   "B": "BK+",
-   "C": "Ca++$",
-   "D": "Mg++"
+   "A": "\\(\\text{Na}^{+}\\)",
+   "B": "\\(\\text{K}^{+}\\)",
+   "C": "\\(\\text{Ca}^{++}\\)",
+   "D": "\\(\\text{Mg}^{++}\\)"
   },
   "answer": "A",
   "answer_text": null,
@@ -2144,7 +2144,7 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "symbols"
+   "reocr"
   ],
   "images": [],
   "in_site": true

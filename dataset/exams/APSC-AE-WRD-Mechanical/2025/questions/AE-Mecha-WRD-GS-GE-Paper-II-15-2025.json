@@ -1046,7 +1046,7 @@
   "question": "The first to come and last to leave India were",
   "options": {
    "A": "the British",
-   "B": "the Portuguese $fra }$",
+   "B": "the Portuguese",
    "C": "the Dutch",
    "D": "the French"
   },
@@ -1062,7 +1062,7 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "symbols"
+   "reocr"
   ],
   "images": [],
   "in_site": true
@@ -1458,8 +1458,13 @@
   "paper": "AE-Mecha-WRD-GS-GE-Paper-II-15-2025",
   "q_no": 51,
   "context": null,
-  "question": "In a Ludo game, a token needs 2 steps to reach home. A fair dice with six faces is rolled. What is the chance in percentage that the token reaches home in this turn?\n(A) 16·66% 33·33%\n(C) 50% () 0%",
-  "options": {},
+  "question": "In a Ludo game, a token needs 2 steps to reach home. A fair dice with six faces is rolled. What is the chance in percentage that the token reaches home in this turn?",
+  "options": {
+   "A": "16.66%",
+   "B": "33.33%",
+   "C": "50%",
+   "D": "0%"
+  },
   "answer": "A",
   "answer_text": null,
   "answer_note": null,
@@ -1472,11 +1477,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-AE-WRD-Mechanical-2025-AE-Mecha-WRD-GS-GE-Paper-II-15-2025/q051.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {

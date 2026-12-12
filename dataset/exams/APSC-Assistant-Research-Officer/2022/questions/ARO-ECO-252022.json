@@ -1749,11 +1749,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "layout"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-Assistant-Research-Officer-2022-ARO-ECO-252022/q060.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -2821,7 +2819,7 @@
   "paper": "ARO-ECO-252022",
   "q_no": 97,
   "context": null,
-  "question": "Consider the following statements : I. Frequency polygons of different distributions can be drawn on the same single graph.\nII. Frequency polygon cannot be constructed for frequency distributions with open-end classes.\nChoose the correct option.",
+  "question": "Consider the following statements :\n\nI. Frequency polygons of different distributions can be drawn on the same single graph.\nII. Frequency polygon cannot be constructed for frequency distributions with open-end classes.\n\nChoose the correct option.",
   "options": {
    "A": "Only I is correct",
    "B": "Only II is correct",
@@ -2839,10 +2837,10 @@
   "subject": "",
   "topic": "",
   "subtopic": "",
-  "flags": [],
-  "images": [
-   "images/APSC-Assistant-Research-Officer-2022-ARO-ECO-252022/q097.webp"
+  "flags": [
+   "reocr"
   ],
+  "images": [],
   "in_site": true
  },
  {

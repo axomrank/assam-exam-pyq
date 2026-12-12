@@ -921,8 +921,13 @@
   "paper": "GS-I",
   "q_no": 35,
   "context": null,
-  "question": "Lieutenant Commander Ms. Karabi Gogoi is India's first woman Navy Officer to be posted as a Defence Attaché in a foreign country (in her case Russia). What is her basic expertise? Submarine technology (Rafale fighter jet operations\n(C) Aeronautical training with reference to MIG-29 () Warship construction and maintenance",
-  "options": {},
+  "question": "Lieutenant Commander Ms. Karabi Gogoi is India's first woman Navy Officer to be posted as a Defence Attaché in a foreign country (in her case Russia). What is her basic expertise?",
+  "options": {
+   "A": "Submarine technology",
+   "B": "Rafale fighter jet operations",
+   "C": "Aeronautical training with reference to MIG-29",
+   "D": "Warship construction and maintenance"
+  },
   "answer": null,
   "answer_text": null,
   "answer_note": null,
@@ -935,11 +940,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-CCE-Prelims-2020-GS-I/q035.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {

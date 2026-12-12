@@ -1864,10 +1864,10 @@
   "paper": "GS",
   "q_no": 72,
   "context": null,
-  "question": ", which of the following can input images, pictures, etc., toa compputer?",
+  "question": "Which of the following can input images, pictures, etc., to a commputer?",
   "options": {
    "A": "Plotter",
-   "B": "asnow (a)",
+   "B": "Mouse",
    "C": "Printer",
    "D": "Scanner"
   },
@@ -1882,10 +1882,10 @@
   "subject": "",
   "topic": "",
   "subtopic": "",
-  "flags": [],
-  "images": [
-   "images/APSC-CCE-Prelims-2016-GS/q072.webp"
+  "flags": [
+   "reocr"
   ],
+  "images": [],
   "in_site": true
  },
  {

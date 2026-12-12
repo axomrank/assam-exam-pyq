@@ -1510,11 +1510,11 @@
   "paper": "GS-I",
   "q_no": 52,
   "context": null,
-  "question": "Nanomaterials are usually consi-dered to be materials with at least one externaldimension that measures 100 nanometres or less. Consider the following statements regarding nanomaterials :\n(i) They are toxic and carcinogenic.\n(ii) Graphene is a well-known nanomaterial.\n(iii) Nanoscale titanium dioxide can be used in sunscreen lotion.\n(iv) Paints made from nano gold do not fade with time.\nWhich of the above statements are correct?",
+  "question": "Nanomaterials are usually considered to be materials with at least one external dimension that measures 100 nanometres or less. Consider the following statements regarding nanomaterials :\n(i) They are toxic and carcinogenic.\n(ii) Graphene is a well-known nanomaterial.\n(iii) Nanoscale titanium dioxide can be used in sunscreen lotion.\n(iv) Paints made from nano gold do not fade with time.\nWhich of the above statements are correct?",
   "options": {
-   "A": "ii) and (iii) only",
-   "B": "i) and v) only",
-   "C": "i),(ii) and v) only",
+   "A": "(ii) and (iii) only",
+   "B": "(i) and (iv) only",
+   "C": "(i), (iii) and (iv) only",
    "D": "All the statements are correct"
   },
   "answer": "D",
@@ -1528,10 +1528,10 @@
   "subject": "Science",
   "topic": "Science & Technology",
   "subtopic": "Nanotechnology",
-  "flags": [],
-  "images": [
-   "images/APSC-CCE-Prelims-2024-GS-I/q052.webp"
+  "flags": [
+   "reocr"
   ],
+  "images": [],
   "in_site": true
  },
  {

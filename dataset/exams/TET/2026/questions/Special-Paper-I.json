@@ -886,7 +886,7 @@
   "context": null,
   "question": "The product of any number with the smallest whole number is",
   "options": {
-   "A": "−1",
+   "A": "-1",
    "B": "0",
    "C": "1",
    "D": "2"
@@ -903,11 +903,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "symbols"
+   "reocr"
   ],
-  "images": [
-   "images/TET-2026-Special-Paper-I/q031.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -1062,7 +1060,7 @@
   "paper": "Special-Paper-I",
   "q_no": 37,
   "context": null,
-  "question": "If N = 2³ × 3⁴ × 5², how many factors of N are perfect squares?",
+  "question": "If \\(N=2^{3}\\times3^{4}\\times5^{2}\\), how many factors of \\(N\\) are perfect squares?",
   "options": {
    "A": "8",
    "B": "10",
@@ -1081,11 +1079,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "math"
+   "reocr"
   ],
-  "images": [
-   "images/TET-2026-Special-Paper-I/q037.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -1153,12 +1149,12 @@
   "paper": "Special-Paper-I",
   "q_no": 40,
   "context": null,
-  "question": "Find the missing fraction :\n1− 3 +4 2 = ?+ 5\n2 5 3 6",
+  "question": "Find the missing fraction :\n\\(\\frac{1}{2}-\\frac{3}{5}+4\\frac{2}{3}=?+\\frac{5}{6}\\)",
   "options": {
-   "A": "3 11 12",
-   "B": "3 11 15",
-   "C": "4 11 12",
-   "D": "5 11 15"
+   "A": "\\(3\\frac{11}{12}\\)",
+   "B": "\\(3\\frac{11}{15}\\)",
+   "C": "\\(4\\frac{11}{12}\\)",
+   "D": "\\(5\\frac{11}{15}\\)"
   },
   "answer": "B",
   "answer_text": null,
@@ -1172,12 +1168,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "symbols",
-   "math"
+   "reocr"
   ],
-  "images": [
-   "images/TET-2026-Special-Paper-I/q040.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -1187,12 +1180,12 @@
   "paper": "Special-Paper-I",
   "q_no": 41,
   "context": null,
-  "question": "If the length of a rectangular field is increased by 60%, then by what percent should the\nbreadth be decreased so that there is no change in the area?\n1\t1\t1\t1",
+  "question": "If the length of a rectangular field is increased by 60%, then by what percent should the breadth be decreased so that there is no change in the area?",
   "options": {
-   "A": "33 % 3",
-   "B": "38 % 2",
-   "C": "35 % 2",
-   "D": "37 % 2"
+   "A": "\\(33\\frac{1}{3}\\%\\)",
+   "B": "\\(38\\frac{1}{2}\\%\\)",
+   "C": "\\(35\\frac{1}{2}\\%\\)",
+   "D": "\\(37\\frac{1}{2}\\%\\)"
   },
   "answer": "D",
   "answer_text": null,
@@ -1205,10 +1198,10 @@
   "subject": "",
   "topic": "",
   "subtopic": "",
-  "flags": [],
-  "images": [
-   "images/TET-2026-Special-Paper-I/q041.webp"
+  "flags": [
+   "reocr"
   ],
+  "images": [],
   "in_site": true
  },
  {
@@ -1218,12 +1211,12 @@
   "paper": "Special-Paper-I",
   "q_no": 42,
   "context": null,
-  "question": "If x percent of a is same as y percent of b, then what percent of a is z percent of b?\nxz\tyz\tx\ty",
+  "question": "If \\(x\\) percent of \\(a\\) is same as \\(y\\) percent of \\(b\\), then what percent of \\(a\\) is \\(z\\) percent of \\(b\\)?",
   "options": {
-   "A": "y",
-   "B": "x",
-   "C": "yz",
-   "D": "xz"
+   "A": "\\(\\frac{xz}{y}\\)",
+   "B": "\\(\\frac{yz}{x}\\)",
+   "C": "\\(\\frac{x}{yz}\\)",
+   "D": "\\(\\frac{y}{xz}\\)"
   },
   "answer": "A",
   "answer_text": null,
@@ -1236,10 +1229,10 @@
   "subject": "",
   "topic": "",
   "subtopic": "",
-  "flags": [],
-  "images": [
-   "images/TET-2026-Special-Paper-I/q042.webp"
+  "flags": [
+   "reocr"
   ],
+  "images": [],
   "in_site": true
  },
  {
@@ -1249,12 +1242,12 @@
   "paper": "Special-Paper-I",
   "q_no": 43,
   "context": null,
-  "question": "a 3 b 8\ta +b +c\nIf = and =, then what is the value of\t?\nb 4 c 9\ta +b −c\n23\t5\t17\t5",
+  "question": "If \\(\\frac{a}{b}=\\frac{3}{4}\\) and \\(\\frac{b}{c}=\\frac{8}{9}\\), then what is the value of \\(\\frac{a+b+c}{a+b-c}\\)?",
   "options": {
-   "A": "5",
-   "B": "23",
-   "C": "5",
-   "D": "17"
+   "A": "\\(\\frac{23}{5}\\)",
+   "B": "\\(\\frac{5}{23}\\)",
+   "C": "\\(\\frac{17}{5}\\)",
+   "D": "\\(\\frac{5}{17}\\)"
   },
   "answer": "A",
   "answer_text": null,
@@ -1268,13 +1261,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_repeat",
-   "symbols",
-   "math"
+   "reocr"
   ],
-  "images": [
-   "images/TET-2026-Special-Paper-I/q043.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -1373,7 +1362,7 @@
   "paper": "Special-Paper-I",
   "q_no": 47,
   "context": null,
-  "question": "= 5\t⁶ − ³ +\nIf x 3, then the value of 3x 14x 15 is",
+  "question": "If \\(x=\\sqrt[3]{\\frac{5}{3}}\\), then the value of \\(3x^{6}-14x^{3}+15\\) is",
   "options": {
    "A": "0",
    "B": "3",
@@ -1392,12 +1381,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "symbols",
-   "math"
+   "reocr"
   ],
-  "images": [
-   "images/TET-2026-Special-Paper-I/q047.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -1407,7 +1393,7 @@
   "paper": "Special-Paper-I",
   "q_no": 48,
   "context": null,
-  "question": "If ΔABC is a right-angled isosceles triangle, then the measures of the angles are",
+  "question": "If \\(\\Delta ABC\\) is a right-angled isosceles triangle, then the measures of the angles are",
   "options": {
    "A": "60°, 60°, 60°",
    "B": "45°, 90°, 45°",
@@ -1425,10 +1411,10 @@
   "subject": "",
   "topic": "",
   "subtopic": "",
-  "flags": [],
-  "images": [
-   "images/TET-2026-Special-Paper-I/q048.webp"
+  "flags": [
+   "reocr"
   ],
+  "images": [],
   "in_site": true
  },
  {
@@ -1467,12 +1453,12 @@
   "paper": "Special-Paper-I",
   "q_no": 50,
   "context": null,
-  "question": "A circle and a square have same area. What will be the perimeter of the square if the radius\nof the circle is 2 2 cm?",
+  "question": "A circle and a square have same area. What will be the perimeter of the square if the radius of the circle is \\(2\\sqrt{2}\\) cm?",
   "options": {
-   "A": "8 2π cm",
-   "B": "16 π cm",
+   "A": "\\(8\\sqrt{2\\pi}\\) cm",
+   "B": "\\(16\\sqrt{\\pi}\\) cm",
    "C": "16 cm",
-   "D": "8π cm"
+   "D": "\\(8\\pi\\) cm"
   },
   "answer": "A",
   "answer_text": null,
@@ -1485,10 +1471,10 @@
   "subject": "",
   "topic": "",
   "subtopic": "",
-  "flags": [],
-  "images": [
-   "images/TET-2026-Special-Paper-I/q050.webp"
+  "flags": [
+   "reocr"
   ],
+  "images": [],
   "in_site": true
  },
  {
@@ -1765,7 +1751,7 @@
   "paper": "Special-Paper-I",
   "q_no": 60,
   "context": null,
-  "question": "A coded arithmetic system is defined as\nA ÅB = A² − B\nA ÄB = 2A + B\nThen the value of (3Å4)Ä(2Å1) is",
+  "question": "A coded arithmetic system is defined as\n\\(A\\oplus B=A^{2}-B\\)\n\\(A\\otimes B=2A+B\\)\nThen the value of \\((3\\oplus 4)\\otimes(2\\oplus 1)\\) is",
   "options": {
    "A": "21",
    "B": "18",
@@ -1784,12 +1770,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "symbols",
-   "math"
+   "reocr"
   ],
-  "images": [
-   "images/TET-2026-Special-Paper-I/q060.webp"
-  ],
+  "images": [],
   "in_site": true
  }
 ]

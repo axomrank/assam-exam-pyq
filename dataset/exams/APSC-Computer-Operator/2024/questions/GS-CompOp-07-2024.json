@@ -1336,7 +1336,7 @@
   "question": "A GUI (Graphical User Interface) relies on",
   "options": {
    "A": "text-based commands for user interaction",
-   "B": "visual elements slike icons, windows and menus",
+   "B": "visual elements like icons, windows and menus",
    "C": "direct manipulation of hardware devices",
    "D": "voice recognition and natural language processing"
   },
@@ -1351,10 +1351,10 @@
   "subject": "",
   "topic": "",
   "subtopic": "",
-  "flags": [],
-  "images": [
-   "images/APSC-Computer-Operator-2024-GS-CompOp-07-2024/q046.webp"
+  "flags": [
+   "reocr"
   ],
+  "images": [],
   "in_site": true
  },
  {

@@ -444,12 +444,12 @@
   "paper": "Physics-GS-JSO-26-2023",
   "q_no": 16,
   "context": null,
-  "question": "How are intensity (I), amplitude (A), and frequency (F) related in the context of sound energy?",
+  "question": "How are intensity \\((I)\\), amplitude \\((A)\\) and frequency \\((F)\\) related in the context of sound energy?",
   "options": {
-   "A": "$A)$ {2}= A^{2}+F^$",
-   "B": "2 = A{2F2$",
-   "C": "2 $A^2}$ $F^\\2}$",
-   "D": "2 =A{2 F2$"
+   "A": "\\(I^{2}=A^{2}+F^{2}\\)",
+   "B": "\\(I^{2}=A^{2}*F^{2}\\)",
+   "C": "\\(I^{2}=\\frac{A^{2}}{F^{2}}\\)",
+   "D": "\\(I^{2}=A^{2}-F^{2}\\)"
   },
   "answer": "B",
   "answer_text": null,
@@ -463,10 +463,7 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "symbols",
-   "math",
-   "low_confidence",
-   "image_dropped_checked"
+   "reocr"
   ],
   "images": [],
   "in_site": true
@@ -2312,10 +2309,10 @@
   "context": null,
   "question": "The correct bond order in the following species is",
   "options": {
-   "A": "o^2+ O^{2- 2+",
-   "B": "",
-   "C": "2+ <O\\fa2 }$ 0>",
-   "D": "to > 20 > +z0"
+   "A": "\\(\\text{O}^{2+}<\\text{O}^{2-}<\\text{O}_2^{2+}\\)",
+   "B": "\\(\\text{O}_2^{-}<\\text{O}_2^{+}<\\text{O}_2^{2+}\\)",
+   "C": "\\(\\text{O}_2^{2+}<\\text{O}_2^{+}<\\text{O}_2^{-}\\)",
+   "D": "\\(\\text{O}_2^{2+}<\\text{O}_2^{-}<\\text{O}_2^{+}\\)"
   },
   "answer": "B",
   "answer_text": null,
@@ -2329,12 +2326,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete",
-   "symbols"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-Forensic-Scientific-Officer-2023-Physics-GS-JSO-26-2023/q080.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {

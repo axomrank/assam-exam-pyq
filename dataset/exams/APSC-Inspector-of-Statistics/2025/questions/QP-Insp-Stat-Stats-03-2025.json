@@ -6,13 +6,8 @@
   "paper": "QP-Insp-Stat-Stats-03-2025",
   "q_no": 2,
   "context": null,
-  "question": "(a) Obtain the mean and variance of Poisson distribution. 4\n(b) The average salary of male employees in a firm was 5,200 and that of female employees was 4,200. The average salary of all the employees was 5,000. Find the percentage of male and female employees. 3\n(c) There are three candidates for the post of principal of a girls' college viz. Mr. Chatterji, Mr. Ayengar and Mr. Singh. Their chances of being appointed are in the proportion 4:2:3, respectively. If Mr. Chatterji is selected, then the probability that he would introduce co-education in the college is 0·3. Similarly, the probabilities of Mr. Ayengar and Mr. Singh introducing co-education are 0.5 and 0·8, respectively. What is the probability that",
-  "options": {
-   "A": "co-education will be introduced in the",
-   "B": "college? 3",
-   "C": "26T/6",
-   "D": "ontinued )"
-  },
+  "question": "(a) Obtain the mean and variance of Poisson distribution. 4\n(b) The average salary of male employees in a firm was 5,200 and that of female employees was 4,200. The average salary of all the employees was 5,000. Find the percentage of male and female employees. 3\n(c) There are three candidates for the post of principal of a girls' college viz. Mr. Chatterji, Mr. Ayengar and Mr. Singh. Their chances of being appointed are in the proportion 4:2:3, respectively. If Mr. Chatterji is selected, then the probability that he would introduce co-education in the college is 0·3. Similarly, the probabilities of Mr. Ayengar and Mr. Singh introducing co-education are 0.5 and 0·8, respectively. What is the probability that\nco-education will be introduced in the\ncollege? 3\n26T/6\nontinued )",
+  "options": {},
   "answer": null,
   "answer_text": null,
   "answer_note": null,
@@ -35,13 +30,8 @@
   "paper": "QP-Insp-Stat-Stats-03-2025",
   "q_no": 3,
   "context": null,
-  "question": "(a) Let X and Ybe i.i.d. N(1, 1) variates. FindP(2X + 4Y ≤ 6). 4",
-  "options": {
-   "A": "The diameter, say X, of an electric cable is assumed to be a continuous random variable with p.d.f. [kx(1-x)0<x<1 f(x==$ 0 , otherwise",
-   "B": "i Find k.",
-   "C": "ii) Obtain the distribution function of X.",
-   "D": "> pid () 1 2+2+2=6"
-  },
+  "question": "(a) Let \\(X\\) and \\(Y\\) be i.i.d. \\(N(1,1)\\) variates. Find \\(P(2X+4Y\\le 6)\\).\n(b) The diameter, say \\(X\\), of an electric cable is assumed to be a continuous random variable with p.d.f.\n\\(f(x)=\\begin{cases}kx(1-x), & 0<x<1\\\\ 0, & \\text{otherwise}\\end{cases}\\)\n(i) Find \\(k\\).\n(ii) Obtain the distribution function of \\(X\\).\n(iii) Find \\(P\\left(X\\le \\frac{1}{2}\\right)\\).",
+  "options": {},
   "answer": null,
   "answer_text": null,
   "answer_note": null,
@@ -54,13 +44,10 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "symbols",
-   "math",
-   "low_confidence"
+   "options_incomplete",
+   "reocr"
   ],
-  "images": [
-   "images/APSC-Inspector-of-Statistics-2025-QP-Insp-Stat-Stats-03-2025/q003.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -70,13 +57,8 @@
   "paper": "QP-Insp-Stat-Stats-03-2025",
   "q_no": 4,
   "context": null,
-  "question": "(a) Find the maximum likelihood estimate (MLE) of the parameter λ of a Poisson distribution on the basis of a sample of size n. Also find its variance. 4",
-  "options": {
-   "A": "Let X1, X2and X3 be a random sample of size 3 from a population with mean μ and variance σ2. Let T1, T2 and T3 be estimators, where 1 = X1 + X2− X3 T2 = 2X1 +3X3-4X2 T3 = (kX1 + X2 + X3) / 3",
-   "B": "i) Find the value of k so that T3 is an unbiased estimator of μ.",
-   "C": "26T/6 ( Turn Over )",
-   "D": "ii) Find var(T1), var(T2) and var(T3), and indicate which is the best estimator of μ in the sense of minimum variance. 2+4=6"
-  },
+  "question": "(a) Find the maximum likelihood estimate (MLE) of the parameter \\(\\lambda\\) of a Poisson distribution on the basis of a sample of size \\(n\\). Also find its variance.\n(b) Let \\(X_1\\), \\(X_2\\) and \\(X_3\\) be a random sample of size 3 from a population with mean \\(\\mu\\) and variance \\(\\sigma^{2}\\). Let \\(T_1\\), \\(T_2\\) and \\(T_3\\) be estimators, where\n\\(T_1=X_1+X_2-X_3\\), \\(T_2=2X_1+3X_3-4X_2\\), \\(T_3=\\frac{kX_1+X_2+X_3}{3}\\).\n(i) Find the value of \\(k\\) so that \\(T_3\\) is an unbiased estimator of \\(\\mu\\).\n(ii) Find \\(\\text{var}(T_1)\\), \\(\\text{var}(T_2)\\) and \\(\\text{var}(T_3)\\), and indicate which is the best estimator of \\(\\mu\\) in the sense of minimum variance.",
+  "options": {},
   "answer": null,
   "answer_text": null,
   "answer_note": null,
@@ -89,14 +71,10 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "symbols",
-   "possibly_merged",
-   "math"
+   "options_incomplete",
+   "reocr"
   ],
-  "images": [
-   "images/APSC-Inspector-of-Statistics-2025-QP-Insp-Stat-Stats-03-2025/q004.webp",
-   "images/APSC-Inspector-of-Statistics-2025-QP-Insp-Stat-Stats-03-2025/q004-1.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -106,13 +84,8 @@
   "paper": "QP-Insp-Stat-Stats-03-2025",
   "q_no": 5,
   "context": null,
-  "question": "Define and briefly explain the following : 2×5=10\n(a) Type 1 error",
-  "options": {
-   "A": "Type 2 error",
-   "B": "Critical region",
-   "C": "Null hypothesis",
-   "D": "e) Composite hypothesis"
-  },
+  "question": "Define and briefly explain the following : 2×5=10\n(a) Type 1 error\nType 2 error\nCritical region\nNull hypothesis\ne) Composite hypothesis",
+  "options": {},
   "answer": null,
   "answer_text": null,
   "answer_note": null,
@@ -137,13 +110,8 @@
   "paper": "QP-Insp-Stat-Stats-03-2025",
   "q_no": 6,
   "context": null,
-  "question": "(a) Obtain the characteristic equation of the following matrix : 2 -1 1 A= -1 2 -1 1 -1 2 Also obtain A-1. 4\n(b) Find the rank of the following matrix by reducing it to canonical form : 3 1 2 1 Lo B = -2 4 0 1 0 2 -8\n(c) (i) Define correlation coefficient.",
-  "options": {
-   "A": "ii) State the two lines of regression. 1+2=3",
-   "B": "26T/6 PART-2",
-   "C": "ontinued )",
-   "D": "Answer any five questions"
-  },
+  "question": "(a) Obtain the characteristic equation of the following matrix : 2 -1 1 A= -1 2 -1 1 -1 2 Also obtain A-1. 4\n(b) Find the rank of the following matrix by reducing it to canonical form : 3 1 2 1 Lo B = -2 4 0 1 0 2 -8\n(c) (i) Define correlation coefficient.\nii) State the two lines of regression. 1+2=3\n26T/6 PART-2\nontinued )\nAnswer any five questions",
+  "options": {},
   "answer": null,
   "answer_text": null,
   "answer_note": null,
@@ -168,7 +136,7 @@
   "paper": "QP-Insp-Stat-Stats-03-2025",
   "q_no": 7,
   "context": null,
-  "question": "(a) State the advantages and disadvantages of randomised block design (RBD). 4\n(b) What are the three principles of design of experiments? Explain them briefly. 3\n(3) Explainhow the three principles of design are implemented in RBD. 3",
+  "question": "(a) State the advantages and disadvantages of randomised block design (RBD).\n(b) What are the three principles of design of experiments? Explain them briefly.\n(c) Explain how the three principles of design are implemented in RBD.",
   "options": {},
   "answer": null,
   "answer_text": null,
@@ -182,11 +150,10 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete"
+   "options_incomplete",
+   "reocr"
   ],
-  "images": [
-   "images/APSC-Inspector-of-Statistics-2025-QP-Insp-Stat-Stats-03-2025/q007.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -196,7 +163,7 @@
   "paper": "QP-Insp-Stat-Stats-03-2025",
   "q_no": 8,
   "context": null,
-  "question": "(a) Show that in SRSwOR, the variance of the sample mean is given by var (n)= N-n S2 Nn\n(b) With usual notations, show that var (st )Ney ≤ var (st )p 6",
+  "question": "(a) Show that in SRSWOR, the variance of the sample mean is given by \\(\\text{var}(\\bar{y}_{n})=\\frac{N-n}{Nn}S^{2}\\).\n(b) With usual notations, show that \\(\\text{var}(\\bar{y}_{\\text{st}})_{\\text{Ney}}\\le \\text{var}(\\bar{y}_{\\text{st}})_{p}\\).",
   "options": {},
   "answer": null,
   "answer_text": null,
@@ -211,11 +178,9 @@
   "subtopic": "",
   "flags": [
    "options_incomplete",
-   "math"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-Inspector-of-Statistics-2025-QP-Insp-Stat-Stats-03-2025/q008.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -225,7 +190,7 @@
   "paper": "QP-Insp-Stat-Stats-03-2025",
   "q_no": 9,
   "context": null,
-  "question": "(a) (i) Define Laspeyre's and Paasche's price index number.\n(ii) If L(p) respectively the Laspeyre's index number for prices and Paasche's index number for quantities, show that L(p) P(p) L(q) P(q) 2+2=4\n26T/6 ( Turn Over )\n(b) Show that Fisher's index number satisfies the time-reversal test. 3\n(c) What is cost of living index number? Briefly describe a method for its construction. 1+2=3",
+  "question": "(a)\n(i) Define Laspeyre's and Paasche's price index number.\n(ii) If \\(L(p)\\) and \\(P(q)\\) represent respectively the Laspeyre's index number for prices and Paasche's index number for quantities, show that \\(\\frac{L(p)}{L(q)}=\\frac{P(p)}{P(q)}\\).\n(b) Show that Fisher's index number satisfies the time-reversal test.\n(c) What is cost of living index number? Briefly describe a method for its construction.",
   "options": {},
   "answer": null,
   "answer_text": null,
@@ -240,12 +205,9 @@
   "subtopic": "",
   "flags": [
    "options_incomplete",
-   "math"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-Inspector-of-Statistics-2025-QP-Insp-Stat-Stats-03-2025/q009.webp",
-   "images/APSC-Inspector-of-Statistics-2025-QP-Insp-Stat-Stats-03-2025/q009-1.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -255,13 +217,8 @@
   "paper": "QP-Insp-Stat-Stats-03-2025",
   "q_no": 10,
   "context": null,
-  "question": "(a) With the data given below, complete the life table of the population of a certain type of insects, x being the age in days and lx =1000 for x=0 : 4 1 2 3 4 5 6 7 8 x : 0 qx : 0·120 0·005 0·010 0·050 0·100 0·500 0·800 0·900 0·950\n(b) Compute—\n(i) GFR (General Fertility Rate)\n(ii)TFR (Total Fertility Rate)\n(i) GRR (Gross Reproduction Rate) from the data given below (assume that the proportion of female births is 46.2 percent) : Age group Number of women (in '000) Total birth 15-19 16·0 260 20-24 16·4 2244 25-29 15·8 1894 3034 15·2 1320 3539 14·8 916",
-  "options": {
-   "A": "4044 15·0 280",
-   "B": "4549 14·5 145 2+2+2=6",
-   "C": "26T/6",
-   "D": "ontinued )"
-  },
+  "question": "(a) With the data given below, complete the life table of the population of a certain type of insects, x being the age in days and lx =1000 for x=0 : 4 1 2 3 4 5 6 7 8 x : 0 qx : 0·120 0·005 0·010 0·050 0·100 0·500 0·800 0·900 0·950\n(b) Compute—\n(i) GFR (General Fertility Rate)\n(ii)TFR (Total Fertility Rate)\n(i) GRR (Gross Reproduction Rate) from the data given below (assume that the proportion of female births is 46.2 percent) : Age group Number of women (in '000) Total birth 15-19 16·0 260 20-24 16·4 2244 25-29 15·8 1894 3034 15·2 1320 3539 14·8 916\n4044 15·0 280\n4549 14·5 145 2+2+2=6\n26T/6\nontinued )",
+  "options": {},
   "answer": null,
   "answer_text": null,
   "answer_note": null,
@@ -286,13 +243,8 @@
   "paper": "QP-Insp-Stat-Stats-03-2025",
   "q_no": 11,
   "context": null,
-  "question": "(a) Distinguish between parametric and non-parametric tests. Write down the advantages and disadvantages of non-parametric tests. 4\n(b) Consider a Markov chain with transition",
-  "options": {
-   "A": "probability matrix 0 0 0·5 0 0.5 0 0·5 0 0·5 0 P = 0.5 0 0 0 0·5 0 0.5 0 0.5 0 0.5 0·5 0 0",
-   "B": "Show that the chain is aperiodic. 3",
-   "C": "Describe the different components of a",
-   "D": "time series. 3"
-  },
+  "question": "(a) Distinguish between parametric and non-parametric tests. Write down the advantages and disadvantages of non-parametric tests. 4\n(b) Consider a Markov chain with transition\nprobability matrix 0 0 0·5 0 0.5 0 0·5 0 0·5 0 P = 0.5 0 0 0 0·5 0 0.5 0 0.5 0 0.5 0·5 0 0\nShow that the chain is aperiodic. 3\nDescribe the different components of a\ntime series. 3",
+  "options": {},
   "answer": null,
   "answer_text": null,
   "answer_note": null,
@@ -317,13 +269,8 @@
   "paper": "QP-Insp-Stat-Stats-03-2025",
   "q_no": 12,
   "context": null,
-  "question": "(a) Why do we use control chart for attributes? In this context, define p-chart and c-chart. 4\n(b) If the third differences are constant, prove that",
-  "options": {
-   "A": "$ {1 x=$ 213",
-   "B": "Define Hotelling T2-statistic. Discuss its use. 1+2=3 **",
-   "C": "26T-140/6 INSST/TDD/V/25/7",
-   "D": "uiens Dab, YAW anj f Saaw hisde"
-  },
+  "question": "(a) Why do we use control chart for attributes? In this context, define \\(p\\)-chart and \\(c\\)-chart.\n(b) If the third differences are constant, prove that \\(\\int_{-1}^{1}f(x)\\,dx=\\frac{2}{3}\\left[f(0)+f\\left(\\frac{1}{\\sqrt{2}}\\right)+f\\left(-\\frac{1}{\\sqrt{2}}\\right)\\right]\\).\n(c) Define Hotelling \\(T^{2}\\)-statistic. Discuss its use.",
+  "options": {},
   "answer": null,
   "answer_text": null,
   "answer_note": null,
@@ -336,15 +283,10 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "symbols",
-   "math",
-   "low_confidence",
-   "match_unverified"
+   "options_incomplete",
+   "reocr"
   ],
-  "images": [
-   "images/APSC-Inspector-of-Statistics-2025-QP-Insp-Stat-Stats-03-2025/q012.webp",
-   "images/APSC-Inspector-of-Statistics-2025-QP-Insp-Stat-Stats-03-2025/q012-1.webp"
-  ],
+  "images": [],
   "in_site": true
  }
 ]

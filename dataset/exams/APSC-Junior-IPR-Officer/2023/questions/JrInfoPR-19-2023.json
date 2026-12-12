@@ -240,12 +240,12 @@
   "paper": "JrInfoPR-19-2023",
   "q_no": 10,
   "context": null,
-  "question": "The Chief Minister's start-up fund 'Sarothi' seeks to remove the hurdle of funds for small startups in Assam. Point out which of the following sentences is not true about Sarothi. no\n(A) Under the scheme, the Government provides 10 lakhs with 5% interest subvention to all eligible entrepreneurs.",
+  "question": "The Chief Minister's start-up fund 'Sarothi' seeks to remove the hurdle of funds for small startups in Assam. Point out which of the following sentences is not true about Sarothi.",
   "options": {
-   "A": "The applicants have to provide 15% of the total money required for setting up the entire project.",
-   "B": "The concerned bank authority will impose interest of 5% after completion of every quarter in a year.",
-   "C": "Priority will be given to an applicant if he or she undergoes any skill development training.",
-   "D": "3 8-P.T.O."
+   "A": "Under the scheme, the Government provides ₹10 lakhs with 5% interest subvention to all eligible entrepreneurs.",
+   "B": "The applicants have to provide 15% of the total money required for setting up the entire project.",
+   "C": "The concerned bank authority will impose interest of 5% after completion of every quarter in a year.",
+   "D": "Priority will be given to an applicant if he or she undergoes any skill development training."
   },
   "answer": "C",
   "answer_text": null,
@@ -259,11 +259,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "match_unverified"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-Junior-IPR-Officer-2023-JrInfoPR-19-2023/q010.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -336,7 +334,7 @@
    "A": "using galvanic skin response test",
    "B": "using lie detector test",
    "C": "making subject semiconscious by injecting sodium pentothal",
-   "D": "using radiation to map the brain (06"
+   "D": "using radiation to map the brain"
   },
   "answer": "C",
   "answer_text": null,
@@ -349,10 +347,10 @@
   "subject": "",
   "topic": "",
   "subtopic": "",
-  "flags": [],
-  "images": [
-   "images/APSC-Junior-IPR-Officer-2023-JrInfoPR-19-2023/q013.webp"
+  "flags": [
+   "reocr"
   ],
+  "images": [],
   "in_site": true
  },
  {

@@ -6,12 +6,12 @@
   "paper": "Paper",
   "q_no": 2,
   "context": null,
-  "question": "A person divided his property among his only\nson and two daughters in the ratio 2:1:1. If\nthe share of his son's property is worth\nRs. 60,000/-, then what is the total value of\nthe property of that person?\nRs.1,20,000/-\nRs.80,000/-\t23\nRs. 1,60,000/-\nRs.1,00,000/-\nE The average age of 40 employees in a\ncompany is 25 years. If the age of a new\nemployee is included, then the average\nincreases by 3 months. What is the age of\nthe new employee?\n28 years\t30 years\n26 years\t35 years 3 months.\nX. At what percentage of rate per annum\nsimple interest, will a certain sum of money 3. CANDID\nbecomes double in 10 years?\n20%\t10%",
+  "question": "A person divided his property among his only son and two daughters in the ratio 2:1:1. If the share of his son's property is worth Rs. 60,000/-, then what is the total value of the property of that person?",
   "options": {
-   "A": "15% 18% 5f Rohan purchased a TV set for Rs. 4,500/-",
-   "B": "He selis it to Raj at a profit of 10%. After",
-   "C": "some days, Raj sells the TVset back to",
-   "D": "Rohan at a loss of 10%. FindRohan's sav ing on the whole transaction. Rs.495/- Rs. 945/- Rs. 450/- Rs.954/- A distance of 355 m can be covered by Rohan in 1 minute 15 seconds. If he has to cover 1065m, then how much time will he take? 3 min 45 sec 2 min 65 sec 4 min 35 sec 3 min 55 sec, A piece of work can be done by 8 men or 12 boys in 20 days. How long will it be taken by 6 men and 6 boys to complete the work? 18 days 17 days 16 days 19 days. Goe Play"
+   "A": "Rs. 1,20,000/-",
+   "B": "Rs. 80,000/-",
+   "C": "Rs. 1,60,000/-",
+   "D": "Rs. 1,00,000/-"
   },
   "answer": "B",
   "answer_text": null,
@@ -25,12 +25,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "possibly_merged"
+   "reocr"
   ],
-  "images": [
-   "images/PNRD-2020-Paper/q002.webp",
-   "images/PNRD-2020-Paper/q002-1.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -40,17 +37,17 @@
   "paper": "Paper",
   "q_no": 8,
   "context": null,
-  "question": "A scooter is sold for Rs. 18000/- at a profit\nof 20%. The cost price of the scooter is -\naRs. 15,000/- Rs 14,000/-\nRs.16,000/- Rs.15,500/-\nA and B can do a work in 12 days and 24\ndays respectively. They worked together for\n4 days, but after 4 days B left. How long will\nit be taken by A to complete the remaining\nwork?\n8 days\t5 days\nc6 days\t7 days.\nThe simple interest on Rs. 12000/- for 31½\nyears at an interest of 8% per annum is -\naRs.3360/-\tRs.3630/-\nRs.6330/-\tRs.3680/-\nPI select the correct synonyms JOJ\nQuestion No. 11- 15",
+  "question": "A scooter is sold for Rs. 18000/- at a profit of 20%. The cost price of the scooter is -",
   "options": {
-   "A": "",
-   "B": "",
-   "C": "",
-   "D": ""
+   "A": "Rs. 15,000/-",
+   "B": "Rs 14,000/-",
+   "C": "Rs. 16,000/-",
+   "D": "Rs. 15,500/-"
   },
-  "answer": null,
+  "answer": "A",
   "answer_text": null,
   "answer_note": null,
-  "answer_source": null,
+  "answer_source": "ai_answer",
   "has_visual": false,
   "text_source": "ocr",
   "page": 3,
@@ -59,12 +56,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete",
-   "options_repeat"
+   "reocr"
   ],
-  "images": [
-   "images/PNRD-2020-Paper/q008.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {

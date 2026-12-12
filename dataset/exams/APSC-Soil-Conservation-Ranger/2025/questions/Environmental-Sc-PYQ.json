@@ -2455,7 +2455,7 @@
   "question": "The mean of a Poisson distribution is 8. Its standard deviation is",
   "options": {
    "A": "2",
-   "B": "2\\sqrt2}$",
+   "B": "\\(2\\sqrt{2}\\)",
    "C": "4",
    "D": "8/5"
   },
@@ -2471,7 +2471,7 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "symbols"
+   "reocr"
   ],
   "images": [],
   "in_site": true

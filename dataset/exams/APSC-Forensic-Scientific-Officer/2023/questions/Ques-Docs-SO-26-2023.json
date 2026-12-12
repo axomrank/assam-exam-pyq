@@ -156,7 +156,7 @@
    "A": "ligatures",
    "B": "garlands",
    "C": "feathers",
-   "D": "Dhooks"
+   "D": "hooks"
   },
   "answer": "A",
   "answer_text": null,
@@ -169,10 +169,10 @@
   "subject": "",
   "topic": "",
   "subtopic": "",
-  "flags": [],
-  "images": [
-   "images/APSC-Forensic-Scientific-Officer-2023-Ques-Docs-SO-26-2023/q006.webp"
+  "flags": [
+   "reocr"
   ],
+  "images": [],
   "in_site": true
  },
  {

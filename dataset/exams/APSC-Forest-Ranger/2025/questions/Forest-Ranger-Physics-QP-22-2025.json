@@ -429,12 +429,12 @@
   "paper": "Forest-Ranger-Physics-QP-22-2025",
   "q_no": 17,
   "context": null,
-  "question": "Two coils of self-inductance L1 and L2 are placed so close together that effective flux in one coil is completely linked with the other. If M is the mutual inductance between them, M is proportional to",
+  "question": "Two coils of self-inductance \\(L_{1}\\) and \\(L_{2}\\) are placed so close together that effective flux in one coil is completely linked with the other. If \\(M\\) is the mutual inductance between them, \\(M\\) is proportional to",
   "options": {
-   "A": "L1L2",
-   "B": "L1/L2",
-   "C": "(L1L2){2",
-   "D": "\\qrt2$"
+   "A": "\\(L_{1}L_{2}\\)",
+   "B": "\\(L_{1}/L_{2}\\)",
+   "C": "\\((L_{1}L_{2})^{2}\\)",
+   "D": "\\(\\sqrt{L_{1}L_{2}}\\)"
   },
   "answer": "D",
   "answer_text": null,
@@ -448,7 +448,7 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "symbols"
+   "reocr"
   ],
   "images": [],
   "in_site": true
@@ -599,12 +599,14 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "symbols",
-   "math",
+   "image_dropped_checked",
    "low_confidence",
-   "image_dropped_checked"
+   "math",
+   "symbols"
   ],
-  "images": [],
+  "images": [
+   "images/APSC-Forest-Ranger-2025-Forest-Ranger-Physics-QP-22-2025/q022.webp"
+  ],
   "in_site": true
  },
  {
@@ -614,12 +616,12 @@
   "paper": "Forest-Ranger-Physics-QP-22-2025",
   "q_no": 23,
   "context": null,
-  "question": "In quantum mechanics, the operator used to express Hamiltonian is $_^2}$ $^{2}+V(r)",
+  "question": "In quantum mechanics, the operator used to express Hamiltonian is",
   "options": {
-   "A": "H → − 2m $in^{}$ $^{2}+V(r",
-   "B": "H → 2m $in^{2}$ $v^{2}+V(r)",
-   "C": "H → − 2m $_^2}$ $^{2}+V(r)",
-   "D": "H→ 2m"
+   "A": "\\(H \\rightarrow -\\frac{\\hbar^{2}}{2m}\\nabla^{2} + V(r)\\)",
+   "B": "\\(H \\rightarrow \\frac{i\\hbar^{2}}{2m}\\nabla^{2} + V(r)\\)",
+   "C": "\\(H \\rightarrow -\\frac{i\\hbar^{2}}{2m}\\nabla^{2} + V(r)\\)",
+   "D": "\\(H \\rightarrow \\frac{\\hbar^{2}}{2m}\\nabla^{2} + V(r)\\)"
   },
   "answer": "A",
   "answer_text": null,
@@ -633,9 +635,7 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "symbols",
-   "low_confidence",
-   "image_dropped_checked"
+   "reocr"
   ],
   "images": [],
   "in_site": true
@@ -647,41 +647,12 @@
   "paper": "Forest-Ranger-Physics-QP-22-2025",
   "q_no": 24,
   "context": null,
-  "question": "If F is a constant vector and F is the position vector, then (F) is equal to $((\n(B) F}$ () (VF) ()\\F}$",
-  "options": {},
-  "answer": "B",
-  "answer_text": null,
-  "answer_note": null,
-  "answer_source": "official_provisional_key",
-  "has_visual": false,
-  "text_source": "ocr",
-  "page": 5,
-  "series": "A",
-  "subject": "",
-  "topic": "",
-  "subtopic": "",
-  "flags": [
-   "options_incomplete",
-   "symbols"
-  ],
-  "images": [
-   "images/APSC-Forest-Ranger-2025-Forest-Ranger-Physics-QP-22-2025/q024.webp"
-  ],
-  "in_site": true
- },
- {
-  "id": "APSC-Forest-Ranger-2025-Forest-Ranger-Physics-QP-22-2025-Q025",
-  "exam": "APSC-Forest-Ranger",
-  "cycle": "2025",
-  "paper": "Forest-Ranger-Physics-QP-22-2025",
-  "q_no": 25,
-  "context": null,
-  "question": "A vector V is solenoidal, if 0=A^{f(0)$ ($\\== 1$ )$$v== 0$ ($$v = 1$\n26. The product PQ of two real symmetric matrices P and Q is\n(A) symmetric for all P and Q (never symmetric () symmetric if PQ = QP anti-symmetric for all Pand Q\n27. For a sample of No molecules of mean free path λ, the number of molecules which travel a distance x without making any collision is given by",
+  "question": "If \\(\\vec{F}\\) is a constant vector and \\(\\vec{r}\\) is the position vector, then \\(\\vec{\\nabla}(\\vec{F}\\cdot\\vec{r})\\) is equal to",
   "options": {
-   "A": "N=Noexp(-λ/x)",
-   "B": "N=Nexp(x/λ) N= Noexp(-x/λ)",
-   "C": "N= Nexp(-λx)",
-   "D": "5 [ P.T.O."
+   "A": "\\((\\vec{\\nabla}\\cdot\\vec{r})\\vec{F}\\)",
+   "B": "\\(\\vec{F}\\)",
+   "C": "\\((\\vec{\\nabla}\\cdot\\vec{F})c\\)",
+   "D": "\\(|\\vec{r}|\\vec{F}\\)"
   },
   "answer": "B",
   "answer_text": null,
@@ -695,13 +666,40 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "symbols",
-   "math",
-   "match_unverified"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-Forest-Ranger-2025-Forest-Ranger-Physics-QP-22-2025/q025.webp"
+  "images": [],
+  "in_site": true
+ },
+ {
+  "id": "APSC-Forest-Ranger-2025-Forest-Ranger-Physics-QP-22-2025-Q025",
+  "exam": "APSC-Forest-Ranger",
+  "cycle": "2025",
+  "paper": "Forest-Ranger-Physics-QP-22-2025",
+  "q_no": 25,
+  "context": null,
+  "question": "A vector \\(\\vec{V}\\) is solenoidal, if",
+  "options": {
+   "A": "\\(\\vec{\\nabla}V=0\\)",
+   "B": "\\(\\vec{\\nabla}V=1\\)",
+   "C": "\\(\\vec{\\nabla}\\cdot\\vec{V}=0\\)",
+   "D": "\\(\\vec{\\nabla}\\cdot\\vec{V}=1\\)"
+  },
+  "answer": "B",
+  "answer_text": null,
+  "answer_note": null,
+  "answer_source": "official_provisional_key",
+  "has_visual": false,
+  "text_source": "ocr",
+  "page": 5,
+  "series": "A",
+  "subject": "",
+  "topic": "",
+  "subtopic": "",
+  "flags": [
+   "reocr"
   ],
+  "images": [],
   "in_site": true
  },
  {
@@ -864,8 +862,13 @@
   "paper": "Forest-Ranger-Physics-QP-22-2025",
   "q_no": 31,
   "context": null,
-  "question": "The SI unit of latent heat is\n(A) JkgK-1\nJkg-{2 K-1",
-  "options": {},
+  "question": "The SI unit of latent heat is",
+  "options": {
+   "A": "\\(\\text{Jkg K}^{-1}\\)",
+   "B": "\\(\\text{Jkg}^{-2}\\text{K}^{-1}\\)",
+   "C": "\\(\\text{Jkg}^{-1}\\text{K}^{-2}\\)",
+   "D": "\\(\\text{Jkg}^{-1}\\text{K}^{-1}\\)"
+  },
   "answer": "D",
   "answer_text": null,
   "answer_note": null,
@@ -878,12 +881,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete",
-   "symbols"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-Forest-Ranger-2025-Forest-Ranger-Physics-QP-22-2025/q031.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -1106,12 +1106,12 @@
   "paper": "Forest-Ranger-Physics-QP-22-2025",
   "q_no": 39,
   "context": null,
-  "question": "If λ1 and λ2 are the wavelengths of the first members of the Lyman and Paschen series respectively, then $λ{1}$λ_{ $",
+  "question": "If \\(\\lambda_{1}\\) and \\(\\lambda_{2}\\) are the wavelengths of the first members of the Lyman and Paschen series respectively, then \\(\\lambda_{1} : \\lambda_{2}\\) is",
   "options": {
-   "A": "1:3",
-   "B": "1:30",
-   "C": "7:50",
-   "D": "7:108"
+   "A": "1 : 3",
+   "B": "1 : 30",
+   "C": "7 : 50",
+   "D": "7 : 108"
   },
   "answer": "D",
   "answer_text": null,
@@ -1125,8 +1125,7 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "symbols",
-   "image_dropped_checked"
+   "reocr"
   ],
   "images": [],
   "in_site": true
@@ -1433,11 +1432,11 @@
   "paper": "Forest-Ranger-Physics-QP-22-2025",
   "q_no": 50,
   "context": null,
-  "question": "A ball falls from rest from a height h onto a floor and rebounds to a height h/4. The coefficient of restitution between the ball and the floor is",
+  "question": "A ball falls from rest from a height \\(h\\) onto a floor and rebounds to a height \\(h/4\\). The coefficient of restitution between the ball and the floor is",
   "options": {
    "A": "1/2",
    "B": "1/4",
-   "C": "1/\\sqrt2}$",
+   "C": "\\(1/\\sqrt{2}\\)",
    "D": "3/4"
   },
   "answer": "A",
@@ -1452,7 +1451,7 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "symbols"
+   "reocr"
   ],
   "images": [],
   "in_site": true
@@ -1464,7 +1463,7 @@
   "paper": "Forest-Ranger-Physics-QP-22-2025",
   "q_no": 51,
   "context": null,
-  "question": "The gradient of a scalar field $ is",
+  "question": "The gradient of a scalar field \\(\\phi\\) is",
   "options": {
    "A": "a scalar field",
    "B": "a vector field",
@@ -1483,7 +1482,7 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "symbols"
+   "reocr"
   ],
   "images": [],
   "in_site": true
@@ -2187,12 +2186,12 @@
   "paper": "Forest-Ranger-Physics-QP-22-2025",
   "q_no": 76,
   "context": null,
-  "question": "The residue of 1 atz=iis $z^2}$ +1",
+  "question": "The residue of \\(\\frac{1}{z^{2}+1}\\) at \\(z=i\\) is",
   "options": {
-   "A": "i",
-   "B": "/2",
-   "C": "-/2",
-   "D": "-"
+   "A": "\\(i\\)",
+   "B": "\\(i/2\\)",
+   "C": "\\(-i/2\\)",
+   "D": "\\(-i\\)"
   },
   "answer": "C",
   "answer_text": null,
@@ -2206,8 +2205,7 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "symbols",
-   "math"
+   "reocr"
   ],
   "images": [],
   "in_site": true
@@ -2219,11 +2217,11 @@
   "paper": "Forest-Ranger-Physics-QP-22-2025",
   "q_no": 77,
   "context": null,
-  "question": "The Gaussian distribution with variance σ2 =4 has standard deviation",
+  "question": "The Gaussian distribution with variance \\(\\sigma^{2}=4\\) has standard deviation",
   "options": {
    "A": "4",
    "B": "2",
-   "C": "$\\sqrt2}$",
+   "C": "\\(\\sqrt{2}\\)",
    "D": "1"
   },
   "answer": "B",
@@ -2238,8 +2236,7 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "symbols",
-   "math"
+   "reocr"
   ],
   "images": [],
   "in_site": true
@@ -2666,12 +2663,12 @@
   "paper": "Forest-Ranger-Physics-QP-22-2025",
   "q_no": 92,
   "context": null,
-  "question": "How many possible outputs can an n-bit binary number represent?",
+  "question": "How many possible outputs can an \\(n\\)-bit binary number represent?",
   "options": {
-   "A": "2n",
-   "B": "2n-1",
-   "C": "$n^{}$",
-   "D": "n×2"
+   "A": "\\(2^{n}\\)",
+   "B": "\\(2^{n-1}\\)",
+   "C": "\\(n^{2}\\)",
+   "D": "\\(n\\times 2\\)"
   },
   "answer": "A",
   "answer_text": null,
@@ -2685,7 +2682,7 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "symbols"
+   "reocr"
   ],
   "images": [],
   "in_site": true

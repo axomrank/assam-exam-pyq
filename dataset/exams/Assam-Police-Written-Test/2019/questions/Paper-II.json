@@ -397,17 +397,17 @@
   "paper": "Paper-II",
   "q_no": 17,
   "context": null,
-  "question": "The average age of A and B is\n17. A B\tB\n30 yrs and that of B and C is\n26 yrs. The difference of the age\tC\tA C\nof A and C is –\t?\n(A) 2 yrs\t(B) 4 yrs",
+  "question": "The average age of A and B is 30 yrs and that of B and C is 26 yrs. The difference of the age of A and C is –",
   "options": {
-   "A": "",
-   "B": "",
+   "A": "2 yrs",
+   "B": "4 yrs",
    "C": "6 yrs",
    "D": "8 yrs"
   },
-  "answer": null,
+  "answer": "D",
   "answer_text": null,
   "answer_note": null,
-  "answer_source": null,
+  "answer_source": "ai_answer",
   "has_visual": true,
   "text_source": "pdf_text",
   "page": 7,
@@ -416,12 +416,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete",
-   "options_repeat"
+   "reocr"
   ],
-  "images": [
-   "images/Assam-Police-Written-Test-2019-Paper-II/q017.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -431,12 +428,12 @@
   "paper": "Paper-II",
   "q_no": 18,
   "context": null,
-  "question": "Average of 6 numbers is 8. One 18.\t,\nmore number is added and the\t’,\naverage became 9. What was the\t?\nadditional number ?\n(A)\t(B)",
+  "question": "Average of 6 numbers is 8. One more number is added and the average became 9. What was the additional number ?",
   "options": {
    "A": "15",
    "B": "16",
-   "C": "7 Series-A",
-   "D": "9 8 Q2"
+   "C": "7",
+   "D": "9"
   },
   "answer": "A",
   "answer_text": null,
@@ -449,10 +446,10 @@
   "subject": "",
   "topic": "",
   "subtopic": "",
-  "flags": [],
-  "images": [
-   "images/Assam-Police-Written-Test-2019-Paper-II/q018.webp"
+  "flags": [
+   "reocr"
   ],
+  "images": [],
   "in_site": true
  },
  {
@@ -578,10 +575,10 @@
   "paper": "Paper-II",
   "q_no": 24,
   "context": null,
-  "question": "(A) 8 km\t(B) 6 km\nAt what rate of simple interest in\t(C) 7 km\t(D) 9 km\n4 years a sum of money will\n24.\nbecome four times the principal ?",
+  "question": "At what rate of simple interest in 4 years a sum of money will become four times the principal ?",
   "options": {
    "A": "50%",
-   "B": "60% ’ ?",
+   "B": "60%",
    "C": "75%",
    "D": "80%"
   },
@@ -596,10 +593,10 @@
   "subject": "",
   "topic": "",
   "subtopic": "",
-  "flags": [],
-  "images": [
-   "images/Assam-Police-Written-Test-2019-Paper-II/q024.webp"
+  "flags": [
+   "reocr"
   ],
+  "images": [],
   "in_site": true
  },
  {
@@ -696,12 +693,12 @@
   "paper": "Paper-II",
   "q_no": 28,
   "context": null,
-  "question": "A rectangular tank whose length 2 8.\nand breadth are 2.5 mt and 1.5\t’.\t.\nmt. If its capacity is 750 litre,\t,\nwhat is the height of the tank ?\t?\n(A) 20 cm\t(B) 15 cm",
+  "question": "A rectangular tank whose length and breadth are 2.5 mt and 1.5 mt. If its capacity is 750 litre, what is the height of the tank ?",
   "options": {
    "A": "20 cm",
    "B": "15 cm",
-   "C": "80 cm 80 cm Series-A",
-   "D": "100 cm 100 cm 10 Q2"
+   "C": "80 cm",
+   "D": "100 cm"
   },
   "answer": "A",
   "answer_text": null,
@@ -714,10 +711,10 @@
   "subject": "",
   "topic": "",
   "subtopic": "",
-  "flags": [],
-  "images": [
-   "images/Assam-Police-Written-Test-2019-Paper-II/q028.webp"
+  "flags": [
+   "reocr"
   ],
+  "images": [],
   "in_site": true
  },
  {
@@ -727,12 +724,12 @@
   "paper": "Paper-II",
   "q_no": 29,
   "context": null,
-  "question": "With A, B, C as centers, three 29. A, B, C\ncircles are drawn such that they\ntouch each other externally. If the\nA, B,\nsides of the triangle ABC are\n4 cm, 6 cm and 8 cm, then what\tC\t4 cm, 6 cm\nis the sum of the radii of the\t8 cm ’\ncircles ?\t’ ?\n(A) 9 cm\t(B) 14 cm",
+  "question": "With A, B, C as centers, three circles are drawn such that they touch each other externally. If the sides of the triangle ABC are 4 cm, 6 cm and 8 cm, then what is the sum of the radii of the circles ?",
   "options": {
    "A": "9 cm",
    "B": "14 cm",
-   "C": "11 cm 11 cm",
-   "D": "12 cm 12 cm"
+   "C": "11 cm",
+   "D": "12 cm"
   },
   "answer": "A",
   "answer_text": null,
@@ -745,10 +742,10 @@
   "subject": "",
   "topic": "",
   "subtopic": "",
-  "flags": [],
-  "images": [
-   "images/Assam-Police-Written-Test-2019-Paper-II/q029.webp"
+  "flags": [
+   "reocr"
   ],
+  "images": [],
   "in_site": true
  },
  {

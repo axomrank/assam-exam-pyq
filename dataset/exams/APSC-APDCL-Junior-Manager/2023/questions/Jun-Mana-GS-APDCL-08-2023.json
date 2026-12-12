@@ -859,12 +859,12 @@
   "paper": "Jun-Mana-GS-APDCL-08-2023",
   "q_no": 31,
   "context": null,
-  "question": "'City of Dead', a UNESCO World Heritage Site, is located in which country?\n(A) Egypt (B) USA Greece () Turkey\n32. The branch of Physics that deals with heat and temperature and their relation to energy and work is Geophysics Mechanics Atomic physics\n(D)Thermodynamics\n33. Which of the following languages are the official languages of the Olympic Charter?\n(A) English and Spanish\n(B) English and French\n(C) English and German (DEnglish and Mandarin\n34. The person recognized as the first composer of the sonnet in Assamese poetry is\n(A) Hemchandra Goswami\n(B) Chandra Kumar Agarwala\n(C) Hiren Bhattacharya\n(D) Binanda Chandra Barua\n35. The Boolean algebra was discovered by\n(A) George Boole",
+  "question": "'City of Dead', a UNESCO World Heritage Site, is located in which country?",
   "options": {
-   "A": "harles Babbage",
-   "B": "Augusta Ada Byron",
-   "C": "Herman Hollerith",
-   "D": "5 [P.T.O."
+   "A": "Egypt",
+   "B": "USA",
+   "C": "Greece",
+   "D": "Turkey"
   },
   "answer": "A",
   "answer_text": null,
@@ -878,11 +878,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "match_unverified"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-APDCL-Junior-Manager-2023-Jun-Mana-GS-APDCL-08-2023/q031.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -1188,7 +1186,7 @@
   "paper": "Jun-Mana-GS-APDCL-08-2023",
   "q_no": 42,
   "context": null,
-  "question": "Which of the following statements is/are correct?\n1. The National Tiger Conservation Authority is a statutory authority with legal backing to ensure tiger conservation.\n2. The Project Tiger has no statutory statu$.",
+  "question": "Which of the following statements is/are correct?\n1. The National Tiger Conservation Authority is a statutory authority with legal backing to ensure tiger conservation.\n2. The Project Tiger has no statutory status.",
   "options": {
    "A": "Only 1",
    "B": "Only 2",
@@ -1207,7 +1205,7 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "symbols"
+   "reocr"
   ],
   "images": [],
   "in_site": true

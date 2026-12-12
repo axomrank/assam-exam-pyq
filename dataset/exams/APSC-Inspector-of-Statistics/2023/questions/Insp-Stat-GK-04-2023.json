@@ -1117,12 +1117,12 @@
   "paper": "Insp-Stat-GK-04-2023",
   "q_no": 39,
   "context": null,
-  "question": "The diameter D of a circle with the equivalent area of 8 circles of diameter d each will be",
+  "question": "The diameter \\(D\\) of a circle with the equivalent area of 8 circles of diameter \\(d\\) each will be",
   "options": {
-   "A": "4√\\sqrt2d$",
-   "B": "2$\\sqrt2d$",
-   "C": "4d",
-   "D": "2d^{2$"
+   "A": "\\(4\\sqrt{2}d\\)",
+   "B": "\\(2\\sqrt{2}d\\)",
+   "C": "\\(4d\\)",
+   "D": "\\(2d^{2}\\)"
   },
   "answer": "B",
   "answer_text": null,
@@ -1136,12 +1136,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "symbols",
-   "math"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-Inspector-of-Statistics-2023-Insp-Stat-GK-04-2023/q039.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -1182,11 +1179,11 @@
   "paper": "Insp-Stat-GK-04-2023",
   "q_no": 41,
   "context": null,
-  "question": "What is the quadratic polynomial whose sum and the product of the zeroes are √2, respectively?",
+  "question": "What is the quadratic polynomial whose sum and the product of the zeroes are \\(\\sqrt{2}\\), \\(\\frac{1}{3}\\) respectively?",
   "options": {
-   "A": "3x^{23√\\sq2+1$",
-   "B": "3x^{2}+3√\\s2+$",
-   "C": "3x^{2}+3$√sq2x$",
+   "A": "\\(3x^{2}-3\\sqrt{2}x+1\\)",
+   "B": "\\(3x^{2}+3\\sqrt{2}x+1\\)",
+   "C": "\\(3x^{2}+3\\sqrt{2}x-1\\)",
    "D": "None of the above"
   },
   "answer": "A",
@@ -1201,13 +1198,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "symbols",
-   "math",
-   "low_confidence"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-Inspector-of-Statistics-2023-Insp-Stat-GK-04-2023/q041.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -1304,12 +1297,12 @@
   "paper": "Insp-Stat-GK-04-2023",
   "q_no": 45,
   "context": null,
-  "question": "A sum of 3,000 yields an interest of ‡ 1,080 at 12% per annum simple interest in how many years?\nList-I:\n  (A)\n  (B)\n  C)\nList-II:\n  4 years\n  3 years\n  5 years\n(2½2 years",
+  "question": "A sum of ₹ 3,000 yields an interest of ₹ 1,080 at 12% per annum simple interest in how many years?",
   "options": {
-   "A": "4The value of (sin45° + cos45°)2 is",
-   "B": "$\\sqrt{2 }$",
-   "C": "1",
-   "D": "3√2 ) 2"
+   "A": "4 years",
+   "B": "3 years",
+   "C": "5 years",
+   "D": "2½ years"
   },
   "answer": "B",
   "answer_text": null,
@@ -1324,12 +1317,9 @@
   "subtopic": "",
   "match": true,
   "flags": [
-   "symbols",
-   "math"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-Inspector-of-Statistics-2023-Insp-Stat-GK-04-2023/q045.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -1370,10 +1360,10 @@
   "context": null,
   "question": "Which of the following is not irrational?",
   "options": {
-   "A": "3+$√\\sqrt{7}$",
-   "B": "3-√\\sqrt 7$",
-   "C": "(3+$√\\sπ)(3- \\s7)",
-   "D": "3√\\sqrt7}$"
+   "A": "\\(3+\\sqrt{7}\\)",
+   "B": "\\(3-\\sqrt{7}\\)",
+   "C": "\\((3+\\sqrt{7})(3-\\sqrt{7})\\)",
+   "D": "\\(3\\sqrt{7}\\)"
   },
   "answer": "C",
   "answer_text": null,
@@ -1387,13 +1377,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "symbols",
-   "math",
-   "low_confidence"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-Inspector-of-Statistics-2023-Insp-Stat-GK-04-2023/q048.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -1490,10 +1476,10 @@
   "paper": "Insp-Stat-GK-04-2023",
   "q_no": 52,
   "context": null,
-  "question": "The value of6+√6+√6+ is",
+  "question": "The value of \\(\\sqrt{6+\\sqrt{6+\\sqrt{6+\\cdots}}}\\) is",
   "options": {
    "A": "4",
-   "B": "B3",
+   "B": "3",
    "C": "3.5",
    "D": "-3"
   },
@@ -1509,12 +1495,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "math",
-   "low_confidence"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-Inspector-of-Statistics-2023-Insp-Stat-GK-04-2023/q052.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -1553,8 +1536,13 @@
   "paper": "Insp-Stat-GK-04-2023",
   "q_no": 54,
   "context": null,
-  "question": "The zeroes of the polynomial $x^{2-2x-8are\n(A) (2,-4) (B) (4,-2)\nC)(-2, -2)(D)(-4, -4)",
-  "options": {},
+  "question": "The zeroes of the polynomial \\(x^{2}-2x-8\\) are",
+  "options": {
+   "A": "(2, -4)",
+   "B": "(4, -2)",
+   "C": "(-2, -2)",
+   "D": "(-4, -4)"
+  },
   "answer": "B",
   "answer_text": null,
   "answer_note": null,
@@ -1567,12 +1555,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete",
-   "symbols"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-Inspector-of-Statistics-2023-Insp-Stat-GK-04-2023/q054.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -1642,12 +1627,12 @@
   "paper": "Insp-Stat-GK-04-2023",
   "q_no": 57,
   "context": null,
-  "question": "The mode of the given data 4, 6, 5, 9, 3, 2, 7, 7, 6, 5, 4, 9, 10, 10, 3, 4, 7,6, 9, 9 is",
+  "question": "The mode of the given data\n4, 6, 5, 9, 3, 2, 7, 7, 6, 5, 4, 9, 10, 10, 3, 4, 7, 6, 9, 9\nis",
   "options": {
    "A": "7",
    "B": "9",
    "C": "10",
-   "D": ""
+   "D": "6"
   },
   "answer": "B",
   "answer_text": null,
@@ -1661,11 +1646,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-Inspector-of-Statistics-2023-Insp-Stat-GK-04-2023/q057.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -1675,8 +1658,13 @@
   "paper": "Insp-Stat-GK-04-2023",
   "q_no": 58,
   "context": null,
-  "question": "The average of the marks obtained in an examination by 8 students was 51 and 9 other students was 68. The average marks of all 17 students was 69 (0) (B) 59.5 60 60.5",
-  "options": {},
+  "question": "The average of the marks obtained in an examination by 8 students was 51 and 9 other students was 68. The average marks of all 17 students was",
+  "options": {
+   "A": "59",
+   "B": "59.5",
+   "C": "60",
+   "D": "60.5"
+  },
   "answer": "C",
   "answer_text": null,
   "answer_note": null,
@@ -1689,11 +1677,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-Inspector-of-Statistics-2023-Insp-Stat-GK-04-2023/q058.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -1703,12 +1689,12 @@
   "paper": "Insp-Stat-GK-04-2023",
   "q_no": 59,
   "context": null,
-  "question": "If x is a positive number, find the mean deviation of x, 2x +1, 3x +5. 2x+6 x+6",
+  "question": "If \\(x\\) is a positive number, find the mean deviation of \\(x\\), \\(2x+1\\), \\(3x+5\\).",
   "options": {
-   "A": "2x+5",
-   "B": "3 2x",
-   "C": "3",
-   "D": "3"
+   "A": "\\(\\frac{2x+6}{3}\\)",
+   "B": "\\(\\frac{x+6}{3}\\)",
+   "C": "\\(\\frac{2x+5}{3}\\)",
+   "D": "\\(\\frac{2x}{3}\\)"
   },
   "answer": "A",
   "answer_text": null,
@@ -1722,11 +1708,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_repeat"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-Inspector-of-Statistics-2023-Insp-Stat-GK-04-2023/q059.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -1796,12 +1780,12 @@
   "paper": "Insp-Stat-GK-04-2023",
   "q_no": 62,
   "context": null,
-  "question": "The mean deviation about the\nmedian for the data\n3, 9, 5, 3, 12, 10, 18, 4, 7, 19, 21\nis\n58 54",
+  "question": "The mean deviation about the median for the data\n3, 9, 5, 3, 12, 10, 18, 4, 7, 19, 21\nis",
   "options": {
-   "A": "11",
-   "B": "11 50 75",
-   "C": "11",
-   "D": "11"
+   "A": "\\(\\frac{58}{11}\\)",
+   "B": "\\(\\frac{54}{11}\\)",
+   "C": "\\(\\frac{50}{11}\\)",
+   "D": "\\(\\frac{75}{11}\\)"
   },
   "answer": "A",
   "answer_text": null,
@@ -1815,11 +1799,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_repeat"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-Inspector-of-Statistics-2023-Insp-Stat-GK-04-2023/q062.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -1974,12 +1956,12 @@
   "paper": "Insp-Stat-GK-04-2023",
   "q_no": 68,
   "context": null,
-  "question": "If m is the mean of a Poisson distribution, then the variance is",
+  "question": "If \\(m\\) is the mean of a Poisson distribution, then the variance is",
   "options": {
-   "A": "$m^{2}$",
-   "B": "m",
-   "C": "$\\srtm$",
-   "D": "0·5m"
+   "A": "\\(m^{2}\\)",
+   "B": "\\(m\\)",
+   "C": "\\(\\sqrt{m}\\)",
+   "D": "\\(0.5m\\)"
   },
   "answer": "B",
   "answer_text": null,
@@ -1993,7 +1975,7 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "symbols"
+   "reocr"
   ],
   "images": [],
   "in_site": true
@@ -2034,8 +2016,13 @@
   "paper": "Insp-Stat-GK-04-2023",
   "q_no": 70,
   "context": null,
-  "question": "The geometric mean of the series having arithmetic mean =25 and harmonic mean = 16 is\n(A) 16",
-  "options": {},
+  "question": "The geometric mean of the series having arithmetic mean = 25 and harmonic mean = 16 is",
+  "options": {
+   "A": "16",
+   "B": "20",
+   "C": "25",
+   "D": "30"
+  },
   "answer": "B",
   "answer_text": null,
   "answer_note": null,
@@ -2048,12 +2035,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete",
-   "math"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-Inspector-of-Statistics-2023-Insp-Stat-GK-04-2023/q070.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -2595,11 +2579,11 @@
   "paper": "Insp-Stat-GK-04-2023",
   "q_no": 89,
   "context": null,
-  "question": "On 2nd June, 2023, three trains collided in Balasore district, in the State of Odisha in Eastern India. Consider the following statements in connection with the accident :\n(i) The Coromandel Express entered the passing loop instead of the main line and collided with a goods train.\n(ii) Due to the high speed of the Coromandel Express, its 21 coaches derailed and 3 of those collided with the on-coming Bengaluru-Howrah SF Express on the adjacent track.",
+  "question": "On 2nd June, 2023, three trains collided in Balasore district, in the State of Odisha in Eastern India. Consider the following statements in connection with the accident :\n(i) The Coromandel Express entered the passing loop instead of the main line and collided with a goods train.\n(ii) Due to the high speed of the Coromandel Express, its 21 coaches derailed and 3 of those collided with the on-coming Bengaluru-Howrah SF Express on the adjacent track.\n(iii) The accident could happen only due to the blatant negligence of the railways in the matter of signalling and rail traffic control.\n(iv) The gruesome accident could have been avoided had the Kavach train protection system been in place.\nSelect the correct statements using the codes given below.",
   "options": {
-   "A": "iii) The accident could happen only due to the blatant negligence of the railways in the matter of signalling and rail traffic control.",
-   "B": "iv) The gruesome accident could have been avoided had the Kavach train protection system been in place. Select the correct statements using the codes given below.",
-   "C": "Only (i), (ii) and (iv) are correct Only (i), (iii) and (iv) are correct Only (i), (ii) and (ii) are correct",
+   "A": "Only (i), (ii) and (iv) are correct",
+   "B": "Only (i), (iii) and (iv) are correct",
+   "C": "Only (i), (ii) and (iii) are correct",
    "D": "All of the above are correct"
   },
   "answer": "A",
@@ -2614,11 +2598,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "match_unverified"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-Inspector-of-Statistics-2023-Insp-Stat-GK-04-2023/q089.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {

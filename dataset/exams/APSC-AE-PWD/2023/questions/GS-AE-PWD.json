@@ -296,8 +296,13 @@
   "paper": "GS-AE-PWD",
   "q_no": 11,
   "context": null,
-  "question": "Under the Atmanirbhar Bharat package announced on 13th May, 2020 a Micro Enterprise in India can invest up to\n(A) 3 1 crore (B) 3 crores () 35 crores () 7 crores",
-  "options": {},
+  "question": "Under the Atmanirbhar Bharat package announced on 13th May, 2020 a Micro Enterprise in India can invest up to",
+  "options": {
+   "A": "₹ 1 crore",
+   "B": "₹ 3 crores",
+   "C": "₹ 5 crores",
+   "D": "₹ 7 crores"
+  },
   "answer": "A",
   "answer_text": null,
   "answer_note": null,
@@ -310,11 +315,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-AE-PWD-2023-GS-AE-PWD/q011.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -1517,9 +1520,9 @@
   "paper": "GS-AE-PWD",
   "q_no": 53,
   "context": null,
-  "question": "If A+ B means A is the brother of B, A-B means A is the sister of B and A×B means A is the father of B, then which of the following means that C is the son of M?",
+  "question": "If A+B means A is the brother of B, A-B means A is the sister of B and A×B means A is the father of B, then which of the following means that C is the son of M?",
   "options": {
-   "A": "M-N×C+F$",
+   "A": "M-N×C+F",
    "B": "F-C+N×M",
    "C": "N+M-F×C",
    "D": "M×N-C+F"
@@ -1536,7 +1539,7 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "symbols"
+   "reocr"
   ],
   "images": [],
   "in_site": true

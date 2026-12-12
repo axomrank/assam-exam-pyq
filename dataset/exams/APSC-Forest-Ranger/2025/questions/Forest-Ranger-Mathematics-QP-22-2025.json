@@ -6,12 +6,12 @@
   "paper": "Forest-Ranger-Mathematics-QP-22-2025",
   "q_no": 1,
   "context": null,
-  "question": "For each n e N, if An = {(n +1)k :k N} then A1 ∩A equals",
+  "question": "For each \\(n\\in\\mathbb{N}\\), if \\(A_{n}=\\{(n+1)k : k\\in\\mathbb{N}\\}\\) then \\(A_{1}\\cap A_{2}\\) equals",
   "options": {
-   "A": "A5",
-   "B": "6",
-   "C": "A4",
-   "D": "2"
+   "A": "\\(A_{5}\\)",
+   "B": "\\(A_{6}\\)",
+   "C": "\\(A_{4}\\)",
+   "D": "\\(A_{2}\\)"
   },
   "answer": "A",
   "answer_text": null,
@@ -25,13 +25,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "symbols",
-   "math",
-   "low_confidence"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-Forest-Ranger-2025-Forest-Ranger-Mathematics-QP-22-2025/q001.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -70,8 +66,13 @@
   "paper": "Forest-Ranger-Mathematics-QP-22-2025",
   "q_no": 3,
   "context": null,
-  "question": "The solution set of the inequality |2-1|≤x+1 is ) [0, 2] [1, 2] (0, 2) [1, 2)",
-  "options": {},
+  "question": "The solution set of the inequality \\(|2x-1|\\le x+1\\) is",
+  "options": {
+   "A": "\\([0,2]\\)",
+   "B": "\\([1,2]\\)",
+   "C": "\\((0,2)\\)",
+   "D": "\\([1,2)\\)"
+  },
   "answer": "A",
   "answer_text": null,
   "answer_note": null,
@@ -84,11 +85,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-Forest-Ranger-2025-Forest-Ranger-Mathematics-QP-22-2025/q003.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -161,7 +160,7 @@
   "paper": "Forest-Ranger-Mathematics-QP-22-2025",
   "q_no": 6,
   "context": null,
-  "question": "If $f(x 1 $1+x^}$ for x R, then",
+  "question": "If \\(f(x)=\\frac{1}{1+x^{2}}\\) for \\(x\\in\\mathbb{R}\\), then",
   "options": {
    "A": "f is uniformly continuous",
    "B": "f is continuous but not uniformly continuous",
@@ -180,7 +179,7 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "symbols"
+   "reocr"
   ],
   "images": [],
   "in_site": true
@@ -431,12 +430,12 @@
   "paper": "Forest-Ranger-Mathematics-QP-22-2025",
   "q_no": 15,
   "context": null,
-  "question": "The radius of the circle x+2y+2z=15 $x^{2}+$y^{2}+2z^{2}-2y-4z1 is",
+  "question": "The radius of the circle\n\\(x+2y+2z=15\\)\n\\(x^{2}+y^{2}+z^{2}-2y-4z=11\\)\nis",
   "options": {
-   "A": "$\\sqrt3 3}$",
-   "B": "$\\sqrt2}$",
-   "C": "$\\sqrt5}$",
-   "D": "$\\qrt7$"
+   "A": "\\(\\sqrt{3}\\)",
+   "B": "\\(\\sqrt{2}\\)",
+   "C": "\\(\\sqrt{5}\\)",
+   "D": "\\(\\sqrt{7}\\)"
   },
   "answer": "D",
   "answer_text": null,
@@ -450,10 +449,7 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "symbols",
-   "math",
-   "low_confidence",
-   "image_dropped_checked"
+   "reocr"
   ],
   "images": [],
   "in_site": true
@@ -497,12 +493,12 @@
   "paper": "Forest-Ranger-Mathematics-QP-22-2025",
   "q_no": 17,
   "context": null,
-  "question": "The directional derivative of $(x$y=3-2x^{2}+y^{3 at the point (1, 2) in the direction of $\\sqrt3}$ jis the unit vector 2 2",
+  "question": "The directional derivative of \\(f(x, y) = 3-2x^{2}+y^{3}\\) at the point (1, 2) in the direction of the unit vector \\(\\frac{1}{2}\\hat{i}-\\frac{\\sqrt{3}}{2}\\hat{j}\\) is",
   "options": {
-   "A": "$-2+6-√sqrt3$",
-   "B": "-2-6-√\\sqr3$",
-   "C": "2-6-√\\sqrt",
-   "D": "2+6√sqr$"
+   "A": "\\(-2+6\\sqrt{3}\\)",
+   "B": "\\(-2-6\\sqrt{3}\\)",
+   "C": "\\(2-6\\sqrt{3}\\)",
+   "D": "\\(2+6\\sqrt{3}\\)"
   },
   "answer": "B",
   "answer_text": null,
@@ -516,10 +512,7 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "symbols",
-   "math",
-   "low_confidence",
-   "image_dropped_checked"
+   "reocr"
   ],
   "images": [],
   "in_site": true
@@ -563,12 +556,12 @@
   "paper": "Forest-Ranger-Mathematics-QP-22-2025",
   "q_no": 19,
   "context": null,
-  "question": "The value of $ΛPxzzj$ where V is the box given by 0≤x≤1,1≤y≤2,-1≤z≤1, is",
+  "question": "The value of \\(\\iiint_{V} z^{2}y^{2}e^{x}\\,dV\\) where V is the box given by \\(0 \\le x \\le 1\\), \\(1 \\le y \\le 2\\), \\(-1 \\le z \\le 1\\), is",
   "options": {
-   "A": "e+1",
-   "B": "e-1",
-   "C": "e",
-   "D": "e{2$"
+   "A": "\\(e+1\\)",
+   "B": "\\(e-1\\)",
+   "C": "\\(e\\)",
+   "D": "\\(e^{2}\\)"
   },
   "answer": "B",
   "answer_text": null,
@@ -582,8 +575,7 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "symbols",
-   "image_dropped_checked"
+   "reocr"
   ],
   "images": [],
   "in_site": true
@@ -624,12 +616,12 @@
   "paper": "Forest-Ranger-Mathematics-QP-22-2025",
   "q_no": 21,
   "context": null,
-  "question": "If 100 $^{3$ =x+iy k=0 then",
+  "question": "If \\(\\sum_{k=0}^{100} i^{k} = x+iy\\) then",
   "options": {
-   "A": "x=1y=-1",
-   "B": "=1y=",
-   "C": "x=1y= 0",
-   "D": "=1y=-"
+   "A": "\\(x = 1,\\ y = -1\\)",
+   "B": "\\(x = 1,\\ y = i\\)",
+   "C": "\\(x = 1,\\ y = 0\\)",
+   "D": "\\(x = 1,\\ y = -i\\)"
   },
   "answer": "C",
   "answer_text": null,
@@ -643,10 +635,7 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "symbols",
-   "math",
-   "low_confidence",
-   "image_dropped_checked"
+   "reocr"
   ],
   "images": [],
   "in_site": true
@@ -690,12 +679,12 @@
   "paper": "Forest-Ranger-Mathematics-QP-22-2025",
   "q_no": 23,
   "context": null,
-  "question": "For the function defined by $f(2)=$sq1xy$",
+  "question": "For the function defined by \\(f(z)=\\sqrt{|xy|}\\)",
   "options": {
-   "A": "the Cauchy-Riemann equations are satisfied at z = 0, but (z) is not differentiable at z = 0",
+   "A": "the Cauchy-Riemann equations are satisfied at \\(z=0\\), but \\(f(z)\\) is not differentiable at \\(z=0\\)",
    "B": "the Cauchy-Riemann equations are not satisfied",
-   "C": "f(z) is differentiable at z = 0",
-   "D": "the Cauchy-Riemann equations are not satisfied at z = 0, but f(z) is differentiable at z=0"
+   "C": "\\(f(z)\\) is differentiable at \\(z=0\\)",
+   "D": "the Cauchy-Riemann equations are not satisfied at \\(z=0\\), but \\(f(z)\\) is differentiable at \\(z=0\\)"
   },
   "answer": "A",
   "answer_text": null,
@@ -709,8 +698,7 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "symbols",
-   "math"
+   "reocr"
   ],
   "images": [],
   "in_site": true
@@ -818,12 +806,12 @@
   "paper": "Forest-Ranger-Mathematics-QP-22-2025",
   "q_no": 27,
   "context": null,
-  "question": "The solution of the complex equation $e^{2}=-1 is",
+  "question": "The solution of the complex equation \\(e^{z}=-1\\) is",
   "options": {
-   "A": "z=2nπi",
-   "B": "z=nπi",
-   "C": "z=(2n+1)πi",
-   "D": "z=(n+1)π"
+   "A": "\\(z=2n\\pi i\\)",
+   "B": "\\(z=n\\pi i\\)",
+   "C": "\\(z=(2n+1)\\pi i\\)",
+   "D": "\\(z=(n+1)\\pi i\\)"
   },
   "answer": "C",
   "answer_text": null,
@@ -837,8 +825,7 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "symbols",
-   "math"
+   "reocr"
   ],
   "images": [],
   "in_site": true
@@ -882,12 +869,12 @@
   "paper": "Forest-Ranger-Mathematics-QP-22-2025",
   "q_no": 29,
   "context": null,
-  "question": "If p is a prime and k is a positive\ninteger, then $(pk) equals (here is\nthe Euler's phi function)",
+  "question": "If \\(p\\) is a prime and \\(k\\) is a positive integer, then \\(\\phi(p^{k})\\) equals (here \\(\\phi\\) is the Euler's phi function)",
   "options": {
-   "A": "pk",
-   "B": "(p-1)k",
-   "C": "1- P",
-   "D": "pk(1- p"
+   "A": "\\(p^{k}\\)",
+   "B": "\\((p-1)k\\)",
+   "C": "\\(1-\\frac{1}{p}\\)",
+   "D": "\\(p^{k}\\left(1-\\frac{1}{p}\\right)\\)"
   },
   "answer": "D",
   "answer_text": null,
@@ -901,7 +888,7 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "symbols"
+   "reocr"
   ],
   "images": [],
   "in_site": true
@@ -913,11 +900,11 @@
   "paper": "Forest-Ranger-Mathematics-QP-22-2025",
   "q_no": 30,
   "context": null,
-  "question": "The partial differential equation of\nthe relation z =ax+a^{2y^{2}+ b,\nwhere a and b are arbitrary\nconstants, is",
+  "question": "The partial differential equation of the relation \\(z=ax+a^{2}y^{2}+b\\), where \\(a\\) and \\(b\\) are arbitrary constants, is",
   "options": {
-   "A": "$p=2q^{y",
-   "B": "p{2}= 2qy",
-   "C": "q=2p{y",
+   "A": "\\(p=2q^{2}y\\)",
+   "B": "\\(p^{2}=2qy\\)",
+   "C": "\\(q=2p^{2}y\\)",
    "D": "None of the above"
   },
   "answer": "C",
@@ -932,8 +919,7 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "symbols",
-   "math"
+   "reocr"
   ],
   "images": [],
   "in_site": true
@@ -945,12 +931,12 @@
   "paper": "Forest-Ranger-Mathematics-QP-22-2025",
   "q_no": 31,
   "context": null,
-  "question": "The integrating factor of $y^{2dx+(1+xy)dy= 0 is",
+  "question": "The integrating factor of \\(y^{2}dx+(1+xy)dy=0\\) is",
   "options": {
-   "A": "ey",
-   "B": "ex",
-   "C": "exy",
-   "D": "e-xy"
+   "A": "\\(e^{y}\\)",
+   "B": "\\(e^{x}\\)",
+   "C": "\\(e^{xy}\\)",
+   "D": "\\(e^{-xy}\\)"
   },
   "answer": null,
   "answer_text": null,
@@ -964,12 +950,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "image_dropped_checked",
-   "symbols"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-Forest-Ranger-2025-Forest-Ranger-Mathematics-QP-22-2025/q031.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -1011,8 +994,13 @@
   "paper": "Forest-Ranger-Mathematics-QP-22-2025",
   "q_no": 33,
   "context": null,
-  "question": "The number of passwords with 4 characters, where the first two characters (from the left) are capital English alphabets and the last two characters are digits, with repetition is allowed, is ) 76700 67600\n57600 62500",
-  "options": {},
+  "question": "The number of passwords with 4 characters, where the first two characters (from the left) are capital English alphabets and the last two characters are digits, with repetition is allowed, is",
+  "options": {
+   "A": "76700",
+   "B": "67600",
+   "C": "57600",
+   "D": "62500"
+  },
   "answer": "B",
   "answer_text": null,
   "answer_note": null,
@@ -1025,11 +1013,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-Forest-Ranger-2025-Forest-Ranger-Mathematics-QP-22-2025/q033.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -1068,11 +1054,11 @@
   "paper": "Forest-Ranger-Mathematics-QP-22-2025",
   "q_no": 35,
   "context": null,
-  "question": "A particle moves along the curve $=(3-4t)+²2}+4t)}+(8t{233) where t denotes time. The magnitude of acceleration along the normal at time t = 2 is",
+  "question": "A particle moves along the curve \\(\\vec{r}=(t^{3}-4t)\\hat{i}+(t^{2}+4t)\\hat{j}+(8t^{2}-3t^{3})\\hat{k}\\) where t denotes time. The magnitude of acceleration along the normal at time t = 2 is",
   "options": {
    "A": "16",
-   "B": "2√7r",
-   "C": "73√sq",
+   "B": "\\(2\\sqrt{73}\\)",
+   "C": "\\(73\\sqrt{2}\\)",
    "D": "4"
   },
   "answer": "B",
@@ -1087,8 +1073,7 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "symbols",
-   "image_dropped_checked"
+   "reocr"
   ],
   "images": [],
   "in_site": true
@@ -1131,12 +1116,12 @@
   "paper": "Forest-Ranger-Mathematics-QP-22-2025",
   "q_no": 37,
   "context": null,
-  "question": "Which of the following is a subspace of the vector space R2(R)?",
+  "question": "Which of the following is a subspace of the vector space \\(\\mathbb{R}^{2}(\\mathbb{R})\\)?",
   "options": {
-   "A": "{(xy:x≥0y≥ 0}",
-   "B": "{(xy)5x-3y=1}",
-   "C": "${($y:x^{2}=4y{}",
-   "D": "{(xyx+3y=0}"
+   "A": "\\(\\{(x,y):x\\ge 0,\\ y\\ge 0\\}\\)",
+   "B": "\\(\\{(x,y):5x-3y=1\\}\\)",
+   "C": "\\(\\{(x,y):x^{2}=4y\\}\\)",
+   "D": "\\(\\{(x,y):x+3y=0\\}\\)"
   },
   "answer": "D",
   "answer_text": null,
@@ -1150,13 +1135,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "symbols",
-   "math",
-   "low_confidence"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-Forest-Ranger-2025-Forest-Ranger-Mathematics-QP-22-2025/q037.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -1513,11 +1494,11 @@
   "paper": "Forest-Ranger-Mathematics-QP-22-2025",
   "q_no": 49,
   "context": null,
-  "question": "The expression $a(a^{2}2)\nis an integer",
+  "question": "The expression\n\\(\\frac{a(a^{2}+2)}{3}\\)\nis an integer",
   "options": {
-   "A": "for some a, a≥7",
-   "B": "for some a, a≥1",
-   "C": "for all a ≥ 1",
+   "A": "for some \\(a\\), \\(a\\geq 7\\)",
+   "B": "for some \\(a\\), \\(a\\geq 1\\)",
+   "C": "for all \\(a\\geq 1\\)",
    "D": "None of the above"
   },
   "answer": "C",
@@ -1532,7 +1513,7 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "symbols"
+   "reocr"
   ],
   "images": [],
   "in_site": true
@@ -1573,12 +1554,12 @@
   "paper": "Forest-Ranger-Mathematics-QP-22-2025",
   "q_no": 51,
   "context": null,
-  "question": "Let f : R → R be the polynomial",
+  "question": "Let \\(f:\\mathbb{R}\\rightarrow\\mathbb{R}\\) be the polynomial\n\\(f(x)=\\prod_{k=0}^{4}(x-k)=x(x-1)(x-2)(x-3)(x-4)\\)\nOn the interval \\([0,4]\\), which one of the following statements is correct?",
   "options": {
-   "A": "$f(x)= ∏(x-k) $k=0 =x(-1)(x-2)(-3)(x-4) On the interval [0, 4], which one of the following statements is correct?",
-   "B": "There exists no real root of f (x).",
-   "C": "There exists at least one but not more than two real roots of f(x). distinct real roots of f'(x).",
-   "D": "There are at least five distinct real roots of f'(x)."
+   "A": "There exists no real root of \\(f'(x)\\).",
+   "B": "There exists at least one but not more than two real roots of \\(f'(x)\\).",
+   "C": "There exists exactly four distinct real roots of \\(f'(x)\\).",
+   "D": "There are at least five distinct real roots of \\(f'(x)\\)."
   },
   "answer": "C",
   "answer_text": null,
@@ -1592,8 +1573,7 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "symbols",
-   "math"
+   "reocr"
   ],
   "images": [],
   "in_site": true
@@ -1605,10 +1585,10 @@
   "paper": "Forest-Ranger-Mathematics-QP-22-2025",
   "q_no": 52,
   "context": null,
-  "question": "Maximize Z =x1}+x_{$ subject to $x 1}+x _{2≤4$ x1 ≤3 $x_{2 ≤3 $x 1$x_{2}≥ 00$\nWhich of the following is correct?",
+  "question": "Maximize \\(Z=x_{1}+x_{2}\\) subject to \\(x_{1}+x_{2}\\le 4\\), \\(x_{1}\\le 3\\), \\(x_{2}\\le 3\\), \\(x_{1},x_{2}\\ge 0\\). Which of the following is correct?",
   "options": {
-   "A": "Unique optimal solution at (3 1)",
-   "B": "Unique optimal solution at (ε T)",
+   "A": "Unique optimal solution at \\((3,1)\\)",
+   "B": "Unique optimal solution at \\((1,3)\\)",
    "C": "Infinite optimal solutions",
    "D": "Unbounded"
   },
@@ -1624,13 +1604,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "symbols",
-   "math",
-   "low_confidence"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-Forest-Ranger-2025-Forest-Ranger-Mathematics-QP-22-2025/q052.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -1729,12 +1705,12 @@
   "paper": "Forest-Ranger-Mathematics-QP-22-2025",
   "q_no": 56,
   "context": null,
-  "question": "Suppose X has the probability density function $fx(x)= cx^{3, 0<x<2 0 , otherwise where c is some constant. Then P <x<1=",
+  "question": "Suppose \\(X\\) has the probability density function\n\\(f_{X}(x)=cx^{3}\\), \\(0<x<2\\)\n\\(f_{X}(x)=0\\), otherwise\nwhere \\(c\\) is some constant. Then \\(P\\left(\\frac{1}{4}<X<1\\right)=\\)",
   "options": {
    "A": "252/4097",
    "B": "255/4096",
    "C": "2554/4095",
-   "D": "1/5"
+   "D": "\\(\\frac{1}{5}\\)"
   },
   "answer": "B",
   "answer_text": null,
@@ -1748,8 +1724,7 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "symbols",
-   "math"
+   "reocr"
   ],
   "images": [],
   "in_site": true
@@ -1946,12 +1921,12 @@
   "paper": "Forest-Ranger-Mathematics-QP-22-2025",
   "q_no": 63,
   "context": null,
-  "question": "In R³3, consider the vectors ν1 =(1,t 1),ν2=(t, 1,1),ν3=(1,1, t) These vectors form a basis of R3",
+  "question": "In \\(\\mathbb{R}^{3}\\), consider the vectors \\(v_{1}=(1, t, 1)\\), \\(v_{2}=(t, 1, 1)\\), \\(v_{3}=(1, 1, t)\\). These vectors form a basis of \\(\\mathbb{R}^{3}\\)",
   "options": {
-   "A": "for all t R",
-   "B": "for all t R except t = 1",
-   "C": "for all t R except t = -2",
-   "D": "for all t R except t = -1 and t= -2 1 $\\sqrt3}$ Then z50 equals"
+   "A": "for all \\(t \\in \\mathbb{R}\\)",
+   "B": "for all \\(t \\in \\mathbb{R}\\) except \\(t = 1\\)",
+   "C": "for all \\(t \\in \\mathbb{R}\\) except \\(t = -2\\)",
+   "D": "for all \\(t \\in \\mathbb{R}\\) except \\(t = -1\\) and \\(t = -2\\)"
   },
   "answer": "D",
   "answer_text": null,
@@ -1965,8 +1940,7 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "symbols",
-   "image_dropped_checked"
+   "reocr"
   ],
   "images": [],
   "in_site": true
@@ -1978,12 +1952,12 @@
   "paper": "Forest-Ranger-Mathematics-QP-22-2025",
   "q_no": 64,
   "context": null,
-  "question": "Let z = — +i 2 2 1 $\\sqrt3}$",
+  "question": "Let \\(z = -\\frac{1}{2} + i\\frac{\\sqrt{3}}{2}\\). Then \\(z^{50}\\) equals",
   "options": {
-   "A": "+i 50 2 50 2 1 $\\sqrt3 }$",
-   "B": "50 50 2 2 1 $\\sqrt3}$",
-   "C": "+i 2 2 1 $\\sqrt3 }$",
-   "D": "2 2"
+   "A": "\\(-\\frac{1}{2^{50}}+i\\frac{\\sqrt{3}}{2^{50}}\\)",
+   "B": "\\(-\\frac{1}{2^{50}}-i\\frac{\\sqrt{3}}{2^{50}}\\)",
+   "C": "\\(-\\frac{1}{2}+i\\frac{\\sqrt{3}}{2}\\)",
+   "D": "\\(-\\frac{1}{2}-i\\frac{\\sqrt{3}}{2}\\)"
   },
   "answer": "D",
   "answer_text": null,
@@ -1997,8 +1971,7 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "symbols",
-   "image_dropped_checked"
+   "reocr"
   ],
   "images": [],
   "in_site": true
@@ -2093,10 +2066,12 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "symbols",
-   "image_dropped_checked"
+   "image_dropped_checked",
+   "symbols"
   ],
-  "images": [],
+  "images": [
+   "images/APSC-Forest-Ranger-2025-Forest-Ranger-Mathematics-QP-22-2025/q068.webp"
+  ],
   "in_site": true
  },
  {
@@ -2106,12 +2081,12 @@
   "paper": "Forest-Ranger-Mathematics-QP-22-2025",
   "q_no": 69,
   "context": null,
-  "question": "Let n be a non-negative integer and define In = π/ sinn θdθ Jo The ratio In equals $I_n +2$",
+  "question": "Let \\(n\\) be a non-negative integer and define \\(I_{n} = \\int_{0}^{\\pi/2} \\sin^{n}\\theta \\, d\\theta\\). The ratio \\(\\frac{I_{n}}{I_{n+2}}\\) equals",
   "options": {
-   "A": "n n+2",
-   "B": "n+2 n+1",
-   "C": "n+1 n+2 (D)",
-   "D": "n+2 n"
+   "A": "\\(\\frac{n}{n+2}\\)",
+   "B": "\\(\\frac{n+2}{n+1}\\)",
+   "C": "\\(\\frac{n+1}{n+2}\\)",
+   "D": "\\(\\frac{n+2}{n}\\)"
   },
   "answer": "B",
   "answer_text": null,
@@ -2125,10 +2100,7 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "symbols",
-   "math",
-   "low_confidence",
-   "image_dropped_checked"
+   "reocr"
   ],
   "images": [],
   "in_site": true
@@ -2198,12 +2170,12 @@
   "paper": "Forest-Ranger-Mathematics-QP-22-2025",
   "q_no": 72,
   "context": null,
-  "question": "The double integral $\\${(x{dy where D is the annular region between the circles x^²2 + y{2 = 1 and x2 + y^{2 = 4 in the first quadrant, in polar coordinates becomes",
+  "question": "The double integral \\(\\iint_{D}(x^{2}+y^{2})\\,dx\\,dy\\) where D is the annular region between the circles \\(x^{2}+y^{2}=1\\) and \\(x^{2}+y^{2}=4\\) in the first quadrant, in polar coordinates becomes",
   "options": {
-   "A": "π/2 $^}$ r3 dr dθ Jo",
-   "B": "π/2 2 $r^2}dr dθ Jo 1",
-   "C": "π/ 2 rdr dθ Jo 1",
-   "D": "π/ ^2 r4 dr dθ Jo 1"
+   "A": "\\(\\int_{0}^{\\pi/2}\\int_{1}^{2} r^{3}\\,dr\\,d\\theta\\)",
+   "B": "\\(\\int_{0}^{\\pi/2}\\int_{1}^{2} r^{2}\\,dr\\,d\\theta\\)",
+   "C": "\\(\\int_{0}^{\\pi/2}\\int_{1}^{2} r\\,dr\\,d\\theta\\)",
+   "D": "\\(\\int_{0}^{\\pi/4}\\int_{1}^{2} r^{4}\\,dr\\,d\\theta\\)"
   },
   "answer": "A",
   "answer_text": null,
@@ -2217,8 +2189,7 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "symbols",
-   "image_dropped_checked"
+   "reocr"
   ],
   "images": [],
   "in_site": true
@@ -2386,12 +2357,12 @@
   "paper": "Forest-Ranger-Mathematics-QP-22-2025",
   "q_no": 78,
   "context": null,
-  "question": "For the conic ax^{}+2hxy+by^{2+2gx+2fy+c=0 the line lx + my+ n = 0 is tangent if and only if",
+  "question": "For the conic \\(ax^{2}+2hxy+by^{2}+2gx+2fy+c=0\\) the line \\(lx+my+n=0\\) is tangent if and only if",
   "options": {
-   "A": "l²2}+2hlm+bm^{2}= 0",
-   "B": "l+m+=0",
-   "C": "0 =u +u +1 ()",
-   "D": "(2bln-2flm+2gm^²-2hmn)² = 4(am^²2}+bl²2 -2hlm) $×(bn^²2} +cm^{2}-2fmn)"
+   "A": "\\(al^{2}+2hlm+bm^{2}=0\\)",
+   "B": "\\(l+m+n=0\\)",
+   "C": "\\(gl+fm+cn=0\\)",
+   "D": "\\((2bln-2flm+2gm^{2}-2hmn)^{2}=4(am^{2}+bl^{2}-2hlm)\\times(bn^{2}+cm^{2}-2fmn)\\)"
   },
   "answer": "D",
   "answer_text": null,
@@ -2405,10 +2376,7 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "symbols",
-   "math",
-   "low_confidence",
-   "image_dropped_checked"
+   "reocr"
   ],
   "images": [],
   "in_site": true
@@ -2420,12 +2388,12 @@
   "paper": "Forest-Ranger-Mathematics-QP-22-2025",
   "q_no": 79,
   "context": null,
-  "question": "Let G be a group and let x, ye G satisfyx5 = e,$y^{}= e, xy=yx $and x≠e, y≠e. The order of xy is",
+  "question": "Let \\(G\\) be a group and let \\(x, y\\in G\\) satisfy \\(x^{5}=e\\), \\(y^{3}=e\\), \\(xy=yx\\) and \\(x\\neq e\\), \\(y\\neq e\\). The order of \\(xy\\) is (\\(e\\) being the identity element of \\(G\\))",
   "options": {
-   "A": "e being the identity element of G)",
-   "B": "15",
-   "C": "1",
-   "D": "5 a divisor of 15 but not 15 itself ne ∂u = 0 for x > 0 with"
+   "A": "15",
+   "B": "1",
+   "C": "5",
+   "D": "a divisor of 15 but not 15 itself"
   },
   "answer": "A",
   "answer_text": null,
@@ -2439,8 +2407,7 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "symbols",
-   "math"
+   "reocr"
   ],
   "images": [],
   "in_site": true
@@ -2452,12 +2419,12 @@
   "paper": "Forest-Ranger-Mathematics-QP-22-2025",
   "q_no": 80,
   "context": null,
-  "question": "Given x +y he ∂x u(1, y)= y{2. The solution is",
+  "question": "Given \\(x\\frac{\\partial u}{\\partial x}+y\\frac{\\partial u}{\\partial y}=0\\) for \\(x>0\\) with \\(u(1,y)=y^{2}\\). The solution is",
   "options": {
-   "A": "$u(xy=y^{$",
-   "B": "$u(xy=y^{2}x^{2$",
-   "C": "$u(x,y)=x^{2y^{}$",
-   "D": "u(xy)=y/x"
+   "A": "\\(u(x,y)=y^{2}\\)",
+   "B": "\\(u(x,y)=\\frac{y^{2}}{x^{2}}\\)",
+   "C": "\\(u(x,y)=x^{2}y^{2}\\)",
+   "D": "\\(u(x,y)=\\frac{y}{x}\\)"
   },
   "answer": "B",
   "answer_text": null,
@@ -2471,10 +2438,7 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "symbols",
-   "math",
-   "low_confidence",
-   "image_dropped_checked"
+   "reocr"
   ],
   "images": [],
   "in_site": true
@@ -2486,12 +2450,12 @@
   "paper": "Forest-Ranger-Mathematics-QP-22-2025",
   "q_no": 81,
   "context": null,
-  "question": "Let $u(xy}=x^{ }+2x^{3y^{2}+3xy^4$ Then x ∂u ∂u ∂x he equals",
+  "question": "Let \\(u(x,y)=x^{5}+2x^{3}y^{2}+3xy^{4}\\). Then \\(x\\frac{\\partial u}{\\partial x}+y\\frac{\\partial u}{\\partial y}\\) equals",
   "options": {
-   "A": "2u",
-   "B": "3u",
-   "C": ". 30u",
-   "D": "5u"
+   "A": "\\(2u\\)",
+   "B": "\\(3u\\)",
+   "C": "\\(30u\\)",
+   "D": "\\(5u\\)"
   },
   "answer": "D",
   "answer_text": null,
@@ -2505,10 +2469,7 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "symbols",
-   "math",
-   "low_confidence",
-   "image_dropped_checked"
+   "reocr"
   ],
   "images": [],
   "in_site": true
@@ -2520,12 +2481,12 @@
   "paper": "Forest-Ranger-Mathematics-QP-22-2025",
   "q_no": 82,
   "context": null,
-  "question": "Which statement is always true for a finite simple undirected graph G?",
+  "question": "Which statement is always true for a finite simple undirected graph \\(G\\)?\n\nHere, \\(|V(G)|\\) and \\(|E(G)|\\) denote the number of vertices and edges respectively.",
   "options": {
-   "A": "The sum of degrees equals |E(G)",
-   "B": "The maximum degree is at most |E(G)|",
-   "C": "The sum of degrees equals |V(G)|·|E(G)|",
-   "D": "The number of odd degree vertices is even. Here, |V(G)| and |E(G)| denote the number of vertices and edges respectively."
+   "A": "The sum of degrees equals \\(|E(G)|\\)",
+   "B": "The maximum degree is at most \\(|E(G)|\\)",
+   "C": "The sum of degrees equals \\(|V(G)|\\cdot|E(G)|\\)",
+   "D": "The number of odd degree vertices is even"
   },
   "answer": "D",
   "answer_text": null,
@@ -2538,10 +2499,10 @@
   "subject": "",
   "topic": "",
   "subtopic": "",
-  "flags": [],
-  "images": [
-   "images/APSC-Forest-Ranger-2025-Forest-Ranger-Mathematics-QP-22-2025/q082.webp"
+  "flags": [
+   "reocr"
   ],
+  "images": [],
   "in_site": true
  },
  {
@@ -2580,12 +2541,12 @@
   "paper": "Forest-Ranger-Mathematics-QP-22-2025",
   "q_no": 84,
   "context": null,
-  "question": "For a rigid body of mass M with centroid G, the moment of inertia about an axis through a point O(Io) parallel to the centroidal axis is\n(A)I0=IG",
+  "question": "For a rigid body of mass \\(M\\) with centroid \\(G\\), the moment of inertia about an axis through a point \\(O\\) (\\(I_{0}\\)) parallel to the centroidal axis is\n\n(Here, \\(I_{G}\\) is the moment of inertia about the parallel axis passing through the centroid. \\(M\\) is the total mass of the rigid body and \\(d\\) is the perpendicular distance between two parallel axes)",
   "options": {
-   "A": "I0 =IG -Md^{2",
-   "B": "I0 = $Md^{2",
-   "C": "I0 = IG + Md^{2",
-   "D": "Here, Ig is the moment of inertia about the parallel axis passing through the centroid. M is the total mass of the rigid body and d is the perpendicular distance between two parallel axes)"
+   "A": "\\(I_{0}=I_{G}\\)",
+   "B": "\\(I_{0}=I_{G}-Md^{2}\\)",
+   "C": "\\(I_{0}=Md^{2}\\)",
+   "D": "\\(I_{0}=I_{G}+Md^{2}\\)"
   },
   "answer": "D",
   "answer_text": null,
@@ -2599,13 +2560,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "symbols",
-   "possibly_merged",
-   "math"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-Forest-Ranger-2025-Forest-Ranger-Mathematics-QP-22-2025/q084.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -2615,12 +2572,12 @@
   "paper": "Forest-Ranger-Mathematics-QP-22-2025",
   "q_no": 85,
   "context": null,
-  "question": "For a plane lamina symmetric about both x- and yaxes through its centroid, which statement is true?\n(A) Ixy}= 0$",
+  "question": "For a plane lamina symmetric about both \\(x\\)- and \\(y\\)-axes through its centroid, which statement is true?\n(Here, \\(I_{x}\\) and \\(I_{y}\\) are the moments of inertia about x-axis and y-axis respectively and \\(I_{xy}\\) is the product of inertia with respect to the x and y axes)",
   "options": {
-   "A": "I = 0Iy= 0",
-   "B": "I = y = Ixy",
-   "C": "Ixy=I +Iy",
-   "D": "Here, Ix and Iy are the moments of inertia about x-axis and y-axis respectively and Ixy is the product of inertia with respect to the x and y axes)"
+   "A": "\\(I_{xy}=0\\)",
+   "B": "\\(I_{x}=0\\), \\(I_{y}=0\\)",
+   "C": "\\(I_{x}=I_{y}=I_{xy}\\)",
+   "D": "\\(I_{xy}=I_{x}+I_{y}\\)"
   },
   "answer": "A",
   "answer_text": null,
@@ -2634,8 +2591,7 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "symbols",
-   "math"
+   "reocr"
   ],
   "images": [],
   "in_site": true
@@ -2679,8 +2635,13 @@
   "paper": "Forest-Ranger-Mathematics-QP-22-2025",
   "q_no": 87,
   "context": null,
-  "question": "The solution of the initial value problem $d^{2y$ -4 dy +5y= 0y(0) =2y'(0) = 1 $dx^}$ dx is )y=e2x(2cos+3sinx) (y=2cosx+3sinx )y=e2x(2cosx-3sinx) ()y=e^(2cos-3sinx)",
-  "options": {},
+  "question": "The solution of the initial value problem \\(\\frac{d^{2}y}{dx^{2}}-4\\frac{dy}{dx}+5y=0,\\ y(0)=2,\\ y'(0)=1\\) is",
+  "options": {
+   "A": "\\(y=e^{2x}(2\\cos x+3\\sin x)\\)",
+   "B": "\\(y=2\\cos x+3\\sin x\\)",
+   "C": "\\(y=e^{2x}(2\\cos x-3\\sin x)\\)",
+   "D": "\\(y=e^{x}(2\\cos x-3\\sin x)\\)"
+  },
   "answer": "C",
   "answer_text": null,
   "answer_note": null,
@@ -2693,13 +2654,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete",
-   "symbols",
-   "math"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-Forest-Ranger-2025-Forest-Ranger-Mathematics-QP-22-2025/q087.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -2709,12 +2666,12 @@
   "paper": "Forest-Ranger-Mathematics-QP-22-2025",
   "q_no": 88,
   "context": null,
-  "question": "The general solution of $d^{y$ +3 dy +2y=e-x $dx^{}$ xp is 1 xe-x",
+  "question": "The general solution of \\(\\frac{d^{2}y}{dx^{2}}+3\\frac{dy}{dx}+2y=e^{-x}\\) is",
   "options": {
-   "A": "y=ce-x+c2e-2x +",
-   "B": "x_+xz2+_=(8)",
-   "C": "_+z2+_=(",
-   "D": "y= cco +C2 sin +e -2x"
+   "A": "\\(y=c_{1}e^{-x}+c_{2}e^{-2x}+\\frac{1}{2}xe^{-x}\\)",
+   "B": "\\(y=c_{1}e^{-x}+c_{2}e^{-2x}+xe^{-x}\\)",
+   "C": "\\(y=c_{1}e^{-x}+c_{2}e^{-2x}+e^{-x}\\)",
+   "D": "\\(y=c_{1}\\cos x+c_{2}\\sin x+xe^{-2x}\\)"
   },
   "answer": "B",
   "answer_text": null,
@@ -2728,10 +2685,7 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "symbols",
-   "math",
-   "low_confidence",
-   "image_dropped_checked"
+   "reocr"
   ],
   "images": [],
   "in_site": true
@@ -2743,12 +2697,12 @@
   "paper": "Forest-Ranger-Mathematics-QP-22-2025",
   "q_no": 89,
   "context": null,
-  "question": "For x > 0, the general solution of $x^2 $d^{$ -3x dy +4y=0 $dx^{2}$ xp is",
+  "question": "For \\(x>0\\), the general solution of \\(x^{2}\\frac{d^{2}y}{dx^{2}}-3x\\frac{dy}{dx}+4y=0\\) is",
   "options": {
-   "A": "$y}=$1x^{2}+c_2e-x",
-   "B": "y=1$cos(x^{2)+c2sin(x^2)",
-   "C": "y=e{+c_2e-2x",
-   "D": "y=1x^{2}+c_2^{2$oe"
+   "A": "\\(y=c_{1}x^{2}+c_{2}e^{-x}\\)",
+   "B": "\\(y=c_{1}\\cos(x^{2})+c_{2}\\sin(x^{2})\\)",
+   "C": "\\(y=c_{1}e^{2x}+c_{2}e^{-2x}\\)",
+   "D": "\\(y=c_{1}x^{2}+c_{2}x^{2}\\log_{e}x\\)"
   },
   "answer": "D",
   "answer_text": null,
@@ -2762,10 +2716,7 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "symbols",
-   "math",
-   "low_confidence",
-   "image_dropped_checked"
+   "reocr"
   ],
   "images": [],
   "in_site": true
@@ -2777,12 +2728,12 @@
   "paper": "Forest-Ranger-Mathematics-QP-22-2025",
   "q_no": 90,
   "context": null,
-  "question": "For an incompressible fluid with velocity field u(x, y z, t), whioh equation holds? $(A) $.=$",
+  "question": "For an incompressible fluid with velocity field \\(\\vec{v}(x,y,z,t)\\), which equation holds?\n(Here, \\(\\rho\\) is the fluid density and \\(\\vec{\\nabla}\\equiv\\hat{i}\\frac{\\partial}{\\partial x}+\\hat{j}\\frac{\\partial}{\\partial y}+\\hat{k}\\frac{\\partial}{\\partial z}\\))",
   "options": {
-   "A": "$\\=0$",
-   "B": "$.y=0$",
-   "C": "de +ρ\\)=$ 2e",
-   "D": "Here, ρ is the fluid density and $\\= $ e ∂ +k ∂ xe he ze"
+   "A": "\\(\\vec{\\nabla}\\cdot\\vec{v}=\\rho\\)",
+   "B": "\\(\\vec{\\nabla}\\times\\vec{v}=0\\)",
+   "C": "\\(\\vec{\\nabla}\\cdot\\vec{v}=0\\)",
+   "D": "\\(\\frac{\\partial\\rho}{\\partial t}+\\vec{\\nabla}\\cdot(\\rho\\vec{v})=\\rho\\)"
   },
   "answer": "C",
   "answer_text": null,
@@ -2796,10 +2747,7 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "symbols",
-   "math",
-   "low_confidence",
-   "image_dropped_checked"
+   "reocr"
   ],
   "images": [],
   "in_site": true
@@ -2811,12 +2759,12 @@
   "paper": "Forest-Ranger-Mathematics-QP-22-2025",
   "q_no": 91,
   "context": null,
-  "question": "The equation of a right circular cone, whose vertex is origin and axis is Z-axis and semiverticle angle α, is",
+  "question": "The equation of a right circular cone, whose vertex is origin and axis is Z-axis and semiverticle angle \\(\\alpha\\), is",
   "options": {
-   "A": "$x^{2}=(y{2}2z^{2)tan^{}α$",
-   "B": "$x^{2}+2z^{2}=$y^{2}tan^{2α$",
-   "C": "$y^{2}+z^{2}=^{2 tan^{2α$",
-   "D": "$x^{2}$y^{2}=2z^{2 tan^{α$"
+   "A": "\\(x^{2}=(y^{2}+z^{2})\\tan^{2}\\alpha\\)",
+   "B": "\\(x^{2}+z^{2}=y^{2}\\tan^{2}\\alpha\\)",
+   "C": "\\(y^{2}+z^{2}=x^{2}\\tan^{2}\\alpha\\)",
+   "D": "\\(x^{2}+y^{2}=z^{2}\\tan^{2}\\alpha\\)"
   },
   "answer": "D",
   "answer_text": null,
@@ -2830,10 +2778,7 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "symbols",
-   "math",
-   "low_confidence",
-   "image_dropped_checked"
+   "reocr"
   ],
   "images": [],
   "in_site": true
@@ -2876,12 +2821,12 @@
   "paper": "Forest-Ranger-Mathematics-QP-22-2025",
   "q_no": 93,
   "context": null,
-  "question": "The solution of p2 + q{2 = 1 is",
+  "question": "The solution of \\(p^{2}+q^{2}=1\\) is",
   "options": {
-   "A": "z=ax+√1-a^{2y+c",
-   "B": "z=ax^{2}+by^{2$",
-   "C": "$)z=ax^{2}+$√1-a^{2y^{2}+c$",
-   "D": "z=axy+bx^{"
+   "A": "\\(z=ax+\\sqrt{1-a^{2}}\\,y+c\\)",
+   "B": "\\(z=ax^{2}+by^{2}\\)",
+   "C": "\\(z=ax^{2}+\\sqrt{1-a^{2}}\\,y^{2}+c\\)",
+   "D": "\\(z=axy+bx^{2}\\)"
   },
   "answer": "A",
   "answer_text": null,
@@ -2895,13 +2840,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "symbols",
-   "math",
-   "low_confidence"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-Forest-Ranger-2025-Forest-Ranger-Mathematics-QP-22-2025/q093.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -2911,8 +2852,13 @@
   "paper": "Forest-Ranger-Mathematics-QP-22-2025",
   "q_no": 94,
   "context": null,
-  "question": "The angle between the surfaces $x^{2}+$y^{2}+2z{2}=9$anz=^{2}-y^{2}-3$ at the point (2 - 1, 2) is _0 (v) 8\n0 1 $\\sqt 21$ )cos-1(\\s _o() 8 (3\\sqt21}$",
-  "options": {},
+  "question": "The angle between the surfaces \\(x^{2}+y^{2}+z^{2}=9\\) and \\(z=x^{2}-y^{2}-3\\) at the point \\((2,-1,2)\\) is",
+  "options": {
+   "A": "\\(\\cos^{-1}\\left(\\frac{8}{3}\\right)\\)",
+   "B": "\\(\\cos^{-1}\\left(\\frac{1}{\\sqrt{21}}\\right)\\)",
+   "C": "\\(\\cos^{-1}(\\sqrt{2})\\)",
+   "D": "\\(\\cos^{-1}\\left(\\frac{8}{3\\sqrt{21}}\\right)\\)"
+  },
   "answer": "D",
   "answer_text": null,
   "answer_note": null,
@@ -2925,13 +2871,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete",
-   "symbols",
-   "math"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-Forest-Ranger-2025-Forest-Ranger-Mathematics-QP-22-2025/q094.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -2941,12 +2883,12 @@
   "paper": "Forest-Ranger-Mathematics-QP-22-2025",
   "q_no": 95,
   "context": null,
-  "question": "The trace of the matrix AB, where 1 3 A= 2 -1 and B= 0 1 4 2 is\n(A) 5 : (10 ) 7 )2",
+  "question": "The trace of the matrix \\(AB\\), where \\(A=\\begin{pmatrix}1&3\\\\2&-1\\\\0&1\\end{pmatrix}\\) and \\(B=\\begin{pmatrix}2&1&-3\\\\1&4&2\\end{pmatrix}\\) is",
   "options": {
-   "A": "96. If u=log $x^{2^2}$ x+y then x ∂u ∂u +y equals ∂x he",
-   "B": "-1",
-   "C": "0",
-   "D": "x+y )1"
+   "A": "5",
+   "B": "10",
+   "C": "7",
+   "D": "2"
   },
   "answer": "A",
   "answer_text": null,
@@ -2960,8 +2902,7 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "symbols",
-   "math"
+   "reocr"
   ],
   "images": [],
   "in_site": true
@@ -3005,8 +2946,13 @@
   "paper": "Forest-Ranger-Mathematics-QP-22-2025",
   "q_no": 98,
   "context": null,
-  "question": "For what value of λ, the equation $x^{2}+λxy-2y^{2}+3y-1=0 represents a pair of straight lines?\nA)λ=3 λ=±4 λ =±1 λ=±2",
-  "options": {},
+  "question": "For what value of \\(\\lambda\\), the equation \\(x^{2}+\\lambda xy-2y^{2}+3y-1=0\\) represents a pair of straight lines?",
+  "options": {
+   "A": "\\(\\lambda=3\\)",
+   "B": "\\(\\lambda=\\pm 4\\)",
+   "C": "\\(\\lambda=\\pm 1\\)",
+   "D": "\\(\\lambda=\\pm 2\\)"
+  },
   "answer": "C",
   "answer_text": null,
   "answer_note": null,
@@ -3019,13 +2965,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete",
-   "symbols",
-   "math"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-Forest-Ranger-2025-Forest-Ranger-Mathematics-QP-22-2025/q098.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -3067,12 +3009,12 @@
   "paper": "Forest-Ranger-Mathematics-QP-22-2025",
   "q_no": 100,
   "context": null,
-  "question": "The least distance of the point (2, - 1, 3) from the sphere $x^{2}+y^{2}+z^{2}-2x-2y-4z+2=0 is",
+  "question": "The least distance of the point \\((2, -1, 3)\\) from the sphere \\(x^{2}+y^{2}+z^{2}-2x-2y-4z+2=0\\) is",
   "options": {
-   "A": "√sq-6",
-   "B": "$\\sqrt6}$ )\\sqr$",
-   "C": "*",
-   "D": "16 26T-425×4"
+   "A": "\\(\\sqrt{6}-2\\)",
+   "B": "\\(\\sqrt{6}-3\\)",
+   "C": "\\(\\sqrt{6}\\)",
+   "D": "\\(\\sqrt{6}+3\\)"
   },
   "answer": "A",
   "answer_text": null,
@@ -3086,10 +3028,7 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "symbols",
-   "math",
-   "low_confidence",
-   "image_dropped_checked"
+   "reocr"
   ],
   "images": [],
   "in_site": true

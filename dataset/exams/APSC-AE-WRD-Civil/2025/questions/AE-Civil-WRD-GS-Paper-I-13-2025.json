@@ -1513,7 +1513,7 @@
   "paper": "AE-Civil-WRD-GS-Paper-I-13-2025",
   "q_no": 52,
   "context": null,
-  "question": "If +- 1 =-2, then find the value of x $x$ 1 +",
+  "question": "If \\(x+\\frac{1}{x}=-2\\), then find the value of \\(x^{5}+\\frac{1}{x^{5}}\\).",
   "options": {
    "A": "4",
    "B": "2",
@@ -1532,8 +1532,7 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "symbols",
-   "math"
+   "reocr"
   ],
   "images": [],
   "in_site": true
@@ -1635,8 +1634,13 @@
   "paper": "AE-Civil-WRD-GS-Paper-I-13-2025",
   "q_no": 56,
   "context": null,
-  "question": "If a and b are the roots of the equation x{ -5x+9=0, then find the value of a³3 +b³3.\n(A) -10 10 ) -20 20",
-  "options": {},
+  "question": "If \\(a\\) and \\(b\\) are the roots of the equation \\(x^{2}-5x+9=0\\), then find the value of \\(a^{3}+b^{3}\\).",
+  "options": {
+   "A": "-10",
+   "B": "10",
+   "C": "-20",
+   "D": "20"
+  },
   "answer": "A",
   "answer_text": null,
   "answer_note": null,
@@ -1649,13 +1653,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete",
-   "symbols",
-   "math"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-AE-WRD-Civil-2025-AE-Civil-WRD-GS-Paper-I-13-2025/q056.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -1694,12 +1694,12 @@
   "paper": "AE-Civil-WRD-GS-Paper-I-13-2025",
   "q_no": 58,
   "context": null,
-  "question": "Let A and B be the endpoints of the longest diagonal of a unit cube. What is the length of the shortest path from A to B along the surface?",
+  "question": "Let \\(A\\) and \\(B\\) be the endpoints of the longest diagonal of a unit cube. What is the length of the shortest path from \\(A\\) to \\(B\\) along the surface?",
   "options": {
-   "A": "1+√\\sqrt{2}$",
-   "B": "\\sqrt3 }$",
+   "A": "\\(1+\\sqrt{2}\\)",
+   "B": "\\(\\sqrt{3}\\)",
    "C": "1",
-   "D": "\\sqrt5}$"
+   "D": "\\(\\sqrt{5}\\)"
   },
   "answer": "D",
   "answer_text": null,
@@ -1713,12 +1713,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "symbols",
-   "math"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-AE-WRD-Civil-2025-AE-Civil-WRD-GS-Paper-I-13-2025/q058.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -2022,8 +2019,13 @@
   "paper": "AE-Civil-WRD-GS-Paper-I-13-2025",
   "q_no": 69,
   "context": null,
-  "question": "If ab + bc + ca = 0, then what is the value of 1 1 1 + ? $a^{bc $b^2}$ -ca -ab 0 (v) B1 ) 3\n(D)a+b+c",
-  "options": {},
+  "question": "If \\(ab+bc+ca=0\\), then what is the value of \\(\\frac{1}{a^{2}-bc}+\\frac{1}{b^{2}-ca}+\\frac{1}{c^{2}-ab}\\)?",
+  "options": {
+   "A": "0",
+   "B": "1",
+   "C": "3",
+   "D": "\\(a+b+c\\)"
+  },
   "answer": "A",
   "answer_text": null,
   "answer_note": null,
@@ -2036,13 +2038,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete",
-   "symbols",
-   "math"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-AE-WRD-Civil-2025-AE-Civil-WRD-GS-Paper-I-13-2025/q069.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -2081,8 +2079,13 @@
   "paper": "AE-Civil-WRD-GS-Paper-I-13-2025",
   "q_no": 71,
   "context": null,
-  "question": "In a kilometre race, A beats B by 100 m and B beats C by 150 m. In the same race, by how many metres does A beat C?\n) 225 m (B) 235 m 240 m 250 m",
-  "options": {},
+  "question": "In a kilometre race, \\(A\\) beats \\(B\\) by 100 m and \\(B\\) beats \\(C\\) by 150 m. In the same race, by how many metres does \\(A\\) beat \\(C\\)?",
+  "options": {
+   "A": "225 m",
+   "B": "235 m",
+   "C": "240 m",
+   "D": "250 m"
+  },
   "answer": "B",
   "answer_text": null,
   "answer_note": null,
@@ -2095,11 +2098,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-AE-WRD-Civil-2025-AE-Civil-WRD-GS-Paper-I-13-2025/q071.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -2258,8 +2259,13 @@
   "paper": "AE-Civil-WRD-GS-Paper-I-13-2025",
   "q_no": 77,
   "context": null,
-  "question": "Two parallel chords of length 24 cm and 10 cm of a circle situated on the same side of the centre are separated by a distance of 7 cm. What is the diameter of the circle?\n(A) 13 cm (B) 16 cm 26 cm ()8 cm",
-  "options": {},
+  "question": "Two parallel chords of length 24 cm and 10 cm of a circle situated on the same side of the centre are separated by a distance of 7 cm. What is the diameter of the circle?",
+  "options": {
+   "A": "13 cm",
+   "B": "16 cm",
+   "C": "26 cm",
+   "D": "8 cm"
+  },
   "answer": "C",
   "answer_text": null,
   "answer_note": null,
@@ -2272,11 +2278,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-AE-WRD-Civil-2025-AE-Civil-WRD-GS-Paper-I-13-2025/q077.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {

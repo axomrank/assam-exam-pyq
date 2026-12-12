@@ -70,12 +70,12 @@
   "paper": "ARO-MATHS-252022",
   "q_no": 3,
   "context": null,
-  "question": "Prove that the circles x2 + y2 +2ax +c2 = 0 and x2 + y2 + 2by +c2 = 0 touch each other if",
+  "question": "Prove that the circles\n\\(x^{2}+y^{2}+2ax+c^{2}=0\\)\nand\n\\(x^{2}+y^{2}+2by+c^{2}=0\\)\n\ntouch each other if",
   "options": {
-   "A": "α2 }+b{2}= c2$",
-   "B": "α2 + b2 +c2 = 0 1 1 1",
-   "C": "$aα + b2 = c2 1 1 1",
-   "D": "92 + $b2}$ + =0"
+   "A": "\\(a^{2}+b^{2}=c^{2}\\)",
+   "B": "\\(a^{2}+b^{2}+c^{2}=0\\)",
+   "C": "\\(\\frac{1}{a^{2}}+\\frac{1}{b^{2}}=\\frac{1}{c^{2}}\\)",
+   "D": "\\(\\frac{1}{a^{2}}+\\frac{1}{b^{2}}+\\frac{1}{c^{2}}=0\\)"
   },
   "answer": "C",
   "answer_text": null,
@@ -89,13 +89,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "symbols",
-   "math",
-   "low_confidence"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-Assistant-Research-Officer-2022-ARO-MATHS-252022/q003.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -139,12 +135,12 @@
   "paper": "ARO-MATHS-252022",
   "q_no": 5,
   "context": null,
-  "question": "The condition that the line lx + my + n = 0 may touch the ellipse $x}$ y2 92 + $b2}$ = 1 is",
+  "question": "The condition that the line \\(lx+my+n=0\\) may touch the ellipse\n\\(\\frac{x^{2}}{a^{2}}+\\frac{y^{2}}{b^{2}}=1\\)\nis",
   "options": {
-   "A": "α22 +b²22 = n2 92 b{",
-   "B": "l2 + $m^2}$",
-   "C": "α212 + b2m2 + n2 = 0",
-   "D": "(a212 + b2m2)n2 = 1"
+   "A": "\\(a^{2}l^{2}+b^{2}m^{2}=n^{2}\\)",
+   "B": "\\(\\frac{a^{2}}{l^{2}}+\\frac{b^{2}}{m^{2}}=n^{2}\\)",
+   "C": "\\(a^{2}l^{2}+b^{2}m^{2}+n^{2}=0\\)",
+   "D": "\\(\\left(a^{2}l^{2}+b^{2}m^{2}\\right)n^{2}=1\\)"
   },
   "answer": "A",
   "answer_text": null,
@@ -158,12 +154,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "symbols",
-   "math"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-Assistant-Research-Officer-2022-ARO-MATHS-252022/q005.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -240,12 +233,12 @@
   "paper": "ARO-MATHS-252022",
   "q_no": 8,
   "context": null,
-  "question": "Two systems of rectangular axes have the same origin. If a plane cuts them at distances a, b, c and p, q, r from the origin, then\n1+b+=+q+(∀)\n[-d = [− + [−q + [− (8) [−d +\n(C) α−2 + b-2 + c−-2 = p−2 +q −2 +r-2",
+  "question": "Two systems of rectangular axes have the same origin. If a plane cuts them at distances \\(a, b, c\\) and \\(p, q, r\\) from the origin, then",
   "options": {
-   "A": "a = p, b= qand c=r",
-   "B": ". If $λx{2}+5y^{2 +μz2axy +2λx −4μy − 2az + d = 0",
-   "C": "represents a sphere of radius 2, then the value of d is",
-   "D": "120"
+   "A": "\\(a+b+c=p+q+r\\)",
+   "B": "\\(a^{-1}+b^{-1}+c^{-1}=p^{-1}+q^{-1}+r^{-1}\\)",
+   "C": "\\(a^{-2}+b^{-2}+c^{-2}=p^{-2}+q^{-2}+r^{-2}\\)",
+   "D": "\\(a=p\\), \\(b=q\\) and \\(c=r\\)"
   },
   "answer": "C",
   "answer_text": null,
@@ -259,8 +252,7 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "symbols",
-   "math"
+   "reocr"
   ],
   "images": [],
   "in_site": true
@@ -306,12 +298,12 @@
   "paper": "ARO-MATHS-252022",
   "q_no": 10,
   "context": null,
-  "question": "If α and β are the roots of x2-2x+4=0, then the value of α +β is $2n+1$ nπ",
+  "question": "If \\(\\alpha\\) and \\(\\beta\\) are the roots of \\(x^{2}-2x+4=0\\), then the value of \\(\\alpha^{n}+\\beta^{n}\\) is",
   "options": {
-   "A": "cos 3 2n+1 sin nπ",
-   "B": "3 2n cos nπ",
-   "C": "3 $n+1$ nπ",
-   "D": "2 2 cos 3"
+   "A": "\\(2^{n+1}\\cos\\left(\\frac{n\\pi}{3}\\right)\\)",
+   "B": "\\(2^{n+1}\\sin\\left(\\frac{n\\pi}{3}\\right)\\)",
+   "C": "\\(2^{n}\\cos\\left(\\frac{n\\pi}{3}\\right)\\)",
+   "D": "\\(2^{\\frac{n+1}{2}}\\cos\\left(\\frac{n\\pi}{3}\\right)\\)"
   },
   "answer": "A",
   "answer_text": null,
@@ -325,8 +317,7 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "symbols",
-   "image_dropped_checked"
+   "reocr"
   ],
   "images": [],
   "in_site": true
@@ -338,12 +329,12 @@
   "paper": "ARO-MATHS-252022",
   "q_no": 11,
   "context": null,
-  "question": "Suppose ax3 +bx{2+cx+d=0 has three roots α, β, β. Then choose the correct answer. b $αβ2$ d\n(A) α+2β= = a a b $αβ2$ d",
+  "question": "Suppose \\(ax^{3}+bx^{2}+cx+d=0\\) has three roots \\(\\alpha, \\beta, \\beta\\). Then choose the correct answer.\nConsider \\(a\\neq 0\\).",
   "options": {
-   "A": "α+2β= = a a b αβ2 d",
-   "B": "α+2β= = a a",
-   "C": "None of the above",
-   "D": "Consider a ≠ 0."
+   "A": "\\(\\alpha+2\\beta=-\\frac{b}{a}\\), \\(\\alpha\\beta^{2}=\\frac{d}{a}\\)",
+   "B": "\\(\\alpha+2\\beta=-\\frac{b}{a}\\), \\(\\alpha\\beta^{2}=-\\frac{d}{a}\\)",
+   "C": "\\(\\alpha+2\\beta=\\frac{b}{a}\\), \\(\\alpha\\beta^{2}=\\frac{d}{a}\\)",
+   "D": "None of the above"
   },
   "answer": "B",
   "answer_text": null,
@@ -357,8 +348,7 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "symbols",
-   "math"
+   "reocr"
   ],
   "images": [],
   "in_site": true
@@ -370,12 +360,12 @@
   "paper": "ARO-MATHS-252022",
   "q_no": 12,
   "context": null,
-  "question": "The value of 1 [(n +1)(n+2).2n]n lim n→∞ n is 4\n(A) e\n(B) e 4\n(C) e\n(D) 4\n. The relative maximum of f (x) = x2ex is 4",
+  "question": "The value of \\(\\lim_{n\\to\\infty}\\frac{\\left[(n+1)(n+2)\\cdots 2n\\right]^{\\frac{1}{n}}}{n}\\) is",
   "options": {
-   "A": "$e 2 }$",
-   "B": "4 e 1",
-   "C": "e 2}$",
-   "D": "e2"
+   "A": "\\(\\frac{4}{e}\\)",
+   "B": "\\(\\frac{e}{4}\\)",
+   "C": "\\(e\\)",
+   "D": "4"
   },
   "answer": "A",
   "answer_text": null,
@@ -389,8 +379,7 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "symbols",
-   "image_dropped_checked"
+   "reocr"
   ],
   "images": [],
   "in_site": true
@@ -402,12 +391,12 @@
   "paper": "ARO-MATHS-252022",
   "q_no": 14,
   "context": null,
-  "question": "The value of is J1 $(x2 -2x +4)\\}$ 3 1",
+  "question": "The value of \\(\\int_{1}^{2}\\frac{dx}{(x^{2}-2x+4)^{\\frac{3}{2}}}\\) is",
   "options": {
-   "A": "3 1",
-   "B": "|4 1",
-   "C": "5 1",
-   "D": "6"
+   "A": "\\(\\frac{1}{3}\\)",
+   "B": "\\(\\frac{1}{4}\\)",
+   "C": "\\(\\frac{1}{5}\\)",
+   "D": "\\(\\frac{1}{6}\\)"
   },
   "answer": "D",
   "answer_text": null,
@@ -421,8 +410,7 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "symbols",
-   "image_dropped_checked"
+   "reocr"
   ],
   "images": [],
   "in_site": true
@@ -434,11 +422,11 @@
   "paper": "ARO-MATHS-252022",
   "q_no": 15,
   "context": null,
-  "question": "Given $α^{}$ sin(αx) φ(α) = dxα≠0 Jα X Then the value of dφ is dα 3 sin α 3",
+  "question": "Given \\(\\phi(\\alpha)=\\int_{\\alpha}^{\\alpha^{2}}\\frac{\\sin(\\alpha x)}{x}\\,dx,\\ \\alpha\\neq 0\\)\nThen the value of \\(\\frac{d\\phi}{d\\alpha}\\) is",
   "options": {
-   "A": "α 2 sinα2",
-   "B": "20 3 sinα 3 - 2 sin α2",
-   "C": "α",
+   "A": "\\(\\frac{3\\sin\\alpha^{3}}{\\alpha}\\)",
+   "B": "\\(\\frac{2\\sin\\alpha^{2}}{\\alpha}\\)",
+   "C": "\\(\\frac{3\\sin\\alpha^{3}-2\\sin\\alpha^{2}}{\\alpha}\\)",
    "D": "None of the above"
   },
   "answer": "C",
@@ -453,8 +441,7 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "symbols",
-   "image_dropped_checked"
+   "reocr"
   ],
   "images": [],
   "in_site": true
@@ -466,12 +453,12 @@
   "paper": "ARO-MATHS-252022",
   "q_no": 16,
   "context": null,
-  "question": "If −1 x3 $+y^}$ u = tan x-y au ∂u then x +y is equal to ∂x he",
+  "question": "If \\(u=\\tan^{-1}\\left(\\frac{x^{3}+y^{3}}{x-y}\\right)\\) then \\(x\\frac{\\partial u}{\\partial x}+y\\frac{\\partial u}{\\partial y}\\) is equal to",
   "options": {
-   "A": "sin 2u",
-   "B": "cos 2u",
-   "C": "tan u",
-   "D": "tan 2u"
+   "A": "\\(\\sin 2u\\)",
+   "B": "\\(\\cos 2u\\)",
+   "C": "\\(\\tan u\\)",
+   "D": "\\(\\tan 2u\\)"
   },
   "answer": "A",
   "answer_text": null,
@@ -485,8 +472,7 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "symbols",
-   "image_dropped_checked"
+   "reocr"
   ],
   "images": [],
   "in_site": true
@@ -498,12 +484,12 @@
   "paper": "ARO-MATHS-252022",
   "q_no": 17,
   "context": null,
-  "question": "The nth derivative of $x}$ y = (x +2)(2+3) is (−1)nn![ 9·2n 8",
+  "question": "The \\(n\\)th derivative of \\(y=\\frac{x^{2}}{(x+2)(2x+3)}\\) is",
   "options": {
-   "A": "2 (2x +3)n+1 (x +2)n+1 (−1)n · n!| 9.2n 8",
-   "B": "+ 2 (2 + 3)n+1 (x +2)n+1 (−1)nn![ 9.2n 8",
-   "C": "2 _(2x +3)n$ (x + 2)n+1 (−1)n · n!| 9·2n 8",
-   "D": "+ 2 (2x + 3)n+1 (x +2)n$"
+   "A": "\\(\\frac{(-1)^{n}n!}{2}\\left[\\frac{9\\cdot 2^{n}}{(2x+3)^{n+1}}-\\frac{8}{(x+2)^{n+1}}\\right]\\)",
+   "B": "\\(\\frac{(-1)^{n}\\cdot n!}{2}\\left[\\frac{9\\cdot 2^{n}}{(2x+3)^{n+1}}+\\frac{8}{(x+2)^{n+1}}\\right]\\)",
+   "C": "\\(\\frac{(-1)^{n}n!}{2}\\left[\\frac{9\\cdot 2^{n}}{(2x+3)^{n}}+\\frac{8}{(x+2)^{n+1}}\\right]\\)",
+   "D": "\\(\\frac{(-1)^{n}\\cdot n!}{2}\\left[\\frac{9\\cdot 2^{n}}{(2x+3)^{n+1}}+\\frac{8}{(x+2)^{n}}\\right]\\)"
   },
   "answer": "A",
   "answer_text": null,
@@ -517,10 +503,7 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "symbols",
-   "math",
-   "low_confidence",
-   "image_dropped_checked"
+   "reocr"
   ],
   "images": [],
   "in_site": true
@@ -658,12 +641,12 @@
   "paper": "ARO-MATHS-252022",
   "q_no": 23,
   "context": null,
-  "question": "If\nf = cs i +(3xy −2x2) −(3x +2y)\n$\\2\\frac {{ }$\nthen\tis equal to\ne",
+  "question": "If \\(\\vec{f}=\\cos xy\\,\\hat{i}+(3xy-2x^{2})\\hat{j}-(3x+2y)\\hat{k}\\), then \\(\\frac{\\partial^{2}\\vec{f}}{\\partial x\\,\\partial y}\\) is equal to",
   "options": {
-   "A": "(xy cos xy + sin xy)i +3}",
-   "B": "(xy sin xy +cos xy)j−k",
-   "C": "−(xy cos xy + sin xy)i + 3j",
-   "D": "-xycosxy +k"
+   "A": "\\((xy\\cos xy+\\sin xy)\\hat{i}+3\\hat{j}\\)",
+   "B": "\\((xy\\sin xy+\\cos xy)\\hat{j}-\\hat{k}\\)",
+   "C": "\\(-(xy\\cos xy+\\sin xy)\\hat{i}+3\\hat{j}\\)",
+   "D": "\\(-xy\\cos xy\\,\\hat{i}+\\hat{k}\\)"
   },
   "answer": "C",
   "answer_text": null,
@@ -677,8 +660,7 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "symbols",
-   "math"
+   "reocr"
   ],
   "images": [],
   "in_site": true
@@ -690,12 +672,12 @@
   "paper": "ARO-MATHS-252022",
   "q_no": 24,
   "context": null,
-  "question": "If = ti − t2 + (t − 1)k and\n$s = 2t2 +6tk, then × i\nJo\n24 + 40 64 k\n3 5\n-24 + 40 64 k\n3 5\n-24- 40 j +(64 k\n3 5\n−24 − 40 i 64 k\n3 5",
+  "question": "If \\(\\vec{r}=t\\hat{i}-t^{2}\\hat{j}+(t-1)\\hat{k}\\) and \\(\\vec{s}=2t^{2}\\hat{i}+6t\\hat{k}\\), then \\(\\int_{0}^{2}\\vec{r}\\times\\vec{s}\\,dt\\) is",
   "options": {
-   "A": "",
-   "B": "",
-   "C": "",
-   "D": ""
+   "A": "\\(24\\hat{i}+\\frac{40}{3}\\hat{j}+\\frac{64}{5}\\hat{k}\\)",
+   "B": "\\(-24\\hat{i}+\\frac{40}{3}\\hat{j}-\\frac{64}{5}\\hat{k}\\)",
+   "C": "\\(-24\\hat{i}-\\frac{40}{3}\\hat{j}+\\frac{64}{5}\\hat{k}\\)",
+   "D": "\\(-24\\hat{i}-\\frac{40}{3}\\hat{j}-\\frac{64}{5}\\hat{k}\\)"
   },
   "answer": "C",
   "answer_text": null,
@@ -709,14 +691,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete",
-   "options_repeat",
-   "symbols",
-   "math"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-Assistant-Research-Officer-2022-ARO-MATHS-252022/q024.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -1289,7 +1266,7 @@
   "paper": "ARO-MATHS-252022",
   "q_no": 43,
   "context": null,
-  "question": "The degree of the ordinary differential equation 1 dy 4 $fra 3 }$ $d^{$ 1+ dx $dx^{}$ is",
+  "question": "The degree of the ordinary differential equation \\(\\left[1+\\left(\\frac{dy}{dx}\\right)^{4}\\right]^{\\frac{1}{3}}=\\frac{d^{2}y}{dx^{2}}\\) is",
   "options": {
    "A": "1",
    "B": "4",
@@ -1308,8 +1285,7 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "symbols",
-   "image_dropped_checked"
+   "reocr"
   ],
   "images": [],
   "in_site": true
@@ -1321,12 +1297,12 @@
   "paper": "ARO-MATHS-252022",
   "q_no": 44,
   "context": null,
-  "question": "The solution of the equation (2xy+ ex)ydx−exy = 0 is $e+ +{2}\n(A) y",
+  "question": "The solution of the equation \\((2xy+e^{x})y\\,dx-e^{x}dy=0\\) is\nwhere \\(c\\) is an arbitrary constant.",
   "options": {
-   "A": "exy + {2}=",
-   "B": "$e +y = c",
-   "C": "ex = c",
-   "D": "where c is an arbitrary constant."
+   "A": "\\(\\frac{e^{x}}{y}+x^{2}=c\\)",
+   "B": "\\(e^{x}y+x^{2}=c\\)",
+   "C": "\\(e^{x}+y=c\\)",
+   "D": "\\(e^{x}=c\\)"
   },
   "answer": "A",
   "answer_text": null,
@@ -1340,10 +1316,7 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "symbols",
-   "math",
-   "low_confidence",
-   "image_dropped_checked"
+   "reocr"
   ],
   "images": [],
   "in_site": true
@@ -1355,11 +1328,11 @@
   "paper": "ARO-MATHS-252022",
   "q_no": 45,
   "context": null,
-  "question": "The first-order ordinary differential equation whose solution is (x − c)2 + y2 = 4, c being a constant, is",
+  "question": "The first-order ordinary differential equation whose solution is \\((x-c)^{2}+y^{2}=4\\), \\(c\\) being a constant, is",
   "options": {
-   "A": "dy +1 y = 4 dx",
-   "B": "dy +1 y2$ = 4 dx dy 2",
-   "C": "+1 = 4 dx",
+   "A": "\\(\\left(\\frac{dy}{dx}+1\\right)y=4\\)",
+   "B": "\\(\\left(\\frac{dy}{dx}+1\\right)y^{2}=4\\)",
+   "C": "\\(\\left\\{\\left(\\frac{dy}{dx}\\right)^{2}+1\\right\\}y^{2}=4\\)",
    "D": "None of the above"
   },
   "answer": "C",
@@ -1374,12 +1347,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "symbols",
-   "math"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-Assistant-Research-Officer-2022-ARO-MATHS-252022/q045.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -1453,12 +1423,12 @@
   "paper": "ARO-MATHS-252022",
   "q_no": 48,
   "context": null,
-  "question": "The particular integral of the\ndifferential equation\n$d^{$ dy\n+ +y= sin2\n$dx^}$ dx\nis",
+  "question": "The particular integral of the differential equation \\(\\frac{d^{2}y}{dx^{2}}+\\frac{dy}{dx}+y=\\sin 2x\\) is",
   "options": {
-   "A": "(2 sin 2x + 3 cos 2x)",
-   "B": "(2 cos 2x + 3 sin 2x)",
-   "C": "(3 sin 2x - 2 sin x)",
-   "D": "(2 cos 2x - 3 sin 2x)"
+   "A": "\\(-\\frac{1}{13}(2\\sin 2x+3\\cos 2x)\\)",
+   "B": "\\(-\\frac{1}{13}(2\\cos 2x+3\\sin 2x)\\)",
+   "C": "\\(-\\frac{1}{13}(3\\sin 2x-2\\sin x)\\)",
+   "D": "\\(-\\frac{1}{13}(2\\cos 2x-3\\sin 2x)\\)"
   },
   "answer": "B",
   "answer_text": null,
@@ -1472,8 +1442,7 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "symbols",
-   "math"
+   "reocr"
   ],
   "images": [],
   "in_site": true
@@ -1639,7 +1608,7 @@
   "paper": "ARO-MATHS-252022",
   "q_no": 54,
   "context": null,
-  "question": "Let : R → R, R= (−∞, ∞) be defined by $x^}$ sin 1 x ≠ 0 f (x) = x2 0 , x= 0 Then d (is dx",
+  "question": "Let \\(f:\\mathbb{R}\\rightarrow\\mathbb{R}\\), \\(\\mathbb{R}=(-\\infty,\\infty)\\) be defined by \\(f(x)=\\begin{cases}x^{2}\\sin\\frac{1}{x^{2}}, & x\\neq 0 \\\\ 0, & x=0\\end{cases}\\) Then \\(\\frac{d}{dx}f(x)\\) is",
   "options": {
    "A": "continuous and unbounded",
    "B": "continuous and bounded",
@@ -1658,8 +1627,7 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "symbols",
-   "image_dropped_checked"
+   "reocr"
   ],
   "images": [],
   "in_site": true
@@ -1796,12 +1764,12 @@
   "paper": "ARO-MATHS-252022",
   "q_no": 59,
   "context": null,
-  "question": "If the interval of differencing is h, then the value of Δ(x + cos x) is",
+  "question": "If the interval of differencing is \\(h\\), then the value of \\(\\Delta(x+\\cos x)\\) is",
   "options": {
-   "A": "2h sin h sin h + 2 12 h h",
-   "B": "2h sin x+ $fac{2 }$ cos 2 h h",
-   "C": "h + 2sin x+ sin 2 2 h sin h",
-   "D": "h −2sin + 2 2"
+   "A": "\\(2h\\sin\\left(x+\\frac{h}{2}\\right)\\sin\\frac{h}{2}\\)",
+   "B": "\\(2h\\sin\\left(x+\\frac{h}{2}\\right)\\cos\\frac{h}{2}\\)",
+   "C": "\\(h+2\\sin\\left(x+\\frac{h}{2}\\right)\\sin\\frac{h}{2}\\)",
+   "D": "\\(h-2\\sin\\left(x+\\frac{h}{2}\\right)\\sin\\frac{h}{2}\\)"
   },
   "answer": "D",
   "answer_text": null,
@@ -1815,7 +1783,7 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "symbols"
+   "reocr"
   ],
   "images": [],
   "in_site": true
@@ -1890,11 +1858,11 @@
   "paper": "ARO-MATHS-252022",
   "q_no": 63,
   "context": null,
-  "question": "Let f(z) be analytic inside and on the circle C with centre Zo and radius r, and let M denote the maximum of | f(z)| on C. Then",
+  "question": "Let \\(f(z)\\) be analytic inside and on the circle \\(C\\) with centre \\(z_{0}\\) and radius \\(r\\), and let \\(M\\) denote the maximum of \\(|f(z)|\\) on \\(C\\). Then",
   "options": {
-   "A": "| f (n)(z0)| ≤ n! r_$",
-   "B": "| f (n)(z0)| ≤ n!M",
-   "C": "| f (n)(z0)| ≤ Mn! r_n$",
+   "A": "\\(|f^{(n)}(z_{0})|\\le\\frac{n!}{r^{n}}\\)",
+   "B": "\\(|f^{(n)}(z_{0})|\\le n!\\,M\\)",
+   "C": "\\(|f^{(n)}(z_{0})|\\le\\frac{Mn!}{r^{n}}\\)",
    "D": "None of the above"
   },
   "answer": "C",
@@ -1909,7 +1877,7 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "symbols"
+   "reocr"
   ],
   "images": [],
   "in_site": true
@@ -1921,11 +1889,11 @@
   "paper": "ARO-MATHS-252022",
   "q_no": 64,
   "context": null,
-  "question": "Laurent's series of 1 in -3z+2 1<|z|<2is 8 $z$",
+  "question": "Laurent's series of \\(\\frac{1}{z^{2}-3z+2}\\) in \\(1<|z|<2\\) is",
   "options": {
-   "A": "∑ 2n+1 n=0 8 z^ 8 1",
-   "B": "− ∑ $2_n+1$ ∑ n1$ n=0 n=0 Z 8 1",
-   "C": "3- n+1 n=0 Z",
+   "A": "\\(\\sum_{n=0}^{\\infty}\\frac{z^{n}}{2^{n+1}}\\)",
+   "B": "\\(-\\sum_{n=0}^{\\infty}\\frac{z^{n}}{2^{n+1}}-\\sum_{n=0}^{\\infty}\\frac{1}{z^{n+1}}\\)",
+   "C": "\\(-\\sum_{n=0}^{\\infty}\\frac{1}{z^{n+1}}\\)",
    "D": "None of the above"
   },
   "answer": "B",
@@ -1940,8 +1908,7 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "symbols",
-   "image_dropped_checked"
+   "reocr"
   ],
   "images": [],
   "in_site": true
@@ -1985,12 +1952,12 @@
   "paper": "ARO-MATHS-252022",
   "q_no": 66,
   "context": null,
-  "question": "Let Zo denote a fixed complex value. If C is a simple closed contour with positive orientation such that zo lies interior to C, then dz",
+  "question": "Let \\(z_{0}\\) denote a fixed complex value. If \\(C\\) is a simple closed contour with positive orientation such that \\(z_{0}\\) lies interior to \\(C\\), then",
   "options": {
-   "A": "= 2πi dz",
-   "B": "c (z -z0)n =0",
-   "C": "$c(zz0)}$ dz =0 dz 2πi 3!",
-   "D": "where n is any integer, except n = 1."
+   "A": "\\(\\int_{C}\\frac{dz}{(z-z_{0})^{n}}=2\\pi i\\)",
+   "B": "\\(\\int_{C}\\frac{dz}{(z-z_{0})^{n}}=0\\)",
+   "C": "\\(\\int_{C}\\frac{dz}{(z-z_{0})}=0\\)",
+   "D": "\\(\\int_{C}\\frac{dz}{(z-z_{0})}=\\frac{2\\pi i}{3!}\\)"
   },
   "answer": "B",
   "answer_text": null,
@@ -2004,8 +1971,7 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "symbols",
-   "image_dropped_checked"
+   "reocr"
   ],
   "images": [],
   "in_site": true
@@ -2136,12 +2102,12 @@
   "paper": "ARO-MATHS-252022",
   "q_no": 71,
   "context": null,
-  "question": "Let G and G' be two groups and a homomorphism f : G→ G' is one-one if and only if\nA) kerf = φ",
+  "question": "Let \\(G\\) and \\(G'\\) be two groups and a homomorphism \\(f:G\\to G'\\) is one-one if and only if",
   "options": {
-   "A": "ker f ≠ and contains at least two elements",
-   "B": "ker f = {e{$",
-   "C": "None of the above",
-   "D": "where e is the identity element."
+   "A": "\\(\\ker f=\\phi\\)",
+   "B": "\\(\\ker f\\ne\\phi\\) and contains at least two elements",
+   "C": "\\(\\ker f=\\{e\\}\\)",
+   "D": "None of the above"
   },
   "answer": "C",
   "answer_text": null,
@@ -2155,8 +2121,7 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "symbols",
-   "math"
+   "reocr"
   ],
   "images": [],
   "in_site": true
@@ -2322,10 +2287,10 @@
   "paper": "ARO-MATHS-252022",
   "q_no": 78,
   "context": null,
-  "question": "Let W be a subspace of R3, such {0= Z + + | ε (z x)} = M 1$ A basis of W will contain",
+  "question": "Let \\(W\\) be a subspace of \\(\\mathbb{R}^{3}\\), such that \\(W=\\{(x,y,z)\\in\\mathbb{R}^{3}\\mid x+y+z=0\\}\\). A basis of \\(W\\) will contain",
   "options": {
    "A": "3 elements",
-   "B": "2elements",
+   "B": "2 elements",
    "C": "1 element",
    "D": "infinite elements"
   },
@@ -2341,8 +2306,7 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "symbols",
-   "image_dropped_checked"
+   "reocr"
   ],
   "images": [],
   "in_site": true
@@ -2412,12 +2376,12 @@
   "paper": "ARO-MATHS-252022",
   "q_no": 81,
   "context": null,
-  "question": "A particle moves along a straight line according to the law x2 = 6t2 + 4t + 3,where x= distance, t= time. The acceleration varies as",
+  "question": "A particle moves along a straight line according to the law \\(x^{2}=6t^{2}+4t+3\\), where \\(x\\) = distance, \\(t\\) = time. The acceleration varies as",
   "options": {
-   "A": "t 1",
-   "B": "x 1",
-   "C": "$x2}$ 1",
-   "D": "$x3}$"
+   "A": "\\(t\\)",
+   "B": "\\(\\frac{1}{x}\\)",
+   "C": "\\(\\frac{1}{x^{2}}\\)",
+   "D": "\\(\\frac{1}{x^{3}}\\)"
   },
   "answer": "D",
   "answer_text": null,
@@ -2431,8 +2395,7 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "symbols",
-   "image_dropped_checked"
+   "reocr"
   ],
   "images": [],
   "in_site": true
@@ -2444,11 +2407,11 @@
   "paper": "ARO-MATHS-252022",
   "q_no": 82,
   "context": null,
-  "question": "A point moves in a straight line so that its distance x from a fixed point at time t is proportional to tn. If v is the velocity and f is the acceleration at any time t, then",
+  "question": "A point moves in a straight line so that its distance \\(x\\) from a fixed point at time \\(t\\) is proportional to \\(t^{n}\\). If \\(v\\) is the velocity and \\(f\\) is the acceleration at any time \\(t\\), then",
   "options": {
-   "A": "υ= nfx",
-   "B": "2 = nux n - 1",
-   "C": "$(C) ν2 = nf$ n-1",
+   "A": "\\(v=nfx\\)",
+   "B": "\\(f^{2}=\\frac{nvx}{n-1}\\)",
+   "C": "\\(v^{2}=\\frac{nfx}{n-1}\\)",
    "D": "None of the above"
   },
   "answer": "C",
@@ -2463,8 +2426,7 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "symbols",
-   "image_dropped_checked"
+   "reocr"
   ],
   "images": [],
   "in_site": true
@@ -2476,12 +2438,12 @@
   "paper": "ARO-MATHS-252022",
   "q_no": 83,
   "context": null,
-  "question": "A particle moves towards a centre of attraction starting from rest at a distance a from the centre; if its velocity when at any distance x from the centre varies as $aα2}-2}$ $x$ Then the law of force is d2x = −2α2\n(A) dt2 $x $ $d^{x$ -μ²α}$",
+  "question": "A particle moves towards a centre of attraction starting from rest at a distance \\(a\\) from the centre; if its velocity when at any distance \\(x\\) from the centre varies as \\(\\sqrt{\\frac{a^{2}-x^{2}}{x^{2}}}\\) Then the law of force is",
   "options": {
-   "A": "dt2 $x$ $d^{xα2}$",
-   "B": "dt}$ $x 3}$ $d^{$ -μα^{2$",
-   "C": "dt}$ $x^}$",
-   "D": "where μ is a constant of propor-tionality."
+   "A": "\\(\\frac{d^{2}x}{dt^{2}}=\\frac{-\\mu^{2}a^{2}}{x^{3}}\\)",
+   "B": "\\(\\frac{d^{2}x}{dt^{2}}=\\frac{-\\mu^{2}a^{2}}{x^{2}}\\)",
+   "C": "\\(\\frac{d^{2}x}{dt^{2}}=\\frac{-\\mu a^{2}}{x^{3}}\\)",
+   "D": "\\(\\frac{d^{2}x}{dt^{2}}=\\frac{-\\mu a^{2}}{x^{2}}\\)"
   },
   "answer": "A",
   "answer_text": null,
@@ -2495,8 +2457,7 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "symbols",
-   "image_dropped_checked"
+   "reocr"
   ],
   "images": [],
   "in_site": true
@@ -2508,12 +2469,12 @@
   "paper": "ARO-MATHS-252022",
   "q_no": 84,
   "context": null,
-  "question": "A particle describes an ellipse under a force μ and has a velocity ν $y2}$ at a distance r from the centre of force. Then the periodic time is ν2 3/2",
+  "question": "A particle describes an ellipse under a force \\(\\frac{\\mu}{r^{2}}\\) and has a velocity \\(v\\) at a distance \\(r\\) from the centre of force. Then the periodic time is",
   "options": {
-   "A": "2π 2 $\\rtu$ r μ u2 -3/2",
-   "B": "2π 2 \\rtu r μ 2π 2 22 1/2",
-   "C": "$\\rt$ r μ 2π ν2 −1/2",
-   "D": "2 \\r r μ"
+   "A": "\\(\\frac{2\\pi}{\\sqrt{\\mu}}\\left(\\frac{2}{r}-\\frac{v^{2}}{\\mu}\\right)^{3/2}\\)",
+   "B": "\\(\\frac{2\\pi}{\\sqrt{\\mu}}\\left(\\frac{2}{r}-\\frac{v^{2}}{\\mu}\\right)^{-3/2}\\)",
+   "C": "\\(\\frac{2\\pi}{\\sqrt{\\mu}}\\left(\\frac{2}{r}-\\frac{v^{2}}{\\mu}\\right)^{1/2}\\)",
+   "D": "\\(\\frac{2\\pi}{\\sqrt{\\mu}}\\left(\\frac{2}{r}-\\frac{v^{2}}{\\mu}\\right)^{-1/2}\\)"
   },
   "answer": "B",
   "answer_text": null,
@@ -2527,7 +2488,7 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "symbols"
+   "reocr"
   ],
   "images": [],
   "in_site": true
@@ -2628,12 +2589,12 @@
   "paper": "ARO-MATHS-252022",
   "q_no": 88,
   "context": null,
-  "question": "The complete integral of z = px + qy + √p2 + q2 , p = ze ∂z ∂x he is\n(A) z = ax + by",
+  "question": "The complete integral of \\(z=px+qy+\\sqrt{p^{2}+q^{2}}\\), \\(p=\\frac{\\partial z}{\\partial x}\\), \\(q=\\frac{\\partial z}{\\partial y}\\) is\nHere \\(a\\) and \\(b\\) are arbitrary constants.",
   "options": {
-   "A": "z= ax+by+√a2 +b^{2$",
-   "B": "z = ab",
-   "C": "None of the above",
-   "D": "Here a and b are arbitrary constants."
+   "A": "\\(z=ax+by\\)",
+   "B": "\\(z=ax+by+\\sqrt{a^{2}+b^{2}}\\)",
+   "C": "\\(z=ab\\)",
+   "D": "None of the above"
   },
   "answer": "B",
   "answer_text": null,
@@ -2647,8 +2608,7 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "symbols",
-   "image_dropped_checked"
+   "reocr"
   ],
   "images": [],
   "in_site": true
@@ -2660,12 +2620,12 @@
   "paper": "ARO-MATHS-252022",
   "q_no": 89,
   "context": null,
-  "question": "The solution of ∂z ze x + yq = z, p = ∂x , q = ∂y is\n(A) $φ(xy,xz)= 0 x x =0",
+  "question": "The solution of \\(xp+yq=z\\), \\(p=\\frac{\\partial z}{\\partial x}\\), \\(q=\\frac{\\partial z}{\\partial y}\\) is\nwhere \\(\\phi\\) is any arbitrary function.",
   "options": {
-   "A": "φ y z y z = 0",
-   "B": "φ x x",
-   "C": "None of the above",
-   "D": "where is any arbitrary function."
+   "A": "\\(\\phi(xy, xz)=0\\)",
+   "B": "\\(\\phi\\left(\\frac{x}{y}, \\frac{x}{z}\\right)=0\\)",
+   "C": "\\(\\phi\\left(\\frac{y}{x}, \\frac{z}{x}\\right)=0\\)",
+   "D": "None of the above"
   },
   "answer": "B",
   "answer_text": null,
@@ -2679,8 +2639,7 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "symbols",
-   "math"
+   "reocr"
   ],
   "images": [],
   "in_site": true
@@ -2996,12 +2955,12 @@
   "paper": "ARO-MATHS-252022",
   "q_no": 100,
   "context": null,
-  "question": "By Newton-Raphson method, the obtained recurrence formula to find the square root of any number y is 1 y\n(A) xn+1 = $a}$ $x_n xn",
+  "question": "By Newton-Raphson method, the obtained recurrence formula to find the square root of any number \\(y\\) is",
   "options": {
-   "A": "n+1 = 1 y 13 $x_n}+$ $2xn $xn+1 = 12 $x_n}+$ y",
-   "B": "$x_",
-   "C": "None of the above Here xn is the nth approximate of y",
-   "D": "MATH/ARO/II/24/28-A 20 24T—15×4"
+   "A": "\\(x_{n+1}=\\frac{1}{2}\\left(x_{n}-\\frac{y}{x_{n}}\\right)\\)",
+   "B": "\\(x_{n+1}=\\frac{1}{3}\\left(x_{n}+\\frac{y}{2x_{n}}\\right)\\)",
+   "C": "\\(x_{n+1}=\\frac{1}{2}\\left(x_{n}+\\frac{y}{x_{n}}\\right)\\)",
+   "D": "None of the above"
   },
   "answer": "D",
   "answer_text": null,
@@ -3015,15 +2974,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "symbols",
-   "math",
-   "match_unverified"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-Assistant-Research-Officer-2022-ARO-MATHS-252022/q100.webp",
-   "images/APSC-Assistant-Research-Officer-2022-ARO-MATHS-252022/q100-1.webp",
-   "images/APSC-Assistant-Research-Officer-2022-ARO-MATHS-252022/q100-2.webp"
-  ],
+  "images": [],
   "in_site": true
  }
 ]

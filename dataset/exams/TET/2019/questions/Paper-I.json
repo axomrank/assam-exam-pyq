@@ -1026,10 +1026,10 @@
   "subject": "",
   "topic": "",
   "subtopic": "",
-  "flags": [],
-  "images": [
-   "images/TET-2019-Paper-I/q035.webp"
+  "flags": [
+   "reocr"
   ],
+  "images": [],
   "in_site": true
  },
  {
@@ -1364,12 +1364,12 @@
   "paper": "Paper-I",
   "q_no": 47,
   "context": null,
-  "question": "4 9 4 9\nL.C.M., × H.C.F., = ?\n3 16 3 16\n3\t4\t9\t16",
+  "question": "L.C.M. \\(\\left(\\frac{4}{3}, \\frac{9}{16}\\right)\\) \\(\\times\\) H.C.F. \\(\\left(\\frac{4}{3}, \\frac{9}{16}\\right)\\) = ?",
   "options": {
-   "A": "4",
-   "B": "3",
-   "C": "16",
-   "D": "9"
+   "A": "\\(\\frac{3}{4}\\)",
+   "B": "\\(\\frac{4}{3}\\)",
+   "C": "\\(\\frac{9}{16}\\)",
+   "D": "\\(\\frac{16}{9}\\)"
   },
   "answer": "A",
   "answer_text": null,
@@ -1383,11 +1383,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "math"
+   "reocr"
   ],
-  "images": [
-   "images/TET-2019-Paper-I/q047.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -1560,10 +1558,10 @@
   "subject": "",
   "topic": "",
   "subtopic": "",
-  "flags": [],
-  "images": [
-   "images/TET-2019-Paper-I/q053.webp"
+  "flags": [
+   "reocr"
   ],
+  "images": [],
   "in_site": true
  },
  {

@@ -899,11 +899,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "math"
+   "reocr"
   ],
-  "images": [
-   "images/TET-2021-Paper-I/q031.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -971,12 +969,12 @@
   "paper": "Paper-I",
   "q_no": 34,
   "context": null,
-  "question": "If x = 9 + 4√5, what is the value of √x – ?\n√x",
+  "question": "If \\(x = 9 + 4\\sqrt{5}\\), what is the value of \\(\\sqrt{x}-\\frac{1}{\\sqrt{x}}\\) ?",
   "options": {
    "A": "4",
-   "B": "4√5",
-   "C": "4√3",
-   "D": "4"
+   "B": "\\(4\\sqrt{5}\\)",
+   "C": "\\(4\\sqrt{3}\\)",
+   "D": "\\(4\\frac{1}{2}\\)"
   },
   "answer": "A",
   "answer_text": null,
@@ -990,12 +988,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_repeat",
-   "math"
+   "reocr"
   ],
-  "images": [
-   "images/TET-2021-Paper-I/q034.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -1023,10 +1018,10 @@
   "subject": "",
   "topic": "",
   "subtopic": "",
-  "flags": [],
-  "images": [
-   "images/TET-2021-Paper-I/q035.webp"
+  "flags": [
+   "reocr"
   ],
+  "images": [],
   "in_site": true
  },
  {
@@ -1065,17 +1060,17 @@
   "paper": "Paper-I",
   "q_no": 37,
   "context": null,
-  "question": "The side of a square is cm. The perimeter of the square is –\n1\t1",
+  "question": "The side of a square is \\(\\frac{1}{2}\\) cm. The perimeter of the square is –",
   "options": {
-   "A": "1 cm LPT-2021/P-I/A",
-   "B": "2 cm 40",
-   "C": "1 cm 2",
-   "D": "2 cm 2"
+   "A": "1 cm",
+   "B": "2 cm",
+   "C": "\\(1\\frac{1}{2}\\) cm",
+   "D": "\\(2\\frac{1}{2}\\) cm"
   },
-  "answer": null,
+  "answer": "B",
   "answer_text": null,
   "answer_note": null,
-  "answer_source": null,
+  "answer_source": "ai_answer",
   "has_visual": true,
   "text_source": "pdf_text",
   "page": 40,
@@ -1083,10 +1078,10 @@
   "subject": "",
   "topic": "",
   "subtopic": "",
-  "flags": [],
-  "images": [
-   "images/TET-2021-Paper-I/q037.webp"
+  "flags": [
+   "reocr"
   ],
+  "images": [],
   "in_site": true
  },
  {
@@ -1115,11 +1110,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "math"
+   "reocr"
   ],
-  "images": [
-   "images/TET-2021-Paper-I/q038.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -1303,12 +1296,12 @@
   "paper": "Paper-I",
   "q_no": 45,
   "context": null,
-  "question": "Which of the following is a proper fraction ?\n1\t3\t5\t7",
+  "question": "Which of the following is a proper fraction ?",
   "options": {
-   "A": "2",
-   "B": "2",
-   "C": "3",
-   "D": "5"
+   "A": "\\(\\frac{1}{2}\\)",
+   "B": "\\(\\frac{3}{2}\\)",
+   "C": "\\(\\frac{5}{3}\\)",
+   "D": "\\(\\frac{7}{5}\\)"
   },
   "answer": "A",
   "answer_text": null,
@@ -1322,11 +1315,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_repeat"
+   "reocr"
   ],
-  "images": [
-   "images/TET-2021-Paper-I/q045.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -1442,11 +1433,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "math"
+   "reocr"
   ],
-  "images": [
-   "images/TET-2021-Paper-I/q049.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -1630,17 +1619,17 @@
   "paper": "Paper-I",
   "q_no": 56,
   "context": null,
-  "question": "7 8\n– = ?\n8 11\n12\t13\t15\t17",
+  "question": "\\(\\frac{7}{8}-\\frac{8}{11}=?\\)",
   "options": {
-   "A": "88",
-   "B": "88",
-   "C": "88",
-   "D": "88"
+   "A": "\\(\\frac{12}{88}\\)",
+   "B": "\\(\\frac{13}{88}\\)",
+   "C": "\\(\\frac{15}{88}\\)",
+   "D": "\\(\\frac{17}{88}\\)"
   },
-  "answer": null,
+  "answer": "B",
   "answer_text": null,
   "answer_note": null,
-  "answer_source": null,
+  "answer_source": "ai_answer",
   "has_visual": true,
   "text_source": "pdf_text",
   "page": 52,
@@ -1649,12 +1638,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_repeat",
-   "math"
+   "reocr"
   ],
-  "images": [
-   "images/TET-2021-Paper-I/q056.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {

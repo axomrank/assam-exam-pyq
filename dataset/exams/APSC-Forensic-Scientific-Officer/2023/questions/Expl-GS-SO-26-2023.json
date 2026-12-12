@@ -2233,7 +2233,7 @@
   "paper": "Expl-GS-SO-26-2023",
   "q_no": 77,
   "context": null,
-  "question": "Consider the following statements and select the correct answer from the codes given below : I. In Internet terms, JPG and JPEG refer to two different file formats. II. In Internet terms, JPG and JPEG refer to the same file format. III. JPG and JPEG both stand for Joint Photographic Experts Group. IV. JPG stands for Joint Portable Graphics.\nCodes :",
+  "question": "Consider the following statements and select the correct answer from the codes given below :\nI. In Internet terms, JPG and JPEG refer to two different file formats.\nII. In Internet terms, JPG and JPEG refer to the same file format.\nIII. JPG and JPEG both stand for Joint Photographic Experts Group.\nIV. JPG stands for Joint Portable Graphics.",
   "options": {
    "A": "I only",
    "B": "I and III",
@@ -2251,10 +2251,10 @@
   "subject": "",
   "topic": "",
   "subtopic": "",
-  "flags": [],
-  "images": [
-   "images/APSC-Forensic-Scientific-Officer-2023-Expl-GS-SO-26-2023/q077.webp"
+  "flags": [
+   "reocr"
   ],
+  "images": [],
   "in_site": true
  },
  {

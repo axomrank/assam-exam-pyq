@@ -1205,12 +1205,12 @@
   "paper": "Paper-II",
   "q_no": 42,
   "context": null,
-  "question": "Which of the following is a proper fraction ?\n1\t3\t5\t7",
+  "question": "Which of the following is a proper fraction ?",
   "options": {
-   "A": "2",
-   "B": "2",
-   "C": "3",
-   "D": "5"
+   "A": "\\(\\frac{1}{2}\\)",
+   "B": "\\(\\frac{3}{2}\\)",
+   "C": "\\(\\frac{5}{3}\\)",
+   "D": "\\(\\frac{7}{5}\\)"
   },
   "answer": "A",
   "answer_text": null,
@@ -1224,11 +1224,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_repeat"
+   "reocr"
   ],
-  "images": [
-   "images/TET-2021-Paper-II/q042.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -1240,15 +1238,15 @@
   "context": null,
   "question": "Which of the following is an irrational number ?",
   "options": {
-   "A": "2",
-   "B": "4",
-   "C": "9",
-   "D": ""
+   "A": "\\(\\sqrt{2}\\)",
+   "B": "\\(\\sqrt{4}\\)",
+   "C": "\\(\\sqrt{9}\\)",
+   "D": "\\(\\sqrt{\\frac{12}{3}}\\)"
   },
-  "answer": null,
+  "answer": "A",
   "answer_text": null,
   "answer_note": null,
-  "answer_source": null,
+  "answer_source": "ai_answer",
   "has_visual": true,
   "text_source": "pdf_text",
   "page": 41,
@@ -1257,11 +1255,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete"
+   "reocr"
   ],
-  "images": [
-   "images/TET-2021-Paper-II/q043.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -1447,17 +1443,17 @@
   "paper": "Paper-II",
   "q_no": 50,
   "context": null,
-  "question": "ax – ¹ bx – ³\nIf =, then the value of x is –\nb\ta",
+  "question": "If \\(\\left(\\frac{a}{b}\\right)^{x-1}=\\left(\\frac{b}{a}\\right)^{x-3}\\), then the value of \\(x\\) is –",
   "options": {
    "A": "0",
    "B": "1",
    "C": "2",
    "D": "3"
   },
-  "answer": null,
+  "answer": "C",
   "answer_text": null,
   "answer_note": null,
-  "answer_source": null,
+  "answer_source": "ai_answer",
   "has_visual": true,
   "text_source": "pdf_text",
   "page": 45,
@@ -1466,12 +1462,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "symbols",
-   "math"
+   "reocr"
   ],
-  "images": [
-   "images/TET-2021-Paper-II/q050.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -1572,7 +1565,7 @@
   "options": {
    "A": "4 cm, 3 cm, 5 cm",
    "B": "9 cm, 15 cm, 12 cm",
-   "C": "2 cm, 1 cm, 5 cm",
+   "C": "2 cm, 1 cm, \\(\\sqrt{5}\\) cm",
    "D": "9 cm, 5 cm, 7 cm"
   },
   "answer": "D",
@@ -1586,10 +1579,10 @@
   "subject": "",
   "topic": "",
   "subtopic": "",
-  "flags": [],
-  "images": [
-   "images/TET-2021-Paper-II/q054.webp"
+  "flags": [
+   "reocr"
   ],
+  "images": [],
   "in_site": true
  },
  {
@@ -1628,7 +1621,7 @@
   "paper": "Paper-II",
   "q_no": 56,
   "context": null,
-  "question": "27 ÷ (9 ÷ 3) = ?",
+  "question": "\\(27 \\div (9 \\div 3) = ?\\)",
   "options": {
    "A": "3",
    "B": "6",
@@ -1647,11 +1640,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "math"
+   "reocr"
   ],
-  "images": [
-   "images/TET-2021-Paper-II/q056.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -1661,7 +1652,7 @@
   "paper": "Paper-II",
   "q_no": 57,
   "context": null,
-  "question": "0.9 × 0.008 = ?",
+  "question": "\\(0.9 \\times 0.008 = ?\\)",
   "options": {
    "A": "7.2",
    "B": "0.72",
@@ -1680,11 +1671,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "math"
+   "reocr"
   ],
-  "images": [
-   "images/TET-2021-Paper-II/q057.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -1847,12 +1836,12 @@
   "paper": "Paper-II",
   "q_no": 63,
   "context": null,
-  "question": "A body of mass m collides against a wall with the velocity and rebounds\nwith the same velocity. Its change of momentum is",
+  "question": "A body of mass m collides against a wall with the velocity v and rebounds with the same velocity. Its change of momentum is",
   "options": {
    "A": "zero",
-   "B": "m",
-   "C": "2 m",
-   "D": "–m"
+   "B": "mv",
+   "C": "2 mv",
+   "D": "–mv"
   },
   "answer": "C",
   "answer_text": null,
@@ -1865,10 +1854,10 @@
   "subject": "",
   "topic": "",
   "subtopic": "",
-  "flags": [],
-  "images": [
-   "images/TET-2021-Paper-II/q063.webp"
+  "flags": [
+   "reocr"
   ],
+  "images": [],
   "in_site": true
  },
  {
@@ -2025,7 +2014,7 @@
   "paper": "Paper-II",
   "q_no": 69,
   "context": null,
-  "question": "What is the charge carried by 12.5 × 10¹⁸ electrons ?",
+  "question": "What is the charge carried by \\(12.5 \\times 10^{18}\\) electrons ?",
   "options": {
    "A": "1 C",
    "B": "2 C",
@@ -2044,11 +2033,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "symbols"
+   "reocr"
   ],
-  "images": [
-   "images/TET-2021-Paper-II/q069.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -2058,12 +2045,12 @@
   "paper": "Paper-II",
   "q_no": 70,
   "context": null,
-  "question": "The potential difference applied to an X-ray tube is 5 kV and the current\nthrough it is 3.2 mA, then the no. of electrons striking the target per second\nis",
+  "question": "The potential difference applied to an X-ray tube is 5 kV and the current through it is 3.2 mA, then the no. of electrons striking the target per second is",
   "options": {
-   "A": "2.5 × 10¹⁶",
-   "B": "2 × 10¹⁶",
-   "C": "3 × 10¹⁶",
-   "D": "3.5 × 10¹⁶"
+   "A": "\\(2.5 \\times 10^{16}\\)",
+   "B": "\\(2 \\times 10^{16}\\)",
+   "C": "\\(3 \\times 10^{16}\\)",
+   "D": "\\(3.5 \\times 10^{16}\\)"
   },
   "answer": "B",
   "answer_text": null,
@@ -2077,11 +2064,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "symbols"
+   "reocr"
   ],
-  "images": [
-   "images/TET-2021-Paper-II/q070.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {

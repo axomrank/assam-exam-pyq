@@ -35,12 +35,17 @@
   "paper": "RA-Finance-Budget-Question-Paper-28-2025",
   "q_no": 2,
   "context": null,
-  "question": "If 15 men can do a work in 20 days, then how many men are required to do the same work in 10 days?\n(A) 25\n) 10",
-  "options": {},
-  "answer": null,
+  "question": "If 15 men can do a work in 20 days, then how many men are required to do the same work in 10 days?",
+  "options": {
+   "A": "25",
+   "B": "20",
+   "C": "10",
+   "D": "30"
+  },
+  "answer": "D",
   "answer_text": null,
   "answer_note": null,
-  "answer_source": null,
+  "answer_source": "ai_answer",
   "has_visual": false,
   "text_source": "ocr",
   "page": 2,
@@ -49,11 +54,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-Research-Assistant-Finance-2025-RA-Finance-Budget-Question-Paper-28-2025/q002.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -210,8 +213,13 @@
   "paper": "RA-Finance-Budget-Question-Paper-28-2025",
   "q_no": 8,
   "context": null,
-  "question": "If x is a positive integer such that 2x+12 is perfectly divisible by x, then the number of possible values of x is\n(A) 2\n(B) 5\n) 6",
-  "options": {},
+  "question": "If \\(x\\) is a positive integer such that \\(2x+12\\) is perfectly divisible by \\(x\\), then the number of possible values of \\(x\\) is",
+  "options": {
+   "A": "2",
+   "B": "5",
+   "C": "6",
+   "D": "12"
+  },
   "answer": "C",
   "answer_text": null,
   "answer_note": null,
@@ -224,11 +232,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-Research-Assistant-Finance-2025-RA-Finance-Budget-Question-Paper-28-2025/q008.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -329,12 +335,17 @@
   "paper": "RA-Finance-Budget-Question-Paper-28-2025",
   "q_no": 12,
   "context": null,
-  "question": "A bag contains 5 red balls and n green balls. If the probability of drawing a green ball is three times that of a red ball, then the value of n is\n(A) 18\n(B)15\n)10",
-  "options": {},
-  "answer": null,
+  "question": "A bag contains 5 red balls and \\(n\\) green balls. If the probability of drawing a green ball is three times that of a red ball, then the value of \\(n\\) is",
+  "options": {
+   "A": "18",
+   "B": "15",
+   "C": "10",
+   "D": "20"
+  },
+  "answer": "B",
   "answer_text": null,
   "answer_note": null,
-  "answer_source": null,
+  "answer_source": "ai_answer",
   "has_visual": false,
   "text_source": "ocr",
   "page": 4,
@@ -343,11 +354,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-Research-Assistant-Finance-2025-RA-Finance-Budget-Question-Paper-28-2025/q012.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -357,12 +366,17 @@
   "paper": "RA-Finance-Budget-Question-Paper-28-2025",
   "q_no": 13,
   "context": null,
-  "question": "Two numbers, both greater than 31, have HCF 31 and LCM 4743. The sum of the numbers is\n66∠ (0)\n)781",
-  "options": {},
-  "answer": null,
+  "question": "Two numbers, both greater than 31, have HCF 31 and LCM 4743. The sum of the numbers is",
+  "options": {
+   "A": "799",
+   "B": "806",
+   "C": "781",
+   "D": "827"
+  },
+  "answer": "B",
   "answer_text": null,
   "answer_note": null,
-  "answer_source": null,
+  "answer_source": "ai_answer",
   "has_visual": false,
   "text_source": "ocr",
   "page": 4,
@@ -371,12 +385,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete",
-   "symbols"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-Research-Assistant-Finance-2025-RA-Finance-Budget-Question-Paper-28-2025/q013.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -736,8 +747,13 @@
   "paper": "RA-Finance-Budget-Question-Paper-28-2025",
   "q_no": 26,
   "context": null,
-  "question": "If the average of consecutive 7 numbers is 20, then what is the largest of these numbers?\nA) 26\n)23 ()29",
-  "options": {},
+  "question": "If the average of consecutive 7 numbers is 20, then what is the largest of these numbers?",
+  "options": {
+   "A": "26",
+   "B": "25",
+   "C": "23",
+   "D": "29"
+  },
   "answer": "C",
   "answer_text": null,
   "answer_note": null,
@@ -750,11 +766,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-Research-Assistant-Finance-2025-RA-Finance-Budget-Question-Paper-28-2025/q026.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -1176,8 +1190,13 @@
   "paper": "RA-Finance-Budget-Question-Paper-28-2025",
   "q_no": 42,
   "context": null,
-  "question": "A cube whose two adjacent faces are coloured is cut into 64 identical small cubes. How many of these small cubes are not coloured at all?\n(A) 60 (B48 )36",
-  "options": {},
+  "question": "A cube whose two adjacent faces are coloured is cut into 64 identical small cubes. How many of these small cubes are not coloured at all?",
+  "options": {
+   "A": "60",
+   "B": "48",
+   "C": "36",
+   "D": "24"
+  },
   "answer": "C",
   "answer_text": null,
   "answer_note": null,
@@ -1190,11 +1209,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-Research-Assistant-Finance-2025-RA-Finance-Budget-Question-Paper-28-2025/q042.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -2346,8 +2363,13 @@
   "paper": "RA-Finance-Budget-Question-Paper-28-2025",
   "q_no": 82,
   "context": null,
-  "question": "If the consumption is 1,000 crore and the consumption function is C=750+0.5Y, then the income level will be 300 crore 7 500 crore )200 crore (1,000 crore",
-  "options": {},
+  "question": "If the consumption is ₹1,000 crore and the consumption function is \\(C=750+0.5\\,Y\\), then the income level will be",
+  "options": {
+   "A": "₹300 crore",
+   "B": "₹500 crore",
+   "C": "₹200 crore",
+   "D": "₹1,000 crore"
+  },
   "answer": "B",
   "answer_text": null,
   "answer_note": null,
@@ -2360,12 +2382,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete",
-   "math"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-Research-Assistant-Finance-2025-RA-Finance-Budget-Question-Paper-28-2025/q082.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {

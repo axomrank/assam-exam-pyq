@@ -1,14 +1,14 @@
 {
  "cv_topic_accuracy": 0.6756985605419137,
- "cv_subject_accuracy": 0.7603725656223539,
+ "cv_subject_accuracy": 0.7646062658763759,
  "n_labelled": 2362,
  "n_topics": 58,
  "methods": {
   "hand label": 2362,
-  "model": 7152,
-  "model+rules": 3585,
-  "specialist rule": 3156,
-  "specialist paper only": 2823
+  "model": 7154,
+  "model+rules": 3583,
+  "specialist rule": 3170,
+  "specialist paper only": 2810
  },
- "n": 19078
+ "n": 19079
 }

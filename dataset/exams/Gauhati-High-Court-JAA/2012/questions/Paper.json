@@ -1363,12 +1363,17 @@
   "paper": "Paper",
   "q_no": 78,
   "context": null,
-  "question": "The Building will redecorate during the summer season\n(a) will be redecorating (b) will be redecorated (c) will be redecorate (d) No improvement",
-  "options": {},
-  "answer": null,
+  "question": "The Building will redecorate during the summer season",
+  "options": {
+   "A": "will be redecorating",
+   "B": "will be redecorated",
+   "C": "will be redecorate",
+   "D": "No improvement"
+  },
+  "answer": "B",
   "answer_text": null,
   "answer_note": null,
-  "answer_source": null,
+  "answer_source": "ai_answer",
   "has_visual": false,
   "text_source": "ocr",
   "page": 5,
@@ -1377,11 +1382,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete"
+   "reocr"
   ],
-  "images": [
-   "images/Gauhati-High-Court-JAA-2012-Paper/q078.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -1453,12 +1456,17 @@
   "paper": "Paper",
   "q_no": 81,
   "context": null,
-  "question": "Everybody among the businessman..enjoying drinking when the_ manager of the hotel was shot dead.\n(a) were (b) have been (c) is (d) was",
-  "options": {},
-  "answer": null,
+  "question": "Everybody among the businessman ... enjoying drinking when the manager of the hotel was shot dead.",
+  "options": {
+   "A": "were",
+   "B": "have been",
+   "C": "is",
+   "D": "was"
+  },
+  "answer": "D",
   "answer_text": null,
   "answer_note": null,
-  "answer_source": null,
+  "answer_source": "ai_answer",
   "has_visual": false,
   "text_source": "ocr",
   "page": 5,
@@ -1467,11 +1475,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete"
+   "reocr"
   ],
-  "images": [
-   "images/Gauhati-High-Court-JAA-2012-Paper/q081.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -1481,12 +1487,17 @@
   "paper": "Paper",
   "q_no": 82,
   "context": null,
-  "question": "Just outside the hotel .. two bars, extremely beautiful as well as croww\n(a) is (b) are (c) has been (d) was",
-  "options": {},
-  "answer": null,
+  "question": "Just outside the hotel ... two bars, extremely beautiful as well as crowdy",
+  "options": {
+   "A": "is",
+   "B": "are",
+   "C": "has been",
+   "D": "was"
+  },
+  "answer": "B",
   "answer_text": null,
   "answer_note": null,
-  "answer_source": null,
+  "answer_source": "ai_answer",
   "has_visual": false,
   "text_source": "ocr",
   "page": 5,
@@ -1495,11 +1506,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete"
+   "reocr"
   ],
-  "images": [
-   "images/Gauhati-High-Court-JAA-2012-Paper/q082.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -1540,12 +1549,17 @@
   "paper": "Paper",
   "q_no": 84,
   "context": null,
-  "question": "They wanted money to purchase certain things for .. and to donate to their colleagues.\n(a) them (b) themselvs (c) ourselves (d) myslf",
-  "options": {},
-  "answer": null,
+  "question": "They wanted money to purchase certain things for ... and to donate to their colleagues.",
+  "options": {
+   "A": "them",
+   "B": "themselves",
+   "C": "ourselves",
+   "D": "myself"
+  },
+  "answer": "B",
   "answer_text": null,
   "answer_note": null,
-  "answer_source": null,
+  "answer_source": "ai_answer",
   "has_visual": false,
   "text_source": "ocr",
   "page": 6,
@@ -1554,11 +1568,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete"
+   "reocr"
   ],
-  "images": [
-   "images/Gauhati-High-Court-JAA-2012-Paper/q084.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -1842,12 +1854,17 @@
   "paper": "Paper",
   "q_no": 96,
   "context": null,
-  "question": "She rejected her proposal of marriage pointblank\n(a) directly (b) pointedly : (c)absurdly (d) briefly",
-  "options": {},
-  "answer": null,
+  "question": "She rejected her proposal of marriage point blank",
+  "options": {
+   "A": "directly",
+   "B": "pointedly",
+   "C": "absurdly",
+   "D": "briefly"
+  },
+  "answer": "A",
   "answer_text": null,
   "answer_note": null,
-  "answer_source": null,
+  "answer_source": "ai_answer",
   "has_visual": false,
   "text_source": "ocr",
   "page": 6,
@@ -1856,11 +1873,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete"
+   "reocr"
   ],
-  "images": [
-   "images/Gauhati-High-Court-JAA-2012-Paper/q096.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -1870,12 +1885,17 @@
   "paper": "Paper",
   "q_no": 97,
   "context": null,
-  "question": "He is in the habit of fishing in trouble waters\n(a) putting others in trouble (b) indulging in evil conspiracies aggravating the situation (d) taking advantage of troubled conditions for personal profit",
-  "options": {},
-  "answer": null,
+  "question": "He is in the habit of fishing in trouble waters",
+  "options": {
+   "A": "putting others in trouble",
+   "B": "indulging in evil conspiracies",
+   "C": "aggravating the situation",
+   "D": "taking advantage of troubled conditions for personal profit"
+  },
+  "answer": "D",
   "answer_text": null,
   "answer_note": null,
-  "answer_source": null,
+  "answer_source": "ai_answer",
   "has_visual": false,
   "text_source": "ocr",
   "page": 6,
@@ -1884,11 +1904,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete"
+   "reocr"
   ],
-  "images": [
-   "images/Gauhati-High-Court-JAA-2012-Paper/q097.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -1898,12 +1916,17 @@
   "paper": "Paper",
   "q_no": 98,
   "context": null,
-  "question": "Our school is within a stone's throw of the railway station\n(a) Within a certain radius : (b) at a short distance ) Within a definite circumference (d) very far away",
-  "options": {},
-  "answer": null,
+  "question": "Our school is within a stone's throw of the railway station",
+  "options": {
+   "A": "Within a certain radius",
+   "B": "at a short distance",
+   "C": "Within a definite circumference",
+   "D": "very far away"
+  },
+  "answer": "B",
   "answer_text": null,
   "answer_note": null,
-  "answer_source": null,
+  "answer_source": "ai_answer",
   "has_visual": false,
   "text_source": "ocr",
   "page": 6,
@@ -1912,11 +1935,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete"
+   "reocr"
   ],
-  "images": [
-   "images/Gauhati-High-Court-JAA-2012-Paper/q098.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -2046,12 +2067,17 @@
   "paper": "Paper",
   "q_no": 103,
   "context": null,
-  "question": "His logic --- every one including the experts\n(a) teased (b) defied : (c) surprise(d) confounde",
-  "options": {},
-  "answer": null,
+  "question": "His logic -------- every one including the experts",
+  "options": {
+   "A": "teased",
+   "B": "defied",
+   "C": "surprised",
+   "D": "confounded"
+  },
+  "answer": "D",
   "answer_text": null,
   "answer_note": null,
-  "answer_source": null,
+  "answer_source": "ai_answer",
   "has_visual": false,
   "text_source": "ocr",
   "page": 7,
@@ -2060,11 +2086,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete"
+   "reocr"
   ],
-  "images": [
-   "images/Gauhati-High-Court-JAA-2012-Paper/q103.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -2408,8 +2432,13 @@
   "paper": "Paper",
   "q_no": 115,
   "context": null,
-  "question": "On seeing the lion she felttoo muchafraid\n(a) very much(b) excessively (c) much (d) no improvement",
-  "options": {},
+  "question": "On seeing the lion she felt too much afraid",
+  "options": {
+   "A": "very much",
+   "B": "excessively",
+   "C": "much",
+   "D": "no improvement"
+  },
   "answer": null,
   "answer_text": null,
   "answer_note": null,
@@ -2422,11 +2451,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete"
+   "reocr"
   ],
-  "images": [
-   "images/Gauhati-High-Court-JAA-2012-Paper/q115.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -2496,12 +2523,17 @@
   "paper": "Paper",
   "q_no": 118,
   "context": null,
-  "question": "(a) return beginning (c) end (d) sign",
-  "options": {},
-  "answer": null,
+  "question": "With the '118' of the peace in Darjeeling, the area's most important industry , tea, is once again receiving the attention of the planters that it '119'. A most '120' development has been the reopening of long '121' tea estates, one after another. This is as it should be since the current production of 11 to 11.5 million kg falls '122' of the combined world and domestic demand for this exclusive '123' . What should be remembered in this context is that it is only recently, following '124' of the Darjeeling logo, that there is scientific promotion of this tea in the world market. In fact, apart from intensifying the logo campaign, drinking Darjeeling tea should be '125' as a 'concept'. But the generic '126' of Darjeeling tea will have meaning only if the stagnation in production level is broken. The problem of '127' alone cannot explain the awfully low average yield of 570kg/hectare.",
+  "options": {
+   "A": "return",
+   "B": "beginning",
+   "C": "end",
+   "D": "sign"
+  },
+  "answer": "A",
   "answer_text": null,
   "answer_note": null,
-  "answer_source": null,
+  "answer_source": "ai_answer",
   "has_visual": false,
   "text_source": "ocr",
   "page": 8,
@@ -2510,11 +2542,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete"
+   "reocr"
   ],
-  "images": [
-   "images/Gauhati-High-Court-JAA-2012-Paper/q118.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -2586,12 +2616,17 @@
   "paper": "Paper",
   "q_no": 121,
   "context": null,
-  "question": "(a) forgotten (b) suffered (c) closed (d) dragged",
-  "options": {},
-  "answer": null,
+  "question": "With the '118' of the peace in Darjeeling, the area's most important industry , tea, is once again receiving the attention of the planters that it '119'. A most '120' development has been the reopening of long '121' tea estates, one after another. This is as it should be since the current production of 11 to 11.5 million kg falls '122' of the combined world and domestic demand for this exclusive '123' . What should be remembered in this context is that it is only recently, following '124' of the Darjeeling logo, that there is scientific promotion of this tea in the world market. In fact, apart from intensifying the logo campaign, drinking Darjeeling tea should be '125' as a 'concept'. But the generic '126' of Darjeeling tea will have meaning only if the stagnation in production level is broken. The problem of '127' alone cannot explain the awfully low average yield of 570kg/hectare.",
+  "options": {
+   "A": "forgotten",
+   "B": "suffered",
+   "C": "closed",
+   "D": "dragged"
+  },
+  "answer": "C",
   "answer_text": null,
   "answer_note": null,
-  "answer_source": null,
+  "answer_source": "ai_answer",
   "has_visual": false,
   "text_source": "ocr",
   "page": 8,
@@ -2600,11 +2635,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete"
+   "reocr"
   ],
-  "images": [
-   "images/Gauhati-High-Court-JAA-2012-Paper/q121.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -2614,12 +2647,17 @@
   "paper": "Paper",
   "q_no": 122,
   "context": null,
-  "question": "(a) nearer (b) short (c) excess (d) more\n23. (a) beverage (b) brand oo () (d) quality",
-  "options": {},
-  "answer": null,
+  "question": "With the '118' of the peace in Darjeeling, the area's most important industry , tea, is once again receiving the attention of the planters that it '119'. A most '120' development has been the reopening of long '121' tea estates, one after another. This is as it should be since the current production of 11 to 11.5 million kg falls '122' of the combined world and domestic demand for this exclusive '123' . What should be remembered in this context is that it is only recently, following '124' of the Darjeeling logo, that there is scientific promotion of this tea in the world market. In fact, apart from intensifying the logo campaign, drinking Darjeeling tea should be '125' as a 'concept'. But the generic '126' of Darjeeling tea will have meaning only if the stagnation in production level is broken. The problem of '127' alone cannot explain the awfully low average yield of 570kg/hectare.",
+  "options": {
+   "A": "nearer",
+   "B": "short",
+   "C": "excess",
+   "D": "more"
+  },
+  "answer": "B",
   "answer_text": null,
   "answer_note": null,
-  "answer_source": null,
+  "answer_source": "ai_answer",
   "has_visual": false,
   "text_source": "ocr",
   "page": 8,
@@ -2628,11 +2666,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete"
+   "reocr"
   ],
-  "images": [
-   "images/Gauhati-High-Court-JAA-2012-Paper/q122.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -2704,8 +2740,13 @@
   "paper": "Paper",
   "q_no": 126,
   "context": null,
-  "question": "(a) production (b) status (c) quality (d) taste",
-  "options": {},
+  "question": "With the '118' of the peace in Darjeeling, the area's most important industry , tea, is once again receiving the attention of the planters that it '119'. A most '120' development has been the reopening of long '121' tea estates, one after another. This is as it should be since the current production of 11 to 11.5 million kg falls '122' of the combined world and domestic demand for this exclusive '123' . What should be remembered in this context is that it is only recently, following '124' of the Darjeeling logo, that there is scientific promotion of this tea in the world market. In fact, apart from intensifying the logo campaign, drinking Darjeeling tea should be '125' as a 'concept'. But the generic '126' of Darjeeling tea will have meaning only if the stagnation in production level is broken. The problem of '127' alone cannot explain the awfully low average yield of 570kg/hectare.",
+  "options": {
+   "A": "production",
+   "B": "status",
+   "C": "quality",
+   "D": "taste"
+  },
   "answer": null,
   "answer_text": null,
   "answer_note": null,
@@ -2718,11 +2759,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete"
+   "reocr"
   ],
-  "images": [
-   "images/Gauhati-High-Court-JAA-2012-Paper/q126.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -2917,8 +2956,13 @@
   "paper": "Paper",
   "q_no": 135,
   "context": null,
-  "question": "(a) X (b) Y (c) H (d) D",
-  "options": {},
+  "question": "Select the one which is different from the other three responses",
+  "options": {
+   "A": "X",
+   "B": "Y",
+   "C": "H",
+   "D": "D"
+  },
   "answer": null,
   "answer_text": null,
   "answer_note": null,
@@ -2931,11 +2975,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete"
+   "reocr"
   ],
-  "images": [
-   "images/Gauhati-High-Court-JAA-2012-Paper/q135.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -2945,8 +2987,13 @@
   "paper": "Paper",
   "q_no": 136,
   "context": null,
-  "question": "(a) ZKX] (b) CMAL (c) TGRF (d) FRTK",
-  "options": {},
+  "question": "Select the one which is different from the other three responses",
+  "options": {
+   "A": "ZKXJ",
+   "B": "CMAL",
+   "C": "TGRF",
+   "D": "FRTK"
+  },
   "answer": null,
   "answer_text": null,
   "answer_note": null,
@@ -2959,11 +3006,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete"
+   "reocr"
   ],
-  "images": [
-   "images/Gauhati-High-Court-JAA-2012-Paper/q136.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -2973,8 +3018,13 @@
   "paper": "Paper",
   "q_no": 137,
   "context": null,
-  "question": "a) ABJMN (b) QRTUJ (c) IXYOQ (d) WFGOP",
-  "options": {},
+  "question": "Select the one which is different from the other three responses",
+  "options": {
+   "A": "ABJMN",
+   "B": "QRTUJ",
+   "C": "IXYOQ",
+   "D": "WFGOP"
+  },
   "answer": null,
   "answer_text": null,
   "answer_note": null,
@@ -2987,11 +3037,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete"
+   "reocr"
   ],
-  "images": [
-   "images/Gauhati-High-Court-JAA-2012-Paper/q137.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -3001,12 +3049,17 @@
   "paper": "Paper",
   "q_no": 138,
   "context": null,
-  "question": "(a) 25,36 (b) 144,169 (c) 100,121 (d) 9,64",
-  "options": {},
-  "answer": null,
+  "question": "Select the one which is different from the other three responses",
+  "options": {
+   "A": "25,36",
+   "B": "144, 169",
+   "C": "100,121",
+   "D": "9,64"
+  },
+  "answer": "D",
   "answer_text": null,
   "answer_note": null,
-  "answer_source": null,
+  "answer_source": "ai_answer",
   "has_visual": false,
   "text_source": "ocr",
   "page": 9,
@@ -3015,11 +3068,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete"
+   "reocr"
   ],
-  "images": [
-   "images/Gauhati-High-Court-JAA-2012-Paper/q138.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -3091,8 +3142,13 @@
   "paper": "Paper",
   "q_no": 141,
   "context": null,
-  "question": "6:11::11:?\n(a) 6 _ (b) 18 _(c) 20 (d) 30",
-  "options": {},
+  "question": "Select the related letters/words/numbers from the given alternatives.\n6 : 11 :: 11 : ?",
+  "options": {
+   "A": "6",
+   "B": "18",
+   "C": "20",
+   "D": "30"
+  },
   "answer": null,
   "answer_text": null,
   "answer_note": null,
@@ -3105,11 +3161,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete"
+   "reocr"
   ],
-  "images": [
-   "images/Gauhati-High-Court-JAA-2012-Paper/q141.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -3429,12 +3483,17 @@
   "paper": "Paper",
   "q_no": 153,
   "context": null,
-  "question": "MEASUREMENT\n(a) MASTER (b) MANTLE (c) SUMMIT (d) ASSURE",
-  "options": {},
-  "answer": null,
+  "question": "In each of the following questions choose one word which can be formed from the letters of the given words using each letter only once.\nMEASUREMENT",
+  "options": {
+   "A": "MASTER",
+   "B": "MANTLE",
+   "C": "SUMMIT",
+   "D": "ASSURE"
+  },
+  "answer": "A",
   "answer_text": null,
   "answer_note": null,
-  "answer_source": null,
+  "answer_source": "ai_answer",
   "has_visual": false,
   "text_source": "ocr",
   "page": 9,
@@ -3443,11 +3502,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete"
+   "reocr"
   ],
-  "images": [
-   "images/Gauhati-High-Court-JAA-2012-Paper/q153.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -3580,12 +3637,17 @@
   "paper": "Paper",
   "q_no": 159,
   "context": null,
-  "question": "Forecast the growth rate for the year 1995 from the following date year 1990 1991 1992 1993 1994 1995 Growth 3.5 3.7 4.1 4.9 6.5 ? rate\n(a) 7.8 (b)8.6 (c)9.7 (d)9.9",
-  "options": {},
-  "answer": null,
+  "question": "Forecast the growth rate for the year 1995 from the following date\nyear | 1990 | 1991 | 1992 | 1993 | 1994 | 1995\nGrowth rate | 3.5 | 3.7 | 4.1 | 4.9 | 6.5 | ?",
+  "options": {
+   "A": "7.8",
+   "B": "8.6",
+   "C": "9.7",
+   "D": "9.9"
+  },
+  "answer": "C",
   "answer_text": null,
   "answer_note": null,
-  "answer_source": null,
+  "answer_source": "ai_answer",
   "has_visual": false,
   "text_source": "ocr",
   "page": 10,
@@ -3594,11 +3656,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete"
+   "reocr"
   ],
-  "images": [
-   "images/Gauhati-High-Court-JAA-2012-Paper/q159.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -3608,12 +3668,17 @@
   "paper": "Paper",
   "q_no": 160,
   "context": null,
-  "question": "Price of a commodity has increased by 60% by what percent much a consumer reduce the consumption of the commodity so as not to increase the expenditure?\n(a) 37 (b) 37.5 (c) 40.5 (d) 60",
-  "options": {},
-  "answer": null,
+  "question": "Price of a commodity has increased by 60% by what percent much a consumer reduce the consumption of the commodity so as not to increase the expenditure?",
+  "options": {
+   "A": "37",
+   "B": "37.5",
+   "C": "40.5",
+   "D": "60"
+  },
+  "answer": "B",
   "answer_text": null,
   "answer_note": null,
-  "answer_source": null,
+  "answer_source": "ai_answer",
   "has_visual": false,
   "text_source": "ocr",
   "page": 10,
@@ -3622,11 +3687,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete"
+   "reocr"
   ],
-  "images": [
-   "images/Gauhati-High-Court-JAA-2012-Paper/q160.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -3636,12 +3699,17 @@
   "paper": "Paper",
   "q_no": 161,
   "context": null,
-  "question": "Walking 6/7th of his usual speed, a man is 12 minutes too late. The usual time taken by him to cover that distance is\n(a) 1 h (b) 1 h 12minutes (c) 1 h 15minutes (d) 1 h20minutes",
-  "options": {},
-  "answer": null,
+  "question": "Walking \\(\\frac{6}{7}\\)th of his usual speed, a man is 12 minutes too late. The usual time taken by him to cover that distance is",
+  "options": {
+   "A": "1 h",
+   "B": "1 h 12 minutes",
+   "C": "1 h 15 minutes",
+   "D": "1 h 20 minutes"
+  },
+  "answer": "B",
   "answer_text": null,
   "answer_note": null,
-  "answer_source": null,
+  "answer_source": "ai_answer",
   "has_visual": false,
   "text_source": "ocr",
   "page": 10,
@@ -3650,11 +3718,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete"
+   "reocr"
   ],
-  "images": [
-   "images/Gauhati-High-Court-JAA-2012-Paper/q161.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -3664,12 +3730,17 @@
   "paper": "Paper",
   "q_no": 162,
   "context": null,
-  "question": "If I walk five k m /h, I miss a train by seven minute. If, however, I walkat 6 k m /h, I reach the station 5 minutes before the departure of the train. The distance (in k m) between the house and the station is\n(a) 6 (b) 5 (c) 4 (d) 3",
-  "options": {},
-  "answer": null,
+  "question": "If I walk five k m /h, I miss a train by seven minute. If, however, I walk at 6 k m /h, I reach the station 5 minutes before the departure of the train. The distance (in k m) between the house and the station is",
+  "options": {
+   "A": "6",
+   "B": "5",
+   "C": "4",
+   "D": "3"
+  },
+  "answer": "A",
   "answer_text": null,
   "answer_note": null,
-  "answer_source": null,
+  "answer_source": "ai_answer",
   "has_visual": false,
   "text_source": "ocr",
   "page": 10,
@@ -3678,11 +3749,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete"
+   "reocr"
   ],
-  "images": [
-   "images/Gauhati-High-Court-JAA-2012-Paper/q162.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -3692,12 +3761,17 @@
   "paper": "Paper",
   "q_no": 163,
   "context": null,
-  "question": "Simple interest on a certain sum is 16/25 of the sum. The rate percent, if the rate percent and time (in year) are equal, is\n(a) 6% (b) 8%(c) 10%(d)12%",
-  "options": {},
-  "answer": null,
+  "question": "Simple interest on a certain sum is \\(\\frac{16}{25}\\) of the sum. The rate percent, if the rate percent and time (in year) are equal, is",
+  "options": {
+   "A": "6%",
+   "B": "8%",
+   "C": "10%",
+   "D": "12%"
+  },
+  "answer": "B",
   "answer_text": null,
   "answer_note": null,
-  "answer_source": null,
+  "answer_source": "ai_answer",
   "has_visual": false,
   "text_source": "ocr",
   "page": 10,
@@ -3706,11 +3780,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete"
+   "reocr"
   ],
-  "images": [
-   "images/Gauhati-High-Court-JAA-2012-Paper/q163.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -4119,8 +4191,13 @@
   "paper": "Paper",
   "q_no": 178,
   "context": null,
-  "question": "Should educational qualification be laiddown for Ministers? I. Yes, because uneducated Ministerscannot takecorrect decisions II. No, because in a democratic set up such a qualification is not laid",
-  "options": {},
+  "question": "Should educational qualification be laid down for Ministers ?\nI. Yes, because uneducated Ministers cannot take correct decisions\nII. No, because in a democratic set up such a qualification is not laid",
+  "options": {
+   "A": "If only argument I is forceful",
+   "B": "If only argument II is forceful",
+   "C": "If both argument I & II are forceful",
+   "D": "If neither I nor II is forceful"
+  },
   "answer": null,
   "answer_text": null,
   "answer_note": null,
@@ -4133,11 +4210,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete"
+   "reocr"
   ],
-  "images": [
-   "images/Gauhati-High-Court-JAA-2012-Paper/q178.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -4528,12 +4603,17 @@
   "paper": "Paper",
   "q_no": 194,
   "context": null,
-  "question": "In 10 years A will be twice as old as B was 10 years ago. If A is now 9years older than B, the present age of B is\n(a) 29 years (b) 39 years (c) 49 years (d) 19 years.",
-  "options": {},
-  "answer": null,
+  "question": "In 10 years A will be twice as old as B was 10 years ago. If A is now 9 years older than B, the present age of B is",
+  "options": {
+   "A": "29 years",
+   "B": "39 years",
+   "C": "49 years",
+   "D": "19 years"
+  },
+  "answer": "B",
   "answer_text": null,
   "answer_note": null,
-  "answer_source": null,
+  "answer_source": "ai_answer",
   "has_visual": false,
   "text_source": "ocr",
   "page": 12,
@@ -4542,11 +4622,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete"
+   "reocr"
   ],
-  "images": [
-   "images/Gauhati-High-Court-JAA-2012-Paper/q194.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {

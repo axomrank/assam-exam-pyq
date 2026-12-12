@@ -1690,10 +1690,10 @@
   "paper": "Bio-GS-SO-26-2023",
   "q_no": 59,
   "context": null,
-  "question": "AgCl is crystallized from molten AgCl, containing a little CdCl2. The solid obtained will have",
+  "question": "AgCl is crystallized from molten AgCl, containing a little \\(\\text{CdCl}_{2}\\). The solid obtained will have",
   "options": {
-   "A": "cationic vacancies equal to number of Cd2+$ ions incorporated",
-   "B": "cationic vacancies equal to double the number of Cd2+ ions",
+   "A": "cationic vacancies equal to number of \\(\\text{Cd}^{2+}\\) ions incorporated",
+   "B": "cationic vacancies equal to double the number of \\(\\text{Cd}^{2+}\\) ions",
    "C": "anionic vacancies",
    "D": "neither cationic nor anionic vacancies"
   },
@@ -1709,7 +1709,7 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "symbols"
+   "reocr"
   ],
   "images": [],
   "in_site": true
@@ -2422,12 +2422,12 @@
   "paper": "Bio-GS-SO-26-2023",
   "q_no": 84,
   "context": null,
-  "question": "She was the niece of legendary filmmaker Pramathesh Chandra Barua and was born in Dhubri in 1934. She was conferred Padma Shri for her contribution in the folk song. She was\n(A) Parbati Prasad Barua",
+  "question": "She was the niece of legendary filmmaker Pramathesh Chandra Barua and was born in Dhubri in 1934. She was conferred Padma Shri for her contribution in the folk song. She was",
   "options": {
-   "A": "Sudeshna Sarma",
-   "B": ". Pratima Barua Pandey",
-   "C": "None of them",
-   "D": "a$"
+   "A": "Parbati Prasad Barua",
+   "B": "Sudeshna Sarma",
+   "C": "Pratima Barua Pandey",
+   "D": "None of them"
   },
   "answer": "C",
   "answer_text": null,
@@ -2441,7 +2441,7 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "symbols"
+   "reocr"
   ],
   "images": [],
   "in_site": true

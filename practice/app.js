@@ -25,6 +25,14 @@
     titleEl.textContent = title; back.hidden = !up; back.onclick = function () { location.hash = up; };
     app.replaceChildren.apply(app, nodes); window.scrollTo(0, 0);
   }
+  // formulas are stored as LaTeX between \( and \); KaTeX renders them when it has loaded
+  var mathPending = false;
+  function renderMath() {
+    mathPending = false;
+    if (window.renderMathInElement) renderMathInElement(app, { delimiters: [{ left: '\\(', right: '\\)', display: false }, { left: '\\[', right: '\\]', display: true }], throwOnError: false });
+  }
+  new MutationObserver(function () { if (!mathPending) { mathPending = true; requestAnimationFrame(renderMath); } }).observe(app, { childList: true, subtree: true });
+  window.addEventListener('load', renderMath);
   function nice(s) { return s.replace(/-/g, ' '); }
   function load(id, cb) {
     if (papers[id]) return cb(papers[id]);

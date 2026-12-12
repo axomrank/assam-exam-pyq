@@ -2088,12 +2088,12 @@
   "paper": "UTO-GS-General-Eng-Question-Paper-29-2025",
   "q_no": 72,
   "context": null,
-  "question": "A tank is being filled with water by two inlet pipes. Pipe A can fill the tank in 12 hours, and Pipe B can fill it in 18 hours. At the same time, an outlet pipe, Pipe C, can empty the tank in 36 hours. If all three pipes are opened simultaneously, how long will it take to fill the tank?\n(A) 10 hours\n( 18 hours\n) 9 hours\n(D) 6 hours\n7. The present age of a father is 3 times his son's age. After 10 years, the father will be twice as old as his son. Find the present age of the son.",
+  "question": "A tank is being filled with water by two inlet pipes. Pipe A can fill the tank in 12 hours, and Pipe B can fill it in 18 hours. At the same time, an outlet pipe, Pipe C, can empty the tank in 36 hours. If all three pipes are opened simultaneously, how long will it take to fill the tank?",
   "options": {
-   "A": "8 years",
-   "B": "10 years",
-   "C": "11 years",
-   "D": "14 years"
+   "A": "10 hours",
+   "B": "18 hours",
+   "C": "9 hours",
+   "D": "6 hours"
   },
   "answer": "C",
   "answer_text": null,
@@ -2107,11 +2107,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "match_unverified"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-Urban-Technical-Officer-2025-UTO-GS-General-Eng-Question-Paper-29-2025/q072.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {

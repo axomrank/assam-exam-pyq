@@ -538,17 +538,17 @@
   "paper": "Paper-I",
   "q_no": 100,
   "context": null,
-  "question": "a) then\tb) than\tc) never\td) again\nPART B: GENERAL KNOWLEDGE\nAnswer the following by marking the correct response from",
+  "question": "The prices in the domestic [91] continue to rule high in the [92] year despite the expectation of a [93] production as compared to the previous year. According to the preliminary assessment [94] on the weather [95] in recent months, tea output in 2016 may reach 1000 million kg as [96] 950 million kg last year. During the past three months, tea prices have generally shown an [97]. Unlike last year, when tea prices rose dramatically, this year prices seem to have [98] at a rather high level. In the subsequent four months, the [99] average price showed a downtrend but in September, the prices have [100] hardened to a considerable extent.",
   "options": {
-   "A": ",",
-   "B": ",",
-   "C": "and",
-   "D": ""
+   "A": "then",
+   "B": "than",
+   "C": "never",
+   "D": "again"
   },
-  "answer": null,
+  "answer": "D",
   "answer_text": null,
   "answer_note": null,
-  "answer_source": null,
+  "answer_source": "ai_answer",
   "has_visual": true,
   "text_source": "pdf_text",
   "page": 11,
@@ -557,12 +557,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete",
-   "options_repeat"
+   "reocr"
   ],
-  "images": [
-   "images/APDCL-AAO-2016-Paper-I/q100.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -756,17 +753,17 @@
   "paper": "Paper-I",
   "q_no": 107,
   "context": null,
-  "question": "When was the postal department set up in India?\n1837\t1911\n1854\t1921\n-11-",
+  "question": "When was the postal department set up in India?",
   "options": {
-   "A": "",
-   "B": "",
-   "C": "",
-   "D": ""
+   "A": "1837",
+   "B": "1854",
+   "C": "1911",
+   "D": "1921"
   },
-  "answer": null,
+  "answer": "B",
   "answer_text": null,
   "answer_note": null,
-  "answer_source": null,
+  "answer_source": "ai_answer",
   "has_visual": true,
   "text_source": "pdf_text",
   "page": 11,
@@ -775,12 +772,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete",
-   "options_repeat"
+   "reocr"
   ],
-  "images": [
-   "images/APDCL-AAO-2016-Paper-I/q107.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {

@@ -6,8 +6,13 @@
   "paper": "JE-PHE-GS-QP-27-2025",
   "q_no": 1,
   "context": null,
-  "question": "25th Shanghai Cooperation Organi-zation (SCO) Heads of State Council Summit (2025) was held in\n() Beijing Tianjin\nMoscow (New Delhi",
-  "options": {},
+  "question": "25th Shanghai Cooperation Organization (SCO) Heads of State Council Summit (2025) was held in",
+  "options": {
+   "A": "Beijing",
+   "B": "Tianjin",
+   "C": "Moscow",
+   "D": "New Delhi"
+  },
   "answer": "B",
   "answer_text": null,
   "answer_note": null,
@@ -20,11 +25,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-JE-PHE-2025-JE-PHE-GS-QP-27-2025/q001.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -2495,8 +2498,13 @@
   "paper": "JE-PHE-GS-QP-27-2025",
   "q_no": 86,
   "context": null,
-  "question": "A 1 kilometre long train is running at a speed of 60 km per hour. It is passing through a tunnel which is 1000 metres long. How much time will the train take to come out of the tunnel completely?\n(A) 1 minute 2 minutes () 5 minutes (D) 29 minutes",
-  "options": {},
+  "question": "A 1 kilometre long train is running at a speed of 60 km per hour. It is passing through a tunnel which is 1000 metres long. How much time will the train take to come out of the tunnel completely?",
+  "options": {
+   "A": "1 minute",
+   "B": "2 minutes",
+   "C": "5 minutes",
+   "D": "29 minutes"
+  },
   "answer": "B",
   "answer_text": null,
   "answer_note": null,
@@ -2509,11 +2517,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-JE-PHE-2025-JE-PHE-GS-QP-27-2025/q086.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -2697,8 +2703,13 @@
   "paper": "JE-PHE-GS-QP-27-2025",
   "q_no": 93,
   "context": null,
-  "question": "A does 80% of a work in 20 days. He then calls B and they together finish the remaining work in 3 days. How many days B alone would take to do the whole work? 29 days s (B) 34½ days\n(C) 36½ days (D) 37½ days",
-  "options": {},
+  "question": "A does 80% of a work in 20 days. He then calls B and they together finish the remaining work in 3 days. How many days B alone would take to do the whole work?",
+  "options": {
+   "A": "29 days",
+   "B": "\\(34\\frac{1}{2}\\) days",
+   "C": "\\(36\\frac{1}{2}\\) days",
+   "D": "\\(37\\frac{1}{2}\\) days"
+  },
   "answer": "D",
   "answer_text": null,
   "answer_note": null,
@@ -2711,11 +2722,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-JE-PHE-2025-JE-PHE-GS-QP-27-2025/q093.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {

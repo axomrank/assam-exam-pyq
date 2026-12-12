@@ -1613,12 +1613,17 @@
   "paper": "Paper",
   "q_no": 54,
   "context": null,
-  "question": "A Addmisible",
-  "options": {},
-  "answer": null,
+  "question": "Choose the correct spelling",
+  "options": {
+   "A": "Addmisible",
+   "B": "Admisible",
+   "C": "Addmissible",
+   "D": "Admissible"
+  },
+  "answer": "D",
   "answer_text": null,
   "answer_note": null,
-  "answer_source": null,
+  "answer_source": "ai_answer",
   "has_visual": false,
   "text_source": "ocr",
   "page": 4,
@@ -1627,11 +1632,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete"
+   "reocr"
   ],
-  "images": [
-   "images/Gauhati-High-Court-JAA-2018-Paper/q054.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -1793,12 +1796,17 @@
   "paper": "Paper",
   "q_no": 60,
   "context": null,
-  "question": "A Loggerhades B Loggerheds C Logerheads",
-  "options": {},
-  "answer": null,
+  "question": "Choose the correct spelling",
+  "options": {
+   "A": "Loggerhades",
+   "B": "Loggerheds",
+   "C": "Logerheads",
+   "D": "Loggerheads"
+  },
+  "answer": "D",
   "answer_text": null,
   "answer_note": null,
-  "answer_source": null,
+  "answer_source": "ai_answer",
   "has_visual": false,
   "text_source": "ocr",
   "page": 5,
@@ -1807,11 +1815,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete"
+   "reocr"
   ],
-  "images": [
-   "images/Gauhati-High-Court-JAA-2018-Paper/q060.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -2311,8 +2317,13 @@
   "paper": "Paper",
   "q_no": 78,
   "context": null,
-  "question": "He is ...dancer.\nA. A skilled : B. An adept",
-  "options": {},
+  "question": "He is ... dancer.",
+  "options": {
+   "A": "A skilled",
+   "B": "An adept",
+   "C": "An adapt",
+   "D": "A expert"
+  },
   "answer": null,
   "answer_text": null,
   "answer_note": null,
@@ -2325,11 +2336,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete"
+   "reocr"
   ],
-  "images": [
-   "images/Gauhati-High-Court-JAA-2018-Paper/q078.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -2707,12 +2716,17 @@
   "paper": "Paper",
   "q_no": 91,
   "context": null,
-  "question": "Find the number of devisers of 1420 A 13 B 10",
-  "options": {},
-  "answer": null,
+  "question": "Find the number of devisers of 1420",
+  "options": {
+   "A": "13",
+   "B": "10",
+   "C": "14",
+   "D": "12"
+  },
+  "answer": "D",
   "answer_text": null,
   "answer_note": null,
-  "answer_source": null,
+  "answer_source": "ai_answer",
   "has_visual": false,
   "text_source": "ocr",
   "page": 6,
@@ -2721,11 +2735,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete"
+   "reocr"
   ],
-  "images": [
-   "images/Gauhati-High-Court-JAA-2018-Paper/q091.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -2735,12 +2747,17 @@
   "paper": "Paper",
   "q_no": 92,
   "context": null,
-  "question": "Two successive discount of 10% and 20% are equivalent to a single discount of ... A 26% B 25%",
-  "options": {},
-  "answer": null,
+  "question": "Two successive discount of 10% and 20% are equivalent to a single discount of ......",
+  "options": {
+   "A": "26%",
+   "B": "25%",
+   "C": "30%",
+   "D": "28%"
+  },
+  "answer": "D",
   "answer_text": null,
   "answer_note": null,
-  "answer_source": null,
+  "answer_source": "ai_answer",
   "has_visual": false,
   "text_source": "ocr",
   "page": 6,
@@ -2749,11 +2766,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete"
+   "reocr"
   ],
-  "images": [
-   "images/Gauhati-High-Court-JAA-2018-Paper/q092.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -2763,12 +2778,17 @@
   "paper": "Paper",
   "q_no": 93,
   "context": null,
-  "question": "Ramesh bought bananas @ half a dozen for a Rupee, how many for a rupee he should sell to gain profit of 20%? A 3 B 5",
-  "options": {},
-  "answer": null,
+  "question": "Ramesh bought bananas @ half a dozen for a Rupee, how many for a rupee he should sell to gain profit of 20%?",
+  "options": {
+   "A": "3",
+   "B": "5",
+   "C": "2",
+   "D": "4"
+  },
+  "answer": "B",
   "answer_text": null,
   "answer_note": null,
-  "answer_source": null,
+  "answer_source": "ai_answer",
   "has_visual": false,
   "text_source": "ocr",
   "page": 6,
@@ -2777,11 +2797,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete"
+   "reocr"
   ],
-  "images": [
-   "images/Gauhati-High-Court-JAA-2018-Paper/q093.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -2791,12 +2809,17 @@
   "paper": "Paper",
   "q_no": 94,
   "context": null,
-  "question": "There is provision of food in the barrack for 1200 soldiers for 60 days. After 15 days, 200 soldiers leave the barrack. Remaining food will lasts for how many days? A 50 days B 45 days",
-  "options": {},
-  "answer": null,
+  "question": "There is provision of food in the barrack for 1200 soldiers for 60 days. After 15 days, 200 soldiers leave the barrack. Remaining food will lasts for how many days?",
+  "options": {
+   "A": "50 days",
+   "B": "45 days",
+   "C": "54 days",
+   "D": "58 days"
+  },
+  "answer": "C",
   "answer_text": null,
   "answer_note": null,
-  "answer_source": null,
+  "answer_source": "ai_answer",
   "has_visual": false,
   "text_source": "ocr",
   "page": 6,
@@ -2805,11 +2828,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete"
+   "reocr"
   ],
-  "images": [
-   "images/Gauhati-High-Court-JAA-2018-Paper/q094.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -2848,12 +2869,17 @@
   "paper": "Paper",
   "q_no": 96,
   "context": null,
-  "question": "Ram's present age is two-fifth of the age of his mother. After eight years, he will be one-half of the age of his mother. How old is the mother at present? A 32 years B 36 C 40 years\nChoose the word that is the most essential part of the underlined word.",
-  "options": {},
-  "answer": null,
+  "question": "Ram's present age is two-fifth of the age of his mother. After eight years, he will be one-half of the age of his mother. How old is the mother at present?",
+  "options": {
+   "A": "32 years",
+   "B": "36",
+   "C": "40 years",
+   "D": "48 years"
+  },
+  "answer": "C",
   "answer_text": null,
   "answer_note": null,
-  "answer_source": null,
+  "answer_source": "ai_answer",
   "has_visual": false,
   "text_source": "ocr",
   "page": 7,
@@ -2862,11 +2888,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete"
+   "reocr"
   ],
-  "images": [
-   "images/Gauhati-High-Court-JAA-2018-Paper/q096.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {

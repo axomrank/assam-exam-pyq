@@ -184,7 +184,7 @@
   "paper": "Chemistry-PYQ-Soil-Con-Rngr",
   "q_no": 7,
   "context": null,
-  "question": "The half-life period ti of a reaction 2 varies with the initial concentration of the reaction as t1 1 The $\\frac {2 }$ $A \\o}$ order of the reaction is",
+  "question": "The half-life period \\(t_{1/2}\\) of a reaction varies with the initial concentration of the reaction as \\(t_{1/2} \\propto \\frac{1}{[A]^{0}}\\). The order of the reaction is",
   "options": {
    "A": "zero",
    "B": "first",
@@ -203,8 +203,7 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "symbols",
-   "image_dropped_checked"
+   "reocr"
   ],
   "images": [],
   "in_site": true
@@ -216,12 +215,12 @@
   "paper": "Chemistry-PYQ-Soil-Con-Rngr",
   "q_no": 8,
   "context": null,
-  "question": "The relationship between Kp and Kc for the reaction A2(g) + 3B2(g) → 2AB3(g) is",
+  "question": "The relationship between \\(K_p\\) and \\(K_c\\) for the reaction \\(A_2(g)+3B_2(g)\\rightarrow 2AB_3(g)\\) is",
   "options": {
-   "A": "Kp=Kc",
-   "B": "Kp≠Kc",
-   "C": "Kp= Kc(RT)",
-   "D": "Kp=Kc(RT)-2"
+   "A": "\\(K_p=K_c\\)",
+   "B": "\\(K_p\\neq K_c\\)",
+   "C": "\\(K_p=K_c(RT)\\)",
+   "D": "\\(K_p=K_c(RT)^{-2}\\)"
   },
   "answer": "D",
   "answer_text": null,
@@ -235,11 +234,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "math"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-Soil-Conservation-Ranger-2025-Chemistry-PYQ-Soil-Con-Rngr/q008.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -367,12 +364,12 @@
   "paper": "Chemistry-PYQ-Soil-Con-Rngr",
   "q_no": 13,
   "context": null,
-  "question": "What will be the unit of rate constant k if its reaction rate is given by K[CHCOOH]2? 3",
+  "question": "What will be the unit of rate constant \\(k\\) if its reaction rate is given by \\(k[\\text{CH}_3\\text{COOH}]^{\\frac{3}{2}}\\)?",
   "options": {
-   "A": "mol L-1 s-1",
-   "B": "L2}$mol- 2}$s-1$",
-   "C": "L³3 mol -^{2} s-1$",
-   "D": "s-1"
+   "A": "\\(\\text{mol L}^{-1}\\text{s}^{-1}\\)",
+   "B": "\\(\\text{L}^{\\frac{1}{2}}\\text{mol}^{-\\frac{1}{2}}\\text{s}^{-1}\\)",
+   "C": "\\(\\text{L}^{3}\\text{mol}^{-\\frac{3}{2}}\\text{s}^{-1}\\)",
+   "D": "\\(\\text{s}^{-1}\\)"
   },
   "answer": "B",
   "answer_text": null,
@@ -386,9 +383,7 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "symbols",
-   "low_confidence",
-   "image_dropped_checked"
+   "reocr"
   ],
   "images": [],
   "in_site": true
@@ -400,12 +395,12 @@
   "paper": "Chemistry-PYQ-Soil-Con-Rngr",
   "q_no": 14,
   "context": null,
-  "question": "The expression for equivalent conductance at infinite dilution of Al2(SO4)3 is",
+  "question": "The expression for equivalent conductance at infinite dilution of \\(\\text{Al}_2(\\text{SO}_4)_3\\) is",
   "options": {
-   "A": "3λ°A13++2λ°O\\-",
-   "B": "λ^°A13}+λ°O2-",
-   "C": "2λ°A13++3x°O2-",
-   "D": "-/2 $λ^°A1$ + 13 $^°sO^\\$"
+   "A": "\\(3\\lambda^{\\circ}\\text{Al}^{3+}+2\\lambda^{\\circ}\\text{SO}_4^{2-}\\)",
+   "B": "\\(\\lambda^{\\circ}\\text{Al}^{3+}+\\lambda^{\\circ}\\text{SO}_4^{2-}\\)",
+   "C": "\\(2\\lambda^{\\circ}\\text{Al}^{3+}+3\\lambda^{\\circ}\\text{SO}_4^{2-}\\)",
+   "D": "\\(\\frac{1}{2}\\lambda^{\\circ}\\text{Al}^{3+}+\\frac{1}{3}\\lambda^{\\circ}\\text{SO}_4^{2-}\\)"
   },
   "answer": "C",
   "answer_text": null,
@@ -419,9 +414,7 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "symbols",
-   "low_confidence",
-   "image_dropped_checked"
+   "reocr"
   ],
   "images": [],
   "in_site": true
@@ -549,12 +542,12 @@
   "paper": "Chemistry-PYQ-Soil-Con-Rngr",
   "q_no": 19,
   "context": null,
-  "question": "A solid is formed by two elements X and Y. The element X forms hexagonal close-packed lattice while the element Y occupies two-thirds of the tetra-hedral voids. The formula of the compound would be",
+  "question": "A solid is formed by two elements \\(X\\) and \\(Y\\). The element \\(X\\) forms hexagonal close-packed lattice while the element \\(Y\\) occupies two-thirds of the tetra-hedral voids. The formula of the compound would be",
   "options": {
-   "A": "XY",
-   "B": "X_2Y3$",
-   "C": "X_3Y4",
-   "D": "X4Y3"
+   "A": "\\(XY\\)",
+   "B": "\\(X_{2}Y_{3}\\)",
+   "C": "\\(X_{3}Y_{4}\\)",
+   "D": "\\(X_{4}Y_{3}\\)"
   },
   "answer": "C",
   "answer_text": null,
@@ -568,7 +561,7 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "symbols"
+   "reocr"
   ],
   "images": [],
   "in_site": true
@@ -820,12 +813,12 @@
   "paper": "Chemistry-PYQ-Soil-Con-Rngr",
   "q_no": 28,
   "context": null,
-  "question": "The state of hybridization of S in SF4 is",
+  "question": "The state of hybridization of S in \\(\\text{SF}_4\\) is",
   "options": {
-   "A": "sp^3 d{}$",
-   "B": "sp^d",
-   "C": "sp^{3",
-   "D": "εPds ()"
+   "A": "\\(sp^{3}d^{2}\\)",
+   "B": "\\(sp^{3}d\\)",
+   "C": "\\(sp^{3}\\)",
+   "D": "\\(sp^{3}d^{3}\\)"
   },
   "answer": "B",
   "answer_text": null,
@@ -839,9 +832,7 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "symbols",
-   "low_confidence",
-   "image_dropped_checked"
+   "reocr"
   ],
   "images": [],
   "in_site": true
@@ -944,10 +935,10 @@
   "context": null,
   "question": "In an octahedral environment, which of the following electronic configurations have contribution from orbital angular momentum?",
   "options": {
-   "A": "High-spin d and high-spin",
-   "B": "d{2 $and d{$",
-   "C": "d{2 and high-spin",
-   "D": "d and high-spin d"
+   "A": "High-spin \\(d^{4}\\) and high-spin \\(d^{6}\\)",
+   "B": "\\(d^{1}\\) and \\(d^{2}\\)",
+   "C": "\\(d^{2}\\) and high-spin \\(d^{6}\\)",
+   "D": "\\(d^{1}\\) and high-spin \\(d^{4}\\)"
   },
   "answer": "C",
   "answer_text": null,
@@ -961,7 +952,7 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "symbols"
+   "reocr"
   ],
   "images": [],
   "in_site": true
@@ -1180,7 +1171,7 @@
   "paper": "Chemistry-PYQ-Soil-Con-Rngr",
   "q_no": 40,
   "context": null,
-  "question": "Which of the following chromato-graphies is not a partition chromatography?",
+  "question": "Which of the following chromatographies is not a partition chromatography?",
   "options": {
    "A": "Paper chromatography",
    "B": "Gas-liquid chromatography",
@@ -1198,10 +1189,10 @@
   "subject": "",
   "topic": "",
   "subtopic": "",
-  "flags": [],
-  "images": [
-   "images/APSC-Soil-Conservation-Ranger-2025-Chemistry-PYQ-Soil-Con-Rngr/q040.webp"
+  "flags": [
+   "reocr"
   ],
+  "images": [],
   "in_site": true
  },
  {
@@ -1604,12 +1595,17 @@
   "paper": "Chemistry-PYQ-Soil-Con-Rngr",
   "q_no": 54,
   "context": null,
-  "question": "The oxidation of thiosulphate ion by iodine gives\n(A) so^f$ (B) S40}$ 2-",
-  "options": {},
-  "answer": null,
+  "question": "The oxidation of thiosulphate ion by iodine gives",
+  "options": {
+   "A": "\\(\\text{SO}_3^{2-}\\)",
+   "B": "\\(\\text{S}_4\\text{O}_6^{2-}\\)",
+   "C": "\\(\\text{S}_2\\text{O}_8^{2-}\\)",
+   "D": "\\(\\text{SO}_4^{2-}\\)"
+  },
+  "answer": "B",
   "answer_text": null,
   "answer_note": null,
-  "answer_source": null,
+  "answer_source": "ai_answer",
   "has_visual": false,
   "text_source": "ocr",
   "page": 10,
@@ -1618,12 +1614,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete",
-   "symbols"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-Soil-Conservation-Ranger-2025-Chemistry-PYQ-Soil-Con-Rngr/q054.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -1810,8 +1803,13 @@
   "paper": "Chemistry-PYQ-Soil-Con-Rngr",
   "q_no": 61,
   "context": null,
-  "question": "A conjugate acid of HPO2- 4 is\n(A) $PO \\ $\n)H3PO4 (DH2PO4",
-  "options": {},
+  "question": "A conjugate acid of \\(\\text{HPO}_4^{2-}\\) is",
+  "options": {
+   "A": "\\(\\text{PO}_4^{3-}\\)",
+   "B": "\\(\\text{HPO}_3^{2-}\\)",
+   "C": "\\(\\text{H}_3\\text{PO}_4\\)",
+   "D": "\\(\\text{H}_2\\text{PO}_4^{-}\\)"
+  },
   "answer": "D",
   "answer_text": null,
   "answer_note": null,
@@ -1824,12 +1822,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete",
-   "symbols"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-Soil-Conservation-Ranger-2025-Chemistry-PYQ-Soil-Con-Rngr/q061.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -1900,12 +1895,12 @@
   "paper": "Chemistry-PYQ-Soil-Con-Rngr",
   "q_no": 64,
   "context": null,
-  "question": "The correct order of hybridization of the central atom in the species NH3, [PtC14]²2-, PCl5 and NO2 is",
+  "question": "The correct order of hybridization of the central atom in the species \\(\\text{NH}_3\\), \\([\\text{PtCl}_4]^{2-}\\), \\(\\text{PCl}_5\\) and \\(\\text{NO}_2^{+}\\) is",
   "options": {
-   "A": "dsp{2,$sp3,$dsp{3,sp",
-   "B": "sp{3,$dsp{2$sp³d,sp",
-   "C": "dsp{2,$sp3,$sp³d,sp2",
-   "D": "sp3,dsp{2,$dsp3,sp{2"
+   "A": "\\(dsp^{2}\\), \\(sp^{3}\\), \\(dsp^{3}\\), \\(sp\\)",
+   "B": "\\(sp^{3}\\), \\(dsp^{2}\\), \\(sp^{3}d\\), \\(sp\\)",
+   "C": "\\(dsp^{2}\\), \\(sp^{3}\\), \\(sp^{3}d\\), \\(sp^{2}\\)",
+   "D": "\\(sp^{3}\\), \\(dsp^{2}\\), \\(dsp^{3}\\), \\(sp^{2}\\)"
   },
   "answer": "B",
   "answer_text": null,
@@ -1919,9 +1914,7 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "symbols",
-   "low_confidence",
-   "image_dropped_checked"
+   "reocr"
   ],
   "images": [],
   "in_site": true
@@ -1962,12 +1955,12 @@
   "paper": "Chemistry-PYQ-Soil-Con-Rngr",
   "q_no": 66,
   "context": null,
-  "question": "Which decay process does $2^→z-1y^+ 1e^0+vrepresent?",
+  "question": "Which decay process does \\({}_{Z}X^{A} \\rightarrow {}_{Z-1}Y^{A} + {}_{1}e^{0} + \\nu\\) represent?",
   "options": {
-   "A": "α-decay",
-   "B": "β-decay",
-   "C": "β+-decay",
-   "D": "γ-decay"
+   "A": "\\(\\alpha\\)-decay",
+   "B": "\\(\\beta^{-}\\)-decay",
+   "C": "\\(\\beta^{+}\\)-decay",
+   "D": "\\(\\gamma\\)-decay"
   },
   "answer": "B",
   "answer_text": null,
@@ -1981,8 +1974,7 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "symbols",
-   "image_dropped_checked"
+   "reocr"
   ],
   "images": [],
   "in_site": true
@@ -2083,12 +2075,12 @@
   "paper": "Chemistry-PYQ-Soil-Con-Rngr",
   "q_no": 70,
   "context": null,
-  "question": "Given that Eo =0.337 V Cu^{2}+/Cu and Eo 0.153 V, the value Cu*/Cu of $Cu^{2}/Cu is",
+  "question": "Given that \\(E^{\\circ}_{\\text{Cu}^{2+}/\\text{Cu}}=0.337\\ \\text{V}\\) and \\(E^{\\circ}_{\\text{Cu}^{+}/\\text{Cu}}=0.153\\ \\text{V}\\), the value of \\(E^{\\circ}_{\\text{Cu}^{2+}/\\text{Cu}^{+}}\\) is",
   "options": {
    "A": "0.521 V",
-   "B": "0·827 V",
-   "C": "0·490 V",
-   "D": "0·184 V"
+   "B": "0.827 V",
+   "C": "0.490 V",
+   "D": "0.184 V"
   },
   "answer": "A",
   "answer_text": null,
@@ -2102,8 +2094,7 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "symbols",
-   "image_dropped_checked"
+   "reocr"
   ],
   "images": [],
   "in_site": true
@@ -2181,10 +2172,10 @@
   "context": null,
   "question": "The general electronic configuration of lanthanides is represented by",
   "options": {
-   "A": "(n-1)^1-10ns1-2",
-   "B": "(n-2)1-14(n-1)α0-1ns2",
-   "C": "(n-2)f 0-14(n-1)^{10ns2",
-   "D": "(n-2)α0-1(n-1) 0-14ns2$"
+   "A": "\\((n-1)d^{1-10}ns^{1-2}\\)",
+   "B": "\\((n-2)f^{1-14}(n-1)d^{0-1}ns^{2}\\)",
+   "C": "\\((n-2)f^{0-14}(n-1)d^{10}ns^{2}\\)",
+   "D": "\\((n-2)d^{0-1}(n-1)f^{0-14}ns^{2}\\)"
   },
   "answer": "B",
   "answer_text": null,
@@ -2198,9 +2189,7 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "symbols",
-   "low_confidence",
-   "image_dropped_checked"
+   "reocr"
   ],
   "images": [],
   "in_site": true
@@ -2654,12 +2643,12 @@
   "paper": "Chemistry-PYQ-Soil-Con-Rngr",
   "q_no": 89,
   "context": null,
-  "question": "Which of the following species has N in sp-hybridization?",
+  "question": "Which of the following species has N in \\(sp\\)-hybridization?",
   "options": {
-   "A": "EON (∀)",
-   "B": "NO \\f}$",
-   "C": "NO2",
-   "D": "NO2"
+   "A": "\\(\\text{NO}_3^{-}\\)",
+   "B": "\\(\\text{NO}_2^{+}\\)",
+   "C": "\\(\\text{NO}_2\\)",
+   "D": "\\(\\text{NO}_2^{-}\\)"
   },
   "answer": "B",
   "answer_text": null,
@@ -2673,12 +2662,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_repeat",
-   "symbols"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-Soil-Conservation-Ranger-2025-Chemistry-PYQ-Soil-Con-Rngr/q089.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -2868,12 +2854,12 @@
   "paper": "Chemistry-PYQ-Soil-Con-Rngr",
   "q_no": 96,
   "context": null,
-  "question": "The correct order of energies of d-orbitals of metal ion in a square planar complex is",
+  "question": "The correct order of energies of \\(d\\)-orbitals of metal ion in a square planar complex is",
   "options": {
-   "A": "dxy=dyz=dzx>x2-y{2}={2",
-   "B": "x2-y2>xy>_2}>$xz=dyz",
-   "C": "x2-y{2={2 >xy=yz=dzx",
-   "D": "dx2=dy2>xy>{2>x2-y{2"
+   "A": "\\(d_{xy}=d_{yz}=d_{zx}>d_{x^{2}-y^{2}}=d_{z^{2}}\\)",
+   "B": "\\(d_{x^{2}-y^{2}}>d_{xy}>d_{z^{2}}>d_{xz}=d_{yz}\\)",
+   "C": "\\(d_{x^{2}-y^{2}}=d_{z^{2}}>d_{xy}=d_{yz}=d_{zx}\\)",
+   "D": "\\(d_{xz}=d_{yz}>d_{xy}>d_{z^{2}}>d_{x^{2}-y^{2}}\\)"
   },
   "answer": "B",
   "answer_text": null,
@@ -2887,10 +2873,7 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "symbols",
-   "math",
-   "low_confidence",
-   "image_dropped_checked"
+   "reocr"
   ],
   "images": [],
   "in_site": true

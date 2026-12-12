@@ -1267,7 +1267,7 @@
   "paper": "Asst-Mana-APDCL-GS-06-2023",
   "q_no": 44,
   "context": null,
-  "question": "Impeccable",
+  "question": "Choose the correct antonyms of the following from the options given.\nImpeccable",
   "options": {
    "A": "Imperfect",
    "B": "Perfect",
@@ -1286,11 +1286,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "question_short"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-APDCL-Assistant-Manager-2023-Asst-Mana-APDCL-GS-06-2023/q044.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -2165,8 +2163,13 @@
   "paper": "Asst-Mana-APDCL-GS-06-2023",
   "q_no": 75,
   "context": null,
-  "question": "He was tired of people saying him\n(A) : (B) (C)",
-  "options": {},
+  "question": "Spot the grammatical error in the given sentence: He was tired of people saying him what to do.",
+  "options": {
+   "A": "He was tired",
+   "B": "of people",
+   "C": "saying him",
+   "D": "what to do."
+  },
   "answer": "C",
   "answer_text": null,
   "answer_note": null,
@@ -2179,11 +2182,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-APDCL-Assistant-Manager-2023-Asst-Mana-APDCL-GS-06-2023/q075.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {

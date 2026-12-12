@@ -1035,12 +1035,12 @@
   "paper": "Paper-II",
   "q_no": 36,
   "context": null,
-  "question": "The value of 12 − 75 + 27 is :",
+  "question": "The value of \\(\\sqrt{12}-\\sqrt{75}+\\sqrt{27}\\) is :",
   "options": {
-   "A": "12",
+   "A": "\\(\\sqrt{12}\\)",
    "B": "0",
-   "C": "3",
-   "D": "2 3"
+   "C": "\\(\\sqrt{3}\\)",
+   "D": "\\(2\\sqrt{3}\\)"
   },
   "answer": "B",
   "answer_text": null,
@@ -1054,11 +1054,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "symbols"
+   "reocr"
   ],
-  "images": [
-   "images/TET-2019-Paper-II/q036.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -1070,7 +1068,7 @@
   "context": null,
   "question": "If the selling price of 40 articles is equal to cost price of 50 articles, the loss or gain percentage is :",
   "options": {
-   "A": "25% loss 5x 2x",
+   "A": "25% loss",
    "B": "20% loss",
    "C": "25% gain",
    "D": "20% gain"
@@ -1086,10 +1084,10 @@
   "subject": "",
   "topic": "",
   "subtopic": "",
-  "flags": [],
-  "images": [
-   "images/TET-2019-Paper-II/q037.webp"
+  "flags": [
+   "reocr"
   ],
+  "images": [],
   "in_site": true
  },
  {
@@ -1099,17 +1097,17 @@
   "paper": "Paper-II",
   "q_no": 38,
   "context": null,
-  "question": "− 4 =\t−\nIf 3\t5, then 2x 7 = ?\n19\t13\t13",
+  "question": "If \\(\\frac{5x}{3}-4=\\frac{2x}{5}\\), then \\(2x-7=?\\)",
   "options": {
-   "A": "13 UPT-19/P-II/L",
-   "B": "− 19 42",
+   "A": "\\(\\frac{19}{13}\\)",
+   "B": "\\(-\\frac{13}{19}\\)",
    "C": "0",
-   "D": "19"
+   "D": "\\(\\frac{13}{19}\\)"
   },
-  "answer": null,
+  "answer": "B",
   "answer_text": null,
   "answer_note": null,
-  "answer_source": null,
+  "answer_source": "ai_answer",
   "has_visual": true,
   "text_source": "pdf_text",
   "page": 42,
@@ -1118,12 +1116,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "symbols",
-   "math"
+   "reocr"
   ],
-  "images": [
-   "images/TET-2019-Paper-II/q038.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -1341,9 +1336,9 @@
   "paper": "Paper-II",
   "q_no": 46,
   "context": null,
-  "question": "The compound interest on ` 30,000 at 7% per annum is ` 4347. The period is :",
+  "question": "The compound interest on ₹ 30,000 at 7% per annum is ₹ 4347. The period is :",
   "options": {
-   "A": "2 years −1 2 0−2 1 2 3",
+   "A": "2 years",
    "B": "2.5 years",
    "C": "3 years",
    "D": "4 years"
@@ -1360,11 +1355,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "symbols"
+   "reocr"
   ],
-  "images": [
-   "images/TET-2019-Paper-II/q046.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -1374,17 +1367,17 @@
   "paper": "Paper-II",
   "q_no": 47,
   "context": null,
-  "question": "+ −\nThe value of 2 3 4 is :\n\t\n81\t16\t81\t169",
+  "question": "The value of \\(\\left[\\left(\\frac{1}{2}\\right)^{-1}+\\left(\\frac{2}{3}\\right)^{2}-\\left(\\frac{3}{4}\\right)^{0}\\right]^{-2}\\) is :",
   "options": {
-   "A": "484",
-   "B": "81",
-   "C": "169",
-   "D": "81"
+   "A": "\\(\\frac{81}{484}\\)",
+   "B": "\\(\\frac{16}{81}\\)",
+   "C": "\\(\\frac{81}{169}\\)",
+   "D": "\\(\\frac{169}{81}\\)"
   },
-  "answer": null,
+  "answer": "C",
   "answer_text": null,
   "answer_note": null,
-  "answer_source": null,
+  "answer_source": "ai_answer",
   "has_visual": true,
   "text_source": "pdf_text",
   "page": 47,
@@ -1393,12 +1386,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_repeat",
-   "symbols"
+   "reocr"
   ],
-  "images": [
-   "images/TET-2019-Paper-II/q047.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -1738,17 +1728,17 @@
   "paper": "Paper-II",
   "q_no": 59,
   "context": null,
-  "question": "The surface area of a cube is equal to the surface area of a sphere. The ratio of their volumes will\nbe :",
+  "question": "The surface area of a cube is equal to the surface area of a sphere. The ratio of their volumes will be :",
   "options": {
-   "A": "3 : 4π",
-   "B": "π : 3",
-   "C": "6 : 5π",
-   "D": "π : 6"
+   "A": "\\(\\sqrt{3}:\\sqrt{4\\pi}\\)",
+   "B": "\\(\\pi:3\\)",
+   "C": "\\(6:5\\pi\\)",
+   "D": "\\(\\sqrt{\\pi}:\\sqrt{6}\\)"
   },
-  "answer": null,
+  "answer": "D",
   "answer_text": null,
   "answer_note": null,
-  "answer_source": null,
+  "answer_source": "ai_answer",
   "has_visual": true,
   "text_source": "pdf_text",
   "page": 54,
@@ -1756,10 +1746,10 @@
   "subject": "",
   "topic": "",
   "subtopic": "",
-  "flags": [],
-  "images": [
-   "images/TET-2019-Paper-II/q059.webp"
+  "flags": [
+   "reocr"
   ],
+  "images": [],
   "in_site": true
  },
  {
@@ -1769,17 +1759,17 @@
   "paper": "Paper-II",
   "q_no": 60,
   "context": null,
-  "question": "6 27\n= ?\n2 3",
+  "question": "\\(\\frac{6\\sqrt{27}}{2\\sqrt{3}}=?\\)",
   "options": {
-   "A": "3 9",
+   "A": "\\(3\\sqrt{9}\\)",
    "B": "6",
-   "C": "9 3",
+   "C": "\\(9\\sqrt{3}\\)",
    "D": "none of the above"
   },
-  "answer": null,
+  "answer": "D",
   "answer_text": null,
   "answer_note": null,
-  "answer_source": null,
+  "answer_source": "ai_answer",
   "has_visual": true,
   "text_source": "pdf_text",
   "page": 55,
@@ -1788,11 +1778,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "math"
+   "reocr"
   ],
-  "images": [
-   "images/TET-2019-Paper-II/q060.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -1891,12 +1879,12 @@
   "paper": "Paper-II",
   "q_no": 64,
   "context": null,
-  "question": "A charged particle moves along a circle under the action of a possible constant electric and magnetic field.\nWhich of the following are possible ?",
+  "question": "A charged particle moves along a circle under the action of a possible constant electric and magnetic field. Which of the following are possible ?",
   "options": {
-   "A": "E=0, B=0",
-   "B": "E=0, B ≠ 0",
-   "C": "E ≠ 0, B=0",
-   "D": "E ≠ 0, B ≠ 0"
+   "A": "\\(E = 0, B = 0\\)",
+   "B": "\\(E = 0, B \\neq 0\\)",
+   "C": "\\(E \\neq 0, B = 0\\)",
+   "D": "\\(E \\neq 0, B \\neq 0\\)"
   },
   "answer": "B",
   "answer_text": null,
@@ -1910,11 +1898,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "math"
+   "reocr"
   ],
-  "images": [
-   "images/TET-2019-Paper-II/q064.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -2015,15 +2001,15 @@
   "context": null,
   "question": "Chitin is a component of which of the following ?",
   "options": {
-   "A": "Exoskeleton of an arthropod and",
+   "A": "Exoskeleton of an arthropod",
    "B": "Fungal cell wall",
    "C": "Plasma membrane",
-   "D": ""
+   "D": "(A) and (B)"
   },
-  "answer": null,
+  "answer": "D",
   "answer_text": null,
   "answer_note": null,
-  "answer_source": null,
+  "answer_source": "ai_answer",
   "has_visual": true,
   "text_source": "pdf_text",
   "page": 60,
@@ -2032,11 +2018,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete"
+   "reocr"
   ],
-  "images": [
-   "images/TET-2019-Paper-II/q068.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -2768,10 +2752,10 @@
   "subject": "",
   "topic": "",
   "subtopic": "",
-  "flags": [],
-  "images": [
-   "images/TET-2019-Paper-II/q093.webp"
+  "flags": [
+   "reocr"
   ],
+  "images": [],
   "in_site": true
  },
  {

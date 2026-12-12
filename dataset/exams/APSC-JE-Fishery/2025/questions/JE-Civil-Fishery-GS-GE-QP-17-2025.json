@@ -809,12 +809,12 @@
   "paper": "JE-Civil-Fishery-GS-GE-QP-17-2025",
   "q_no": 29,
   "context": null,
-  "question": "Consider the following statements\nabout the agriculture sector in\nAssam :\n(i) Agriculture contributes about\n23% to the State's GSDP.\n(ii) More than 85% of the farmers\nin Assam are either small or\nmarginal.\n(iii) The average size of landholding\nin Assam is 1. 36 hectares.\n(iv) The agriculture sector provides\nlivelihood support to about 70%\nof rural population.\nChoose the correct option from the\ncodes given below.\nOnly (i) and (ii) are correct\nOnly (i), (ii) and (iv) are correct\nOnly (i) and (iii) are correct\nAll are correct",
+  "question": "Consider the following statements about the agriculture sector in Assam:\n(i) Agriculture contributes about 23% to the State's GSDP.\n(ii) More than 85% of the farmers in Assam are either small or marginal.\n(iii) The average size of landholding in Assam is 1.36 hectares.\n(iv) The agriculture sector provides livelihood support to about 70% of rural population.\nChoose the correct option from the codes given below.",
   "options": {
-   "A": "",
-   "B": "",
-   "C": "",
-   "D": ""
+   "A": "Only (i) and (ii) are correct",
+   "B": "Only (i), (ii) and (iv) are correct",
+   "C": "Only (i) and (iii) are correct",
+   "D": "All are correct"
   },
   "answer": "B",
   "answer_text": null,
@@ -828,12 +828,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete",
-   "options_repeat"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-JE-Fishery-2025-JE-Civil-Fishery-GS-GE-QP-17-2025/q029.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {

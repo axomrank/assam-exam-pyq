@@ -1199,7 +1199,7 @@
   "paper": "G4-P1-HSLC",
   "q_no": 42,
   "context": null,
-  "question": "2m × 2⁶ × 2⁻⁴\nFind m if\t= 2¹²\n2−5",
+  "question": "Find m if \\(\\frac{2^{m}\\times 2^{6}\\times 2^{-4}}{2^{-5}}=2^{12}\\)",
   "options": {
    "A": "5",
    "B": "3",
@@ -1218,13 +1218,9 @@
   "topic": "Number System",
   "subtopic": "Powers and exponents",
   "flags": [
-   "symbols",
-   "math",
-   "needs_review"
+   "reocr"
   ],
-  "images": [
-   "images/ADRE-2024-G4-P1-HSLC/q042.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -1294,7 +1290,7 @@
   "paper": "G4-P1-HSLC",
   "q_no": 45,
   "context": null,
-  "question": "The value of 1849 is :",
+  "question": "The value of \\(\\sqrt{1849}\\) is :",
   "options": {
    "A": "33",
    "B": "43",
@@ -1313,11 +1309,9 @@
   "topic": "Number System",
   "subtopic": "Square roots",
   "flags": [
-   "needs_review"
+   "reocr"
   ],
-  "images": [
-   "images/ADRE-2024-G4-P1-HSLC/q045.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -1385,12 +1379,12 @@
   "paper": "G4-P1-HSLC",
   "q_no": 48,
   "context": null,
-  "question": "(x²−3x−4)÷(x+1)=? (x ≠ −1)",
+  "question": "\\((x^{2}-3x-4)\\div(x+1)=?\\) \\((x\\neq -1)\\)",
   "options": {
-   "A": "x−4",
-   "B": "x−3",
-   "C": "x−2",
-   "D": "x−1"
+   "A": "\\(x-4\\)",
+   "B": "\\(x-3\\)",
+   "C": "\\(x-2\\)",
+   "D": "\\(x-1\\)"
   },
   "answer": "A",
   "answer_text": null,
@@ -1404,13 +1398,9 @@
   "topic": "Algebra",
   "subtopic": "Polynomials",
   "flags": [
-   "symbols",
-   "math",
-   "needs_review"
+   "reocr"
   ],
-  "images": [
-   "images/ADRE-2024-G4-P1-HSLC/q048.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -1420,12 +1410,12 @@
   "paper": "G4-P1-HSLC",
   "q_no": 49,
   "context": null,
-  "question": "The fractional form of the recurring number 5.121212... is :\n507\t517\t517\t507",
+  "question": "The fractional form of the recurring number 5.121212 . . . is :",
   "options": {
-   "A": "90",
-   "B": "99",
-   "C": "90",
-   "D": "99"
+   "A": "\\(\\frac{507}{90}\\)",
+   "B": "\\(\\frac{517}{99}\\)",
+   "C": "\\(\\frac{517}{90}\\)",
+   "D": "\\(\\frac{507}{99}\\)"
   },
   "answer": "D",
   "answer_text": null,
@@ -1439,12 +1429,9 @@
   "topic": "Number System",
   "subtopic": "Recurring decimals",
   "flags": [
-   "options_repeat",
-   "needs_review"
+   "reocr"
   ],
-  "images": [
-   "images/ADRE-2024-G4-P1-HSLC/q049.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -1599,10 +1586,10 @@
   "paper": "G4-P1-HSLC",
   "q_no": 55,
   "context": null,
-  "question": "The square of a smaller number is subtracted from the square of a larger number and the result is\nequal to the difference of the larger and the smaller number. The sum of the two numbers is :",
+  "question": "The square of a smaller number is subtracted from the square of a larger number and the result is equal to the difference of the larger and the smaller number. The sum of the two numbers is :",
   "options": {
    "A": "0",
-   "B": "2",
+   "B": "\\(\\frac{1}{2}\\)",
    "C": "1",
    "D": "2"
   },
@@ -1618,12 +1605,9 @@
   "topic": "Algebra",
   "subtopic": "Algebraic identities",
   "flags": [
-   "options_repeat",
-   "needs_review"
+   "reocr"
   ],
-  "images": [
-   "images/ADRE-2024-G4-P1-HSLC/q055.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {

@@ -1804,12 +1804,12 @@
   "paper": "G4-P2-ClassVIII",
   "q_no": 63,
   "context": null,
-  "question": "The numerator of a fraction is 2 less than its denominator. If the numerator\nis multiplied by 2 and the denominator is multiplied by 3, then the fraction\nbecomes. The fraction is\n1\t3",
+  "question": "The numerator of a fraction is 2 less than its denominator. If the numerator is multiplied by 2 and the denominator is multiplied by 3, then the fraction becomes \\(\\frac{2}{9}\\). The fraction is",
   "options": {
-   "A": "3 5",
-   "B": "5 7",
-   "C": "7",
-   "D": "9"
+   "A": "\\(\\frac{1}{3}\\)",
+   "B": "\\(\\frac{3}{5}\\)",
+   "C": "\\(\\frac{5}{7}\\)",
+   "D": "\\(\\frac{7}{9}\\)"
   },
   "answer": "A",
   "answer_text": null,
@@ -1822,10 +1822,10 @@
   "subject": "Mathematics",
   "topic": "Number System",
   "subtopic": "Fractions",
-  "flags": [],
-  "images": [
-   "images/ADRE-2022-G4-P2-ClassVIII/q063.webp"
+  "flags": [
+   "reocr"
   ],
+  "images": [],
   "in_site": true
  },
  {
@@ -1864,12 +1864,12 @@
   "paper": "G4-P2-ClassVIII",
   "q_no": 65,
   "context": null,
-  "question": "1 1\t 1 1\nThe value of the expression 1 – 1 – ……… 1 – 1 – is\n2 3\t 9 10",
+  "question": "The value of the expression \\(\\left(1-\\frac{1}{2}\\right)\\left(1-\\frac{1}{3}\\right)\\ldots\\ldots\\ldots\\left(1-\\frac{1}{9}\\right)\\left(1-\\frac{1}{10}\\right)\\) is",
   "options": {
-   "A": "1 1",
-   "B": "1",
-   "C": "– 10",
-   "D": "5"
+   "A": "1",
+   "B": "\\(\\frac{1}{10}\\)",
+   "C": "\\(-\\frac{1}{10}\\)",
+   "D": "\\(\\frac{1}{5}\\)"
   },
   "answer": "B",
   "answer_text": null,
@@ -1883,11 +1883,9 @@
   "topic": "Number System",
   "subtopic": "Fractions",
   "flags": [
-   "needs_review"
+   "reocr"
   ],
-  "images": [
-   "images/ADRE-2022-G4-P2-ClassVIII/q065.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -2131,10 +2129,10 @@
   "paper": "G4-P2-ClassVIII",
   "q_no": 74,
   "context": null,
-  "question": "4\t7\nFind the value of\t–\n1\t1\n1 + 2 +\n3\t3\n1\t1",
+  "question": "Find the value of \\(\\frac{4}{1+\\frac{1}{3}}-\\frac{7}{2+\\frac{1}{3}}\\)",
   "options": {
-   "A": "12",
-   "B": "3",
+   "A": "\\(\\frac{1}{12}\\)",
+   "B": "\\(\\frac{1}{3}\\)",
    "C": "1",
    "D": "0"
   },
@@ -2149,10 +2147,10 @@
   "subject": "Mathematics",
   "topic": "Number System",
   "subtopic": "Fractions",
-  "flags": [],
-  "images": [
-   "images/ADRE-2022-G4-P2-ClassVIII/q074.webp"
+  "flags": [
+   "reocr"
   ],
+  "images": [],
   "in_site": true
  },
  {
@@ -2193,7 +2191,7 @@
   "paper": "G4-P2-ClassVIII",
   "q_no": 76,
   "context": null,
-  "question": "Fill in the blanks : 149,600,000 = ______ × 10⁷",
+  "question": "Fill in the blanks : 149,600,000 = \\(\\text{\\_\\_\\_\\_\\_\\_}\\) \\(\\times 10^{7}\\)",
   "options": {
    "A": "1496",
    "B": "149.6",
@@ -2212,12 +2210,9 @@
   "topic": "Number System",
   "subtopic": "Powers and exponents",
   "flags": [
-   "math",
-   "needs_review"
+   "reocr"
   ],
-  "images": [
-   "images/ADRE-2022-G4-P2-ClassVIII/q076.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -2316,10 +2311,10 @@
   "context": null,
   "question": "The area of a Rhombus equals",
   "options": {
-   "A": "× (sum of the lengths of its two diagonals)",
-   "B": "2 × (sum of the lengths of its two diagonals)",
-   "C": "× (product of the lengths of its two diagonals)",
-   "D": "2 × (product of the lengths of its two diagonals)"
+   "A": "\\(\\frac{1}{2}\\times\\) (sum of the lengths of its two diagonals)",
+   "B": "\\(2\\times\\) (sum of the lengths of its two diagonals)",
+   "C": "\\(\\frac{1}{2}\\times\\) (product of the lengths of its two diagonals)",
+   "D": "\\(2\\times\\) (product of the lengths of its two diagonals)"
   },
   "answer": "C",
   "answer_text": null,
@@ -2333,11 +2328,9 @@
   "topic": "Geometry & Mensuration",
   "subtopic": "Quadrilaterals",
   "flags": [
-   "needs_review"
+   "reocr"
   ],
-  "images": [
-   "images/ADRE-2022-G4-P2-ClassVIII/q080.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -2434,11 +2427,11 @@
   "paper": "G4-P2-ClassVIII",
   "q_no": 84,
   "context": null,
-  "question": "If the digit at the unit place is x and the digit at the ten’s place is y, then the\nnumber is given by",
+  "question": "If the digit at the unit place is x and the digit at the ten's place is y, then the number is given by",
   "options": {
    "A": "10x + y",
    "B": "x + y",
-   "C": "x × y",
+   "C": "\\(x\\times y\\)",
    "D": "10y + x"
   },
   "answer": "D",
@@ -2453,12 +2446,9 @@
   "topic": "Algebra",
   "subtopic": "Algebraic expressions",
   "flags": [
-   "needs_review"
+   "reocr"
   ],
-  "images": [
-   "images/ADRE-2022-G4-P2-ClassVIII/q084.webp",
-   "images/ADRE-2022-G4-P2-ClassVIII/q084-1.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -2468,10 +2458,10 @@
   "paper": "G4-P2-ClassVIII",
   "q_no": 85,
   "context": null,
-  "question": "1–² 1–² 1–² 1–²\nEvaluate : + + +\n2 3 4 5\n1\t1",
+  "question": "Evaluate : \\(\\left(\\frac{1}{2}\\right)^{-2}+\\left(\\frac{1}{3}\\right)^{-2}+\\left(\\frac{1}{4}\\right)^{-2}+\\left(\\frac{1}{5}\\right)^{-2}\\)",
   "options": {
-   "A": "14",
-   "B": "54",
+   "A": "\\(\\frac{1}{14}\\)",
+   "B": "\\(\\frac{1}{54}\\)",
    "C": "14",
    "D": "54"
   },
@@ -2487,12 +2477,9 @@
   "topic": "Number System",
   "subtopic": "Fractions",
   "flags": [
-   "options_repeat",
-   "needs_review"
+   "reocr"
   ],
-  "images": [
-   "images/ADRE-2022-G4-P2-ClassVIII/q085.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {

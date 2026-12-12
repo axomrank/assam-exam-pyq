@@ -35,12 +35,12 @@
   "paper": "Toxic-GS-SO-26-2023",
   "q_no": 2,
   "context": null,
-  "question": "The type of hybridization in bonding of CCl4 molecule is",
+  "question": "The type of hybridization in bonding of \\(\\text{CCl}_{4}\\) molecule is",
   "options": {
-   "A": "sp2",
-   "B": "Bsp{3",
-   "C": "sp4",
-   "D": "sd3d{}$"
+   "A": "\\(sp^{2}\\)",
+   "B": "\\(sp^{3}\\)",
+   "C": "\\(sp^{4}\\)",
+   "D": "\\(sd^{3}d^{2}\\)"
   },
   "answer": "B",
   "answer_text": null,
@@ -54,7 +54,7 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "symbols"
+   "reocr"
   ],
   "images": [],
   "in_site": true

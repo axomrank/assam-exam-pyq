@@ -1574,8 +1574,13 @@
   "paper": "GS-MVI-08-2024",
   "q_no": 55,
   "context": null,
-  "question": "His professional ability proves that he is cut for this job.\n(A) out up ) down off",
-  "options": {},
+  "question": "Directions (For Q. Nos. 54 to 56): Fill in the blanks with appropriate preposition. His professional ability proves that he is cut \\(\\underline{\\hspace{3em}}\\) for this job.",
+  "options": {
+   "A": "out",
+   "B": "up",
+   "C": "down",
+   "D": "off"
+  },
   "answer": "A",
   "answer_text": null,
   "answer_note": null,
@@ -1588,11 +1593,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-Motor-Vehicle-Inspector-2024-GS-MVI-08-2024/q055.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {

@@ -228,11 +228,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "layout"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-Assistant-Research-Officer-2022-ARO-STATS-252022/q008.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -261,11 +259,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "layout"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-Assistant-Research-Officer-2022-ARO-STATS-252022/q009.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -892,12 +888,12 @@
   "paper": "ARO-STATS-252022",
   "q_no": 31,
   "context": null,
-  "question": "The relation between Yule's Q and the coefficient of colligation Y is Y",
+  "question": "The relation between Yule's \\(Q\\) and the coefficient of colligation \\(Y\\) is",
   "options": {
-   "A": "Q= (1 +Y 2)",
-   "B": "Q= 2Y (1 +Y 2)",
-   "C": "Q = Y (1 + 2Y 2)",
-   "D": "Q= 2Y (1 + 2Y)2$"
+   "A": "\\(Q=\\frac{Y}{(1+Y^{2})}\\)",
+   "B": "\\(Q=\\frac{2Y}{(1+Y^{2})}\\)",
+   "C": "\\(Q=\\frac{Y}{(1+2Y^{2})}\\)",
+   "D": "\\(Q=\\frac{2Y}{(1+2Y)^{2}}\\)"
   },
   "answer": "B",
   "answer_text": null,
@@ -912,8 +908,7 @@
   "subtopic": "",
   "match": true,
   "flags": [
-   "symbols",
-   "image_dropped_checked"
+   "reocr"
   ],
   "images": [],
   "in_site": true
@@ -1256,12 +1251,12 @@
   "paper": "ARO-STATS-252022",
   "q_no": 44,
   "context": null,
-  "question": "The mean and variance of a binomial\ndistribution are 8 and 4,\nrespectively. Then P(X = 1) is equal\nto",
+  "question": "The mean and variance of a binomial distribution are 8 and 4, respectively. Then \\(P(X=1)\\) is equal to",
   "options": {
-   "A": "1 $2112}$",
-   "B": "1",
-   "C": "1",
-   "D": "1"
+   "A": "\\(\\frac{1}{2^{12}}\\)",
+   "B": "\\(\\frac{1}{2^{4}}\\)",
+   "C": "\\(\\frac{1}{2^{6}}\\)",
+   "D": "\\(\\frac{1}{2^{8}}\\)"
   },
   "answer": "A",
   "answer_text": null,
@@ -1275,13 +1270,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_repeat",
-   "symbols",
-   "math"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-Assistant-Research-Officer-2022-ARO-STATS-252022/q044.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -1646,12 +1637,12 @@
   "paper": "ARO-STATS-252022",
   "q_no": 57,
   "context": null,
-  "question": "If {Xn} is a sequence of random variables and {μn} is the sequence of their respective expectations, then {Xn} satisfies weak law of large numbers (WLLN) if\n(A) \\xn$ L →μn",
+  "question": "If \\(\\{X_{n}\\}\\) is a sequence of random variables and \\(\\{\\mu_{n}\\}\\) is the sequence of their respective expectations, then \\(\\{X_{n}\\}\\) satisfies weak law of large numbers (WLLN) if\n[Notations have their usual meanings]",
   "options": {
-   "A": "xn P →μ",
-   "B": "Xn L →μn",
-   "C": "Xnμn",
-   "D": "Notations have their usual meanings]"
+   "A": "\\(\\bar{X}_{n}\\xrightarrow{L}\\bar{\\mu}_{n}\\)",
+   "B": "\\(\\bar{X}_{n}\\xrightarrow{P}\\bar{\\mu}_{n}\\)",
+   "C": "\\(X_{n}\\xrightarrow{L}\\mu_{n}\\)",
+   "D": "\\(X_{n}\\nrightarrow\\mu_{n}\\)"
   },
   "answer": "B",
   "answer_text": null,
@@ -1665,8 +1656,7 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "symbols",
-   "image_dropped_checked"
+   "reocr"
   ],
   "images": [],
   "in_site": true
@@ -1736,12 +1726,12 @@
   "paper": "ARO-STATS-252022",
   "q_no": 60,
   "context": null,
-  "question": "The relation between t and 22 statistics is",
+  "question": "The relation between \\(t\\) and \\(\\chi^{2}\\) statistics is",
   "options": {
-   "A": "",
-   "B": "=x2",
-   "C": "$t2frac2}$",
-   "D": "\\2 }$ = x\\2}$ 2"
+   "A": "\\(t_{1}^{2}=\\chi_{\\infty}^{2}\\)",
+   "B": "\\(t_{n}^{2}=\\chi_{1}^{2}\\)",
+   "C": "\\(t_{\\infty}^{2}=\\chi_{1}^{2}\\)",
+   "D": "\\(t_{1}^{2}=\\chi_{1}^{2}\\)"
   },
   "answer": "C",
   "answer_text": null,
@@ -1755,13 +1745,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete",
-   "symbols",
-   "math"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-Assistant-Research-Officer-2022-ARO-STATS-252022/q060.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -2070,12 +2056,12 @@
   "paper": "ARO-STATS-252022",
   "q_no": 71,
   "context": null,
-  "question": "If h is the increment in the variable\nA2 $x^$\nx, then\tis equal to\nE",
+  "question": "If \\(h\\) is the increment in the variable \\(x\\), then \\(\\left(\\frac{\\Delta^{2}}{E}\\right)x^{2}\\) is equal to",
   "options": {
-   "A": "2h",
-   "B": "2h{2",
-   "C": "2h^",
-   "D": "2h4"
+   "A": "\\(2h\\)",
+   "B": "\\(2h^{2}\\)",
+   "C": "\\(2h^{3}\\)",
+   "D": "\\(2h^{4}\\)"
   },
   "answer": "B",
   "answer_text": null,
@@ -2089,7 +2075,7 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "symbols"
+   "reocr"
   ],
   "images": [],
   "in_site": true
@@ -2101,11 +2087,11 @@
   "paper": "ARO-STATS-252022",
   "q_no": 72,
   "context": null,
-  "question": "The error in evaluating r2 $x{2dx by using Simpson's one-third rule, by dividing the interval (1, 2) into 4 equal parts is",
+  "question": "The error in evaluating \\(\\int_{1}^{2}x^{2}\\,dx\\) by using Simpson's one-third rule, by dividing the interval (1, 2) into 4 equal parts is",
   "options": {
    "A": "0",
-   "B": "1·5",
-   "C": "1·52",
+   "B": "1.5",
+   "C": "1.52",
    "D": "1"
   },
   "answer": "A",
@@ -2120,7 +2106,7 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "symbols"
+   "reocr"
   ],
   "images": [],
   "in_site": true

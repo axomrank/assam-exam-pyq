@@ -204,11 +204,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "layout"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-AEGCL-Assistant-Accounts-Officer-2024-Paper-II-Part-II-Statistics-AAO-AEGCL/q007.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -334,11 +332,11 @@
   "paper": "Paper-II-Part-II-Statistics-AAO-AEGCL",
   "q_no": 12,
   "context": null,
-  "question": "Which of the following are correct in respect of a frequency distribution? I. Arithmetic mean is less than the harmonic mean. $II. β_{2 > 1$ III. $β2- β1 -1 > 0 IV. Karl Pearson's coefficient of skewness lies between -1 and +1. (Symbols have their usual meanings.)",
+  "question": "Which of the following are correct in respect of a frequency distribution?\nI. Arithmetic mean is less than the harmonic mean.\nII. \\(\\beta_{2}>1\\)\nIII. \\(\\beta_{2}-\\beta_{1}-1>0\\)\nIV. Karl Pearson's coefficient of skewness lies between -1 and +1.\n(Symbols have their usual meanings.)\nSelect the correct answer using the codes given below.",
   "options": {
-   "A": "Select the correct answer using the codes given below.",
-   "B": "I and II",
-   "C": "II and III III and IV",
+   "A": "I and II",
+   "B": "II and III",
+   "C": "III and IV",
    "D": "I and IV"
   },
   "answer": "B",
@@ -353,12 +351,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "symbols",
-   "match_unverified"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-AEGCL-Assistant-Accounts-Officer-2024-Paper-II-Part-II-Statistics-AAO-AEGCL/q012.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -668,12 +663,12 @@
   "paper": "Paper-II-Part-II-Statistics-AAO-AEGCL",
   "q_no": 24,
   "context": null,
-  "question": "For a post in a factory, husband and wife both applied. The probability of selection of a male is and that of a female is The probability of $\\frac 3 }$\nselection of only one of them is",
+  "question": "For a post in a factory, husband and wife both applied. The probability of selection of a male is \\(\\frac{1}{5}\\) and that of a female is \\(\\frac{1}{3}\\). The probability of selection of only one of them is",
   "options": {
-   "A": "2",
-   "B": "4",
-   "C": "8",
-   "D": "2/5"
+   "A": "\\(\\frac{2}{15}\\)",
+   "B": "\\(\\frac{4}{15}\\)",
+   "C": "\\(\\frac{8}{15}\\)",
+   "D": "\\(\\frac{2}{5}\\)"
   },
   "answer": "D",
   "answer_text": null,
@@ -687,7 +682,7 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "symbols"
+   "reocr"
   ],
   "images": [],
   "in_site": true
@@ -699,12 +694,12 @@
   "paper": "Paper-II-Part-II-Statistics-AAO-AEGCL",
   "q_no": 25,
   "context": null,
-  "question": "A random variable X has the following probability distribution : X -1 -2 1 2 P(X= x) : /3 1 →/3 $66 Then the expected value of X is\n(A) 312\n(B) 1\n(C) 1 $\\fra2 }$",
+  "question": "A random variable \\(X\\) has the following probability distribution:\nX | -1 | -2 | 1 | 2\nP(X = x) | \\(\\frac{1}{3}\\) | \\(\\frac{1}{6}\\) | \\(\\frac{1}{6}\\) | \\(\\frac{1}{3}\\)\nThen the expected value of \\(X\\) is",
   "options": {
-   "A": "None of the above",
-   "B": "26. The joint probability distribution of X and Y is given by x -1 O 1 Y -1 0 0 0 0 1 0 →|",
-   "C": "Consider the following statements : I. X and Y are independent random variables. II. Cov(X,Y) = 0 Which of the statements given above is/are correct?",
-   "D": "I only II only Both I and II DNeither I nor II"
+   "A": "\\(\\frac{3}{2}\\)",
+   "B": "\\(\\frac{1}{6}\\)",
+   "C": "\\(\\frac{1}{2}\\)",
+   "D": "None of the above"
   },
   "answer": "B",
   "answer_text": null,
@@ -718,8 +713,7 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "symbols",
-   "math"
+   "reocr"
   ],
   "images": [],
   "in_site": true
@@ -731,12 +725,12 @@
   "paper": "Paper-II-Part-II-Statistics-AAO-AEGCL",
   "q_no": 26,
   "context": null,
-  "question": "The joint probability distribution of\nX and Y is given by\nx -1 O 1\nY\n-1\n0 0 0\n1\t0 →|\nConsider the following statements :\nI. X and Y are independent\nrandom variables.\nII. Cov(X,Y) = 0\nWhich of the statements given\nabove is/are correct?\nI only\nII only\nBoth I and II\nDNeither I nor II\n27. The outcome of an experiment\nclassified as success A or failure\nAc will follow Bernoulli\ndistribution if\nP(A) =\nP(A) = 0\n= 1\nP(A) remains constant in all\ntrials\n28. For a normal distribution, the QD,\nMD and SD are in the ratio\n5:6:7\n10:12:15\nC)2:3:4\n(DNone of the above\nAAO/AEGCL/P-II/1202-A",
+  "question": "The joint probability distribution of X and Y is given by\nY / X | -1 | 0 | 1\n-1 | \\(\\frac{1}{6}\\) | \\(\\frac{1}{3}\\) | \\(\\frac{1}{6}\\)\n0 | 0 | 0 | 0\n1 | \\(\\frac{1}{6}\\) | 0 | \\(\\frac{1}{6}\\)\nConsider the following statements:\nI. X and Y are independent random variables.\nII. \\(\\text{Cov}(X,Y)=0\\)\nWhich of the statements given above is/are correct?",
   "options": {
-   "A": "",
-   "B": "",
-   "C": "",
-   "D": ""
+   "A": "I only",
+   "B": "II only",
+   "C": "Both I and II",
+   "D": "Neither I nor II"
   },
   "answer": "B",
   "answer_text": null,
@@ -750,14 +744,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete",
-   "options_repeat",
-   "math",
-   "match_unverified"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-AEGCL-Assistant-Accounts-Officer-2024-Paper-II-Part-II-Statistics-AAO-AEGCL/q026.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -1004,12 +993,12 @@
   "paper": "Paper-II-Part-II-Statistics-AAO-AEGCL",
   "q_no": 37,
   "context": null,
-  "question": "Which of the following relations amongst the finite differences is not correct?\nA) Δ3_1 −Δ3_2 = Δ4Y_2\nΔ2_1 −Δ2 = Δ3\n2 − Δ1 = Δ21\n(Y2-1 = Δ1\n38. The highest order of polynomial for which Simpson's 1rd rule of integration is exact is\n) first second third fourth\n39. Newton-Raphson method fails when '(x) is negative '() is too large ()is zero Never fails\n40. What is the third-order difference with arguments 2, 4, 9 and 10 of the function (x) = -2x?\n(A) 1",
+  "question": "Which of the following relations amongst the finite differences is not correct?",
   "options": {
-   "A": "2",
-   "B": "3",
-   "C": "4",
-   "D": "23 [ P.T.O."
+   "A": "\\(\\Delta^{3}Y_{-1}-\\Delta^{3}Y_{-2}=\\Delta^{4}Y_{-2}\\)",
+   "B": "\\(\\Delta^{2}Y_{-1}-\\Delta^{2}Y_{0}=\\Delta^{3}Y_{0}\\)",
+   "C": "\\(\\Delta Y_{2}-\\Delta Y_{1}=\\Delta^{2}Y_{1}\\)",
+   "D": "\\(Y_{2}-Y_{1}=\\Delta Y_{1}\\)"
   },
   "answer": "B",
   "answer_text": null,
@@ -1023,13 +1012,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "symbols",
-   "math",
-   "match_unverified"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-AEGCL-Assistant-Accounts-Officer-2024-Paper-II-Part-II-Statistics-AAO-AEGCL/q037.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -1068,12 +1053,12 @@
   "paper": "Paper-II-Part-II-Statistics-AAO-AEGCL",
   "q_no": 39,
   "context": null,
-  "question": "Newton-Raphson method fails when\n'(x) is negative\n'() is too large\n()is zero\nNever fails",
+  "question": "Newton-Raphson method fails when",
   "options": {
-   "A": "",
-   "B": "",
-   "C": "",
-   "D": ""
+   "A": "\\(f'(x)\\) is negative",
+   "B": "\\(f'(x)\\) is too large",
+   "C": "\\(f'(x)\\) is zero",
+   "D": "Never fails"
   },
   "answer": "C",
   "answer_text": null,
@@ -1087,12 +1072,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete",
-   "options_repeat"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-AEGCL-Assistant-Accounts-Officer-2024-Paper-II-Part-II-Statistics-AAO-AEGCL/q039.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -1253,11 +1235,11 @@
   "paper": "Paper-II-Part-II-Statistics-AAO-AEGCL",
   "q_no": 45,
   "context": null,
-  "question": "Let (X1, X2,…, Xn) be a random sample from a population with the probability density function (p.d.f.) $f(x_{ θ)}= θx ^θ-1;0<<1;θ>00$\nWhich of the following is correct? n",
+  "question": "Let \\((X_{1},X_{2},\\ldots,X_{n})\\) be a random sample from a population with the probability density function (p.d.f.) \\(f(x,\\theta)=\\theta\\cdot x^{\\theta-1};\\ 0<x<1;\\ \\theta>0\\)\nWhich of the following is correct?",
   "options": {
-   "A": "t1 = ∑Xi is sufficient for θ i=1 n",
-   "B": "t1 = IXi is sufficient for θ i=1",
-   "C": "No sufficient statistic exists for θ",
+   "A": "\\(t_{1}=\\sum_{i=1}^{n}X_{i}\\) is sufficient for \\(\\theta\\)",
+   "B": "\\(t_{1}=\\prod_{i=1}^{n}X_{i}\\) is sufficient for \\(\\theta\\)",
+   "C": "No sufficient statistic exists for \\(\\theta\\)",
    "D": "None of the above"
   },
   "answer": "B",
@@ -1272,8 +1254,7 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "symbols",
-   "image_dropped_checked"
+   "reocr"
   ],
   "images": [],
   "in_site": true
@@ -1406,12 +1387,12 @@
   "paper": "Paper-II-Part-II-Statistics-AAO-AEGCL",
   "q_no": 50,
   "context": null,
-  "question": "If n1 = n2 =n, then the degree of freedom (d.f.) to test mean of two small samples is",
+  "question": "If \\(n_{1}=n_{2}=n\\), then the degree of freedom (d.f.) to test mean of two small samples is",
   "options": {
-   "A": "$(A)n_{1}+n_{2-2$",
-   "B": "1 +2 +2",
-   "C": "2n-2",
-   "D": "2+2"
+   "A": "\\(n_{1}+n_{2}-2\\)",
+   "B": "\\(n_{1}+n_{2}+2\\)",
+   "C": "\\(2n-2\\)",
+   "D": "\\(2n+2\\)"
   },
   "answer": "C",
   "answer_text": null,
@@ -1425,13 +1406,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "symbols",
-   "math",
-   "low_confidence"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-AEGCL-Assistant-Accounts-Officer-2024-Paper-II-Part-II-Statistics-AAO-AEGCL/q050.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -1441,12 +1418,12 @@
   "paper": "Paper-II-Part-II-Statistics-AAO-AEGCL",
   "q_no": 51,
   "context": null,
-  "question": "The test statistic to test the significance of difference between sample proportion and population proportion is\n(A) p - P $\\p/rt/",
+  "question": "The test statistic to test the significance of difference between sample proportion and population proportion is",
   "options": {
-   "A": "p + P √PQ/n",
-   "B": "p-P √PQ/n",
-   "C": "p- P $\\qQrt",
-   "D": "where p= sample proportion and P = population proportion."
+   "A": "\\(\\frac{p-P}{\\sqrt{p/n}}\\)",
+   "B": "\\(\\frac{p+P}{\\sqrt{PQ/n}}\\)",
+   "C": "\\(\\frac{p-P}{\\sqrt{PQ/n}}\\)",
+   "D": "\\(\\frac{p-P}{\\sqrt{Q/n}}\\)"
   },
   "answer": "C",
   "answer_text": null,
@@ -1460,8 +1437,7 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "symbols",
-   "image_dropped_checked"
+   "reocr"
   ],
   "images": [],
   "in_site": true
@@ -1814,10 +1790,10 @@
   "subject": "",
   "topic": "",
   "subtopic": "",
-  "flags": [],
-  "images": [
-   "images/APSC-AEGCL-Assistant-Accounts-Officer-2024-Paper-II-Part-II-Statistics-AAO-AEGCL/q063.webp"
+  "flags": [
+   "reocr"
   ],
+  "images": [],
   "in_site": true
  },
  {
@@ -1845,10 +1821,10 @@
   "subject": "",
   "topic": "",
   "subtopic": "",
-  "flags": [],
-  "images": [
-   "images/APSC-AEGCL-Assistant-Accounts-Officer-2024-Paper-II-Part-II-Statistics-AAO-AEGCL/q064.webp"
+  "flags": [
+   "reocr"
   ],
+  "images": [],
   "in_site": true
  },
  {
@@ -1860,10 +1836,10 @@
   "context": null,
   "question": "In a sequential probability ratio test (SPRT), the criterion for acceptance of the lot with usual notation is",
   "options": {
-   "A": "λ_{m≤ β 1-α",
-   "B": "λ{m ≥ β 1−α",
-   "C": "$λ_{m}≤$ 1-β α",
-   "D": "λ_{m ≥$ 1-β α"
+   "A": "\\(\\lambda_{m}\\leq\\frac{\\beta}{1-\\alpha}\\)",
+   "B": "\\(\\lambda_{m}\\geq\\frac{\\beta}{1-\\alpha}\\)",
+   "C": "\\(\\lambda_{m}\\leq\\frac{1-\\beta}{\\alpha}\\)",
+   "D": "\\(\\lambda_{m}\\geq\\frac{1-\\beta}{\\alpha}\\)"
   },
   "answer": "A",
   "answer_text": null,
@@ -1877,8 +1853,7 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "symbols",
-   "image_dropped_checked"
+   "reocr"
   ],
   "images": [],
   "in_site": true
@@ -1890,12 +1865,12 @@
   "paper": "Paper-II-Part-II-Statistics-AAO-AEGCL",
   "q_no": 66,
   "context": null,
-  "question": "A TV voltage stabilizer manufacturer checks the quality of 50 units of his product daily of 15 days and finds the average fraction defective as 0·93 with 70 number of defectives in total. With these information the 3-sigma control limits for np-chart are",
+  "question": "A TV voltage stabilizer manufacturer checks the quality of 50 units of his product daily of 15 days and finds the average fraction defective as 0.93 with 70 number of defectives in total. With these information the 3-sigma control limits for \\(np\\)-chart are",
   "options": {
-   "A": "UCL = 10·81, CL = 4·65, LCL = -1·57",
-   "B": "UCL = 10·81, CL = 4·65, LCL = 0",
-   "C": "UCL = 6·25, CL = 0·093, LCL= 0",
-   "D": "UCL = 0·46,CL = 0·093, LCL= 0"
+   "A": "UCL = 10.81, CL = 4.65, LCL = -1.57",
+   "B": "UCL = 10.81, CL = 4.65, LCL = 0",
+   "C": "UCL = 6.25, CL = 0.093, LCL = 0",
+   "D": "UCL = 0.46, CL = 0.093, LCL = 0"
   },
   "answer": "B",
   "answer_text": null,
@@ -1909,11 +1884,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "math"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-AEGCL-Assistant-Accounts-Officer-2024-Paper-II-Part-II-Statistics-AAO-AEGCL/q066.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -2010,12 +1983,12 @@
   "paper": "Paper-II-Part-II-Statistics-AAO-AEGCL",
   "q_no": 70,
   "context": null,
-  "question": "Having known the population of two consecutive census, the formula for population estimate t in the intercensal year t with usual notationis",
+  "question": "Having known the population of two consecutive census, the formula for population estimate \\(\\hat{P}_{t}\\) in the intercensal year \\(t\\) with usual notation is",
   "options": {
-   "A": "Pt = P0 + N (1 − ) n",
-   "B": "t = 1 n ( ) N",
-   "C": "Pt = P0 + n (1 ) N N",
-   "D": "Pt = P_0 +$ 1 ( ) n"
+   "A": "\\(\\hat{P}_{t}=P_{0}+\\frac{N}{n}(P_{1}-P_{0})\\)",
+   "B": "\\(\\hat{P}_{t}=P_{1}+\\frac{n}{N}(P_{1}-P_{0})\\)",
+   "C": "\\(\\hat{P}_{t}=P_{0}+\\frac{n}{N}(P_{1}-P_{0})\\)",
+   "D": "\\(\\hat{P}_{t}=P_{0}+\\frac{N}{n}(P_{0}-P_{1})\\)"
   },
   "answer": "C",
   "answer_text": null,
@@ -2029,8 +2002,7 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "symbols",
-   "image_dropped_checked"
+   "reocr"
   ],
   "images": [],
   "in_site": true
@@ -2308,12 +2280,12 @@
   "paper": "Paper-II-Part-II-Statistics-AAO-AEGCL",
   "q_no": 82,
   "context": null,
-  "question": "If P is the t.p.m. of a homogeneous Markov chain (MC), then the n-step t.p.m. p(n) = pn is known as ) probability theorem (Chapman-Kolmogorov theorem Markov theorem (Wald's equation\n83. If (X, Y)~BVN (μ1, μ2, 1' 2' ρ), then the conditional mean of X given Y is equal to ) the correlation coefficient between X and Y\n(B) the regression equation of X on Y\n(C) the regression equation of Y on X None of the above\n84. Let X∼N3(μ, ∑), where μ = (1 -1, 2) and 4 0 -1 ∑ = 0 5 0 (−1 0 2)\nWhich of the following statements are correct?\nI. X1 and X2 are independent. II. X1 and X3 are independent. III. (X1, X3) and X are independent.\nSelect the correct answer using the\ncodes given below.\nI and II only I and III only II and III only (I, II and III\n85. A basic solution is a solution obtained by setting",
+  "question": "If \\(P\\) is the t.p.m. of a homogeneous Markov chain (MC), then the \\(n\\)-step t.p.m. \\(P^{(n)}=P^{n}\\) is known as",
   "options": {
-   "A": "some independent variables equal to zero",
-   "B": "all the independent variables equal to zero",
-   "C": "some dependent variables equal to zero",
-   "D": "all the dependent variables equal to zero"
+   "A": "probability theorem",
+   "B": "Chapman-Kolmogorov theorem",
+   "C": "Markov theorem",
+   "D": "Wald's equation"
   },
   "answer": "B",
   "answer_text": null,
@@ -2327,12 +2299,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "symbols",
-   "math"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-AEGCL-Assistant-Accounts-Officer-2024-Paper-II-Part-II-Statistics-AAO-AEGCL/q082.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -2342,12 +2311,12 @@
   "paper": "Paper-II-Part-II-Statistics-AAO-AEGCL",
   "q_no": 84,
   "context": null,
-  "question": "Let X∼N3(μ, ∑), where μ = (1 -1, 2)\nand\n4 0 -1\n∑ = 0 5 0\n(−1 0 2)\nWhich of the following statements\nare correct?\nI. X1 and X2 are independent.\nII. X1 and X3 are independent.\nIII. (X1, X3) and X are\nindependent.\nSelect the correct answer using the\ncodes given below.\nI and II only\nI and III only\nII and III only\n(I, II and III\n85. A basic solution is a solution\nobtained by setting",
+  "question": "Let \\(X\\sim N_{3}(\\mu,\\Sigma)\\), where \\(\\mu^{T}=(1,-1,2)\\) and \\(\\Sigma=\\begin{pmatrix}4&0&-1\\\\0&5&0\\\\-1&0&2\\end{pmatrix}\\). Which of the following statements are correct?\nI. \\(X_{1}\\) and \\(X_{2}\\) are independent.\nII. \\(X_{1}\\) and \\(X_{3}\\) are independent.\nIII. \\((X_{1},X_{3})\\) and \\(X_{2}\\) are independent.\nSelect the correct answer using the codes given below.",
   "options": {
-   "A": "some independent variables equal to zero",
-   "B": "all the independent variables equal to zero",
-   "C": "some dependent variables equal to zero",
-   "D": "all the dependent variables equal to zero"
+   "A": "I and II only",
+   "B": "I and III only",
+   "C": "II and III only",
+   "D": "I, II and III"
   },
   "answer": "B",
   "answer_text": null,
@@ -2361,12 +2330,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "symbols",
-   "math"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-AEGCL-Assistant-Accounts-Officer-2024-Paper-II-Part-II-Statistics-AAO-AEGCL/q084.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -2437,12 +2403,12 @@
   "paper": "Paper-II-Part-II-Statistics-AAO-AEGCL",
   "q_no": 88,
   "context": null,
-  "question": "With usual notations, the formula for optimum sample size n; for the jth stratum (j = 1, 2 …, k) for fixed total sample size n is nWjS_j",
+  "question": "With usual notations, the formula for optimum sample size \\(n_{j}\\) for the \\(j\\)th stratum (\\(j=1,2,\\ldots,k\\)) for fixed total sample size \\(n\\) is",
   "options": {
-   "A": "=$ ∑ Wjs2 j jSj",
-   "B": "nj}=$ (∑W) $nWjs\\2}$",
-   "C": "j}=$ (∑ 2) nWjSj",
-   "D": "nj}=$ ∑ WjSj j"
+   "A": "\\(n_{j}=\\frac{nW_{j}S_{j}}{\\left(\\sum_{j}W_{j}S_{j}^{2}\\right)}\\)",
+   "B": "\\(n_{j}=\\frac{W_{j}S_{j}}{\\left(\\sum W_{j}S_{j}\\right)}\\)",
+   "C": "\\(n_{j}=\\frac{nW_{j}S_{j}^{2}}{\\left(\\sum W_{j}S_{j}^{2}\\right)}\\)",
+   "D": "\\(n_{j}=\\frac{nW_{j}S_{j}}{\\left(\\sum_{j}W_{j}S_{j}\\right)}\\)"
   },
   "answer": "D",
   "answer_text": null,
@@ -2456,10 +2422,7 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "symbols",
-   "math",
-   "low_confidence",
-   "image_dropped_checked"
+   "reocr"
   ],
   "images": [],
   "in_site": true
@@ -2698,10 +2661,10 @@
   "subject": "",
   "topic": "",
   "subtopic": "",
-  "flags": [],
-  "images": [
-   "images/APSC-AEGCL-Assistant-Accounts-Officer-2024-Paper-II-Part-II-Statistics-AAO-AEGCL/q097.webp"
+  "flags": [
+   "reocr"
   ],
+  "images": [],
   "in_site": true
  },
  {

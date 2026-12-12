@@ -1539,10 +1539,10 @@
   "context": null,
   "question": "In a city, 40% of the adults are illiterate while 85% of the children are literate. If the ratio of the adults to that of the children is 2 : 3, then what percentage of the population is literate?",
   "options": {
-   "A": "20% B25%",
-   "B": "50%",
-   "C": "75% Scanned by CamScanner",
-   "D": "Lh2epp"
+   "A": "20%",
+   "B": "25%",
+   "C": "50%",
+   "D": "75%"
   },
   "answer": "D",
   "answer_text": null,
@@ -1556,12 +1556,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "low_confidence"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-CCE-Prelims-2018-GS/q055.webp",
-   "images/APSC-CCE-Prelims-2018-GS/q055-1.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -2068,8 +2065,13 @@
   "paper": "GS",
   "q_no": 74,
   "context": null,
-  "question": "What is the GDP growth of India forecast for 2018, as per latest Moody's Investors Service Report, 'Global MacroOutlook, 2018-19? 7.8% 7.6% - (C) 7.4% ()7.3%",
-  "options": {},
+  "question": "What is the GDP growth of India forecast for 2018, as per latest Moody's Investors Service Report, 'Global Macro Outlook, 2018-19'?",
+  "options": {
+   "A": "7.8%",
+   "B": "7.6%",
+   "C": "7.4%",
+   "D": "7.3%"
+  },
   "answer": null,
   "answer_text": null,
   "answer_note": null,
@@ -2082,11 +2084,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-CCE-Prelims-2018-GS/q074.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {

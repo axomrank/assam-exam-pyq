@@ -1955,7 +1955,7 @@
   "paper": "ARO-GS-252022",
   "q_no": 69,
   "context": null,
-  "question": "Non-metals are generally bad conductor of electricity. However, among the following non-metals, which is/are good conductor(s)? I. Sulphur II. Fluorine III. Diamond IV. Graphite\nChoose the correct answer from the following :",
+  "question": "Non-metals are generally bad conductor of electricity. However, among the following non-metals, which is/are good conductor(s)?\nI. Sulphur\nII. Fluorine\nIII. Diamond\nIV. Graphite\nChoose the correct answer from the following :",
   "options": {
    "A": "I only",
    "B": "I and III only",
@@ -1973,10 +1973,10 @@
   "subject": "",
   "topic": "",
   "subtopic": "",
-  "flags": [],
-  "images": [
-   "images/APSC-Assistant-Research-Officer-2022-ARO-GS-252022/q069.webp"
+  "flags": [
+   "reocr"
   ],
+  "images": [],
   "in_site": true
  },
  {
@@ -2858,8 +2858,13 @@
   "paper": "ARO-GS-252022",
   "q_no": 100,
   "context": null,
-  "question": "How many cubes of 3 cm edge can be cut out from a solid cube of 18 cm edge?\n(A) 36\n) 216\nGS/ARO/I/24/27-A 19 [ P.T.O. GS/ARO/I/24/27-A 20 24T—50×4",
-  "options": {},
+  "question": "How many cubes of 3 cm edge can be cut out from a solid cube of 18 cm edge?",
+  "options": {
+   "A": "36",
+   "B": "232",
+   "C": "216",
+   "D": "432"
+  },
   "answer": "C",
   "answer_text": null,
   "answer_note": null,
@@ -2872,13 +2877,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-Assistant-Research-Officer-2022-ARO-GS-252022/q100.webp",
-   "images/APSC-Assistant-Research-Officer-2022-ARO-GS-252022/q100-1.webp",
-   "images/APSC-Assistant-Research-Officer-2022-ARO-GS-252022/q100-2.webp"
-  ],
+  "images": [],
   "in_site": true
  }
 ]

@@ -1300,12 +1300,12 @@
   "paper": "Paper-I-Part-II-General-Knowledege-AAO-APDCL",
   "q_no": 45,
   "context": null,
-  "question": "At what altitude above the earth is ageostationary communications satellite placed and why?\n(A)At 36000 km because from this height most of the earth's surface is covered.\n() At 36000 km because its revolution around the earth coincides with the rotation of the earth.\nAt 24000 km because its revolution coincides with the rotation of the earth.\n(D) At 24000 km because loss of signal is minimum at this distance for communication.\n4 Women's Wizards Rule Tech Program launched by NASSCOM is related to\nwhich of the following?",
+  "question": "At what altitude above the earth is a geostationary communications satellite placed and why?",
   "options": {
-   "A": "Increasing the number of women at senior levels in the Information Technology (IT) industry. 8$",
-   "B": "Improving participation of the girl children studying in schools in science education.",
-   "C": "Increasing the enrolment of women in higher education and research.",
-   "D": "None of the above JTP.T.O."
+   "A": "At 36000 km because from this height most of the earth's surface is covered.",
+   "B": "At 36000 km because its revolution around the earth coincides with the rotation of the earth.",
+   "C": "At 24000 km because its revolution coincides with the rotation of the earth.",
+   "D": "At 24000 km because loss of signal is minimum at this distance for communication."
   },
   "answer": "B",
   "answer_text": null,
@@ -1319,12 +1319,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "symbols",
-   "match_unverified"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-APDCL-Assistant-Accounts-Officer-2024-Paper-I-Part-II-General-Knowledege-AAO-APDCL/q045.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {

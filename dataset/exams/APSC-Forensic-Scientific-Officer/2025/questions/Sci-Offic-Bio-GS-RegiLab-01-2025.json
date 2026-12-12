@@ -1521,8 +1521,13 @@
   "paper": "Sci-Offic-Bio-GS-RegiLab-01-2025",
   "q_no": 54,
   "context": null,
-  "question": "Calculate the overall order of the reaction which has the rate expression, Rate = k[NH3]2 [O2]2 .\n(A) 0\n(B) 1 ) 2",
-  "options": {},
+  "question": "Calculate the overall order of the reaction which has the rate expression, Rate = \\(k[\\text{NH}_{3}]^{\\frac{5}{2}}[\\text{O}_{2}]^{\\frac{1}{2}}\\).",
+  "options": {
+   "A": "0",
+   "B": "1",
+   "C": "2",
+   "D": "3"
+  },
   "answer": "D",
   "answer_text": null,
   "answer_note": null,
@@ -1535,12 +1540,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete",
-   "math"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-Forensic-Scientific-Officer-2025-Sci-Offic-Bio-GS-RegiLab-01-2025/q054.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -2768,7 +2770,7 @@
   "paper": "Sci-Offic-Bio-GS-RegiLab-01-2025",
   "q_no": 97,
   "context": null,
-  "question": "An AC source is connected to a resistive circuit. Which of the following is true? 8$",
+  "question": "An AC source is connected to a resistive circuit. Which of the following is true?",
   "options": {
    "A": "Current leads to voltage",
    "B": "Voltage leads to current",
@@ -2787,7 +2789,7 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "symbols"
+   "reocr"
   ],
   "images": [],
   "in_site": true
@@ -2860,12 +2862,12 @@
   "paper": "Sci-Offic-Bio-GS-RegiLab-01-2025",
   "q_no": 100,
   "context": null,
-  "question": "The electric potential V is given as a function of distance x (meter) by V = (5x2 +10 -9) volt. The value of electric field at x = 1 is",
+  "question": "The electric potential \\(V\\) is given as a function of distance \\(x\\) (meter) by \\(V=(5x^{2}+10x-9)\\) volt. The value of electric field at \\(x=1\\) is",
   "options": {
    "A": "-20 V/m",
    "B": "6 V/m",
-   "C": "11 V/m 23 V/m",
-   "D": "SO/RFSL/BIO/25/9/33-B 16 26T-130×4"
+   "C": "11 V/m",
+   "D": "23 V/m"
   },
   "answer": "A",
   "answer_text": null,
@@ -2879,13 +2881,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "math",
-   "match_unverified"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-Forensic-Scientific-Officer-2025-Sci-Offic-Bio-GS-RegiLab-01-2025/q100.webp",
-   "images/APSC-Forensic-Scientific-Officer-2025-Sci-Offic-Bio-GS-RegiLab-01-2025/q100-1.webp"
-  ],
+  "images": [],
   "in_site": true
  }
 ]

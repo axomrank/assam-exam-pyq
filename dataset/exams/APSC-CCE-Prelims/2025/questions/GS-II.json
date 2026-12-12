@@ -945,12 +945,12 @@
   "paper": "GS-II",
   "q_no": 32,
   "context": null,
-  "question": "A, B, C, D and E are five different integers. When written in the ascending order of values, the difference between any two adjacent integers is 4. D is the greatest and A is the least, B is greater than E but less than C. The sum of the integers is equal to E. What is the value of A? 6-(∀) (B) -7 ) -5 (D) None of the above",
+  "question": "A, B, C, D and E are five different integers. When written in the ascending order of values, the difference between any two adjacent integers is 4. D is the greatest and A is the least, B is greater than E but less than C. The sum of the integers is equal to E. What is the value of A?",
   "options": {
-   "A": "A, B, nr. 8 V L 1 1",
-   "B": "6-(v)",
-   "C": "-7",
-   "D": "-5 ()8 418"
+   "A": "-9",
+   "B": "-7",
+   "C": "-5",
+   "D": "None of the above"
   },
   "answer": "A",
   "answer_text": null,
@@ -964,12 +964,9 @@
   "topic": "Algebra",
   "subtopic": "Linear equations",
   "flags": [
-   "symbols",
-   "low_confidence"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-CCE-Prelims-2025-GS-II/q032.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -979,12 +976,12 @@
   "paper": "GS-II",
   "q_no": 33,
   "context": null,
-  "question": "A vessel contains 100 litres of pure milk, of which 20 litres is taken out and replaced with 20 litres of water. Assume that the mixing is uniform and complete. Now, if the process is repeated one more time, what would be the ratio of pure milk to water in the vessel?\n(A) 9:16 : () 16:9 ) 3:2 2:3",
+  "question": "A vessel contains 100 litres of pure milk, of which 20 litres is taken out and replaced with 20 litres of water. Assume that the mixing is uniform and complete. Now, if the process is repeated one more time, what would be the ratio of pure milk to water in the vessel?",
   "options": {
-   "A": "0 0 0 4 4",
-   "B": "9:16 16:9",
-   "C": "3 : 2 )2:3",
-   "D": "PTCN-II-25/295-A 11 [ P.T.O."
+   "A": "9 : 16",
+   "B": "16 : 9",
+   "C": "3 : 2",
+   "D": "2 : 3"
   },
   "answer": "B",
   "answer_text": null,
@@ -998,12 +995,9 @@
   "topic": "Arithmetic",
   "subtopic": "Mixtures and alligation",
   "flags": [
-   "low_confidence",
-   "match_unverified"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-CCE-Prelims-2025-GS-II/q033.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -1348,12 +1342,12 @@
   "paper": "GS-II",
   "q_no": 45,
   "context": null,
-  "question": "Ramanujam was studying for his examinations and the lights went off. It was around 1:00 a.m. He lighted two uniform candles of equal length but one is thicker than the other. The thick candle lasts six hours and the thin one two hours less. When he finally went to sleep, the thick candle was twice as long as the thin one. For how many hours did Ramanujam study in the candlelight that night?\n(A) 2 hours : (B) 3 hours\n(C) 2 hours and 45 minutes : (D) 4 hours 00032 1:00 710 2 45 0 459 0 1 6 002 0 7 0",
+  "question": "Ramanujam was studying for his examinations and the lights went off. It was around 1:00 a.m. He lighted two uniform candles of equal length but one is thicker than the other. The thick candle lasts six hours and the thin one two hours less. When he finally went to sleep, the thick candle was twice as long as the thin one. For how many hours did Ramanujam study in the candlelight that night?",
   "options": {
-   "A": "10?",
-   "B": "2 3",
-   "C": "2 45",
-   "D": "4"
+   "A": "2 hours",
+   "B": "3 hours",
+   "C": "2 hours and 45 minutes",
+   "D": "4 hours"
   },
   "answer": "B",
   "answer_text": null,
@@ -1367,11 +1361,9 @@
   "topic": "Arithmetic",
   "subtopic": "Time and rates",
   "flags": [
-   "low_confidence"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-CCE-Prelims-2025-GS-II/q045.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -1443,12 +1435,12 @@
   "paper": "GS-II",
   "q_no": 48,
   "context": null,
-  "question": "If I 5 = 314 ÷ II =3÷[(4÷5)÷6] III = [3÷(4+5)}÷6 IV = 3÷4(5+6) then which of the following options is correct?",
+  "question": "If\nI = \\(\\frac{3}{4}\\div\\frac{5}{6}\\)\nII = 3 ÷ [(4 ÷ 5) ÷ 6]\nIII = [3 ÷ (4 ÷ 5)] ÷ 6\nIV = 3 ÷ 4 (5 ÷ 6)\nthen which of the following options is correct?",
   "options": {
-   "A": "I and ⅢI are equal",
-   "B": "I and IV are equal () All are equal $fqr$ I 5 = 314 ÷ Ⅱ =3÷[(4÷5)÷6] III =[3÷(4÷5)}÷6 IV =3÷4(5÷6) C0 O0",
-   "C": "I )",
-   "D": ")1"
+   "A": "I and II are equal",
+   "B": "I and III are equal",
+   "C": "I and IV are equal",
+   "D": "All are equal"
   },
   "answer": "C",
   "answer_text": null,
@@ -1462,13 +1454,9 @@
   "topic": "Number System",
   "subtopic": "Simplification",
   "flags": [
-   "symbols",
-   "math",
-   "low_confidence"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-CCE-Prelims-2025-GS-II/q048.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -1538,8 +1526,13 @@
   "paper": "GS-II",
   "q_no": 51,
   "context": null,
-  "question": "Which of the following equations has √1+ 32 as a solution? $(A)$x^{2}- 1}=0$ )$x^{3}+x^{2}++1=0$ C(x^{2}-1){3}-2=0 ((x^{3}-2){2}+1=0\n00 0799 √1+32\nA)$x^{2} 1=0$ : 3}+^{2}++1=0 C(x^{2}-1 {3}-2=0$ ()(x^{3}-2){2}+1=0",
-  "options": {},
+  "question": "Which of the following equations has \\(\\sqrt{1+\\sqrt[3]{2}}\\) as a solution?",
+  "options": {
+   "A": "\\(x^{2}-1=0\\)",
+   "B": "\\(x^{3}+x^{2}+x+1=0\\)",
+   "C": "\\((x^{2}-1)^{3}-2=0\\)",
+   "D": "\\((x^{3}-2)^{2}+1=0\\)"
+  },
   "answer": "C",
   "answer_text": null,
   "answer_note": null,
@@ -1552,13 +1545,9 @@
   "topic": "Algebra",
   "subtopic": "Polynomial equations",
   "flags": [
-   "options_incomplete",
-   "symbols",
-   "math"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-CCE-Prelims-2025-GS-II/q051.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -1568,12 +1557,12 @@
   "paper": "GS-II",
   "q_no": 52,
   "context": null,
-  "question": "Which of the following is the smallest prime divisor of the number 20677?\n(A) 3 : (B) 5",
+  "question": "Which of the following is the smallest prime divisor of the number 20677?",
   "options": {
-   "A": "11 23",
-   "B": "",
-   "C": "3 () 5",
-   "D": "11 23 -10"
+   "A": "3",
+   "B": "5",
+   "C": "11",
+   "D": "23"
   },
   "answer": "D",
   "answer_text": null,
@@ -1587,11 +1576,9 @@
   "topic": "Number System",
   "subtopic": "Prime factors",
   "flags": [
-   "options_incomplete"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-CCE-Prelims-2025-GS-II/q052.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -1601,12 +1588,12 @@
   "paper": "GS-II",
   "q_no": 53,
   "context": null,
-  "question": "What is the value of -10 ×(27)-3 +(0.2)-4× (25)-2 +(64)1/3?\n(A) 1 : (B3 ) 8 )16 -10",
+  "question": "What is the value of \\(\\left(\\frac{1}{3}\\right)^{-10}\\times(27)^{-3}+(0.2)^{-4}\\times(25)^{-2}+(64)^{1/3}\\)?",
   "options": {
-   "A": "2Mε/(9)+z-(2)×(·0)+ε-∠z)×",
-   "B": "1",
-   "C": "3",
-   "D": "8 )16"
+   "A": "1",
+   "B": "3",
+   "C": "8",
+   "D": "16"
   },
   "answer": "C",
   "answer_text": null,
@@ -1620,12 +1607,9 @@
   "topic": "Number System",
   "subtopic": "Indices",
   "flags": [
-   "symbols",
-   "low_confidence"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-CCE-Prelims-2025-GS-II/q053.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -1635,17 +1619,17 @@
   "paper": "GS-II",
   "q_no": 54,
   "context": null,
-  "question": "The denominator of a fraction is smaller than the square of the numerator by 1. If 2 is added to both the numerator and the denominator, then the resulting fraction is greater than\nthe resulting fraction is positive but less than",
+  "question": "The denominator of a fraction is smaller than the square of the numerator by 1. If 2 is added to both the numerator and the denominator, then the resulting fraction is greater than \\(\\frac{1}{3}\\). If 3 is subtracted from both the numerator and the denominator, then the resulting fraction is positive but less than \\(\\frac{1}{10}\\). What is the fraction?",
   "options": {
-   "A": "3",
-   "B": "5",
-   "C": "3",
-   "D": "5"
+   "A": "\\(\\frac{3}{8}\\)",
+   "B": "\\(\\frac{4}{15}\\)",
+   "C": "\\(\\frac{5}{24}\\)",
+   "D": "\\(\\frac{6}{35}\\)"
   },
-  "answer": null,
+  "answer": "B",
   "answer_text": null,
   "answer_note": null,
-  "answer_source": null,
+  "answer_source": "ai_answer",
   "has_visual": false,
   "text_source": "ocr",
   "page": 21,
@@ -1654,11 +1638,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_repeat"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-CCE-Prelims-2025-GS-II/q054.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -1668,12 +1650,12 @@
   "paper": "GS-II",
   "q_no": 55,
   "context": null,
-  "question": "The number 1 $\\sqsqrt{2}$",
+  "question": "The number \\(\\frac{1}{\\sqrt{3}+\\sqrt{2}}\\) is equal to which of the following?",
   "options": {
-   "A": "1 $\\sqsqrt{ 2}$",
-   "B": "$\\sqsqrt{{3 { 2}$ $2\\sqrt2}$ 1 M 1 $\\sqsqrt{{{2}$",
-   "C": "1 $\\sq\\sqrt{{2}$",
-   "D": "$\\sqsqrt{3{2}$ $2\\sqrt2}$"
+   "A": "\\(\\frac{1}{\\sqrt{3}-\\sqrt{2}}\\)",
+   "B": "\\(\\frac{\\sqrt{3}-\\sqrt{2}}{2\\sqrt{3}}\\)",
+   "C": "\\(\\frac{\\sqrt{3}-\\sqrt{2}}{2\\sqrt{2}}\\)",
+   "D": "\\(\\sqrt{3}-\\sqrt{2}\\)"
   },
   "answer": "D",
   "answer_text": null,
@@ -1687,12 +1669,9 @@
   "topic": "Number System",
   "subtopic": "Surds and roots",
   "flags": [
-   "symbols",
-   "low_confidence"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-CCE-Prelims-2025-GS-II/q055.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -1702,12 +1681,12 @@
   "paper": "GS-II",
   "q_no": 56,
   "context": null,
-  "question": "What is the sum of the series 1 1×2 66.0 (∀)\nC)2.0 1 1 1 1 + + +.. + 1×2 2×3 3×4 99×100 66.0 (∀)\nC)2.0 If 3 is subtracted from both the numerator and the denominator, then 1 What is the fraction?\n(B) 4\n(D) 6\nI 0) (\n(B) 4\n(D) 6\nis equal to which of the following?\n(B) $\\sqsqrt{{3{ 2}$ 2√sqr3}$ )$\\sq√sqrt{3 - 2}$\n(B) $\\sqsqrt{{{2}$ 2√sqr3}$ )$\\sq√\\sqrt3- 2}$",
+  "question": "What is the sum of the series \\(\\frac{1}{1\\times2}+\\frac{1}{2\\times3}+\\frac{1}{3\\times4}+\\ldots+\\frac{1}{99\\times100}\\)?",
   "options": {
-   "A": "1 1 1 + + +.. + ? 2×3 3×4 99×100",
-   "B": "1.01 2.5",
-   "C": "1.01 2.5",
-   "D": "21 [ P.T.O."
+   "A": "0.99",
+   "B": "1.01",
+   "C": "2.0",
+   "D": "2.5"
   },
   "answer": "A",
   "answer_text": null,
@@ -1721,14 +1700,9 @@
   "topic": "Number System",
   "subtopic": "Summation of fractions",
   "flags": [
-   "options_repeat",
-   "symbols",
-   "math",
-   "match_unverified"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-CCE-Prelims-2025-GS-II/q056.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -1796,12 +1770,12 @@
   "paper": "GS-II",
   "q_no": 59,
   "context": null,
-  "question": "What will be the change in the area of the rectangle if its length is increased by 10% and the breadth is decreased by 10%?\n(A) Decrease by 1% : (B) Increase by 1%",
+  "question": "What will be the change in the area of the rectangle if its length is increased by 10% and the breadth is decreased by 10%?",
   "options": {
-   "A": "Increase by 10%",
-   "B": "2 %0 10 %0 5",
-   "C": "1% ) 1%",
-   "D": "10% ) 10%"
+   "A": "Decrease by 1%",
+   "B": "Increase by 1%",
+   "C": "Decrease by 10%",
+   "D": "Increase by 10%"
   },
   "answer": "A",
   "answer_text": null,
@@ -1815,11 +1789,9 @@
   "topic": "Geometry & Mensuration",
   "subtopic": "Percentage change in area",
   "flags": [
-   "low_confidence"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-CCE-Prelims-2025-GS-II/q059.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -1858,12 +1830,12 @@
   "paper": "GS-II",
   "q_no": 61,
   "context": null,
-  "question": "A circular field of radius 70 ft is to be enclosed by a wall. The construction cost is 50 per square foot of the wall's surface area. If the budget is 77,000, then what is the )\n(A) 3 ft : ()3·5 ft ) 4.5 ft ()7 ft\nO 3 50 77,0000\n(A) 3 ft : (3.5 ft C 4.5 ft ()7 ft\n62. Consider the query : Is n an even integer? Statement (I) : 3n is an even integer. Statement (II) : n + 1 is an odd integer.\nWhich of the following options is correct?\n(A) Each statement alone is sufficient.\n(B) Both statements together are sufficient, but neither statement alone is sufficient.\n(C) Statement (I) alone is sufficient, but Statement (II) alone is not sufficient.\n: n) LE : (1) (:+1 0 O0 ?\n(A)20 21",
+  "question": "A circular field of radius 70 ft is to be enclosed by a wall. The construction cost is ₹50 per square foot of the wall's surface area. If the budget is ₹77,000, then what is the maximum height that can be constructed with that amount? (Take \\(\\pi=\\frac{22}{7}\\))",
   "options": {
-   "A": "",
-   "B": "2) 2) ()",
-   "C": "2() '2 I) )",
-   "D": "PTCN-II-25/295-A 23 [ P.T.O."
+   "A": "3 ft",
+   "B": "3.5 ft",
+   "C": "4.5 ft",
+   "D": "7 ft"
   },
   "answer": "B",
   "answer_text": null,
@@ -1877,12 +1849,9 @@
   "topic": "Geometry & Mensuration",
   "subtopic": "Circles and cylinders",
   "flags": [
-   "options_incomplete",
-   "match_unverified"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-CCE-Prelims-2025-GS-II/q061.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -1923,12 +1892,12 @@
   "paper": "GS-II",
   "q_no": 63,
   "context": null,
-  "question": "What is the arithmetic mean of the angles of a hexagon?\n(A) 60° : (B)90°",
+  "question": "What is the arithmetic mean of the angles of a hexagon?",
   "options": {
-   "A": "120° (150°",
-   "B": "",
-   "C": "60° 120°",
-   "D": "90° 150°"
+   "A": "60°",
+   "B": "90°",
+   "C": "120°",
+   "D": "150°"
   },
   "answer": "C",
   "answer_text": null,
@@ -1942,11 +1911,9 @@
   "topic": "Geometry & Mensuration",
   "subtopic": "Polygons",
   "flags": [
-   "options_incomplete"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-CCE-Prelims-2025-GS-II/q063.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -1956,12 +1923,12 @@
   "paper": "GS-II",
   "q_no": 64,
   "context": null,
-  "question": "What is the difference between the greatest negative integer and the smallest whole number?\n(A) -1 : (B) 0",
+  "question": "What is the difference between the greatest negative integer and the smallest whole number?",
   "options": {
-   "A": "None of the above",
-   "B": "M ( ) ()",
-   "C": "-1 (",
-   "D": "1 ()"
+   "A": "-1",
+   "B": "0",
+   "C": "1",
+   "D": "None of the above"
   },
   "answer": "C",
   "answer_text": null,
@@ -1975,11 +1942,9 @@
   "topic": "Number System",
   "subtopic": "Integers",
   "flags": [
-   "low_confidence"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-CCE-Prelims-2025-GS-II/q064.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -1989,12 +1954,12 @@
   "paper": "GS-II",
   "q_no": 65,
   "context": null,
-  "question": "If √2 = 1.414, then what is the value of $\\srt+1$ $\\sqrt2} - 1$\n(A) 1 : (B)3 3.146 )5.828",
+  "question": "If \\(\\sqrt{2}=1.414\\), then what is the value of \\(\\frac{\\sqrt{2}+1}{\\sqrt{2}-1}\\)?",
   "options": {
-   "A": "$2\\q$\\sq1414rt 0 $\\sqrt} +1}$ $\\sqrt} - 1$",
-   "B": "1",
-   "C": "3",
-   "D": "3·146 5.828"
+   "A": "1",
+   "B": "3",
+   "C": "3.146",
+   "D": "5.828"
   },
   "answer": "D",
   "answer_text": null,
@@ -2008,13 +1973,9 @@
   "topic": "Number System",
   "subtopic": "Surds and roots",
   "flags": [
-   "symbols",
-   "math",
-   "low_confidence"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-CCE-Prelims-2025-GS-II/q065.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -2024,12 +1985,12 @@
   "paper": "GS-II",
   "q_no": 66,
   "context": null,
-  "question": "What is the remainder when 9100 is divided by 7?\n(A) 1 : (2 ) 3 )4",
+  "question": "What is the remainder when \\(9^{100}\\) is divided by 7?",
   "options": {
-   "A": "2 1 1 00T6",
-   "B": "1",
-   "C": "2",
-   "D": "3 () 4"
+   "A": "1",
+   "B": "2",
+   "C": "3",
+   "D": "4"
   },
   "answer": "B",
   "answer_text": null,
@@ -2043,11 +2004,9 @@
   "topic": "Number System",
   "subtopic": "Remainders",
   "flags": [
-   "low_confidence"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-CCE-Prelims-2025-GS-II/q066.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -2328,12 +2287,12 @@
   "paper": "GS-II",
   "q_no": 76,
   "context": null,
-  "question": "A shopkeeper earns a profit of 15% on selling a book at 10% discount on the printed price. What is the ratio of the cost price and the printed price of the book?\n(A) 15:21 : (16:23 ) 17: 21 18:23 % % 0571\n(A) 15:21 : (16:23 )17:21 ()18:23\nInstruction : The following table provides the amount of income of a departmental store",
+  "question": "A shopkeeper earns a profit of 15% on selling a book at 10% discount on the printed price. What is the ratio of the cost price and the printed price of the book?",
   "options": {
-   "A": "for 4 months (in thousand). Read the table carefully and answer the Question Nos. 77",
-   "B": "and 78 :",
-   "C": "M D (0 [) M () M",
-   "D": ": 8 L M1 Income (in thousand) Month $√}$ Grocery Vegetables Utensils Beverages Lokelols) Lall6- l January 67517 93 45 7.5 11 February 102 48 6.2 13 March $116 117 62 12.1 22 April L16 104 55 8·2 44"
+   "A": "15 : 21",
+   "B": "16 : 23",
+   "C": "17 : 21",
+   "D": "18 : 23"
   },
   "answer": "D",
   "answer_text": null,
@@ -2347,14 +2306,9 @@
   "topic": "Arithmetic",
   "subtopic": "Profit, loss and discount",
   "flags": [
-   "symbols",
-   "possibly_merged",
-   "math",
-   "low_confidence"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-CCE-Prelims-2025-GS-II/q076.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -2393,17 +2347,17 @@
   "paper": "GS-II",
   "q_no": 78,
   "context": null,
-  "question": "What percentage of the total income of the store for the entire four-month period is.",
+  "question": "Instruction : The following table provides the amount of income of a departmental store for 4 months (in ₹ thousand). Read the table carefully and answer the Question Nos. 77 and 78 :\nMonth | Grocery | Vegetables | Utensils | Beverages\nJanuary | 93 | 45 | 7.5 | 11\nFebruary | 102 | 48 | 6.2 | 13\nMarch | 117 | 62 | 12.1 | 22\nApril | 104 | 55 | 8.2 | 44\nWhat percentage of the total income of the store for the entire four-month period is coming from the sell of beverages?",
   "options": {
-   "A": "coming from the sell of beverages?",
-   "B": "10",
+   "A": "10",
+   "B": "11",
    "C": "12",
-   "D": "10"
+   "D": "15"
   },
-  "answer": null,
+  "answer": "C",
   "answer_text": null,
   "answer_note": null,
-  "answer_source": null,
+  "answer_source": "ai_answer",
   "has_visual": false,
   "text_source": "ocr",
   "page": 31,
@@ -2412,11 +2366,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_repeat"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-CCE-Prelims-2025-GS-II/q078.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -2426,17 +2378,17 @@
   "paper": "GS-II",
   "q_no": 79,
   "context": null,
-  "question": "If x and y are two integers and (I) x ≠ y and (I) x + y= 20, then what is the maximum value of xy?\n(A) 91",
+  "question": "If \\(x\\) and \\(y\\) are two integers and (I) \\(x\\neq y\\) and (II) \\(x+y=20\\), then what is the maximum value of \\(xy\\)?",
   "options": {
-   "A": "98",
-   "B": "y nteer ≠ ( x+=20, x ?",
-   "C": "91",
-   "D": "98"
+   "A": "91",
+   "B": "96",
+   "C": "98",
+   "D": "99"
   },
-  "answer": null,
+  "answer": "D",
   "answer_text": null,
   "answer_note": null,
-  "answer_source": null,
+  "answer_source": "ai_answer",
   "has_visual": false,
   "text_source": "ocr",
   "page": 31,
@@ -2445,12 +2397,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_repeat",
-   "math"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-CCE-Prelims-2025-GS-II/q079.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {

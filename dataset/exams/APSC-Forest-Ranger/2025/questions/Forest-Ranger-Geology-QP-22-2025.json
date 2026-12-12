@@ -671,10 +671,10 @@
   "subject": "",
   "topic": "",
   "subtopic": "",
-  "flags": [],
-  "images": [
-   "images/APSC-Forest-Ranger-2025-Forest-Ranger-Geology-QP-22-2025/q023.webp"
+  "flags": [
+   "reocr"
   ],
+  "images": [],
   "in_site": true
  },
  {
@@ -1311,10 +1311,10 @@
   "subject": "",
   "topic": "",
   "subtopic": "",
-  "flags": [],
-  "images": [
-   "images/APSC-Forest-Ranger-2025-Forest-Ranger-Geology-QP-22-2025/q045.webp"
+  "flags": [
+   "reocr"
   ],
+  "images": [],
   "in_site": true
  },
  {
@@ -2399,9 +2399,9 @@
   "context": null,
   "question": "Which is the characteristic feature of any index fossil?",
   "options": {
-   "A": "Limited geological and geo-graphical range",
+   "A": "Limited geological and geographical range",
    "B": "Limited geological range but has a very wide geographical range",
-   "C": "Very wide geological and geo-graphical range",
+   "C": "Very wide geological and geographical range",
    "D": "Very wide geological range but has a very limited geographical range"
   },
   "answer": "B",
@@ -2415,10 +2415,10 @@
   "subject": "",
   "topic": "",
   "subtopic": "",
-  "flags": [],
-  "images": [
-   "images/APSC-Forest-Ranger-2025-Forest-Ranger-Geology-QP-22-2025/q083.webp"
+  "flags": [
+   "reocr"
   ],
+  "images": [],
   "in_site": true
  },
  {

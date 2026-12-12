@@ -2872,7 +2872,7 @@
   "paper": "Paper-I",
   "q_no": 99,
   "context": null,
-  "question": "Travelling at 5th of his original speed, a person reached a place in 21 hours. How much\ntime would he have saved if he had travelled at his original speed?",
+  "question": "Travelling at \\(\\frac{5}{7}\\)th of his original speed, a person reached a place in 21 hours. How much time would he have saved if he had travelled at his original speed?",
   "options": {
    "A": "5 hours",
    "B": "7 hours",
@@ -2890,10 +2890,10 @@
   "subject": "",
   "topic": "",
   "subtopic": "",
-  "flags": [],
-  "images": [
-   "images/TET-cum-Recruitment-2025-Paper-I/q099.webp"
+  "flags": [
+   "reocr"
   ],
+  "images": [],
   "in_site": true
  },
  {
@@ -3222,12 +3222,12 @@
   "paper": "Paper-I",
   "q_no": 111,
   "context": null,
-  "question": "Which among 7 + 3, 2+ 6, 8 + 2 and 5 + 5 is the smallest?",
+  "question": "Which among \\(\\sqrt{7}+\\sqrt{3}\\), \\(2+\\sqrt{6}\\), \\(\\sqrt{8}+\\sqrt{2}\\) and \\(\\sqrt{5}+\\sqrt{5}\\) is the smallest?",
   "options": {
-   "A": "7 + 3",
-   "B": "2+ 6",
-   "C": "5 + 5",
-   "D": "8 + 2"
+   "A": "\\(\\sqrt{7}+\\sqrt{3}\\)",
+   "B": "\\(2+\\sqrt{6}\\)",
+   "C": "\\(\\sqrt{5}+\\sqrt{5}\\)",
+   "D": "\\(\\sqrt{8}+\\sqrt{2}\\)"
   },
   "answer": "B",
   "answer_text": null,
@@ -3241,11 +3241,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "math"
+   "reocr"
   ],
-  "images": [
-   "images/TET-cum-Recruitment-2025-Paper-I/q111.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -3516,10 +3514,10 @@
   "paper": "Paper-I",
   "q_no": 121,
   "context": null,
-  "question": "If x = 29, the value of x ⁵ − 30x ⁴ + 30x ³ − 30x ² + 30x is",
+  "question": "If \\(x=29\\), the value of \\(x^{5}-30x^{4}+30x^{3}-30x^{2}+30x\\) is",
   "options": {
    "A": "290",
-   "B": "841 www..com",
+   "B": "841",
    "C": "0",
    "D": "29"
   },
@@ -3535,12 +3533,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "symbols",
-   "math"
+   "reocr"
   ],
-  "images": [
-   "images/TET-cum-Recruitment-2025-Paper-I/q121.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -3782,12 +3777,12 @@
   "paper": "Paper-I",
   "q_no": 130,
   "context": null,
-  "question": "The sum of the series 1+ 1 + 1 + 1 +... + 1 + 1 is\n2 6 12 20\t132 156",
+  "question": "The sum of the series \\(\\frac{1}{2}+\\frac{1}{6}+\\frac{1}{12}+\\frac{1}{20}+\\ldots+\\frac{1}{132}+\\frac{1}{156}\\) is",
   "options": {
-   "A": "11 12",
-   "B": "12 13",
+   "A": "\\(\\frac{11}{12}\\)",
+   "B": "\\(\\frac{12}{13}\\)",
    "C": "1",
-   "D": "10 11"
+   "D": "\\(\\frac{10}{11}\\)"
   },
   "answer": "B",
   "answer_text": null,
@@ -3800,10 +3795,10 @@
   "subject": "",
   "topic": "",
   "subtopic": "",
-  "flags": [],
-  "images": [
-   "images/TET-cum-Recruitment-2025-Paper-I/q130.webp"
+  "flags": [
+   "reocr"
   ],
+  "images": [],
   "in_site": true
  },
  {

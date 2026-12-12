@@ -58,7 +58,7 @@
   "paper": "Eng-CDPO-33-2023",
   "q_no": 3,
   "context": null,
-  "question": "Write a report on any one of the following : 25\n(a) Draft a report in the letter format on the preparedness of the District Administration, Kamrup (Metro) in dealing with waterlogging of the city roads during the last week of June 2024.\n(b) Write a report after investigating charges that the food provided in the office canteen is of poor quality. Specify your findings, conclusion and recommendations. ***\nENG/OPDC/24/7 3 T25-9600",
+  "question": "Write a report on any one of the following :\n(a) Draft a report in the letter format on the preparedness of the District Administration, Kamrup (Metro) in dealing with waterlogging of the city roads during the last week of June 2024.\n(b) Write a report after investigating charges that the food provided in the office canteen is of poor quality. Specify your findings, conclusion and recommendations.",
   "options": {},
   "answer": null,
   "answer_text": null,
@@ -72,11 +72,10 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete"
+   "options_incomplete",
+   "reocr"
   ],
-  "images": [
-   "images/APSC-CDPO-2023-Eng-CDPO-33-2023/q003.webp"
-  ],
+  "images": [],
   "in_site": true
  }
 ]

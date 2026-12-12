@@ -2034,8 +2034,13 @@
   "paper": "CDO-GS",
   "q_no": 70,
   "context": null,
-  "question": "Find the simple interest on 6,250 at 14% per annum for 146 days?\n(A) 350 450 550 650",
-  "options": {},
+  "question": "Find the simple interest on ₹6,250 at 14% per annum for 146 days?",
+  "options": {
+   "A": "₹350",
+   "B": "₹450",
+   "C": "₹550",
+   "D": "₹650"
+  },
   "answer": "A",
   "answer_text": null,
   "answer_note": null,
@@ -2048,11 +2053,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-Cultural-Development-Officer-2023-CDO-GS/q070.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -2240,12 +2243,12 @@
   "paper": "CDO-GS",
   "q_no": 77,
   "context": null,
-  "question": "The ascending arrangement of 2 6 13 3 21 is 6 2 13 13 2 6",
+  "question": "The ascending arrangement of \\(\\frac{2}{3},\\frac{6}{7},\\frac{13}{21}\\) is",
   "options": {
-   "A": "3 21 6 13 2",
-   "B": "21 3 7 2 6 13",
-   "C": "7 21 3",
-   "D": "$\\ 7 21"
+   "A": "\\(\\frac{6}{7},\\frac{2}{3},\\frac{13}{21}\\)",
+   "B": "\\(\\frac{13}{21},\\frac{2}{3},\\frac{6}{7}\\)",
+   "C": "\\(\\frac{6}{7},\\frac{13}{21},\\frac{2}{3}\\)",
+   "D": "\\(\\frac{2}{3},\\frac{6}{7},\\frac{13}{21}\\)"
   },
   "answer": "B",
   "answer_text": null,
@@ -2259,7 +2262,7 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "symbols"
+   "reocr"
   ],
   "images": [],
   "in_site": true
@@ -2652,12 +2655,12 @@
   "paper": "CDO-GS",
   "q_no": 91,
   "context": null,
-  "question": "A 280 m long train is moving at a speed of 80 kmph. How much time will it take to pass a bridge that is 120m long?",
+  "question": "A 280 m long train is moving at a speed of 80 kmph. How much time will it take to pass a bridge that is 120 m long?",
   "options": {
    "A": "30 seconds",
    "B": "32 seconds",
    "C": "36 seconds",
-   "D": "40 seconds A-ES1 GA[P.T.O."
+   "D": "40 seconds"
   },
   "answer": "C",
   "answer_text": null,
@@ -2671,11 +2674,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "match_unverified"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-Cultural-Development-Officer-2023-CDO-GS/q091.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -2685,8 +2686,13 @@
   "paper": "CDO-GS",
   "q_no": 92,
   "context": null,
-  "question": "A man spends 3,500 and saves 12 $\\fra2 }$ % of his income. His monthly income is ()3,937·50(4,000 4,250 4,160",
-  "options": {},
+  "question": "A man spends ₹3,500 and saves \\(12\\frac{1}{2}\\%\\) of his income. His monthly income is",
+  "options": {
+   "A": "₹3,937.50",
+   "B": "₹4,000",
+   "C": "₹4,250",
+   "D": "₹4,160"
+  },
   "answer": "B",
   "answer_text": null,
   "answer_note": null,
@@ -2699,12 +2705,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete",
-   "symbols"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-Cultural-Development-Officer-2023-CDO-GS/q092.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -2919,12 +2922,12 @@
   "paper": "CDO-GS",
   "q_no": 100,
   "context": null,
-  "question": "The cost of an article is 5,000. The marked price is 8,000. What is the profit percentage for the seller if he sells and offers a discount of 10% on the marked price?\n(A) 36%\n(B) 38%",
+  "question": "The cost of an article is ₹5,000. The marked price is ₹8,000. What is the profit percentage for the seller if he sells and offers a discount of 10% on the marked price?",
   "options": {
-   "A": "40%",
-   "B": "44%",
-   "C": "CDO/CAD/I/23/23-A 15 CS\\CSM [ P.T.O.",
-   "D": "A-ESIES1"
+   "A": "36%",
+   "B": "38%",
+   "C": "40%",
+   "D": "44%"
   },
   "answer": "D",
   "answer_text": null,
@@ -2938,14 +2941,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "symbols",
-   "match_unverified"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-Cultural-Development-Officer-2023-CDO-GS/q100.webp",
-   "images/APSC-Cultural-Development-Officer-2023-CDO-GS/q100-1.webp",
-   "images/APSC-Cultural-Development-Officer-2023-CDO-GS/q100-2.webp"
-  ],
+  "images": [],
   "in_site": true
  }
 ]

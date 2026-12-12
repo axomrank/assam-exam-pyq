@@ -40,8 +40,13 @@ for f in sys.argv[1:]:
         short = re.sub(r'(?m)^(  \S.{0,80}).*$', r'\1', st)
         if ok and ('List-I' in st or any(R.PAIRISH.match(v) for v in O.values())): ok = R.match_valid(short, O)
         if not O and len(st) >= 30: ok = True  # written-answer question: text only, no options
-        if ok and re.search(r'\[figure|\bsqrt\b|\^|[A-Za-z]_[A-Za-z0-9{]|\[(?:diagram|image|structure)|\[[^\]]*(?:not transcribed|Bengali|Assamese|drawn|summary|passage)', st + ' '.join(O.values()), re.I): ok = False
-        if re.search(r'-(Math|Mathematics|Stats|Statistics)-', t['id'].replace('Inspector-of-Statistics', '')): ok = False
+        allt = st + ' ' + ' '.join(O.values())
+        # LaTeX is allowed only inside \( ... \) with balanced braces; outside it the usual symbol checks apply
+        segs = re.findall(r'\\\((.*?)\\\)', allt, re.S)
+        if allt.count('\\(') != allt.count('\\)') or any(x.count('{') != x.count('}') for x in segs): ok = False
+        plain = re.sub(r'\\\(.*?\\\)', ' ', allt, flags=re.S)
+        if ok and re.search(r'[$\\{}]', plain): ok = False
+        if ok and re.search(r'\[figure|\bsqrt\b|\^|[A-Za-z]_[A-Za-z0-9{]|\[(?:diagram|image|structure)|\[[^\]]*(?:not transcribed|Bengali|Assamese|drawn|summary|passage)', plain, re.I): ok = False
         if not ok: c['failed_checks'] += 1; continue
         D[t['id']] = {'question': st, 'options': O, 'conf': 'vision'}; c['accepted'] += 1
 json.dump(D, open(RO, 'w'), ensure_ascii=False, indent=0)

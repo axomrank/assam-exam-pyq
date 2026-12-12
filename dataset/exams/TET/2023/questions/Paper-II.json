@@ -878,7 +878,7 @@
   "paper": "Paper-II",
   "q_no": 31,
   "context": "PART–II : Mathematics and Science\n(Candidates have to attempt Part–II or Part–III)\n[ Candidates have to attempt Part–II or Part–III which they have given in their\nApplication Form and recorded in the OMR Answer-Sheet ]",
-  "question": "A person invests 20% of his total income in share market. Out of his investment,\n30% goes to Mutual Fund and the rest amount in Equity Share. What percentage of\nhis total income is invested in Equity Share?",
+  "question": "A person invests 20% of his total income in share market. Out of his investment, 30% goes to Mutual Fund and the rest amount in Equity Share. What percentage of his total income is invested in Equity Share?",
   "options": {
    "A": "6%",
    "B": "9%",
@@ -896,11 +896,10 @@
   "subject": "",
   "topic": "",
   "subtopic": "",
-  "flags": [],
-  "images": [
-   "images/TET-2023-Paper-II/q031.webp",
-   "images/TET-2023-Paper-II/q031-1.webp"
+  "flags": [
+   "reocr"
   ],
+  "images": [],
   "in_site": true
  },
  {
@@ -910,12 +909,12 @@
   "paper": "Paper-II",
   "q_no": 32,
   "context": null,
-  "question": "The sum and the product of the two roots of the quadratic equation 2x ²+3x −9 = 0\nare respectively\n3 9\t−3 −9",
+  "question": "The sum and the product of the two roots of the quadratic equation \\(2x^{2}+3x-9=0\\) are respectively",
   "options": {
-   "A": ", 2 2 −9 −3",
-   "B": ", 2 2 9 3",
-   "C": ", 2 2",
-   "D": ", 2 2"
+   "A": "\\(\\frac{3}{2}, \\frac{9}{2}\\)",
+   "B": "\\(-\\frac{3}{2}, -\\frac{9}{2}\\)",
+   "C": "\\(-\\frac{9}{2}, -\\frac{3}{2}\\)",
+   "D": "\\(\\frac{9}{2}, \\frac{3}{2}\\)"
   },
   "answer": "B",
   "answer_text": null,
@@ -929,13 +928,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_repeat",
-   "symbols",
-   "math"
+   "reocr"
   ],
-  "images": [
-   "images/TET-2023-Paper-II/q032.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -1036,11 +1031,11 @@
   "paper": "Paper-II",
   "q_no": 36,
   "context": null,
-  "question": "If x is a real number, then the minimum possible value of the expression\nx ² −2x +3 is\n1\t3",
+  "question": "If \\(x\\) is a real number, then the minimum possible value of the expression \\(x^{2}-2x+3\\) is",
   "options": {
-   "A": "2",
+   "A": "\\(\\frac{1}{2}\\)",
    "B": "1",
-   "C": "2",
+   "C": "\\(\\frac{3}{2}\\)",
    "D": "2"
   },
   "answer": "A",
@@ -1055,12 +1050,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_repeat",
-   "symbols"
+   "reocr"
   ],
-  "images": [
-   "images/TET-2023-Paper-II/q036.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -1070,17 +1062,17 @@
   "paper": "Paper-II",
   "q_no": 37,
   "context": null,
-  "question": "3 × ³27+3² 3\nFind the value of\t.\n3 3+2² 3+5 3",
+  "question": "Find the value of \\(\\dfrac{\\sqrt{3}\\times\\sqrt[3]{27}+3^{2}\\sqrt{3}}{3\\sqrt{3}+2^{2}\\sqrt{3}+5\\sqrt{3}}\\).",
   "options": {
    "A": "0",
    "B": "1",
-   "C": "3",
-   "D": "2"
+   "C": "\\(\\sqrt{3}\\)",
+   "D": "\\(\\sqrt{2}\\)"
   },
-  "answer": null,
+  "answer": "B",
   "answer_text": null,
   "answer_note": null,
-  "answer_source": null,
+  "answer_source": "ai_answer",
   "has_visual": true,
   "text_source": "pdf_text",
   "page": 27,
@@ -1088,10 +1080,10 @@
   "subject": "",
   "topic": "",
   "subtopic": "",
-  "flags": [],
-  "images": [
-   "images/TET-2023-Paper-II/q037.webp"
+  "flags": [
+   "reocr"
   ],
+  "images": [],
   "in_site": true
  },
  {
@@ -1130,12 +1122,12 @@
   "paper": "Paper-II",
   "q_no": 39,
   "context": null,
-  "question": "The maximum area of the circle that can be cut out from a rectangular sheet of\npaper of size 4 cm × 6 cm is",
+  "question": "The maximum area of the circle that can be cut out from a rectangular sheet of paper of size 4 cm × 6 cm is",
   "options": {
-   "A": "2π cm²",
-   "B": "3π cm²",
-   "C": "4π cm²",
-   "D": "9π cm²"
+   "A": "\\(2\\pi \\text{ cm}^{2}\\)",
+   "B": "\\(3\\pi \\text{ cm}^{2}\\)",
+   "C": "\\(4\\pi \\text{ cm}^{2}\\)",
+   "D": "\\(9\\pi \\text{ cm}^{2}\\)"
   },
   "answer": "C",
   "answer_text": null,
@@ -1148,10 +1140,10 @@
   "subject": "",
   "topic": "",
   "subtopic": "",
-  "flags": [],
-  "images": [
-   "images/TET-2023-Paper-II/q039.webp"
+  "flags": [
+   "reocr"
   ],
+  "images": [],
   "in_site": true
  },
  {
@@ -1161,12 +1153,12 @@
   "paper": "Paper-II",
   "q_no": 40,
   "context": null,
-  "question": "The angle 120° when converted to radian will be\n4π\t3π",
+  "question": "The angle 120° when converted to radian will be",
   "options": {
-   "A": "3 2π",
-   "B": "2 3π",
-   "C": "3",
-   "D": "4"
+   "A": "\\(\\frac{4\\pi}{3}\\)",
+   "B": "\\(\\frac{3\\pi}{2}\\)",
+   "C": "\\(\\frac{2\\pi}{3}\\)",
+   "D": "\\(\\frac{3\\pi}{4}\\)"
   },
   "answer": "A",
   "answer_text": null,
@@ -1179,10 +1171,10 @@
   "subject": "",
   "topic": "",
   "subtopic": "",
-  "flags": [],
-  "images": [
-   "images/TET-2023-Paper-II/q040.webp"
+  "flags": [
+   "reocr"
   ],
+  "images": [],
   "in_site": true
  },
  {
@@ -1250,12 +1242,12 @@
   "paper": "Paper-II",
   "q_no": 43,
   "context": null,
-  "question": "The recurring decimal 1 ·24 when converted to fraction would be\n123\t124\t129\t132",
+  "question": "The recurring decimal \\(1\\cdot\\overline{24}\\) when converted to fraction would be",
   "options": {
-   "A": "99",
-   "B": "99",
-   "C": "99",
-   "D": "99"
+   "A": "\\(\\frac{123}{99}\\)",
+   "B": "\\(\\frac{124}{99}\\)",
+   "C": "\\(\\frac{129}{99}\\)",
+   "D": "\\(\\frac{132}{99}\\)"
   },
   "answer": "A",
   "answer_text": null,
@@ -1269,11 +1261,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_repeat"
+   "reocr"
   ],
-  "images": [
-   "images/TET-2023-Paper-II/q043.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -1283,17 +1273,17 @@
   "paper": "Paper-II",
   "q_no": 44,
   "context": null,
-  "question": "b =\tcd\nIf a c, then\tis equal to\nabd",
+  "question": "If \\(a^{b}=c\\), then \\(\\sqrt{\\dfrac{c^{d}}{a^{bd}}}\\) is equal to",
   "options": {
-   "A": "ac",
-   "B": "ba",
+   "A": "\\(a^{c}\\)",
+   "B": "\\(b^{a}\\)",
    "C": "1",
    "D": "0"
   },
-  "answer": null,
+  "answer": "C",
   "answer_text": null,
   "answer_note": null,
-  "answer_source": null,
+  "answer_source": "ai_answer",
   "has_visual": true,
   "text_source": "pdf_text",
   "page": 31,
@@ -1302,11 +1292,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "math"
+   "reocr"
   ],
-  "images": [
-   "images/TET-2023-Paper-II/q044.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -1347,7 +1335,7 @@
   "paper": "Paper-II",
   "q_no": 46,
   "context": null,
-  "question": "The value of (5³+ 4³+3³+2³+1³)−(5+ 4+3+2+1) is",
+  "question": "The value of \\((5^{3}+4^{3}+3^{3}+2^{3}+1^{3})-(5+4+3+2+1)\\) is",
   "options": {
    "A": "225",
    "B": "120",
@@ -1366,11 +1354,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "symbols"
+   "reocr"
   ],
-  "images": [
-   "images/TET-2023-Paper-II/q046.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -1380,17 +1366,17 @@
   "paper": "Paper-II",
   "q_no": 47,
   "context": null,
-  "question": "If the circumference of a circle is reduced by half, the radius and the area of the\ncircle would respectively be reduced by\n1 1\t1 1\t1 1\t1 1",
+  "question": "If the circumference of a circle is reduced by half, the radius and the area of the circle would respectively be reduced by",
   "options": {
-   "A": ", 4 2",
-   "B": ", 2 2",
-   "C": ", 4 4",
-   "D": ", 2 4"
+   "A": "\\(\\frac{1}{4}, \\frac{1}{2}\\)",
+   "B": "\\(\\frac{1}{2}, \\frac{1}{2}\\)",
+   "C": "\\(\\frac{1}{4}, \\frac{1}{4}\\)",
+   "D": "\\(\\frac{1}{2}, \\frac{1}{4}\\)"
   },
-  "answer": null,
+  "answer": "D",
   "answer_text": null,
   "answer_note": null,
-  "answer_source": null,
+  "answer_source": "ai_answer",
   "has_visual": true,
   "text_source": "pdf_text",
   "page": 33,
@@ -1398,10 +1384,10 @@
   "subject": "",
   "topic": "",
   "subtopic": "",
-  "flags": [],
-  "images": [
-   "images/TET-2023-Paper-II/q047.webp"
+  "flags": [
+   "reocr"
   ],
+  "images": [],
   "in_site": true
  },
  {
@@ -1411,12 +1397,12 @@
   "paper": "Paper-II",
   "q_no": 48,
   "context": null,
-  "question": "If the shorter diagonal of a rhombus is equal to the side of the rhombus, then the\nratio of the longer diagonal to the shorter diagonal is",
+  "question": "If the shorter diagonal of a rhombus is equal to the side of the rhombus, then the ratio of the longer diagonal to the shorter diagonal is",
   "options": {
-   "A": "2 :1",
-   "B": "3 :1",
-   "C": "2 : 1",
-   "D": "5 :1"
+   "A": "\\(\\sqrt{2}:1\\)",
+   "B": "\\(\\sqrt{3}:1\\)",
+   "C": "2:1",
+   "D": "\\(\\sqrt{5}:1\\)"
   },
   "answer": "B",
   "answer_text": null,
@@ -1429,10 +1415,10 @@
   "subject": "",
   "topic": "",
   "subtopic": "",
-  "flags": [],
-  "images": [
-   "images/TET-2023-Paper-II/q048.webp"
+  "flags": [
+   "reocr"
   ],
+  "images": [],
   "in_site": true
  },
  {
@@ -1442,7 +1428,7 @@
   "paper": "Paper-II",
   "q_no": 49,
   "context": null,
-  "question": "The three sides of a triangle is given as 5 cm, 12 cm and 13 cm. Then the angle\nopposite to the largest side is",
+  "question": "The three sides of a triangle is given as 5 cm, 12 cm and 13 cm. Then the angle opposite to the largest side is",
   "options": {
    "A": "45°",
    "B": "60°",
@@ -1460,10 +1446,10 @@
   "subject": "",
   "topic": "",
   "subtopic": "",
-  "flags": [],
-  "images": [
-   "images/TET-2023-Paper-II/q049.webp"
+  "flags": [
+   "reocr"
   ],
+  "images": [],
   "in_site": true
  },
  {
@@ -1473,17 +1459,17 @@
   "paper": "Paper-II",
   "q_no": 50,
   "context": null,
-  "question": "bc+ca+ab = p a²+b²+c² = q\ta+b+c",
+  "question": "If \\(bc+ca+ab=p\\) and \\(a^{2}+b^{2}+c^{2}=q\\), then \\(a+b+c\\) is equal to",
   "options": {
-   "A": "q − 2p",
-   "B": "p+ 2q",
-   "C": "p − 2q",
-   "D": "2p+q"
+   "A": "\\(\\sqrt{q-2p}\\)",
+   "B": "\\(\\sqrt{p+2q}\\)",
+   "C": "\\(\\sqrt{p-2q}\\)",
+   "D": "\\(\\sqrt{2p+q}\\)"
   },
-  "answer": null,
+  "answer": "D",
   "answer_text": null,
   "answer_note": null,
-  "answer_source": null,
+  "answer_source": "ai_answer",
   "has_visual": true,
   "text_source": "pdf_text",
   "page": 34,
@@ -1492,12 +1478,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "symbols",
-   "math"
+   "reocr"
   ],
-  "images": [
-   "images/TET-2023-Paper-II/q050.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -1536,12 +1519,12 @@
   "paper": "Paper-II",
   "q_no": 52,
   "context": null,
-  "question": "If a−b is a positive number, b −c is negative and c −a is a positive number, then\nwhich of the following is correct?",
+  "question": "If \\(a-b\\) is a positive number, \\(b-c\\) is negative and \\(c-a\\) is a positive number, then which of the following is correct?",
   "options": {
-   "A": "a > b > c",
-   "B": "c > b > a",
-   "C": "b > c > a",
-   "D": "c > a > b"
+   "A": "\\(a>b>c\\)",
+   "B": "\\(c>b>a\\)",
+   "C": "\\(b>c>a\\)",
+   "D": "\\(c>a>b\\)"
   },
   "answer": "D",
   "answer_text": null,
@@ -1555,11 +1538,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "symbols"
+   "reocr"
   ],
-  "images": [
-   "images/TET-2023-Paper-II/q052.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -1598,12 +1579,12 @@
   "paper": "Paper-II",
   "q_no": 54,
   "context": null,
-  "question": "The radii of two circles are drawn such that they form the base and the height of a\nright-angled triangle. The area of the circle with the radius equal to the hypotenuse\nof the right-angled triangle is",
+  "question": "The radii of two circles are drawn such that they form the base and the height of a right-angled triangle. The area of the circle with the radius equal to the hypotenuse of the right-angled triangle is",
   "options": {
    "A": "equal to the sum of the areas of the two circles",
    "B": "twice the sum of the areas of the two circles",
    "C": "half the sum of the areas of the two circles",
-   "D": "2 times the sum of the areas of the two circles"
+   "D": "\\(\\sqrt{2}\\) times the sum of the areas of the two circles"
   },
   "answer": "A",
   "answer_text": null,
@@ -1616,10 +1597,10 @@
   "subject": "",
   "topic": "",
   "subtopic": "",
-  "flags": [],
-  "images": [
-   "images/TET-2023-Paper-II/q054.webp"
+  "flags": [
+   "reocr"
   ],
+  "images": [],
   "in_site": true
  },
  {
@@ -1687,7 +1668,7 @@
   "paper": "Paper-II",
   "q_no": 57,
   "context": null,
-  "question": "The sum of the coefficients in the expansion of (x +y)⁴ is",
+  "question": "The sum of the coefficients in the expansion of \\((x+y)^{4}\\) is",
   "options": {
    "A": "4",
    "B": "8",
@@ -1705,10 +1686,10 @@
   "subject": "",
   "topic": "",
   "subtopic": "",
-  "flags": [],
-  "images": [
-   "images/TET-2023-Paper-II/q057.webp"
+  "flags": [
+   "reocr"
   ],
+  "images": [],
   "in_site": true
  },
  {

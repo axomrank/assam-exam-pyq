@@ -559,9 +559,9 @@
   "paper": "Paper-II",
   "q_no": 20,
   "context": null,
-  "question": "If x + 1 = 1, then the value of x ²⁵ + 1 is\nx\tx 25",
+  "question": "If \\(x+\\frac{1}{x}=1\\), then the value of \\(x^{25}+\\frac{1}{x^{25}}\\) is",
   "options": {
-   "A": "– 1",
+   "A": "-1",
    "B": "1",
    "C": "2",
    "D": "25"
@@ -578,11 +578,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "math"
+   "reocr"
   ],
-  "images": [
-   "images/TET-cum-Recruitment-2025-Paper-II/q020.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -882,11 +880,11 @@
   "paper": "Paper-II",
   "q_no": 31,
   "context": null,
-  "question": "a⁶ +b⁶ −c⁶\nIf a² +b² = c², then the value of\tis\na 2b 2 c2",
+  "question": "If \\(a^{2}+b^{2}=c^{2}\\), then the value of \\(\\frac{a^{6}+b^{6}-c^{6}}{a^{2}b^{2}c^{2}}\\) is",
   "options": {
    "A": "1",
-   "B": "– 1",
-   "C": "– 3",
+   "B": "-1",
+   "C": "-3",
    "D": "3"
   },
   "answer": "C",
@@ -901,12 +899,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "symbols",
-   "math"
+   "reocr"
   ],
-  "images": [
-   "images/TET-cum-Recruitment-2025-Paper-II/q031.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -1914,11 +1909,11 @@
   "paper": "Paper-II",
   "q_no": 66,
   "context": null,
-  "question": "If x + y+z = 10, then the value of (5− x)³ +(5− y)³ + 3 (5− x)(5− y)z is",
+  "question": "If \\(x+y+z=10\\), then the value of \\((5-x)^{3}+(5-y)^{3}+3(5-x)(5-y)z\\) is",
   "options": {
    "A": "125",
    "B": "1000",
-   "C": "z ³",
+   "C": "\\(z^{3}\\)",
    "D": "None of these"
   },
   "answer": "C",
@@ -1933,12 +1928,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "symbols",
-   "math"
+   "reocr"
   ],
-  "images": [
-   "images/TET-cum-Recruitment-2025-Paper-II/q066.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -2445,11 +2437,11 @@
   "paper": "Paper-II",
   "q_no": 84,
   "context": null,
-  "question": "If a, b, c are positive real numbers such that a +b +ab = b +c +bc = c +a +ac = 35, then\nfind the value of (1+a)(1+b)(1+c).",
+  "question": "If a, b, c are positive real numbers such that \\(a+b+ab=b+c+bc=c+a+ac=35\\), then find the value of \\((1+a)(1+b)(1+c)\\).",
   "options": {
    "A": "36",
    "B": "6",
-   "C": "216 TCR–2024/P–II/202-A 48 www..com",
+   "C": "216",
    "D": "None of these"
   },
   "answer": "C",
@@ -2464,11 +2456,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "math"
+   "reocr"
   ],
-  "images": [
-   "images/TET-cum-Recruitment-2025-Paper-II/q084.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -3768,11 +3758,11 @@
   "paper": "Paper-II",
   "q_no": 129,
   "context": null,
-  "question": "The value of 1² −2² + 3² −4² + 5² − 6² +... + 97² − 98² + 99² is",
+  "question": "The value of \\(1^{2}-2^{2}+3^{2}-4^{2}+5^{2}-6^{2}+\\ldots+97^{2}-98^{2}+99^{2}\\) is",
   "options": {
-   "A": "– 5050",
+   "A": "-5050",
    "B": "4950",
-   "C": "– 4950",
+   "C": "-4950",
    "D": "5050"
   },
   "answer": "B",
@@ -3787,11 +3777,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "symbols"
+   "reocr"
   ],
-  "images": [
-   "images/TET-cum-Recruitment-2025-Paper-II/q129.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {

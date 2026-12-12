@@ -488,8 +488,13 @@
   "paper": "GS-II",
   "q_no": 17,
   "context": null,
-  "question": "By selling an article at 270, a man loses 10%. If he would sell it at 360, his gain percentage will be\n(A) 5 B10\n(C) 15",
-  "options": {},
+  "question": "By selling an article at ₹270, a man loses 10%. If he would sell it at ₹360, his gain percentage will be",
+  "options": {
+   "A": "5",
+   "B": "10",
+   "C": "15",
+   "D": "20"
+  },
   "answer": "D",
   "answer_text": null,
   "answer_note": null,
@@ -502,11 +507,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-CCE-Prelims-2022-GS-II/q017.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -1364,12 +1367,12 @@
   "paper": "GS-II",
   "q_no": 48,
   "context": null,
-  "question": "Assam is plagued by recurrent and devastating floods and erosion every year. The large number of rivers and their tributaries carry a huge volume of water, silt and other debris including carcasses of dead animals. Apart from the misery caused by loss of hearth and homes,water-borne diseasesplay havoc withtheir lives. Successive governments have succeeded toa certain extentin solvingthe problem by building embankments,spurs and other innovativeideas, etc, Many people have put forward a variety of solutionsincludingdredgingof the rivers, doing away with all embankments and allowing the river waters to flow freely, raising\nelsewhere. You would\n(A) build dams to reduce the flow of water\n(B) do away with all embankments",
+  "question": "Assam is plagued by recurrent and devastating floods and erosion every year. The large number of rivers and their tributaries carry a huge volume of water, silt and other debris including carcasses of dead animals. Apart from the misery caused by loss of hearth and homes, water-borne diseases play havoc with their lives. Successive governments have succeeded to a certain extent in solving the problem by building embankments, spurs and other innovative ideas, etc. Many people have put forward a variety of solutions including dredging of the rivers, doing away with all embankments and allowing the river waters to flow freely, raising the height of the homes, shifting people from riverine areas and settling them elsewhere. You would",
   "options": {
-   "A": "solve the problem using innovative ideas",
-   "B": "shift people from riverine areas",
-   "C": "BBDC-II-22/96-D 21 [ P.T.O.",
-   "D": "Googe Play"
+   "A": "build dams to reduce the flow of water",
+   "B": "do away with all embankments",
+   "C": "solve the problem using innovative ideas",
+   "D": "shift people from riverine areas"
   },
   "answer": "C",
   "answer_text": null,
@@ -1383,12 +1386,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "match_unverified"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-CCE-Prelims-2022-GS-II/q048.webp",
-   "images/APSC-CCE-Prelims-2022-GS-II/q048-1.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -1635,12 +1635,12 @@
   "paper": "GS-II",
   "q_no": 58,
   "context": null,
-  "question": "According to Oxford Dictionary, 'restitution' means 'the restoration of something lost or stolen to its proper owner; recompense for injury or loss'. Which of the following situations would be the nearest example of restitution?\n(A) Ravi returned themobile handset hepurchasedaweekago as the same heated dn too high whenviewingYouTube videos andcbaimed replacement with compensation. —",
+  "question": "According to Oxford Dictionary, 'restitution' means 'the restoration of something lost or stolen to its proper owner; recompense for injury or loss'. Which of the following situations would be the nearest example of restitution?",
   "options": {
-   "A": "David returned the lawn mower he borrowed from Timothy, with a broken blade that cracked upon hitting a rock when David was clearing his yard, and offered to pay for the repair and a new set of blades.",
-   "B": "Amelia complained to her neighbour of her place being broken in and burgled, and demanded compensation as she had requested the neighbour to keep an eye",
-   "C": "Satyam returned Gurpreet's bike that he had borrowed, offered to pay for the quantity of fuel consumed, and small gift as a token of gratitude.",
-   "D": "Lh2eppV GoPlay"
+   "A": "Ravi returned the mobile handset he purchased a week ago as the same heated up too high when viewing YouTube videos and claimed replacement with compensation.",
+   "B": "David returned the lawn mower he borrowed from Timothy, with a broken blade that cracked upon hitting a rock when David was clearing his yard, and offered to pay for the repair and a new set of blades.",
+   "C": "Amelia complained to her neighbour of her place being broken in and burgled, and demanded compensation as she had requested the neighbour to keep an eye on her place over the weekend when she is gone off to the beach.",
+   "D": "Satyam returned Gurpreet's bike that he had borrowed, offered to pay for the quantity of fuel consumed, and small gift as a token of gratitude."
   },
   "answer": "B",
   "answer_text": null,
@@ -1654,12 +1654,10 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "possibly_merged"
+   "possibly_merged",
+   "reocr"
   ],
-  "images": [
-   "images/APSC-CCE-Prelims-2022-GS-II/q058.webp",
-   "images/APSC-CCE-Prelims-2022-GS-II/q058-1.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -1669,12 +1667,12 @@
   "paper": "GS-II",
   "q_no": 59,
   "context": null,
-  "question": "In the following two arithmetic operations, the numbers are correct, but the operators are all mixed up, except the '=' sign :\n(i) 9+5=20×25\n(ii) 76÷60=64-4 Under this new usage of operators, which of the following operations is valid?",
+  "question": "In the following two arithmetic operations, the numbers are correct, but the operators are all mixed up, except the '=' sign :\n(i) 9 + 5 = 20 × 25\n(ii) 76 ÷ 60 = 64 - 4\nUnder this new usage of operators, which of the following operations is valid?",
   "options": {
-   "A": "7+35÷3×4-7=0",
-   "B": "35-4+7÷7×3=0",
-   "C": "4÷7×35-3+7=0",
-   "D": "7×35-7÷3+4=0 $x{2$"
+   "A": "7 + 35 ÷ 3 × 4 - 7 = 0",
+   "B": "35 - 4 + 7 ÷ 7 × 3 = 0",
+   "C": "4 ÷ 7 × 35 - 3 + 7 = 0",
+   "D": "7 × 35 - 7 ÷ 3 + 4 = 0"
   },
   "answer": "D",
   "answer_text": null,
@@ -1688,8 +1686,7 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "symbols",
-   "math"
+   "reocr"
   ],
   "images": [],
   "in_site": true
@@ -1701,7 +1698,7 @@
   "paper": "GS-II",
   "q_no": 60,
   "context": null,
-  "question": "If x+2y=2x+y, then $y^2}$ is equal to",
+  "question": "If \\(x+2y=2x+y\\), then \\(\\frac{x^{2}}{y^{2}}\\) is equal to",
   "options": {
    "A": "0",
    "B": "1",
@@ -1720,13 +1717,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "symbols",
-   "math",
-   "low_confidence"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-CCE-Prelims-2022-GS-II/q060.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -1856,10 +1849,10 @@
   "context": null,
   "question": "The speed of a boat in still water is 10 m/s and the speed of the stream is 6 m/s. If the boat is moving upstream and again downstream, what is the ratio of the time taken to cover a particular stretch of distance in each direction?",
   "options": {
-   "A": "2:1",
-   "B": "3:1",
-   "C": "4:1 dda247",
-   "D": ""
+   "A": "2 : 1",
+   "B": "3 : 1",
+   "C": "4 : 1",
+   "D": "6 : 1"
   },
   "answer": "C",
   "answer_text": null,
@@ -1873,11 +1866,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-CCE-Prelims-2022-GS-II/q065.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {

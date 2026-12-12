@@ -1288,7 +1288,7 @@
   "paper": "Special-Paper-I",
   "q_no": 45,
   "context": null,
-  "question": "If the area of a rectangle of sides 8 cm and 4 cm is twice the area of a square, then the length of each side of\nthe square is :",
+  "question": "If the area of a rectangle of sides 8 cm and 4 cm is twice the area of a square, then the length of each side of the square is :",
   "options": {
    "A": "6 cm",
    "B": "2 cm",
@@ -1306,10 +1306,10 @@
   "subject": "Mathematics",
   "topic": "Geometry & Mensuration",
   "subtopic": "Squares and rectangles",
-  "flags": [],
-  "images": [
-   "images/TET-2021-Special-Paper-I/q045.webp"
+  "flags": [
+   "reocr"
   ],
+  "images": [],
   "in_site": true
  },
  {
@@ -1583,12 +1583,12 @@
   "paper": "Special-Paper-I",
   "q_no": 55,
   "context": null,
-  "question": "The perimeter of a square with sides 6 m is equal to perimeter of a rectangle. If the length of the rectangle is\ntwice its breadth then the area of the rectangle is :",
+  "question": "The perimeter of a square with sides 6 m is equal to perimeter of a rectangle. If the length of the rectangle is twice its breadth then the area of the rectangle is :",
   "options": {
-   "A": "36 m² 20 13 18 15 ? 19 16 21 14",
-   "B": "32 m²",
-   "C": "64 m²",
-   "D": "72 m²"
+   "A": "\\(36\\ \\text{m}^{2}\\)",
+   "B": "\\(32\\ \\text{m}^{2}\\)",
+   "C": "\\(64\\ \\text{m}^{2}\\)",
+   "D": "\\(72\\ \\text{m}^{2}\\)"
   },
   "answer": "B",
   "answer_text": null,
@@ -1602,12 +1602,9 @@
   "topic": "Geometry & Mensuration",
   "subtopic": "Squares and rectangles",
   "flags": [
-   "needs_review"
+   "reocr"
   ],
-  "images": [
-   "images/TET-2021-Special-Paper-I/q055.webp",
-   "images/TET-2021-Special-Paper-I/q055-1.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -2155,7 +2152,7 @@
   "options": {
    "A": "Ammonium sulphate",
    "B": "Compost",
-   "C": "",
+   "C": "Urea",
    "D": "Super phosphate"
   },
   "answer": "B",
@@ -2170,11 +2167,9 @@
   "topic": "Biology",
   "subtopic": "Fertilisers",
   "flags": [
-   "options_incomplete"
+   "reocr"
   ],
-  "images": [
-   "images/TET-2021-Special-Paper-I/q074.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {

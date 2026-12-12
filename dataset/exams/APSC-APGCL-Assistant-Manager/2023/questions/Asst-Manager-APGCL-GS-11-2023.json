@@ -808,12 +808,12 @@
   "paper": "Asst-Manager-APGCL-GS-11-2023",
   "q_no": 30,
   "context": null,
-  "question": "Rohan drives from his home at a speed of 30 km/hr and reaches his bank 20 minutes late. Then the next day he increases his speed by 15 km/hr but still he is late by 8 minutes. How far is his bank from his home?\n(A) 18 km",
+  "question": "Rohan drives from his home at a speed of 30 km/hr and reaches his bank 20 minutes late. Then the next day he increases his speed by 15 km/hr but still he is late by 8 minutes. How far is his bank from his home?",
   "options": {
-   "A": "35 km",
-   "B": "20 km 27 km",
-   "C": "Find out the numbers/letters from the options given below to complete the series",
-   "D": "Question Nos. 31 to 35) : ,T9Q"
+   "A": "18 km",
+   "B": "35 km",
+   "C": "20 km",
+   "D": "27 km"
   },
   "answer": "A",
   "answer_text": null,
@@ -827,11 +827,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "low_confidence"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-APGCL-Assistant-Manager-2023-Asst-Manager-APGCL-GS-11-2023/q030.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -872,7 +870,7 @@
   "paper": "Asst-Manager-APGCL-GS-11-2023",
   "q_no": 32,
   "context": null,
-  "question": ", 18, 28, 27, 21, 36, 14",
+  "question": "Find out the numbers/letters from the options given below to complete the series (Question Nos. 31 to 35) :\n\\(\\_\\_\\_\\_\\), 18, 28, 27, 21, 36, 14",
   "options": {
    "A": "30",
    "B": "35",
@@ -891,11 +889,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "low_confidence"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-APGCL-Assistant-Manager-2023-Asst-Manager-APGCL-GS-11-2023/q032.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -994,12 +990,12 @@
   "paper": "Asst-Manager-APGCL-GS-11-2023",
   "q_no": 36,
   "context": null,
-  "question": "Light : Sun : Heat : ?",
+  "question": "Complete the following analogies (Question Nos. 36 to 40) :\nLight : Sun :: Heat : ?",
   "options": {
-   "A": "Smoke isdmuM",
-   "B": "Moon I0 ponlay",
+   "A": "Smoke",
+   "B": "Moon",
    "C": "Fire",
-   "D": "Start d\\ml 00 (8) n\\m)oa (O)"
+   "D": "Start"
   },
   "answer": "C",
   "answer_text": null,
@@ -1013,9 +1009,7 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "symbols",
-   "low_confidence",
-   "image_dropped_checked"
+   "reocr"
   ],
   "images": [],
   "in_site": true
@@ -1027,12 +1021,12 @@
   "paper": "Asst-Manager-APGCL-GS-11-2023",
   "q_no": 37,
   "context": null,
-  "question": "Odometer : Mileage : Compass : ?",
+  "question": "Odometer : Mileage :: Compass : ?",
   "options": {
    "A": "Speed",
-   "B": "Hiking brs 9 9 .TS Iin 000A",
-   "C": "Needle 6 cλc1e2 6combIst",
-   "D": "Direction sw sTeriw fSdT nodw smit m 008 (A"
+   "B": "Hiking",
+   "C": "Needle",
+   "D": "Direction"
   },
   "answer": "D",
   "answer_text": null,
@@ -1046,11 +1040,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "low_confidence"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-APGCL-Assistant-Manager-2023-Asst-Manager-APGCL-GS-11-2023/q037.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -1263,7 +1255,7 @@
   "paper": "Asst-Manager-APGCL-GS-11-2023",
   "q_no": 46,
   "context": null,
-  "question": "A picture is copied into a sheet of paper 8·5 inches by 10 inches. A 1·5 inches margin is left all around. What area in square inches does the picture cover?",
+  "question": "A picture is copied into a sheet of paper 8.5 inches by 10 inches. A 1.5 inches margin is left all around. What area in square inches does the picture cover?",
   "options": {
    "A": "76",
    "B": "35",
@@ -1281,10 +1273,10 @@
   "subject": "",
   "topic": "",
   "subtopic": "",
-  "flags": [],
-  "images": [
-   "images/APSC-APGCL-Assistant-Manager-2023-Asst-Manager-APGCL-GS-11-2023/q046.webp"
+  "flags": [
+   "reocr"
   ],
+  "images": [],
   "in_site": true
  },
  {

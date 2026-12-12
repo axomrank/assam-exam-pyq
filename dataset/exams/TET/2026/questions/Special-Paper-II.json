@@ -882,12 +882,12 @@
   "paper": "Special-Paper-II",
   "q_no": 31,
   "context": null,
-  "question": "Let F = { x |x is a prime number and 3 < x < 7}. Then which of the following is correct?",
+  "question": "Let \\(F=\\{x|x\\text{ is a prime number and }\\sqrt{3}<x<\\sqrt{7}\\}\\). Then which of the following is correct?",
   "options": {
-   "A": "F is an empty set.",
-   "B": "F contains natural numbers but does not contain any prime number.",
-   "C": "F contains exactly one prime number.",
-   "D": "F contains exactly two prime numbers."
+   "A": "\\(F\\) is an empty set.",
+   "B": "\\(F\\) contains natural numbers but does not contain any prime number.",
+   "C": "\\(F\\) contains exactly one prime number.",
+   "D": "\\(F\\) contains exactly two prime numbers."
   },
   "answer": "C",
   "answer_text": null,
@@ -901,12 +901,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "symbols",
-   "math"
+   "reocr"
   ],
-  "images": [
-   "images/TET-2026-Special-Paper-II/q031.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -916,12 +913,12 @@
   "paper": "Special-Paper-II",
   "q_no": 32,
   "context": null,
-  "question": "Let a and b be real numbers and a ≠ b. Which of the following expressions is not equal to\nzero?",
+  "question": "Let \\(a\\) and \\(b\\) be real numbers and \\(a\\neq b\\). Which of the following expressions is not equal to zero?",
   "options": {
-   "A": "(b −a)+ (−1)(−a +b)",
-   "B": "−b (a −b)+a (a −b)",
-   "C": "(a −b)(a +b)+(b² −a²)",
-   "D": "a² −(a −b)² +b² −2ab"
+   "A": "\\((b-a)+(-1)(-a+b)\\)",
+   "B": "\\(-b(a-b)+a(a-b)\\)",
+   "C": "\\((a-b)(a+b)+(b^{2}-a^{2})\\)",
+   "D": "\\(a^{2}-(a-b)^{2}+b^{2}-2ab\\)"
   },
   "answer": "B",
   "answer_text": null,
@@ -935,11 +932,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "symbols"
+   "reocr"
   ],
-  "images": [
-   "images/TET-2026-Special-Paper-II/q032.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -1007,7 +1002,7 @@
   "paper": "Special-Paper-II",
   "q_no": 35,
   "context": null,
-  "question": "p\nIf p and q are rational numbers such that = 0 ·27, then p +q equals\nq",
+  "question": "If \\(p\\) and \\(q\\) are rational numbers such that \\(\\frac{p}{q}=0\\cdot\\overline{27}\\), then \\(p+q\\) equals",
   "options": {
    "A": "31",
    "B": "14",
@@ -1026,11 +1021,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "math"
+   "reocr"
   ],
-  "images": [
-   "images/TET-2026-Special-Paper-II/q035.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -1040,12 +1033,12 @@
   "paper": "Special-Paper-II",
   "q_no": 36,
   "context": null,
-  "question": "The cube root of 10+ 6 3 is",
+  "question": "The cube root of \\(10+6\\sqrt{3}\\) is",
   "options": {
-   "A": "1+ 3",
-   "B": "2+ 3",
-   "C": "2− 3",
-   "D": "1− 3"
+   "A": "\\(1+\\sqrt{3}\\)",
+   "B": "\\(2+\\sqrt{3}\\)",
+   "C": "\\(2-\\sqrt{3}\\)",
+   "D": "\\(1-\\sqrt{3}\\)"
   },
   "answer": "A",
   "answer_text": null,
@@ -1059,11 +1052,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "symbols"
+   "reocr"
   ],
-  "images": [
-   "images/TET-2026-Special-Paper-II/q036.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -1131,9 +1122,9 @@
   "paper": "Special-Paper-II",
   "q_no": 39,
   "context": null,
-  "question": "In an examination, there are three papers, and a candidate has to get 35% of the total to\npass. In the first paper, he gets 62 out of 150, and in the second paper, he gets 35 out\nof 150. How much does he get, out of 180, in the third paper to just qualify for a pass?",
+  "question": "In an examination, there are three papers, and a candidate has to get 35% of the total to pass. In the first paper, he gets 62 out of 150, and in the second paper, he gets 35 out of 150. How much does he get, out of 180, in the third paper to just qualify for a pass?",
   "options": {
-   "A": "60 ·5",
+   "A": "60.5",
    "B": "71",
    "C": "75",
    "D": "85"
@@ -1149,10 +1140,10 @@
   "subject": "",
   "topic": "",
   "subtopic": "",
-  "flags": [],
-  "images": [
-   "images/TET-2026-Special-Paper-II/q039.webp"
+  "flags": [
+   "reocr"
   ],
+  "images": [],
   "in_site": true
  },
  {
@@ -1162,10 +1153,10 @@
   "paper": "Special-Paper-II",
   "q_no": 40,
   "context": null,
-  "question": "A sum of money at compound interest becomes 1 ·21 times in 2 years. What is the annual\nrate of interest?",
+  "question": "A sum of money at compound interest becomes 1.21 times in 2 years. What is the annual rate of interest?",
   "options": {
    "A": "5%",
-   "B": "9 ·5%",
+   "B": "9.5%",
    "C": "10%",
    "D": "11%"
   },
@@ -1180,10 +1171,10 @@
   "subject": "",
   "topic": "",
   "subtopic": "",
-  "flags": [],
-  "images": [
-   "images/TET-2026-Special-Paper-II/q040.webp"
+  "flags": [
+   "reocr"
   ],
+  "images": [],
   "in_site": true
  },
  {
@@ -1193,12 +1184,12 @@
   "paper": "Special-Paper-II",
   "q_no": 41,
   "context": null,
-  "question": "For what value of k does the equation (0 ·2k + 3)x = 3 have no solution?",
+  "question": "For what value of \\(k\\) does the equation \\((0.2k+3)x=3\\) have no solution?",
   "options": {
    "A": "15",
    "B": "16",
-   "C": "−16",
-   "D": "−15"
+   "C": "-16",
+   "D": "-15"
   },
   "answer": "D",
   "answer_text": null,
@@ -1212,12 +1203,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "symbols",
-   "math"
+   "reocr"
   ],
-  "images": [
-   "images/TET-2026-Special-Paper-II/q041.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -1227,12 +1215,12 @@
   "paper": "Special-Paper-II",
   "q_no": 42,
   "context": null,
-  "question": "If x ² −1 is a factor of the cubic polynomial ax ³ +bx ² +cx +d, where a, b, c, d are non-zero\nreal numbers, then which of the following must be true?",
+  "question": "If \\(x^{2}-1\\) is a factor of the cubic polynomial \\(ax^{3}+bx^{2}+cx+d\\), where \\(a, b, c, d\\) are non-zero real numbers, then which of the following must be true?",
   "options": {
-   "A": "a +b = c +d",
-   "B": "a +b = 0 = c +d",
-   "C": "a +c = b +d",
-   "D": "a +c = 0 = b +d"
+   "A": "\\(a+b=c+d\\)",
+   "B": "\\(a+b=0=c+d\\)",
+   "C": "\\(a+c=b+d\\)",
+   "D": "\\(a+c=0=b+d\\)"
   },
   "answer": "D",
   "answer_text": null,
@@ -1246,12 +1234,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "symbols",
-   "math"
+   "reocr"
   ],
-  "images": [
-   "images/TET-2026-Special-Paper-II/q042.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -1261,12 +1246,12 @@
   "paper": "Special-Paper-II",
   "q_no": 43,
   "context": null,
-  "question": "a +b\t2ab\nIf a and b are two distinct positive real numbers, and x =, y = ab and z =, then\n2\ta +b\nwhich of the following is correct?",
+  "question": "If \\(a\\) and \\(b\\) are two distinct positive real numbers, and \\(x=\\frac{a+b}{2}\\), \\(y=\\sqrt{ab}\\) and \\(z=\\frac{2ab}{a+b}\\), then which of the following is correct?",
   "options": {
-   "A": "x < y and y > z",
-   "B": "x > y > z",
-   "C": "x < y < z",
-   "D": "x > y and y < z"
+   "A": "\\(x<y\\) and \\(y>z\\)",
+   "B": "\\(x>y>z\\)",
+   "C": "\\(x<y<z\\)",
+   "D": "\\(x>y\\) and \\(y<z\\)"
   },
   "answer": "B",
   "answer_text": null,
@@ -1280,11 +1265,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "math"
+   "reocr"
   ],
-  "images": [
-   "images/TET-2026-Special-Paper-II/q043.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -1294,12 +1277,12 @@
   "paper": "Special-Paper-II",
   "q_no": 44,
   "context": null,
-  "question": "If α, β are zeroes of x ² − px +q = 0, then the value of (α −β)² equals",
+  "question": "If \\(\\alpha, \\beta\\) are zeroes of \\(x^{2}-px+q=0\\), then the value of \\((\\alpha-\\beta)^{2}\\) equals",
   "options": {
-   "A": "p² −4q",
-   "B": "4q − p²",
-   "C": "p² +4q",
-   "D": "p ²"
+   "A": "\\(p^{2}-4q\\)",
+   "B": "\\(4q-p^{2}\\)",
+   "C": "\\(p^{2}+4q\\)",
+   "D": "\\(p^{2}\\)"
   },
   "answer": "A",
   "answer_text": null,
@@ -1313,12 +1296,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "symbols",
-   "math"
+   "reocr"
   ],
-  "images": [
-   "images/TET-2026-Special-Paper-II/q044.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -1502,12 +1482,12 @@
   "paper": "Special-Paper-II",
   "q_no": 51,
   "context": null,
-  "question": "The surface area of a sphere is equal to the curved surface area of a cylinder of radius r and\nheight h. Then the square of the radius of the sphere is",
+  "question": "The surface area of a sphere is equal to the curved surface area of a cylinder of radius \\(r\\) and height \\(h\\). Then the square of the radius of the sphere is",
   "options": {
-   "A": "rh",
-   "B": "h 2",
-   "C": "rh 2",
-   "D": "h 4"
+   "A": "\\(\\sqrt{rh}\\)",
+   "B": "\\(\\frac{h}{2}\\)",
+   "C": "\\(\\frac{rh}{2}\\)",
+   "D": "\\(\\frac{h}{4}\\)"
   },
   "answer": "C",
   "answer_text": null,
@@ -1520,10 +1500,10 @@
   "subject": "",
   "topic": "",
   "subtopic": "",
-  "flags": [],
-  "images": [
-   "images/TET-2026-Special-Paper-II/q051.webp"
+  "flags": [
+   "reocr"
   ],
+  "images": [],
   "in_site": true
  },
  {
@@ -1533,12 +1513,12 @@
   "paper": "Special-Paper-II",
   "q_no": 52,
   "context": null,
-  "question": "In a cyclic quadrilateral ABCD, if ÐA = 70° and ÐC = 2x +10°, then x is equal to",
+  "question": "In a cyclic quadrilateral \\(ABCD\\), if \\(\\angle A=70^{\\circ}\\) and \\(\\angle C=2x+10^{\\circ}\\), then \\(x\\) is equal to",
   "options": {
    "A": "50°",
-   "B": "55º",
-   "C": "35º",
-   "D": "30º"
+   "B": "55°",
+   "C": "35°",
+   "D": "30°"
   },
   "answer": "A",
   "answer_text": null,
@@ -1552,12 +1532,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "symbols",
-   "math"
+   "reocr"
   ],
-  "images": [
-   "images/TET-2026-Special-Paper-II/q052.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -1567,12 +1544,12 @@
   "paper": "Special-Paper-II",
   "q_no": 53,
   "context": null,
-  "question": "In a class, there are 15 boys and 10 girls. Three students are selected at random. The\nprobability that 1 girl and 2 boys are selected, is",
+  "question": "In a class, there are 15 boys and 10 girls. Three students are selected at random. The probability that 1 girl and 2 boys are selected, is",
   "options": {
-   "A": "21 46",
-   "B": "25 117",
-   "C": "1 50",
-   "D": "3 25"
+   "A": "\\(\\frac{21}{46}\\)",
+   "B": "\\(\\frac{25}{117}\\)",
+   "C": "\\(\\frac{1}{50}\\)",
+   "D": "\\(\\frac{3}{25}\\)"
   },
   "answer": "A",
   "answer_text": null,
@@ -1585,10 +1562,10 @@
   "subject": "",
   "topic": "",
   "subtopic": "",
-  "flags": [],
-  "images": [
-   "images/TET-2026-Special-Paper-II/q053.webp"
+  "flags": [
+   "reocr"
   ],
+  "images": [],
   "in_site": true
  },
  {
@@ -1687,12 +1664,12 @@
   "paper": "Special-Paper-II",
   "q_no": 57,
   "context": null,
-  "question": "The distance of the point (0, − 2π) from the y-axis is",
+  "question": "The distance of the point \\((0,-\\sqrt{2\\pi})\\) from the \\(y\\)-axis is",
   "options": {
-   "A": "0² + (− 2π)²",
+   "A": "\\(\\sqrt{0^{2}+(-\\sqrt{2\\pi})^{2}}\\)",
    "B": "0",
-   "C": "2π 2",
-   "D": "0+ (− 2π) 2"
+   "C": "\\(\\frac{\\sqrt{2\\pi}}{2}\\)",
+   "D": "\\(\\frac{0+(-\\sqrt{2\\pi})}{2}\\)"
   },
   "answer": "B",
   "answer_text": null,
@@ -1706,11 +1683,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "symbols"
+   "reocr"
   ],
-  "images": [
-   "images/TET-2026-Special-Paper-II/q057.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -1720,12 +1695,12 @@
   "paper": "Special-Paper-II",
   "q_no": 58,
   "context": null,
-  "question": "The coordinates of the point which divides the line segment joining the points (2, −1, 3) and\n(4, 3, 1) in the ratio 3 :4 internally are\næ2 20 10ö\tæ10 15 2ö",
+  "question": "The coordinates of the point which divides the line segment joining the points \\((2,-1,3)\\) and \\((4,3,1)\\) in the ratio 3:4 internally are",
   "options": {
-   "A": "ç,, ÷ è7 7 7 ø æ20 5 15ö",
-   "B": "ç,, ÷ è 7 7 7ø æ15 20 3ö",
-   "C": "ç,, ÷ è 7 7 7 ø",
-   "D": "ç,, ÷ è 7 7 7ø"
+   "A": "\\(\\left(\\frac{2}{7},\\frac{20}{7},\\frac{10}{7}\\right)\\)",
+   "B": "\\(\\left(\\frac{10}{7},\\frac{15}{7},\\frac{2}{7}\\right)\\)",
+   "C": "\\(\\left(\\frac{20}{7},\\frac{5}{7},\\frac{15}{7}\\right)\\)",
+   "D": "\\(\\left(\\frac{15}{7},\\frac{20}{7},\\frac{3}{7}\\right)\\)"
   },
   "answer": "B",
   "answer_text": null,
@@ -1739,11 +1714,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "symbols"
+   "reocr"
   ],
-  "images": [
-   "images/TET-2026-Special-Paper-II/q058.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -1811,17 +1784,17 @@
   "paper": "Special-Paper-II",
   "q_no": 61,
   "context": null,
-  "question": "Which of the following is a unit of length?\nLight-year\tAngstrom\nBoth and\tNeither nor",
+  "question": "Which of the following is a unit of length?",
   "options": {
-   "A": "",
-   "B": "",
-   "C": "",
-   "D": ""
+   "A": "Light-year",
+   "B": "Angstrom",
+   "C": "Both (A) and (B)",
+   "D": "Neither (A) nor (B)"
   },
-  "answer": null,
+  "answer": "C",
   "answer_text": null,
   "answer_note": null,
-  "answer_source": null,
+  "answer_source": "ai_answer",
   "has_visual": true,
   "text_source": "pdf_text",
   "page": 42,
@@ -1830,12 +1803,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete",
-   "options_repeat"
+   "reocr"
   ],
-  "images": [
-   "images/TET-2026-Special-Paper-II/q061.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -1879,12 +1849,12 @@
   "paper": "Special-Paper-II",
   "q_no": 63,
   "context": null,
-  "question": "For a uniform circular motion with angular velocity ω, the direction of velocity reverses after\na time interval of",
+  "question": "For a uniform circular motion with angular velocity \\(\\omega\\), the direction of velocity reverses after a time interval of",
   "options": {
-   "A": "π ω",
-   "B": "π 2ω",
-   "C": "2π ω",
-   "D": "4π ω"
+   "A": "\\(\\frac{\\pi}{\\omega}\\)",
+   "B": "\\(\\frac{\\pi}{2\\omega}\\)",
+   "C": "\\(\\frac{2\\pi}{\\omega}\\)",
+   "D": "\\(\\frac{4\\pi}{\\omega}\\)"
   },
   "answer": "A",
   "answer_text": null,
@@ -1897,10 +1867,10 @@
   "subject": "",
   "topic": "",
   "subtopic": "",
-  "flags": [],
-  "images": [
-   "images/TET-2026-Special-Paper-II/q063.webp"
+  "flags": [
+   "reocr"
   ],
+  "images": [],
   "in_site": true
  },
  {
@@ -1910,17 +1880,17 @@
   "paper": "Special-Paper-II",
   "q_no": 64,
   "context": null,
-  "question": "The acceleration due to gravity at a height R above the Earth’s surface (R is the radius of\nthe Earth) is",
+  "question": "The acceleration due to gravity at a height \\(\\frac{R}{20}\\) above the Earth's surface (\\(R\\) is the radius of the Earth) is",
   "options": {
-   "A": "0 ·8g",
-   "B": "0 ·85g",
-   "C": "0 · 2g",
-   "D": "0 ·9g"
+   "A": "\\(0.8g\\)",
+   "B": "\\(0.85g\\)",
+   "C": "\\(0.2g\\)",
+   "D": "\\(0.9g\\)"
   },
-  "answer": null,
+  "answer": "D",
   "answer_text": null,
   "answer_note": null,
-  "answer_source": null,
+  "answer_source": "ai_answer",
   "has_visual": true,
   "text_source": "pdf_text",
   "page": 44,
@@ -1928,10 +1898,10 @@
   "subject": "",
   "topic": "",
   "subtopic": "",
-  "flags": [],
-  "images": [
-   "images/TET-2026-Special-Paper-II/q064.webp"
+  "flags": [
+   "reocr"
   ],
+  "images": [],
   "in_site": true
  },
  {
@@ -2173,11 +2143,11 @@
   "paper": "Special-Paper-II",
   "q_no": 73,
   "context": null,
-  "question": "At the end point of the titration of HCl and NaOH, which species is/are present in maximum\nconcentration in the solution?",
+  "question": "At the end point of the titration of HCl and NaOH, which species is/are present in maximum concentration in the solution?",
   "options": {
-   "A": "H O⁺",
-   "B": "OH⁻",
-   "C": "Na ⁺ and Cl ⁻ ions",
+   "A": "\\(\\text{H}_3\\text{O}^{+}\\)",
+   "B": "\\(\\text{OH}^{-}\\)",
+   "C": "\\(\\text{Na}^{+}\\) and \\(\\text{Cl}^{-}\\) ions",
    "D": "Undissociated HCl"
   },
   "answer": "C",
@@ -2191,10 +2161,10 @@
   "subject": "",
   "topic": "",
   "subtopic": "",
-  "flags": [],
-  "images": [
-   "images/TET-2026-Special-Paper-II/q073.webp"
+  "flags": [
+   "reocr"
   ],
+  "images": [],
   "in_site": true
  },
  {

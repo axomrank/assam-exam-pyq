@@ -2538,12 +2538,12 @@
   "paper": "Question-Paper-GA-II-LawAssistt-3-2024",
   "q_no": 88,
   "context": null,
-  "question": "What will be the value of the\nfollowing?",
+  "question": "What will be the value of the following? (25 ÷ 5 + 3 − 2 × 4) + (16 × 4 − 3)",
   "options": {
-   "A": "(25÷5+3-2×4)+(16×4-3)",
-   "B": "61",
+   "A": "61",
+   "B": "22",
    "C": "16",
-   "D": "AL/DWL/II/25/5/48-A 26"
+   "D": "13"
   },
   "answer": "A",
   "answer_text": null,
@@ -2557,11 +2557,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "match_unverified"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-Law-Assistant-2024-Question-Paper-GA-II-LawAssistt-3-2024/q088.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {

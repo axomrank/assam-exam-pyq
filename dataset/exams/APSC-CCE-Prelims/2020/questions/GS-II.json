@@ -155,12 +155,12 @@
   "paper": "GS-II",
   "q_no": 6,
   "context": null,
-  "question": "A candidate attempted 12 questions and secured full marks in all of them. (0-5 multiplied by 0.9 If she obtained 60% in the test and all questions carried equal marks, then what was the total number of 9.The weight of a brick is 1 kg. If all questions in the test? the dimensions of the brick are doubled, what will be the weight\n(A) 15 : of the brick?\n(A) 2 kg\n(B)20",
+  "question": "A candidate attempted 12 questions and secured full marks in all of them. If she obtained 60% in the test and all questions carried equal marks, then what was the total number of questions in the test?",
   "options": {
-   "A": "4 kg",
-   "B": "25 (30 3 Scanned by CamScanner Unlimited Re-Attempt 500% Refund NABARD",
-   "C": "8 kg 12 kg [P.T.O.",
-   "D": "Adda247"
+   "A": "15",
+   "B": "20",
+   "C": "25",
+   "D": "30"
   },
   "answer": "B",
   "answer_text": null,
@@ -174,11 +174,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "match_unverified"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-CCE-Prelims-2020-GS-II/q006.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -487,12 +485,17 @@
   "paper": "GS-II",
   "q_no": 19,
   "context": null,
-  "question": "\"Retail inflation is decreasing in the month of March compared to the earlier months. Which one of the following conclusions can be drawn from the above statement? $y_}$ Price of retail products is coming down in the month of March compared to the month of January.\n(B) The rate at which prices of retail products increased in the months of January and February was more than the rate of increase in the month of March.\n(C) Retail price of products is going up continuously over the months. () Price of retail products is decreasing continuously over the months.",
-  "options": {},
-  "answer": null,
+  "question": "\"Retail inflation is decreasing in the month of March compared to the earlier months.\"\nWhich one of the following conclusions can be drawn from the above statement?",
+  "options": {
+   "A": "Price of retail products is coming down in the month of March compared to the month of January.",
+   "B": "The rate at which prices of retail products increased in the months of January and February was more than the rate of increase in the month of March.",
+   "C": "Retail price of products is going up continuously over the months.",
+   "D": "Price of retail products is decreasing continuously over the months."
+  },
+  "answer": "B",
   "answer_text": null,
   "answer_note": null,
-  "answer_source": null,
+  "answer_source": "ai_answer",
   "has_visual": false,
   "text_source": "ocr",
   "page": 4,
@@ -501,12 +504,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete",
-   "symbols"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-CCE-Prelims-2020-GS-II/q019.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -692,12 +692,17 @@
   "paper": "GS-II",
   "q_no": 29,
   "context": null,
-  "question": "A sum of F2,500 is distributed among X, Y and Z. in the ratio :8. What is the difference between the maximum share and the minimum share? |0ε(v)\n()450",
-  "options": {},
-  "answer": null,
+  "question": "A sum of ₹2,500 is distributed among X, Y and Z in the ratio \\(\\frac{1}{2}:\\frac{3}{4}:\\frac{5}{6}\\). What is the difference between the maximum share and the minimum share?",
+  "options": {
+   "A": "₹300",
+   "B": "₹350",
+   "C": "₹400",
+   "D": "₹450"
+  },
+  "answer": "C",
   "answer_text": null,
   "answer_note": null,
-  "answer_source": null,
+  "answer_source": "ai_answer",
   "has_visual": false,
   "text_source": "ocr",
   "page": 5,
@@ -706,12 +711,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete",
-   "symbols"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-CCE-Prelims-2020-GS-II/q029.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -1261,12 +1263,12 @@
   "paper": "GS-II",
   "q_no": 50,
   "context": null,
-  "question": "If ll the angles of a triangle are prime numbers, which of the following could be one such angle? () 89°\n79°\n(C) 59°\n51. If a, b, c d, e and f are in an arithmetic progression (AP), then (e-c) is equal to () 2(c-0)\nB2(d-c)",
+  "question": "If all the angles of a triangle are prime numbers, which of the following could be one such angle?",
   "options": {
-   "A": "2 -d)",
-   "B": "(d-c)",
-   "C": "11 [P.T.O.",
-   "D": "Scanned by CamScanner"
+   "A": "89°",
+   "B": "79°",
+   "C": "59°",
+   "D": "29°"
   },
   "answer": "A",
   "answer_text": null,
@@ -1280,11 +1282,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "match_unverified"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-CCE-Prelims-2020-GS-II/q050.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -1352,12 +1352,17 @@
   "paper": "GS-II",
   "q_no": 54,
   "context": null,
-  "question": "A rectangular area of sides 9 units and 6 units is to be covered by square tiles of sides 1 unit, 2 units and 5 units. The minimum number of tiles needed for this is\n(A) 3 B11 ) 12",
-  "options": {},
-  "answer": null,
+  "question": "A rectangular area of sides 9 units and 6 units is to be covered by square tiles of sides 1 unit, 2 units and 5 units. The minimum number of tiles needed for this is",
+  "options": {
+   "A": "3",
+   "B": "11",
+   "C": "12",
+   "D": "15"
+  },
+  "answer": "C",
   "answer_text": null,
   "answer_note": null,
-  "answer_source": null,
+  "answer_source": "ai_answer",
   "has_visual": false,
   "text_source": "ocr",
   "page": 7,
@@ -1366,11 +1371,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-CCE-Prelims-2020-GS-II/q054.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -1380,12 +1383,17 @@
   "paper": "GS-II",
   "q_no": 55,
   "context": null,
-  "question": "A merchant buys equal number of shirts and trousers, and pays 38,000. If the cost of three shirts is 800 and that of a trouser is 1,000, how many shirts were bought?\nA) 60\n()15 D10",
-  "options": {},
-  "answer": null,
+  "question": "A merchant buys equal number of shirts and trousers, and pays ₹38,000. If the cost of three shirts is ₹800 and that of a trouser is ₹1,000, how many shirts were bought?",
+  "options": {
+   "A": "60",
+   "B": "30",
+   "C": "15",
+   "D": "10"
+  },
+  "answer": "B",
   "answer_text": null,
   "answer_note": null,
-  "answer_source": null,
+  "answer_source": "ai_answer",
   "has_visual": false,
   "text_source": "ocr",
   "page": 7,
@@ -1394,11 +1402,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-CCE-Prelims-2020-GS-II/q055.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {

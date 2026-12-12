@@ -1644,7 +1644,7 @@
    "A": "increase",
    "B": "decrease",
    "C": "remain the same",
-   "D": "ecome zero"
+   "D": "become zero"
   },
   "answer": "A",
   "answer_text": null,
@@ -1657,10 +1657,10 @@
   "subject": "",
   "topic": "",
   "subtopic": "",
-  "flags": [],
-  "images": [
-   "images/APSC-Forensic-Scientific-Officer-2025-Sci-Offic-Inst-GS-RegionalLab-01-2025/q057.webp"
+  "flags": [
+   "reocr"
   ],
+  "images": [],
   "in_site": true
  },
  {
@@ -2856,10 +2856,10 @@
   "subject": "",
   "topic": "",
   "subtopic": "",
-  "flags": [],
-  "images": [
-   "images/APSC-Forensic-Scientific-Officer-2025-Sci-Offic-Inst-GS-RegionalLab-01-2025/q098.webp"
+  "flags": [
+   "reocr"
   ],
+  "images": [],
   "in_site": true
  },
  {

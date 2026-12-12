@@ -1176,12 +1176,12 @@
   "paper": "GS-INSPFAC-01-2024",
   "q_no": 41,
   "context": null,
-  "question": "Let A be a 2×2 real matrix with det A=1 and trace (A)=3, then what is the value of trace (A2)?",
+  "question": "Let \\(A\\) be a \\(2\\times 2\\) real matrix with \\(\\det A=1\\) and \\(\\text{trace}(A)=3\\), then what is the value of \\(\\text{trace}(A^{2})\\)?",
   "options": {
    "A": "2",
-   "B": "B10",
-   "C": "9 3 -27",
-   "D": "7 then A20 equals"
+   "B": "10",
+   "C": "9",
+   "D": "7"
   },
   "answer": "D",
   "answer_text": null,
@@ -1195,11 +1195,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "math"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-Inspector-of-Factories-2024-GS-INSPFAC-01-2024/q041.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -1240,12 +1238,12 @@
   "paper": "GS-INSPFAC-01-2024",
   "q_no": 43,
   "context": null,
-  "question": "What is the sum of the series? 1 1 1 1 + $2 2. 3$ + $2 22}$ $23}$ +·… 2.3 1 1 + + $2a+1.3a + $2a.3a\n3 3",
+  "question": "What is the sum of the series? \\(\\left(\\frac{1}{2\\cdot 3}+\\frac{1}{2^{2}\\cdot 3}\\right)+\\left(\\frac{1}{2^{2}\\cdot 3^{2}}+\\frac{1}{2^{3}\\cdot 3^{2}}\\right)+\\cdots+\\left(\\frac{1}{2^{a}\\cdot 3^{a}}+\\frac{1}{2^{a+1}\\cdot 3^{a}}\\right)+\\cdots\\)",
   "options": {
-   "A": "",
-   "B": "10",
-   "C": "3 14",
-   "D": "3 16"
+   "A": "\\(\\frac{3}{8}\\)",
+   "B": "\\(\\frac{3}{10}\\)",
+   "C": "\\(\\frac{3}{14}\\)",
+   "D": "\\(\\frac{3}{16}\\)"
   },
   "answer": "B",
   "answer_text": null,
@@ -1259,12 +1257,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete",
-   "symbols"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-Inspector-of-Factories-2024-GS-INSPFAC-01-2024/q043.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -1307,12 +1302,12 @@
   "paper": "GS-INSPFAC-01-2024",
   "q_no": 45,
   "context": null,
-  "question": "Which of the following functions is\nuniformly continuous on (0, 1)?\n(A) sin\n(B) e $+$\nex sin π\n(C)\nx\n()cos(x)cos\n-2i\n4. The principal value of (-1) π is",
+  "question": "Which of the following functions is uniformly continuous on (0, 1)?",
   "options": {
-   "A": "e2",
-   "B": "e2",
-   "C": "e-2i",
-   "D": "e-2"
+   "A": "\\(\\sin\\left(\\frac{1}{x}\\right)\\)",
+   "B": "\\(e^{-\\frac{1}{x^{2}}}\\)",
+   "C": "\\(e^{x}\\sin\\left(\\frac{\\pi}{x}\\right)\\)",
+   "D": "\\(\\cos(x)\\cos\\left(\\frac{\\pi}{x}\\right)\\)"
   },
   "answer": "B",
   "answer_text": null,
@@ -1326,13 +1321,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_repeat",
-   "symbols",
-   "match_unverified"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-Inspector-of-Factories-2024-GS-INSPFAC-01-2024/q045.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -1466,12 +1457,12 @@
   "paper": "GS-INSPFAC-01-2024",
   "q_no": 51,
   "context": null,
-  "question": "The integrating factor of the differential equation $e-2\\sqrtx}$ y dy =1 $\\srt{x}$ $\\rt{x}$ dx is",
+  "question": "The integrating factor of the differential equation \\(\\left(\\frac{e^{-2\\sqrt{x}}}{\\sqrt{x}}-\\frac{y}{\\sqrt{x}}\\right)\\frac{dy}{dx}=1\\) is",
   "options": {
-   "A": "$e^\\frx}$",
-   "B": "e-2\\sxrx$",
-   "C": "$e\\fqrtx}$",
-   "D": "e$\\sqrt{x}$"
+   "A": "\\(e^{2\\sqrt{x}}\\)",
+   "B": "\\(e^{-2\\sqrt{x}}\\)",
+   "C": "\\(e^{\\sqrt{x}}\\)",
+   "D": "\\(e^{-\\sqrt{x}}\\)"
   },
   "answer": "A",
   "answer_text": null,
@@ -1485,13 +1476,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "symbols",
-   "math",
-   "low_confidence"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-Inspector-of-Factories-2024-GS-INSPFAC-01-2024/q051.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -1501,12 +1488,12 @@
   "paper": "GS-INSPFAC-01-2024",
   "q_no": 52,
   "context": null,
-  "question": "If x3y2 is an integrating factor of (6y2 +axy)dx+(6xy+bx²2)dy= 0\nwhere a, b R, then",
+  "question": "If \\(x^{3}y^{2}\\) is an integrating factor of \\((6y^{2}+axy)dx+(6xy+bx^{2})dy=0\\) where \\(a, b\\in R\\), then",
   "options": {
-   "A": "3-5b= 0",
-   "B": "2−= 0",
-   "C": "3 +5b= 0",
-   "D": "2a+b=0"
+   "A": "\\(3a-5b=0\\)",
+   "B": "\\(2a-b=0\\)",
+   "C": "\\(3a+5b=0\\)",
+   "D": "\\(2a+b=0\\)"
   },
   "answer": "A",
   "answer_text": null,
@@ -1520,13 +1507,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "symbols",
-   "math",
-   "low_confidence"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-Inspector-of-Factories-2024-GS-INSPFAC-01-2024/q052.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -1536,9 +1519,9 @@
   "paper": "GS-INSPFAC-01-2024",
   "q_no": 53,
   "context": null,
-  "question": "lim (tan x log x)is x→0",
+  "question": "\\(\\lim_{x\\to 0}(\\tan x\\log x)\\) is",
   "options": {
-   "A": "∞",
+   "A": "\\(\\infty\\)",
    "B": "1",
    "C": "0",
    "D": "e"
@@ -1555,12 +1538,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "symbols",
-   "low_confidence"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-Inspector-of-Factories-2024-GS-INSPFAC-01-2024/q053.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -1570,8 +1550,13 @@
   "paper": "GS-INSPFAC-01-2024",
   "q_no": 54,
   "context": null,
-  "question": "The angle of intersection of the curves x2= 4y and y^{2= 4x is 314 4\n(A) : (B) 3 3 (D) tan-1 4 4 |3",
-  "options": {},
+  "question": "The angle of intersection of the curves \\(x^{2}=4y\\) and \\(y^{2}=4x\\) is",
+  "options": {
+   "A": "\\(\\frac{3}{4}\\)",
+   "B": "\\(\\frac{4}{3}\\)",
+   "C": "\\(\\tan^{-1}\\frac{3}{4}\\)",
+   "D": "\\(\\tan^{-1}\\frac{4}{3}\\)"
+  },
   "answer": "C",
   "answer_text": null,
   "answer_note": null,
@@ -1584,13 +1569,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete",
-   "symbols",
-   "math"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-Inspector-of-Factories-2024-GS-INSPFAC-01-2024/q054.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -1600,12 +1581,12 @@
   "paper": "GS-INSPFAC-01-2024",
   "q_no": 55,
   "context": null,
-  "question": "In polar coordinates, x=rcosθ and y=rsinθ. Then $∂(xy is ∂(r θ)",
+  "question": "In polar coordinates, \\(x=r\\cos\\theta\\) and \\(y=r\\sin\\theta\\). Then \\(\\frac{\\partial(x,y)}{\\partial(r,\\theta)}\\) is",
   "options": {
-   "A": "r",
-   "B": "r2",
-   "C": "r2 sin θ",
-   "D": "r{2}cosθ"
+   "A": "\\(r\\)",
+   "B": "\\(r^{2}\\)",
+   "C": "\\(r^{2}\\sin\\theta\\)",
+   "D": "\\(r^{2}\\cos\\theta\\)"
   },
   "answer": "A",
   "answer_text": null,
@@ -1619,13 +1600,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "symbols",
-   "math",
-   "low_confidence"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-Inspector-of-Factories-2024-GS-INSPFAC-01-2024/q055.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -1635,11 +1612,11 @@
   "paper": "GS-INSPFAC-01-2024",
   "q_no": 56,
   "context": null,
-  "question": "The simple pole of f(z) = 1 sinz - cos z is",
+  "question": "The simple pole of \\(f(z)=\\frac{1}{\\sin z-\\cos z}\\) is",
   "options": {
-   "A": "π",
-   "B": "",
-   "C": "",
+   "A": "\\(\\pi\\)",
+   "B": "\\(\\frac{\\pi}{3}\\)",
+   "C": "\\(\\frac{\\pi}{4}\\)",
    "D": "None of the above"
   },
   "answer": "C",
@@ -1654,13 +1631,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete",
-   "options_repeat",
-   "math"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-Inspector-of-Factories-2024-GS-INSPFAC-01-2024/q056.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -1855,9 +1828,9 @@
   "context": null,
   "question": "Which one the following reactions is not stereospecific?",
   "options": {
-   "A": "SN1",
-   "B": "BSN2$",
-   "C": "Hydrogenation with Pd/H2",
+   "A": "\\(S_{N}1\\)",
+   "B": "\\(S_{N}2\\)",
+   "C": "Hydrogenation with Pd/\\(\\text{H}_2\\)",
    "D": "Addition of halogens to olefins"
   },
   "answer": "A",
@@ -1872,7 +1845,7 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "symbols"
+   "reocr"
   ],
   "images": [],
   "in_site": true
@@ -2180,12 +2153,12 @@
   "paper": "GS-INSPFAC-01-2024",
   "q_no": 74,
   "context": null,
-  "question": "According to the molecular orbital\ntheory, which of the following is not\na viable molecule?",
+  "question": "According to the molecular orbital theory, which of the following is not a viable molecule?",
   "options": {
-   "A": "He2+$",
-   "B": "He2}$",
-   "C": "H2",
-   "D": "H2"
+   "A": "\\(\\text{He}_{2}^{2+}\\)",
+   "B": "\\(\\text{He}_{2}^{+}\\)",
+   "C": "\\(\\text{H}_{2}^{-}\\)",
+   "D": "\\(\\text{H}_{2}^{2-}\\)"
   },
   "answer": "D",
   "answer_text": null,
@@ -2199,12 +2172,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_repeat",
-   "symbols"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-Inspector-of-Factories-2024-GS-INSPFAC-01-2024/q074.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -2475,12 +2445,12 @@
   "paper": "GS-INSPFAC-01-2024",
   "q_no": 84,
   "context": null,
-  "question": "A car starts from rest to cover a distance s. The coefficient of friction between the road and the tyres is µ. The minimum time in which the car can cover the distance is proportional to",
+  "question": "A car starts from rest to cover a distance \\(s\\). The coefficient of friction between the road and the tyres is \\(\\mu\\). The minimum time in which the car can cover the distance is proportional to",
   "options": {
-   "A": "μ",
-   "B": "11 μ",
-   "C": "$\\sqrtu }$",
-   "D": "1 $\\sqrtu}$"
+   "A": "\\(\\mu\\)",
+   "B": "\\(\\frac{1}{\\mu}\\)",
+   "C": "\\(\\sqrt{\\mu}\\)",
+   "D": "\\(\\frac{1}{\\sqrt{\\mu}}\\)"
   },
   "answer": "D",
   "answer_text": null,
@@ -2494,7 +2464,7 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "symbols"
+   "reocr"
   ],
   "images": [],
   "in_site": true
@@ -2564,12 +2534,12 @@
   "paper": "GS-INSPFAC-01-2024",
   "q_no": 87,
   "context": null,
-  "question": "Internal energy of n1 mol of hydrogen at temperature T is equal to that of n2 mol of helium at temperature 2T. The ratio $n1}$ is n$",
+  "question": "Internal energy of \\(n_{1}\\) mol of hydrogen at temperature \\(T\\) is equal to that of \\(n_{2}\\) mol of helium at temperature \\(2T\\). The ratio \\(\\frac{n_{1}}{n_{2}}\\) is",
   "options": {
-   "A": "31L",
-   "B": "213",
-   "C": "6",
-   "D": "312"
+   "A": "\\(\\frac{3}{5}\\)",
+   "B": "\\(\\frac{2}{3}\\)",
+   "C": "\\(\\frac{6}{5}\\)",
+   "D": "\\(\\frac{3}{7}\\)"
   },
   "answer": "C",
   "answer_text": null,
@@ -2583,7 +2553,7 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "symbols"
+   "reocr"
   ],
   "images": [],
   "in_site": true
@@ -2711,12 +2681,12 @@
   "paper": "GS-INSPFAC-01-2024",
   "q_no": 92,
   "context": null,
-  "question": "The electric field due to an infinite uniform plane sheet of charge at a distance r from the sheet is",
+  "question": "The electric field due to an infinite uniform plane sheet of charge at a distance \\(r\\) from the sheet is",
   "options": {
-   "A": "proportional to r",
-   "B": "proportional to",
-   "C": "proportional to $y2}$",
-   "D": "independent of r"
+   "A": "proportional to \\(r\\)",
+   "B": "proportional to \\(\\frac{1}{r}\\)",
+   "C": "proportional to \\(\\frac{1}{r^{2}}\\)",
+   "D": "independent of \\(r\\)"
   },
   "answer": "D",
   "answer_text": null,
@@ -2730,7 +2700,7 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "symbols"
+   "reocr"
   ],
   "images": [],
   "in_site": true
@@ -2920,12 +2890,12 @@
   "paper": "GS-INSPFAC-01-2024",
   "q_no": 99,
   "context": null,
-  "question": "According to the BCS theory, the critical temperature, Te of a superconducting material generally varies with its isotopic mass M as",
+  "question": "According to the BCS theory, the critical temperature, \\(T_{c}\\) of a superconducting material generally varies with its isotopic mass \\(M\\) as",
   "options": {
-   "A": "c α M 2 1",
-   "B": "∝ M $\\frac 2 }$ 3",
-   "C": "c ∝ M 2",
-   "D": "α M 310"
+   "A": "\\(T_{c} \\propto M^{\\frac{1}{2}}\\)",
+   "B": "\\(T_{c} \\propto M^{-\\frac{1}{2}}\\)",
+   "C": "\\(T_{c} \\propto M^{\\frac{3}{2}}\\)",
+   "D": "\\(T_{c} \\propto M^{-\\frac{3}{2}}\\)"
   },
   "answer": "B",
   "answer_text": null,
@@ -2939,8 +2909,7 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "symbols",
-   "image_dropped_checked"
+   "reocr"
   ],
   "images": [],
   "in_site": true

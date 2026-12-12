@@ -1259,8 +1259,13 @@
   "paper": "QP-Conserv-Officer-04-2022",
   "q_no": 44,
   "context": null,
-  "question": "A soil sample is having a specific gravity of 2·60 and void ratio of 0·78. The water content in percentage required to fully saturate the soil at that void ratio would be\n(A) 20\n) 40",
-  "options": {},
+  "question": "A soil sample is having a specific gravity of 2.60 and void ratio of 0.78. The water content in percentage required to fully saturate the soil at that void ratio would be",
+  "options": {
+   "A": "20",
+   "B": "30",
+   "C": "40",
+   "D": "60"
+  },
   "answer": "B",
   "answer_text": null,
   "answer_note": null,
@@ -1273,11 +1278,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-Conservation-Officer-2022-QP-Conserv-Officer-04-2022/q044.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {

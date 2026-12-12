@@ -1361,17 +1361,17 @@
   "paper": "Paper",
   "q_no": 49,
   "context": null,
-  "question": "Simplify [{7-1+(s))}(2} 35 81",
+  "question": "Simplify \\(\\left[\\left\\{7^{-1}+\\left(\\frac{5}{7}\\right)^{-1}\\right\\}\\left(\\frac{3}{2}\\right)\\right]^{-1}\\)",
   "options": {
-   "A": "7",
-   "B": "35 5",
-   "C": "",
-   "D": "7"
+   "A": "\\(\\frac{35}{81}\\)",
+   "B": "\\(\\frac{81}{35}\\)",
+   "C": "\\(\\frac{7}{5}\\)",
+   "D": "\\(\\frac{5}{7}\\)"
   },
-  "answer": null,
+  "answer": "A",
   "answer_text": null,
   "answer_note": null,
-  "answer_source": null,
+  "answer_source": "ai_answer",
   "has_visual": false,
   "text_source": "ocr",
   "page": 14,
@@ -1380,13 +1380,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete",
-   "options_repeat",
-   "symbols"
+   "reocr"
   ],
-  "images": [
-   "images/Dibrugarh-University-BEd-CET-2022-Paper/q049.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -1512,12 +1508,12 @@
   "paper": "Paper",
   "q_no": 54,
   "context": null,
-  "question": "\\sqr 1=\n(A) 0·1 : (B0.01",
+  "question": "\\(\\sqrt{0.1}=\\)",
   "options": {
-   "A": "0.001 None of these",
-   "B": "=+÷9+-÷9+×9",
-   "C": "7 B11",
-   "D": "27 30"
+   "A": "0.1",
+   "B": "0.01",
+   "C": "0.001",
+   "D": "None of these"
   },
   "answer": "A",
   "answer_text": null,
@@ -1531,12 +1527,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "symbols",
-   "math"
+   "reocr"
   ],
-  "images": [
-   "images/Dibrugarh-University-BEd-CET-2022-Paper/q054.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {

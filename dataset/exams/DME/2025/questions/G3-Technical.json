@@ -447,12 +447,17 @@
   "paper": "G3-Technical",
   "q_no": 16,
   "context": null,
-  "question": "What is the arithmetic progression\n[A] 4\n(C] 2",
-  "options": {},
-  "answer": null,
+  "question": "What is the common difference in the arithmetic progression \\(\\frac{1}{3}, \\frac{5}{3}, \\frac{9}{3}, \\frac{13}{3}, \\ldots\\)?",
+  "options": {
+   "A": "4",
+   "B": "2",
+   "C": "\\(\\frac{2}{3}\\)",
+   "D": "\\(\\frac{4}{3}\\)"
+  },
+  "answer": "D",
   "answer_text": null,
   "answer_note": null,
-  "answer_source": null,
+  "answer_source": "ai_answer",
   "has_visual": false,
   "text_source": "ocr",
   "page": 3,
@@ -461,11 +466,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete"
+   "reocr"
   ],
-  "images": [
-   "images/DME-2025-G3-Technical/q016.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -475,12 +478,17 @@
   "paper": "G3-Technical",
   "q_no": 17,
   "context": null,
-  "question": "1+ tan A 1+ cot A =? [A] sec?A [C] cotA",
-  "options": {},
-  "answer": null,
+  "question": "\\(\\frac{1+\\tan^{2}A}{1+\\cot^{2}A}=?\\)",
+  "options": {
+   "A": "\\(\\sec^{2}A\\)",
+   "B": "-1",
+   "C": "\\(\\cot^{2}A\\)",
+   "D": "\\(\\tan^{2}A\\)"
+  },
+  "answer": "D",
   "answer_text": null,
   "answer_note": null,
-  "answer_source": null,
+  "answer_source": "ai_answer",
   "has_visual": false,
   "text_source": "ocr",
   "page": 3,
@@ -489,12 +497,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete",
-   "math"
+   "reocr"
   ],
-  "images": [
-   "images/DME-2025-G3-Technical/q017.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -504,12 +509,17 @@
   "paper": "G3-Technical",
   "q_no": 18,
   "context": null,
-  "question": "In à triangle, and 30°. What third angle? [A] 10° [C] 40°",
-  "options": {},
-  "answer": null,
+  "question": "In a triangle, two of its angles are 70° and 30°. What is the measure of its third angle?",
+  "options": {
+   "A": "10°",
+   "B": "80°",
+   "C": "40°",
+   "D": "60°"
+  },
+  "answer": "B",
   "answer_text": null,
   "answer_note": null,
-  "answer_source": null,
+  "answer_source": "ai_answer",
   "has_visual": false,
   "text_source": "ocr",
   "page": 3,
@@ -518,11 +528,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete"
+   "reocr"
   ],
-  "images": [
-   "images/DME-2025-G3-Technical/q018.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -1119,12 +1127,17 @@
   "paper": "G3-Technical",
   "q_no": 40,
   "context": null,
-  "question": "Angle of incidence of light always equal to the on a mirror is |A] angle of refraction (B] angle of reflection angle of total reflection [D) critical angle",
-  "options": {},
-  "answer": null,
+  "question": "Angle of incidence of light on a mirror is always equal to the",
+  "options": {
+   "A": "angle of refraction",
+   "B": "angle of reflection",
+   "C": "angle of total reflection",
+   "D": "critical angle"
+  },
+  "answer": "B",
   "answer_text": null,
   "answer_note": null,
-  "answer_source": null,
+  "answer_source": "ai_answer",
   "has_visual": false,
   "text_source": "ocr",
   "page": 5,
@@ -1133,11 +1146,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete"
+   "reocr"
   ],
-  "images": [
-   "images/DME-2025-G3-Technical/q040.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {

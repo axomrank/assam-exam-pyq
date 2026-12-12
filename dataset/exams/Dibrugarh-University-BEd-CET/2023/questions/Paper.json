@@ -1291,12 +1291,17 @@
   "paper": "Paper",
   "q_no": 63,
   "context": null,
-  "question": "The smallest number that must be added to 803642 in order to obtain a multiple of 11 is\n(A) 1\n(B)\n(D) 9",
-  "options": {},
-  "answer": null,
+  "question": "The smallest number that must be added to 803642 in order to obtain a multiple of 11 is",
+  "options": {
+   "A": "1",
+   "B": "4",
+   "C": "7",
+   "D": "9"
+  },
+  "answer": "C",
   "answer_text": null,
   "answer_note": null,
-  "answer_source": null,
+  "answer_source": "ai_answer",
   "has_visual": false,
   "text_source": "ocr",
   "page": 17,
@@ -1305,11 +1310,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete"
+   "reocr"
   ],
-  "images": [
-   "images/Dibrugarh-University-BEd-CET-2023-Paper/q063.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {

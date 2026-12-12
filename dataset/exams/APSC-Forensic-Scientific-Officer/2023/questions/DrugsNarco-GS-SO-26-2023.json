@@ -2493,12 +2493,12 @@
   "paper": "DrugsNarco-GS-SO-26-2023",
   "q_no": 86,
   "context": null,
-  "question": "The resistance R of a conductor depends on its length l and cross-sectional area A through the relation",
+  "question": "The resistance \\(R\\) of a conductor depends on its length \\(l\\) and cross-sectional area \\(A\\) through the relation",
   "options": {
-   "A": "=A (V) ρl A",
-   "B": "R= A ρl",
-   "C": "R = A",
-   "D": "R= LA ρ"
+   "A": "\\(R=\\frac{\\rho l}{A}\\)",
+   "B": "\\(R=\\frac{A}{\\rho l}\\)",
+   "C": "\\(R=\\rho lA\\)",
+   "D": "\\(R=\\frac{lA}{\\rho}\\)"
   },
   "answer": "A",
   "answer_text": null,
@@ -2512,13 +2512,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "symbols",
-   "math",
-   "low_confidence"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-Forensic-Scientific-Officer-2023-DrugsNarco-GS-SO-26-2023/q086.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {

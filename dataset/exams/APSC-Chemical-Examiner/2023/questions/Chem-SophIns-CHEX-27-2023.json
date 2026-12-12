@@ -850,12 +850,12 @@
   "paper": "Chem-SophIns-CHEX-27-2023",
   "q_no": 29,
   "context": null,
-  "question": "For a reaction between two species A and B in a solution, the overall reaction scheme may be considered as k3 k1→Product (P) A+ B= (AB) k4 If we consider overall rate law to be second order, then the second-order rate coefficient is $k_2 =$ k1k3 ($y+$y If the rate of breakup of encounter pair (AB) is much slower than the rate at which it forms the product, then the expression of the rate law given above reduces to",
+  "question": "For a reaction between two species \\(A\\) and \\(B\\) in a solution, the overall reaction scheme may be considered as\n\\(A+B\\underset{k_{4}}{\\overset{k_{3}}{\\rightleftharpoons}}(AB)\\xrightarrow{k_{1}}\\text{Product}\\,(P)\\)\nIf we consider overall rate law to be second order, then the second-order rate coefficient is\n\\(k_{2}=\\frac{k_{1}k_{3}}{(k_{4}+k_{1})}\\)\nIf the rate of breakup of encounter pair \\((AB)\\) is much slower than the rate at which it forms the product, then the expression of the rate law given above reduces to",
   "options": {
-   "A": "k2 = k3",
-   "B": "k2= k4",
-   "C": "k2 >k3",
-   "D": "k2 <k3"
+   "A": "\\(k_{2}=k_{3}\\)",
+   "B": "\\(k_{2}=k_{4}\\)",
+   "C": "\\(k_{2}>k_{3}\\)",
+   "D": "\\(k_{2}<k_{3}\\)"
   },
   "answer": "A",
   "answer_text": null,
@@ -869,8 +869,7 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "symbols",
-   "image_dropped_checked"
+   "reocr"
   ],
   "images": [],
   "in_site": true
@@ -1952,10 +1951,10 @@
   "context": null,
   "question": "The correct order of energy required for electronic transition to occur is",
   "options": {
-   "A": "σ→σ >π→πt> n→σ",
-   "B": "←1<0←11<←(8)",
-   "C": "σ→σ*>n→π>π→π",
-   "D": "0←0<1←u<$1←1()"
+   "A": "\\(\\sigma\\rightarrow\\sigma^{*}>\\pi\\rightarrow\\pi^{*}>n\\rightarrow\\sigma^{*}\\)",
+   "B": "\\(\\sigma\\rightarrow\\sigma^{*}>\\pi\\rightarrow\\sigma^{*}>\\pi\\rightarrow\\pi^{*}\\)",
+   "C": "\\(\\sigma\\rightarrow\\sigma^{*}>n\\rightarrow\\pi^{*}>\\pi\\rightarrow\\pi^{*}\\)",
+   "D": "\\(\\pi\\rightarrow\\pi^{*}>n\\rightarrow\\pi^{*}>\\sigma\\rightarrow\\sigma^{*}\\)"
   },
   "answer": "B",
   "answer_text": null,
@@ -1969,9 +1968,7 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "symbols",
-   "low_confidence",
-   "image_dropped_checked"
+   "reocr"
   ],
   "images": [],
   "in_site": true

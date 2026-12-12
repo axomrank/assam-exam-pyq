@@ -2292,12 +2292,17 @@
   "paper": "Paper-Group-A",
   "q_no": 80,
   "context": null,
-  "question": "A person divided his property among his only son and two daughters in the ratio 2:1:1. If the share of his son's property is worth Rs. 60,000/ -, then what is the total value of the property of that person ? ) Rs. 1,20, 000 () Rs. 80,000 ) Rs. 1, 60, 000 ) Rs. 1,00,000",
-  "options": {},
-  "answer": null,
+  "question": "A person divided his property among his only son and two daughters in the ratio 2:1:1. If the share of his son's property is worth Rs. 60,000/-, then what is the total value of the property of that person ?",
+  "options": {
+   "A": "Rs. 1,20,000",
+   "B": "Rs. 80,000",
+   "C": "Rs. 1,60,000",
+   "D": "Rs. 1,00,000"
+  },
+  "answer": "A",
   "answer_text": "(a)",
   "answer_note": null,
-  "answer_source": null,
+  "answer_source": "ai_answer",
   "has_visual": false,
   "text_source": "ocr",
   "page": 6,
@@ -2306,12 +2311,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete"
+   "reocr"
   ],
-  "images": [
-   "images/PNRD-2018-Paper-Group-A/q080.webp",
-   "images/PNRD-2018-Paper-Group-A/q080-1.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -2321,12 +2323,17 @@
   "paper": "Paper-Group-A",
   "q_no": 81,
   "context": null,
-  "question": "The average age of 40 employees in a com-pany is 25 years. If the age of a new employee is included, then the average increases by 3 months. What is the age of the new employee ? () 28 years () 30 years c) 26 years (d) 35 years 3 months",
-  "options": {},
-  "answer": null,
+  "question": "The average age of 40 employees in a company is 25 years. If the age of a new employee is included, then the average increases by 3 months. What is the age of the new employee ?",
+  "options": {
+   "A": "28 years",
+   "B": "30 years",
+   "C": "26 years",
+   "D": "35 years 3 months"
+  },
+  "answer": "D",
   "answer_text": "(d)",
   "answer_note": null,
-  "answer_source": null,
+  "answer_source": "ai_answer",
   "has_visual": false,
   "text_source": "ocr",
   "page": 7,
@@ -2335,11 +2342,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete"
+   "reocr"
   ],
-  "images": [
-   "images/PNRD-2018-Paper-Group-A/q081.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -2494,12 +2499,17 @@
   "paper": "Paper-Group-A",
   "q_no": 87,
   "context": null,
-  "question": "A and B can do a work in 12 days and 24 daysrespectively. They worked together for 4 days, but after 4 days B left. How long will it be taken by A to complete the remaining work ? (a) 8 days (b) 5 days c) 6 days ) 7 days",
-  "options": {},
-  "answer": null,
+  "question": "A and B can do a work in 12 days and 24 days respectively. They worked together for 4 days, but after 4 days B left. How long will it be taken by A to complete the remaining work ?",
+  "options": {
+   "A": "8 days",
+   "B": "5 days",
+   "C": "6 days",
+   "D": "7 days"
+  },
+  "answer": "C",
   "answer_text": "(c)",
   "answer_note": null,
-  "answer_source": null,
+  "answer_source": "ai_answer",
   "has_visual": false,
   "text_source": "ocr",
   "page": 7,
@@ -2508,11 +2518,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete"
+   "reocr"
   ],
-  "images": [
-   "images/PNRD-2018-Paper-Group-A/q087.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -2522,12 +2530,12 @@
   "paper": "Paper-Group-A",
   "q_no": 88,
   "context": null,
-  "question": "The simple interest on Rs. 12000/- for 31/2 years at an interest of 8% perannum is -",
+  "question": "The simple interest on Rs. 12000/- for \\(3\\frac{1}{2}\\) years at an interest of 8% per annum is -",
   "options": {
    "A": "Rs. 3360/-",
    "B": "Rs. 3630/-",
    "C": "Rs. 6330/-",
-   "D": "Rs. 3680/- Ans : (a) Pl Select the correct Synonyms (for Question No. 89-93)"
+   "D": "Rs. 3680/-"
   },
   "answer": "A",
   "answer_text": null,
@@ -2541,11 +2549,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "match_unverified"
+   "reocr"
   ],
-  "images": [
-   "images/PNRD-2018-Paper-Group-A/q088.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {

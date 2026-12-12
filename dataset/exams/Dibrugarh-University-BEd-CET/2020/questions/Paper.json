@@ -866,7 +866,7 @@
   "paper": "Paper",
   "q_no": 32,
   "context": null,
-  "question": "If l+m+n=15, lm+mn+nl=85, find the value of l2+m2+n2.",
+  "question": "If \\(l+m+n=15\\), \\(lm+mn+nl=85\\), find the value of \\(l^{2}+m^{2}+n^{2}\\).",
   "options": {
    "A": "66",
    "B": "60",
@@ -885,11 +885,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "math"
+   "reocr"
   ],
-  "images": [
-   "images/Dibrugarh-University-BEd-CET-2020-Paper/q032.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -1284,12 +1282,17 @@
   "paper": "Paper",
   "q_no": 48,
   "context": null,
-  "question": "Which one isodd among the following.numbers? 376821, 372164, 318951, 319446\n(A) 318951\n(B) 372164\n(C) 319446",
-  "options": {},
-  "answer": null,
+  "question": "Which one is odd among the following numbers?\n376821, 372164, 318951, 319446",
+  "options": {
+   "A": "318951",
+   "B": "372164",
+   "C": "319446",
+   "D": "376821"
+  },
+  "answer": "B",
   "answer_text": null,
   "answer_note": null,
-  "answer_source": null,
+  "answer_source": "ai_answer",
   "has_visual": false,
   "text_source": "ocr",
   "page": 10,
@@ -1298,11 +1301,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete"
+   "reocr"
   ],
-  "images": [
-   "images/Dibrugarh-University-BEd-CET-2020-Paper/q048.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {

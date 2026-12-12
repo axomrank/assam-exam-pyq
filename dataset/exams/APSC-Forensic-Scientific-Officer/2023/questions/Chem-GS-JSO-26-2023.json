@@ -128,7 +128,7 @@
   "options": {
    "A": "Carbotanium—carbon-titanium",
    "B": "Silicon carbide with carbon fibre",
-   "C": "Pure carbon-carbon",
+   "C": "Pure carbon–carbon",
    "D": "Graphite"
   },
   "answer": "A",
@@ -142,10 +142,10 @@
   "subject": "",
   "topic": "",
   "subtopic": "",
-  "flags": [],
-  "images": [
-   "images/APSC-Forensic-Scientific-Officer-2023-Chem-GS-JSO-26-2023/q005.webp"
+  "flags": [
+   "reocr"
   ],
+  "images": [],
   "in_site": true
  },
  {
@@ -2023,10 +2023,10 @@
   "context": null,
   "question": "Which one of the following is expected to exhibit diamagnetic behaviour?",
   "options": {
-   "A": "O2",
-   "B": "N^\\fra2 }$",
-   "C": "C2",
-   "D": "S2"
+   "A": "\\(\\text{O}_{2}\\)",
+   "B": "\\(\\text{N}_{2}^{+}\\)",
+   "C": "\\(\\text{C}_{2}\\)",
+   "D": "\\(\\text{S}_{2}\\)"
   },
   "answer": "C",
   "answer_text": null,
@@ -2040,7 +2040,7 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "symbols"
+   "reocr"
   ],
   "images": [],
   "in_site": true
@@ -2081,12 +2081,12 @@
   "paper": "Chem-GS-JSO-26-2023",
   "q_no": 74,
   "context": null,
-  "question": "The resistance of a circular wire is R.\nIf its radius is halved and length is\nreduced to 1 th of its original length,\nthe resistance will become",
+  "question": "The resistance of a circular wire is \\(R\\). If its radius is halved and length is reduced to \\(\\frac{1}{4}\\)th of its original length, the resistance will become",
   "options": {
-   "A": "12 R",
-   "B": "R",
-   "C": "213 R",
-   "D": "R"
+   "A": "\\(\\frac{1}{2}R\\)",
+   "B": "\\(\\frac{1}{3}R\\)",
+   "C": "\\(\\frac{2}{3}R\\)",
+   "D": "\\(R\\)"
   },
   "answer": "D",
   "answer_text": null,
@@ -2100,11 +2100,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_repeat"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-Forensic-Scientific-Officer-2023-Chem-GS-JSO-26-2023/q074.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {

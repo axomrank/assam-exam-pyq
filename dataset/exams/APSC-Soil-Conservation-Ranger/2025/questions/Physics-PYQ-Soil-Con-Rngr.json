@@ -124,12 +124,12 @@
   "paper": "Physics-PYQ-Soil-Con-Rngr",
   "q_no": 5,
   "context": null,
-  "question": "The wave function of a particle of mass m moving in a potential V(x) is φ(x, ) = A exp −ikt − km +2 h where A and k are constants. What is the explicit form of the potential V(x)?",
+  "question": "The wave function of a particle of mass \\(m\\) moving in a potential \\(V(x)\\) is\n\\(\\varphi(x,t)=A\\exp\\left(-ikt-\\frac{km}{\\hbar}x^{2}\\right)\\)\nwhere \\(A\\) and \\(k\\) are constants. What is the explicit form of the potential \\(V(x)\\)?",
   "options": {
-   "A": "$mk²2x{2$",
-   "B": "2mk²2x2$",
-   "C": "$k2x2}$",
-   "D": "1 mk²2x$"
+   "A": "\\(mk^{2}x^{2}\\)",
+   "B": "\\(2mk^{2}x^{2}\\)",
+   "C": "\\(k^{2}x^{2}\\)",
+   "D": "\\(\\frac{1}{2}mk^{2}x^{2}\\)"
   },
   "answer": "B",
   "answer_text": null,
@@ -143,8 +143,7 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "symbols",
-   "math"
+   "reocr"
   ],
   "images": [],
   "in_site": true
@@ -156,12 +155,12 @@
   "paper": "Physics-PYQ-Soil-Con-Rngr",
   "q_no": 6,
   "context": null,
-  "question": "Consider an infinite potential well\nof length L with walls at x= 0 and\nx=L. The bottom of the box is\nmodified by a perturbation Vo. The\nfirst-order energy correction to the\nstate is",
+  "question": "Consider an infinite potential well of length \\(L\\) with walls at \\(x=0\\) and \\(x=L\\). The bottom of the box is modified by a perturbation \\(V_0\\). The first-order energy correction to the state is",
   "options": {
-   "A": "Vo",
-   "B": "Vo",
-   "C": "nVo",
-   "D": "nVo$"
+   "A": "\\(\\frac{V_0}{2}\\)",
+   "B": "\\(-\\frac{V_0}{2}\\)",
+   "C": "\\(-\\frac{nV_0}{2}\\)",
+   "D": "\\(\\frac{nV_0}{2}\\)"
   },
   "answer": "A",
   "answer_text": null,
@@ -175,13 +174,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_repeat",
-   "symbols",
-   "math"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-Soil-Conservation-Ranger-2025-Physics-PYQ-Soil-Con-Rngr/q006.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -251,10 +246,10 @@
   "context": null,
   "question": "Which function is considered independent of time to achieve the steady-state form?",
   "options": {
-   "A": "",
-   "B": "dφ $d^{$",
-   "C": "dt}$",
-   "D": "V"
+   "A": "\\(\\Psi\\)",
+   "B": "\\(\\frac{d\\varphi}{dt}\\)",
+   "C": "\\(\\frac{d^{2}\\varphi}{dt^{2}}\\)",
+   "D": "\\(V\\)"
   },
   "answer": "D",
   "answer_text": null,
@@ -268,12 +263,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete",
-   "symbols"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-Soil-Conservation-Ranger-2025-Physics-PYQ-Soil-Con-Rngr/q009.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -428,12 +420,12 @@
   "paper": "Physics-PYQ-Soil-Con-Rngr",
   "q_no": 15,
   "context": null,
-  "question": "The Lagrangian for a mechanical system is L = aq²2 + bq4, where q is the generalized coordinate, a and b are constants. The equation of motion of the system is b 92",
+  "question": "The Lagrangian for a mechanical system is \\(L=aq^{2}+bq^{4}\\), where \\(q\\) is the generalized coordinate, \\(a\\) and \\(b\\) are constants. The equation of motion of the system is",
   "options": {
-   "A": "q= a 2b 86 q= a 2b 92",
-   "B": "q=-a",
-   "C": "q= 2b 86",
-   "D": "3 [P.T.O."
+   "A": "\\(\\dot{q}=\\sqrt{\\frac{b}{a}}\\,q^{2}\\)",
+   "B": "\\(\\dot{q}=\\frac{2b}{a}q^{3}\\)",
+   "C": "\\(\\ddot{q}=-\\frac{2b}{a}q^{2}\\)",
+   "D": "\\(\\ddot{q}=\\frac{2b}{a}q^{3}\\)"
   },
   "answer": "D",
   "answer_text": null,
@@ -447,12 +439,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "math",
-   "match_unverified"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-Soil-Conservation-Ranger-2025-Physics-PYQ-Soil-Con-Rngr/q015.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -642,12 +631,12 @@
   "paper": "Physics-PYQ-Soil-Con-Rngr",
   "q_no": 22,
   "context": null,
-  "question": "Which of the following is the correct relationship between temperature T and mobility u of electronsin electronic circuits?",
+  "question": "Which of the following is the correct relationship between temperature \\(T\\) and mobility \\(u\\) of electrons in electronic circuits?",
   "options": {
-   "A": "uαT- \\f}$ 3 1",
-   "B": "uαT \\fr }$",
-   "C": "u∞T",
-   "D": "uαT-1"
+   "A": "\\(u \\propto T^{-\\frac{3}{2}}\\)",
+   "B": "\\(u \\propto T^{-\\frac{1}{2}}\\)",
+   "C": "\\(u \\propto T\\)",
+   "D": "\\(u \\propto T^{-1}\\)"
   },
   "answer": "A",
   "answer_text": null,
@@ -661,8 +650,7 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "symbols",
-   "image_dropped_checked"
+   "reocr"
   ],
   "images": [],
   "in_site": true
@@ -767,10 +755,10 @@
   "paper": "Physics-PYQ-Soil-Con-Rngr",
   "q_no": 26,
   "context": null,
-  "question": "The electric field due to a charge q is given by A b . The value of $r2}$ the integral E.d depends on the",
+  "question": "The electric field due to a charge \\(q\\) is given by \\(\\vec{E}=\\frac{q}{r^{2}}\\hat{r}\\). The value of the integral \\(\\oint\\vec{E}\\cdot d\\vec{S}\\) depends on the",
   "options": {
    "A": "area of the surface",
-   "B": "radial distance, r",
+   "B": "radial distance, \\(r\\)",
    "C": "charge",
    "D": "shape of the surface"
   },
@@ -786,7 +774,7 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "symbols"
+   "reocr"
   ],
   "images": [],
   "in_site": true
@@ -856,12 +844,12 @@
   "paper": "Physics-PYQ-Soil-Con-Rngr",
   "q_no": 29,
   "context": null,
-  "question": "A cube of side a is placed in uniform\nelectric field E=Eoi. The total\nelectric flux through the cube is\n$2a^{2}$",
+  "question": "A cube of side \\(a\\) is placed in uniform electric field \\(\\vec{E}=E_0\\hat{i}\\). The total electric flux through the cube is",
   "options": {
-   "A": "E0",
-   "B": "2a2E0",
-   "C": "0 $4a{2$",
-   "D": "E0"
+   "A": "\\(\\frac{2a^{2}}{E_0}\\)",
+   "B": "\\(2a^{2}E_0\\)",
+   "C": "0",
+   "D": "\\(\\frac{4a^{2}}{E_0}\\)"
   },
   "answer": "C",
   "answer_text": null,
@@ -875,13 +863,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_repeat",
-   "symbols",
-   "math"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-Soil-Conservation-Ranger-2025-Physics-PYQ-Soil-Con-Rngr/q029.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -891,12 +875,12 @@
   "paper": "Physics-PYQ-Soil-Con-Rngr",
   "q_no": 30,
   "context": null,
-  "question": "An electromagnetic wave in free space is given by E =zE0 cos 1 [kx - √3ky-2ωt]\nThe Poynting vector associated with this wave is along the direction",
+  "question": "An electromagnetic wave in free space is given by \\(\\vec{E}=\\hat{z}E_0\\cos\\frac{1}{2}[kx-\\sqrt{3}ky-2\\omega t]\\). The Poynting vector associated with this wave is along the direction",
   "options": {
-   "A": "$x+√\\sqr3$",
-   "B": "\\sqr+$",
-   "C": "$x-$\\sqrt3y$",
-   "D": "-√\\sqr+y$"
+   "A": "\\(\\hat{x}+\\sqrt{3}\\hat{y}\\)",
+   "B": "\\(\\sqrt{3}\\hat{x}+\\hat{y}\\)",
+   "C": "\\(\\hat{x}-\\sqrt{3}\\hat{y}\\)",
+   "D": "\\(-\\sqrt{3}\\hat{x}+\\hat{y}\\)"
   },
   "answer": "C",
   "answer_text": null,
@@ -910,13 +894,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "symbols",
-   "math",
-   "low_confidence"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-Soil-Conservation-Ranger-2025-Physics-PYQ-Soil-Con-Rngr/q030.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -1252,12 +1232,12 @@
   "paper": "Physics-PYQ-Soil-Con-Rngr",
   "q_no": 42,
   "context": null,
-  "question": "The matrix 0 2 0 is a/an [0 0 4]\n(A) identity matrix",
+  "question": "The matrix \\(\\begin{pmatrix}1&0&0\\\\0&2&0\\\\0&0&4\\end{pmatrix}\\) is a/an",
   "options": {
-   "A": "symmetric matrix",
-   "B": "skew-symmetric matrix",
-   "C": "None of the above",
-   "D": "$(1-i)$"
+   "A": "identity matrix",
+   "B": "symmetric matrix",
+   "C": "skew-symmetric matrix",
+   "D": "None of the above"
   },
   "answer": "B",
   "answer_text": null,
@@ -1271,7 +1251,7 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "symbols"
+   "reocr"
   ],
   "images": [],
   "in_site": true
@@ -1283,12 +1263,12 @@
   "paper": "Physics-PYQ-Soil-Con-Rngr",
   "q_no": 43,
   "context": null,
-  "question": "The simplified value of (1-{3 is",
+  "question": "The simplified value of \\(\\frac{(1-i)^{3}}{(1-i^{3})}\\) is",
   "options": {
    "A": "1",
    "B": "-2",
-   "C": "",
-   "D": ""
+   "C": "-i",
+   "D": "2i"
   },
   "answer": "B",
   "answer_text": null,
@@ -1302,13 +1282,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete",
-   "options_repeat",
-   "symbols"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-Soil-Conservation-Ranger-2025-Physics-PYQ-Soil-Con-Rngr/q043.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -1318,12 +1294,12 @@
   "paper": "Physics-PYQ-Soil-Con-Rngr",
   "q_no": 44,
   "context": null,
-  "question": "If a +ib=c+id, then",
+  "question": "If \\(a + ib = c + id\\), then",
   "options": {
-   "A": "{2 +c2}= 0$",
-   "B": "$b^{2}+c^{2}= 00$",
-   "C": "$b^{2}+^{2}=00$",
-   "D": "$a^{2}+b^{2}=$^{2}+d{$"
+   "A": "\\(a^{2}+c^{2}=0\\)",
+   "B": "\\(b^{2}+c^{2}=0\\)",
+   "C": "\\(b^{2}+d^{2}=0\\)",
+   "D": "\\(a^{2}+b^{2}=c^{2}+d^{2}\\)"
   },
   "answer": "D",
   "answer_text": null,
@@ -1337,10 +1313,7 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "symbols",
-   "math",
-   "low_confidence",
-   "image_dropped_checked"
+   "reocr"
   ],
   "images": [],
   "in_site": true
@@ -1624,12 +1597,12 @@
   "paper": "Physics-PYQ-Soil-Con-Rngr",
   "q_no": 54,
   "context": null,
-  "question": "In a body-centred cubic lattice, the ratio d100: d110: d111 is",
+  "question": "In a body-centred cubic lattice, the ratio \\(d_{100}:d_{110}:d_{111}\\) is",
   "options": {
-   "A": "$√\\sq:$√sq$\\sqrt{2$",
-   "B": "\\sq3√\\sq√sqr1$",
-   "C": "$\\sq:$√\\sq3$√\\sqrt4$",
-   "D": "$\\sq$√\\sq3$√\\sqrt$"
+   "A": "\\(\\sqrt{6}:\\sqrt{3}:\\sqrt{2}\\)",
+   "B": "\\(\\sqrt{3}:\\sqrt{6}:\\sqrt{1}\\)",
+   "C": "\\(\\sqrt{6}:\\sqrt{3}:\\sqrt{4}\\)",
+   "D": "\\(\\sqrt{6}:\\sqrt{3}:\\sqrt{8}\\)"
   },
   "answer": "A",
   "answer_text": null,
@@ -1643,10 +1616,7 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "symbols",
-   "math",
-   "low_confidence",
-   "image_dropped_checked"
+   "reocr"
   ],
   "images": [],
   "in_site": true
@@ -1716,12 +1686,12 @@
   "paper": "Physics-PYQ-Soil-Con-Rngr",
   "q_no": 57,
   "context": null,
-  "question": "The sine of the angle corresponding to (1 1 1) reflection is $\\sqrt3}$",
+  "question": "The sine of the angle corresponding to (1 1 1) reflection is",
   "options": {
-   "A": "4 $\\sqrt3 }$",
-   "B": "8 1",
-   "C": "4 1",
-   "D": "8"
+   "A": "\\(\\frac{\\sqrt{3}}{4}\\)",
+   "B": "\\(\\frac{\\sqrt{3}}{8}\\)",
+   "C": "\\(\\frac{1}{4}\\)",
+   "D": "\\(\\frac{1}{8}\\)"
   },
   "answer": "B",
   "answer_text": null,
@@ -1735,8 +1705,7 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "symbols",
-   "image_dropped_checked"
+   "reocr"
   ],
   "images": [],
   "in_site": true
@@ -1748,8 +1717,13 @@
   "paper": "Physics-PYQ-Soil-Con-Rngr",
   "q_no": 58,
   "context": null,
-  "question": "The relation between Fermi energy and density of electrons is\n(A) EFαρ Eρ2$ 3\n()Eαρ2}$ 1",
-  "options": {},
+  "question": "The relation between Fermi energy and density of electrons is",
+  "options": {
+   "A": "\\(E_F\\propto\\rho\\)",
+   "B": "\\(E_F\\propto\\rho^{3/2}\\)",
+   "C": "\\(E_F\\propto\\rho^{2/3}\\)",
+   "D": "\\(E_F\\propto\\rho^{1/2}\\)"
+  },
   "answer": "C",
   "answer_text": null,
   "answer_note": null,
@@ -1762,12 +1736,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete",
-   "symbols"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-Soil-Conservation-Ranger-2025-Physics-PYQ-Soil-Con-Rngr/q058.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -1806,8 +1777,13 @@
   "paper": "Physics-PYQ-Soil-Con-Rngr",
   "q_no": 60,
   "context": null,
-  "question": "If k is the wave vector of incident light and G is a reciprocal lattice vector, then Bragg's law can be written as $A)$_ + G= 00$\n(B)2kG+G{2=$ 2kG+k=0$ (k} G==0$",
-  "options": {},
+  "question": "If \\(\\vec{k}\\) is the wave vector of incident light and \\(\\vec{G}\\) is a reciprocal lattice vector, then Bragg's law can be written as",
+  "options": {
+   "A": "\\(\\vec{k}+\\vec{G}=0\\)",
+   "B": "\\(2\\vec{k}\\cdot\\vec{G}+G^{2}=0\\)",
+   "C": "\\(2\\vec{k}\\cdot\\vec{G}+k^{2}=0\\)",
+   "D": "\\(\\vec{k}\\cdot\\vec{G}=0\\)"
+  },
   "answer": "B",
   "answer_text": null,
   "answer_note": null,
@@ -1820,13 +1796,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete",
-   "symbols",
-   "math"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-Soil-Conservation-Ranger-2025-Physics-PYQ-Soil-Con-Rngr/q060.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -2133,7 +2105,7 @@
   "options": {
    "A": "luminosity vs. mass",
    "B": "temperature vs. radius",
-   "C": "luminosity vs. surface temper-ature",
+   "C": "luminosity vs. surface temperature",
    "D": "radius vs. density"
   },
   "answer": "C",
@@ -2148,11 +2120,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "layout"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-Soil-Conservation-Ranger-2025-Physics-PYQ-Soil-Con-Rngr/q071.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -2716,12 +2686,12 @@
   "paper": "Physics-PYQ-Soil-Con-Rngr",
   "q_no": 91,
   "context": null,
-  "question": "In Bohr's model, if the radius of the first orbit is ro, what is the radius of the third orbit?",
+  "question": "In Bohr's model, if the radius of the first orbit is \\(r_{0}\\), what is the radius of the third orbit?",
   "options": {
-   "A": "3r0",
-   "B": "9r0",
-   "C": "$\\fra 1 }$",
-   "D": "ro"
+   "A": "\\(3r_{0}\\)",
+   "B": "\\(9r_{0}\\)",
+   "C": "\\(\\frac{r_{0}}{9}\\)",
+   "D": "\\(\\frac{r_{0}}{3}\\)"
   },
   "answer": "B",
   "answer_text": null,
@@ -2735,7 +2705,7 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "symbols"
+   "reocr"
   ],
   "images": [],
   "in_site": true

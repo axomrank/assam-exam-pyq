@@ -1370,12 +1370,12 @@
   "paper": "Paper",
   "q_no": 55,
   "context": null,
-  "question": "The mean of the present ages of\nfather and his daughter is 27 years.\nAfter 18 years, the father will be\ntwice as old as his daughter. Their\npresent ages are —\n(A) 35 years and 19 years\n(B) 38, years and 16 years\n(C) 40 years and 14 years\n(D) 42 years and 12 years\n5614 +4×16-16+2",
+  "question": "The mean of the present ages of father and his daughter is 27 years. After 18 years, the father will be twice as old as his daughter. Their present ages are —",
   "options": {
-   "A": "0 28° C (29° C 50% B)100%",
-   "B": "38 River (ii) Boulders of profit based on cost ?",
-   "C": "46 30°C Mountain wich: (iii) Flood 75%)-ii),)- iv)-ii)d)-i)",
-   "D": "70 The average temperature for Monday,Tuesdayand Wednesday was 30°C. The average temperature for Tuesday,Wednesdayand Thursday was 31°C. If the temperature on Thursday was 33° C, what was the temperature on Monday ? 31°C Scanned with CamScanner Page- 10 Gooe Play 62. Match the following its value and sells it for 50% more Desert i) Sky than its value. What is his percent Clouds (iv) Famine a)-)-i)-ii)-v) 125% -(p) -qΔ()"
+   "A": "35 years and 19 years",
+   "B": "38 years and 16 years",
+   "C": "40 years and 14 years",
+   "D": "42 years and 12 years"
   },
   "answer": "D",
   "answer_text": null,
@@ -1389,12 +1389,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "possibly_merged"
+   "reocr"
   ],
-  "images": [
-   "images/Dibrugarh-University-BEd-CET-2019-Paper/q055.webp",
-   "images/Dibrugarh-University-BEd-CET-2019-Paper/q055-1.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -1640,12 +1637,12 @@
   "paper": "Paper",
   "q_no": 69,
   "context": null,
-  "question": "Alauddin Khiliji used the postal system to —",
+  "question": "Postal service originated with the necessity of maintaining communication between different parts of an empire. It helped the rulers govern empires that stretched over large areas. Earlier the poet was a privilege reserved only for the kings and their officials. There was little demand for public postal service because few people could read or write.\n\nNearly all ancient postal systems were relay systems. They consisted of runners or mounted carriers stationed at intervals along major roads. Messages relayed by these carriers travelled swiftly, sometimes more that 150 kms a day. Many ancient civilizations like the Egyptians, Persians and Chinese had well organized postal systems. In India also, the postal system has been in existence since 1296. Alauddin Khiliji, the Pathan ruler, had a horse-on-foot postal organization to receive the regular news of the conditions and progress of his army. Sher Shah Suri improved the system a great deal in his short rule of five years (1541–1545). He got a 2000 miles long road built from Bengal to Sindh and constructed Sarais along the road. He established an efficient system of horse despatcher throughout his empire.\n\nAlauddin Khiliji used the postal system to '_'_.",
   "options": {
-   "A": ", send letters to his family. .1",
+   "A": "send letters to his family.",
    "B": "send messages to other empires.",
-   "C": "find out about what _was happening in other parts of the country. ($",
-   "D": "know abouttheprogress of his army."
+   "C": "find out about what was happening in other parts of the country.",
+   "D": "know about the progress of his army."
   },
   "answer": "C",
   "answer_text": null,
@@ -1659,7 +1656,7 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "symbols"
+   "reocr"
   ],
   "images": [],
   "in_site": true

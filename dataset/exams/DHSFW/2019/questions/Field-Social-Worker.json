@@ -1463,17 +1463,17 @@
   "paper": "Field-Social-Worker",
   "q_no": 62,
   "context": null,
-  "question": "What is the value of 3 6 2 7Y () × 7 ×[ × 312 ? 4 X",
+  "question": "What is the value of \\(\\left(\\frac{2}{3}\\right)^{3}\\times\\left(-\\frac{6}{7}\\right)^{2}\\times\\left(-\\frac{7}{4}\\right)\\times\\frac{3}{2}\\)?",
   "options": {
-   "A": "2*2x2 7x7",
-   "B": "",
-   "C": "19 (-÷",
-   "D": "5"
+   "A": "\\(\\left(-\\frac{2}{7}\\right)\\)",
+   "B": "\\(\\left(-\\frac{3}{7}\\right)\\)",
+   "C": "\\(\\left(-\\frac{4}{7}\\right)\\)",
+   "D": "\\(\\left(-\\frac{5}{7}\\right)\\)"
   },
-  "answer": null,
+  "answer": "C",
   "answer_text": null,
   "answer_note": null,
-  "answer_source": null,
+  "answer_source": "ai_answer",
   "has_visual": false,
   "text_source": "ocr",
   "page": 9,
@@ -1482,11 +1482,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete"
+   "reocr"
   ],
-  "images": [
-   "images/DHSFW-2019-Field-Social-Worker/q062.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -1525,17 +1523,17 @@
   "paper": "Field-Social-Worker",
   "q_no": 64,
   "context": null,
-  "question": "Find the value of the expression $4(a^{2}+b^{2}+2ab-{4(a^{2}+b^{2}-2abb$ ${-b^{ }+4{(a-3} when a = 3 and b = 1.\n(A) 134",
+  "question": "Find the value of the expression \\(4(a^{2}+b^{2}+2ab)-[4(a^{2}+b^{2}-2ab)-\\{-b^{3}+4(a-3)\\}]\\) when \\(a=3\\) and \\(b=1\\).",
   "options": {
-   "A": "67",
-   "B": "92",
-   "C": "47",
-   "D": "16 i0"
+   "A": "134",
+   "B": "67",
+   "C": "92",
+   "D": "47"
   },
-  "answer": null,
+  "answer": "D",
   "answer_text": null,
   "answer_note": null,
-  "answer_source": null,
+  "answer_source": "ai_answer",
   "has_visual": false,
   "text_source": "ocr",
   "page": 9,
@@ -1544,13 +1542,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "symbols",
-   "math",
-   "low_confidence"
+   "reocr"
   ],
-  "images": [
-   "images/DHSFW-2019-Field-Social-Worker/q064.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -1647,12 +1641,12 @@
   "paper": "Field-Social-Worker",
   "q_no": 68,
   "context": null,
-  "question": "Simplify 2x-[3y-{2x-(y-x)}",
+  "question": "Simplify \\(2x-[3y-\\{2x-(y-x)\\}]\\)",
   "options": {
-   "A": "3x-7y",
-   "B": "5x-7y",
-   "C": "He) 3x-4y 2n-[3y-2+}",
-   "D": "5x-4y 2n-${)"
+   "A": "\\(3x-7y\\)",
+   "B": "\\(5x-7y\\)",
+   "C": "\\(3x-4y\\)",
+   "D": "\\(5x-4y\\)"
   },
   "answer": "D",
   "answer_text": null,
@@ -1666,12 +1660,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "symbols",
-   "low_confidence"
+   "reocr"
   ],
-  "images": [
-   "images/DHSFW-2019-Field-Social-Worker/q068.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -1681,17 +1672,17 @@
   "paper": "Field-Social-Worker",
   "q_no": 69,
   "context": null,
-  "question": "Find the value of n in the equation $(2{2)n2}=(2{3)$",
+  "question": "Find the value of \\(n\\) in the equation \\((2^{2})^{n}=(2^{3})^{4}\\)",
   "options": {
    "A": "3",
    "B": "5",
    "C": "6",
    "D": "9"
   },
-  "answer": null,
+  "answer": "C",
   "answer_text": null,
   "answer_note": null,
-  "answer_source": null,
+  "answer_source": "ai_answer",
   "has_visual": false,
   "text_source": "ocr",
   "page": 10,
@@ -1700,13 +1691,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "symbols",
-   "math",
-   "low_confidence"
+   "reocr"
   ],
-  "images": [
-   "images/DHSFW-2019-Field-Social-Worker/q069.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -1747,10 +1734,10 @@
   "context": null,
   "question": "The radius of a circle is 14 cm. What is the radius of the circle whose area is double the area of the circle?",
   "options": {
-   "A": "14√s$cm",
+   "A": "\\(14\\sqrt{2}\\) cm",
    "B": "28 cm",
    "C": "7 cm",
-   "D": "7√\\sq2}mt{ c$"
+   "D": "\\(7\\sqrt{2}\\) cm"
   },
   "answer": "A",
   "answer_text": null,
@@ -1764,12 +1751,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "symbols",
-   "math"
+   "reocr"
   ],
-  "images": [
-   "images/DHSFW-2019-Field-Social-Worker/q071.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -1781,10 +1765,10 @@
   "context": null,
   "question": "The base of an isosceles triangle is 12 cm and its perimeter is 32 cm. What is the area of the triangle?",
   "options": {
-   "A": "20 cm^{2$",
-   "B": "44 cm^{2",
-   "C": "48 cm^{2 24$√s2cm^{}$",
-   "D": "/6 11"
+   "A": "20 \\(\\text{cm}^{2}\\)",
+   "B": "44 \\(\\text{cm}^{2}\\)",
+   "C": "48 \\(\\text{cm}^{2}\\)",
+   "D": "\\(24\\sqrt{2}\\) \\(\\text{cm}^{2}\\)"
   },
   "answer": "C",
   "answer_text": null,
@@ -1798,12 +1782,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "symbols",
-   "math"
+   "reocr"
   ],
-  "images": [
-   "images/DHSFW-2019-Field-Social-Worker/q072.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -1873,12 +1854,12 @@
   "paper": "Field-Social-Worker",
   "q_no": 75,
   "context": null,
-  "question": "In an examination, 94% of the candidates passed and 114 failed. How many candidates appeared? 19",
+  "question": "In an examination, 94% of the candidates passed and 114 failed. How many candidates appeared?",
   "options": {
-   "A": "1140 87 =9 01×31",
+   "A": "1140",
    "B": "2650",
    "C": "1900",
-   "D": "D1800"
+   "D": "1800"
   },
   "answer": "C",
   "answer_text": null,
@@ -1892,12 +1873,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "math",
-   "low_confidence"
+   "reocr"
   ],
-  "images": [
-   "images/DHSFW-2019-Field-Social-Worker/q075.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -1936,12 +1914,12 @@
   "paper": "Field-Social-Worker",
   "q_no": 77,
   "context": null,
-  "question": "What should be subtracted from aα{3}-4α{2 +5a-6 to obtain α2-2a+1?",
+  "question": "What should be subtracted from \\(a^{3}-4a^{2}+5a-6\\) to obtain \\(a^{2}-2a+1\\)?",
   "options": {
-   "A": "$(A)-a^{3}+5α^{2}-7a+7",
-   "B": "α{3}-5a{2}+7a-7",
-   "C": "-a^{3}-5a^{2}+7a+7",
-   "D": "a^{3}+5^{2}-7a-7"
+   "A": "\\(-a^{3}+5a^{2}-7a+7\\)",
+   "B": "\\(a^{3}-5a^{2}+7a-7\\)",
+   "C": "\\(-a^{3}-5a^{2}+7a+7\\)",
+   "D": "\\(a^{3}+5a^{2}-7a-7\\)"
   },
   "answer": "B",
   "answer_text": null,
@@ -1955,9 +1933,7 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "symbols",
-   "low_confidence",
-   "image_dropped_checked"
+   "reocr"
   ],
   "images": [],
   "in_site": true
@@ -2180,9 +2156,9 @@
   "paper": "Field-Social-Worker",
   "q_no": 85,
   "context": null,
-  "question": "Find the value of m in the equation (-3)m+1×(-3)5=-3$",
+  "question": "Find the value of \\(m\\) in the equation\n\\((-3)^{m+1}\\times(-3)^{5}=(-3)^{7}\\)",
   "options": {
-   "A": "t 1",
+   "A": "1",
    "B": "2",
    "C": "3",
    "D": "4"
@@ -2199,8 +2175,7 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "symbols",
-   "math"
+   "reocr"
   ],
   "images": [],
   "in_site": true

@@ -1263,12 +1263,12 @@
   "paper": "Forest-Ranger-Comp-App-Sci-QP-22-2025",
   "q_no": 44,
   "context": null,
-  "question": "The order of growth of $n^{2+100n+logn is",
+  "question": "The order of growth of \\(n^{2}+100n+\\log n\\) is",
   "options": {
-   "A": "O(logn)",
-   "B": "O(n)",
-   "C": "O(n^{2)",
-   "D": "O(n^³)"
+   "A": "\\(O(\\log n)\\)",
+   "B": "\\(O(n)\\)",
+   "C": "\\(O(n^{2})\\)",
+   "D": "\\(O(n^{3})\\)"
   },
   "answer": "C",
   "answer_text": null,
@@ -1282,9 +1282,7 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "symbols",
-   "low_confidence",
-   "image_dropped_checked"
+   "reocr"
   ],
   "images": [],
   "in_site": true
@@ -1299,9 +1297,9 @@
   "question": "Which of the following algorithms is used to find the shortest path between two vertices in a graph?",
   "options": {
    "A": "Breadth-first search algorithm",
-   "B": "epth-first search algorithm",
-   "C": "Dijkstra's shortest path algo-rithm",
-   "D": "ellman-Ford algorithm"
+   "B": "Depth-first search algorithm",
+   "C": "Dijkstra's shortest path algorithm",
+   "D": "Bellman-Ford algorithm"
   },
   "answer": "C",
   "answer_text": null,
@@ -1314,10 +1312,10 @@
   "subject": "",
   "topic": "",
   "subtopic": "",
-  "flags": [],
-  "images": [
-   "images/APSC-Forest-Ranger-2025-Forest-Ranger-Comp-App-Sci-QP-22-2025/q045.webp"
+  "flags": [
+   "reocr"
   ],
+  "images": [],
   "in_site": true
  },
  {
@@ -1356,12 +1354,12 @@
   "paper": "Forest-Ranger-Comp-App-Sci-QP-22-2025",
   "q_no": 47,
   "context": null,
-  "question": "The equation T(n)=2T (n +n can $\\fac{2 }$ be solved using",
+  "question": "The equation \\(T(n)=2T\\left(\\frac{n}{2}\\right)+n\\) can be solved using",
   "options": {
    "A": "substitution method",
    "B": "recursion tree method",
    "C": "master theorem",
-   "D": "ll of the above"
+   "D": "All of the above"
   },
   "answer": "D",
   "answer_text": null,
@@ -1375,8 +1373,7 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "symbols",
-   "math"
+   "reocr"
   ],
   "images": [],
   "in_site": true
@@ -1591,12 +1588,12 @@
   "paper": "Forest-Ranger-Comp-App-Sci-QP-22-2025",
   "q_no": 55,
   "context": null,
-  "question": "An adjacency matrix for a graph with n vertices uses",
+  "question": "An adjacency matrix for a graph with \\(n\\) vertices uses",
   "options": {
-   "A": "O(n) memory",
-   "B": "O(nlogn) memory",
-   "C": "O(n²) $memory",
-   "D": "Lowaw (uNo ()"
+   "A": "\\(O(n)\\) memory",
+   "B": "\\(O(n\\log n)\\) memory",
+   "C": "\\(O(n^{2})\\) memory",
+   "D": "\\(O(\\sqrt{n})\\) memory"
   },
   "answer": "C",
   "answer_text": null,
@@ -1610,11 +1607,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "symbols"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-Forest-Ranger-2025-Forest-Ranger-Comp-App-Sci-QP-22-2025/q055.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -2347,11 +2342,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "layout"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-Forest-Ranger-2025-Forest-Ranger-Comp-App-Sci-QP-22-2025/q080.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -2525,10 +2518,12 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "symbols",
-   "image_dropped_checked"
+   "image_dropped_checked",
+   "symbols"
   ],
-  "images": [],
+  "images": [
+   "images/APSC-Forest-Ranger-2025-Forest-Ranger-Comp-App-Sci-QP-22-2025/q086.webp"
+  ],
   "in_site": true
  },
  {

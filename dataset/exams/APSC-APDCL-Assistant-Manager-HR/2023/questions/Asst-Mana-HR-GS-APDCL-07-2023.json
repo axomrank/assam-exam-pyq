@@ -714,12 +714,12 @@
   "paper": "Asst-Mana-HR-GS-APDCL-07-2023",
   "q_no": 25,
   "context": null,
-  "question": "(A) function",
+  "question": "Direction (for Question Nos. 21-26) : In the following passage, there are blanks, each of which has been numbered. Four words for each blank have been mentioned against the number below the passage. Choose the correct alternatives to fill in the blanks in the context of the passage :\n\nIt is difficult to find a person who would put in a good word for the kind of bureaucracy we have in India. \\(\\_\\_\\_\\_\\)(21) the attainment of the Independence, India, \\(\\_\\_\\_\\_\\)(22) from time-to-time, several power committees or commissions to \\(\\_\\_\\_\\_\\)(23) administration. In spite of all this, the impression \\(\\_\\_\\_\\_\\)(24) that the Indian variety of bureaucracy has been slow and slothful. Fact is that the \\(\\_\\_\\_\\_\\)(25) of bureaucracy happens to be \\(\\_\\_\\_\\_\\)(26) the same all over the world.",
   "options": {
-   "A": "structure",
-   "B": "growth behaviour",
-   "C": "2. (A) structurally precisely practically strictly",
-   "D": "5 [P.T.O."
+   "A": "function",
+   "B": "structure",
+   "C": "growth",
+   "D": "behaviour"
   },
   "answer": null,
   "answer_text": null,
@@ -733,11 +733,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "match_unverified"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-APDCL-Assistant-Manager-HR-2023-Asst-Mana-HR-GS-APDCL-07-2023/q025.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -1680,17 +1678,17 @@
   "paper": "Asst-Mana-HR-GS-APDCL-07-2023",
   "q_no": 58,
   "context": null,
-  "question": "The HCF of 21m and 519 is",
+  "question": "The HCF of \\(\\frac{2}{3}\\) and \\(\\frac{5}{9}\\) is",
   "options": {
-   "A": "$f9}$",
-   "B": "27",
-   "C": "516",
-   "D": "6 I5"
+   "A": "\\(\\frac{1}{9}\\)",
+   "B": "\\(\\frac{10}{27}\\)",
+   "C": "\\(\\frac{5}{6}\\)",
+   "D": "\\(\\frac{6}{5}\\)"
   },
-  "answer": null,
+  "answer": "A",
   "answer_text": null,
   "answer_note": null,
-  "answer_source": null,
+  "answer_source": "ai_answer",
   "has_visual": false,
   "text_source": "ocr",
   "page": 11,
@@ -1699,12 +1697,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "symbols",
-   "low_confidence"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-APDCL-Assistant-Manager-HR-2023-Asst-Mana-HR-GS-APDCL-07-2023/q058.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -1714,12 +1709,17 @@
   "paper": "Asst-Mana-HR-GS-APDCL-07-2023",
   "q_no": 59,
   "context": null,
-  "question": "The average marks obtained by 40 students of a class is 86. If the 5 highest marks are removed, then the average reduces by 1 mark. The average marks of top 5 students is\n(A) 92\n(B) 93\n) 95",
-  "options": {},
-  "answer": null,
+  "question": "The average marks obtained by 40 students of a class is 86. If the 5 highest marks are removed, then the average reduces by 1 mark. The average marks of top 5 students is",
+  "options": {
+   "A": "92",
+   "B": "93",
+   "C": "95",
+   "D": "96"
+  },
+  "answer": "B",
   "answer_text": null,
   "answer_note": null,
-  "answer_source": null,
+  "answer_source": "ai_answer",
   "has_visual": false,
   "text_source": "ocr",
   "page": 11,
@@ -1728,11 +1728,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-APDCL-Assistant-Manager-HR-2023-Asst-Mana-HR-GS-APDCL-07-2023/q059.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -1742,17 +1740,17 @@
   "paper": "Asst-Mana-HR-GS-APDCL-07-2023",
   "q_no": 60,
   "context": null,
-  "question": "A square of side a is placed inside a\ncircle such that the intersection of\nthe two diagonals of the square\ncoincides with the centre of the\ncircle and that each of the four\ncorners of the square touches the\ncircle from inside. The area of the\ncircle is\n$παa}$",
+  "question": "A square of side \\(a\\) is placed inside a circle such that the intersection of the two diagonals of the square coincides with the centre of the circle and that each of the four corners of the square touches the circle from inside. The area of the circle is",
   "options": {
-   "A": "$\\sqrt 2 }$ $πa^}$",
-   "B": "$πα^{}$",
-   "C": "$πa^}$",
-   "D": "$\\sqrt3 }$"
+   "A": "\\(\\frac{\\pi a^{2}}{\\sqrt{2}}\\)",
+   "B": "\\(\\frac{\\pi a^{2}}{2}\\)",
+   "C": "\\(\\frac{\\pi a^{2}}{3}\\)",
+   "D": "\\(\\frac{\\pi a^{2}}{\\sqrt{3}}\\)"
   },
-  "answer": null,
+  "answer": "B",
   "answer_text": null,
   "answer_note": null,
-  "answer_source": null,
+  "answer_source": "ai_answer",
   "has_visual": false,
   "text_source": "ocr",
   "page": 11,
@@ -1761,7 +1759,7 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "symbols"
+   "reocr"
   ],
   "images": [],
   "in_site": true
@@ -1831,12 +1829,17 @@
   "paper": "Asst-Mana-HR-GS-APDCL-07-2023",
   "q_no": 63,
   "context": null,
-  "question": "In a certain sequence of numbers, the average value of first 19 numbers is 20 and the average of first 20 numbers is 19. The value of the 20th number is\n(A) 0\n(B) 1\nC) 19",
-  "options": {},
-  "answer": null,
+  "question": "In a certain sequence of numbers, the average value of first 19 numbers is 20 and the average of first 20 numbers is 19. The value of the 20th number is",
+  "options": {
+   "A": "0",
+   "B": "1",
+   "C": "19",
+   "D": "20"
+  },
+  "answer": "A",
   "answer_text": null,
   "answer_note": null,
-  "answer_source": null,
+  "answer_source": "ai_answer",
   "has_visual": false,
   "text_source": "ocr",
   "page": 12,
@@ -1845,11 +1848,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-APDCL-Assistant-Manager-HR-2023-Asst-Mana-HR-GS-APDCL-07-2023/q063.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -1917,12 +1918,12 @@
   "paper": "Asst-Mana-HR-GS-APDCL-07-2023",
   "q_no": 66,
   "context": null,
-  "question": "The length of the diagonal of one face of a rectangular cube is found to be 2√2 cm. The volume of the rectangular cube is",
+  "question": "The length of the diagonal of one face of a rectangular cube is found to be \\(2\\sqrt{2}\\) cm. The volume of the rectangular cube is",
   "options": {
-   "A": "$4$\\s2}c$rt{m3}$",
-   "B": "$8$√\\sqrt3}$",
-   "C": "18 cm3",
-   "D": "8 cm³3"
+   "A": "\\(4\\sqrt{2}\\ \\text{cm}^{3}\\)",
+   "B": "\\(8\\sqrt{2}\\ \\text{cm}^{3}\\)",
+   "C": "18 cm\\(^{3}\\)",
+   "D": "8 cm\\(^{3}\\)"
   },
   "answer": "D",
   "answer_text": null,
@@ -1936,13 +1937,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "symbols",
-   "math",
-   "low_confidence"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-APDCL-Assistant-Manager-HR-2023-Asst-Mana-HR-GS-APDCL-07-2023/q066.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -2039,17 +2036,17 @@
   "paper": "Asst-Mana-HR-GS-APDCL-07-2023",
   "q_no": 70,
   "context": null,
-  "question": "1 =3,\nH x+ 1 then the value of\nx\n$3x^{2}- 4+3\nis\n$x^{2}+1$",
+  "question": "If \\(x+\\frac{1}{x}=3\\), then the value of \\(\\frac{3x^{2}-4x+3}{x^{2}-x+1}\\) is",
   "options": {
-   "A": "",
-   "B": "12",
-   "C": "",
-   "D": "1013"
+   "A": "\\(\\frac{4}{3}\\)",
+   "B": "\\(\\frac{3}{2}\\)",
+   "C": "\\(\\frac{5}{2}\\)",
+   "D": "\\(\\frac{5}{3}\\)"
   },
-  "answer": null,
+  "answer": "C",
   "answer_text": null,
   "answer_note": null,
-  "answer_source": null,
+  "answer_source": "ai_answer",
   "has_visual": false,
   "text_source": "ocr",
   "page": 13,
@@ -2058,14 +2055,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete",
-   "options_repeat",
-   "symbols",
-   "math"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-APDCL-Assistant-Manager-HR-2023-Asst-Mana-HR-GS-APDCL-07-2023/q070.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -2133,17 +2125,17 @@
   "paper": "Asst-Mana-HR-GS-APDCL-07-2023",
   "q_no": 73,
   "context": null,
-  "question": "The value of $√(243)$} \\f}+34}$ is",
+  "question": "The value of \\(\\sqrt{(243)^{\\frac{2}{5}}+8^{\\frac{5}{3}}+(343)^{\\frac{1}{3}}}\\) is",
   "options": {
-   "A": "3√sqrt4}$",
-   "B": "\\sqrt1 }$",
-   "C": "4$\\sqrt 3}$",
-   "D": "3√sqrt12 }$"
+   "A": "\\(3\\sqrt{4}\\)",
+   "B": "\\(\\sqrt{12}\\)",
+   "C": "\\(4\\sqrt{3}\\)",
+   "D": "\\(3\\sqrt{12}\\)"
   },
-  "answer": null,
+  "answer": "C",
   "answer_text": null,
   "answer_note": null,
-  "answer_source": null,
+  "answer_source": "ai_answer",
   "has_visual": false,
   "text_source": "ocr",
   "page": 13,
@@ -2152,13 +2144,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "symbols",
-   "math",
-   "low_confidence"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-APDCL-Assistant-Manager-HR-2023-Asst-Mana-HR-GS-APDCL-07-2023/q073.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -2168,10 +2156,10 @@
   "paper": "Asst-Mana-HR-GS-APDCL-07-2023",
   "q_no": 74,
   "context": null,
-  "question": "If x+y=4 and 1\n+ =4, then the\nx y\nvalue of x ³3 +y{3}$ is",
+  "question": "If \\(x+y=4\\) and \\(\\frac{1}{x}+\\frac{1}{y}=4\\), then the value of \\(x^{3}+y^{3}\\) is",
   "options": {
    "A": "52",
-   "B": "B 64",
+   "B": "64",
    "C": "4",
    "D": "25"
   },
@@ -2187,14 +2175,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "symbols",
-   "math",
-   "match_unverified"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-APDCL-Assistant-Manager-HR-2023-Asst-Mana-HR-GS-APDCL-07-2023/q074.webp",
-   "images/APSC-APDCL-Assistant-Manager-HR-2023-Asst-Mana-HR-GS-APDCL-07-2023/q074-1.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -2204,12 +2187,12 @@
   "paper": "Asst-Mana-HR-GS-APDCL-07-2023",
   "q_no": 75,
   "context": null,
-  "question": "If a= and b= then\n$\\sqrt3 -1$ $\\sqrt3 + 1$\nQ2 +ab+b^{$\nthe value of $a^{2}-ab+b2}$ is",
+  "question": "If \\(a=\\frac{\\sqrt{3}+1}{\\sqrt{3}-1}\\) and \\(b=\\frac{\\sqrt{3}-1}{\\sqrt{3}+1}\\), then the value of \\(\\frac{a^{2}+ab+b^{2}}{a^{2}-ab+b^{2}}\\) is",
   "options": {
-   "A": "13",
-   "B": "16",
-   "C": "11",
-   "D": "13"
+   "A": "\\(\\frac{15}{13}\\)",
+   "B": "\\(\\frac{16}{13}\\)",
+   "C": "\\(\\frac{11}{13}\\)",
+   "D": "\\(\\frac{12}{13}\\)"
   },
   "answer": "A",
   "answer_text": null,
@@ -2223,13 +2206,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_repeat",
-   "symbols",
-   "math"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-APDCL-Assistant-Manager-HR-2023-Asst-Mana-HR-GS-APDCL-07-2023/q075.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -2239,12 +2218,12 @@
   "paper": "Asst-Mana-HR-GS-APDCL-07-2023",
   "q_no": 76,
   "context": null,
-  "question": "Out of 30 consecutive positive\nintegers, two are chosen at random.\nFind the probability of their sum to\nbe even.",
+  "question": "Out of 30 consecutive positive integers, two are chosen at random. Find the probability of their sum to be even.",
   "options": {
-   "A": "19",
-   "B": "14",
-   "C": "29",
-   "D": "29"
+   "A": "\\(\\frac{14}{19}\\)",
+   "B": "\\(\\frac{14}{29}\\)",
+   "C": "\\(\\frac{11}{29}\\)",
+   "D": "\\(\\frac{17}{29}\\)"
   },
   "answer": "B",
   "answer_text": null,
@@ -2258,11 +2237,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_repeat"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-APDCL-Assistant-Manager-HR-2023-Asst-Mana-HR-GS-APDCL-07-2023/q076.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -2417,17 +2394,17 @@
   "paper": "Asst-Mana-HR-GS-APDCL-07-2023",
   "q_no": 82,
   "context": null,
-  "question": "If x 1 then the value of = $2x^{2}+5x+2$ 6 1 is x+ -x",
+  "question": "If \\(\\frac{x}{2x^{2}+5x+2}=\\frac{1}{6}\\), then the value of \\(\\left(x+\\frac{1}{x}\\right)\\) is",
   "options": {
-   "A": "",
-   "B": "HIN",
-   "C": "1",
+   "A": "2",
+   "B": "\\(\\frac{1}{2}\\)",
+   "C": "\\(-\\frac{1}{2}\\)",
    "D": "-2"
   },
-  "answer": null,
+  "answer": "B",
   "answer_text": null,
   "answer_note": null,
-  "answer_source": null,
+  "answer_source": "ai_answer",
   "has_visual": false,
   "text_source": "ocr",
   "page": 15,
@@ -2436,13 +2413,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete",
-   "symbols",
-   "math"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-APDCL-Assistant-Manager-HR-2023-Asst-Mana-HR-GS-APDCL-07-2023/q082.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -2626,17 +2599,17 @@
   "paper": "Asst-Mana-HR-GS-APDCL-07-2023",
   "q_no": 89,
   "context": null,
-  "question": "If + 1 1 =1, then find =1 and +\\}$ \\ Z the value of z+ x",
+  "question": "If \\(x+\\frac{1}{y}=1\\) and \\(y+\\frac{1}{z}=1\\), then find the value of \\(z+\\frac{1}{x}\\).",
   "options": {
    "A": "0",
-   "B": "",
+   "B": "1",
    "C": "2",
    "D": "4"
   },
-  "answer": null,
+  "answer": "B",
   "answer_text": null,
   "answer_note": null,
-  "answer_source": null,
+  "answer_source": "ai_answer",
   "has_visual": false,
   "text_source": "ocr",
   "page": 16,
@@ -2645,13 +2618,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete",
-   "symbols",
-   "math"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-APDCL-Assistant-Manager-HR-2023-Asst-Mana-HR-GS-APDCL-07-2023/q089.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -2719,12 +2688,17 @@
   "paper": "Asst-Mana-HR-GS-APDCL-07-2023",
   "q_no": 92,
   "context": null,
-  "question": "If a+b+c=2s, then the value of $(s-a){2}+(s- b){2}+(s$}-c){2}$will be$ $A) $^{2}+a^{2}+b{2}+^{22$\nB)aα^{2}+b{2}+^{2$2$ $C) $^{2}-α^{2} b{2-^{22$\n(D)4 $s{2}α{2}b{2c{2$",
-  "options": {},
-  "answer": null,
+  "question": "If \\(a+b+c=2s\\), then the value of \\((s-a)^{2}+(s-b)^{2}+(s-c)^{2}\\) will be",
+  "options": {
+   "A": "\\(s^{2}+a^{2}+b^{2}+c^{2}\\)",
+   "B": "\\(a^{2}+b^{2}+c^{2}-s^{2}\\)",
+   "C": "\\(s^{2}-a^{2}-b^{2}-c^{2}\\)",
+   "D": "\\(4s^{2}-a^{2}-b^{2}-c^{2}\\)"
+  },
+  "answer": "B",
   "answer_text": null,
   "answer_note": null,
-  "answer_source": null,
+  "answer_source": "ai_answer",
   "has_visual": false,
   "text_source": "ocr",
   "page": 16,
@@ -2733,13 +2707,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete",
-   "symbols",
-   "math"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-APDCL-Assistant-Manager-HR-2023-Asst-Mana-HR-GS-APDCL-07-2023/q092.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -2865,17 +2835,17 @@
   "paper": "Asst-Mana-HR-GS-APDCL-07-2023",
   "q_no": 97,
   "context": null,
-  "question": "If 32x-y = 3x+y =3√s3, then the value of 3x-ywill be\n(A) $3√\\sqrt3}$\n(B) \\sqrt3 }$\n(C) 3√\\sqrt3}$\n(D) 1 $\\sqrt3 }$ a uniform speed of 20 m per second crosses a bridge of length 1 km. If the head of the train enters the bridge at 13: 15 hours, then the time at which the tail exits the bridge is\n(A) 13 hours 16 minutes 50 seconds\n(B)13 hours 15 minutes 55 seconds ()13 hours 16 minutes 55 seconds\n(D)13 hours 15 minutes 50 seconds\n99. 2 men can complete a piece of work in 6 days. 2 women can complete the same piece of work in 9 days, whereas 3 children can complete the same piece of work in 8 days. 3 women and 4 children worked together for 1 day. If only men were to finish the remaining work in 1 day, how many total men would be required?\n(A) 4\n(B) 8",
+  "question": "If \\(3^{2x-y}=3^{x+y}=3\\sqrt{3}\\), then the value of \\(3^{x-y}\\) will be",
   "options": {
-   "A": "6 1oo. A bridge was to be constructed within 10 days by 15 labourers. After working for 8 days, 5 labourers left. The number of days required next by the remaining labourers to complete the work is",
-   "B": "3 days 4 days 5 days",
-   "C": "6 days Q-EES IORA",
-   "D": "AMHR/APDCL/II/23/134-D 20 F\\EOT23-230×4"
+   "A": "\\(\\frac{1}{3\\sqrt{3}}\\)",
+   "B": "\\(\\sqrt{3}\\)",
+   "C": "\\(3\\sqrt{3}\\)",
+   "D": "\\(\\frac{1}{\\sqrt{3}}\\)"
   },
-  "answer": null,
+  "answer": "B",
   "answer_text": null,
   "answer_note": null,
-  "answer_source": null,
+  "answer_source": "ai_answer",
   "has_visual": false,
   "text_source": "ocr",
   "page": 17,
@@ -2884,17 +2854,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "symbols",
-   "possibly_merged",
-   "math",
-   "low_confidence",
-   "match_unverified"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-APDCL-Assistant-Manager-HR-2023-Asst-Mana-HR-GS-APDCL-07-2023/q097.webp",
-   "images/APSC-APDCL-Assistant-Manager-HR-2023-Asst-Mana-HR-GS-APDCL-07-2023/q097-1.webp",
-   "images/APSC-APDCL-Assistant-Manager-HR-2023-Asst-Mana-HR-GS-APDCL-07-2023/q097-2.webp"
-  ],
+  "images": [],
   "in_site": true
  }
 ]

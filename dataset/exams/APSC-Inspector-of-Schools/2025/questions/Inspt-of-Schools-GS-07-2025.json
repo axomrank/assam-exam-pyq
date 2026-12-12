@@ -979,8 +979,13 @@
   "paper": "Inspt-of-Schools-GS-07-2025",
   "q_no": 34,
   "context": null,
-  "question": "Which of the following is the correct descending order of categories of workers with respect to their percentage of the workforce in India? I. Self-employed I. Regular salaried employees III. Casual wage labourers\nSelect the correct answer using the\ncodes given below. IIIII IIII—II II-IIII II-IIII",
-  "options": {},
+  "question": "Which of the following is the correct descending order of categories of workers with respect to their percentage of the workforce in India?\nI. Self-employed\nII. Regular salaried employees\nIII. Casual wage labourers\nSelect the correct answer using the codes given below.",
+  "options": {
+   "A": "I—II—III",
+   "B": "I—III—II",
+   "C": "II—III—I",
+   "D": "II—I—III"
+  },
   "answer": "B",
   "answer_text": null,
   "answer_note": null,
@@ -993,11 +998,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-Inspector-of-Schools-2025-Inspt-of-Schools-GS-07-2025/q034.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {

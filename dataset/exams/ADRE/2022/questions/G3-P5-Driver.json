@@ -211,8 +211,8 @@
   "context": null,
   "question": "An adult human being has a normal body temperature in the range of",
   "options": {
-   "A": "36·1 °F – 37·2 °F",
-   "B": "36·1 °C – 37·1 °C",
+   "A": "36.1 °F – 37.2 °F",
+   "B": "36.1 °C – 37.1 °C",
    "C": "97 °C – 99 °C",
    "D": "48 °F – 51 °F"
   },
@@ -228,11 +228,9 @@
   "topic": "Health & Medicine",
   "subtopic": "Human body",
   "flags": [
-   "needs_review"
+   "reocr"
   ],
-  "images": [
-   "images/ADRE-2022-G3-P5-Driver/q008.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -1228,11 +1226,11 @@
   "paper": "G3-P5-Driver",
   "q_no": 43,
   "context": null,
-  "question": "In the equation x² – 2x + 1 = 0, the value of x³ – is :\nx³",
+  "question": "In the equation \\(x^{2}-2x+1=0\\), the value of \\(x^{3}-\\frac{1}{x^{3}}\\) is :",
   "options": {
    "A": "0",
    "B": "1",
-   "C": "–1",
+   "C": "-1",
    "D": "2"
   },
   "answer": "A",
@@ -1247,11 +1245,9 @@
   "topic": "Algebra",
   "subtopic": "Algebraic identities",
   "flags": [
-   "math"
+   "reocr"
   ],
-  "images": [
-   "images/ADRE-2022-G3-P5-Driver/q043.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -1553,12 +1549,12 @@
   "paper": "G3-P5-Driver",
   "q_no": 54,
   "context": null,
-  "question": "––\n0.23 is equivalent to the fraction\n23\t23",
+  "question": "\\(0.\\overline{23}\\) is equivalent to the fraction",
   "options": {
-   "A": "99 23",
-   "B": "990 23",
-   "C": "999",
-   "D": "90"
+   "A": "\\(\\frac{23}{99}\\)",
+   "B": "\\(\\frac{23}{990}\\)",
+   "C": "\\(\\frac{23}{999}\\)",
+   "D": "\\(\\frac{23}{90}\\)"
   },
   "answer": "A",
   "answer_text": null,
@@ -1571,10 +1567,10 @@
   "subject": "Mathematics",
   "topic": "Number System",
   "subtopic": "Recurring decimals",
-  "flags": [],
-  "images": [
-   "images/ADRE-2022-G3-P5-Driver/q054.webp"
+  "flags": [
+   "reocr"
   ],
+  "images": [],
   "in_site": true
  },
  {
@@ -1613,12 +1609,12 @@
   "paper": "G3-P5-Driver",
   "q_no": 56,
   "context": null,
-  "question": "The angle 54° when converted to radians, is\nπ\t3π",
+  "question": "The angle 54° when converted to radians, is",
   "options": {
-   "A": "10 7π",
-   "B": "10 9π",
-   "C": "10",
-   "D": "10"
+   "A": "\\(\\frac{\\pi}{10}\\)",
+   "B": "\\(\\frac{3\\pi}{10}\\)",
+   "C": "\\(\\frac{7\\pi}{10}\\)",
+   "D": "\\(\\frac{9\\pi}{10}\\)"
   },
   "answer": "B",
   "answer_text": null,
@@ -1632,12 +1628,9 @@
   "topic": "Trigonometry",
   "subtopic": "Radian measure",
   "flags": [
-   "options_repeat",
-   "needs_review"
+   "reocr"
   ],
-  "images": [
-   "images/ADRE-2022-G3-P5-Driver/q056.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -1647,7 +1640,7 @@
   "paper": "G3-P5-Driver",
   "q_no": 57,
   "context": null,
-  "question": "2.5\nThe decimal representation of is :",
+  "question": "The decimal representation of \\(\\frac{2.5}{50}\\) is :",
   "options": {
    "A": "0.5",
    "B": "0.25",
@@ -1665,11 +1658,10 @@
   "subject": "Mathematics",
   "topic": "Number System",
   "subtopic": "Square roots",
-  "flags": [],
-  "images": [
-   "images/ADRE-2022-G3-P5-Driver/q057.webp",
-   "images/ADRE-2022-G3-P5-Driver/q057-1.webp"
+  "flags": [
+   "reocr"
   ],
+  "images": [],
   "in_site": true
  },
  {
@@ -1679,7 +1671,7 @@
   "paper": "G3-P5-Driver",
   "q_no": 58,
   "context": null,
-  "question": "x\t162\nFind the value of x if\t=\n128 x",
+  "question": "Find the value of \\(x\\) if \\(\\frac{x}{\\sqrt{128}}=\\frac{\\sqrt{162}}{x}\\)",
   "options": {
    "A": "12",
    "B": "14",
@@ -1698,11 +1690,9 @@
   "topic": "Arithmetic",
   "subtopic": "Ratio and proportion",
   "flags": [
-   "math"
+   "reocr"
   ],
-  "images": [
-   "images/ADRE-2022-G3-P5-Driver/q058.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {

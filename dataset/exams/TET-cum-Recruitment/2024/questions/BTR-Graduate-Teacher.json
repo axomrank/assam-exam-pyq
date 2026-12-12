@@ -97,12 +97,12 @@
   "paper": "BTR-Graduate-Teacher",
   "q_no": 4,
   "context": null,
-  "question": "(Baking soda) Baking soda is also known as F COTU\n(A) Sodium Bicarbonate",
+  "question": "Baking soda is also known as '_'_.",
   "options": {
-   "A": "P Calcium Bicarbonate",
-   "B": "Carbon Monoxide",
-   "C": "Bromide $H$5",
-   "D": "FRESHERS NOW"
+   "A": "Sodium Bicarbonate",
+   "B": "Calcium Bicarbonate",
+   "C": "Carbon Monoxide",
+   "D": "Bromide"
   },
   "answer": "A",
   "answer_text": null,
@@ -116,7 +116,7 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "symbols"
+   "reocr"
   ],
   "images": [],
   "in_site": true
@@ -159,10 +159,10 @@
   "context": null,
   "question": "Which metal is used for the generation of nuclear power?",
   "options": {
-   "A": "T * A 33?",
-   "B": "Thorium",
-   "C": ". Uranium",
-   "D": "Water $\\frac{{ }$ Fossils (WHch) $la"
+   "A": "Thorium",
+   "B": "Uranium",
+   "C": "Water",
+   "D": "Fossils"
   },
   "answer": "C",
   "answer_text": null,
@@ -176,7 +176,7 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "symbols"
+   "reocr"
   ],
   "images": [],
   "in_site": true
@@ -284,10 +284,10 @@
   "context": null,
   "question": "Which element is the highest conductor of electricity?",
   "options": {
-   "A": "0 ?",
-   "B": "Gold",
-   "C": "Copper UR Steel $R4",
-   "D": "Silver the"
+   "A": "Gold",
+   "B": "Copper",
+   "C": "Steel",
+   "D": "Silver"
   },
   "answer": "D",
   "answer_text": null,
@@ -301,7 +301,7 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "symbols"
+   "reocr"
   ],
   "images": [],
   "in_site": true
@@ -373,11 +373,11 @@
   "paper": "BTR-Graduate-Teacher",
   "q_no": 13,
   "context": null,
-  "question": "What type of ecosystem does Raimona National Park primarily feature?\nR\tE\tO?",
+  "question": "What type of ecosystem does Raimona National Park primarily feature?",
   "options": {
-   "A": "Desert $",
+   "A": "Desert",
    "B": "Grasslands and wetlands",
-   "C": "Semi-evergreen forests' R T",
+   "C": "Semi-evergreen forests",
    "D": "Mountainous terrain"
   },
   "answer": "B",
@@ -392,7 +392,7 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "symbols"
+   "reocr"
   ],
   "images": [],
   "in_site": true
@@ -892,12 +892,12 @@
   "paper": "BTR-Graduate-Teacher",
   "q_no": 32,
   "context": null,
-  "question": "What are the maidams located in Charaideo? ER GS?\n(AY Temples HFR4R\n(B) Royal burial vaults\n(C) Forts $\n(D) Amphitheatres What feature s uniqu o the medieval tanks surrounding Sivaagar?\n(v) They are all underground I p ch UIGRAN -C\n(B) They maintain water levels during dry seasons b They are exclusively for agricultural use 0 0",
+  "question": "What are the maidams located in Charaideo?",
   "options": {
-   "A": "They are built only of stones CRAIA FICIA FETY P EQI What does the Da-Parbatia Temple feature?",
-   "B": "-4 A historical museum The oldest specimen of sculptural art in Assam",
-   "C": "A burial site Ws Ibcha",
-   "D": "A traditional marketplace"
+   "A": "Temples",
+   "B": "Royal burial vaults",
+   "C": "Forts",
+   "D": "Amphitheatres"
   },
   "answer": "B",
   "answer_text": null,
@@ -911,7 +911,7 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "symbols"
+   "reocr"
   ],
   "images": [],
   "in_site": true
@@ -1168,12 +1168,12 @@
   "paper": "BTR-Graduate-Teacher",
   "q_no": 45,
   "context": null,
-  "question": "What is the primary focus of the Assam State Museum? W GT R WI?\n(A). Modern art\n(B) Natural history PPTRIR GIREF\nCultural heritage of Assam CRH ERR E\n(D) International art HCTISTRRY",
+  "question": "What is the primary focus of the Assam State Museum?",
   "options": {
-   "A": "What festival is celebrated in Assam to honor the harvesting o crops?",
-   "B": "M K L M",
-   "C": "v) Bihu $F\\qt}$",
-   "D": "Pongal Wlth LS Lohri $ Onam"
+   "A": "Modern art",
+   "B": "Natural history",
+   "C": "Cultural heritage of Assam",
+   "D": "International art"
   },
   "answer": "C",
   "answer_text": null,
@@ -1187,7 +1187,7 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "symbols"
+   "reocr"
   ],
   "images": [],
   "in_site": true
@@ -2449,12 +2449,17 @@
   "paper": "BTR-Graduate-Teacher",
   "q_no": 91,
   "context": null,
-  "question": "Plato argued that are fit to rule. Educationists and philosophers\nL\nB. Only educationists\nC. Only philosophers HRFRARIC\nD. Only psychologists LDKL",
-  "options": {},
-  "answer": null,
+  "question": "Plato argued that '_'___ are fit to rule.",
+  "options": {
+   "A": "Educationists and philosophers",
+   "B": "Only educationists",
+   "C": "Only philosophers",
+   "D": "Only psychologists"
+  },
+  "answer": "C",
   "answer_text": null,
   "answer_note": null,
-  "answer_source": null,
+  "answer_source": "ai_answer",
   "has_visual": false,
   "text_source": "ocr",
   "page": 23,
@@ -2463,11 +2468,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete"
+   "reocr"
   ],
-  "images": [
-   "images/TET-cum-Recruitment-2024-BTR-Graduate-Teacher/q091.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -2477,12 +2480,12 @@
   "paper": "BTR-Graduate-Teacher",
   "q_no": 92,
   "context": null,
-  "question": "The book \"A Brief History of Time\" is written by … \"A Brief History f Time\" ..\nA. Aristotle URCC L2205\nB. John Dewey $ G Robert Sternberg\nD. Stephen Hawking\nThe branch of philosophy focuses on the nature of reality is p L",
+  "question": "The book \"A Brief History of Time\" is written by '_'_.",
   "options": {
-   "A": "Connectionism WIANIRO",
-   "B": "Epistemology",
-   "C": "Metaphysics",
-   "D": "Pedagogy"
+   "A": "Aristotle",
+   "B": "John Dewey",
+   "C": "Robert Sternberg",
+   "D": "Stephen Hawking"
   },
   "answer": "D",
   "answer_text": null,
@@ -2496,7 +2499,7 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "symbols"
+   "reocr"
   ],
   "images": [],
   "in_site": true
@@ -2600,12 +2603,12 @@
   "paper": "BTR-Graduate-Teacher",
   "q_no": 98,
   "context": null,
-  "question": "The advocators of philosophy of Pragmatism believe that reality is U2 AT T G F P ..\nA. Imagination HCR $\nB. Stagnant H2$\nC Constantly changing\nD. Related to mind",
+  "question": "The advocators of philosophy of Pragmatism believe that reality is '_'_.",
   "options": {
-   "A": "Aristotle uRecc L2",
-   "B": "Plato ,2",
-   "C": "Robert Sternberg",
-   "D": "Edward Thorndike"
+   "A": "Imagination",
+   "B": "Stagnant",
+   "C": "Constantly changing",
+   "D": "Related to mind"
   },
   "answer": "C",
   "answer_text": null,
@@ -2619,7 +2622,7 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "symbols"
+   "reocr"
   ],
   "images": [],
   "in_site": true
@@ -2694,12 +2697,12 @@
   "paper": "BTR-Graduate-Teacher",
   "q_no": 102,
   "context": null,
-  "question": "The study of the physical, social and mental aspects of aging is called .I EA A331\nA. Esthetics Genetics\nGerontology\nD. Clinical psychology\nI 10. LOR DEY N D EG KED",
+  "question": "The study of the physical, social and mental aspects of aging is called '_'_.",
   "options": {
-   "A": "Increases",
-   "B": "Decreases Lhlltbe $(",
-   "C": "Stays constant",
-   "D": "Remains unaffected"
+   "A": "Esthetics",
+   "B": "Genetics",
+   "C": "Gerontology",
+   "D": "Clinical psychology"
   },
   "answer": "C",
   "answer_text": null,
@@ -2713,7 +2716,7 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "symbols"
+   "reocr"
   ],
   "images": [],
   "in_site": true
@@ -2725,7 +2728,7 @@
   "paper": "BTR-Graduate-Teacher",
   "q_no": 104,
   "context": null,
-  "question": "The brain as people get older. D LKED",
+  "question": "The brain '_'___ as people get older.",
   "options": {
    "A": "Shrinks",
    "B": "Expands",
@@ -2744,11 +2747,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "low_confidence"
+   "reocr"
   ],
-  "images": [
-   "images/TET-cum-Recruitment-2024-BTR-Graduate-Teacher/q104.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -3158,12 +3159,12 @@
   "paper": "BTR-Graduate-Teacher",
   "q_no": 121,
   "context": null,
-  "question": "According to Socrates, physical objects and events are of their ideal form. HPH IO H 3R GTT G.... GHER I .\nA. Shadows HRRE\nB. Images H6R\n.C. Parts $2-$\nSigns $\\ra}$ $f\\fra}$ 122.According to the theory of forms, the material world is a/an of the real world. HEROR.",
+  "question": "According to Socrates, physical objects and events are '_'_ of their ideal form.",
   "options": {
-   "A": "Shadow",
-   "B": "Image H6",
-   "C": "Part $2$",
-   "D": "Sign ra}$ f6\\ra}$"
+   "A": "Shadows",
+   "B": "Images",
+   "C": "Parts",
+   "D": "Signs"
   },
   "answer": "A",
   "answer_text": null,
@@ -3177,7 +3178,7 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "symbols"
+   "reocr"
   ],
   "images": [],
   "in_site": true
@@ -3554,11 +3555,11 @@
   "paper": "BTR-Graduate-Teacher",
   "q_no": 136,
   "context": null,
-  "question": "The the stimulus-response bond (S-R bond), the better a person has learned the lesson. (puoq -S)I-h E R",
+  "question": "The '_'___ the stimulus-response bond (S-R bond), the better a person has learned the lesson.",
   "options": {
-   "A": "- (-bo) 2, R F 4",
-   "B": "X Stable H22 $",
-   "C": "Unstable H22 Stronger",
+   "A": "Stable",
+   "B": "Unstable",
+   "C": "Stronger",
    "D": "Weaker"
   },
   "answer": "C",
@@ -3573,9 +3574,7 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "symbols",
-   "low_confidence",
-   "image_dropped_checked"
+   "reocr"
   ],
   "images": [],
   "in_site": true

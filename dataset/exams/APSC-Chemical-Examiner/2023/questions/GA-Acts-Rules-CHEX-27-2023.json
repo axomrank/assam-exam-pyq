@@ -2469,11 +2469,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "match_unverified"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-Chemical-Examiner-2023-GA-Acts-Rules-CHEX-27-2023/q086.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -2864,12 +2862,12 @@
   "paper": "GA-Acts-Rules-CHEX-27-2023",
   "q_no": 100,
   "context": null,
-  "question": "It is not necessary to follow the\ndetailed procedure of DP, if the DA\nfinds at the beginning that it shall\nbe adequate to impose a particular\nlight penalty on a Government\nservant. The penalty is",
+  "question": "It is not necessary to follow the detailed procedure of DP, if the DA finds at the beginning that it shall be adequate to impose a particular light penalty on a Government servant. The penalty is",
   "options": {
    "A": "withholding of increments",
    "B": "recovery of financial loss caused by negligence, etc.",
    "C": "censure",
-   "D": "None of the above *"
+   "D": "None of the above"
   },
   "answer": "C",
   "answer_text": null,
@@ -2883,12 +2881,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "match_unverified"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-Chemical-Examiner-2023-GA-Acts-Rules-CHEX-27-2023/q100.webp",
-   "images/APSC-Chemical-Examiner-2023-GA-Acts-Rules-CHEX-27-2023/q100-1.webp"
-  ],
+  "images": [],
   "in_site": true
  }
 ]

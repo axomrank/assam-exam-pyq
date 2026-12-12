@@ -6,12 +6,17 @@
   "paper": "Paper-English",
   "q_no": 1,
   "context": null,
-  "question": "What will be the percentage of increase in salary from Rs. 4,000/- to Rs. 4,600?\na)20% : 15% 25% 23%",
-  "options": {},
-  "answer": null,
+  "question": "What will be the percentage of increase in salary from Rs. 4,000/- to Rs. 4,600?",
+  "options": {
+   "A": "20%",
+   "B": "15%",
+   "C": "25%",
+   "D": "23%"
+  },
+  "answer": "B",
   "answer_text": null,
   "answer_note": null,
-  "answer_source": null,
+  "answer_source": "ai_answer",
   "has_visual": false,
   "text_source": "ocr",
   "page": 2,
@@ -20,11 +25,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete"
+   "reocr"
   ],
-  "images": [
-   "images/PNRD-2020-Paper-English/q001.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -92,12 +95,12 @@
   "paper": "Paper-English",
   "q_no": 8,
   "context": null,
-  "question": "A scooter is sold for Rs. 18000/- at a profit of 20%. The cost price of the scooter is -aRs. 15,000/- Rs 14,000/- Rs.16,000/- Rs.15,500/- A and B can do a work in 12 days and 24 days respectively. They worked together for 4 days, but after 4 days B left. How long will it be taken by A to complete the remaining work? 8 days 5 days c6 days 7 days. . The simple interest on Rs. 12000/- for 31½ years at an interest of 8% per annum is -aRs.3360/- Rs.3630/- Rs.6330/- Rs.3680/-",
+  "question": "A scooter is sold for Rs. 18000/- at a profit of 20%. The cost price of the scooter is -",
   "options": {
-   "A": "PI select the correct synonyms (for",
-   "B": "Question No. 11- 15 ) 8C",
-   "C": "1.SEVERE aAcute Dangerous 16 Bad Flexible 8",
-   "D": "INSURGENCY Rebellion Debacle 2 Violation Controversy"
+   "A": "Rs. 15,000/-",
+   "B": "Rs 14,000/-",
+   "C": "Rs. 16,000/-",
+   "D": "Rs. 15,500/-"
   },
   "answer": "C",
   "answer_text": null,
@@ -111,11 +114,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "match_unverified"
+   "reocr"
   ],
-  "images": [
-   "images/PNRD-2020-Paper-English/q008.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -977,12 +978,12 @@
   "paper": "Paper-English",
   "q_no": 82,
   "context": null,
-  "question": "Which one of the following is not a computer language? BASIC ) COBOL\nB)LOTUS : ) FORTRAN All formula in Excel starts with\na) % : b)+ $= d)- . The file extension used for Microsoft Power Point slide-show files is\na).exe : by.ppt ).pot .pos",
+  "question": "Which one of the following is not a computer language ?",
   "options": {
-   "A": "BIOS stand for Basic Input Output System b) Base Input Output System c) Broad Information Output System d) Basic Information Operating System.",
-   "B": "Which Scientist wrote a book called \"A Brief History of Time\"? Stephen Hawking b) Edward Jenner J.L Baird Pasteur.",
-   "C": "The Nobel Prize is not given in the field of a) Literature ) Economics Chemistry Mathematics.",
-   "D": "Which of the following is a bio-degradable waste? aAluminium cans ) Plastics Kitchen waste gYD.D.T."
+   "A": "BASIC",
+   "B": "COBOL",
+   "C": "LOTUS",
+   "D": "FORTRAN"
   },
   "answer": "C",
   "answer_text": null,
@@ -996,8 +997,7 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "symbols",
-   "math"
+   "reocr"
   ],
   "images": [],
   "in_site": true

@@ -2897,12 +2897,12 @@
   "paper": "GS-JE-PHE-29-2023",
   "q_no": 100,
   "context": null,
-  "question": "A man buys apples at a certain price\nper dozen and sells them at 8 times\nthat price per hundred. What\npercentage does he gain or loose?",
+  "question": "A man buys apples at a certain price per dozen and sells them at 8 times that price per hundred. What percentage does he gain or loose?",
   "options": {
    "A": "4% profit",
    "B": "6% profit",
    "C": "4% loss",
-   "D": "6% loss SEAL * JE/PHE/GS/I/24/45-A 16 24T—2625×4"
+   "D": "6% loss"
   },
   "answer": "C",
   "answer_text": null,
@@ -2916,12 +2916,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "match_unverified"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-JE-PHE-2023-GS-JE-PHE-29-2023/q100.webp",
-   "images/APSC-JE-PHE-2023-GS-JE-PHE-29-2023/q100-1.webp"
-  ],
+  "images": [],
   "in_site": true
  }
 ]

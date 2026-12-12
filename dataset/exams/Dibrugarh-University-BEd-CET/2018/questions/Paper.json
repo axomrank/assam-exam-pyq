@@ -269,17 +269,17 @@
   "paper": "Paper",
   "q_no": 10,
   "context": null,
-  "question": "The value of √5+√11+√19+√29+$√\\q is\nε(10\n(B) 5",
+  "question": "The value of \\(\\sqrt{5+\\sqrt{11+\\sqrt{19+\\sqrt{29+\\sqrt{49}}}}}\\) is",
   "options": {
-   "A": "7",
-   "B": "9",
-   "C": "BEd CET 2018/C",
-   "D": "ooe Play"
+   "A": "3",
+   "B": "5",
+   "C": "7",
+   "D": "9"
   },
-  "answer": null,
+  "answer": "A",
   "answer_text": null,
   "answer_note": null,
-  "answer_source": null,
+  "answer_source": "ai_answer",
   "has_visual": false,
   "text_source": "ocr",
   "page": 4,
@@ -288,13 +288,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "symbols",
-   "math",
-   "low_confidence"
+   "reocr"
   ],
-  "images": [
-   "images/Dibrugarh-University-BEd-CET-2018-Paper/q010.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -1093,12 +1089,12 @@
   "paper": "Paper",
   "q_no": 46,
   "context": null,
-  "question": "Arithmetic meanof nobservations is m. If two observations 0 (zero) and m are added, then new mean will be—\n(A) m",
+  "question": "Arithmetic mean of n observations is m. If two observations 0 (zero) and m are added, then new mean will be '_'_.",
   "options": {
-   "A": "m n_+1 nm",
-   "B": "$n_ +1$ (n+1)m",
-   "C": "n+2",
-   "D": "LheeppV"
+   "A": "m",
+   "B": "\\(\\frac{m}{n+1}\\)",
+   "C": "\\(\\frac{nm}{n+1}\\)",
+   "D": "\\(\\frac{(n+1)m}{n+2}\\)"
   },
   "answer": "C",
   "answer_text": null,
@@ -1112,7 +1108,7 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "symbols"
+   "reocr"
   ],
   "images": [],
   "in_site": true

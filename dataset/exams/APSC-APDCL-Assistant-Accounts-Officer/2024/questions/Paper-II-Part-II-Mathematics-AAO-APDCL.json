@@ -37,12 +37,12 @@
   "paper": "Paper-II-Part-II-Mathematics-AAO-APDCL",
   "q_no": 2,
   "context": null,
-  "question": "If the ratio of z-i is purely z-1 imaginary, where z is any complex number, then z lies on a circle whose centre is the point",
+  "question": "If the ratio of \\(\\frac{z-i}{z-1}\\) is purely imaginary, where z is any complex number, then z lies on a circle whose centre is the point",
   "options": {
-   "A": "1 +i 1 12 $\\sqrt2 }$",
-   "B": "1 1 2 $\\sqrt2}$",
-   "C": "?+ 2",
-   "D": "I2 1|"
+   "A": "\\(\\frac{1}{2}+i\\frac{1}{\\sqrt{2}}\\)",
+   "B": "\\(\\frac{1}{2}-i\\frac{1}{\\sqrt{2}}\\)",
+   "C": "\\(\\frac{1}{2}+i\\frac{1}{2}\\)",
+   "D": "\\(\\frac{1}{2}-i\\frac{1}{4}\\)"
   },
   "answer": "C",
   "answer_text": null,
@@ -56,7 +56,7 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "symbols"
+   "reocr"
   ],
   "images": [],
   "in_site": true
@@ -68,11 +68,11 @@
   "paper": "Paper-II-Part-II-Mathematics-AAO-APDCL",
   "q_no": 3,
   "context": null,
-  "question": "The roots of the equation $x 3-3x^{2+kx+3=0 arein AP. Then the value of k is",
+  "question": "The roots of the equation \\(x^{3}-3x^{2}+kx+3=0\\) are in AP. Then the value of \\(k\\) is",
   "options": {
    "A": "1",
    "B": "2",
-   "C": "- 2",
+   "C": "-2",
    "D": "-1"
   },
   "answer": "D",
@@ -87,8 +87,7 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "symbols",
-   "math"
+   "reocr"
   ],
   "images": [],
   "in_site": true
@@ -194,12 +193,12 @@
   "paper": "Paper-II-Part-II-Mathematics-AAO-APDCL",
   "q_no": 7,
   "context": null,
-  "question": "If P, Q, R, Sare (1, 2, 5), (- 2, 1, 3),",
+  "question": "If \\(P\\), \\(Q\\), \\(R\\), \\(S\\) are \\((1,2,5)\\), \\((-2,1,3)\\), \\((4,4,2)\\), \\((2,1,-4)\\) respectively, then the projection of \\(PQ\\) on \\(RS\\) is",
   "options": {
-   "A": ",4,2),(2,1,-4) respectively, then the projection of PQ on RS is",
-   "B": "2/7",
-   "C": "\\sqrt5/",
-   "D": "3 JOC[ P.T.O."
+   "A": "\\(\\frac{2}{7}\\)",
+   "B": "\\(\\frac{\\sqrt{5}}{3}\\)",
+   "C": "3",
+   "D": "27"
   },
   "answer": "C",
   "answer_text": null,
@@ -213,12 +212,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "symbols",
-   "match_unverified"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-APDCL-Assistant-Accounts-Officer-2024-Paper-II-Part-II-Mathematics-AAO-APDCL/q007.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -228,12 +224,12 @@
   "paper": "Paper-II-Part-II-Mathematics-AAO-APDCL",
   "q_no": 8,
   "context": null,
-  "question": "Let the vectors a and b be such that |à|= 3 and |b|= $\\sqr2 }$ Then ax b is a unit vector if the angle between a and b is",
+  "question": "Let the vectors \\(\\vec{a}\\) and \\(\\vec{b}\\) be such that \\(|\\vec{a}|=3\\) and \\(|\\vec{b}|=\\frac{\\sqrt{2}}{3}\\). Then \\(\\vec{a}\\times\\vec{b}\\) is a unit vector if the angle between \\(\\vec{a}\\) and \\(\\vec{b}\\) is",
   "options": {
-   "A": "π/6",
-   "B": "π/4",
-   "C": "π/3",
-   "D": "π/2"
+   "A": "\\(\\frac{\\pi}{6}\\)",
+   "B": "\\(\\frac{\\pi}{4}\\)",
+   "C": "\\(\\frac{\\pi}{3}\\)",
+   "D": "\\(\\frac{\\pi}{2}\\)"
   },
   "answer": "B",
   "answer_text": null,
@@ -247,8 +243,7 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "symbols",
-   "math"
+   "reocr"
   ],
   "images": [],
   "in_site": true
@@ -289,7 +284,7 @@
   "paper": "Paper-II-Part-II-Mathematics-AAO-APDCL",
   "q_no": 10,
   "context": null,
-  "question": "The angle between the lines $x^{2}+xy-6y^{2}= 0 is",
+  "question": "The angle between the lines \\(x^{2}+xy-6y^{2}=0\\) is",
   "options": {
    "A": "75°",
    "B": "120°",
@@ -308,8 +303,7 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "symbols",
-   "math"
+   "reocr"
   ],
   "images": [],
   "in_site": true
@@ -415,12 +409,12 @@
   "paper": "Paper-II-Part-II-Mathematics-AAO-APDCL",
   "q_no": 15,
   "context": null,
-  "question": "If a and b are real numbers, then the value of sin {i log ( (a-ib a+ib is",
+  "question": "If \\(a\\) and \\(b\\) are real numbers, then the value of \\(\\sin\\left\\{i\\log\\left(\\frac{a-ib}{a+ib}\\right)\\right\\}\\) is",
   "options": {
-   "A": "$ab/(a^{2}+b^{2)}$",
-   "B": "2ab/(a{2 +b{2)",
-   "C": "ab/(a^{2}-b^{2}$",
-   "D": "2ab/(a^{2-b^{2)"
+   "A": "\\(\\frac{ab}{a^{2}+b^{2}}\\)",
+   "B": "\\(\\frac{2ab}{a^{2}+b^{2}}\\)",
+   "C": "\\(\\frac{ab}{a^{2}-b^{2}}\\)",
+   "D": "\\(\\frac{2ab}{a^{2}-b^{2}}\\)"
   },
   "answer": "B",
   "answer_text": null,
@@ -434,9 +428,7 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "symbols",
-   "low_confidence",
-   "image_dropped_checked"
+   "reocr"
   ],
   "images": [],
   "in_site": true
@@ -480,11 +472,11 @@
   "paper": "Paper-II-Part-II-Mathematics-AAO-APDCL",
   "q_no": 17,
   "context": null,
-  "question": "If 1+i is a root of the equation x4 +x{2-2x+6= 0, then find the other roots.",
+  "question": "If \\(1+i\\) is a root of the equation \\(x^{4}+x^{2}-2x+6=0\\), then find the other roots.",
   "options": {
-   "A": "1-i-1 ±i√\\sq2}$",
-   "B": "1-i,1±i√\\sq2$",
-   "C": "1-i, ±i√\\sqr2$",
+   "A": "\\(1-i,\\ -1\\pm i\\sqrt{2}\\)",
+   "B": "\\(1-i,\\ 1\\pm i\\sqrt{2}\\)",
+   "C": "\\(1-i,\\ \\pm i\\sqrt{2}\\)",
    "D": "None of the above"
   },
   "answer": "A",
@@ -499,13 +491,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "symbols",
-   "math",
-   "low_confidence"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-APDCL-Assistant-Accounts-Officer-2024-Paper-II-Part-II-Mathematics-AAO-APDCL/q017.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -793,11 +781,11 @@
   "paper": "Paper-II-Part-II-Mathematics-AAO-APDCL",
   "q_no": 27,
   "context": null,
-  "question": "The characteristic polynomial for the matrix 1 1 0 0 -1 -1 0 0 A= -2 -2 2 0 -1 0\nis",
+  "question": "The characteristic polynomial for the matrix \\(A=\\begin{pmatrix}1&1&0&0\\\\-1&-1&0&0\\\\-2&-2&2&0\\\\1&1&-1&0\\end{pmatrix}\\) is",
   "options": {
-   "A": "$A)$x^{2(x}+1)+1}2}$",
-   "B": "(x-1)2(x} +1)}$",
-   "C": "$x^{2(x112}$",
+   "A": "\\(x^{2}(x+1)^{2}\\)",
+   "B": "\\((x-1)^{2}(x+1)^{2}\\)",
+   "C": "\\(x^{2}(x-1)^{2}\\)",
    "D": "None of the above"
   },
   "answer": "D",
@@ -812,10 +800,7 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "symbols",
-   "math",
-   "low_confidence",
-   "image_dropped_checked"
+   "reocr"
   ],
   "images": [],
   "in_site": true
@@ -827,12 +812,12 @@
   "paper": "Paper-II-Part-II-Mathematics-AAO-APDCL",
   "q_no": 28,
   "context": null,
-  "question": "The distance between the planes 2x+3y+5z=4 and 4x+6y+8z=12 is",
+  "question": "The distance between the planes \\(2x+3y+5z=4\\) and \\(4x+6y+8z=12\\) is",
   "options": {
-   "A": "2 unit $\\sqrt29$",
-   "B": "4 unit $\\srt26}$",
+   "A": "\\(\\frac{2}{\\sqrt{29}}\\) unit",
+   "B": "\\(\\frac{4}{\\sqrt{26}}\\) unit",
    "C": "3 units",
-   "D": "3 unit $\\sqrt3 }$"
+   "D": "\\(\\frac{3}{\\sqrt{31}}\\) unit"
   },
   "answer": null,
   "answer_text": null,
@@ -846,8 +831,7 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "symbols",
-   "math"
+   "reocr"
   ],
   "images": [],
   "in_site": true
@@ -859,12 +843,12 @@
   "paper": "Paper-II-Part-II-Mathematics-AAO-APDCL",
   "q_no": 29,
   "context": null,
-  "question": "The unit vector parallel to $a = 3 4} -2is",
+  "question": "The unit vector parallel to \\(\\vec{a}=3\\hat{i}+4\\hat{j}-2\\hat{k}\\) is",
   "options": {
-   "A": "\\sq29(3 +4-2)",
-   "B": "1 (3 +4}-2k $\\sqrt29$",
-   "C": "29(3 +4}-2)",
-   "D": "1 (3 +4-2k 1 +√\\s2 + \\s{3 +$\\sq4+. +m\\$"
+   "A": "\\(\\sqrt{29}(3\\hat{i}+4\\hat{j}-2\\hat{k})\\)",
+   "B": "\\(\\frac{1}{\\sqrt{29}}(3\\hat{i}+4\\hat{j}-2\\hat{k})\\)",
+   "C": "\\(29(3\\hat{i}+4\\hat{j}-2\\hat{k})\\)",
+   "D": "\\(\\frac{1}{29}(3\\hat{i}+4\\hat{j}-2\\hat{k})\\)"
   },
   "answer": "B",
   "answer_text": null,
@@ -878,10 +862,7 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "symbols",
-   "math",
-   "low_confidence",
-   "image_dropped_checked"
+   "reocr"
   ],
   "images": [],
   "in_site": true
@@ -1022,7 +1003,7 @@
   "paper": "Paper-II-Part-II-Mathematics-AAO-APDCL",
   "q_no": 34,
   "context": null,
-  "question": "The series ∞ 1 ∑ n_ = 2$ $n^{2log n",
+  "question": "The series \\(\\sum_{n=2}^{\\infty}\\frac{1}{n^{2}\\log n}\\)",
   "options": {
    "A": "is bounded above",
    "B": "converges",
@@ -1041,8 +1022,7 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "symbols",
-   "image_dropped_checked"
+   "reocr"
   ],
   "images": [],
   "in_site": true
@@ -1118,11 +1098,11 @@
   "paper": "Paper-II-Part-II-Mathematics-AAO-APDCL",
   "q_no": 37,
   "context": null,
-  "question": "If [x] denotes the greatest integer not greater than x, find the value of r3 [x] dx Jo",
+  "question": "If \\([x]\\) denotes the greatest integer not greater than \\(x\\), find the value of \\(\\int_{0}^{3}[x]\\,dx\\).",
   "options": {
-   "A": "9/4",
-   "B": "",
-   "C": "1/3",
+   "A": "\\(\\frac{9}{4}\\)",
+   "B": "9",
+   "C": "\\(\\frac{1}{3}\\)",
    "D": "3"
   },
   "answer": "D",
@@ -1137,11 +1117,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-APDCL-Assistant-Accounts-Officer-2024-Paper-II-Part-II-Mathematics-AAO-APDCL/q037.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -1242,12 +1220,12 @@
   "paper": "Paper-II-Part-II-Mathematics-AAO-APDCL",
   "q_no": 41,
   "context": null,
-  "question": "The integrating factor of the differential equation dy 21 $y3}$ + y= xp x is",
+  "question": "The integrating factor of the differential equation \\(\\frac{dy}{dx}+\\frac{2}{x}y=\\frac{y^{3}}{x^{3}}\\) is",
   "options": {
-   "A": "$x4$",
-   "B": "x- 4",
-   "C": "3/2",
-   "D": "-1"
+   "A": "\\(x^{4}\\)",
+   "B": "\\(x^{-4}\\)",
+   "C": "\\(x^{3/2}\\)",
+   "D": "\\(x^{-1}\\)"
   },
   "answer": "B",
   "answer_text": null,
@@ -1261,13 +1239,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "symbols",
-   "math",
-   "low_confidence"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-APDCL-Assistant-Accounts-Officer-2024-Paper-II-Part-II-Mathematics-AAO-APDCL/q041.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -1277,12 +1251,12 @@
   "paper": "Paper-II-Part-II-Mathematics-AAO-APDCL",
   "q_no": 42,
   "context": null,
-  "question": "The integrating factor of the differential equation (2xy+3x^{2y+6y^{2)dx+(x^{2}+6y^{2)dy=0 is",
+  "question": "The integrating factor of the differential equation \\((2xy+3x^{2}y+6y^{2})dx+(x^{2}+6y^{2})dy=0\\) is",
   "options": {
-   "A": "$x ^3}$",
-   "B": "y^{}$",
-   "C": "^\\$",
-   "D": "e3y"
+   "A": "\\(x^{3}\\)",
+   "B": "\\(y^{3}\\)",
+   "C": "\\(e^{3x}\\)",
+   "D": "\\(e^{3y}\\)"
   },
   "answer": "D",
   "answer_text": null,
@@ -1296,10 +1270,7 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "symbols",
-   "math",
-   "low_confidence",
-   "image_dropped_checked"
+   "reocr"
   ],
   "images": [],
   "in_site": true
@@ -1376,12 +1347,12 @@
   "paper": "Paper-II-Part-II-Mathematics-AAO-APDCL",
   "q_no": 45,
   "context": null,
-  "question": "The complementary function of the differential equation (D2 -4)y= x2 is\n(A) ce2+_2e-2x+x^2$\nB)ce2+c2e-22$\n()c1e{2x+c_2e-2x\n()$e2 +c2e-2x 1 + $x^2}$\n1_x=x$π 9 (y Then x ∂f ∂ f is equal to x ∂x $\\$ he",
+  "question": "The complementary function of the differential equation \\((D^{2}-4)y=x^{2}\\) is",
   "options": {
-   "A": "2f",
-   "B": "3f",
-   "C": "5f",
-   "D": "7f"
+   "A": "\\(c_{1}e^{2x}+c_{2}e^{-2x}+x^{2}\\)",
+   "B": "\\(c_{1}e^{2x}+c_{2}e^{-2x}-x^{2}\\)",
+   "C": "\\(c_{1}e^{2x}+c_{2}e^{-2x}\\)",
+   "D": "\\(c_{1}e^{2x}+c_{2}e^{-2x}+\\frac{1}{x^{2}}\\)"
   },
   "answer": "C",
   "answer_text": null,
@@ -1395,12 +1366,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "symbols",
-   "math"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-APDCL-Assistant-Accounts-Officer-2024-Paper-II-Part-II-Mathematics-AAO-APDCL/q045.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -1463,12 +1431,14 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "symbols",
-   "math",
+   "image_dropped_checked",
    "low_confidence",
-   "image_dropped_checked"
+   "math",
+   "symbols"
   ],
-  "images": [],
+  "images": [
+   "images/APSC-APDCL-Assistant-Accounts-Officer-2024-Paper-II-Part-II-Mathematics-AAO-APDCL/q048.webp"
+  ],
   "in_site": true
  },
  {
@@ -1478,12 +1448,12 @@
   "paper": "Paper-II-Part-II-Mathematics-AAO-APDCL",
   "q_no": 49,
   "context": null,
-  "question": "The value of E",
+  "question": "The value of \\(\\left(\\frac{\\Delta^{2}}{E}\\right)x^{3}\\) is",
   "options": {
-   "A": "$A)$4x^{2}-6x+2$",
-   "B": "6x",
-   "C": "\\s2x^{3}+9x}-3}+4",
-   "D": "^{3}+3x^{2-3x+15"
+   "A": "\\(4x^{2}-6x+2\\)",
+   "B": "\\(6x\\)",
+   "C": "\\(\\sqrt{2}x^{3}+9x^{-3}+4\\)",
+   "D": "\\(x^{3}+3x^{2}-3x+15\\)"
   },
   "answer": "B",
   "answer_text": null,
@@ -1497,9 +1467,7 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "symbols",
-   "low_confidence",
-   "image_dropped_checked"
+   "reocr"
   ],
   "images": [],
   "in_site": true
@@ -1511,8 +1479,13 @@
   "paper": "Paper-II-Part-II-Mathematics-AAO-APDCL",
   "q_no": 50,
   "context": null,
-  "question": "If u0=3,u1 =12,u2=81,u3 =200, u4 = 100 and u5 = 8, then the value of Δf{ is\n) 1362\n)755",
-  "options": {},
+  "question": "If \\(u_{0}=3\\), \\(u_{1}=12\\), \\(u_{2}=81\\), \\(u_{3}=200\\), \\(u_{4}=100\\) and \\(u_{5}=8\\), then the value of \\(\\Delta^{5}u_{0}\\) is",
+  "options": {
+   "A": "1362",
+   "B": "855",
+   "C": "755",
+   "D": "655"
+  },
   "answer": "C",
   "answer_text": null,
   "answer_note": null,
@@ -1525,13 +1498,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete",
-   "symbols",
-   "math"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-APDCL-Assistant-Accounts-Officer-2024-Paper-II-Part-II-Mathematics-AAO-APDCL/q050.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -1541,8 +1510,13 @@
   "paper": "Paper-II-Part-II-Mathematics-AAO-APDCL",
   "q_no": 51,
   "context": null,
-  "question": "A second-degree polynomial passes through (0, 1), (1, 3), (2, 7) and (3, 13). Then the polynomial is $A)$x^{2}++1B)$x^{2}+3x-2$ $(C)$x^{2}- ()$x^{2}+7x",
-  "options": {},
+  "question": "A second-degree polynomial passes through (0, 1), (1, 3), (2, 7) and (3, 13). Then the polynomial is",
+  "options": {
+   "A": "\\(x^{2}+x+1\\)",
+   "B": "\\(x^{2}+3x-2\\)",
+   "C": "\\(x^{2}-5\\)",
+   "D": "\\(x^{2}+7x\\)"
+  },
   "answer": "A",
   "answer_text": null,
   "answer_note": null,
@@ -1555,12 +1529,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete",
-   "symbols"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-APDCL-Assistant-Accounts-Officer-2024-Paper-II-Part-II-Mathematics-AAO-APDCL/q051.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -1601,12 +1572,12 @@
   "paper": "Paper-II-Part-II-Mathematics-AAO-APDCL",
   "q_no": 53,
   "context": null,
-  "question": "The reduction formula for $xn$ eaxdx, n being a positive integer, is x n-1 e ax n",
+  "question": "The reduction formula for \\(\\int x^{n}e^{ax}dx\\), \\(n\\) being a positive integer, is",
   "options": {
-   "A": "In = - I n-1 a $x_n 1}$ ax n",
-   "B": "In = + - n-1 a a e ax n",
-   "C": "In = + - I n-1 a a $xn$ e ax n",
-   "D": "In = n -1 a a"
+   "A": "\\(I_{n}=\\frac{x^{n-1}e^{ax}}{a}-\\frac{n}{a}I_{n-1}\\)",
+   "B": "\\(I_{n}=\\frac{x^{n-1}e^{ax}}{a}+\\frac{n}{a}I_{n-1}\\)",
+   "C": "\\(I_{n}=\\frac{x^{n}e^{ax}}{a}+\\frac{n}{a}I_{n-1}\\)",
+   "D": "\\(I_{n}=\\frac{x^{n}e^{ax}}{a}-\\frac{n}{a}I_{n-1}\\)"
   },
   "answer": "D",
   "answer_text": null,
@@ -1620,8 +1591,7 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "symbols",
-   "image_dropped_checked"
+   "reocr"
   ],
   "images": [],
   "in_site": true
@@ -1633,12 +1603,12 @@
   "paper": "Paper-II-Part-II-Mathematics-AAO-APDCL",
   "q_no": 54,
   "context": null,
-  "question": "The surface area of a sphere generated by the circle x2 + y2 = α2 about the x-axis is",
+  "question": "The surface area of a sphere generated by the circle \\(x^{2}+y^{2}=a^{2}\\) about the x-axis is",
   "options": {
-   "A": "$πa^{2}$",
-   "B": "4πα2",
-   "C": "2πa^2",
-   "D": "3 - 4"
+   "A": "\\(\\pi a^{2}\\)",
+   "B": "\\(4\\pi a^{2}\\)",
+   "C": "\\(2\\pi a^{2}\\)",
+   "D": "\\(\\frac{3}{4}\\pi a^{2}\\)"
   },
   "answer": "B",
   "answer_text": null,
@@ -1652,8 +1622,7 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "symbols",
-   "image_dropped_checked"
+   "reocr"
   ],
   "images": [],
   "in_site": true
@@ -1684,10 +1653,12 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "symbols",
-   "image_dropped_checked"
+   "image_dropped_checked",
+   "symbols"
   ],
-  "images": [],
+  "images": [
+   "images/APSC-APDCL-Assistant-Accounts-Officer-2024-Paper-II-Part-II-Mathematics-AAO-APDCL/q055.webp"
+  ],
   "in_site": true
  },
  {
@@ -1697,12 +1668,12 @@
   "paper": "Paper-II-Part-II-Mathematics-AAO-APDCL",
   "q_no": 56,
   "context": null,
-  "question": "The area of the region enclosed by the curves y(x^{2+2)=3x and 4y= x 2 is given by",
+  "question": "The area of the region enclosed by the curves \\(y(x^{2}+2)=3x\\) and \\(4y=x^{2}\\) is given by",
   "options": {
-   "A": "r2 $x^2}14$ dx dy =0Jy=0",
-   "B": "2 $3x/(x^{2+2) dxdy =0Jy=0",
-   "C": "f1 $3/(x^{2}+2 dxdy $x=0$y=x^{2}14",
-   "D": "r2 $3x/(x^{2+2) dx dy $=0$y=x^{2}/4"
+   "A": "\\(\\int_{x=0}^{2}\\int_{y=0}^{x^{2}/4}dx\\,dy\\)",
+   "B": "\\(\\int_{x=0}^{2}\\int_{y=0}^{3x/(x^{2}+2)}dx\\,dy\\)",
+   "C": "\\(\\int_{x=0}^{1}\\int_{y=x^{2}/4}^{3x/(x^{2}+2)}dx\\,dy\\)",
+   "D": "\\(\\int_{x=0}^{2}\\int_{y=x^{2}/4}^{3x/(x^{2}+2)}dx\\,dy\\)"
   },
   "answer": "D",
   "answer_text": null,
@@ -1716,10 +1687,7 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "symbols",
-   "math",
-   "low_confidence",
-   "image_dropped_checked"
+   "reocr"
   ],
   "images": [],
   "in_site": true
@@ -1731,12 +1699,12 @@
   "paper": "Paper-II-Part-II-Mathematics-AAO-APDCL",
   "q_no": 57,
   "context": null,
-  "question": "The value of ∫ $x^³3ydxdy over R R:{0≤x≤1,0≤y≤2} is",
+  "question": "The value of \\(\\iint_{R}x^{3}y\\,dx\\,dy\\) over \\(R:\\{0\\le x\\le 1,\\ 0\\le y\\le 2\\}\\) is",
   "options": {
-   "A": "1 14",
-   "B": "12",
-   "C": "1 8",
-   "D": "1 16"
+   "A": "\\(\\frac{1}{4}\\)",
+   "B": "\\(\\frac{1}{2}\\)",
+   "C": "\\(\\frac{1}{8}\\)",
+   "D": "\\(\\frac{1}{16}\\)"
   },
   "answer": "B",
   "answer_text": null,
@@ -1750,8 +1718,7 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "symbols",
-   "image_dropped_checked"
+   "reocr"
   ],
   "images": [],
   "in_site": true
@@ -1763,12 +1730,12 @@
   "paper": "Paper-II-Part-II-Mathematics-AAO-APDCL",
   "q_no": 58,
   "context": null,
-  "question": "The line which can be drawn from the point (2, - 1, 3) to intersect the lines x - 1 y-2 z-3 2 3 4 and x-4 y z+3 4 5 3 at right angle is",
+  "question": "The line which can be drawn from the point \\((2,-1,3)\\) to intersect the lines\n\\(\\frac{x-1}{2}=\\frac{y-2}{3}=\\frac{z-3}{4}\\)\nand\n\\(\\frac{x-4}{4}=\\frac{y}{5}=\\frac{z+3}{3}\\)\nat right angle is",
   "options": {
-   "A": "x-2 y+1 z-3 11 -10 2 x-2 y+1 z-3",
-   "B": "= 3 -4 5",
-   "C": "x-2 y+1 2-3 = 11 10 -8",
-   "D": "x y+ 1$ z-3 3 5 -7"
+   "A": "\\(\\frac{x-2}{11}=\\frac{y+1}{-10}=\\frac{z-3}{2}\\)",
+   "B": "\\(\\frac{x-2}{3}=\\frac{y+1}{-4}=\\frac{z-3}{5}\\)",
+   "C": "\\(\\frac{x-2}{11}=\\frac{y+1}{10}=\\frac{z-3}{-8}\\)",
+   "D": "\\(\\frac{x}{3}=\\frac{y+1}{5}=\\frac{z-3}{-7}\\)"
   },
   "answer": "A",
   "answer_text": null,
@@ -1782,8 +1749,7 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "symbols",
-   "math"
+   "reocr"
   ],
   "images": [],
   "in_site": true
@@ -1857,12 +1823,12 @@
   "paper": "Paper-II-Part-II-Mathematics-AAO-APDCL",
   "q_no": 61,
   "context": null,
-  "question": "Let T:R3 →R3 be the linear transformation defined by T(x$yz=(x+yy+zz+x) for all (x, y z) R3. Then",
+  "question": "Let \\(T:\\mathbb{R}^{3}\\to\\mathbb{R}^{3}\\) be the linear transformation defined by \\(T(x,y,z)=(x+y,\\ y+z,\\ z+x)\\) for all \\((x,y,z)\\in\\mathbb{R}^{3}\\). Then",
   "options": {
-   "A": "rank ()= 0,nullity ()= 0",
-   "B": "rank ) = 2,nullity ) = 1",
-   "C": "rank () = 3, nullity (T) = 0",
-   "D": "rank ) = 1, nullity ) = 2"
+   "A": "rank \\((T)=0\\), nullity \\((T)=0\\)",
+   "B": "rank \\((T)=2\\), nullity \\((T)=1\\)",
+   "C": "rank \\((T)=3\\), nullity \\((T)=0\\)",
+   "D": "rank \\((T)=1\\), nullity \\((T)=2\\)"
   },
   "answer": "C",
   "answer_text": null,
@@ -1876,13 +1842,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "symbols",
-   "math",
-   "low_confidence"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-APDCL-Assistant-Accounts-Officer-2024-Paper-II-Part-II-Mathematics-AAO-APDCL/q061.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -1892,7 +1854,7 @@
   "paper": "Paper-II-Part-II-Mathematics-AAO-APDCL",
   "q_no": 62,
   "context": null,
-  "question": "The value of lim nn$ is ∞←U",
+  "question": "The value of \\(\\lim_{n\\to\\infty} n^{\\frac{1}{n}}\\) is",
   "options": {
    "A": "greater than 1",
    "B": "less than 1",
@@ -1911,7 +1873,7 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "symbols"
+   "reocr"
   ],
   "images": [],
   "in_site": true
@@ -1923,12 +1885,12 @@
   "paper": "Paper-II-Part-II-Mathematics-AAO-APDCL",
   "q_no": 63,
   "context": null,
-  "question": "The value of lim $\\xy-$ (xy)→(2-2)x-y-4 is 1",
+  "question": "The value of \\(\\lim_{(x,\\,y)\\to(2,\\,-2)}\\frac{\\sqrt{x-y-2}}{x-y-4}\\) is",
   "options": {
-   "A": "0 1",
-   "B": "4 1",
-   "C": "|3",
-   "D": "12"
+   "A": "0",
+   "B": "\\(\\frac{1}{4}\\)",
+   "C": "\\(\\frac{1}{3}\\)",
+   "D": "\\(\\frac{1}{2}\\)"
   },
   "answer": "B",
   "answer_text": null,
@@ -1942,8 +1904,7 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "symbols",
-   "image_dropped_checked"
+   "reocr"
   ],
   "images": [],
   "in_site": true
@@ -2081,12 +2042,12 @@
   "paper": "Paper-II-Part-II-Mathematics-AAO-APDCL",
   "q_no": 68,
   "context": null,
-  "question": "The area of a rectangle having vertices A, B, C, D with position 1 j+4k, 1 j+4k, vectors = 2 2 <°~ 1 j+4k -\\$ 1 +4k and = 2 2 respectively, is",
+  "question": "The area of a rectangle having vertices A, B, C, D with position vectors \\(-\\hat{i}+\\frac{1}{2}\\hat{j}+4\\hat{k}\\), \\(\\hat{i}+\\frac{1}{2}\\hat{j}+4\\hat{k}\\), \\(\\hat{i}-\\frac{1}{2}\\hat{j}+4\\hat{k}\\) and \\(-\\hat{i}-\\frac{1}{2}\\hat{j}+4\\hat{k}\\) respectively, is",
   "options": {
    "A": "2",
    "B": "1",
    "C": "4",
-   "D": "1 4"
+   "D": "\\(\\frac{1}{4}\\)"
   },
   "answer": "A",
   "answer_text": null,
@@ -2100,8 +2061,7 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "symbols",
-   "image_dropped_checked"
+   "reocr"
   ],
   "images": [],
   "in_site": true
@@ -2113,12 +2073,12 @@
   "paper": "Paper-II-Part-II-Mathematics-AAO-APDCL",
   "q_no": 69,
   "context": null,
-  "question": "The eccentricity of the ellipse $2x^{2}+3y^{2}-4x+5y+4=0 is",
+  "question": "The eccentricity of the ellipse \\(2x^{2}+3y^{2}-4x+5y+4=0\\) is",
   "options": {
-   "A": "1 3",
-   "B": "1 $\\sqrt3}$",
+   "A": "\\(\\frac{1}{3}\\)",
+   "B": "\\(\\frac{1}{\\sqrt{3}}\\)",
    "C": "3",
-   "D": "\\sqr"
+   "D": "\\(\\sqrt{3}\\)"
   },
   "answer": "B",
   "answer_text": null,
@@ -2132,8 +2092,7 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "symbols",
-   "image_dropped_checked"
+   "reocr"
   ],
   "images": [],
   "in_site": true
@@ -2145,12 +2104,12 @@
   "paper": "Paper-II-Part-II-Mathematics-AAO-APDCL",
   "q_no": 70,
   "context": null,
-  "question": "Which of the following conditions does not ensure the convergence of a real sequence (an )?ε",
+  "question": "Which of the following conditions does not ensure the convergence of a real sequence \\((a_{n})\\)?",
   "options": {
-   "A": "|an - an+11 0 as n→∞∞ ∞",
-   "B": "∑ |an-an+1| is convergent $n_ 1$ ∞",
-   "C": "∑nan is convergent n= 1",
-   "D": "The sequences (a2n+1), (a2n + 2) and (a3n) are convergent"
+   "A": "\\(|a_{n}-a_{n+1}|\\to 0\\) as \\(n\\to\\infty\\)",
+   "B": "\\(\\sum_{n=1}^{\\infty}|a_{n}-a_{n+1}|\\) is convergent",
+   "C": "\\(\\sum_{n=1}^{\\infty}na_{n}\\) is convergent",
+   "D": "The sequences \\((a_{2n+1})\\), \\((a_{2n+2})\\) and \\((a_{3n})\\) are convergent"
   },
   "answer": "A",
   "answer_text": null,
@@ -2164,13 +2123,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "symbols",
-   "math",
-   "low_confidence"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-APDCL-Assistant-Accounts-Officer-2024-Paper-II-Part-II-Mathematics-AAO-APDCL/q070.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -2180,12 +2135,12 @@
   "paper": "Paper-II-Part-II-Mathematics-AAO-APDCL",
   "q_no": 71,
   "context": null,
-  "question": "Let T:R2 →R2 be a linear transformation such that T(1, 2) = (2 3), T(0, 1) = (1,4). Then T (5, ) is",
+  "question": "Let \\(T:\\mathbb{R}^{2}\\to\\mathbb{R}^{2}\\) be a linear transformation such that \\(T(1,2)=(2,3)\\), \\(T(0,1)=(1,4)\\). Then \\(T(5,6)\\) is",
   "options": {
-   "A": "(6,- 1)",
-   "B": "(-6,1)",
-   "C": "(-1,6)",
-   "D": "1,-6)"
+   "A": "(6, -1)",
+   "B": "(-6, 1)",
+   "C": "(-1, 6)",
+   "D": "(1, -6)"
   },
   "answer": "A",
   "answer_text": null,
@@ -2199,12 +2154,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "math",
-   "low_confidence"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-APDCL-Assistant-Accounts-Officer-2024-Paper-II-Part-II-Mathematics-AAO-APDCL/q071.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -2371,10 +2323,10 @@
   "paper": "Paper-II-Part-II-Mathematics-AAO-APDCL",
   "q_no": 77,
   "context": null,
-  "question": "The solutions of the equation $x^{2 -5x+6= 0 in Z12 are",
+  "question": "The solutions of the equation \\(x^{2}-5x+6=0\\) in \\(Z_{12}\\) are",
   "options": {
    "A": "2, 3",
-   "B": "2,3,6,11",
+   "B": "2, 3, 6, 11",
    "C": "6, 11",
    "D": "3, 6, 9, 11"
   },
@@ -2390,8 +2342,7 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "symbols",
-   "image_dropped_checked"
+   "reocr"
   ],
   "images": [],
   "in_site": true
@@ -2522,8 +2473,13 @@
   "paper": "Paper-II-Part-II-Mathematics-AAO-APDCL",
   "q_no": 82,
   "context": null,
-  "question": "In the group {1, 2, 3, .., 16} under the operation of multiplication modulo 17, the order of the element 3 is\n(A) 4\n(B)8 )12",
-  "options": {},
+  "question": "In the group \\(\\{1,2,3,\\ldots,16\\}\\) under the operation of multiplication modulo 17, the order of the element 3 is",
+  "options": {
+   "A": "4",
+   "B": "8",
+   "C": "12",
+   "D": "16"
+  },
   "answer": "D",
   "answer_text": null,
   "answer_note": null,
@@ -2536,12 +2492,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete",
-   "symbols"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-APDCL-Assistant-Accounts-Officer-2024-Paper-II-Part-II-Mathematics-AAO-APDCL/q082.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -2601,10 +2554,10 @@
   "subject": "",
   "topic": "",
   "subtopic": "",
-  "flags": [],
-  "images": [
-   "images/APSC-APDCL-Assistant-Accounts-Officer-2024-Paper-II-Part-II-Mathematics-AAO-APDCL/q084.webp"
+  "flags": [
+   "reocr"
   ],
+  "images": [],
   "in_site": true
  },
  {
@@ -2614,12 +2567,12 @@
   "paper": "Paper-II-Part-II-Mathematics-AAO-APDCL",
   "q_no": 85,
   "context": null,
-  "question": "Let G=(V, E) be a simple graph, where |V|= α and |E|=β. If G'is the complement of graph G, then how many edges does G' have?",
+  "question": "Let \\(G=(V,E)\\) be a simple graph, where \\(|V|=\\alpha\\) and \\(|E|=\\beta\\). If \\(G'\\) is the complement of graph \\(G\\), then how many edges does \\(G'\\) have?",
   "options": {
-   "A": "α-β",
-   "B": "α+β",
-   "C": "α(α-1) -β",
-   "D": "α(α-1 +β"
+   "A": "\\(\\alpha-\\beta\\)",
+   "B": "\\(\\alpha+\\beta\\)",
+   "C": "\\(\\frac{\\alpha(\\alpha-1)}{2}-\\beta\\)",
+   "D": "\\(\\frac{\\alpha(\\alpha-1)}{2}+\\beta\\)"
   },
   "answer": "C",
   "answer_text": null,
@@ -2633,11 +2586,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "math"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-APDCL-Assistant-Accounts-Officer-2024-Paper-II-Part-II-Mathematics-AAO-APDCL/q085.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -2678,12 +2629,12 @@
   "paper": "Paper-II-Part-II-Mathematics-AAO-APDCL",
   "q_no": 87,
   "context": null,
-  "question": "If p and q are distinct primes such that a =a(modp) and $a{ = a (modq), then",
+  "question": "If \\(p\\) and \\(q\\) are distinct primes such that \\(a^{p}\\equiv a \\pmod{p}\\) and \\(a^{q}\\equiv a \\pmod{q}\\), then",
   "options": {
-   "A": "aPq = q(mod pq)",
-   "B": "apq = p (mod pq)",
-   "C": "αPq = 0 (mod p)",
-   "D": "aPq = a(mod pq)"
+   "A": "\\(a^{pq}\\equiv q \\pmod{pq}\\)",
+   "B": "\\(a^{pq}\\equiv p \\pmod{pq}\\)",
+   "C": "\\(a^{pq}\\equiv 0 \\pmod{p}\\)",
+   "D": "\\(a^{pq}\\equiv a \\pmod{pq}\\)"
   },
   "answer": "D",
   "answer_text": null,
@@ -2697,10 +2648,7 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "symbols",
-   "math",
-   "low_confidence",
-   "image_dropped_checked"
+   "reocr"
   ],
   "images": [],
   "in_site": true
@@ -2712,8 +2660,13 @@
   "paper": "Paper-II-Part-II-Mathematics-AAO-APDCL",
   "q_no": 88,
   "context": null,
-  "question": "How many edges must a planar graph have if it has 7 regions and 5 vertices?\n(A) 8\n(B)10 ) 12",
-  "options": {},
+  "question": "How many edges must a planar graph have if it has 7 regions and 5 vertices?",
+  "options": {
+   "A": "8",
+   "B": "10",
+   "C": "12",
+   "D": "14"
+  },
   "answer": "B",
   "answer_text": null,
   "answer_note": null,
@@ -2726,11 +2679,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-APDCL-Assistant-Accounts-Officer-2024-Paper-II-Part-II-Mathematics-AAO-APDCL/q088.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -2740,12 +2691,12 @@
   "paper": "Paper-II-Part-II-Mathematics-AAO-APDCL",
   "q_no": 89,
   "context": null,
-  "question": "The asymptotes to the curve $a^2}$ $b2$ $x2}$ $z\\r}$ = 1 are",
+  "question": "The asymptotes to the curve \\(\\frac{a^{2}}{x^{2}}-\\frac{b^{2}}{y^{2}}=1\\) are",
   "options": {
-   "A": "y=±a",
-   "B": "y=±b",
-   "C": "C= ±b",
-   "D": "x=±a"
+   "A": "\\(y=\\pm a\\)",
+   "B": "\\(y=\\pm b\\)",
+   "C": "\\(x=\\pm b\\)",
+   "D": "\\(x=\\pm a\\)"
   },
   "answer": "D",
   "answer_text": null,
@@ -2759,13 +2710,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "symbols",
-   "math",
-   "low_confidence"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-APDCL-Assistant-Accounts-Officer-2024-Paper-II-Part-II-Mathematics-AAO-APDCL/q089.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -2857,12 +2804,14 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "symbols",
-   "math",
+   "image_dropped_checked",
    "low_confidence",
-   "image_dropped_checked"
+   "math",
+   "symbols"
   ],
-  "images": [],
+  "images": [
+   "images/APSC-APDCL-Assistant-Accounts-Officer-2024-Paper-II-Part-II-Mathematics-AAO-APDCL/q092.webp"
+  ],
   "in_site": true
  },
  {
@@ -2903,12 +2852,12 @@
   "paper": "Paper-II-Part-II-Mathematics-AAO-APDCL",
   "q_no": 94,
   "context": null,
-  "question": "The singular solution of the equation where p = dy is y = px + p dx",
+  "question": "The singular solution of the equation \\(y=px+\\frac{a}{p}\\), where \\(p=\\frac{dy}{dx}\\), is",
   "options": {
-   "A": "y=2ax+c",
-   "B": "y^{ }=x{}$",
-   "C": "$y^{2}=4ax",
-   "D": "y^{2}=$ax+2$"
+   "A": "\\(y=2ax+c\\)",
+   "B": "\\(y^{3}=x^{2}\\)",
+   "C": "\\(y^{2}=4ax\\)",
+   "D": "\\(y^{2}=ax+2\\)"
   },
   "answer": "C",
   "answer_text": null,
@@ -2922,10 +2871,7 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "symbols",
-   "math",
-   "low_confidence",
-   "image_dropped_checked"
+   "reocr"
   ],
   "images": [],
   "in_site": true
@@ -2972,8 +2918,13 @@
   "paper": "Paper-II-Part-II-Mathematics-AAO-APDCL",
   "q_no": 96,
   "context": null,
-  "question": "A particle moves along the curve $x= t3 +1,y=t{2,z=2t+5,where t is the time. The component of its velocity at time t = 1 in the direction i +j+3 is\n(A) 3√sqt11$ (B) \\qrt1 )$\\sqrt1 $ ()\\sqrt1 1$",
-  "options": {},
+  "question": "A particle moves along the curve \\(x=t^{3}+1\\), \\(y=t^{2}\\), \\(z=2t+5\\), where \\(t\\) is the time. The component of its velocity at time \\(t=1\\) in the direction \\(\\hat{i}+\\hat{j}+3\\hat{k}\\) is",
+  "options": {
+   "A": "\\(3\\sqrt{11}\\)",
+   "B": "\\(\\sqrt{15}\\)",
+   "C": "\\(\\sqrt{13}\\)",
+   "D": "\\(\\sqrt{11}\\)"
+  },
   "answer": "D",
   "answer_text": null,
   "answer_note": null,
@@ -2986,13 +2937,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete",
-   "symbols",
-   "math"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-APDCL-Assistant-Accounts-Officer-2024-Paper-II-Part-II-Mathematics-AAO-APDCL/q096.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -3092,12 +3039,12 @@
   "paper": "Paper-II-Part-II-Mathematics-AAO-APDCL",
   "q_no": 100,
   "context": null,
-  "question": "The general solution of the differential equation $d^{2$ $dx^{}$ -y=2+3x is",
+  "question": "The general solution of the differential equation \\(\\frac{d^{2}y}{dx^{2}}-y=2+3x\\) is",
   "options": {
-   "A": "y=e+c2e2-2-3x",
-   "B": "y=c1e^ +c2e-x+2+3x",
-   "C": "y=1e^+c2e-x-2-3x",
-   "D": "y=c1e^+c2e-2x+2-3x"
+   "A": "\\(y=c_{1}e^{x}+c_{2}e^{2x}-2-3x\\)",
+   "B": "\\(y=c_{1}e^{x}+c_{2}e^{-x}+2+3x\\)",
+   "C": "\\(y=c_{1}e^{x}+c_{2}e^{-x}-2-3x\\)",
+   "D": "\\(y=c_{1}e^{x}+c_{2}e^{-2x}+2-3x\\)"
   },
   "answer": "C",
   "answer_text": null,
@@ -3111,10 +3058,7 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "symbols",
-   "math",
-   "low_confidence",
-   "image_dropped_checked"
+   "reocr"
   ],
   "images": [],
   "in_site": true

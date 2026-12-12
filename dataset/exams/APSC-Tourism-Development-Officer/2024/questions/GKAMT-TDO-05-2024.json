@@ -1340,8 +1340,13 @@
   "paper": "GKAMT-TDO-05-2024",
   "q_no": 46,
   "context": null,
-  "question": "The average of the first 199 natural numbers is\n(A) 79\n(B) 80\n66 ()",
-  "options": {},
+  "question": "The average of the first 199 natural numbers is",
+  "options": {
+   "A": "79",
+   "B": "80",
+   "C": "99",
+   "D": "100"
+  },
   "answer": "D",
   "answer_text": null,
   "answer_note": null,
@@ -1354,11 +1359,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-Tourism-Development-Officer-2024-GKAMT-TDO-05-2024/q046.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -1368,8 +1371,13 @@
   "paper": "GKAMT-TDO-05-2024",
   "q_no": 47,
   "context": null,
-  "question": "The cost of an article was 100. The cost was first increased by 40% and subsequently, the cost was reduced by 40%. The current cost of the article is\n(A) 100\n)84\n()74",
-  "options": {},
+  "question": "The cost of an article was ₹ 100. The cost was first increased by 40% and subsequently, the cost was reduced by 40%. The current cost of the article is",
+  "options": {
+   "A": "₹100",
+   "B": "₹96",
+   "C": "₹84",
+   "D": "₹74"
+  },
   "answer": "C",
   "answer_text": null,
   "answer_note": null,
@@ -1382,11 +1390,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-Tourism-Development-Officer-2024-GKAMT-TDO-05-2024/q047.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -1425,8 +1431,13 @@
   "paper": "GKAMT-TDO-05-2024",
   "q_no": 49,
   "context": null,
-  "question": "The square root of (372 - 122) is\n(A) 35",
-  "options": {},
+  "question": "The square root of \\((37^{2}-12^{2})\\) is",
+  "options": {
+   "A": "35",
+   "B": "30",
+   "C": "25",
+   "D": "20"
+  },
   "answer": "A",
   "answer_text": null,
   "answer_note": null,
@@ -1439,11 +1450,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-Tourism-Development-Officer-2024-GKAMT-TDO-05-2024/q049.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -1748,8 +1757,13 @@
   "paper": "GKAMT-TDO-05-2024",
   "q_no": 60,
   "context": null,
-  "question": "80 cubic centimetre (cc) of copper is drawn into a wire of radius O·5 mm. The length of the wire (in metre) will be\n(A) 112\n) 120",
-  "options": {},
+  "question": "80 cubic centimetre (cc) of copper is drawn into a wire of radius 0.5 mm. The length of the wire (in metre) will be",
+  "options": {
+   "A": "112",
+   "B": "116",
+   "C": "120",
+   "D": "124"
+  },
   "answer": "A",
   "answer_text": null,
   "answer_note": null,
@@ -1762,11 +1776,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-Tourism-Development-Officer-2024-GKAMT-TDO-05-2024/q060.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {

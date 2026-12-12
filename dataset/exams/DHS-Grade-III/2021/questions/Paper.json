@@ -2093,12 +2093,12 @@
   "paper": "Paper",
   "q_no": 96,
   "context": null,
-  "question": "Thc radius of a circlc is 14 cm. What is the radius of the circle whose area is double the arca of the circle? (^) 14sqrt }$\n(B) 28\n(C) 7\n(D)\n97. Thc base of an isosceles triangle is 12 cm and its perimeter is 32 cm. What is the arca of the triangle?\n(A) 20 cm 2 2\n(B) 44 cm 2\n(C) 48 cm 2\n(D) 24$√s2$cm 2\n98. Mr. Sharma deposited 20,000 as a fixed deposit in a bank at 10% interest per annum. If 30% is deducted as income tax on the interest earned, what is his annual income from the fixed deposit?\n(A)4,000 (3,000\n(C)1,800 -(D)1,400\n99. A vendor purchased 40 dozen bananas for 1,250. Out of these, 30 bananas were rotten and could not be sold. At what rate per dozen should he sell the remaining bananas to make a profit of 20%?\n(A) 40\n(B) 12\n(C) 30\n(D)38 roo. In an examination, 94% of the candidates passed and 114 failed. How many candidates appeared?",
+  "question": "The radius of a circle is 14 cm. What is the radius of the circle whose area is double the area of the circle?",
   "options": {
-   "A": "1140",
-   "B": "2650",
-   "C": "1900",
-   "D": "1800"
+   "A": "\\(14\\sqrt{2}\\)",
+   "B": "28",
+   "C": "7",
+   "D": "\\(7\\sqrt{2}\\)"
   },
   "answer": "A",
   "answer_text": null,
@@ -2112,12 +2112,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "symbols",
-   "math"
+   "reocr"
   ],
-  "images": [
-   "images/DHS-Grade-III-2021-Paper/q096.webp"
-  ],
+  "images": [],
   "in_site": true
  }
 ]

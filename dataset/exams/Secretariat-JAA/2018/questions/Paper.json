@@ -337,10 +337,10 @@
   "context": null,
   "question": "What is the keyboard shortcut for creating a chart from the selected cell range?",
   "options": {
-   "A": "F2 F8",
-   "B": "F4 F11",
-   "C": "B-3",
-   "D": "www..com"
+   "A": "F2",
+   "B": "F4",
+   "C": "F8",
+   "D": "F11"
   },
   "answer": "B",
   "answer_text": null,
@@ -353,10 +353,10 @@
   "subject": "",
   "topic": "",
   "subtopic": "",
-  "flags": [],
-  "images": [
-   "images/Secretariat-JAA-2018-Paper/q012.webp"
+  "flags": [
+   "reocr"
   ],
+  "images": [],
   "in_site": true
  },
  {
@@ -428,12 +428,17 @@
   "paper": "Paper",
   "q_no": 16,
   "context": null,
-  "question": "Sum function in Excel needs to have before it.\n(a) +\n(b) -",
-  "options": {},
-  "answer": null,
+  "question": "Sum function in Excel needs to have [ ] before it.",
+  "options": {
+   "A": "+",
+   "B": "-",
+   "C": "=",
+   "D": "None of these"
+  },
+  "answer": "C",
   "answer_text": null,
   "answer_note": null,
-  "answer_source": null,
+  "answer_source": "ai_answer",
   "has_visual": false,
   "text_source": "ocr",
   "page": 4,
@@ -442,11 +447,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete"
+   "reocr"
   ],
-  "images": [
-   "images/Secretariat-JAA-2018-Paper/q016.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -795,12 +798,17 @@
   "paper": "Paper",
   "q_no": 29,
   "context": null,
-  "question": "Minimum zoom percentage supported by MS Word is :\na) 10%\n(b) 15%",
-  "options": {},
-  "answer": null,
+  "question": "Minimum zoom percentage supported by MS Word is :",
+  "options": {
+   "A": "10%",
+   "B": "15%",
+   "C": "25%",
+   "D": "4%"
+  },
+  "answer": "A",
   "answer_text": null,
   "answer_note": null,
-  "answer_source": null,
+  "answer_source": "ai_answer",
   "has_visual": false,
   "text_source": "ocr",
   "page": 5,
@@ -809,11 +817,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete"
+   "reocr"
   ],
-  "images": [
-   "images/Secretariat-JAA-2018-Paper/q029.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -1007,12 +1013,17 @@
   "paper": "Paper",
   "q_no": 36,
   "context": null,
-  "question": "The functions of windows Explorer are to\n(a)Organize files and folders Whce lwi cable ot hehihet anidh stnission Chanige the settings Fibre-optic cable.\n(b) Coaxial cable",
-  "options": {},
-  "answer": null,
+  "question": "The functions of windows Explorer are to",
+  "options": {
+   "A": "Organize files and folders",
+   "B": "Change the settings",
+   "C": "Add new programs",
+   "D": "All of these"
+  },
+  "answer": "D",
   "answer_text": null,
   "answer_note": null,
-  "answer_source": null,
+  "answer_source": "ai_answer",
   "has_visual": false,
   "text_source": "ocr",
   "page": 5,
@@ -1021,11 +1032,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete"
+   "reocr"
   ],
-  "images": [
-   "images/Secretariat-JAA-2018-Paper/q036.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -2000,12 +2009,17 @@
   "paper": "Paper",
   "q_no": 78,
   "context": null,
-  "question": "We may pardon him for this mistake by considering it a momentary\na)inhibition (b) damage : (c) fallacy : (d) aberration",
-  "options": {},
-  "answer": null,
+  "question": "We may pardon him for this mistake by considering it a momentary [ ].",
+  "options": {
+   "A": "inhibition",
+   "B": "damage",
+   "C": "fallacy",
+   "D": "aberration"
+  },
+  "answer": "D",
   "answer_text": null,
   "answer_note": null,
-  "answer_source": null,
+  "answer_source": "ai_answer",
   "has_visual": false,
   "text_source": "ocr",
   "page": 9,
@@ -2014,11 +2028,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete"
+   "reocr"
   ],
-  "images": [
-   "images/Secretariat-JAA-2018-Paper/q078.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -2661,12 +2673,17 @@
   "paper": "Paper",
   "q_no": 104,
   "context": null,
-  "question": "Pure water can be obtained from sea water by the process of )filtration\nb) distillation",
-  "options": {},
-  "answer": null,
+  "question": "Pure water can be obtained from sea water by the process of",
+  "options": {
+   "A": "filtration",
+   "B": "distillation",
+   "C": "evaporation",
+   "D": "fractional distillation"
+  },
+  "answer": "B",
   "answer_text": null,
   "answer_note": null,
-  "answer_source": null,
+  "answer_source": "ai_answer",
   "has_visual": false,
   "text_source": "ocr",
   "page": 11,
@@ -2675,11 +2692,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete"
+   "reocr"
   ],
-  "images": [
-   "images/Secretariat-JAA-2018-Paper/q104.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -2751,8 +2766,13 @@
   "paper": "Paper",
   "q_no": 107,
   "context": null,
-  "question": "The Rig Veda consists of 1038 hymns 1028 hymns",
-  "options": {},
+  "question": "The Rig Veda consists of",
+  "options": {
+   "A": "1038 hymns",
+   "B": "1028 hymns",
+   "C": "1018 hymns",
+   "D": "1008 hymns"
+  },
   "answer": null,
   "answer_text": null,
   "answer_note": null,
@@ -2765,11 +2785,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete"
+   "reocr"
   ],
-  "images": [
-   "images/Secretariat-JAA-2018-Paper/q107.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -3198,12 +3216,17 @@
   "paper": "Paper",
   "q_no": 130,
   "context": null,
-  "question": "The human body contains the maximum amount of aproteins fats\nminutes. How many cars can the machine wash in 6 hours? a96\n(b) 126",
-  "options": {},
-  "answer": null,
+  "question": "The human body contains the maximum amount of",
+  "options": {
+   "A": "proteins",
+   "B": "fats",
+   "C": "water",
+   "D": "plasma"
+  },
+  "answer": "C",
   "answer_text": null,
   "answer_note": null,
-  "answer_source": null,
+  "answer_source": "ai_answer",
   "has_visual": false,
   "text_source": "ocr",
   "page": 13,
@@ -3212,11 +3235,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete"
+   "reocr"
   ],
-  "images": [
-   "images/Secretariat-JAA-2018-Paper/q130.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -3652,12 +3673,17 @@
   "paper": "Paper",
   "q_no": 150,
   "context": null,
-  "question": "A carpet's original cost was Rs 4000. During the festival season, the carpet was offered for sale at 110% of its actual cost. Later the carpet was sold at a discount of 20%. How much did the carpet fetch for its sale? Rs. 3520 (c) Rs.3750\n(b) Rs. 3620 : (d Rs. 4000",
-  "options": {},
-  "answer": null,
+  "question": "A carpet's original cost was Rs 4000. During the festival season, the carpet was offered for sale at 110% of its actual cost. Later the carpet was sold at a discount of 20%. How much did the carpet fetch for its sale?",
+  "options": {
+   "A": "Rs. 3520",
+   "B": "Rs. 3620",
+   "C": "Rs. 3750",
+   "D": "Rs. 4000"
+  },
+  "answer": "A",
   "answer_text": null,
   "answer_note": null,
-  "answer_source": null,
+  "answer_source": "ai_answer",
   "has_visual": false,
   "text_source": "ocr",
   "page": 15,
@@ -3666,11 +3692,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete"
+   "reocr"
   ],
-  "images": [
-   "images/Secretariat-JAA-2018-Paper/q150.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -3709,12 +3733,17 @@
   "paper": "Paper",
   "q_no": 152,
   "context": null,
-  "question": "Bhargav's age after 15 years will be 5 times his age 5 years back. Find out the present age,of Bhargav? 12 years x+15=5(x-a10 years x+15=5x-25\n(b) 11 years : 13 years .Uo= 5x-k",
-  "options": {},
-  "answer": null,
+  "question": "Bhargav's age after 15 years will be 5 times his age 5 years back. Find out the present age of Bhargav?",
+  "options": {
+   "A": "10 years",
+   "B": "11 years",
+   "C": "12 years",
+   "D": "13 years"
+  },
+  "answer": "A",
   "answer_text": null,
   "answer_note": null,
-  "answer_source": null,
+  "answer_source": "ai_answer",
   "has_visual": false,
   "text_source": "ocr",
   "page": 15,
@@ -3723,12 +3752,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete",
-   "math"
+   "reocr"
   ],
-  "images": [
-   "images/Secretariat-JAA-2018-Paper/q152.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -3738,12 +3764,17 @@
   "paper": "Paper",
   "q_no": 153,
   "context": null,
-  "question": "A library has an average of 510\"visitors on Sundays and 240 on other days. What is the average number of visitors per day in a month of 30 days beginning with a Sunday? a290 285\n(b) 304 : 270",
-  "options": {},
-  "answer": null,
+  "question": "A library has an average of 510 visitors on Sundays and 240 on other days. What is the average number of visitors per day in a month of 30 days beginning with a Sunday?",
+  "options": {
+   "A": "290",
+   "B": "304",
+   "C": "285",
+   "D": "270"
+  },
+  "answer": "C",
   "answer_text": null,
   "answer_note": null,
-  "answer_source": null,
+  "answer_source": "ai_answer",
   "has_visual": false,
   "text_source": "ocr",
   "page": 15,
@@ -3752,11 +3783,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete"
+   "reocr"
   ],
-  "images": [
-   "images/Secretariat-JAA-2018-Paper/q153.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -3795,12 +3824,17 @@
   "paper": "Paper",
   "q_no": 155,
   "context": null,
-  "question": "The ratio between the perimeter and the breadth of a rectangle is 5:1. If the area of the rectangle 8ux4 is 216 sq. cm, what is the length of the rectangle? =2x4+6) 5 5x=2x(2+1x) = 16 cm. (14 cm 5x=21+2x 20 cm 3x=2$ $= 3x",
-  "options": {},
-  "answer": null,
+  "question": "The ratio between the perimeter and the breadth of a rectangle is 5:1. If the area of the rectangle is 216 sq. cm, what is the length of the rectangle?",
+  "options": {
+   "A": "16 cm",
+   "B": "18 cm",
+   "C": "14 cm",
+   "D": "20 cm"
+  },
+  "answer": "B",
   "answer_text": null,
   "answer_note": null,
-  "answer_source": null,
+  "answer_source": "ai_answer",
   "has_visual": false,
   "text_source": "ocr",
   "page": 15,
@@ -3809,13 +3843,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete",
-   "symbols",
-   "math"
+   "reocr"
   ],
-  "images": [
-   "images/Secretariat-JAA-2018-Paper/q155.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -3825,12 +3855,17 @@
   "paper": "Paper",
   "q_no": 156,
   "context": null,
-  "question": "The speed of a boat in still water in 22 km/hr and the rate of current is 4 km/hr. The distance travelled downstream in 24 minutes is: xx3x=21 10.4 km (c11.4 km... 2 $x^{2}=1216x2\n(b) 10.2 km : ( 9.2 km",
-  "options": {},
-  "answer": null,
+  "question": "The speed of a boat in still water in 22 km/hr and the rate of current is 4 km/hr. The distance travelled downstream in 24 minutes is:",
+  "options": {
+   "A": "10.4 km",
+   "B": "10.2 km",
+   "C": "11.4 km",
+   "D": "9.2 km"
+  },
+  "answer": "A",
   "answer_text": null,
   "answer_note": null,
-  "answer_source": null,
+  "answer_source": "ai_answer",
   "has_visual": false,
   "text_source": "ocr",
   "page": 15,
@@ -3839,13 +3874,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete",
-   "symbols",
-   "math"
+   "reocr"
   ],
-  "images": [
-   "images/Secretariat-JAA-2018-Paper/q156.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -3884,12 +3915,12 @@
   "paper": "Paper",
   "q_no": 158,
   "context": null,
-  "question": "If 7 spiders make 7 webs in 7 days, then how many days are needed for 1 spider to make 1 web? M",
+  "question": "If 7 spiders make 7 webs in 7 days, then how many days are needed for 1 spider to make 1 web?",
   "options": {
    "A": "1",
-   "B": "3",
-   "C": "7. mxtin= m2t2 W2",
-   "D": "14 a=1(u+v) b=1(u-v)"
+   "B": "7",
+   "C": "3",
+   "D": "14"
   },
   "answer": "C",
   "answer_text": null,
@@ -3903,11 +3934,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "math"
+   "reocr"
   ],
-  "images": [
-   "images/Secretariat-JAA-2018-Paper/q158.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -3917,104 +3946,12 @@
   "paper": "Paper",
   "q_no": 159,
   "context": null,
-  "question": "If 204 ÷ 12.75 = 16, then 2.04 ÷ 1.275= ?\n(a) 16\n(b) 1.6",
-  "options": {},
-  "answer": null,
-  "answer_text": null,
-  "answer_note": null,
-  "answer_source": null,
-  "has_visual": false,
-  "text_source": "ocr",
-  "page": 16,
-  "series": "B",
-  "subject": "",
-  "topic": "",
-  "subtopic": "",
-  "flags": [
-   "options_incomplete",
-   "math"
-  ],
-  "images": [
-   "images/Secretariat-JAA-2018-Paper/q159.webp"
-  ],
-  "in_site": true
- },
- {
-  "id": "Secretariat-JAA-2018-Paper-Q160",
-  "exam": "Secretariat-JAA",
-  "cycle": "2018",
-  "paper": "Paper",
-  "q_no": 160,
-  "context": null,
-  "question": "Which of the following fractions is greater than 3/5 and less than 6/7?\n(a) 7/8\n(b) 1/3",
-  "options": {},
-  "answer": null,
-  "answer_text": null,
-  "answer_note": null,
-  "answer_source": null,
-  "has_visual": false,
-  "text_source": "ocr",
-  "page": 16,
-  "series": "B",
-  "subject": "",
-  "topic": "",
-  "subtopic": "",
-  "flags": [
-   "options_incomplete"
-  ],
-  "images": [
-   "images/Secretariat-JAA-2018-Paper/q160.webp"
-  ],
-  "in_site": true
- },
- {
-  "id": "Secretariat-JAA-2018-Paper-Q161",
-  "exam": "Secretariat-JAA",
-  "cycle": "2018",
-  "paper": "Paper",
-  "q_no": 161,
-  "context": null,
-  "question": "Two numbers are in the ratio 2 : 3. If their L.C.M. is 48. What is sum of the numbers? x-48 (a) 28\n(b) 40 What is the greatest possible length which can be used to measure exactly the lengths 8 m, 4 m 20 cm =48 and 12 m 20 cm? 3 10 cm\n(b) 20 cm 163.The length of the bridge, which a train 130 metres long and travelling at 45 km/hr can cross in 30 u1 seconds, is:\n(a)200 m\n(b) 225 m ? If 6th March, 2005 is Monday, what was the day of the week on 6th March, 2004? o 164. Friday ,o; Saturday 165. A, B and C can do a piece of work in 20, 30 and 60 days respectively. In how many days can A do the work if he is assisted by B and C on every third day?",
+  "question": "If 204 ÷ 12.75 = 16, then 2.04 ÷ 1.275 = ?",
   "options": {
-   "A": "12 days",
-   "B": "15 days 166. A, B, C subscribe Rs. 50,000 for a business. A subscribes Rs. 4000 more than B and B Rs. 5000 more than C. Out of a total profit of Rs. 35,000, A receives:",
-   "C": "8,400",
-   "D": "11,900 l000+500tC+ 5000tc+c=50000 0000=7+0905++0006 167. If (=12000 thy=64 I. 3X+4Y=64 3C= $B = 17000 +3y=56 II.2X + 3Y = 56, then 36000 A=21000 () X>Y 3x+4y =64 0 8y =126 3x+166=24 +ay 891 () XZY. = 40 168. A bag contains 2 red, 3 green and 2 blue balls. Two balls are drawn at random. What is the probability stl=onxg that none of the balls drawn is blue? 320=128 )10/21 128320 () 11/21"
-  },
-  "answer": null,
-  "answer_text": null,
-  "answer_note": null,
-  "answer_source": null,
-  "has_visual": false,
-  "text_source": "ocr",
-  "page": 16,
-  "series": "B",
-  "subject": "",
-  "topic": "",
-  "subtopic": "",
-  "flags": [
-   "symbols",
-   "possibly_merged",
-   "math"
-  ],
-  "images": [
-   "images/Secretariat-JAA-2018-Paper/q161.webp"
-  ],
-  "in_site": true
- },
- {
-  "id": "Secretariat-JAA-2018-Paper-Q169",
-  "exam": "Secretariat-JAA",
-  "cycle": "2018",
-  "paper": "Paper",
-  "q_no": 169,
-  "context": null,
-  "question": "Find the od one from the numbers 396, 462, 572, 427, 671, 264 )396\n(b) 427 ) 0.16\n(d) 0.016\n(c) 2/3.\n(d) ½2\n(c) 42 ) 64\n25 cm 30 cm\n(c) 245m )250 m\nWednesday\n(d) Sunday\n16 days 18 days\n13,600 ( 14,700\n(c) X≥Y\n(d) X≤Y\n2/7 5/7\nc 671",
-  "options": {
-   "A": "264. 121A121 12 70 x304=8400 N 320 128 32 $)192 92,1be'ez",
-   "B": "Pipes A and B can fill a tank in 5 and 6 hours respectively. Pipe C can empty it in 12 hours. If all the three pipes are opened together, then the tank will be filled in:",
-   "C": "1 13 hours",
-   "D": "2 8 hours"
+   "A": "16",
+   "B": "1.6",
+   "C": "0.16",
+   "D": "0.016"
   },
   "answer": "B",
   "answer_text": null,
@@ -4028,13 +3965,102 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "symbols",
-   "math"
+   "reocr"
   ],
-  "images": [
-   "images/Secretariat-JAA-2018-Paper/q169.webp",
-   "images/Secretariat-JAA-2018-Paper/q169-1.webp"
+  "images": [],
+  "in_site": true
+ },
+ {
+  "id": "Secretariat-JAA-2018-Paper-Q160",
+  "exam": "Secretariat-JAA",
+  "cycle": "2018",
+  "paper": "Paper",
+  "q_no": 160,
+  "context": null,
+  "question": "Which of the following fractions is greater than 3/5 and less than 6/7 ?",
+  "options": {
+   "A": "7/8",
+   "B": "1/3",
+   "C": "2/3",
+   "D": "\\(\\frac{1}{2}\\)"
+  },
+  "answer": "C",
+  "answer_text": null,
+  "answer_note": null,
+  "answer_source": "ai_answer",
+  "has_visual": false,
+  "text_source": "ocr",
+  "page": 16,
+  "series": "B",
+  "subject": "",
+  "topic": "",
+  "subtopic": "",
+  "flags": [
+   "reocr"
   ],
+  "images": [],
+  "in_site": true
+ },
+ {
+  "id": "Secretariat-JAA-2018-Paper-Q161",
+  "exam": "Secretariat-JAA",
+  "cycle": "2018",
+  "paper": "Paper",
+  "q_no": 161,
+  "context": null,
+  "question": "Two numbers are in the ratio 2 : 3. If their L.C.M. is 48. What is sum of the numbers?",
+  "options": {
+   "A": "28",
+   "B": "40",
+   "C": "42",
+   "D": "64"
+  },
+  "answer": "B",
+  "answer_text": null,
+  "answer_note": null,
+  "answer_source": "ai_answer",
+  "has_visual": false,
+  "text_source": "ocr",
+  "page": 16,
+  "series": "B",
+  "subject": "",
+  "topic": "",
+  "subtopic": "",
+  "flags": [
+   "reocr"
+  ],
+  "images": [],
+  "in_site": true
+ },
+ {
+  "id": "Secretariat-JAA-2018-Paper-Q169",
+  "exam": "Secretariat-JAA",
+  "cycle": "2018",
+  "paper": "Paper",
+  "q_no": 169,
+  "context": null,
+  "question": "Find the odd one from the numbers 396, 462, 572, 427, 671, 264",
+  "options": {
+   "A": "396",
+   "B": "427",
+   "C": "671",
+   "D": "264"
+  },
+  "answer": "B",
+  "answer_text": null,
+  "answer_note": null,
+  "answer_source": "ai_answer",
+  "has_visual": false,
+  "text_source": "ocr",
+  "page": 16,
+  "series": "B",
+  "subject": "",
+  "topic": "",
+  "subtopic": "",
+  "flags": [
+   "reocr"
+  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -4102,12 +4128,17 @@
   "paper": "Paper",
   "q_no": 175,
   "context": null,
-  "question": "If m and n are whole numbers such that m\"= 169, then the value of (m 1) n + 1 is:\n(a) 1\n(b)13",
-  "options": {},
-  "answer": null,
+  "question": "If \\(m\\) and \\(n\\) are whole numbers such that \\(m^{n}=169\\), then the value of \\((m-1)^{n+1}\\) is:",
+  "options": {
+   "A": "1",
+   "B": "13",
+   "C": "169",
+   "D": "1728"
+  },
+  "answer": "D",
   "answer_text": null,
   "answer_note": null,
-  "answer_source": null,
+  "answer_source": "ai_answer",
   "has_visual": false,
   "text_source": "ocr",
   "page": 17,
@@ -4116,12 +4147,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete",
-   "math"
+   "reocr"
   ],
-  "images": [
-   "images/Secretariat-JAA-2018-Paper/q175.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -4131,12 +4159,17 @@
   "paper": "Paper",
   "q_no": 176,
   "context": null,
-  "question": "If a and b are positive numbers, 2² = b³ and ba = 8, find the value of a and b. aa=2,b=3 2^=b}$\n(b)=3,b=2 : = 8 b=8",
-  "options": {},
-  "answer": null,
+  "question": "If a and b are positive numbers, \\(2^{a}=b^{3}\\) and \\(b^{a}=8\\), find the value of a and b.",
+  "options": {
+   "A": "a = 2, b = 3",
+   "B": "a = 3, b = 2",
+   "C": "a = b = 3",
+   "D": "a = b = 2"
+  },
+  "answer": "B",
   "answer_text": null,
   "answer_note": null,
-  "answer_source": null,
+  "answer_source": "ai_answer",
   "has_visual": false,
   "text_source": "ocr",
   "page": 17,
@@ -4145,13 +4178,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete",
-   "symbols",
-   "math"
+   "reocr"
   ],
-  "images": [
-   "images/Secretariat-JAA-2018-Paper/q176.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -4161,12 +4190,17 @@
   "paper": "Paper",
   "q_no": 177,
   "context": null,
-  "question": "If log x + log y = log (x+y), then,\n(a) x=y\n(b) xy=1",
-  "options": {},
-  "answer": null,
+  "question": "If log x + log y = log (x+y), then,",
+  "options": {
+   "A": "x=y",
+   "B": "xy=1",
+   "C": "y= \\(\\frac{x-1}{x}\\)",
+   "D": "y= \\(\\frac{x}{x-1}\\)"
+  },
+  "answer": "D",
   "answer_text": null,
   "answer_note": null,
-  "answer_source": null,
+  "answer_source": "ai_answer",
   "has_visual": false,
   "text_source": "ocr",
   "page": 17,
@@ -4175,12 +4209,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete",
-   "math"
+   "reocr"
   ],
-  "images": [
-   "images/Secretariat-JAA-2018-Paper/q177.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -4190,12 +4221,12 @@
   "paper": "Paper",
   "q_no": 178,
   "context": null,
-  "question": "If log 27= 1.43 1, then the value of log 9 is: $y(x+y)= (a) 0.934",
+  "question": "If log 27 = 1.431, then the value of log 9 is:",
   "options": {
-   "A": "0.945",
-   "B": "179. circle and inner circle is 66 metres, the width of the road is:",
-   "C": "5.25m",
-   "D": "7m"
+   "A": "0.934",
+   "B": "0.945",
+   "C": "0.954",
+   "D": "0.958"
   },
   "answer": "C",
   "answer_text": null,
@@ -4209,8 +4240,7 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "symbols",
-   "math"
+   "reocr"
   ],
   "images": [],
   "in_site": true
@@ -4222,12 +4252,17 @@
   "paper": "Paper",
   "q_no": 179,
   "context": null,
-  "question": "A circular road runs round a circular ground. If the difference between the circumferences of the outer circle and inner circle is 66 metres, the width of the road is:\n(a) 5.25m\n(b) 7m",
-  "options": {},
-  "answer": null,
+  "question": "A circular road runs round a circular ground. If the difference between the circumferences of the outer circle and inner circle is 66 metres, the width of the road is:",
+  "options": {
+   "A": "5.25m",
+   "B": "7m",
+   "C": "10.5m",
+   "D": "21m"
+  },
+  "answer": "C",
   "answer_text": null,
   "answer_note": null,
-  "answer_source": null,
+  "answer_source": "ai_answer",
   "has_visual": false,
   "text_source": "ocr",
   "page": 17,
@@ -4236,11 +4271,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete"
+   "reocr"
   ],
-  "images": [
-   "images/Secretariat-JAA-2018-Paper/q179.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -4280,17 +4313,17 @@
   "paper": "Paper",
   "q_no": 181,
   "context": null,
-  "question": "A, B, C,hired a car for Rs. 720 and used it for 9, 10 and 13 hours respectively. Hire charges paid by B are:\n(a) Rs.220\n(b)- Rs.225 9x+10x+13x=720 B-17 6 AB C\n(c) 3 hours 17 2\n(d) 4 hours 5 6 12 t1 2 3\n&2 (c)873 36 30 I8 (p) 36 66 Three pipes A, B and C can fill a tank in 6 hours. After working at it together fof2 hours, C is closed 15 and A and B can fill the remaining part in 7 hours. The number of hours taken by C alone to fill the tank AtBAC 160 60 ) 14 t11$\n(d) 16\n2756 () 2746 In a class, there are 15 boys and 10 girls. Three students are selected at random. The probability that 1 42/135 15+10 = 25 {=4\n(d)Can't be determined 4 $2 =4}$ )169 a a ^=169 2 =\n(d) 1728 m a = (2) (m-1)n+1 2 a = b= 3 (da=b=2 m = y= (x-1)/x $m= (169){}$\n(d) y=x/(x-1). $(16gh}-1) nt ) 0.954 (icgh-1)x(1^n-1)\n(d) 0.958\n)10.5m 2lm\n(c) B= {-1,0,2,4}\n(d)B={a,c,e}\n(c) Rs.230\n(d) Rs.235",
+  "question": "A, B, C hired a car for Rs. 720 and used it for 9, 10 and 13 hours respectively. Hire charges paid by B are:",
   "options": {
-   "A": "182. number is a perfect cube is 4/13",
-   "B": "1/25",
-   "C": "1/10",
-   "D": "1/2"
+   "A": "Rs.220",
+   "B": "Rs.225",
+   "C": "Rs.230",
+   "D": "Rs.235"
   },
-  "answer": null,
+  "answer": "B",
   "answer_text": null,
   "answer_note": null,
-  "answer_source": null,
+  "answer_source": "ai_answer",
   "has_visual": false,
   "text_source": "ocr",
   "page": 17,
@@ -4299,13 +4332,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "symbols",
-   "math"
+   "reocr"
   ],
-  "images": [
-   "images/Secretariat-JAA-2018-Paper/q181.webp",
-   "images/Secretariat-JAA-2018-Paper/q181-1.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -4375,12 +4404,17 @@
   "paper": "Paper",
   "q_no": 186,
   "context": null,
-  "question": "At this rate, how many bottles could 10 such machines produce in 4 minutes? a648 2700 10800 The ratio, in which tea costing Rs. 192 per kg is to be mixed with tea costing Rs. 150 per kg so that the (b) 1800",
-  "options": {},
-  "answer": null,
+  "question": "Running at the same constant rate, 6 identical machines can produce a total of 270 bottles per minute. At this rate, how many bottles could 10 such machines produce in 4 minutes?",
+  "options": {
+   "A": "648",
+   "B": "1800",
+   "C": "2700",
+   "D": "10800"
+  },
+  "answer": "B",
   "answer_text": null,
   "answer_note": null,
-  "answer_source": null,
+  "answer_source": "ai_answer",
   "has_visual": false,
   "text_source": "ocr",
   "page": 18,
@@ -4389,11 +4423,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete"
+   "reocr"
   ],
-  "images": [
-   "images/Secretariat-JAA-2018-Paper/q186.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -4403,12 +4435,17 @@
   "paper": "Paper",
   "q_no": 187,
   "context": null,
-  "question": "mixed tea when sold for Rs. 194.40 per kg, gives a profit of 20%. 6270\n(a)2:5 : ) 5:3 : .27% 3:2 6\n(b) 3:5 : 10230×10 What decimal of an hour is a second approximated to 5 decimal places? C",
-  "options": {},
-  "answer": null,
+  "question": "The ratio, in which tea costing Rs. 192 per kg is to be mixed with tea costing Rs. 150 per kg so that the mixed tea when sold for Rs. 194.40 per kg, gives a profit of 20%.",
+  "options": {
+   "A": "2:5",
+   "B": "3:5",
+   "C": "5:3",
+   "D": "3:2"
+  },
+  "answer": "A",
   "answer_text": null,
   "answer_note": null,
-  "answer_source": null,
+  "answer_source": "ai_answer",
   "has_visual": false,
   "text_source": "ocr",
   "page": 18,
@@ -4417,11 +4454,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete"
+   "reocr"
   ],
-  "images": [
-   "images/Secretariat-JAA-2018-Paper/q187.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -4431,12 +4466,17 @@
   "paper": "Paper",
   "q_no": 188,
   "context": null,
-  "question": "c0.00028 (a0.0025 0.000126\n(b) 0.0256",
-  "options": {},
-  "answer": null,
+  "question": "What decimal of an hour is a second approximated to 5 decimal places?",
+  "options": {
+   "A": "0.0025",
+   "B": "0.0256",
+   "C": "0.00028",
+   "D": "0.000126"
+  },
+  "answer": "C",
   "answer_text": null,
   "answer_note": null,
-  "answer_source": null,
+  "answer_source": "ai_answer",
   "has_visual": false,
   "text_source": "ocr",
   "page": 18,
@@ -4445,11 +4485,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete"
+   "reocr"
   ],
-  "images": [
-   "images/Secretariat-JAA-2018-Paper/q188.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -4459,12 +4497,17 @@
   "paper": "Paper",
   "q_no": 189,
   "context": null,
-  "question": "log$\\sqrt8}$ is equal to: 900 log 8 (c)/\n(a) 2 : (d) 1/2 hipse sailng the nhe two sides lghhouThe ng levatin the t e (b) 4",
-  "options": {},
-  "answer": null,
+  "question": "\\(\\frac{\\log \\sqrt{8}}{\\log 8}\\) is equal to:",
+  "options": {
+   "A": "2",
+   "B": "4",
+   "C": "\\(\\frac{1}{4}\\)",
+   "D": "\\(\\frac{1}{2}\\)"
+  },
+  "answer": "D",
   "answer_text": null,
   "answer_note": null,
-  "answer_source": null,
+  "answer_source": "ai_answer",
   "has_visual": false,
   "text_source": "ocr",
   "page": 18,
@@ -4473,12 +4516,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete",
-   "symbols"
+   "reocr"
   ],
-  "images": [
-   "images/Secretariat-JAA-2018-Paper/q189.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -4488,12 +4528,17 @@
   "paper": "Paper",
   "q_no": 190,
   "context": null,
-  "question": "lous bsve from the ships r n respecively. he lihhouse s 00 hih, the distance between the two ships is: (use approximate value of √3 as 1.73) 273 m 173 m 300 m A man buys Rs. 20 shares paying 9% dividend. The man wants to have an interest of 12% on his (b).200 m",
-  "options": {},
-  "answer": null,
+  "question": "Two ships are sailing in the sea on the two sides of a lighthouse. The angle of elevation of the top of the lighthouse is observed from the ships are 30° and 45° respectively. If the lighthouse is 100 m high, the distance between the two ships is: (use approximate value of \\(\\sqrt{3}\\) as 1.73)",
+  "options": {
+   "A": "173 m",
+   "B": "200 m",
+   "C": "273 m",
+   "D": "300 m"
+  },
+  "answer": "C",
   "answer_text": null,
   "answer_note": null,
-  "answer_source": null,
+  "answer_source": "ai_answer",
   "has_visual": false,
   "text_source": "ocr",
   "page": 18,
@@ -4502,12 +4547,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete",
-   "math"
+   "reocr"
   ],
-  "images": [
-   "images/Secretariat-JAA-2018-Paper/q190.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -4517,12 +4559,17 @@
   "paper": "Paper",
   "q_no": 191,
   "context": null,
-  "question": "money. The market value of each share is:\n(c) Rs. 18\na) Rs. 12 : Rs. 21\n(b)Rs. 15 : A",
-  "options": {},
-  "answer": null,
+  "question": "A man buys Rs. 20 shares paying 9% dividend. The man wants to have an interest of 12% on his money. The market value of each share is:",
+  "options": {
+   "A": "Rs. 12",
+   "B": "Rs. 15",
+   "C": "Rs. 18",
+   "D": "Rs. 21"
+  },
+  "answer": "B",
   "answer_text": null,
   "answer_note": null,
-  "answer_source": null,
+  "answer_source": "ai_answer",
   "has_visual": false,
   "text_source": "ocr",
   "page": 18,
@@ -4531,11 +4578,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete"
+   "reocr"
   ],
-  "images": [
-   "images/Secretariat-JAA-2018-Paper/q191.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -4545,12 +4590,17 @@
   "paper": "Paper",
   "q_no": 192,
   "context": null,
-  "question": "The point of intersection of the altitudes of a triangle is called its: Orthocentre Incentre Centroid rat between he lengh and he breadh a rectangular park : a man cycling alongh Excentre",
-  "options": {},
-  "answer": null,
+  "question": "The point of intersection of the altitudes of a triangle is called its:",
+  "options": {
+   "A": "Incentre",
+   "B": "Excentre",
+   "C": "Orthocentre",
+   "D": "Centroid"
+  },
+  "answer": "C",
   "answer_text": null,
   "answer_note": null,
-  "answer_source": null,
+  "answer_source": "ai_answer",
   "has_visual": false,
   "text_source": "ocr",
   "page": 18,
@@ -4559,11 +4609,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete"
+   "reocr"
   ],
-  "images": [
-   "images/Secretariat-JAA-2018-Paper/q192.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -4573,12 +4621,17 @@
   "paper": "Paper",
   "q_no": 193,
   "context": null,
-  "question": "boundary of the park at the speed of 12 km/hr completes one round in 8 minutes, then the area of the park (in sq. m) is: li=3:2 30720 $12x )153600 (a) 15360 (d 307200 B-18 31 96",
-  "options": {},
-  "answer": null,
+  "question": "The ratio between the length and the breadth of a rectangular park is 3 : 2. If a man cycling along the boundary of the park at the speed of 12 km/hr completes one round in 8 minutes, then the area of the park (in sq. m) is:",
+  "options": {
+   "A": "15360",
+   "B": "153600",
+   "C": "30720",
+   "D": "307200"
+  },
+  "answer": "B",
   "answer_text": null,
   "answer_note": null,
-  "answer_source": null,
+  "answer_source": "ai_answer",
   "has_visual": false,
   "text_source": "ocr",
   "page": 18,
@@ -4587,14 +4640,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete",
-   "symbols",
-   "math"
+   "reocr"
   ],
-  "images": [
-   "images/Secretariat-JAA-2018-Paper/q193.webp",
-   "images/Secretariat-JAA-2018-Paper/q193-1.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -4662,12 +4710,17 @@
   "paper": "Paper",
   "q_no": 196,
   "context": null,
-  "question": "If sec θ cosec θ = 0, then the value of (sec θ + cosec θ) is: √3/2 (c) 0\n(b) 2/√3 : d2√2",
-  "options": {},
-  "answer": null,
+  "question": "If \\(\\sec \\theta - \\text{cosec}\\,\\theta = 0\\), then the value of \\((\\sec \\theta + \\text{cosec}\\,\\theta)\\) is:",
+  "options": {
+   "A": "\\(\\frac{\\sqrt{3}}{2}\\)",
+   "B": "\\(\\frac{2}{\\sqrt{3}}\\)",
+   "C": "0",
+   "D": "\\(2\\sqrt{2}\\)"
+  },
+  "answer": "D",
   "answer_text": null,
   "answer_note": null,
-  "answer_source": null,
+  "answer_source": "ai_answer",
   "has_visual": false,
   "text_source": "ocr",
   "page": 19,
@@ -4676,12 +4729,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete",
-   "math"
+   "reocr"
   ],
-  "images": [
-   "images/Secretariat-JAA-2018-Paper/q196.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -4691,12 +4741,17 @@
   "paper": "Paper",
   "q_no": 197,
   "context": null,
-  "question": "If the sum of two numbers be multiplied by each number separately, the products so obtained are 247 and 1 14. The sum of the numbers is :\na) 19 : 21 20 23",
-  "options": {},
-  "answer": null,
+  "question": "If the sum of two numbers be multiplied by each number separately, the products so obtained are 247 and 114. The sum of the numbers is :",
+  "options": {
+   "A": "19",
+   "B": "20",
+   "C": "21",
+   "D": "23"
+  },
+  "answer": "A",
   "answer_text": null,
   "answer_note": null,
-  "answer_source": null,
+  "answer_source": "ai_answer",
   "has_visual": false,
   "text_source": "ocr",
   "page": 19,
@@ -4705,11 +4760,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete"
+   "reocr"
   ],
-  "images": [
-   "images/Secretariat-JAA-2018-Paper/q197.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -4719,12 +4772,17 @@
   "paper": "Paper",
   "q_no": 198,
   "context": null,
-  "question": "If the sum of two numbers is 21 and the sum of their squares is 401, then the product of the numbers is :\na) 18 : 24 b20 30",
-  "options": {},
-  "answer": null,
+  "question": "If the sum of two numbers is 21 and the sum of their squares is 401, then the product of the numbers is :",
+  "options": {
+   "A": "18",
+   "B": "20",
+   "C": "24",
+   "D": "30"
+  },
+  "answer": "B",
   "answer_text": null,
   "answer_note": null,
-  "answer_source": null,
+  "answer_source": "ai_answer",
   "has_visual": false,
   "text_source": "ocr",
   "page": 19,
@@ -4733,11 +4791,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete"
+   "reocr"
   ],
-  "images": [
-   "images/Secretariat-JAA-2018-Paper/q198.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -4747,12 +4803,17 @@
   "paper": "Paper",
   "q_no": 199,
   "context": null,
-  "question": "Coefficient of x in (x + 8)(6 - 3x) is :\na) 18 : )-18\n(b)30 : d-30",
-  "options": {},
-  "answer": null,
+  "question": "Coefficient of x in (x + 8)(6 - 3x) is :",
+  "options": {
+   "A": "18",
+   "B": "30",
+   "C": "-18",
+   "D": "-30"
+  },
+  "answer": "C",
   "answer_text": null,
   "answer_note": null,
-  "answer_source": null,
+  "answer_source": "ai_answer",
   "has_visual": false,
   "text_source": "ocr",
   "page": 19,
@@ -4761,11 +4822,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete"
+   "reocr"
   ],
-  "images": [
-   "images/Secretariat-JAA-2018-Paper/q199.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -4775,17 +4834,17 @@
   "paper": "Paper",
   "q_no": 200,
   "context": null,
-  "question": "In a cricket match, five batsmen A,B,C,D and E scored an average 36 runs. D scored 5 more than E; E scored 8 fewer than A; B scored as many as D and E combined; and B and:C scored 107 between them. How many runs did E scored? $6x-3x^{2}+48-24x\n(a) 40 : ) 25\n(b)20 0019149109 -32^{2}+4- : (d) 37 Assamese/Bengali/Bodo/Alternative English (Assamese) -M Av=36 B 9201 () (b) 5HEA-25+E+A-8 202.. -\n(a) : (b) : (c) 203. (c) 50\n(a) ( 50 (b) 50 204.\n(a) () : (c) 205. * 50 4\n(a) (b) : ) 206. () (b) ) 207. (c) 010985x SUCHA (b) * P=2x((+b) $\\ra 2 }$ \\ra2 $$ 1 x 2 22 $\\ra3}$\nSin30 2 57\n*53 2 Sl t =f tan= C~ b xj 1 = $\\fac { 2 }$\n67 tom30\n(d) 50\n(d) 1 = xx\n(d)\nL(p)\n() Q\n) ) -S00 208.\n(a) (b) 209. () > t 210. -\n(a)\n(b) 0 211. 1 () (b) 212. .50 0 () (b)* 213.\n(a) () 214.\n(a) (b) * 215. -\n(a) ( ) 216.\n(a) (b) ( 217. 18460 2 1 43 76 01\n(a) (b)9142 218. - 1 ,\n(a)1889 : 1879 219. - K K\na)$ (b) 220.5002\n(a) 12G (b) 16t : (c) 14Gt 221. - M\n(a) (b) G7370 222. ( 223. -\n(a)50 (b) 224. -1\n(a) b) B-20 )9\n11()\n)7\n(d)\n()\n() *750\n(c)\n()\n(c)\nC)\n1888\n) () 18G\n()\n)\nL (3\nc) C ()\n(2b(p)\n)\n(d)\n()\n()\n)\n(d)\n()\n(d) 1899\n()0\n)\nal (p)\n(d)M\n() 225. - L\n(a) QCR(b) E (F 226.\n(a) () 227. -k,\n(a) CP (b) 228. -1 M () (b) 00 229. - M M\n(a)2314207 (b) 230.\n(a) (5(b) * 231. - B\n(a) CT (b) 07 232. 'Assamese, Its Formation and Development' ()\n(b) t° 233. -\n(a) 14Gt : (b)11G 234. - 1\n(b) 3 T (G7 235. -\n(a) (b) 236. D\n(a) c (b)(20 237. 0 () (b)* 238. 21 0 (5 Q1 20H q- ) (b) Ok6 2ON 239. -\n(a)2 : (b) 3\n240. Log lolte (B) (b) C1 G.t. P B-21\n(c) 4\n()\nC)CANTA\n(c)\n(c) 7\\}$\nC) (\n()\n0 (\n(d) t°\n(c) 8T\n(c)\n(d)\n()\n()\n()T\nak ()\n(c) 4 t\n() ( (p)\n(d) 7\n)\n()\n()\n)\n(AL(p)\n(d)\n(P)\n)\nMas (p)\n(d) 5 Gt\n(d) CHE 241. T -\n(a) (b) 242. ) aL k (q) 243.\n(a) (b) 244. - D () (b) - 245.\n(a) rtGa\n(b) 5 GO 246. -1 Ray-3a\n(a)\n(b) 270 247. -\n(a) (b) 248.",
+  "question": "In a cricket match, five batsmen A,B,C,D and E scored an average 36 runs. D scored 5 more than E; E scored 8 fewer than A; B scored as many as D and E combined; and B and C scored 107 between them. How many runs did E scored?",
   "options": {
-   "A": "G9 31",
-   "B": "",
-   "C": "249. ()0 3 1 (9 250. - L aLo arke (9)",
-   "D": "engali)"
+   "A": "40",
+   "B": "20",
+   "C": "25",
+   "D": "37"
   },
-  "answer": null,
+  "answer": "B",
   "answer_text": null,
   "answer_note": null,
-  "answer_source": null,
+  "answer_source": "ai_answer",
   "has_visual": false,
   "text_source": "ocr",
   "page": 19,
@@ -4794,16 +4853,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete",
-   "symbols",
-   "math"
+   "reocr"
   ],
-  "images": [
-   "images/Secretariat-JAA-2018-Paper/q200.webp",
-   "images/Secretariat-JAA-2018-Paper/q200-1.webp",
-   "images/Secretariat-JAA-2018-Paper/q200-2.webp",
-   "images/Secretariat-JAA-2018-Paper/q200-3.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -4889,11 +4941,13 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "symbols",
+   "image_dropped_checked",
    "low_confidence",
-   "image_dropped_checked"
+   "symbols"
   ],
-  "images": [],
+  "images": [
+   "images/Secretariat-JAA-2018-Paper/q204.webp"
+  ],
   "in_site": true
  },
  {
@@ -5052,12 +5106,17 @@
   "paper": "Paper",
   "q_no": 215,
   "context": null,
-  "question": "The journey by car is as quick and perhaps quicker than by train. a b C\n216. a b d",
-  "options": {},
-  "answer": null,
+  "question": "The journey by car is as quick and perhaps quicker than by train.",
+  "options": {
+   "A": "journey",
+   "B": "as quick",
+   "C": "quicker",
+   "D": "by train"
+  },
+  "answer": "B",
   "answer_text": null,
   "answer_note": null,
-  "answer_source": null,
+  "answer_source": "ai_answer",
   "has_visual": false,
   "text_source": "ocr",
   "page": 25,
@@ -5066,11 +5125,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete"
+   "reocr"
   ],
-  "images": [
-   "images/Secretariat-JAA-2018-Paper/q215.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -5111,12 +5168,17 @@
   "paper": "Paper",
   "q_no": 218,
   "context": null,
-  "question": "Many a man could accomplish the task and indeed have accomplished it. a b C",
-  "options": {},
-  "answer": null,
+  "question": "Many a man could accomplish the task and indeed have accomplished it.",
+  "options": {
+   "A": "Many a man",
+   "B": "accomplish",
+   "C": "the task",
+   "D": "have accomplished it"
+  },
+  "answer": "D",
   "answer_text": null,
   "answer_note": null,
-  "answer_source": null,
+  "answer_source": "ai_answer",
   "has_visual": false,
   "text_source": "ocr",
   "page": 25,
@@ -5125,11 +5187,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete"
+   "reocr"
   ],
-  "images": [
-   "images/Secretariat-JAA-2018-Paper/q218.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -5170,17 +5230,17 @@
   "paper": "Paper",
   "q_no": 220,
   "context": null,
-  "question": "He married his older daughter to a doctor and the younger one to an engineer. a b\nDIRECTION:\nthe sons and daughters of the rich men who are attended 224",
+  "question": "He married his older daughter to a doctor and the younger one to an engineer.",
   "options": {
-   "A": "common interest of supporting the family, thatI228 poor man's son. It is for these reasons that, from the _230 self-reliant men have always sprung and always must spring.",
-   "B": "B-32 d d",
-   "C": "d A d d b C",
-   "D": "d of the rich. I always pity _and more is _ servants and have governesses at a 225 they have missed. It is 226 is, how free with the rich man's boy and of the poor so many strong, eminent and 229 the"
+   "A": "He married",
+   "B": "older daughter",
+   "C": "the younger one",
+   "D": "to an engineer"
   },
-  "answer": null,
+  "answer": "B",
   "answer_text": null,
   "answer_note": null,
-  "answer_source": null,
+  "answer_source": "ai_answer",
   "has_visual": false,
   "text_source": "ocr",
   "page": 25,
@@ -5189,11 +5249,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "possibly_merged"
+   "reocr"
   ],
-  "images": [
-   "images/Secretariat-JAA-2018-Paper/q220.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -5203,8 +5261,13 @@
   "paper": "Paper",
   "q_no": 221,
   "context": null,
-  "question": "(a) at (b) in",
-  "options": {},
+  "question": "It seems to be an accepted belief that if people only had plenty of money, they would be happy and useful and would get more out of life. As a rule, there is more genuine satisfaction [221] and more is obtained from life in the [222] cottages of the poor man than in the [223] of the rich. I always pity the sons and daughters of the rich men who are attended [224] servants and have governesses at a later age; at the same time I am glad to think that they do not know [225] they have missed. It is because I know how sweet and happy and pure the home of honest [226] is, how free [227] from perplexing care and from social envies and jealousies, how loving and united, its members are in the common interest of supporting the family, that I [228] with the rich man's boy and [229] the poor man's son. It is for these reasons that, from the [230] of the poor so many strong, eminent and self-reliant men have always sprung and always must spring. Choose the correct filler for blank 221.",
+  "options": {
+   "A": "at",
+   "B": "in",
+   "C": "with",
+   "D": "within"
+  },
   "answer": null,
   "answer_text": null,
   "answer_note": null,
@@ -5217,11 +5280,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete"
+   "reocr"
   ],
-  "images": [
-   "images/Secretariat-JAA-2018-Paper/q221.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -5231,12 +5292,17 @@
   "paper": "Paper",
   "q_no": 222,
   "context": null,
-  "question": "(a) poor (b) obscure",
-  "options": {},
-  "answer": null,
+  "question": "It seems to be an accepted belief that if people only had plenty of money, they would be happy and useful and would get more out of life. As a rule, there is more genuine satisfaction [221] and more is obtained from life in the [222] cottages of the poor man than in the [223] of the rich. I always pity the sons and daughters of the rich men who are attended [224] servants and have governesses at a later age; at the same time I am glad to think that they do not know [225] they have missed. It is because I know how sweet and happy and pure the home of honest [226] is, how free [227] from perplexing care and from social envies and jealousies, how loving and united, its members are in the common interest of supporting the family, that I [228] with the rich man's boy and [229] the poor man's son. It is for these reasons that, from the [230] of the poor so many strong, eminent and self-reliant men have always sprung and always must spring. Choose the correct filler for blank 222.",
+  "options": {
+   "A": "poor",
+   "B": "obscure",
+   "C": "humble",
+   "D": "proud"
+  },
+  "answer": "C",
   "answer_text": null,
   "answer_note": null,
-  "answer_source": null,
+  "answer_source": "ai_answer",
   "has_visual": false,
   "text_source": "ocr",
   "page": 26,
@@ -5245,11 +5311,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete"
+   "reocr"
   ],
-  "images": [
-   "images/Secretariat-JAA-2018-Paper/q222.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -5287,12 +5351,17 @@
   "paper": "Paper",
   "q_no": 224,
   "context": null,
-  "question": "(a) at (b) upon",
-  "options": {},
-  "answer": null,
+  "question": "It seems to be an accepted belief that if people only had plenty of money, they would be happy and useful and would get more out of life. As a rule, there is more genuine satisfaction [221] and more is obtained from life in the [222] cottages of the poor man than in the [223] of the rich. I always pity the sons and daughters of the rich men who are attended [224] servants and have governesses at a later age; at the same time I am glad to think that they do not know [225] they have missed. It is because I know how sweet and happy and pure the home of honest [226] is, how free [227] from perplexing care and from social envies and jealousies, how loving and united, its members are in the common interest of supporting the family, that I [228] with the rich man's boy and [229] the poor man's son. It is for these reasons that, from the [230] of the poor so many strong, eminent and self-reliant men have always sprung and always must spring. Choose the correct filler for blank 224.",
+  "options": {
+   "A": "at",
+   "B": "upon",
+   "C": "by",
+   "D": "with"
+  },
+  "answer": "C",
   "answer_text": null,
   "answer_note": null,
-  "answer_source": null,
+  "answer_source": "ai_answer",
   "has_visual": false,
   "text_source": "ocr",
   "page": 26,
@@ -5301,11 +5370,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete"
+   "reocr"
   ],
-  "images": [
-   "images/Secretariat-JAA-2018-Paper/q224.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -5402,12 +5469,17 @@
   "paper": "Paper",
   "q_no": 228,
   "context": null,
-  "question": "(a) pity (b) weep",
-  "options": {},
-  "answer": null,
+  "question": "It seems to be an accepted belief that if people only had plenty of money, they would be happy and useful and would get more out of life. As a rule, there is more genuine satisfaction [221] and more is obtained from life in the [222] cottages of the poor man than in the [223] of the rich. I always pity the sons and daughters of the rich men who are attended [224] servants and have governesses at a later age; at the same time I am glad to think that they do not know [225] they have missed. It is because I know how sweet and happy and pure the home of honest [226] is, how free [227] from perplexing care and from social envies and jealousies, how loving and united, its members are in the common interest of supporting the family, that I [228] with the rich man's boy and [229] the poor man's son. It is for these reasons that, from the [230] of the poor so many strong, eminent and self-reliant men have always sprung and always must spring. Choose the correct filler for blank 228.",
+  "options": {
+   "A": "pity",
+   "B": "weep",
+   "C": "condole",
+   "D": "sympathise"
+  },
+  "answer": "D",
   "answer_text": null,
   "answer_note": null,
-  "answer_source": null,
+  "answer_source": "ai_answer",
   "has_visual": false,
   "text_source": "ocr",
   "page": 26,
@@ -5416,11 +5488,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete"
+   "reocr"
   ],
-  "images": [
-   "images/Secretariat-JAA-2018-Paper/q228.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {

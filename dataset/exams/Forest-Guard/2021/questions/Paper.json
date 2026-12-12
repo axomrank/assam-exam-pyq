@@ -34,12 +34,12 @@
   "paper": "Paper",
   "q_no": 2,
   "context": null,
-  "question": "A Supreme Court's Judge retired at the age of",
+  "question": "A Supreme Court's Judge retired at the age of __.",
   "options": {
-   "A": "60 Years / 60",
-   "B": "62 years / 62",
-   "C": "65 years / 65 √",
-   "D": "70 years / 70"
+   "A": "60 years",
+   "B": "62 years",
+   "C": "65 years",
+   "D": "70 years"
   },
   "answer": "C",
   "answer_text": null,
@@ -53,11 +53,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "math"
+   "reocr"
   ],
-  "images": [
-   "images/Forest-Guard-2021-Paper/q002.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -369,10 +367,10 @@
   "context": null,
   "question": "The minimum age to qualify for election to the Lok Sabha is _.",
   "options": {
-   "A": "35years / 35",
-   "B": "25 years / 25 √",
-   "C": "20years / 20",
-   "D": "30years / 30"
+   "A": "35 years",
+   "B": "25 years",
+   "C": "20 years",
+   "D": "30 years"
   },
   "answer": "B",
   "answer_text": null,
@@ -386,11 +384,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "math"
+   "reocr"
   ],
-  "images": [
-   "images/Forest-Guard-2021-Paper/q013.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -765,12 +761,12 @@
   "paper": "Paper",
   "q_no": 26,
   "context": null,
-  "question": "The stone age people had the first domestic_",
+  "question": "The stone age people had the first domestic _.",
   "options": {
-   "A": "Dogs / √",
-   "B": "Sheep / ( KINE",
-   "C": "Horses / (ET",
-   "D": "Asses / STTE"
+   "A": "Dogs",
+   "B": "Sheep",
+   "C": "Horses",
+   "D": "Asses"
   },
   "answer": "A",
   "answer_text": null,
@@ -784,12 +780,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "math"
+   "reocr"
   ],
-  "images": [
-   "images/Forest-Guard-2021-Paper/q026.webp",
-   "images/Forest-Guard-2021-Paper/q026-1.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -1253,12 +1246,12 @@
   "paper": "Paper",
   "q_no": 42,
   "context": null,
-  "question": "Which of the following states has smallest land area ?",
+  "question": "Which of the following states has smallest land area?",
   "options": {
-   "A": "Goa / (STTET√",
-   "B": "sam /",
-   "C": "Bihar / T",
-   "D": "Mizam /(T"
+   "A": "Goa",
+   "B": "Assam",
+   "C": "Bihar",
+   "D": "Mizoram"
   },
   "answer": "A",
   "answer_text": null,
@@ -1272,11 +1265,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "math"
+   "reocr"
   ],
-  "images": [
-   "images/Forest-Guard-2021-Paper/q042.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -1683,11 +1674,11 @@
   "paper": "Paper",
   "q_no": 56,
   "context": null,
-  "question": "Total number of United Nations Security Council members is_.",
+  "question": "Total number of United Nations Security Council members is _.",
   "options": {
    "A": "5",
    "B": "10",
-   "C": "15√",
+   "C": "15",
    "D": "20"
   },
   "answer": "C",
@@ -1702,11 +1693,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "math"
+   "reocr"
   ],
-  "images": [
-   "images/Forest-Guard-2021-Paper/q056.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -1837,10 +1826,10 @@
   "context": null,
   "question": "The smallest day in the world is _.",
   "options": {
-   "A": "22November /22S",
-   "B": "22December / 22 f(",
-   "C": "23 January / 23 31TqST2",
-   "D": "21 December / 21 f(√"
+   "A": "22 November",
+   "B": "22 December",
+   "C": "23 January",
+   "D": "21 December"
   },
   "answer": "B",
   "answer_text": null,
@@ -1854,11 +1843,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "math"
+   "reocr"
   ],
-  "images": [
-   "images/Forest-Guard-2021-Paper/q061.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -2135,12 +2122,12 @@
   "paper": "Paper",
   "q_no": 71,
   "context": null,
-  "question": "Choose the number which is different from the other three.\n(A) 11 (B 13\n(C) 15√\n() 17 72.\n(A) 10\n(B) 11√\n(C) 15\n(D 16\n73.\n(A) 37\n(B) 49√\nD154 74.\n(A) 140 B 240\nC360\n(D 481√\n75.",
+  "question": "Choose the number which is different from the other three.",
   "options": {
-   "A": "3",
-   "B": "87",
-   "C": "27",
-   "D": "29√"
+   "A": "11",
+   "B": "13",
+   "C": "15",
+   "D": "17"
   },
   "answer": "C",
   "answer_text": null,
@@ -2154,12 +2141,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "math"
+   "reocr"
   ],
-  "images": [
-   "images/Forest-Guard-2021-Paper/q071.webp",
-   "images/Forest-Guard-2021-Paper/q071-1.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -2308,11 +2292,11 @@
   "paper": "Paper",
   "q_no": 76,
   "context": null,
-  "question": "If the cost of 10 pens is 100 rupees, then what is the price of 5 pens ? 10 100 (5 ?",
+  "question": "If the cost of 10 pens is 100 rupees, then what is the price of 5 pens ?",
   "options": {
    "A": "30",
    "B": "40",
-   "C": "50√",
+   "C": "50",
    "D": "70"
   },
   "answer": "C",
@@ -2327,12 +2311,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "math"
+   "reocr"
   ],
-  "images": [
-   "images/Forest-Guard-2021-Paper/q076.webp",
-   "images/Forest-Guard-2021-Paper/q076-1.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -2342,12 +2323,12 @@
   "paper": "Paper",
   "q_no": 77,
   "context": null,
-  "question": "If the cost of potato in the market is 7 30 per kg, what will be the cost of 5 kg of potato ? 30 5\n(A) 150 rupees / 150\n(B) 140 rupees / 140\n(C) 35 rupees / 35\n(D) 345 rupees / 345 Simply and choose the correct answer from below : :\n78.3+7-3×5+5\n(A) 25\n(B) 10\n(C) 8\n(D) 0√\n79.35-6+15÷5\n(A) 57\n(B) 32√\n(C) 47\n(D) 33 80.5-3×2-(3+4)+17",
+  "question": "If the cost of potato in the market is ₹ 30 per kg, what will be the cost of 5 kg of potato ?",
   "options": {
-   "A": "56",
-   "B": "87",
-   "C": "13",
-   "D": "9√"
+   "A": "150 rupees",
+   "B": "140 rupees",
+   "C": "35 rupees",
+   "D": "345 rupees"
   },
   "answer": "A",
   "answer_text": null,
@@ -2361,12 +2342,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "math"
+   "reocr"
   ],
-  "images": [
-   "images/Forest-Guard-2021-Paper/q077.webp",
-   "images/Forest-Guard-2021-Paper/q077-1.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -2376,12 +2354,12 @@
   "paper": "Paper",
   "q_no": 78,
   "context": null,
-  "question": "3+7-3×5+5",
+  "question": "Simply and choose the correct answer from below :\n3+7-3×5+5",
   "options": {
    "A": "25",
-   "B": "10 www..com",
+   "B": "10",
    "C": "8",
-   "D": "0√"
+   "D": "0"
   },
   "answer": "D",
   "answer_text": null,
@@ -2395,13 +2373,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "question_short",
-   "math"
+   "reocr"
   ],
-  "images": [
-   "images/Forest-Guard-2021-Paper/q078.webp",
-   "images/Forest-Guard-2021-Paper/q078-1.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -2450,7 +2424,7 @@
    "A": "56",
    "B": "87",
    "C": "13",
-   "D": "9√ www..com"
+   "D": "9"
   },
   "answer": "D",
   "answer_text": null,
@@ -2464,12 +2438,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "math"
+   "reocr"
   ],
-  "images": [
-   "images/Forest-Guard-2021-Paper/q080.webp",
-   "images/Forest-Guard-2021-Paper/q080-1.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -2544,9 +2515,9 @@
   "question": "8, 27, 64, _, 216, 343",
   "options": {
    "A": "78",
-   "B": "125√",
+   "B": "125",
    "C": "97",
-   "D": "66 (a)"
+   "D": "99"
   },
   "answer": "B",
   "answer_text": null,
@@ -2560,11 +2531,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "math"
+   "reocr"
   ],
-  "images": [
-   "images/Forest-Guard-2021-Paper/q083.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -2576,9 +2545,9 @@
   "context": null,
   "question": "2, 5, 7, _, 13, 17",
   "options": {
-   "A": "6 (∀)",
+   "A": "9",
    "B": "10",
-   "C": "11√",
+   "C": "11",
    "D": "12"
   },
   "answer": "C",
@@ -2593,13 +2562,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "symbols",
-   "math",
-   "low_confidence"
+   "reocr"
   ],
-  "images": [
-   "images/Forest-Guard-2021-Paper/q084.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -2640,10 +2605,10 @@
   "paper": "Paper",
   "q_no": 86,
   "context": null,
-  "question": "A2B, D4E, G6H, __, M10N",
+  "question": "A2B, D4E, G6H, _, M10N",
   "options": {
    "A": "I8G",
-   "B": "J8K√",
+   "B": "J8K",
    "C": "I8L",
    "D": "k10L"
   },
@@ -2659,11 +2624,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "math"
+   "reocr"
   ],
-  "images": [
-   "images/Forest-Guard-2021-Paper/q086.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -2733,12 +2696,12 @@
   "paper": "Paper",
   "q_no": 89,
   "context": null,
-  "question": "Which one of the following numbers is a perfect square ?\nOC (G ?",
+  "question": "Which one of the following numbers is a perfect square ?",
   "options": {
    "A": "27",
-   "B": "64√",
-   "C": "C109",
-   "D": "D55"
+   "B": "64",
+   "C": "109",
+   "D": "55"
   },
   "answer": "B",
   "answer_text": null,
@@ -2752,12 +2715,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "math",
-   "low_confidence"
+   "reocr"
   ],
-  "images": [
-   "images/Forest-Guard-2021-Paper/q089.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -2767,12 +2727,12 @@
   "paper": "Paper",
   "q_no": 90,
   "context": null,
-  "question": "A train is moving at a uniform speed of 90 km/hour. How far will it travel in 40minutes ?\n(A)20km / 20",
+  "question": "A train is moving at a uniform speed of 90 km/hour. How far will it travel in 40 minutes ?",
   "options": {
-   "A": "30 km / 30",
-   "B": "60km / 60",
-   "C": "120 km / 120",
-   "D": "Choose the correct synonyms:"
+   "A": "20 km",
+   "B": "30 km",
+   "C": "60 km",
+   "D": "120 km"
   },
   "answer": "C",
   "answer_text": null,
@@ -2786,12 +2746,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "match_unverified"
+   "reocr"
   ],
-  "images": [
-   "images/Forest-Guard-2021-Paper/q090.webp",
-   "images/Forest-Guard-2021-Paper/q090-1.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -3053,7 +3010,7 @@
   "question": "Can you lend me _ pen.",
   "options": {
    "A": "an",
-   "B": "a√",
+   "B": "a",
    "C": "the",
    "D": "some"
   },
@@ -3069,11 +3026,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "math"
+   "reocr"
   ],
-  "images": [
-   "images/Forest-Guard-2021-Paper/q099.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -3083,9 +3038,9 @@
   "paper": "Paper",
   "q_no": 100,
   "context": null,
-  "question": "Sita __ marry next month.",
+  "question": "Sita _ marry next month.",
   "options": {
-   "A": "will√",
+   "A": "will",
    "B": "might",
    "C": "can",
    "D": "none of these"
@@ -3102,11 +3057,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "math"
+   "reocr"
   ],
-  "images": [
-   "images/Forest-Guard-2021-Paper/q100.webp"
-  ],
+  "images": [],
   "in_site": true
  }
 ]

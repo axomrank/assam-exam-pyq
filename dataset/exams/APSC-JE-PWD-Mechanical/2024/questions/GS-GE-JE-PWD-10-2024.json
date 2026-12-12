@@ -2696,8 +2696,13 @@
   "paper": "GS-GE-JE-PWD-10-2024",
   "q_no": 95,
   "context": null,
-  "question": "The marked price of an article is 500. It was sold at successive discounts of 20% and 10%. The selling price of the article is ) 300\n(B) 356",
-  "options": {},
+  "question": "The marked price of an article is ₹500. It was sold at successive discounts of 20% and 10%. The selling price of the article is",
+  "options": {
+   "A": "₹300",
+   "B": "₹356",
+   "C": "₹375",
+   "D": "₹360"
+  },
   "answer": "D",
   "answer_text": null,
   "answer_note": null,
@@ -2710,11 +2715,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-JE-PWD-Mechanical-2024-GS-GE-JE-PWD-10-2024/q095.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {

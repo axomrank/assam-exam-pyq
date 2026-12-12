@@ -2429,11 +2429,11 @@
   "paper": "Sci-Offic-Toxi-GS-Directr-01-2025",
   "q_no": 84,
   "context": null,
-  "question": "A solenoid has a self-inductance of L henry. If the number of turns are doubled (keeping other parameters unchanged), its self-inductance",
+  "question": "A solenoid has a self-inductance of \\(L\\) henry. If the number of turns are doubled (keeping other parameters unchanged), its self-inductance",
   "options": {
-   "A": "becomes 4L henry L",
-   "B": "becomes $\\sqrt2 }$ henry",
-   "C": "becomes √2L henry",
+   "A": "becomes \\(4L\\) henry",
+   "B": "becomes \\(\\frac{L}{\\sqrt{2}}\\) henry",
+   "C": "becomes \\(\\sqrt{2}L\\) henry",
    "D": "remains the same"
   },
   "answer": "A",
@@ -2448,8 +2448,7 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "symbols",
-   "image_dropped_checked"
+   "reocr"
   ],
   "images": [],
   "in_site": true
@@ -2641,8 +2640,13 @@
   "paper": "Sci-Offic-Toxi-GS-Directr-01-2025",
   "q_no": 91,
   "context": null,
-  "question": "A bag contains 5 red, 3 white and 2 black balls. If a ball is picked at random, then the probability that it is red, is 1 1\n(A) 8 : (B) 5 3 (D)\n(C) 10",
-  "options": {},
+  "question": "A bag contains 5 red, 3 white and 2 black balls. If a ball is picked at random, then the probability that it is red, is",
+  "options": {
+   "A": "\\(\\frac{1}{8}\\)",
+   "B": "\\(\\frac{1}{5}\\)",
+   "C": "\\(\\frac{3}{10}\\)",
+   "D": "\\(\\frac{1}{2}\\)"
+  },
   "answer": "D",
   "answer_text": null,
   "answer_note": null,
@@ -2655,11 +2659,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-Forensic-Scientific-Officer-2025-Sci-Offic-Toxi-GS-Directr-01-2025/q091.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {

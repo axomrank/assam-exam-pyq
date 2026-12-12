@@ -64,17 +64,17 @@
   "paper": "Paper-I",
   "q_no": 3,
   "context": null,
-  "question": "If the circumference of a circle is 3.\t50%\nreduced by 50%, then the area\nof the circle will reduce by –\t?\n25%\n25%\n50%\t50%\n65%\t65%\n75 %\t75 %\nQ1\t3\tSeries-A",
+  "question": "If the circumference of a circle is reduced by 50%, then the area of the circle will reduce by –",
   "options": {
-   "A": "",
-   "B": "",
-   "C": "",
-   "D": ""
+   "A": "25%",
+   "B": "50%",
+   "C": "65%",
+   "D": "75%"
   },
-  "answer": null,
+  "answer": "D",
   "answer_text": null,
   "answer_note": null,
-  "answer_source": null,
+  "answer_source": "ai_answer",
   "has_visual": true,
   "text_source": "pdf_text",
   "page": 3,
@@ -83,12 +83,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete",
-   "options_repeat"
+   "reocr"
   ],
-  "images": [
-   "images/Assam-Police-Written-Test-2019-Paper-I/q003.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -161,17 +158,17 @@
   "paper": "Paper-I",
   "q_no": 6,
   "context": null,
-  "question": "A can do a piece of work in 6.\tA\n12 days and B can do it in 24\t,\tB\ndays. They started the work\ntogether. Calculate the number of\ndays to complete the work ?\t?\n(A) 8 days\t(B) 6 days",
+  "question": "A can do a piece of work in 12 days and B can do it in 24 days. They started the work together. Calculate the number of days to complete the work ?",
   "options": {
-   "A": "",
-   "B": "",
-   "C": "12 days Series-A",
-   "D": "7 days 4 Q1"
+   "A": "8 days",
+   "B": "6 days",
+   "C": "12 days",
+   "D": "7 days"
   },
-  "answer": null,
+  "answer": "A",
   "answer_text": null,
   "answer_note": null,
-  "answer_source": null,
+  "answer_source": "ai_answer",
   "has_visual": true,
   "text_source": "pdf_text",
   "page": 4,
@@ -180,12 +177,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete",
-   "options_repeat"
+   "reocr"
   ],
-  "images": [
-   "images/Assam-Police-Written-Test-2019-Paper-I/q006.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -872,12 +866,12 @@
   "paper": "Paper-I",
   "q_no": 30,
   "context": null,
-  "question": "Your doctor gave you 7 Capsules 30.\nto be taken one at 2 hours interval.\nHow long the Capsules last ?\n’ ?\n14 hours\n13 hours\n12 hours\nNone of these\nSeries-A\t10\tQ1",
+  "question": "Your doctor gave you 7 Capsules to be taken one at 2 hours interval. How long the Capsules last ?",
   "options": {
-   "A": "",
-   "B": "",
-   "C": "",
-   "D": ""
+   "A": "14 hours",
+   "B": "13 hours",
+   "C": "12 hours",
+   "D": "None of these"
   },
   "answer": null,
   "answer_text": null,
@@ -891,12 +885,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete",
-   "options_repeat"
+   "reocr"
   ],
-  "images": [
-   "images/Assam-Police-Written-Test-2019-Paper-I/q030.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {

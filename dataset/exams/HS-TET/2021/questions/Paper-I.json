@@ -1992,12 +1992,12 @@
   "paper": "Paper-I",
   "q_no": 69,
   "context": null,
-  "question": "If x=acos³θ, y=bsin³θ, then :\n2 2\n2 2 2 2\tx + y = 1",
+  "question": "If \\(x=a\\cos^{3}\\theta,\\ y=b\\sin^{3}\\theta\\), then :",
   "options": {
-   "A": "x +y =a +b 2 2 x ³ y ³",
-   "B": "₂ ₂ a b 2 2 x ³ y ³",
-   "C": "+ = 1 a b",
-   "D": "− = 1 a b"
+   "A": "\\(x^{2}+y^{2}=a^{2}+b^{2}\\)",
+   "B": "\\(\\frac{x^{2}}{a^{2}}+\\frac{y^{2}}{b^{2}}=1\\)",
+   "C": "\\(\\left(\\frac{x}{a}\\right)^{\\frac{2}{3}}+\\left(\\frac{y}{b}\\right)^{\\frac{2}{3}}=1\\)",
+   "D": "\\(\\left(\\frac{x}{a}\\right)^{\\frac{2}{3}}-\\left(\\frac{y}{b}\\right)^{\\frac{2}{3}}=1\\)"
   },
   "answer": "C",
   "answer_text": null,
@@ -2011,13 +2011,9 @@
   "topic": "Trigonometry",
   "subtopic": "Trigonometric identities",
   "flags": [
-   "symbols",
-   "math",
-   "needs_review"
+   "reocr"
   ],
-  "images": [
-   "images/HS-TET-2021-Paper-I/q069.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -2114,7 +2110,7 @@
   "paper": "Paper-I",
   "q_no": 73,
   "context": null,
-  "question": "x y + z x − y + z\nIf =\t=\t, the value of x : y : z is :\n5 11\t2",
+  "question": "If \\(\\frac{x}{5}=\\frac{y+z}{11}=\\frac{x-y+z}{2}\\), the value of x : y : z is :",
   "options": {
    "A": "3 : 4 : 7",
    "B": "4 : 5 : 7",
@@ -2133,12 +2129,9 @@
   "topic": "Algebra",
   "subtopic": "Ratio of variables",
   "flags": [
-   "symbols",
-   "math"
+   "reocr"
   ],
-  "images": [
-   "images/HS-TET-2021-Paper-I/q073.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -2177,12 +2170,12 @@
   "paper": "Paper-I",
   "q_no": 75,
   "context": null,
-  "question": "{∅} is a/an :",
+  "question": "\\(\\{\\varnothing\\}\\) is a/an :",
   "options": {
    "A": "Null set",
    "B": "Unit set",
    "C": "Infinite set",
-   "D": "Universal set 32"
+   "D": "Universal set"
   },
   "answer": "B",
   "answer_text": null,
@@ -2196,12 +2189,9 @@
   "topic": "Algebra",
   "subtopic": "Sets",
   "flags": [
-   "symbols",
-   "needs_review"
+   "reocr"
   ],
-  "images": [
-   "images/HS-TET-2021-Paper-I/q075.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -2211,11 +2201,11 @@
   "paper": "Paper-I",
   "q_no": 76,
   "context": null,
-  "question": "If ABC and PQR are two similar triangles and m ∠Q=758, m ∠R=658, then the measure of\nthe ∠A is :",
+  "question": "If ABC and PQR are two similar triangles and \\(m\\angle Q=75^{\\circ}\\), \\(m\\angle R=65^{\\circ}\\), then the measure of the \\(\\angle A\\) is :",
   "options": {
-   "A": "308",
-   "B": "408",
-   "C": "508",
+   "A": "30°",
+   "B": "40°",
+   "C": "50°",
    "D": "None of these"
   },
   "answer": "B",
@@ -2230,13 +2220,9 @@
   "topic": "Geometry & Mensuration",
   "subtopic": "Similar triangles",
   "flags": [
-   "symbols",
-   "math",
-   "needs_review"
+   "reocr"
   ],
-  "images": [
-   "images/HS-TET-2021-Paper-I/q076.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -2362,11 +2348,11 @@
   "paper": "Paper-I",
   "q_no": 81,
   "context": null,
-  "question": "A and B are acute angles, sin(A+B)=1 and cot(A−B)= 3, then the value of A and B\nare :",
+  "question": "A and B are acute angles, \\(\\sin(A+B)=1\\) and \\(\\cot(A-B)=\\sqrt{3}\\), then the value of A and B are :",
   "options": {
-   "A": "458 and 458",
-   "B": "308 and 608",
-   "C": "608 and 308",
+   "A": "45° and 45°",
+   "B": "30° and 60°",
+   "C": "60° and 30°",
    "D": "None of these"
   },
   "answer": "C",
@@ -2381,12 +2367,9 @@
   "topic": "Trigonometry",
   "subtopic": "Trigonometric equations",
   "flags": [
-   "symbols",
-   "math"
+   "reocr"
   ],
-  "images": [
-   "images/HS-TET-2021-Paper-I/q081.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -2425,11 +2408,11 @@
   "paper": "Paper-I",
   "q_no": 83,
   "context": null,
-  "question": "1\t1\nThe roots of the equation x + = 4 + are :\nx\t4",
+  "question": "The roots of the equation \\(x+\\frac{1}{x}=4+\\frac{1}{4}\\) are :",
   "options": {
-   "A": "4 and −4",
-   "B": "2 and 2",
-   "C": "4 and 4",
+   "A": "4 and \\(-4\\)",
+   "B": "2 and \\(\\frac{1}{2}\\)",
+   "C": "4 and \\(\\frac{1}{4}\\)",
    "D": "None of these"
   },
   "answer": "D",
@@ -2444,12 +2427,9 @@
   "topic": "Algebra",
   "subtopic": "Quadratic equations",
   "flags": [
-   "symbols",
-   "math"
+   "reocr"
   ],
-  "images": [
-   "images/HS-TET-2021-Paper-I/q083.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -2546,10 +2526,10 @@
   "paper": "Paper-I",
   "q_no": 87,
   "context": null,
-  "question": "The length of the diagonal of a square whose area is 16900 m² is :",
+  "question": "The length of the diagonal of a square whose area is \\(16900\\ \\text{m}^{2}\\) is :",
   "options": {
    "A": "130 m",
-   "B": "130 2 m",
+   "B": "\\(130\\sqrt{2}\\) m",
    "C": "169 m",
    "D": "144 m"
   },
@@ -2564,10 +2544,10 @@
   "subject": "Mathematics",
   "topic": "Geometry & Mensuration",
   "subtopic": "Squares",
-  "flags": [],
-  "images": [
-   "images/HS-TET-2021-Paper-I/q087.webp"
+  "flags": [
+   "reocr"
   ],
+  "images": [],
   "in_site": true
  },
  {
@@ -2695,12 +2675,12 @@
   "paper": "Paper-I",
   "q_no": 92,
   "context": null,
-  "question": "a\nIf tanθ=, the value of sec²θ−tan²θ is :\nb",
+  "question": "If \\(\\tan\\theta=\\frac{a}{b}\\), the value of \\(\\sec^{2}\\theta-\\tan^{2}\\theta\\) is :",
   "options": {
    "A": "0",
    "B": "1",
-   "C": "a²",
-   "D": "b²"
+   "C": "\\(a^{2}\\)",
+   "D": "\\(b^{2}\\)"
   },
   "answer": "B",
   "answer_text": null,
@@ -2714,12 +2694,9 @@
   "topic": "Trigonometry",
   "subtopic": "Trigonometric identities",
   "flags": [
-   "symbols",
-   "math"
+   "reocr"
   ],
-  "images": [
-   "images/HS-TET-2021-Paper-I/q092.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -2874,11 +2851,11 @@
   "paper": "Paper-I",
   "q_no": 98,
   "context": null,
-  "question": "There are two letters and two addressed envelopes. The chance that all letters are not\ndespatched in the right envelopes is :\n3\t1\t1",
+  "question": "There are two letters and two addressed envelopes. The chance that all letters are not despatched in the right envelopes is :",
   "options": {
-   "A": "4",
-   "B": "4",
-   "C": "2",
+   "A": "\\(\\frac{3}{4}\\)",
+   "B": "\\(\\frac{1}{4}\\)",
+   "C": "\\(\\frac{1}{2}\\)",
    "D": "1"
   },
   "answer": "C",
@@ -2893,11 +2870,9 @@
   "topic": "Statistics & Probability",
   "subtopic": "Probability",
   "flags": [
-   "options_repeat"
+   "reocr"
   ],
-  "images": [
-   "images/HS-TET-2021-Paper-I/q098.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {

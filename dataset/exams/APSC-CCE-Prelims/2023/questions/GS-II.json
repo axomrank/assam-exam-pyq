@@ -2027,12 +2027,12 @@
   "paper": "GS-II",
   "q_no": 69,
   "context": null,
-  "question": "A cylinder whose height is $\\frac2 }$ of its diameter has the same volume as that of a sphere of radius 8 cm. The radius of the cylinder is\n(A) 8 cm",
+  "question": "A cylinder whose height is \\(\\frac{2}{3}\\) of its diameter has the same volume as that of a sphere of radius 8 cm. The radius of the cylinder is",
   "options": {
-   "A": "4 cm",
-   "B": "2 cm",
-   "C": "5 cm",
-   "D": "BBDC-II-23/31-A (2) 25 [ P.T.O."
+   "A": "8 cm",
+   "B": "4 cm",
+   "C": "2 cm",
+   "D": "5 cm"
   },
   "answer": "A",
   "answer_text": null,
@@ -2046,12 +2046,9 @@
   "topic": "Geometry & Mensuration",
   "subtopic": "Cylinders and spheres",
   "flags": [
-   "symbols",
-   "match_unverified"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-CCE-Prelims-2023-GS-II/q069.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -2119,11 +2116,11 @@
   "paper": "GS-II",
   "q_no": 72,
   "context": null,
-  "question": "4x2 +9y^{2 +16z2 +12xy+24yz+16xz is equal to",
+  "question": "\\(4x^{2}+9y^{2}+16z^{2}+12xy+24yz+16xz\\) is equal to",
   "options": {
-   "A": "(2x-3y-4z)²2",
-   "B": "(2x+3y-4z)2",
-   "C": "(2x + 3y + 4z)2",
+   "A": "\\((2x-3y-4z)^{2}\\)",
+   "B": "\\((2x+3y-4z)^{2}\\)",
+   "C": "\\((2x+3y+4z)^{2}\\)",
    "D": "Cannot be determined"
   },
   "answer": "C",
@@ -2138,12 +2135,9 @@
   "topic": "Algebra",
   "subtopic": "Algebraic identities",
   "flags": [
-   "symbols",
-   "low_confidence"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-CCE-Prelims-2023-GS-II/q072.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -2213,8 +2207,13 @@
   "paper": "GS-II",
   "q_no": 75,
   "context": null,
-  "question": "The radius of a wheel is 21 cm. How many revolutions will it make in travelling 924 m? [Use π = 22 ]\n(A) 7\n(B) 11",
-  "options": {},
+  "question": "The radius of a wheel is 21 cm. How many revolutions will it make in travelling 924 m? [Use \\(\\pi = \\frac{22}{7}\\)]",
+  "options": {
+   "A": "7",
+   "B": "11",
+   "C": "200",
+   "D": "700"
+  },
   "answer": "D",
   "answer_text": null,
   "answer_note": null,
@@ -2227,12 +2226,9 @@
   "topic": "Geometry & Mensuration",
   "subtopic": "Circles",
   "flags": [
-   "options_incomplete",
-   "math"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-CCE-Prelims-2023-GS-II/q075.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -2242,12 +2238,12 @@
   "paper": "GS-II",
   "q_no": 76,
   "context": null,
-  "question": "If √3 = 1·7321, then the value of √192 1 $\\q48\\sqqrt s$",
+  "question": "If \\(\\sqrt{3}=1.7321\\), then the value of \\(\\sqrt{192}-\\frac{1}{2}\\sqrt{48}-\\sqrt{75}\\) is",
   "options": {
-   "A": "8·661",
-   "B": "4·331",
-   "C": "1·7321",
-   "D": "-1·746"
+   "A": "8.661",
+   "B": "4.331",
+   "C": "1.7321",
+   "D": "-1.746"
   },
   "answer": "C",
   "answer_text": null,
@@ -2261,12 +2257,9 @@
   "topic": "Number System",
   "subtopic": "Surds and roots",
   "flags": [
-   "symbols",
-   "math"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-CCE-Prelims-2023-GS-II/q076.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -2276,12 +2269,12 @@
   "paper": "GS-II",
   "q_no": 77,
   "context": null,
-  "question": "A student was asked to find the arithmetic mean of the following 12 numbers : 3, 11, 7, 9, 15, 13, 8, 19, 17, 21, 14 and x He found the arithmetic mean to be 12. The value of x is",
+  "question": "A student was asked to find the arithmetic mean of the following 12 numbers :\n3, 11, 7, 9, 15, 13, 8, 19, 17, 21, 14 and \\(x\\)\nHe found the arithmetic mean to be 12. The value of \\(x\\) is",
   "options": {
    "A": "3",
    "B": "7",
    "C": "17",
-   "D": "BBDC-II-23/31-A (2) 27 [ P.T.O."
+   "D": "31"
   },
   "answer": "B",
   "answer_text": null,
@@ -2295,11 +2288,9 @@
   "topic": "Statistics & Probability",
   "subtopic": "Mean",
   "flags": [
-   "match_unverified"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-CCE-Prelims-2023-GS-II/q077.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {

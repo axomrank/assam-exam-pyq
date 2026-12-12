@@ -360,10 +360,10 @@
   "paper": "Urban-Tech-GS-Gen-Eng-16-2023",
   "q_no": 13,
   "context": null,
-  "question": "Which of the following statements is/are not correct about the Niyukti' portal of Assam? I. Niyukti portal offers the online recruitmentsolution as a service. II. The need of owing recruitment portal is necessary for availing the benefits of Niyukti portal. III. The benefit of Niyukti portal is taken by many organizations and the number is growing day-by-day. IV. The Niyukti portal offers all major services right from setting up of application to publishing of results available at the office login of the recruiter.",
+  "question": "Which of the following statements is/are not correct about the 'Niyukti' portal of Assam?\nI. Niyukti portal offers the online recruitment solution as a service.\nII. The need of owing recruitment portal is necessary for availing the benefits of Niyukti portal.\nIII. The benefit of Niyukti portal is taken by many organizations and the number is growing day-by-day.\nIV. The Niyukti portal offers all major services right from setting up of application to publishing of results available at the office login of the recruiter.\nSelect the correct option.",
   "options": {
-   "A": "Select the correct option.",
-   "B": "I only II only",
+   "A": "I only",
+   "B": "II only",
    "C": "I and III only",
    "D": "None of the above"
   },
@@ -379,11 +379,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "match_unverified"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-Urban-Technical-Officer-2023-Urban-Tech-GS-Gen-Eng-16-2023/q013.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {

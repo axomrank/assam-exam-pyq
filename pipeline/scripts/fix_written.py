@@ -13,10 +13,10 @@ def image_of(f, q):
 for f in glob.glob(DS + 'exams/*/*/questions/*.json'):
     Q = json.load(open(f)); ch = False
     written = len(Q) <= 20 and not any(q.get('answer') for q in Q)
-    maths = re.search(r'(?i)math|stat', os.path.basename(f))
+    maths = re.search(r'(?i)math|stat', os.path.basename(f)) and not any('\\(' in q['question'] for q in Q)
     for q in Q:
         if q['images'] or not q.get('options') or q.get('answer'): continue
-        txt = q['question'] + ' ' + ' '.join(q['options'].values())
+        txt = re.sub(r'\\\(.*?\\\)', ' ', q['question'] + ' ' + ' '.join(q['options'].values()), flags=re.S)
         if JUNK.search(txt) or (written and maths):
             im = image_of(f, q)
             if im: q['images'] = [im]; q['flags'] = sorted(set(q.get('flags') or []) | {'symbols'}); ch = True; c['image_back'] += 1

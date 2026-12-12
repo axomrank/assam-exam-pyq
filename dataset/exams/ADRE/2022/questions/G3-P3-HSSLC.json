@@ -1168,7 +1168,7 @@
   "paper": "G3-P3-HSSLC",
   "q_no": 41,
   "context": null,
-  "question": "The LCM of two numbers is 40 and their HCF is 4. If the difference between\nthe two numbers is 12, then the sum of the numbers is :",
+  "question": "The LCM of two numbers is 40 and their HCF is 4. If the difference between the two numbers is 12, then the sum of the numbers is :",
   "options": {
    "A": "20",
    "B": "24",
@@ -1186,10 +1186,10 @@
   "subject": "Mathematics",
   "topic": "Number System",
   "subtopic": "LCM and HCF",
-  "flags": [],
-  "images": [
-   "images/ADRE-2022-G3-P3-HSSLC/q041.webp"
+  "flags": [
+   "reocr"
   ],
+  "images": [],
   "in_site": true
  },
  {
@@ -1199,7 +1199,7 @@
   "paper": "G3-P3-HSSLC",
   "q_no": 42,
   "context": null,
-  "question": "The value of the expression\n51 + 134 + 5 42 + 16 + 9\nis :",
+  "question": "The value of the expression \\(\\sqrt{51+\\sqrt{134+5\\sqrt{42+\\sqrt{16}+\\sqrt{9}}}}\\) is :",
   "options": {
    "A": "52",
    "B": "8",
@@ -1218,12 +1218,9 @@
   "topic": "Number System",
   "subtopic": "Surds and roots",
   "flags": [
-   "math",
-   "needs_review"
+   "reocr"
   ],
-  "images": [
-   "images/ADRE-2022-G3-P3-HSSLC/q042.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -1291,12 +1288,12 @@
   "paper": "G3-P3-HSSLC",
   "q_no": 45,
   "context": null,
-  "question": "1 1 1\t2\nThe smallest among,, and is :\n2 3 4\t3\n2\t1",
+  "question": "The smallest among \\(\\sqrt{\\frac{1}{2}}\\), \\(\\sqrt{\\frac{1}{3}}\\), \\(\\sqrt{\\frac{1}{4}}\\) and \\(\\sqrt{\\frac{2}{3}}\\) is :",
   "options": {
-   "A": "3 1",
-   "B": "2 1",
-   "C": "3",
-   "D": "4"
+   "A": "\\(\\sqrt{\\frac{2}{3}}\\)",
+   "B": "\\(\\sqrt{\\frac{1}{2}}\\)",
+   "C": "\\(\\sqrt{\\frac{1}{3}}\\)",
+   "D": "\\(\\sqrt{\\frac{1}{4}}\\)"
   },
   "answer": "D",
   "answer_text": null,
@@ -1309,10 +1306,10 @@
   "subject": "Mathematics",
   "topic": "Number System",
   "subtopic": "Fractions",
-  "flags": [],
-  "images": [
-   "images/ADRE-2022-G3-P3-HSSLC/q045.webp"
+  "flags": [
+   "reocr"
   ],
+  "images": [],
   "in_site": true
  },
  {
@@ -1322,12 +1319,12 @@
   "paper": "G3-P3-HSSLC",
   "q_no": 46,
   "context": null,
-  "question": "If x = 3, then the value of x⁴ + is :\nx⁴\n1\t1",
+  "question": "If \\(x=\\sqrt{3}\\), then the value of \\(x^{4}+\\frac{1}{x^{4}}\\) is :",
   "options": {
-   "A": "9 9 1",
-   "B": "2 9 1",
-   "C": "9 2",
-   "D": "9"
+   "A": "\\(9\\frac{1}{9}\\)",
+   "B": "\\(2\\frac{1}{9}\\)",
+   "C": "\\(9\\frac{1}{2}\\)",
+   "D": "\\(\\frac{1}{9}\\)"
   },
   "answer": "A",
   "answer_text": null,
@@ -1341,11 +1338,9 @@
   "topic": "Algebra",
   "subtopic": "Algebraic identities",
   "flags": [
-   "math"
+   "reocr"
   ],
-  "images": [
-   "images/ADRE-2022-G3-P3-HSSLC/q046.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -1355,7 +1350,7 @@
   "paper": "G3-P3-HSSLC",
   "q_no": 47,
   "context": null,
-  "question": "x y z\tx + y +z\nIf = =, then\tis equal to\n3 4 7\t2z",
+  "question": "If \\(\\frac{x}{3}=\\frac{y}{4}=\\frac{z}{7}\\), then \\(\\frac{x+y+z}{2z}\\) is equal to",
   "options": {
    "A": "1",
    "B": "3",
@@ -1374,12 +1369,9 @@
   "topic": "Algebra",
   "subtopic": "Ratio of variables",
   "flags": [
-   "math",
-   "needs_review"
+   "reocr"
   ],
-  "images": [
-   "images/ADRE-2022-G3-P3-HSSLC/q047.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -1447,12 +1439,12 @@
   "paper": "G3-P3-HSSLC",
   "q_no": 50,
   "context": null,
-  "question": "If the salary of A is 25% more than that of B, how much percentage is the\nsalary of B lower than that of A ?",
+  "question": "If the salary of A is 25% more than that of B, how much percentage is the salary of B lower than that of A ?",
   "options": {
-   "A": "20% 1",
-   "B": "25% 2",
-   "C": "12 % 2",
-   "D": "16 % 3"
+   "A": "20%",
+   "B": "25%",
+   "C": "\\(12\\frac{1}{2}\\)%",
+   "D": "\\(16\\frac{2}{3}\\)%"
   },
   "answer": "A",
   "answer_text": null,
@@ -1465,10 +1457,10 @@
   "subject": "Mathematics",
   "topic": "Arithmetic",
   "subtopic": "Percentage",
-  "flags": [],
-  "images": [
-   "images/ADRE-2022-G3-P3-HSSLC/q050.webp"
+  "flags": [
+   "reocr"
   ],
+  "images": [],
   "in_site": true
  },
  {
@@ -1507,12 +1499,12 @@
   "paper": "G3-P3-HSSLC",
   "q_no": 52,
   "context": null,
-  "question": "a\nIf cos θ =, then the value of sec θ will be :\nb\na² – b²\tb",
+  "question": "If \\(\\cos\\theta=\\frac{a}{b}\\), then the value of \\(\\sec\\theta\\) will be :",
   "options": {
-   "A": "b 2 2",
-   "B": "a b",
-   "C": "a + b",
-   "D": "a + b"
+   "A": "\\(\\frac{\\sqrt{a^{2}-b^{2}}}{b}\\)",
+   "B": "\\(\\frac{b}{a}\\)",
+   "C": "\\(\\sqrt{a^{2}+b^{2}}\\)",
+   "D": "\\(\\frac{b}{a+b}\\)"
   },
   "answer": "B",
   "answer_text": null,
@@ -1526,13 +1518,9 @@
   "topic": "Trigonometry",
   "subtopic": "Trigonometric ratios",
   "flags": [
-   "options_repeat",
-   "math",
-   "needs_review"
+   "reocr"
   ],
-  "images": [
-   "images/ADRE-2022-G3-P3-HSSLC/q052.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -1544,10 +1532,10 @@
   "context": null,
   "question": "The perimeter of an equilateral triangle is 6 cm. The area of the triangle is :",
   "options": {
-   "A": "6 cm²",
-   "B": "6 cm²",
-   "C": "3 cm²",
-   "D": "3 cm²"
+   "A": "\\(6\\ \\text{cm}^{2}\\)",
+   "B": "\\(\\sqrt{6}\\ \\text{cm}^{2}\\)",
+   "C": "\\(3\\ \\text{cm}^{2}\\)",
+   "D": "\\(\\sqrt{3}\\ \\text{cm}^{2}\\)"
   },
   "answer": "D",
   "answer_text": null,
@@ -1561,11 +1549,9 @@
   "topic": "Geometry & Mensuration",
   "subtopic": "Triangles",
   "flags": [
-   "options_repeat"
+   "reocr"
   ],
-  "images": [
-   "images/ADRE-2022-G3-P3-HSSLC/q053.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -1575,7 +1561,7 @@
   "paper": "G3-P3-HSSLC",
   "q_no": 54,
   "context": null,
-  "question": "The value of 0.04 + 1.44 + 1.69 + 0.0009 is :",
+  "question": "The value of \\(\\sqrt{0.04}+\\sqrt{1.44}+\\sqrt{1.69}+\\sqrt{0.0009}\\) is :",
   "options": {
    "A": "1.73",
    "B": "2.03",
@@ -1594,11 +1580,9 @@
   "topic": "Number System",
   "subtopic": "Square roots",
   "flags": [
-   "needs_review"
+   "reocr"
   ],
-  "images": [
-   "images/ADRE-2022-G3-P3-HSSLC/q054.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -1695,12 +1679,12 @@
   "paper": "G3-P3-HSSLC",
   "q_no": 58,
   "context": null,
-  "question": "225 25 16\nFind the value of\t–\t–.\n729 144 81\n5\t7",
+  "question": "Find the value of \\(\\sqrt{\\frac{225}{729}}-\\sqrt{\\frac{25}{144}}-\\sqrt{\\frac{16}{81}}\\).",
   "options": {
-   "A": "– 9 20",
-   "B": "– 12 11",
-   "C": "– 27",
-   "D": "– 36"
+   "A": "\\(-\\frac{5}{9}\\)",
+   "B": "\\(-\\frac{7}{12}\\)",
+   "C": "\\(-\\frac{20}{27}\\)",
+   "D": "\\(-\\frac{11}{36}\\)"
   },
   "answer": "D",
   "answer_text": null,
@@ -1714,11 +1698,9 @@
   "topic": "Number System",
   "subtopic": "Square roots",
   "flags": [
-   "math"
+   "reocr"
   ],
-  "images": [
-   "images/ADRE-2022-G3-P3-HSSLC/q058.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -2674,7 +2656,7 @@
   "paper": "G3-P3-HSSLC",
   "q_no": 91,
   "context": null,
-  "question": "1 1 1\nThe ratio of the sides of a triangle is : : and its perimeter is 104 cm. The\n2 3 4\nlongest arm of the triangle is :",
+  "question": "The ratio of the sides of a triangle is \\(\\frac{1}{2}:\\frac{1}{3}:\\frac{1}{4}\\) and its perimeter is 104 cm. The longest arm of the triangle is :",
   "options": {
    "A": "52 cm",
    "B": "48 cm",
@@ -2692,10 +2674,10 @@
   "subject": "Mathematics",
   "topic": "Geometry & Mensuration",
   "subtopic": "Triangles",
-  "flags": [],
-  "images": [
-   "images/ADRE-2022-G3-P3-HSSLC/q091.webp"
+  "flags": [
+   "reocr"
   ],
+  "images": [],
   "in_site": true
  },
  {

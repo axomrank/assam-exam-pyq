@@ -128,7 +128,7 @@
   "context": null,
   "question": "EMACIATION",
   "options": {
-   "A": "Invigoration A",
+   "A": "Invigoration",
    "B": "Glorification",
    "C": "Amelioration",
    "D": "Inundation"
@@ -145,11 +145,10 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "question_short"
+   "question_short",
+   "reocr"
   ],
-  "images": [
-   "images/Gauhati-High-Court-JAA-2023-Paper/q012.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -1607,17 +1606,17 @@
   "paper": "Paper",
   "q_no": 68,
   "context": null,
-  "question": "--------is the process of dividing the disk into tracks and sectors?\nTracking\nFormatting\nCrashing\nAllotting",
+  "question": "--------------is the process of dividing the disk into tracks and sectors?",
   "options": {
-   "A": "",
-   "B": "",
-   "C": "",
-   "D": ""
+   "A": "Tracking",
+   "B": "Formatting",
+   "C": "Crashing",
+   "D": "Allotting"
   },
-  "answer": null,
+  "answer": "B",
   "answer_text": null,
   "answer_note": null,
-  "answer_source": null,
+  "answer_source": "ai_answer",
   "has_visual": false,
   "text_source": "ocr",
   "page": 9,
@@ -1626,12 +1625,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete",
-   "options_repeat"
+   "reocr"
   ],
-  "images": [
-   "images/Gauhati-High-Court-JAA-2023-Paper/q068.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -1904,17 +1900,17 @@
   "paper": "Paper",
   "q_no": 79,
   "context": null,
-  "question": "which system is used by the digitai Computers to encode data and programs?\nBinary\nDecimal\nOctal\nHexa Decimal",
+  "question": "Which system is used by the digital Computers to encode data and programs?",
   "options": {
-   "A": "",
-   "B": "",
-   "C": "",
-   "D": ""
+   "A": "Binary",
+   "B": "Decimal",
+   "C": "Octal",
+   "D": "Hexa Decimal"
   },
-  "answer": null,
+  "answer": "A",
   "answer_text": null,
   "answer_note": null,
-  "answer_source": null,
+  "answer_source": "ai_answer",
   "has_visual": false,
   "text_source": "ocr",
   "page": 10,
@@ -1923,12 +1919,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete",
-   "options_repeat"
+   "reocr"
   ],
-  "images": [
-   "images/Gauhati-High-Court-JAA-2023-Paper/q079.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -2317,12 +2310,17 @@
   "paper": "Paper",
   "q_no": 93,
   "context": null,
-  "question": "One writes all numbers from 50 to 99 without the digits 2 and 7. How many numbers have been written?\n(b) 36\n(c) 40 () 38",
-  "options": {},
-  "answer": null,
+  "question": "One writes all numbers from 50 to 99 without the digits 2 and 7. How many numbers have been written?",
+  "options": {
+   "A": "32",
+   "B": "36",
+   "C": "40",
+   "D": "38"
+  },
+  "answer": "A",
   "answer_text": null,
   "answer_note": null,
-  "answer_source": null,
+  "answer_source": "ai_answer",
   "has_visual": false,
   "text_source": "ocr",
   "page": 12,
@@ -2331,11 +2329,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete"
+   "reocr"
   ],
-  "images": [
-   "images/Gauhati-High-Court-JAA-2023-Paper/q093.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -2519,12 +2515,12 @@
   "paper": "Paper",
   "q_no": 100,
   "context": null,
-  "question": "If the radius of a circle is increased by 50%o, the perimeter of the circle will increase by-\n(a) 20%\n(b) 30%\n(c) 40%",
+  "question": "If the radius of a circle is increased by 50%, the perimeter of the circle will increase by—",
   "options": {
-   "A": "50%",
-   "B": "Assamese Section-",
-   "C": "Q. (101- 105)",
-   "D": "06703146173762429"
+   "A": "20%",
+   "B": "30%",
+   "C": "40%",
+   "D": "50%"
   },
   "answer": "D",
   "answer_text": null,
@@ -2538,11 +2534,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "low_confidence"
+   "reocr"
   ],
-  "images": [
-   "images/Gauhati-High-Court-JAA-2023-Paper/q100.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {

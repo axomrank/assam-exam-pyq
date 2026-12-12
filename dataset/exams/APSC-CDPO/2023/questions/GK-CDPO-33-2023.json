@@ -1066,7 +1066,7 @@
    "A": "Android",
    "B": "Windows",
    "C": "Linux",
-   "D": "MacOs"
+   "D": "MacOS"
   },
   "answer": "A",
   "answer_text": null,
@@ -1079,10 +1079,10 @@
   "subject": "",
   "topic": "",
   "subtopic": "",
-  "flags": [],
-  "images": [
-   "images/APSC-CDPO-2023-GK-CDPO-33-2023/q037.webp"
+  "flags": [
+   "reocr"
   ],
+  "images": [],
   "in_site": true
  },
  {

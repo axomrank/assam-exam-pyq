@@ -302,17 +302,17 @@
   "paper": "Technical",
   "q_no": 12,
   "context": null,
-  "question": "What is the value of the following? 3 6 2 7) ( ) × × 3 4 × IN",
+  "question": "What is the value of the following?\n\\(\\left(\\frac{2}{3}\\right)^{3}\\times\\left(-\\frac{6}{7}\\right)^{2}\\times\\left(-\\frac{7}{4}\\right)\\times\\frac{3}{2}\\)",
   "options": {
-   "A": "",
-   "B": "8] 3",
-   "C": "4",
-   "D": ".5"
+   "A": "\\(\\left(-\\frac{2}{7}\\right)\\)",
+   "B": "\\(\\left(-\\frac{3}{7}\\right)\\)",
+   "C": "\\(\\left(-\\frac{4}{7}\\right)\\)",
+   "D": "\\(\\left(-\\frac{5}{7}\\right)\\)"
   },
-  "answer": null,
+  "answer": "C",
   "answer_text": null,
   "answer_note": null,
-  "answer_source": null,
+  "answer_source": "ai_answer",
   "has_visual": false,
   "text_source": "ocr",
   "page": 4,
@@ -321,11 +321,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete"
+   "reocr"
   ],
-  "images": [
-   "images/DHS-Grade-III-2022-Technical/q012.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -517,7 +515,7 @@
   "context": null,
   "question": "If each of the two equal angles of an isosceles triangle is twice the third angle, then the smallest angle is",
   "options": {
-   "A": "101 [0",
+   "A": "20°",
    "B": "30°",
    "C": "32°",
    "D": "36°"
@@ -534,11 +532,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "low_confidence"
+   "reocr"
   ],
-  "images": [
-   "images/DHS-Grade-III-2022-Technical/q019.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {

@@ -124,12 +124,12 @@
   "paper": "G3-NonTechnical",
   "q_no": 6,
   "context": null,
-  "question": "What are the roots of the equation $2x^{2}-5x+3=0?",
+  "question": "What are the roots of the equation \\(2x^{2}-5x+3=0\\)?",
   "options": {
-   "A": "1 and 312",
-   "B": "-1 and 312",
-   "C": "1 and 314",
-   "D": "1 and 3"
+   "A": "\\(1\\) and \\(\\frac{3}{2}\\)",
+   "B": "\\(-1\\) and \\(\\frac{3}{2}\\)",
+   "C": "\\(1\\) and \\(\\frac{3}{4}\\)",
+   "D": "\\(1\\) and \\(-\\frac{3}{4}\\)"
   },
   "answer": "A",
   "answer_text": null,
@@ -143,13 +143,9 @@
   "topic": "Algebra",
   "subtopic": "Quadratic equations",
   "flags": [
-   "symbols",
-   "math",
-   "low_confidence"
+   "reocr"
   ],
-  "images": [
-   "images/DME-2025-G3-NonTechnical/q006.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {

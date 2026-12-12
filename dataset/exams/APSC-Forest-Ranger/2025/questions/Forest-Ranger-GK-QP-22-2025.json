@@ -1190,8 +1190,13 @@
   "paper": "Forest-Ranger-GK-QP-22-2025",
   "q_no": 41,
   "context": null,
-  "question": "A batsman has a certain average of runs scored in 9 innings. In the 10th innings, he scores 100 runs, thereby increasing his average by 4 runs. What is his new average?\n(A) 40 : ) 44 64 )74",
-  "options": {},
+  "question": "A batsman has a certain average of runs scored in 9 innings. In the 10th innings, he scores 100 runs, thereby increasing his average by 4 runs. What is his new average?",
+  "options": {
+   "A": "40",
+   "B": "44",
+   "C": "64",
+   "D": "74"
+  },
   "answer": "C",
   "answer_text": null,
   "answer_note": null,
@@ -1204,11 +1209,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-Forest-Ranger-2025-Forest-Ranger-GK-QP-22-2025/q041.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -1218,8 +1221,13 @@
   "paper": "Forest-Ranger-GK-QP-22-2025",
   "q_no": 42,
   "context": null,
-  "question": "If x- 1 = 1, then what is the value 16x of 64x^{3 1 ? 64x^3}$\n(A) 4 : 52 64 )76",
-  "options": {},
+  "question": "If \\(x-\\frac{1}{16x}=1\\), then what is the value of \\(64x^{3}-\\frac{1}{64x^{3}}\\)?",
+  "options": {
+   "A": "4",
+   "B": "52",
+   "C": "64",
+   "D": "76"
+  },
   "answer": "D",
   "answer_text": null,
   "answer_note": null,
@@ -1232,13 +1240,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete",
-   "symbols",
-   "math"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-Forest-Ranger-2025-Forest-Ranger-GK-QP-22-2025/q042.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -2245,8 +2249,13 @@
   "paper": "Forest-Ranger-GK-QP-22-2025",
   "q_no": 77,
   "context": null,
-  "question": "From a point P on the ground level, the angle of elevation of the top of a pole is 30°. If the pole is 10 m high, the distance of the point P from the foot of the pole is\n(A) 10 m (B) 17.3 m 1·73 m 173 m",
-  "options": {},
+  "question": "From a point \\(P\\) on the ground level, the angle of elevation of the top of a pole is \\(30^{\\circ}\\). If the pole is 10 m high, the distance of the point \\(P\\) from the foot of the pole is",
+  "options": {
+   "A": "10 m",
+   "B": "17.3 m",
+   "C": "1.73 m",
+   "D": "173 m"
+  },
   "answer": "B",
   "answer_text": null,
   "answer_note": null,
@@ -2259,11 +2268,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-Forest-Ranger-2025-Forest-Ranger-GK-QP-22-2025/q077.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -2273,8 +2280,13 @@
   "paper": "Forest-Ranger-GK-QP-22-2025",
   "q_no": 78,
   "context": null,
-  "question": "39 persons can do a job in 12 days, working 5 hours a day. In how many days will 30 persons, working 6 hours a day, complete that job? ) 16 days ( 15 days 14 days 13 days",
-  "options": {},
+  "question": "39 persons can do a job in 12 days, working 5 hours a day. In how many days will 30 persons, working 6 hours a day, complete that job?",
+  "options": {
+   "A": "16 days",
+   "B": "15 days",
+   "C": "14 days",
+   "D": "13 days"
+  },
   "answer": "D",
   "answer_text": null,
   "answer_note": null,
@@ -2287,11 +2299,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-Forest-Ranger-2025-Forest-Ranger-GK-QP-22-2025/q078.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -2330,8 +2340,13 @@
   "paper": "Forest-Ranger-GK-QP-22-2025",
   "q_no": 80,
   "context": null,
-  "question": "According to the Economic Survey, 2025-2026, India's growth remains robust, with real GDP growth for FY27 projected in the range of ) 5.4-5.9% 5·86·1%\n(C) 6.87·2% 7.5-8.5%",
-  "options": {},
+  "question": "According to the Economic Survey, 2025–2026, India's growth remains robust, with real GDP growth for FY27 projected in the range of",
+  "options": {
+   "A": "5.4–5.9%",
+   "B": "5.8–6.1%",
+   "C": "6.8–7.2%",
+   "D": "7.5–8.5%"
+  },
   "answer": "C",
   "answer_text": null,
   "answer_note": null,
@@ -2344,11 +2359,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-Forest-Ranger-2025-Forest-Ranger-GK-QP-22-2025/q080.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -2855,8 +2868,13 @@
   "paper": "Forest-Ranger-GK-QP-22-2025",
   "q_no": 98,
   "context": null,
-  "question": "All four sides of a rectangular field have been reduced by 20%. What is the reduction of the area of the field in percentage of its original size?\n(A) 20% 36% 40% 64%",
-  "options": {},
+  "question": "All four sides of a rectangular field have been reduced by 20%. What is the reduction of the area of the field in percentage of its original size?",
+  "options": {
+   "A": "20%",
+   "B": "36%",
+   "C": "40%",
+   "D": "64%"
+  },
   "answer": "B",
   "answer_text": null,
   "answer_note": null,
@@ -2869,11 +2887,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-Forest-Ranger-2025-Forest-Ranger-GK-QP-22-2025/q098.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {

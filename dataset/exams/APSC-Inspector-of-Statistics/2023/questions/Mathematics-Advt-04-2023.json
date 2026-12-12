@@ -38,7 +38,7 @@
   "paper": "Mathematics-Advt-04-2023",
   "q_no": 2,
   "context": null,
-  "question": "What do you mean by a cyclic group? Prove that every cyclic group is Abelian. Is the group S3 cyclic? Justify your answer. 2+5+3=10",
+  "question": "What do you mean by a cyclic group? Prove that every cyclic group is Abelian. Is the group \\(S_{3}\\) cyclic? Justify your answer.",
   "options": {},
   "answer": null,
   "answer_text": null,
@@ -53,11 +53,9 @@
   "subtopic": "",
   "flags": [
    "options_incomplete",
-   "math"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-Inspector-of-Statistics-2023-Mathematics-Advt-04-2023/q002.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -67,7 +65,7 @@
   "paper": "Mathematics-Advt-04-2023",
   "q_no": 3,
   "context": null,
-  "question": "(a) If p is a prime, then prove that (p −1)!= -1(mod p). 6\n(b) Using the properties of congruences, show that 41 divides 220-1. 4",
+  "question": "(a) If \\(p\\) is a prime, then prove that \\((p-1)!\\equiv -1 \\pmod{p}\\).\n(b) Using the properties of congruences, show that 41 divides \\(2^{20}-1\\).",
   "options": {},
   "answer": null,
   "answer_text": null,
@@ -82,12 +80,9 @@
   "subtopic": "",
   "flags": [
    "options_incomplete",
-   "symbols",
-   "math"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-Inspector-of-Statistics-2023-Mathematics-Advt-04-2023/q003.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -97,7 +92,7 @@
   "paper": "Mathematics-Advt-04-2023",
   "q_no": 4,
   "context": null,
-  "question": "(a) If z1 and Z2 are two complex numbers, then prove that |z1 +z2 |{2= |z1|^{2 +|z2|{2 if and only if 21 is purely imaginary. 5 Z2 T23/124 ( Turn Over )\n(b) If p = cosa +isina and q= cosb + isinb, then show that p-q = i tan a-b 2 5 p+q",
+  "question": "(a) If \\(z_{1}\\) and \\(z_{2}\\) are two complex numbers, then prove that \\(|z_{1}+z_{2}|^{2}=|z_{1}|^{2}+|z_{2}|^{2}\\) if and only if \\(\\frac{z_{1}}{z_{2}}\\) is purely imaginary.\n(b) If \\(p=\\cos a+i\\sin a\\) and \\(q=\\cos b+i\\sin b\\), then show that \\(\\frac{p-q}{p+q}=i\\tan\\left(\\frac{a-b}{2}\\right)\\).",
   "options": {},
   "answer": null,
   "answer_text": null,
@@ -112,13 +107,9 @@
   "subtopic": "",
   "flags": [
    "options_incomplete",
-   "symbols",
-   "math"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-Inspector-of-Statistics-2023-Mathematics-Advt-04-2023/q004.webp",
-   "images/APSC-Inspector-of-Statistics-2023-Mathematics-Advt-04-2023/q004-1.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -128,7 +119,7 @@
   "paper": "Mathematics-Advt-04-2023",
   "q_no": 5,
   "context": null,
-  "question": "A particle moves from rest in a straight line under an attractive force μ Show (distance)2 that if initial distance is 2a, the distance will be a after the time 93 1 π +1 10 \\2}$ μ",
+  "question": "A particle moves from rest in a straight line under an attractive force \\(\\frac{\\mu}{(\\text{distance})^{2}}\\). Show that if initial distance is \\(2a\\), the distance will be \\(a\\) after the time \\(\\left[\\frac{\\pi}{2}+1\\right]\\left[\\left(\\frac{a^{3}}{\\mu}\\right)^{\\frac{1}{2}}\\right]\\).",
   "options": {},
   "answer": null,
   "answer_text": null,
@@ -143,11 +134,9 @@
   "subtopic": "",
   "flags": [
    "options_incomplete",
-   "symbols"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-Inspector-of-Statistics-2023-Mathematics-Advt-04-2023/q005.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -157,7 +146,7 @@
   "paper": "Mathematics-Advt-04-2023",
   "q_no": 6,
   "context": null,
-  "question": "Define (a) integral domain and (b) prime ideal of a commutative ring. Let R be a commutative ring with unity and A be an ideal of R. Prove that tis an integral A domain if and only if A is prime. 3+7=10",
+  "question": "Define (a) integral domain and (b) prime ideal of a commutative ring. Let \\(R\\) be a commutative ring with unity and \\(A\\) be an ideal of \\(R\\). Prove that \\(\\frac{R}{A}\\) is an integral domain if and only if \\(A\\) is prime.",
   "options": {},
   "answer": null,
   "answer_text": null,
@@ -172,11 +161,9 @@
   "subtopic": "",
   "flags": [
    "options_incomplete",
-   "math"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-Inspector-of-Statistics-2023-Mathematics-Advt-04-2023/q006.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -186,13 +173,8 @@
   "paper": "Mathematics-Advt-04-2023",
   "q_no": 7,
   "context": null,
-  "question": "Evaluate : 5+5=10 sinπz2 +cos πz2",
-  "options": {
-   "A": "dz, where C is the C (z-1)(z-2) circle |z|= 3",
-   "B": "$zf(2 dz, where C is the circle | z | = 5 c f(z) and f(z)=z4-2z³3+z{2-12z+20",
-   "C": "T23/124",
-   "D": "ontinued)"
-  },
+  "question": "Evaluate:\n(a) \\(\\oint_{C}\\frac{\\sin\\pi z^{2}+\\cos\\pi z^{2}}{(z-1)(z-2)}dz\\), where \\(C\\) is the circle \\(|z|=3\\).\n(b) \\(\\oint_{C}\\frac{zf'(z)}{f(z)}dz\\), where \\(C\\) is the circle \\(|z|=5\\) and \\(f(z)=z^{4}-2z^{3}+z^{2}-12z+20\\).",
+  "options": {},
   "answer": null,
   "answer_text": null,
   "answer_note": null,
@@ -205,12 +187,10 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "symbols",
-   "math"
+   "options_incomplete",
+   "reocr"
   ],
-  "images": [
-   "images/APSC-Inspector-of-Statistics-2023-Mathematics-Advt-04-2023/q007.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -220,7 +200,7 @@
   "paper": "Mathematics-Advt-04-2023",
   "q_no": 8,
   "context": null,
-  "question": "Let F be the field of complex numbers and let T be a function from F3 into F3 defined byT(x,y,z)=(x-y+2z,2x+y-z,--2y). Verify that T is linear. Describe the null space of T. Is T invertible? If possible, find T-1(x,yz).. 4+3+1+2=10",
+  "question": "Let \\(F\\) be the field of complex numbers and let \\(T\\) be a function from \\(F^{3}\\) into \\(F^{3}\\) defined by \\(T(x,y,z)=(x-y+2z,\\ 2x+y-z,\\ -x-2y)\\). Verify that \\(T\\) is linear. Describe the null space of \\(T\\). Is \\(T\\) invertible? If possible, find \\(T^{-1}(x,y,z)\\).",
   "options": {},
   "answer": null,
   "answer_text": null,
@@ -235,11 +215,9 @@
   "subtopic": "",
   "flags": [
    "options_incomplete",
-   "math"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-Inspector-of-Statistics-2023-Mathematics-Advt-04-2023/q008.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -249,7 +227,7 @@
   "paper": "Mathematics-Advt-04-2023",
   "q_no": 9,
   "context": null,
-  "question": "Show that the functions e* cos x and ex sin x are linearly independent. Form a differential equation of second order having these two functions as independent solutions. 5+5=10",
+  "question": "Show that the functions \\(e^{x}\\cos x\\) and \\(e^{x}\\sin x\\) are linearly independent. Form a differential equation of second order having these two functions as independent solutions.",
   "options": {},
   "answer": null,
   "answer_text": null,
@@ -264,11 +242,9 @@
   "subtopic": "",
   "flags": [
    "options_incomplete",
-   "math"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-Inspector-of-Statistics-2023-Mathematics-Advt-04-2023/q009.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -278,7 +254,7 @@
   "paper": "Mathematics-Advt-04-2023",
   "q_no": 10,
   "context": null,
-  "question": "Reduce the differential equation y\" + Py' + Qy = R to normal form, hence solve. (y\" + y)cot x + 2(y' + ytanx)= sec . 5+5=10",
+  "question": "Reduce the differential equation \\(y''+Py'+Qy=R\\) to normal form, hence solve \\((y''+y)\\cot x+2(y'+y\\tan x)=\\sec x\\).",
   "options": {},
   "answer": null,
   "answer_text": null,
@@ -293,11 +269,9 @@
   "subtopic": "",
   "flags": [
    "options_incomplete",
-   "math"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-Inspector-of-Statistics-2023-Mathematics-Advt-04-2023/q010.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -307,7 +281,7 @@
   "paper": "Mathematics-Advt-04-2023",
   "q_no": 11,
   "context": null,
-  "question": "Prove that u=e-(xsiny-ycosy) is harmonic and find ν such that f(z)= u +iν is analytic. 5+5=10",
+  "question": "Prove that \\(u=e^{-x}(x\\sin y-y\\cos y)\\) is harmonic and find \\(v\\) such that \\(f(z)=u+iv\\) is analytic.",
   "options": {},
   "answer": null,
   "answer_text": null,
@@ -322,12 +296,9 @@
   "subtopic": "",
   "flags": [
    "options_incomplete",
-   "symbols",
-   "math"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-Inspector-of-Statistics-2023-Mathematics-Advt-04-2023/q011.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -337,13 +308,8 @@
   "paper": "Mathematics-Advt-04-2023",
   "q_no": 12,
   "context": null,
-  "question": "Consider the function $x^{$ $if $x^{2}+y{2} 0$ $f(x,y=$ x 4 0 ;if x=0=y",
-  "options": {
-   "A": "Show that the function is discontinuous at",
-   "B": "origin, but fx and fy exist and are derivatives",
-   "C": "everywhere including origin. 5+5=10",
-   "D": "( Turn Over )"
-  },
+  "question": "Consider the function\n\\(f(x,y)=\\begin{cases}\\frac{x^{2}y}{x^{4}+y^{2}} ; & \\text{if } x^{2}+y^{2}\\neq 0 \\\\ 0 ; & \\text{if } x=0=y\\end{cases}\\)\nShow that the function is discontinuous at origin, but \\(f_{x}\\) and \\(f_{y}\\) exist and are derivatives everywhere including origin.",
+  "options": {},
   "answer": null,
   "answer_text": null,
   "answer_note": null,
@@ -356,8 +322,8 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "symbols",
-   "math"
+   "options_incomplete",
+   "reocr"
   ],
   "images": [],
   "in_site": true
@@ -369,7 +335,7 @@
   "paper": "Mathematics-Advt-04-2023",
   "q_no": 13,
   "context": null,
-  "question": "The rate at which radioactive nuclei decay is proportional to the number of such nuclei that are present in a given sample. Half of the original number of radioactive nuclei have undergone disintegration in a period of 1500years.\n(a) What percentage of the original radioactive nuclei will remain after 4500years?\n(b) In how many years will only one-tenth of the original number remain? (Take log2 = 0·301) 7+3=10",
+  "question": "The rate at which radioactive nuclei decay is proportional to the number of such nuclei that are present in a given sample. Half of the original number of radioactive nuclei have undergone disintegration in a period of 1500 years.\n(a) What percentage of the original radioactive nuclei will remain after 4500 years?\n(b) In how many years will only one-tenth of the original number remain? (Take \\(\\log 2=0.301\\))",
   "options": {},
   "answer": null,
   "answer_text": null,
@@ -384,11 +350,9 @@
   "subtopic": "",
   "flags": [
    "options_incomplete",
-   "math"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-Inspector-of-Statistics-2023-Mathematics-Advt-04-2023/q013.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -398,7 +362,7 @@
   "paper": "Mathematics-Advt-04-2023",
   "q_no": 14,
   "context": null,
-  "question": "A bakery produces two types of cookies— chocolate chip and caramel. The bakery anticipates daily demand for a maximum of 80 caramel cookies and 120 chocolate chip cookies. Due to a lack of raw materials and labour, the bakery can produce 120 caramel cookies and 140 chocolate chip cookies daily. For the bakery to be viable, it must sell a minimum of 240 cookies each day. Every chocolate chip cookie served generates 75 in profit, whereas each caramel cookie generates 88. Using graphical method, find the solution to the number of chocolate chip and caramel cookies that the bakery must produce each day to maximize profit. 5+5=10\nT23-300/124 INSPS/TDD/IV/23",
+  "question": "A bakery produces two types of cookies—chocolate chip and caramel. The bakery anticipates daily demand for a maximum of 80 caramel cookies and 120 chocolate chip cookies. Due to a lack of raw materials and labour, the bakery can produce 120 caramel cookies and 140 chocolate chip cookies daily. For the bakery to be viable, it must sell a minimum of 240 cookies each day. Every chocolate chip cookie served generates ₹75 in profit, whereas each caramel cookie generates ₹88. Using graphical method, find the solution to the number of chocolate chip and caramel cookies that the bakery must produce each day to maximize profit.",
   "options": {},
   "answer": null,
   "answer_text": null,
@@ -413,11 +377,9 @@
   "subtopic": "",
   "flags": [
    "options_incomplete",
-   "math"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-Inspector-of-Statistics-2023-Mathematics-Advt-04-2023/q014.webp"
-  ],
+  "images": [],
   "in_site": true
  }
 ]

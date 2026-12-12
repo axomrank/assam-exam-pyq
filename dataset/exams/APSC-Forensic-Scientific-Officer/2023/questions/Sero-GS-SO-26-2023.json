@@ -2096,8 +2096,13 @@
   "paper": "Sero-GS-SO-26-2023",
   "q_no": 73,
   "context": null,
-  "question": "In an adult human body, total number of bones found is\nA) 270\n) 306",
-  "options": {},
+  "question": "In an adult human body, total number of bones found is",
+  "options": {
+   "A": "270",
+   "B": "206",
+   "C": "306",
+   "D": "213"
+  },
   "answer": "B",
   "answer_text": null,
   "answer_note": null,
@@ -2110,11 +2115,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-Forensic-Scientific-Officer-2023-Sero-GS-SO-26-2023/q073.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {

@@ -1257,8 +1257,13 @@
   "paper": "GS-Asst-Architect-PWD-02-2025",
   "q_no": 44,
   "context": null,
-  "question": "Rahul's age is twice that of Rohit's. After 5 years, the sum of their ages will be 55. What is Rahul's present age?\n(A) 15 years 20 years\n(C) 25years () 30 years",
-  "options": {},
+  "question": "Rahul's age is twice that of Rohit's. After 5 years, the sum of their ages will be 55. What is Rahul's present age?",
+  "options": {
+   "A": "15 years",
+   "B": "20 years",
+   "C": "25 years",
+   "D": "30 years"
+  },
   "answer": "D",
   "answer_text": null,
   "answer_note": null,
@@ -1271,11 +1276,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-Assistant-Architect-2025-GS-Asst-Architect-PWD-02-2025/q044.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -1372,8 +1375,13 @@
   "paper": "GS-Asst-Architect-PWD-02-2025",
   "q_no": 48,
   "context": null,
-  "question": "A mixture contains milk and water in the ratio 4 : 3. If 5 litres of water is added, the ratio becomes 4: 5. Find the quantity of milk in the mixture.\n(A) 8 litres (B) 9 litres\n(C) 10 litres ()11 litres",
-  "options": {},
+  "question": "A mixture contains milk and water in the ratio 4 : 3. If 5 litres of water is added, the ratio becomes 4 : 5. Find the quantity of milk in the mixture.",
+  "options": {
+   "A": "8 litres",
+   "B": "9 litres",
+   "C": "10 litres",
+   "D": "11 litres"
+  },
   "answer": "C",
   "answer_text": null,
   "answer_note": null,
@@ -1386,11 +1394,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-Assistant-Architect-2025-GS-Asst-Architect-PWD-02-2025/q048.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {

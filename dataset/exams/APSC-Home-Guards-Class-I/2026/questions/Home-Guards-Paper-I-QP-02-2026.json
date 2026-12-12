@@ -478,7 +478,7 @@
   "options": {
    "A": "3",
    "B": "4",
-   "C": "",
+   "C": "5",
    "D": "6"
   },
   "answer": "A",
@@ -493,11 +493,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-Home-Guards-Class-I-2026-Home-Guards-Paper-I-QP-02-2026/q017.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -1062,11 +1060,11 @@
   "paper": "Home-Guards-Paper-I-QP-02-2026",
   "q_no": 37,
   "context": null,
-  "question": "The data shows that the gross enrollment ratio (GER) for primary schools in Assam according to the data of UDISE 202324 was 110·5%. Consider the following reasons for this figure that crosses cent percent:\n(i) The data was wrongly printed.\n(ii) GER estimates follow an assumption or approach.\n(iii) The State at present focuses on the enrollment of all children.\nWhich of the reasons given above is/are correct?",
+  "question": "The data shows that the gross enrollment ratio (GER) for primary schools in Assam according to the data of UDISE 2023-24 was 110.5%. Consider the following reasons for this figure that crosses cent percent :\n(i) The data was wrongly printed.\n(ii) GER estimates follow an assumption or approach.\n(iii) The State at present focuses on the enrollment of all children.\nWhich of the reasons given above is/are correct?",
   "options": {
    "A": "(i) only",
-   "B": "and (ii) only",
-   "C": "ii) and ii) only",
+   "B": "(i) and (ii) only",
+   "C": "(ii) and (iii) only",
    "D": "All reasons are correct"
   },
   "answer": "C",
@@ -1080,10 +1078,10 @@
   "subject": "",
   "topic": "",
   "subtopic": "",
-  "flags": [],
-  "images": [
-   "images/APSC-Home-Guards-Class-I-2026-Home-Guards-Paper-I-QP-02-2026/q037.webp"
+  "flags": [
+   "reocr"
   ],
+  "images": [],
   "in_site": true
  },
  {

@@ -280,12 +280,12 @@
   "paper": "G3-P4-Degree",
   "q_no": 10,
   "context": null,
-  "question": "The product of the mean and the median of the data set 1, 0, −5, 3, 0, −2, 4, 6, −4, 1, 2 is :\n5\t7\t6\t9",
+  "question": "The product of the mean and the median of the data set 1, 0, -5, 3, 0, -2, 4, 6, -4, 1, 2 is :",
   "options": {
-   "A": "12",
-   "B": "13",
-   "C": "11",
-   "D": "14"
+   "A": "\\(\\frac{5}{12}\\)",
+   "B": "\\(\\frac{7}{13}\\)",
+   "C": "\\(\\frac{6}{11}\\)",
+   "D": "\\(\\frac{9}{14}\\)"
   },
   "answer": "C",
   "answer_text": null,
@@ -299,12 +299,9 @@
   "topic": "Statistics & Probability",
   "subtopic": "Mean and median",
   "flags": [
-   "symbols",
-   "needs_review"
+   "reocr"
   ],
-  "images": [
-   "images/ADRE-2024-G3-P4-Degree/q010.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -314,7 +311,7 @@
   "paper": "G3-P4-Degree",
   "q_no": 11,
   "context": null,
-  "question": "(16 + 16)²\n16% of\tis :\n16 × 16",
+  "question": "16% of \\(\\frac{(16+16)^{2}}{16\\times 16}\\) is :",
   "options": {
    "A": "0.16",
    "B": "0.32",
@@ -333,11 +330,9 @@
   "topic": "Arithmetic",
   "subtopic": "Percentage",
   "flags": [
-   "needs_review"
+   "reocr"
   ],
-  "images": [
-   "images/ADRE-2024-G3-P4-Degree/q011.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -898,12 +893,12 @@
   "paper": "G3-P4-Degree",
   "q_no": 31,
   "context": null,
-  "question": "1 + 2 2 + 3 3\nFind the value of 1 +\t.\n2 + 6 3 + 4 2\n1\t1\t3\t3",
+  "question": "Find the value of \\(1+\\frac{1+2\\sqrt{2}+3\\sqrt{3}}{2+6\\sqrt{3}+4\\sqrt{2}}\\).",
   "options": {
-   "A": "6 2",
-   "B": "2",
-   "C": "2",
-   "D": ""
+   "A": "\\(\\frac{1}{6\\sqrt{2}}\\)",
+   "B": "\\(\\frac{1}{2}\\)",
+   "C": "\\(\\frac{3}{2}\\)",
+   "D": "\\(\\frac{\\sqrt{3}}{2}\\)"
   },
   "answer": "C",
   "answer_text": null,
@@ -917,13 +912,9 @@
   "topic": "Number System",
   "subtopic": "Surds and roots",
   "flags": [
-   "options_incomplete",
-   "options_repeat",
-   "needs_review"
+   "reocr"
   ],
-  "images": [
-   "images/ADRE-2024-G3-P4-Degree/q031.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -1080,7 +1071,7 @@
   "paper": "G3-P4-Degree",
   "q_no": 37,
   "context": null,
-  "question": "Simplify : 51 + 134 + 5 42 + 16 + 9",
+  "question": "Simplify : \\(\\sqrt{51+\\sqrt{134+5\\sqrt{42+\\sqrt{16}+\\sqrt{9}}}}\\)",
   "options": {
    "A": "15",
    "B": "12",
@@ -1099,12 +1090,9 @@
   "topic": "Number System",
   "subtopic": "Surds and roots",
   "flags": [
-   "math",
-   "needs_review"
+   "reocr"
   ],
-  "images": [
-   "images/ADRE-2024-G3-P4-Degree/q037.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -1114,7 +1102,7 @@
   "paper": "G3-P4-Degree",
   "q_no": 38,
   "context": null,
-  "question": "a 4\t6a + 2b\nIf = then the value of\tis :\nb 3\t4a − 2b",
+  "question": "If \\(\\frac{a}{b}=\\frac{4}{3}\\) then the value of \\(\\frac{6a+2b}{4a-2b}\\) is :",
   "options": {
    "A": "3",
    "B": "4",
@@ -1133,13 +1121,9 @@
   "topic": "Algebra",
   "subtopic": "Algebraic ratios",
   "flags": [
-   "symbols",
-   "math",
-   "needs_review"
+   "reocr"
   ],
-  "images": [
-   "images/ADRE-2024-G3-P4-Degree/q038.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -1149,12 +1133,12 @@
   "paper": "G3-P4-Degree",
   "q_no": 39,
   "context": null,
-  "question": "If cosθ=, then the value of sinθ is :\n5\t12\t12\t13",
+  "question": "If \\(\\cos\\theta=\\frac{5}{13}\\), then the value of \\(\\sin\\theta\\) is :",
   "options": {
-   "A": "12",
-   "B": "5",
-   "C": "13",
-   "D": "12"
+   "A": "\\(\\frac{5}{12}\\)",
+   "B": "\\(\\frac{12}{5}\\)",
+   "C": "\\(\\frac{12}{13}\\)",
+   "D": "\\(\\frac{13}{12}\\)"
   },
   "answer": "C",
   "answer_text": null,
@@ -1168,13 +1152,9 @@
   "topic": "Trigonometry",
   "subtopic": "Trigonometric ratios",
   "flags": [
-   "options_repeat",
-   "math",
-   "needs_review"
+   "reocr"
   ],
-  "images": [
-   "images/ADRE-2024-G3-P4-Degree/q039.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -1218,7 +1198,7 @@
   "paper": "G3-P4-Degree",
   "q_no": 41,
   "context": null,
-  "question": "The value of 0.09 + 1.69 is :",
+  "question": "The value of \\(\\sqrt{0.09}+\\sqrt{1.69}\\) is :",
   "options": {
    "A": "1.78",
    "B": "1.6",
@@ -1237,11 +1217,9 @@
   "topic": "Number System",
   "subtopic": "Square roots",
   "flags": [
-   "needs_review"
+   "reocr"
   ],
-  "images": [
-   "images/ADRE-2024-G3-P4-Degree/q041.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -1459,9 +1437,9 @@
   "question": "The longest diagonal that can be found in a regular cube of side 1 cm is :",
   "options": {
    "A": "2 cm",
-   "B": "2 cm",
+   "B": "\\(\\sqrt{2}\\) cm",
    "C": "3 cm",
-   "D": "3 cm"
+   "D": "\\(\\sqrt{3}\\) cm"
   },
   "answer": "D",
   "answer_text": null,
@@ -1475,12 +1453,9 @@
   "topic": "Geometry & Mensuration",
   "subtopic": "Cubes",
   "flags": [
-   "options_repeat",
-   "needs_review"
+   "reocr"
   ],
-  "images": [
-   "images/ADRE-2024-G3-P4-Degree/q049.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -3011,12 +2986,12 @@
   "paper": "G3-P4-Degree",
   "q_no": 102,
   "context": null,
-  "question": "If sinθ=cosθ then the value of 1+tanθ is :",
+  "question": "If \\(\\sin\\theta=\\cos\\theta\\) then the value of \\(1+\\tan\\theta\\) is :",
   "options": {
    "A": "1",
    "B": "2",
    "C": "0",
-   "D": "2"
+   "D": "\\(\\sqrt{2}\\)"
   },
   "answer": "B",
   "answer_text": null,
@@ -3030,13 +3005,9 @@
   "topic": "Trigonometry",
   "subtopic": "Trigonometric ratios",
   "flags": [
-   "options_repeat",
-   "math",
-   "needs_review"
+   "reocr"
   ],
-  "images": [
-   "images/ADRE-2024-G3-P4-Degree/q102.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -3194,11 +3165,11 @@
   "paper": "G3-P4-Degree",
   "q_no": 108,
   "context": null,
-  "question": "The sum of the roots of the quadratic equation 2x²−5x+3=0 is :\n3\t5",
+  "question": "The sum of the roots of the quadratic equation \\(2x^{2}-5x+3=0\\) is :",
   "options": {
    "A": "2",
-   "B": "2",
-   "C": "2",
+   "B": "\\(\\frac{3}{2}\\)",
+   "C": "\\(\\frac{5}{2}\\)",
    "D": "5"
   },
   "answer": "C",
@@ -3213,14 +3184,9 @@
   "topic": "Algebra",
   "subtopic": "Quadratic equations",
   "flags": [
-   "options_repeat",
-   "symbols",
-   "math",
-   "needs_review"
+   "reocr"
   ],
-  "images": [
-   "images/ADRE-2024-G3-P4-Degree/q108.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -3439,12 +3405,12 @@
   "paper": "G3-P4-Degree",
   "q_no": 116,
   "context": null,
-  "question": "225 − 25 − 16 =\n729 144 81 ?\n− 7\t− 20\t− 5\t− 11",
+  "question": "\\(\\sqrt{\\frac{225}{729}}-\\sqrt{\\frac{25}{144}}-\\sqrt{\\frac{16}{81}}=?\\)",
   "options": {
-   "A": "12",
-   "B": "27",
-   "C": "9",
-   "D": "36"
+   "A": "\\(-\\frac{7}{12}\\)",
+   "B": "\\(-\\frac{20}{27}\\)",
+   "C": "\\(-\\frac{5}{9}\\)",
+   "D": "\\(-\\frac{11}{36}\\)"
   },
   "answer": "D",
   "answer_text": null,
@@ -3458,13 +3424,9 @@
   "topic": "Number System",
   "subtopic": "Square roots",
   "flags": [
-   "symbols",
-   "math",
-   "needs_review"
+   "reocr"
   ],
-  "images": [
-   "images/ADRE-2024-G3-P4-Degree/q116.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {

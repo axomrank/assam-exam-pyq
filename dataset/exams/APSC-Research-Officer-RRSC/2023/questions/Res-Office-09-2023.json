@@ -6,12 +6,12 @@
   "paper": "Res-Office-09-2023",
   "q_no": 1,
   "context": null,
-  "question": "Find out the correct chronology of the following early inscriptions of Assam using the codes given below :\na. Umachal Rock Inscription\nb. Barganga Rock Inscription\nc. Kamauli Copper Plate Inscription",
+  "question": "Find out the correct chronology of the following early inscriptions of Assam using the codes given below :\na. Umachal Rock Inscription\nb. Barganga Rock Inscription\nc. Kamauli Copper Plate Inscription\nd. Sualkuchi Copper Plate Inscription\nCodes :",
   "options": {
-   "A": "d. Sualkuchi Copper Plate Inscription",
-   "B": "Codes :",
-   "C": "a$b,d,$c(B)b,d,a,$c",
-   "D": "ac, d,b (D) a,b,c, d"
+   "A": "a, b, d, c",
+   "B": "b, d, a, c",
+   "C": "a, c, d, b",
+   "D": "a, b, c, d"
   },
   "answer": "A",
   "answer_text": null,
@@ -25,7 +25,7 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "symbols"
+   "reocr"
   ],
   "images": [],
   "in_site": true
@@ -2798,12 +2798,12 @@
   "paper": "Res-Office-09-2023",
   "q_no": 96,
   "context": null,
-  "question": "Arrange the following books of Dr. Lila Gogoi in ascending order according to the year of publication.\nChoose the correct answer using the\ncodes given below :\na. Tai Sanskritir Ruprekha\nb. Ahom Jati Aru Asamiya Sanskriti",
+  "question": "Arrange the following books of Dr. Lila Gogoi in ascending order according to the year of publication. Choose the correct answer using the codes given below :\na. Tai Sanskritir Ruprekha\nb. Ahom Jati Aru Asamiya Sanskriti\nc. Asamar Sanskriti\nd. Sahitya Sanskritir Buranji\nCodes :",
   "options": {
-   "A": "Asamar Sanskriti d. Sahitya Sanskritir Buranji",
-   "B": "Codes :",
-   "C": "b,a,,c (B),a,b,c",
-   "D": "a, b,c, d (D) c, d, $a, b"
+   "A": "b, a, d, c",
+   "B": "d, a, b, c",
+   "C": "a, b, c, d",
+   "D": "c, d, a, b"
   },
   "answer": "A",
   "answer_text": null,
@@ -2817,7 +2817,7 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "symbols"
+   "reocr"
   ],
   "images": [],
   "in_site": true
@@ -2918,12 +2918,12 @@
   "paper": "Res-Office-09-2023",
   "q_no": 100,
   "context": null,
-  "question": "The total number of Buranjis personally collected by Dr. Lila Gogoi was\n(A) 24\n) 27",
+  "question": "The total number of Buranjis personally collected by Dr. Lila Gogoi was",
   "options": {
-   "A": "RA/RRSC/CD/23/20-A",
-   "B": "15 [ P.T.O.",
-   "C": "RA/RRSC/CD/23/20-A",
-   "D": "16 24T—25×4"
+   "A": "24",
+   "B": "25",
+   "C": "27",
+   "D": "29"
   },
   "answer": "C",
   "answer_text": null,
@@ -2937,14 +2937,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_repeat",
-   "match_unverified"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-Research-Officer-RRSC-2023-Res-Office-09-2023/q100.webp",
-   "images/APSC-Research-Officer-RRSC-2023-Res-Office-09-2023/q100-1.webp",
-   "images/APSC-Research-Officer-RRSC-2023-Res-Office-09-2023/q100-2.webp"
-  ],
+  "images": [],
   "in_site": true
  }
 ]

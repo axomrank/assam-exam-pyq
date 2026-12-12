@@ -1806,8 +1806,13 @@
   "paper": "Lib-Arch-Off-GS-InfoSc-13-2021",
   "q_no": 62,
   "context": null,
-  "question": "Calculate the last digit of the ISSN : 2454-346.\n(A) 2\nB) 3\n(C) 4",
-  "options": {},
+  "question": "Calculate the last digit of the ISSN : 2454-346.",
+  "options": {
+   "A": "2",
+   "B": "3",
+   "C": "4",
+   "D": "5"
+  },
   "answer": "A",
   "answer_text": null,
   "answer_note": null,
@@ -1820,11 +1825,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-Librarian-cum-Archive-Officer-2021-Lib-Arch-Off-GS-InfoSc-13-2021/q062.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {

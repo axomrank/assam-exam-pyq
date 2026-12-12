@@ -237,10 +237,10 @@
   "subject": "",
   "topic": "",
   "subtopic": "",
-  "flags": [],
-  "images": [
-   "images/APSC-Functional-Manager-2025-Func-Mngr-Question-Paper-19-2025/q008.webp"
+  "flags": [
+   "reocr"
   ],
+  "images": [],
   "in_site": true
  },
  {
@@ -2660,8 +2660,13 @@
   "paper": "Func-Mngr-Question-Paper-19-2025",
   "q_no": 91,
   "context": null,
-  "question": "Out of three numbers, the first is twice the second and three times the third, The average of three numbers is 132. The smallest number is\n(A) 36\n(B) 6",
-  "options": {},
+  "question": "Out of three numbers, the first is twice the second and three times the third. The average of three numbers is 132. The smallest number is",
+  "options": {
+   "A": "36",
+   "B": "6",
+   "C": "72",
+   "D": "12"
+  },
   "answer": "C",
   "answer_text": null,
   "answer_note": null,
@@ -2674,11 +2679,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-Functional-Manager-2025-Func-Mngr-Question-Paper-19-2025/q091.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -2688,8 +2691,13 @@
   "paper": "Func-Mngr-Question-Paper-19-2025",
   "q_no": 92,
   "context": null,
-  "question": "A shopkeeper purchased 180 items at 10 per dozen. A few of the items were defective. The remaining items he sold at 20 per dozen. If he makes 20% profit, then the number of defective items was\n(A) 144\n(D 12",
-  "options": {},
+  "question": "A shopkeeper purchased 180 items at ₹10 per dozen. A few of the items were defective. The remaining items he sold at ₹20 per dozen. If he makes 20% profit, then the number of defective items was",
+  "options": {
+   "A": "144",
+   "B": "72",
+   "C": "36",
+   "D": "12"
+  },
   "answer": "B",
   "answer_text": null,
   "answer_note": null,
@@ -2702,11 +2710,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-Functional-Manager-2025-Func-Mngr-Question-Paper-19-2025/q092.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -2716,8 +2722,13 @@
   "paper": "Func-Mngr-Question-Paper-19-2025",
   "q_no": 93,
   "context": null,
-  "question": "The least number which must be added to 1745 so as to get a perfect square is\n(A) 20\n) 19",
-  "options": {},
+  "question": "The least number which must be added to 1745 so as to get a perfect square is",
+  "options": {
+   "A": "20",
+   "B": "25",
+   "C": "18",
+   "D": "19"
+  },
   "answer": "D",
   "answer_text": null,
   "answer_note": null,
@@ -2730,11 +2741,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-Functional-Manager-2025-Func-Mngr-Question-Paper-19-2025/q093.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -2775,10 +2784,10 @@
   "context": null,
   "question": "The height of an equilateral triangle is 9 cm, then its area will be equal to",
   "options": {
-   "A": "$\\sq3 $}cmr}$",
-   "B": "3√s3 $cm2",
-   "C": "9√s3 $cm2",
-   "D": "27√s3 cm^2"
+   "A": "\\(\\sqrt{3}\\) cm\\(^{2}\\)",
+   "B": "\\(3\\sqrt{3}\\) cm\\(^{2}\\)",
+   "C": "\\(9\\sqrt{3}\\) cm\\(^{2}\\)",
+   "D": "\\(27\\sqrt{3}\\) cm\\(^{2}\\)"
   },
   "answer": "D",
   "answer_text": null,
@@ -2792,13 +2801,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "symbols",
-   "math",
-   "low_confidence"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-Functional-Manager-2025-Func-Mngr-Question-Paper-19-2025/q095.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -2868,10 +2873,10 @@
   "context": null,
   "question": "If one diagonal of a rhombus is equal to its side, then the diagonals of the rhombus are in the ratio",
   "options": {
-   "A": "$\\sqrt3 : 1$",
-   "B": "3:1",
-   "C": "2:1",
-   "D": "1:2"
+   "A": "\\(\\sqrt{3}\\) : 1",
+   "B": "3 : 1",
+   "C": "2 : 1",
+   "D": "1 : 2"
   },
   "answer": "A",
   "answer_text": null,
@@ -2885,7 +2890,7 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "symbols"
+   "reocr"
   ],
   "images": [],
   "in_site": true
@@ -2916,11 +2921,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "layout"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-Functional-Manager-2025-Func-Mngr-Question-Paper-19-2025/q099.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {

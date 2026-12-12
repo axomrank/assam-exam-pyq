@@ -2388,12 +2388,12 @@
   "paper": "G3-P3-HSSLC",
   "q_no": 83,
   "context": null,
-  "question": "The smallest among 1, 1, 1 and 2 is\n2 3 4\t3",
+  "question": "The smallest among \\(\\sqrt{\\frac{1}{2}}\\), \\(\\sqrt{\\frac{1}{3}}\\), \\(\\sqrt{\\frac{1}{4}}\\) and \\(\\sqrt{\\frac{2}{3}}\\) is",
   "options": {
-   "A": "1 2",
-   "B": "1 3",
-   "C": "1 4",
-   "D": "2 3"
+   "A": "\\(\\sqrt{\\frac{1}{2}}\\)",
+   "B": "\\(\\sqrt{\\frac{1}{3}}\\)",
+   "C": "\\(\\sqrt{\\frac{1}{4}}\\)",
+   "D": "\\(\\sqrt{\\frac{2}{3}}\\)"
   },
   "answer": "C",
   "answer_text": null,
@@ -2406,11 +2406,10 @@
   "subject": "Mathematics",
   "topic": "Number System",
   "subtopic": "Fractions",
-  "flags": [],
-  "images": [
-   "images/ADRE-2024-G3-P3-HSSLC/q083.webp",
-   "images/ADRE-2024-G3-P3-HSSLC/q083-1.webp"
+  "flags": [
+   "reocr"
   ],
+  "images": [],
   "in_site": true
  },
  {
@@ -2420,7 +2419,7 @@
   "paper": "G3-P3-HSSLC",
   "q_no": 84,
   "context": null,
-  "question": "x y z\tx +y+z\nIf = =, then\tis equal to\n3 4 7\tz",
+  "question": "If \\(\\frac{x}{3}=\\frac{y}{4}=\\frac{z}{7}\\), then \\(\\frac{x+y+z}{z}\\) is equal to",
   "options": {
    "A": "2",
    "B": "3",
@@ -2439,12 +2438,9 @@
   "topic": "Algebra",
   "subtopic": "Ratio of variables",
   "flags": [
-   "math",
-   "needs_review"
+   "reocr"
   ],
-  "images": [
-   "images/ADRE-2024-G3-P3-HSSLC/q084.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -2483,7 +2479,7 @@
   "paper": "G3-P3-HSSLC",
   "q_no": 86,
   "context": null,
-  "question": "The value of ³8² is",
+  "question": "The value of \\(\\sqrt[3]{8^{2}}\\) is",
   "options": {
    "A": "1",
    "B": "3",
@@ -2501,10 +2497,10 @@
   "subject": "Mathematics",
   "topic": "Number System",
   "subtopic": "Powers and exponents",
-  "flags": [],
-  "images": [
-   "images/ADRE-2024-G3-P3-HSSLC/q086.webp"
+  "flags": [
+   "reocr"
   ],
+  "images": [],
   "in_site": true
  },
  {
@@ -2572,7 +2568,7 @@
   "paper": "G3-P3-HSSLC",
   "q_no": 89,
   "context": null,
-  "question": "Find the value of [(10⁷ ÷10²)+(10³ ÷10⁻²)]÷10⁵.",
+  "question": "Find the value of \\(\\left[\\left(10^{7}\\div 10^{2}\\right)+\\left(10^{3}\\div 10^{-2}\\right)\\right]\\div 10^{5}\\).",
   "options": {
    "A": "100",
    "B": "200",
@@ -2591,11 +2587,9 @@
   "topic": "Number System",
   "subtopic": "Powers and exponents",
   "flags": [
-   "needs_review"
+   "reocr"
   ],
-  "images": [
-   "images/ADRE-2024-G3-P3-HSSLC/q089.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -2605,7 +2599,7 @@
   "paper": "G3-P3-HSSLC",
   "q_no": 90,
   "context": null,
-  "question": "If A : B = 3, then 144A : 36B is",
+  "question": "If \\(A:B=3\\), then \\(144A:36B\\) is",
   "options": {
    "A": "4",
    "B": "12",
@@ -2624,12 +2618,9 @@
   "topic": "Arithmetic",
   "subtopic": "Ratio and proportion",
   "flags": [
-   "math",
-   "needs_review"
+   "reocr"
   ],
-  "images": [
-   "images/ADRE-2024-G3-P3-HSSLC/q090.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -2639,12 +2630,12 @@
   "paper": "G3-P3-HSSLC",
   "q_no": 91,
   "context": null,
-  "question": "The fraction equivalent of the recurring number 2 ·19 is\n271\t217",
+  "question": "The fraction equivalent of the recurring number \\(2\\cdot\\overline{19}\\) is",
   "options": {
-   "A": "99 219",
-   "B": "99 291",
-   "C": "90",
-   "D": "90"
+   "A": "\\(\\frac{271}{99}\\)",
+   "B": "\\(\\frac{217}{99}\\)",
+   "C": "\\(\\frac{219}{90}\\)",
+   "D": "\\(\\frac{291}{90}\\)"
   },
   "answer": "B",
   "answer_text": null,
@@ -2658,12 +2649,9 @@
   "topic": "Number System",
   "subtopic": "Recurring decimals",
   "flags": [
-   "options_repeat",
-   "needs_review"
+   "reocr"
   ],
-  "images": [
-   "images/ADRE-2024-G3-P3-HSSLC/q091.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -2702,12 +2690,12 @@
   "paper": "G3-P3-HSSLC",
   "q_no": 93,
   "context": null,
-  "question": "For a bicycle rider, it is seen that for every two complete pedaling, the front wheel of\nthe bicycle makes 3 complete turns. If the radius of the bicycle wheel is 70 cm, the\ndistance (in metres) covered by the bicycle in 10 complete pedaling is",
+  "question": "For a bicycle rider, it is seen that for every two complete pedaling, the front wheel of the bicycle makes 3 complete turns. If the radius of the bicycle wheel is 70 cm, the distance (in metres) covered by the bicycle in 10 complete pedaling is",
   "options": {
-   "A": "7π",
-   "B": "14π",
-   "C": "21π",
-   "D": "28π"
+   "A": "\\(7\\pi\\)",
+   "B": "\\(14\\pi\\)",
+   "C": "\\(21\\pi\\)",
+   "D": "\\(28\\pi\\)"
   },
   "answer": "C",
   "answer_text": null,
@@ -2721,11 +2709,9 @@
   "topic": "Geometry & Mensuration",
   "subtopic": "Circles",
   "flags": [
-   "needs_review"
+   "reocr"
   ],
-  "images": [
-   "images/ADRE-2024-G3-P3-HSSLC/q093.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -2735,12 +2721,12 @@
   "paper": "G3-P3-HSSLC",
   "q_no": 94,
   "context": null,
-  "question": "The base and the height of a right-angled triangle are equal in magnitude and the\nlength of the third side is 2 2 cm. The area of the triangle is",
+  "question": "The base and the height of a right-angled triangle are equal in magnitude and the length of the third side is \\(2\\sqrt{2}\\) cm. The area of the triangle is",
   "options": {
    "A": "2 sq. cm",
-   "B": "2 2 sq. cm",
+   "B": "\\(2\\sqrt{2}\\) sq. cm",
    "C": "4 sq. cm",
-   "D": "4 2 sq. cm"
+   "D": "\\(4\\sqrt{2}\\) sq. cm"
   },
   "answer": "A",
   "answer_text": null,
@@ -2753,10 +2739,10 @@
   "subject": "Mathematics",
   "topic": "Geometry & Mensuration",
   "subtopic": "Triangles",
-  "flags": [],
-  "images": [
-   "images/ADRE-2024-G3-P3-HSSLC/q094.webp"
+  "flags": [
+   "reocr"
   ],
+  "images": [],
   "in_site": true
  },
  {
@@ -2795,12 +2781,12 @@
   "paper": "G3-P3-HSSLC",
   "q_no": 96,
   "context": null,
-  "question": "Two numbers A and B are first added and squared to get C. In the next step, B is\nsubtracted from A and the result is squared to get D. The result C – D expressed in\nterms of A and B is",
+  "question": "Two numbers \\(A\\) and \\(B\\) are first added and squared to get \\(C\\). In the next step, \\(B\\) is subtracted from \\(A\\) and the result is squared to get \\(D\\). The result \\(C-D\\) expressed in terms of \\(A\\) and \\(B\\) is",
   "options": {
-   "A": "A(A+B)",
-   "B": "4(A −B)",
-   "C": "AB",
-   "D": "4AB"
+   "A": "\\(A(A+B)\\)",
+   "B": "\\(4(A-B)\\)",
+   "C": "\\(\\frac{AB}{4}\\)",
+   "D": "\\(4AB\\)"
   },
   "answer": "D",
   "answer_text": null,
@@ -2814,12 +2800,9 @@
   "topic": "Algebra",
   "subtopic": "Algebraic identities",
   "flags": [
-   "symbols",
-   "needs_review"
+   "reocr"
   ],
-  "images": [
-   "images/ADRE-2024-G3-P3-HSSLC/q096.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -2858,12 +2841,12 @@
   "paper": "G3-P3-HSSLC",
   "q_no": 98,
   "context": null,
-  "question": "When the numerator of a fraction is multiplied by 4 and the denominator by 9,\nthe fraction reverses. The fraction is\n4\t2",
+  "question": "When the numerator of a fraction is multiplied by 4 and the denominator by 9, the fraction reverses. The fraction is",
   "options": {
-   "A": "5 5",
-   "B": "3 3",
-   "C": "4",
-   "D": "2"
+   "A": "\\(\\frac{4}{5}\\)",
+   "B": "\\(\\frac{2}{3}\\)",
+   "C": "\\(\\frac{5}{4}\\)",
+   "D": "\\(\\frac{3}{2}\\)"
   },
   "answer": "D",
   "answer_text": null,
@@ -2876,10 +2859,10 @@
   "subject": "Mathematics",
   "topic": "Number System",
   "subtopic": "Fractions",
-  "flags": [],
-  "images": [
-   "images/ADRE-2024-G3-P3-HSSLC/q098.webp"
+  "flags": [
+   "reocr"
   ],
+  "images": [],
   "in_site": true
  },
  {
@@ -2891,10 +2874,10 @@
   "context": null,
   "question": "At what percentage of simple interest does an amount of money double in 12 years?",
   "options": {
-   "A": "91% 2",
-   "B": "81% 2",
-   "C": "81% 3",
-   "D": "91% 3"
+   "A": "\\(9\\frac{1}{2}\\%\\)",
+   "B": "\\(8\\frac{1}{2}\\%\\)",
+   "C": "\\(8\\frac{1}{3}\\%\\)",
+   "D": "\\(9\\frac{1}{3}\\%\\)"
   },
   "answer": "C",
   "answer_text": null,
@@ -2907,10 +2890,10 @@
   "subject": "Mathematics",
   "topic": "Arithmetic",
   "subtopic": "Simple interest",
-  "flags": [],
-  "images": [
-   "images/ADRE-2024-G3-P3-HSSLC/q099.webp"
+  "flags": [
+   "reocr"
   ],
+  "images": [],
   "in_site": true
  },
  {
@@ -2978,7 +2961,7 @@
   "paper": "G3-P3-HSSLC",
   "q_no": 102,
   "context": null,
-  "question": "If a+b = 8, b+c = 20 and a+c = 18, then the value of a²+b² is",
+  "question": "If \\(a+b=8\\), \\(b+c=20\\) and \\(a+c=18\\), then the value of \\(a^{2}+b^{2}\\) is",
   "options": {
    "A": "34",
    "B": "43",
@@ -2997,12 +2980,9 @@
   "topic": "Algebra",
   "subtopic": "Linear equations",
   "flags": [
-   "math",
-   "needs_review"
+   "reocr"
   ],
-  "images": [
-   "images/ADRE-2024-G3-P3-HSSLC/q102.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -3012,7 +2992,7 @@
   "paper": "G3-P3-HSSLC",
   "q_no": 103,
   "context": null,
-  "question": "If 2x = 32, then the value of x is",
+  "question": "If \\(2^{x}=32\\), then the value of \\(x\\) is",
   "options": {
    "A": "4",
    "B": "5",
@@ -3031,12 +3011,9 @@
   "topic": "Algebra",
   "subtopic": "Exponential equations",
   "flags": [
-   "math",
-   "needs_review"
+   "reocr"
   ],
-  "images": [
-   "images/ADRE-2024-G3-P3-HSSLC/q103.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -3106,10 +3083,10 @@
   "context": null,
   "question": "The maximum area of the circle that can be drawn within a square of side 4 cm is",
   "options": {
-   "A": "4π² cm² π",
-   "B": "4π cm² π ²",
-   "C": "cm² 4",
-   "D": "cm² 4"
+   "A": "\\(4\\pi^{2}\\ \\text{cm}^{2}\\)",
+   "B": "\\(4\\pi\\ \\text{cm}^{2}\\)",
+   "C": "\\(\\frac{\\pi}{4}\\ \\text{cm}^{2}\\)",
+   "D": "\\(\\frac{\\pi^{2}}{4}\\ \\text{cm}^{2}\\)"
   },
   "answer": "B",
   "answer_text": null,
@@ -3123,12 +3100,9 @@
   "topic": "Geometry & Mensuration",
   "subtopic": "Circles",
   "flags": [
-   "options_repeat",
-   "needs_review"
+   "reocr"
   ],
-  "images": [
-   "images/ADRE-2024-G3-P3-HSSLC/q106.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {

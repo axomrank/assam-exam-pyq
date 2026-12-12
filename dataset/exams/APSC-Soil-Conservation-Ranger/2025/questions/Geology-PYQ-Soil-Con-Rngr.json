@@ -762,10 +762,10 @@
   "context": null,
   "question": "The main stages of coalification in order of increasing rank are",
   "options": {
-   "A": "lignite → sub-bituminous→ bitu-minous → anthracite → graphite",
-   "B": "bituminous→ lignite→ anthra-cite → graphite",
-   "C": "peat→ anthracite→ bituminous → lignite",
-   "D": "peat→lignite−→ bituminous→ anthracite"
+   "A": "lignite → sub-bituminous → bituminous → anthracite → graphite",
+   "B": "bituminous → lignite → anthracite → graphite",
+   "C": "peat → anthracite → bituminous → lignite",
+   "D": "peat → lignite → bituminous → anthracite"
   },
   "answer": "D",
   "answer_text": null,
@@ -779,11 +779,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "symbols"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-Soil-Conservation-Ranger-2025-Geology-PYQ-Soil-Con-Rngr/q027.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -1810,7 +1808,7 @@
   "paper": "Geology-PYQ-Soil-Con-Rngr",
   "q_no": 63,
   "context": null,
-  "question": "The fundamental chronostrati-graphic unit is",
+  "question": "The fundamental chronostratigraphic unit is",
   "options": {
    "A": "stage",
    "B": "formation",
@@ -1828,10 +1826,10 @@
   "subject": "",
   "topic": "",
   "subtopic": "",
-  "flags": [],
-  "images": [
-   "images/APSC-Soil-Conservation-Ranger-2025-Geology-PYQ-Soil-Con-Rngr/q063.webp"
+  "flags": [
+   "reocr"
   ],
+  "images": [],
   "in_site": true
  },
  {

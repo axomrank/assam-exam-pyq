@@ -93,12 +93,12 @@
   "paper": "Instr-GS-SO-26-2023",
   "q_no": 4,
   "context": null,
-  "question": "Two radio waves with different frequencies (f1 and 2) are used for communication purposes. If both waves travel through a vacuum at the speed of light (c), which of the following statements is true about their wavelengths (λ1 and λ2)?",
+  "question": "Two radio waves with different frequencies (\\(f_1\\) and \\(f_2\\)) are used for communication purposes. If both waves travel through a vacuum at the speed of light (\\(c\\)), which of the following statements is true about their wavelengths (\\(\\lambda_1\\) and \\(\\lambda_2\\))?",
   "options": {
-   "A": "λ1 > λ2, regardless of the specific frequencies.",
-   "B": "λ1 < λ2, regardless of the specific frequencies.",
-   "C": "The relationship between λ1 and λ2 depends on the ratio of f1andf2(λ1/λ2=f2/f1).",
-   "D": "It is impossible to determine the relationship between λ1 and λ2 without knowing the specific frequencies."
+   "A": "\\(\\lambda_1 > \\lambda_2\\), regardless of the specific frequencies.",
+   "B": "\\(\\lambda_1 < \\lambda_2\\), regardless of the specific frequencies.",
+   "C": "The relationship between \\(\\lambda_1\\) and \\(\\lambda_2\\) depends on the ratio of \\(f_1\\) and \\(f_2\\) (\\(\\lambda_1/\\lambda_2 = f_2/f_1\\)).",
+   "D": "It is impossible to determine the relationship between \\(\\lambda_1\\) and \\(\\lambda_2\\) without knowing the specific frequencies."
   },
   "answer": "C",
   "answer_text": null,
@@ -112,11 +112,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "math"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-Forensic-Scientific-Officer-2023-Instr-GS-SO-26-2023/q004.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {

@@ -66,8 +66,13 @@
   "paper": "Paper-II-Part-II-Statistics-AAO-APDCL",
   "q_no": 3,
   "context": null,
-  "question": "The mean of four numbers is 37. The mean of the smallest three of them is 34. If the range of the data is 15, what is the mean of the largest three?\n(A) 41\n)40",
-  "options": {},
+  "question": "The mean of four numbers is 37. The mean of the smallest three of them is 34. If the range of the data is 15, what is the mean of the largest three?",
+  "options": {
+   "A": "41",
+   "B": "38",
+   "C": "40",
+   "D": "39"
+  },
   "answer": "D",
   "answer_text": null,
   "answer_note": null,
@@ -80,11 +85,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-APDCL-Assistant-Accounts-Officer-2024-Paper-II-Part-II-Statistics-AAO-APDCL/q003.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -393,12 +396,12 @@
   "paper": "Paper-II-Part-II-Statistics-AAO-APDCL",
   "q_no": 14,
   "context": null,
-  "question": "If a random variable X takes the values 1, 2, 3, .…. with the probability function $λ f (r) = r = 1, 2, 3, …, ∞ Lr\nthen the value of λ is",
+  "question": "If a random variable \\(X\\) takes the values 1, 2, 3, \\(\\ldots\\) with the probability function\n\\(f(r)=\\frac{\\lambda^{r}}{r!}\\); \\(r=1,2,3,\\ldots,\\infty\\),\nthen the value of \\(\\lambda\\) is",
   "options": {
-   "A": "loge 2",
-   "B": "loge 1",
-   "C": "loge 5",
-   "D": "loge10"
+   "A": "\\(\\log_{e}2\\)",
+   "B": "\\(\\log_{e}1\\)",
+   "C": "\\(\\log_{e}5\\)",
+   "D": "\\(\\log_{e}10\\)"
   },
   "answer": "A",
   "answer_text": null,
@@ -412,8 +415,7 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "symbols",
-   "math"
+   "reocr"
   ],
   "images": [],
   "in_site": true
@@ -939,7 +941,7 @@
   "options": {
    "A": "Z-test",
    "B": "t-test",
-   "C": "$x{2-test",
+   "C": "\\(\\chi^{2}\\)-test",
    "D": "F-test"
   },
   "answer": "B",
@@ -954,7 +956,7 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "symbols"
+   "reocr"
   ],
   "images": [],
   "in_site": true
@@ -1088,10 +1090,10 @@
   "context": null,
   "question": "Which of the following is the control chart for fraction defective?",
   "options": {
-   "A": "u-chart",
-   "B": "p-chart",
-   "C": "c-chart",
-   "D": "d-chart"
+   "A": "\\(u\\)-chart",
+   "B": "\\(p\\)-chart",
+   "C": "\\(c\\)-chart",
+   "D": "\\(d\\)-chart"
   },
   "answer": "B",
   "answer_text": null,
@@ -1104,10 +1106,10 @@
   "subject": "",
   "topic": "",
   "subtopic": "",
-  "flags": [],
-  "images": [
-   "images/APSC-APDCL-Assistant-Accounts-Officer-2024-Paper-II-Part-II-Statistics-AAO-APDCL/q037.webp"
+  "flags": [
+   "reocr"
   ],
+  "images": [],
   "in_site": true
  },
  {
@@ -1207,12 +1209,12 @@
   "paper": "Paper-II-Part-II-Statistics-AAO-APDCL",
   "q_no": 41,
   "context": null,
-  "question": "If lx is the number of persons living at age x and Lx is the average size of the cohort of lo persons between ages x and (x + 1), then the relation between lx and Lx is",
+  "question": "If \\(l_{x}\\) is the number of persons living at age \\(x\\) and \\(L_{x}\\) is the average size of the cohort of \\(l_{0}\\) persons between ages \\(x\\) and \\((x+1)\\), then the relation between \\(l_{x}\\) and \\(L_{x}\\) is",
   "options": {
-   "A": "L = ×12 +lx = 12 1x",
-   "B": "= x+ ¬|ρ 1 (+ 1)",
-   "C": "= + 2",
-   "D": "29 [ P.T.O."
+   "A": "\\(L_{x}=\\frac{x}{2}+l_{x}\\)",
+   "B": "\\(L_{x}=\\frac{1}{2}l_{x}\\)",
+   "C": "\\(L_{x}=l_{x+\\frac{1}{2}}\\)",
+   "D": "\\(L_{x}=l_{x}+\\frac{1}{2}(l_{x+1})\\)"
   },
   "answer": "C",
   "answer_text": null,
@@ -1226,13 +1228,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "symbols",
-   "math",
-   "match_unverified"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-APDCL-Assistant-Accounts-Officer-2024-Paper-II-Part-II-Statistics-AAO-APDCL/q041.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -1242,8 +1240,13 @@
   "paper": "Paper-II-Part-II-Statistics-AAO-APDCL",
   "q_no": 42,
   "context": null,
-  "question": "If Laspeyres' price index is 324 and Paasche's price index is 144, then Fisher's ideal index is\n(A) 468\nC) 108",
-  "options": {},
+  "question": "If Laspeyres' price index is 324 and Paasche's price index is 144, then Fisher's ideal index is",
+  "options": {
+   "A": "468",
+   "B": "216",
+   "C": "108",
+   "D": "30"
+  },
   "answer": "B",
   "answer_text": null,
   "answer_note": null,
@@ -1256,11 +1259,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-APDCL-Assistant-Accounts-Officer-2024-Paper-II-Part-II-Statistics-AAO-APDCL/q042.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -1388,8 +1389,13 @@
   "paper": "Paper-II-Part-II-Statistics-AAO-APDCL",
   "q_no": 48,
   "context": null,
-  "question": "In a 5×5 Latin square with one missing value, the totals of the row, column and treatment having one missing observation are 25, 40 and 35 respectively, and the total of all the available observations is 100. The estimate of the missing value is\n(A) 15\nC) 25",
-  "options": {},
+  "question": "In a \\(5\\times 5\\) Latin square with one missing value, the totals of the row, column and treatment having one missing observation are 25, 40 and 35 respectively, and the total of all the available observations is 100. The estimate of the missing value is",
+  "options": {
+   "A": "15",
+   "B": "20",
+   "C": "25",
+   "D": "30"
+  },
   "answer": "C",
   "answer_text": null,
   "answer_note": null,
@@ -1402,11 +1408,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-APDCL-Assistant-Accounts-Officer-2024-Paper-II-Part-II-Statistics-AAO-APDCL/q048.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -1713,11 +1717,11 @@
   "paper": "Paper-II-Part-II-Statistics-AAO-APDCL",
   "q_no": 59,
   "context": null,
-  "question": "The variate F (with usual notations) is defined as $x {1$",
+  "question": "The variate \\(F\\) (with usual notations) is defined as",
   "options": {
-   "A": "F = $x2/v2 = S 2$",
-   "B": "ZS",
-   "C": "F = e2z",
+   "A": "\\(F=\\frac{\\chi_{1}^{2}/\\nu_{1}}{\\chi_{2}^{2}/\\nu_{2}}\\)",
+   "B": "\\(F=\\frac{S_{1}^{2}}{S_{2}^{2}}\\)",
+   "C": "\\(F=e^{2z}\\)",
    "D": "All of the above"
   },
   "answer": "D",
@@ -1732,10 +1736,7 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "symbols",
-   "math",
-   "low_confidence",
-   "image_dropped_checked"
+   "reocr"
   ],
   "images": [],
   "in_site": true
@@ -1836,12 +1837,12 @@
   "paper": "Paper-II-Part-II-Statistics-AAO-APDCL",
   "q_no": 63,
   "context": null,
-  "question": "If n1 = n2 =n, then the degrees of freedom to test for the difference of means of two samples of sizes n1 and n2 respectively is",
+  "question": "If \\(n_{1}=n_{2}=n\\), then the degrees of freedom to test for the difference of means of two samples of sizes \\(n_{1}\\) and \\(n_{2}\\) respectively is",
   "options": {
-   "A": "n1+n_{22",
-   "B": "n1+n_{+$",
-   "C": "2n-2",
-   "D": "2n-1"
+   "A": "\\(n_{1}+n_{2}-2\\)",
+   "B": "\\(n_{1}+n_{2}+2\\)",
+   "C": "\\(2n-2\\)",
+   "D": "\\(2n-1\\)"
   },
   "answer": "C",
   "answer_text": null,
@@ -1855,8 +1856,7 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "symbols",
-   "image_dropped_checked"
+   "reocr"
   ],
   "images": [],
   "in_site": true
@@ -1868,12 +1868,12 @@
   "paper": "Paper-II-Part-II-Statistics-AAO-APDCL",
   "q_no": 64,
   "context": null,
-  "question": "The relation between the statistics t and F is",
+  "question": "The relation between the statistics \\(t\\) and \\(F\\) is",
   "options": {
-   "A": "tn = F(1, n)",
-   "B": "t2 = F(1, n)",
-   "C": "t}$ = F(2,n)",
-   "D": "= F(1, n)"
+   "A": "\\(t_{n}=F_{(1,\\,n)}\\)",
+   "B": "\\(t_{n}^{2}=F_{(1,\\,n)}\\)",
+   "C": "\\(t_{n}^{2}=F_{(2,\\,n)}\\)",
+   "D": "\\(t_{n}=nF_{(1,\\,n)}\\)"
   },
   "answer": "B",
   "answer_text": null,
@@ -1887,10 +1887,7 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "symbols",
-   "math",
-   "low_confidence",
-   "image_dropped_checked"
+   "reocr"
   ],
   "images": [],
   "in_site": true
@@ -2018,12 +2015,12 @@
   "paper": "Paper-II-Part-II-Statistics-AAO-APDCL",
   "q_no": 69,
   "context": null,
-  "question": "For an exponential distribution with probability density function 1 e-x/2 $f (x) = , x ≥ 0\nthe mean and variance are",
+  "question": "For an exponential distribution with probability density function\n\\(f(x)=\\frac{1}{2}e^{-x/2}\\), \\(x\\ge 0\\)\nthe mean and variance are",
   "options": {
-   "A": "1 2",
-   "B": "2, 1)",
-   "C": "1 1 2 4",
-   "D": "2,4)"
+   "A": "\\(\\left(\\frac{1}{2}, 2\\right)\\)",
+   "B": "\\(\\left(2, \\frac{1}{4}\\right)\\)",
+   "C": "\\(\\left(\\frac{1}{2}, \\frac{1}{4}\\right)\\)",
+   "D": "(2, 4)"
   },
   "answer": "D",
   "answer_text": null,
@@ -2037,8 +2034,7 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "symbols",
-   "math"
+   "reocr"
   ],
   "images": [],
   "in_site": true
@@ -2459,8 +2455,13 @@
   "paper": "Paper-II-Part-II-Statistics-AAO-APDCL",
   "q_no": 84,
   "context": null,
-  "question": "If lx represents the number of people living at age x, then find lx for x = 22 using the data given below : x 10 15 20 25 lx 42 34 25 18\n(A) 22",
-  "options": {},
+  "question": "If \\(l_{x}\\) represents the number of people living at age \\(x\\), then find \\(l_{x}\\) for \\(x=22\\) using the data given below:\n\\(x\\) | 10 | 15 | 20 | 25\n\\(l_{x}\\) | 42 | 34 | 25 | 18",
+  "options": {
+   "A": "22",
+   "B": "21",
+   "C": "20",
+   "D": "19"
+  },
   "answer": "C",
   "answer_text": null,
   "answer_note": null,
@@ -2473,12 +2474,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete",
-   "math"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-APDCL-Assistant-Accounts-Officer-2024-Paper-II-Part-II-Statistics-AAO-APDCL/q084.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
