@@ -1,0 +1,39 @@
+// English language. Options are tagged <o>..</o>, so "four prepositions as options"
+// is a rule. Fill-in-the-blank items go to the grammar point their options test.
+# English = General
+
+## Grammar = grammar ~ grammar
+### Articles = articles?|<o>(a|an|the|no article|none)</o> ~ articles
+### Prepositions = prepositions?|<o>(in|on|at|by|for|with|from|into|onto|of|to|over|under|upon|since|between|among|amongst|across|through|towards?|off|about|beside|besides|beyond|within|without|till|until|against|during|after|before|behind|below|above|along|around|near|beneath)</o> ~ prepositions
+### Verbs and tenses = tenses?|present perfect|past perfect|continuous|future|verbs? form|<o>(has|have|had|will|shall|was|were|is|are|am|been|being|would|did|does|do)( [a-z]+){0,3}</o>|<o>[a-z]+(ed|ing)</o> ~ tenses|verbs?
+### Subject-verb agreement = agreement|singular|plural verb|<o>(is|are|was|were|has|have|does|do)</o> ~ agreement
+### Modals = modals?|<o>(can|could|may|might|must|should|ought to|would|need|dare|shall|will|used to)</o> ~ modals?
+### Conjunctions = conjunctions?|connectors?|<o>(and|but|or|nor|yet|so|because|although|though|unless|while|whereas|if|lest|as|than|either|neither|whether|so that|in order that|as soon as|no sooner|hardly)</o> ~ conjunctions
+### Pronouns = pronouns?|<o>(he|him|his|she|her|hers|it|its|they|them|their|theirs|who|whom|whose|which|that|myself|himself|herself|themselves|ourselves|yourself|yourselves|one|ones|each other|one another)</o> ~ pronouns
+### Parts of speech = parts? of speech|nouns?|adjectives?|adverbs?|gerunds?|participles?|infinitives?|interjections? ~ parts of speech
+### Degrees of comparison = comparative|superlative|positive degree|degrees? of comparison|<o>[a-z]+(er|est)( than)?</o>|<o>(more|most|less|least) [a-z]+</o> ~ degrees of comparison
+### Question tags = question tags?|tag questions?|<o>[^<]{0,25}(isn'?t|aren'?t|doesn'?t|don'?t|won'?t|didn'?t|hasn'?t|haven'?t|can'?t|shan'?t|wasn'?t|weren'?t|is|are|does|do|will|did|has|have|can|shall|was|were) (he|she|it|they|we|you|i|there)\s?\?</o> ~ question tags
+### Voice = voice|passive|active ~ voice
+### Narration = narration|direct speech|indirect speech|reported speech|said to|direct to indirect ~ narration
+### Sentence transformation = transform\w*|simple sentence|complex sentence|compound sentence|convert|change (the )?(sentence|into)|clause ~ sentence transformation
+### *Mixed grammar = fill in|blanks?|_{3,}|grammatically ~ fill in the blanks|other grammar
+
+## Vocabulary = vocabulary ~ vocabulary
+### Synonyms = synonyms?|similar (in )?meaning|same meaning|nearest in meaning|meaning of|means ~ synonyms
+### Antonyms = antonyms?|opposite ~ antonyms
+### Idioms and phrases = idioms?|phrases?|phrasal verbs?|proverbs? ~ idioms
+### One-word substitution = one[- ]word|is called|is known as|a person who|one who|the study of|substitut\w*|a place where|science of ~ one word substitution
+### Collective nouns = group of|collective|herd|flock|swarm|pack|bunch|bevy|pride|school of|gaggle|troop ~ collective nouns
+### Spelling = spell\w*|correctly spelt|misspelt|incorrectly spelt|wrongly spelt ~ spelling
+### Word formation = prefix\w*|suffix\w*|plural|feminine|masculine|gender|root word|derived|noun form|adjective form ~ word formation
+
+## Reading Comprehension = comprehension ~ reading comprehension
+### Passage-based questions = passage|paragraph|read the|according to the (author|passage|writer)|the author ~ passage questions
+### Poems and literature = poem|poet|poetry|wrote|author of|novel|play|drama|shakespeare|tagore|wordsworth|keats ~ literature
+### Figures of speech = figures? of speech|simile|metaphor|personification|alliteration|hyperbole|irony|oxymoron|onomatopoeia ~ literary devices
+
+## Usage and Sentence Structure = usage ~ usage & sentence structure|usage
+### Error spotting = errors?|incorrect part|grammatically (in)?correct|mistake|which part ~ error spotting
+### Sentence improvement = improve\w*|replace the underlined|underlined|correct the|no improvement|bold part ~ sentence improvement
+### Sentence arrangement = arrange\w*|rearrange\w*|sequence|jumbled|proper order|meaningful order|p,? ?q,? ?r,? ?s|para ?jumble ~ sentence arrangement
+### Sentence completion = complete the sentence|completes the sentence|best completes|cloze ~ sentence completion

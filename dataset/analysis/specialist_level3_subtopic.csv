@@ -1,122 +1,217 @@
 subject,topic,subtopic,questions,share_pct,per_100_per_paper,papers_present,papers_pct,families_present,families_pct,years_present,years_pct,recent_ratio,complexity,statement_pct,match_pct,multistep_pct,distinct_l4,effective_l4,assam_pct,answered_pct,importance,depth
-Forensic Science,Forensic Toxicology and Drugs,General Forensic Toxicology and Drugs,228,3.81,4.66,4,6.2,1,100.0,2,50.0,1.07,1.636,12.7,5.7,0.0,1,1.0,1.8,100.0,71.6,12.5
-Forensic Science,Forensic Biology and Serology,General Forensic Biology and Serology,225,3.76,4.55,5,7.8,1,100.0,2,50.0,1.07,1.434,4.4,1.3,0.0,1,1.0,2.7,100.0,71.4,6.5
-Economics & Statistics,Mathematics,General Mathematics,206,3.44,3.32,4,6.2,1,100.0,3,75.0,0.86,2.095,4.4,0.0,92.7,1,1.0,0.0,100.0,66.0,26.0
-Forensic Science,Forensic Biology and Serology,Serology and DNA,161,2.69,3.26,5,7.8,1,100.0,2,50.0,1.07,1.398,2.5,1.2,0.0,43,14.8,0.6,100.0,64.5,37.5
-Physical Sciences,Chemistry,General Chemistry,177,2.96,3.01,4,6.2,1,100.0,2,50.0,1.07,1.709,2.3,0.0,46.9,1,1.0,0.6,100.0,62.5,14.6
-Physical Sciences,Physics,Electricity and magnetism,142,2.37,2.47,4,6.2,1,100.0,2,50.0,1.07,1.882,5.6,0.0,40.1,73,49.4,1.4,100.0,58.7,69.7
-Forensic Science,Forensic Physics and Ballistics,General Forensic Physics and Ballistics,127,2.12,2.51,2,3.1,1,100.0,2,50.0,1.07,1.761,13.4,10.2,0.0,1,1.0,2.4,100.0,58.2,16.2
-Economics & Statistics,Statistics,Probability and distributions,109,1.82,1.74,4,6.2,1,100.0,3,75.0,0.83,2.06,4.6,0.0,68.8,13,8.2,0.0,100.0,53.9,48.6
-Agriculture & Allied,Veterinary Science,General Veterinary Science,126,2.11,1.97,2,3.1,1,100.0,2,50.0,1.07,1.356,0.8,0.0,0.0,1,1.0,0.8,100.0,53.8,4.2
-Economics & Statistics,Statistics,General Statistics,108,1.81,1.73,4,6.2,1,100.0,3,75.0,0.75,1.845,5.6,0.9,48.1,1,1.0,0.0,100.0,53.4,18.6
-Physical Sciences,Chemistry,Physical chemistry,107,1.79,1.79,4,6.2,1,100.0,2,50.0,1.07,1.727,6.5,0.0,34.6,61,48.5,0.0,99.1,53.0,64.9
-Agriculture & Allied,Agriculture,General Agriculture,127,2.12,2.0,3,4.7,1,100.0,1,25.0,1.07,1.367,3.9,1.6,0.0,1,1.0,1.6,100.0,52.0,4.5
-Agriculture & Allied,Forestry,General Forestry,125,2.09,1.95,2,3.1,1,100.0,1,25.0,1.07,1.37,0.8,0.0,0.0,1,1.0,12.8,100.0,51.2,4.6
-Forensic Science,Forensic Toxicology and Drugs,Toxicology and narcotics,77,1.29,1.59,4,6.2,1,100.0,2,50.0,1.07,1.404,5.2,0.0,0.0,28,22.3,0.0,100.0,51.0,43.7
-Physical Sciences,Physics,General Physics,90,1.5,1.59,4,6.2,1,100.0,2,50.0,1.07,1.599,3.3,0.0,38.9,1,1.0,0.0,100.0,51.0,11.4
-Agriculture & Allied,Environmental Science,General Environmental Science,120,2.01,1.88,2,3.1,1,100.0,1,25.0,1.07,1.378,0.8,1.7,0.0,1,1.0,3.3,100.0,50.5,4.8
-Economics & Statistics,Mathematics,Algebra and analysis,85,1.42,1.37,4,6.2,1,100.0,3,75.0,0.79,2.027,4.7,0.0,75.3,19,12.1,0.0,98.8,49.9,53.1
-Economics & Statistics,Statistics,Inference and sampling,80,1.34,1.29,4,6.2,1,100.0,3,75.0,0.81,1.824,6.2,1.2,32.5,20,11.7,0.0,100.0,49.1,46.7
-Economics & Statistics,Statistics,Descriptive statistics and correlation,75,1.25,1.21,4,6.2,1,100.0,3,75.0,0.75,1.942,9.3,2.7,45.3,17,10.5,0.0,100.0,47.9,48.6
-Commerce & Management,Accountancy,Financial accounting,92,1.54,1.51,2,3.1,1,100.0,1,25.0,1.07,1.865,9.8,8.7,0.0,18,11.6,0.0,100.0,46.9,47.8
-Economics & Statistics,Mathematics,"Geometry, vectors and complex numbers",68,1.14,1.1,4,6.2,1,100.0,3,75.0,0.71,2.101,7.4,0.0,83.8,14,11.2,0.0,98.5,46.3,54.2
-Physical Sciences,Physics,Mechanics,64,1.07,1.11,4,6.2,1,100.0,2,50.0,1.07,1.979,10.9,0.0,37.5,20,9.3,0.0,100.0,45.6,48.0
-Commerce & Management,Human Resource Management,General Human Resource Management,81,1.35,1.28,2,3.1,1,100.0,1,25.0,1.07,1.578,9.9,1.2,0.0,1,1.0,0.0,100.0,44.4,10.8
-Agriculture & Allied,Agriculture,Agronomy and crops,76,1.27,1.2,3,4.7,1,100.0,1,25.0,1.07,1.622,9.2,7.9,0.0,20,12.7,6.6,100.0,43.9,41.9
-Physical Sciences,Geology,Mineralogy and petrology,77,1.29,1.21,2,3.1,1,100.0,1,25.0,1.07,1.46,0.0,2.6,6.5,21,13.5,2.6,100.0,43.6,38.0
-Forensic Science,Forensic Chemistry and Explosives,General Forensic Chemistry and Explosives,62,1.04,1.23,1,1.6,1,100.0,1,25.0,1.07,2.632,41.9,41.9,0.0,1,1.0,1.6,100.0,43.4,41.9
-Agriculture & Allied,Horticulture,Fruit and vegetable crops,76,1.27,1.19,2,3.1,1,100.0,1,25.0,1.07,1.345,1.3,1.3,0.0,23,15.8,2.6,100.0,43.3,36.8
-Life Sciences,Botany,General Botany,75,1.25,1.17,2,3.1,1,100.0,1,25.0,1.07,1.309,5.3,0.0,0.0,1,1.0,2.7,100.0,43.1,2.8
-Agriculture & Allied,Horticulture,General Horticulture,72,1.2,1.13,2,3.1,1,100.0,1,25.0,1.07,1.333,2.8,0.0,0.0,1,1.0,4.2,100.0,42.6,3.5
-Education & Child Development,Home Science,General Home Science,71,1.19,1.11,1,1.6,1,100.0,1,25.0,1.07,1.536,15.5,1.4,0.0,1,1.0,0.0,100.0,42.0,9.5
-Library & Museum Studies,Library and Museum Studies,General Library and Museum Studies,81,1.35,1.51,1,1.6,1,100.0,1,25.0,0.0,1.484,2.5,0.0,0.0,1,1.0,3.7,100.0,41.5,8.0
-Social Sciences,Labour and Social Welfare,Labour welfare and law,67,1.12,1.05,1,1.6,1,100.0,1,25.0,1.07,1.818,17.9,1.5,0.0,15,9.2,0.0,100.0,41.2,43.1
-Social Sciences,Philosophy,General Philosophy,63,1.05,0.98,1,1.6,1,100.0,1,25.0,1.07,1.394,4.8,0.0,0.0,1,1.0,0.0,100.0,40.3,5.3
-Education & Child Development,Child Development,General Child Development,60,1.0,0.94,1,1.6,1,100.0,1,25.0,1.07,1.372,1.7,0.0,0.0,1,1.0,0.0,100.0,39.8,4.7
-Forensic Science,Questioned Documents,General Questioned Documents,59,0.99,1.11,1,1.6,0,0.0,1,25.0,1.07,1.666,6.8,3.4,0.0,1,1.0,5.1,100.0,27.0,13.4
-Economics & Statistics,Economics,Microeconomics,59,0.99,0.93,2,3.1,0,0.0,2,50.0,0.49,1.532,8.5,1.7,6.8,16,11.5,1.7,100.0,24.8,37.8
-Economics & Statistics,Economics,General Economics,57,0.95,0.9,2,3.1,0,0.0,2,50.0,0.54,1.699,10.5,0.0,21.1,1,1.0,10.5,100.0,24.6,14.3
-Agriculture & Allied,Agriculture,Soil science,55,0.92,0.87,3,4.7,0,0.0,1,25.0,1.07,1.649,14.5,5.5,0.0,27,13.3,0.0,100.0,24.6,43.3
-Physical Sciences,Chemistry,Organic chemistry,40,0.67,0.66,4,6.2,0,0.0,2,50.0,1.07,1.874,10.0,2.5,40.0,21,15.3,0.0,100.0,24.3,52.0
-Commerce & Management,Human Resource Management,Industrial relations and labour law,55,0.92,0.87,2,3.1,0,0.0,1,25.0,1.07,1.715,16.4,0.0,0.0,12,7.6,0.0,100.0,24.2,37.4
-Physical Sciences,Chemistry,Inorganic chemistry,39,0.65,0.63,4,6.2,0,0.0,2,50.0,1.07,1.797,2.6,0.0,64.1,20,16.4,0.0,100.0,23.9,50.7
-Social Sciences,Anthropology,General Anthropology,54,0.9,0.84,1,1.6,0,0.0,1,25.0,1.07,1.341,5.6,0.0,0.0,1,1.0,3.7,100.0,23.4,3.8
-Agriculture & Allied,Veterinary Science,Animal production,41,0.69,0.64,2,3.1,0,0.0,2,50.0,1.07,1.489,7.3,0.0,0.0,16,11.4,9.8,100.0,23.2,36.4
-Education & Child Development,Education and Psychology,General Education and Psychology,51,0.85,0.8,1,1.6,0,0.0,1,25.0,1.07,1.345,0.0,0.0,0.0,1,1.0,0.0,100.0,22.8,3.9
-Forensic Science,Forensic Physics and Ballistics,Ballistics and instrumentation,31,0.52,0.61,2,3.1,0,0.0,2,50.0,1.07,1.559,6.5,3.2,0.0,16,11.9,0.0,100.0,22.8,39.1
-Life Sciences,Botany,Genetics and cell biology,47,0.79,0.73,2,3.1,0,0.0,1,25.0,1.07,1.359,2.1,0.0,0.0,21,15.4,0.0,100.0,22.1,36.9
-Life Sciences,Zoology,General Zoology,48,0.8,0.75,1,1.6,0,0.0,1,25.0,1.07,1.323,2.1,0.0,0.0,1,1.0,2.1,100.0,22.1,3.2
-Social Sciences,Criminology,Penology and criminal justice,48,0.8,0.75,1,1.6,0,0.0,1,25.0,1.07,1.821,18.8,4.2,0.0,18,14.0,10.4,100.0,22.1,49.2
-Agriculture & Allied,Environmental Science,Ecology and climate,46,0.77,0.72,2,3.1,0,0.0,1,25.0,1.07,1.439,6.5,2.2,0.0,16,11.7,2.2,100.0,22.0,35.3
-Physical Sciences,Geology,Stratigraphy and economic geology,45,0.75,0.71,2,3.1,0,0.0,1,25.0,1.07,1.482,6.7,2.2,6.7,29,23.6,6.7,100.0,21.8,46.8
-Education & Child Development,Nutrition,General Nutrition,46,0.77,0.72,1,1.6,0,0.0,1,25.0,1.07,1.298,2.2,0.0,0.0,1,1.0,0.0,100.0,21.6,2.5
-Economics & Statistics,Mathematics,Calculus and differential equations,28,0.47,0.45,4,6.2,0,0.0,3,75.0,0.69,1.92,0.0,0.0,96.4,6,5.3,0.0,96.4,21.5,38.6
-Law,Law,"Civil, labour and other laws",42,0.7,0.71,1,1.6,0,0.0,1,25.0,1.07,2.081,19.0,16.7,0.0,10,8.0,2.4,100.0,21.5,48.9
-Physical Sciences,Geology,General Geology,44,0.74,0.69,2,3.1,0,0.0,1,25.0,1.07,1.437,2.3,2.3,11.4,1,1.0,2.3,100.0,21.5,6.6
-Agriculture & Allied,Veterinary Science,Animal health,33,0.55,0.52,2,3.1,0,0.0,2,50.0,1.07,1.534,0.0,0.0,0.0,13,8.0,3.0,100.0,21.3,32.8
-Education & Child Development,Education and Psychology,Educational psychology,44,0.74,0.69,1,1.6,0,0.0,1,25.0,1.07,1.393,2.3,0.0,0.0,10,7.6,0.0,100.0,21.2,27.9
-Social Sciences,Social Work,General Social Work,44,0.74,0.69,1,1.6,0,0.0,1,25.0,1.07,1.699,13.6,4.5,0.0,1,1.0,2.3,100.0,21.2,14.3
-Social Sciences,Sociology,General Sociology,42,0.7,0.66,1,1.6,0,0.0,1,25.0,1.07,2.351,28.6,33.3,0.0,1,1.0,0.0,100.0,20.7,33.6
-Economics & Statistics,Economics,Macroeconomics and money,38,0.64,0.6,2,3.1,0,0.0,2,50.0,0.56,1.676,13.2,0.0,15.8,18,15.0,0.0,100.0,20.2,45.9
-Education & Child Development,Nutrition,Nutrients and deficiency,39,0.65,0.61,1,1.6,0,0.0,1,25.0,1.07,1.349,5.1,0.0,0.0,17,14.1,0.0,100.0,19.9,35.3
-Agriculture & Allied,Forestry,Forest ecology and types,37,0.62,0.58,2,3.1,0,0.0,1,25.0,1.07,1.528,5.4,0.0,0.0,11,6.8,16.2,100.0,19.8,30.4
-Agriculture & Allied,Horticulture,"Floriculture, spices and plantation",37,0.62,0.58,2,3.1,0,0.0,1,25.0,1.07,1.339,0.0,2.7,0.0,14,11.4,8.1,100.0,19.8,32.0
-Economics & Statistics,Statistics,Applied statistics,18,0.3,0.29,4,6.2,0,0.0,3,75.0,0.95,1.373,0.0,0.0,11.1,5,4.3,0.0,100.0,19.7,19.8
-Commerce & Management,Human Resource Management,HRM functions,36,0.6,0.57,2,3.1,0,0.0,1,25.0,1.07,1.687,8.3,0.0,0.0,11,7.4,0.0,100.0,19.6,36.2
-Physical Sciences,Physics,Optics and waves,24,0.4,0.4,3,4.7,0,0.0,2,50.0,1.07,1.824,4.2,0.0,29.2,11,8.6,0.0,100.0,19.5,42.3
-Agriculture & Allied,Environmental Science,Pollution and management,34,0.57,0.53,2,3.1,0,0.0,1,25.0,1.07,1.467,2.9,2.9,0.0,15,11.0,0.0,100.0,18.9,35.2
-Commerce & Management,Accountancy,Cost and management accounting,32,0.54,0.53,2,3.1,0,0.0,1,25.0,1.07,2.11,18.8,9.4,0.0,9,5.3,0.0,100.0,18.9,44.3
-Physical Sciences,Geology,Structural geology and geomorphology,33,0.55,0.52,2,3.1,0,0.0,1,25.0,1.07,1.391,0.0,0.0,3.0,15,10.6,0.0,100.0,18.8,32.5
-Social Sciences,Sociology,Social institutions and stratification,34,0.57,0.53,1,1.6,0,0.0,1,25.0,1.07,2.626,29.4,44.1,0.0,17,15.1,0.0,100.0,18.5,74.0
-Social Sciences,Criminology,General Criminology,34,0.57,0.53,1,1.6,0,0.0,1,25.0,1.07,1.501,11.8,0.0,0.0,1,1.0,11.8,100.0,18.5,8.5
-Social Sciences,Labour and Social Welfare,General Labour and Social Welfare,33,0.55,0.52,1,1.6,0,0.0,1,25.0,1.07,1.702,9.1,0.0,0.0,1,1.0,3.0,100.0,18.4,14.4
-Commerce & Management,Accountancy,Partnership and company accounts,30,0.5,0.49,2,3.1,0,0.0,1,25.0,1.07,1.94,10.0,6.7,0.0,12,10.4,0.0,100.0,18.2,48.4
-Education & Child Development,Child Development,Developmental psychology,32,0.54,0.5,1,1.6,0,0.0,1,25.0,1.07,1.443,0.0,0.0,0.0,12,8.1,0.0,100.0,18.0,30.2
-Social Sciences,Social Work,Welfare and fields,31,0.52,0.48,1,1.6,0,0.0,1,25.0,1.07,1.671,6.5,6.5,0.0,14,9.4,6.5,100.0,17.7,39.1
-Physical Sciences,Physics,Modern physics and mathematics,26,0.43,0.42,3,4.7,0,0.0,1,25.0,1.07,1.703,3.8,0.0,42.3,13,11.5,0.0,100.0,17.4,42.8
-Agriculture & Allied,Forestry,Forest management and policy,28,0.47,0.44,2,3.1,0,0.0,1,25.0,1.07,1.409,0.0,0.0,0.0,15,12.1,0.0,100.0,17.3,34.9
-Computer Science,Computer Application,"Databases, OS and networks",29,0.48,0.45,1,1.6,0,0.0,1,25.0,1.07,1.437,3.4,0.0,0.0,14,9.6,0.0,100.0,17.1,32.4
-Social Sciences,Philosophy,Western philosophy and logic,29,0.48,0.45,1,1.6,0,0.0,1,25.0,1.07,1.365,3.4,0.0,0.0,17,14.8,0.0,100.0,17.1,36.5
-Computer Science,Computer Application,General Computer Application,29,0.48,0.45,1,1.6,0,0.0,1,25.0,1.07,1.487,6.9,0.0,0.0,1,1.0,0.0,100.0,17.1,8.1
-Forensic Science,Questioned Documents,Documents and handwriting,24,0.4,0.45,1,1.6,0,0.0,1,25.0,1.07,1.673,12.5,4.2,0.0,12,9.9,0.0,100.0,17.1,39.8
-Physical Sciences,Physics,Heat and thermodynamics,15,0.25,0.25,4,6.2,0,0.0,2,50.0,1.07,1.679,13.3,0.0,33.3,7,5.6,0.0,100.0,16.9,32.2
-Commerce & Management,Human Resource Management,Organisational behaviour,26,0.43,0.41,2,3.1,0,0.0,1,25.0,1.07,1.508,7.7,0.0,0.0,13,10.0,0.0,100.0,16.8,35.1
-Economics & Statistics,Economics,International economics and public finance,25,0.42,0.39,2,3.1,0,0.0,2,50.0,0.6,1.486,12.0,0.0,12.0,11,9.1,4.0,100.0,16.7,33.1
-Computer Science,Computer Application,Programming and data structures,27,0.45,0.42,1,1.6,0,0.0,1,25.0,1.07,1.385,7.4,0.0,0.0,15,12.8,0.0,100.0,16.6,35.0
-Law,Law,General Law,25,0.42,0.42,1,1.6,0,0.0,1,25.0,1.07,2.39,32.0,20.0,0.0,1,1.0,16.0,100.0,16.6,34.8
-Life Sciences,Botany,Plant taxonomy and diversity,24,0.4,0.38,2,3.1,0,0.0,1,25.0,1.07,1.26,0.0,0.0,0.0,14,9.9,0.0,100.0,16.2,27.6
-Agriculture & Allied,Agriculture,Plant protection,23,0.38,0.36,3,4.7,0,0.0,1,25.0,1.07,1.557,0.0,13.0,0.0,10,6.9,0.0,100.0,16.2,31.4
-Commerce & Management,Accountancy,General Accountancy,23,0.38,0.37,2,3.1,0,0.0,1,25.0,1.07,1.42,0.0,0.0,0.0,1,1.0,0.0,100.0,16.0,6.1
-Social Sciences,Social Work,Social work methods,25,0.42,0.39,1,1.6,0,0.0,1,25.0,1.07,1.55,12.0,4.0,0.0,9,7.7,0.0,100.0,16.0,32.7
-Forensic Science,Forensic Chemistry and Explosives,Explosives and trace evidence,17,0.28,0.34,1,1.6,0,0.0,1,25.0,1.07,1.266,0.0,0.0,0.0,4,3.5,0.0,100.0,15.1,14.1
-Social Sciences,Sociology,Social theory,22,0.37,0.34,1,1.6,0,0.0,1,25.0,1.07,2.906,40.9,45.5,0.0,14,11.9,0.0,100.0,15.1,78.9
-Social Sciences,Anthropology,Social and cultural anthropology,21,0.35,0.33,1,1.6,0,0.0,1,25.0,1.07,1.284,0.0,0.0,0.0,10,6.9,4.8,100.0,14.9,23.4
-Life Sciences,Botany,Reproduction and embryology,20,0.33,0.31,2,3.1,0,0.0,1,25.0,1.07,1.249,0.0,0.0,0.0,10,8.4,0.0,100.0,14.8,25.0
-Physical Sciences,Chemistry,Analytical and environmental chemistry,9,0.15,0.16,3,4.7,0,0.0,2,50.0,1.07,2.046,0.0,11.1,44.4,7,6.2,0.0,100.0,14.6,44.4
-Economics & Statistics,Economics,Development and Indian economy,20,0.33,0.31,2,3.1,0,0.0,2,50.0,0.48,1.49,5.0,0.0,20.0,9,5.5,5.0,100.0,14.6,26.4
-Education & Child Development,Home Science,Human development and extension,20,0.33,0.31,1,1.6,0,0.0,1,25.0,1.07,1.385,5.0,0.0,0.0,6,4.9,0.0,100.0,14.5,21.8
-Life Sciences,Zoology,Animal diversity and taxonomy,19,0.32,0.3,1,1.6,0,0.0,1,25.0,1.07,1.282,0.0,0.0,0.0,16,15.3,0.0,100.0,14.3,34.5
-Agriculture & Allied,Agriculture,"Genetics, breeding and extension",16,0.27,0.25,3,4.7,0,0.0,1,25.0,1.07,1.583,12.5,6.2,0.0,10,8.0,0.0,100.0,14.0,34.2
-Life Sciences,Zoology,Animal physiology,18,0.3,0.28,1,1.6,0,0.0,1,25.0,1.07,1.452,11.1,0.0,0.0,12,10.2,0.0,100.0,13.9,33.7
-Social Sciences,Criminology,Theories of crime,18,0.3,0.28,1,1.6,0,0.0,1,25.0,1.07,1.552,0.0,5.6,0.0,5,3.4,0.0,100.0,13.9,22.2
-Life Sciences,Botany,Plant anatomy and morphology,16,0.27,0.25,2,3.1,0,0.0,1,25.0,1.07,1.266,0.0,0.0,0.0,10,8.7,0.0,100.0,13.6,26.0
-Life Sciences,Botany,Plant physiology,16,0.27,0.25,2,3.1,0,0.0,1,25.0,1.07,1.42,12.5,0.0,0.0,11,9.5,0.0,100.0,13.6,31.8
-Commerce & Management,Accountancy,Audit and taxation,13,0.22,0.22,2,3.1,0,0.0,1,25.0,1.07,2.136,23.1,7.7,0.0,4,2.9,0.0,100.0,13.0,37.6
-Law,Law,Criminal law,14,0.23,0.24,1,1.6,0,0.0,1,25.0,1.07,2.893,21.4,57.1,0.0,9,8.2,0.0,100.0,13.0,73.3
-Agriculture & Allied,Horticulture,Propagation and management,14,0.23,0.22,2,3.1,0,0.0,1,25.0,1.07,1.247,0.0,0.0,0.0,8,7.0,7.1,100.0,13.0,22.5
-Computer Science,Computer Application,Computer fundamentals,15,0.25,0.23,1,1.6,0,0.0,1,25.0,1.07,1.301,0.0,0.0,0.0,7,5.9,0.0,100.0,12.8,21.8
-Education & Child Development,Nutrition,Community and clinical nutrition,15,0.25,0.23,1,1.6,0,0.0,1,25.0,1.07,1.304,6.7,0.0,0.0,8,6.6,0.0,100.0,12.8,23.3
-Social Sciences,Anthropology,Archaeology and prehistory,14,0.23,0.22,1,1.6,0,0.0,1,25.0,1.07,1.309,7.1,0.0,0.0,7,6.1,0.0,100.0,12.6,22.4
-Law,Law,Constitutional law,12,0.2,0.2,1,1.6,0,0.0,1,25.0,1.07,2.701,41.7,25.0,0.0,7,6.4,0.0,100.0,12.2,64.2
-Agriculture & Allied,Forestry,Silviculture,10,0.17,0.16,2,3.1,0,0.0,1,25.0,1.07,1.326,0.0,0.0,0.0,7,6.3,0.0,100.0,11.7,23.4
-Social Sciences,Anthropology,Physical anthropology,11,0.18,0.17,1,1.6,0,0.0,1,25.0,1.07,1.536,18.2,9.1,0.0,8,7.2,0.0,100.0,11.5,31.4
-Life Sciences,Zoology,Genetics and evolution,10,0.17,0.16,1,1.6,0,0.0,1,25.0,1.07,1.39,0.0,0.0,0.0,10,10.0,0.0,100.0,11.3,31.6
-Education & Child Development,Home Science,Family resource and textiles,9,0.15,0.14,1,1.6,0,0.0,1,25.0,1.07,1.454,11.1,0.0,0.0,4,3.7,0.0,100.0,10.8,20.3
-Education & Child Development,Child Development,Child health and care,8,0.13,0.12,1,1.6,0,0.0,1,25.0,1.07,1.355,0.0,0.0,0.0,5,4.5,0.0,100.0,10.4,19.8
-Social Sciences,Philosophy,Indian philosophy,8,0.13,0.12,1,1.6,0,0.0,1,25.0,1.07,1.225,0.0,0.0,0.0,5,4.8,0.0,100.0,10.4,16.8
-Life Sciences,Zoology,Developmental biology and ecology,5,0.08,0.08,1,1.6,0,0.0,1,25.0,1.07,1.886,40.0,0.0,0.0,3,2.9,40.0,100.0,9.4,30.2
-Education & Child Development,Education and Psychology,Education system and philosophy,5,0.08,0.08,1,1.6,0,0.0,1,25.0,1.07,1.269,0.0,0.0,0.0,2,2.0,0.0,100.0,9.4,7.9
-Life Sciences,Botany,Ecology and economic botany,2,0.03,0.03,2,3.1,0,0.0,1,25.0,1.07,1.214,0.0,0.0,0.0,2,2.0,0.0,100.0,8.5,6.3
-Social Sciences,Sociology,Social change and problems,2,0.03,0.03,1,1.6,0,0.0,1,25.0,1.07,1.85,0.0,50.0,0.0,1,1.0,0.0,100.0,8.2,18.8
-Agriculture & Allied,Agriculture,Agricultural engineering,1,0.02,0.02,1,1.6,0,0.0,1,25.0,1.07,1.229,0.0,0.0,0.0,1,1.0,0.0,100.0,7.9,0.4
-Library & Museum Studies,Library and Museum Studies,Library science and museology,3,0.05,0.06,1,1.6,0,0.0,1,25.0,0.0,1.476,0.0,0.0,0.0,3,3.0,0.0,100.0,3.9,18.5
+Forensic Science,Forensic Biology and Serology,Basic sciences and common paper items,178,3.04,3.73,9,14.1,1,100.0,2,50.0,1.07,1.505,6.2,3.4,0.0,5,4.9,3.4,100.0,73.5,56.6
+Forensic Science,Forensic Toxicology and Drugs,Basic sciences and common paper items,147,2.51,3.01,5,7.8,1,100.0,2,50.0,1.07,1.712,12.9,8.2,0.0,5,4.0,2.0,100.0,67.1,53.0
+Economics & Statistics,Mathematics,Algebra,147,2.51,2.36,9,14.1,1,100.0,3,75.0,0.81,1.996,4.8,0.0,76.2,5,4.5,0.0,100.0,64.8,63.1
+Economics & Statistics,Mathematics,Quantitative aptitude and arithmetic,110,1.88,1.77,10,15.6,1,100.0,4,100.0,0.89,2.068,4.5,0.0,91.8,4,3.7,0.0,99.1,62.4,57.2
+Physical Sciences,Chemistry,General,113,1.93,2.02,7,10.9,1,100.0,2,50.0,1.07,1.693,2.7,0.0,48.7,1,1.0,0.9,100.0,59.6,10.3
+Physical Sciences,Physics,Electricity and magnetism,104,1.78,1.88,7,10.9,1,100.0,2,50.0,1.07,1.829,2.9,0.0,40.4,3,2.8,1.0,100.0,58.2,42.7
+Forensic Science,Forensic Biology and Serology,DNA profiling and molecular biology,86,1.47,1.8,7,10.9,1,100.0,2,50.0,1.07,1.331,2.3,0.0,0.0,4,3.7,0.0,100.0,57.3,42.7
+Economics & Statistics,Statistics,Probability theory,83,1.42,1.32,8,12.5,1,100.0,4,100.0,0.81,2.246,6.0,0.0,80.7,3,2.3,0.0,100.0,56.0,44.4
+Agriculture & Allied,Agriculture,Soil science and fertility,83,1.42,1.32,10,15.6,1,100.0,2,50.0,1.07,1.514,8.4,4.8,0.0,5,4.1,1.2,100.0,53.0,50.0
+Physical Sciences,Geology,Mineralogy and petrology,85,1.45,1.37,6,9.4,1,100.0,2,50.0,1.07,1.492,3.5,3.5,8.2,3,2.1,1.2,100.0,52.1,26.6
+Agriculture & Allied,Forestry,"Forest botany, wood science and utilization",83,1.42,1.31,7,10.9,1,100.0,2,50.0,1.07,1.336,0.0,0.0,0.0,5,4.0,6.0,100.0,51.7,45.6
+Commerce & Management,Accountancy,Financial accounting principles,84,1.44,1.38,3,4.7,1,100.0,2,50.0,1.07,1.762,7.1,6.0,0.0,4,3.5,0.0,100.0,51.0,49.2
+Forensic Science,Forensic Physics and Ballistics,Basic sciences and common paper items,66,1.13,1.36,2,3.1,1,100.0,2,50.0,1.07,2.038,22.7,16.7,0.0,5,4.1,4.5,100.0,50.4,60.4
+Agriculture & Allied,Agriculture,Agronomy and cropping systems,73,1.25,1.17,7,10.9,1,100.0,2,50.0,1.07,1.524,6.8,6.8,0.0,5,2.8,8.2,100.0,49.9,36.6
+Physical Sciences,Chemistry,Physical chemistry,70,1.2,1.2,5,7.8,1,100.0,2,50.0,1.07,1.797,5.7,0.0,42.9,3,2.7,0.0,98.6,49.5,40.8
+Physical Sciences,Physics,Mechanics,62,1.06,1.11,7,10.9,1,100.0,2,50.0,1.07,1.895,9.7,0.0,32.3,4,3.6,0.0,100.0,49.0,52.8
+Agriculture & Allied,Agriculture,"Agricultural economics, extension and policy",68,1.16,1.09,7,10.9,1,100.0,2,50.0,1.07,1.413,4.4,1.5,0.0,4,2.9,0.0,100.0,48.8,35.7
+Physical Sciences,Chemistry,Organic chemistry,67,1.15,1.12,6,9.4,1,100.0,2,50.0,1.07,1.756,6.0,0.0,40.3,3,2.7,0.0,100.0,48.8,40.0
+Agriculture & Allied,Environmental Science,Natural resources and disaster management,60,1.03,0.95,8,12.5,1,100.0,2,50.0,1.07,1.448,3.3,1.7,0.0,5,4.4,0.0,100.0,47.1,51.4
+Commerce & Management,Human Resource Management,Industrial relations and labour law,68,1.16,1.12,2,3.1,1,100.0,1,25.0,1.07,1.711,16.2,0.0,0.0,3,2.9,0.0,100.0,44.7,41.5
+Forensic Science,Forensic Biology and Serology,"Forensic entomology, botany and microbiology",46,0.79,0.96,13,20.3,0,0.0,2,50.0,1.07,1.375,2.2,0.0,0.0,2,1.7,2.2,100.0,34.2,17.9
+Forensic Science,Forensic Biology and Serology,"Blood, semen and body fluids",46,0.79,0.96,9,14.1,0,0.0,2,50.0,1.07,1.382,4.3,0.0,0.0,2,1.8,0.0,100.0,32.7,19.7
+Agriculture & Allied,Agriculture,Plant protection,57,0.97,0.91,10,15.6,0,0.0,2,50.0,1.07,1.534,1.8,7.0,0.0,3,2.0,0.0,100.0,32.3,25.9
+Economics & Statistics,Statistics,Probability distributions,46,0.79,0.74,7,10.9,0,0.0,4,100.0,0.81,1.884,2.2,0.0,67.4,3,2.5,0.0,100.0,32.2,40.0
+Forensic Science,Forensic Toxicology and Drugs,"Narcotics, psychotropics and drug analysis",42,0.72,0.88,7,10.9,0,0.0,2,50.0,1.07,1.396,4.8,0.0,0.0,3,1.8,2.4,100.0,30.7,20.0
+Physical Sciences,Physics,General,48,0.82,0.92,4,6.2,0,0.0,2,50.0,1.07,1.564,4.2,0.0,33.3,1,1.0,0.0,100.0,30.1,7.8
+Forensic Science,Forensic Chemistry and Explosives,Instrumental and analytical techniques,39,0.67,0.79,9,14.1,0,0.0,2,50.0,1.07,1.468,7.7,0.0,0.0,2,1.9,0.0,100.0,30.0,23.0
+Economics & Statistics,Economics,Economic statistics and econometrics,42,0.72,0.67,6,9.4,0,0.0,4,100.0,0.66,2.002,16.7,2.4,33.3,3,2.6,2.4,100.0,29.9,43.6
+Agriculture & Allied,Veterinary Science,Veterinary anatomy and physiology,56,0.96,0.88,5,7.8,0,0.0,2,50.0,1.07,1.386,3.6,0.0,0.0,4,3.3,1.8,100.0,29.9,39.6
+Economics & Statistics,Statistics,Descriptive statistics,49,0.84,0.79,5,7.8,0,0.0,3,75.0,0.61,1.855,2.0,2.0,44.9,1,1.0,0.0,100.0,28.8,13.5
+Economics & Statistics,Mathematics,Analytical geometry and vector algebra,45,0.77,0.73,5,7.8,0,0.0,3,75.0,0.81,2.085,6.7,0.0,84.4,1,1.0,0.0,100.0,28.7,18.1
+Economics & Statistics,Economics,Microeconomics,51,0.87,0.8,4,6.2,0,0.0,3,75.0,0.54,1.418,5.9,0.0,3.9,5,4.8,0.0,100.0,28.2,54.1
+Agriculture & Allied,Forestry,"Forest ecology, types and biodiversity",58,0.99,0.92,5,7.8,0,0.0,1,25.0,1.07,1.531,5.2,1.7,0.0,3,2.7,22.4,100.0,28.0,35.6
+Agriculture & Allied,Horticulture,Fruit crops,56,0.96,0.89,6,9.4,0,0.0,1,25.0,1.07,1.367,1.8,1.8,0.0,3,2.3,14.3,100.0,27.9,27.0
+Forensic Science,Forensic Chemistry and Explosives,Explosives and explosions,35,0.6,0.71,7,10.9,0,0.0,2,50.0,1.07,1.388,5.7,0.0,0.0,3,2.6,0.0,100.0,27.9,31.5
+Physical Sciences,Physics,Optics and waves,37,0.63,0.66,8,12.5,0,0.0,2,50.0,1.07,1.831,5.4,0.0,29.7,3,2.2,0.0,100.0,27.4,34.8
+Physical Sciences,Chemistry,Inorganic chemistry,41,0.7,0.67,7,10.9,0,0.0,2,50.0,1.07,1.781,4.9,0.0,51.2,3,2.8,0.0,100.0,27.2,41.7
+Forensic Science,Questioned Documents,Basic sciences and common paper items,38,0.65,0.74,4,6.2,0,0.0,2,50.0,1.07,1.653,7.9,5.3,0.0,4,4.0,7.9,100.0,27.2,51.9
+Economics & Statistics,Mathematics,Calculus and integration,40,0.68,0.65,5,7.8,0,0.0,3,75.0,0.75,1.948,0.0,0.0,95.0,1,1.0,0.0,97.5,27.1,15.4
+Physical Sciences,Chemistry,Analytical and environmental chemistry,36,0.62,0.64,8,12.5,0,0.0,2,50.0,1.07,1.696,2.8,2.8,16.7,4,3.4,0.0,100.0,27.1,46.8
+Physical Sciences,Physics,Modern physics,39,0.67,0.63,8,12.5,0,0.0,2,50.0,1.07,1.64,2.6,0.0,41.0,3,2.0,0.0,100.0,26.9,28.0
+Physical Sciences,Geology,Structural geology and geomorphology,57,0.97,0.89,3,4.7,0,0.0,1,25.0,1.07,1.385,0.0,0.0,1.8,4,3.0,1.8,100.0,26.8,36.3
+Forensic Science,Forensic Toxicology and Drugs,Principles of toxicology,31,0.53,0.65,7,10.9,0,0.0,2,50.0,1.07,1.325,0.0,0.0,0.0,3,2.5,0.0,100.0,26.8,28.9
+Life Sciences,Botany,Cell biology and genetics,55,0.94,0.88,3,4.7,0,0.0,1,25.0,1.07,1.354,3.6,0.0,0.0,3,2.6,0.0,100.0,26.6,30.8
+Physical Sciences,Geology,Stratigraphy and economic geology,41,0.7,0.66,6,9.4,0,0.0,2,50.0,1.07,1.501,4.9,2.4,12.2,3,2.7,7.3,100.0,26.6,35.0
+Commerce & Management,Accountancy,Partnership and company accounts,42,0.72,0.69,3,4.7,0,0.0,2,50.0,1.07,1.844,9.5,7.1,0.0,3,2.6,0.0,100.0,26.0,40.5
+Economics & Statistics,Economics,Indian economy and development,31,0.53,0.49,6,9.4,0,0.0,4,100.0,0.55,1.671,6.5,0.0,32.3,4,2.8,22.6,100.0,26.0,39.6
+Economics & Statistics,Statistics,Numerical and computational methods,36,0.62,0.58,5,7.8,0,0.0,3,75.0,0.77,1.911,11.1,2.8,52.8,1,1.0,0.0,100.0,25.9,14.6
+Physical Sciences,Chemistry,Atomic structure and chemical bonding,32,0.55,0.54,9,14.1,0,0.0,2,50.0,1.07,1.891,3.1,0.0,68.8,3,2.8,0.0,100.0,25.6,43.9
+Social Sciences,Sociology,Classical and modern social theory,50,0.85,0.79,4,6.2,0,0.0,1,25.0,1.07,2.65,36.0,38.0,0.0,3,2.2,0.0,100.0,25.5,51.0
+Agriculture & Allied,Veterinary Science,Livestock production and management,40,0.68,0.63,4,6.2,0,0.0,2,50.0,1.07,1.507,2.5,0.0,0.0,3,2.6,7.5,100.0,25.3,33.8
+Forensic Science,Forensic Biology and Serology,"Hair, fibres and tissue examination",26,0.44,0.54,8,12.5,0,0.0,2,50.0,1.07,1.434,3.8,0.0,0.0,3,2.5,0.0,100.0,25.2,31.1
+Agriculture & Allied,Horticulture,Orchard and crop management,35,0.6,0.56,7,10.9,0,0.0,2,50.0,1.07,1.362,2.9,0.0,0.0,3,3.0,5.7,100.0,25.2,35.8
+Social Sciences,Labour and Social Welfare,Labour welfare and law,51,0.87,0.81,2,3.1,0,0.0,1,25.0,1.07,1.776,9.8,2.0,0.0,3,2.4,2.0,100.0,25.1,36.5
+Forensic Science,Forensic Physics and Ballistics,Physical evidence materials and measurement,29,0.5,0.59,5,7.8,0,0.0,2,50.0,1.07,1.519,0.0,6.9,0.0,1,1.0,0.0,100.0,25.0,6.9
+Social Sciences,Criminology,Penology and criminal justice,45,0.77,0.73,5,7.8,0,0.0,1,25.0,1.07,1.637,13.3,2.2,0.0,3,2.5,15.6,100.0,24.9,35.1
+Economics & Statistics,Mathematics,Real analysis and metric spaces,28,0.48,0.45,7,10.9,0,0.0,3,75.0,0.84,1.962,7.1,0.0,60.7,1,1.0,0.0,96.4,24.5,15.6
+Agriculture & Allied,Horticulture,Floriculture and landscape gardening,41,0.7,0.65,7,10.9,0,0.0,1,25.0,1.07,1.277,0.0,0.0,0.0,2,1.8,2.4,100.0,24.3,17.6
+Agriculture & Allied,Environmental Science,Pollution and its control,46,0.79,0.73,3,4.7,0,0.0,1,25.0,1.07,1.366,2.2,0.0,0.0,5,4.5,0.0,100.0,24.2,50.6
+Social Sciences,Philosophy,Western philosophy and logic,48,0.82,0.77,1,1.6,0,0.0,1,25.0,1.07,1.372,2.1,0.0,0.0,3,2.5,0.0,100.0,24.1,29.8
+Forensic Science,Forensic Chemistry and Explosives,Basic sciences and common paper items,36,0.62,0.71,2,3.1,0,0.0,1,25.0,1.07,3.607,72.2,72.2,0.0,4,2.2,2.8,100.0,23.4,69.9
+Commerce & Management,Human Resource Management,Performance appraisal and compensation,32,0.55,0.53,3,4.7,0,0.0,2,50.0,1.07,1.679,6.2,0.0,0.0,2,1.8,0.0,100.0,23.1,25.6
+Agriculture & Allied,Environmental Science,Climate change and atmosphere,37,0.63,0.59,6,9.4,0,0.0,1,25.0,1.07,1.471,5.4,2.7,0.0,1,1.0,2.7,100.0,22.9,5.9
+Economics & Statistics,Statistics,Estimation theory,22,0.38,0.36,5,7.8,0,0.0,3,75.0,1.02,2.01,18.2,0.0,45.5,1,1.0,0.0,100.0,22.7,16.6
+Economics & Statistics,Statistics,"Correlation, regression and association",25,0.43,0.4,5,7.8,0,0.0,3,75.0,0.85,1.893,4.0,0.0,56.0,1,1.0,0.0,100.0,22.7,14.3
+Commerce & Management,Human Resource Management,General,40,0.68,0.66,2,3.1,0,0.0,1,25.0,1.07,1.439,5.0,0.0,0.0,1,1.0,0.0,100.0,22.6,5.3
+Education & Child Development,Child Development,Stages of child development,36,0.62,0.6,4,6.2,0,0.0,1,25.0,1.07,1.485,2.8,0.0,0.0,3,2.2,0.0,100.0,22.3,27.9
+Education & Child Development,Nutrition,Macronutrients and energy,37,0.63,0.6,4,6.2,0,0.0,1,25.0,1.07,1.305,2.7,0.0,0.0,2,2.0,0.0,100.0,22.3,21.4
+Physical Sciences,Physics,Heat and thermodynamics,24,0.41,0.42,6,9.4,0,0.0,2,50.0,1.07,1.966,25.0,0.0,37.5,3,2.8,0.0,100.0,22.1,45.4
+Agriculture & Allied,Environmental Science,Biodiversity and conservation,34,0.58,0.54,6,9.4,0,0.0,1,25.0,1.07,1.415,0.0,2.9,0.0,2,2.0,8.8,100.0,21.9,23.6
+Economics & Statistics,Statistics,Sample surveys,21,0.36,0.34,5,7.8,0,0.0,3,75.0,0.86,1.603,4.8,4.8,9.5,1,1.0,0.0,100.0,21.5,8.5
+Physical Sciences,Physics,Mathematical methods and statistics,23,0.39,0.41,5,7.8,0,0.0,2,50.0,1.07,1.79,0.0,0.0,56.5,2,1.9,0.0,100.0,21.4,29.4
+Education & Child Development,Child Development,Child health and nutrition programmes,32,0.55,0.53,4,6.2,0,0.0,1,25.0,1.07,1.429,3.1,0.0,0.0,4,3.4,0.0,100.0,20.9,41.5
+Agriculture & Allied,Environmental Science,Ecology and ecosystems,23,0.39,0.36,6,9.4,0,0.0,2,50.0,1.07,1.558,13.0,4.3,0.0,4,3.0,0.0,100.0,20.8,39.7
+Forensic Science,Forensic Physics and Ballistics,"Forensic audio, voice and signal analysis",20,0.34,0.41,3,4.7,0,0.0,2,50.0,1.07,1.442,5.0,0.0,0.0,1,1.0,0.0,100.0,20.7,5.4
+Commerce & Management,Accountancy,Audit and taxation,23,0.39,0.39,4,6.2,0,0.0,2,50.0,1.07,1.98,26.1,4.3,0.0,2,1.6,0.0,100.0,20.6,28.1
+Social Sciences,Sociology,Social stratification and institutions,32,0.55,0.51,4,6.2,0,0.0,1,25.0,1.07,2.478,25.0,40.6,0.0,3,3.0,0.0,100.0,20.6,57.9
+Forensic Science,Forensic Chemistry and Explosives,Fire and arson investigation,16,0.27,0.32,7,10.9,0,0.0,2,50.0,1.07,1.346,0.0,0.0,0.0,1,1.0,0.0,100.0,20.3,3.5
+Economics & Statistics,Economics,Public finance,23,0.39,0.36,3,4.7,0,0.0,3,75.0,0.56,1.684,17.4,0.0,17.4,3,2.3,4.3,100.0,19.7,33.3
+Social Sciences,Social Work,Social work methods,29,0.5,0.5,2,3.1,0,0.0,1,25.0,1.07,1.526,10.3,3.4,0.0,3,2.3,0.0,100.0,19.6,30.2
+Education & Child Development,Education and Psychology,Intelligence and personality,27,0.46,0.46,4,6.2,0,0.0,1,25.0,1.07,1.368,0.0,0.0,0.0,2,1.7,0.0,100.0,19.6,17.8
+Computer Science,Computer Application,Programming and data structures,32,0.55,0.51,1,1.6,0,0.0,1,25.0,1.07,1.423,6.2,0.0,0.0,5,4.0,0.0,100.0,19.4,47.3
+Forensic Science,Forensic Toxicology and Drugs,Alcohol and volatile poisons,15,0.26,0.33,4,6.2,0,0.0,2,50.0,1.07,1.409,6.7,0.0,0.0,1,1.0,0.0,100.0,19.3,4.7
+Economics & Statistics,Statistics,Time series and index numbers,18,0.31,0.29,4,6.2,0,0.0,3,75.0,0.71,1.424,0.0,0.0,11.1,1,1.0,0.0,100.0,19.3,5.0
+Commerce & Management,Human Resource Management,Organisational behaviour and leadership,29,0.5,0.48,2,3.1,0,0.0,1,25.0,1.07,1.544,6.9,3.4,0.0,3,3.0,0.0,100.0,19.2,39.4
+Economics & Statistics,Statistics,Design of experiments,15,0.26,0.24,5,7.8,0,0.0,3,75.0,0.85,2.476,6.7,0.0,93.3,1,1.0,0.0,100.0,19.2,25.8
+Economics & Statistics,Statistics,Demography and vital statistics,16,0.27,0.26,4,6.2,0,0.0,3,75.0,0.8,1.373,0.0,0.0,12.5,1,1.0,0.0,100.0,19.0,4.0
+Education & Child Development,Education and Psychology,Motivation and attention,26,0.44,0.44,3,4.7,0,0.0,1,25.0,1.07,1.362,3.8,0.0,0.0,2,1.9,0.0,100.0,18.8,20.9
+Life Sciences,Zoology,Animal diversity and taxonomy,27,0.46,0.45,2,3.1,0,0.0,1,25.0,1.07,1.323,3.7,0.0,0.0,3,2.5,0.0,100.0,18.6,28.9
+Life Sciences,Botany,General,28,0.48,0.45,2,3.1,0,0.0,1,25.0,1.07,1.251,3.6,0.0,0.0,1,1.0,3.6,100.0,18.6,1.6
+Education & Child Development,Child Development,General,27,0.46,0.45,2,3.1,0,0.0,1,25.0,1.07,1.377,0.0,0.0,0.0,1,1.0,0.0,100.0,18.6,4.1
+Law,Law,"Family, succession and property law",28,0.48,0.47,1,1.6,0,0.0,1,25.0,1.07,1.865,10.7,10.7,0.0,2,2.0,3.6,100.0,18.6,32.5
+Agriculture & Allied,Horticulture,Vegetable crops,27,0.46,0.43,3,4.7,0,0.0,1,25.0,1.07,1.322,0.0,3.7,0.0,1,1.0,0.0,100.0,18.6,3.0
+Forensic Science,Forensic Physics and Ballistics,Firearms and ballistics,15,0.26,0.31,3,4.7,0,0.0,2,50.0,1.07,1.466,6.7,0.0,0.0,3,1.6,0.0,100.0,18.5,18.0
+Social Sciences,Anthropology,Social and cultural anthropology,27,0.46,0.44,2,3.1,0,0.0,1,25.0,1.07,1.568,7.4,11.1,0.0,3,2.8,3.7,100.0,18.4,37.5
+Economics & Statistics,Economics,Macroeconomics and national income,28,0.48,0.44,2,3.1,0,0.0,2,50.0,0.5,1.62,7.1,0.0,14.3,3,2.5,0.0,100.0,18.2,34.7
+Agriculture & Allied,Agriculture,"Plant breeding, genetics and biotechnology",23,0.39,0.37,5,7.8,0,0.0,1,25.0,1.07,1.427,8.7,0.0,0.0,4,3.6,0.0,100.0,18.1,43.6
+Commerce & Management,Accountancy,Cost and management accounting,25,0.43,0.42,2,3.1,0,0.0,1,25.0,1.07,2.226,16.0,16.0,0.0,3,3.0,0.0,100.0,18.0,52.9
+Economics & Statistics,Statistics,Quality control and operations research,13,0.22,0.21,5,7.8,0,0.0,3,75.0,0.74,1.664,15.4,0.0,23.1,1,1.0,0.0,100.0,17.9,9.7
+Agriculture & Allied,Veterinary Science,General,19,0.32,0.3,2,3.1,0,0.0,2,50.0,1.07,1.335,0.0,0.0,0.0,1,1.0,0.0,100.0,17.9,3.2
+Forensic Science,Forensic Toxicology and Drugs,Analytical chemistry for toxicology,12,0.21,0.25,5,7.8,0,0.0,2,50.0,1.07,1.543,16.7,0.0,0.0,1,1.0,0.0,100.0,17.9,7.4
+Life Sciences,Zoology,Animal physiology,25,0.43,0.41,2,3.1,0,0.0,1,25.0,1.07,1.347,8.0,0.0,0.0,4,3.3,0.0,100.0,17.8,38.9
+Forensic Science,Forensic Chemistry and Explosives,Trace evidence and crime scene practice,12,0.21,0.24,5,7.8,0,0.0,2,50.0,1.07,1.765,8.3,8.3,0.0,1,1.0,0.0,100.0,17.7,11.7
+Agriculture & Allied,Veterinary Science,Animal nutrition and feeding,16,0.27,0.25,4,6.2,0,0.0,2,50.0,1.07,1.333,0.0,0.0,0.0,1,1.0,0.0,100.0,17.5,3.2
+Economics & Statistics,Statistics,Testing of hypothesis,14,0.24,0.22,4,6.2,0,0.0,3,75.0,0.69,1.566,7.1,0.0,14.3,1,1.0,0.0,100.0,17.5,7.8
+Agriculture & Allied,Forestry,Silviculture and forest regeneration,20,0.34,0.32,6,9.4,0,0.0,1,25.0,1.07,1.327,0.0,0.0,0.0,2,1.8,0.0,100.0,17.4,18.6
+Agriculture & Allied,Veterinary Science,"Animal breeding, genetics and reproduction",15,0.26,0.24,4,6.2,0,0.0,2,50.0,1.07,1.608,13.3,0.0,0.0,1,1.0,6.7,100.0,17.3,8.6
+Forensic Science,Forensic Physics and Ballistics,"Tool marks, impressions and failure analysis",11,0.19,0.22,5,7.8,0,0.0,2,50.0,1.07,1.492,9.1,0.0,0.0,2,2.0,0.0,100.0,17.2,25.1
+Education & Child Development,Nutrition,Micronutrients and vitamins,24,0.41,0.38,2,3.1,0,0.0,1,25.0,1.07,1.496,8.3,4.2,0.0,2,1.8,0.0,100.0,17.1,22.0
+Life Sciences,Botany,Plant diversity and taxonomy,24,0.41,0.38,2,3.1,0,0.0,1,25.0,1.07,1.258,0.0,0.0,0.0,3,3.0,0.0,100.0,17.1,33.8
+Commerce & Management,Accountancy,Ratio and cash flow analysis,15,0.26,0.25,3,4.7,0,0.0,2,50.0,1.07,2.225,20.0,6.7,0.0,3,2.2,0.0,100.0,17.1,42.6
+Economics & Statistics,Economics,"Money, banking and inflation",24,0.41,0.38,2,3.1,0,0.0,2,50.0,0.49,1.599,12.5,0.0,8.3,3,2.8,0.0,100.0,16.9,38.1
+Computer Science,Computer Application,Computer networks and internet,24,0.41,0.38,1,1.6,0,0.0,1,25.0,1.07,1.467,8.3,0.0,0.0,3,2.2,0.0,100.0,16.8,27.6
+Agriculture & Allied,Veterinary Science,Animal diseases and pathology,16,0.27,0.25,2,3.1,0,0.0,2,50.0,1.07,1.396,0.0,0.0,0.0,1,1.0,6.2,100.0,16.7,4.4
+Education & Child Development,Education and Psychology,Learning theories and conditioning,21,0.36,0.36,2,3.1,0,0.0,1,25.0,1.07,1.417,4.8,0.0,0.0,3,2.3,0.0,100.0,16.7,28.0
+Education & Child Development,Education and Psychology,General,19,0.32,0.32,4,6.2,0,0.0,1,25.0,1.07,1.311,0.0,0.0,0.0,1,1.0,0.0,100.0,16.6,2.8
+Physical Sciences,Physics,Solid state and electronics,13,0.22,0.21,4,6.2,0,0.0,2,50.0,1.07,1.768,7.7,0.0,46.2,2,1.5,0.0,100.0,16.6,22.1
+Forensic Science,Questioned Documents,"Inks, paper and writing materials",11,0.19,0.22,3,4.7,0,0.0,2,50.0,1.07,1.378,0.0,0.0,0.0,1,1.0,0.0,100.0,16.4,4.1
+Economics & Statistics,Mathematics,"Mechanics, numerical methods and operations research",13,0.22,0.21,5,7.8,0,0.0,3,75.0,0.41,2.493,7.7,0.0,84.6,1,1.0,0.0,100.0,16.4,26.1
+Social Sciences,Anthropology,General,22,0.38,0.36,1,1.6,0,0.0,1,25.0,1.07,1.373,9.1,0.0,0.0,1,1.0,4.5,100.0,16.3,4.0
+Social Sciences,Social Work,General,21,0.36,0.36,1,1.6,0,0.0,1,25.0,1.07,1.678,4.8,4.8,0.0,1,1.0,0.0,100.0,16.3,10.0
+Education & Child Development,Nutrition,Nutrient deficiency diseases,20,0.34,0.32,3,4.7,0,0.0,1,25.0,1.07,1.337,5.0,0.0,0.0,3,3.0,0.0,100.0,16.2,35.3
+Life Sciences,Zoology,General,21,0.36,0.35,1,1.6,0,0.0,1,25.0,1.07,1.371,4.8,0.0,0.0,1,1.0,0.0,100.0,16.1,4.0
+Life Sciences,Zoology,Genetics and evolution,19,0.32,0.31,3,4.7,0,0.0,1,25.0,1.07,1.283,0.0,0.0,0.0,3,2.4,0.0,100.0,16.0,26.7
+Social Sciences,Criminology,Theories of crime,21,0.36,0.34,1,1.6,0,0.0,1,25.0,1.07,1.564,0.0,4.8,0.0,3,2.5,0.0,100.0,15.9,33.6
+Social Sciences,Anthropology,Physical anthropology,21,0.36,0.34,1,1.6,0,0.0,1,25.0,1.07,1.484,14.3,4.8,0.0,3,2.2,0.0,100.0,15.9,27.9
+Economics & Statistics,Economics,International trade and finance,19,0.32,0.3,2,3.1,0,0.0,2,50.0,0.62,1.556,5.3,5.3,15.8,3,2.4,0.0,100.0,15.8,32.1
+Life Sciences,Botany,Reproduction and embryology,20,0.34,0.32,2,3.1,0,0.0,1,25.0,1.07,1.251,0.0,0.0,0.0,3,2.7,0.0,100.0,15.8,30.0
+Life Sciences,Botany,Plant physiology and metabolism,20,0.34,0.32,2,3.1,0,0.0,1,25.0,1.07,1.371,5.0,0.0,0.0,3,2.6,0.0,100.0,15.8,31.1
+Forensic Science,Forensic Toxicology and Drugs,Pesticides and environmental toxicants,8,0.14,0.17,4,6.2,0,0.0,2,50.0,1.07,1.78,25.0,0.0,0.0,1,1.0,0.0,100.0,15.6,12.0
+Social Sciences,Philosophy,Indian philosophy,20,0.34,0.32,1,1.6,0,0.0,1,25.0,1.07,1.264,0.0,0.0,0.0,3,2.2,0.0,100.0,15.5,23.6
+Education & Child Development,Nutrition,Community and clinical nutrition,19,0.32,0.3,2,3.1,0,0.0,1,25.0,1.07,1.332,5.3,0.0,0.0,4,3.8,0.0,100.0,15.4,43.6
+Agriculture & Allied,Veterinary Science,Veterinary pharmacology and toxicology,12,0.21,0.19,2,3.1,0,0.0,2,50.0,1.07,1.352,0.0,0.0,0.0,1,1.0,0.0,100.0,15.3,3.6
+Social Sciences,Anthropology,Archaeology and prehistory,19,0.32,0.31,1,1.6,0,0.0,1,25.0,1.07,1.221,0.0,0.0,0.0,3,2.5,5.3,100.0,15.2,26.9
+Computer Science,Computer Application,Computer fundamentals and number systems,19,0.32,0.3,1,1.6,0,0.0,1,25.0,1.07,1.358,0.0,0.0,0.0,3,2.4,0.0,100.0,15.0,28.2
+Agriculture & Allied,Horticulture,Post-harvest technology and processing,10,0.17,0.16,3,4.7,0,0.0,2,50.0,1.07,1.45,10.0,0.0,0.0,1,1.0,0.0,100.0,14.9,5.5
+Agriculture & Allied,Forestry,Forest mensuration and management,17,0.29,0.27,2,3.1,0,0.0,1,25.0,1.07,1.459,0.0,0.0,0.0,3,2.4,0.0,100.0,14.7,30.2
+Social Sciences,Criminology,Juvenile delinquency,16,0.27,0.26,2,3.1,0,0.0,1,25.0,1.07,1.994,18.8,6.2,0.0,2,1.9,0.0,100.0,14.5,33.4
+Education & Child Development,Nutrition,General,16,0.27,0.25,2,3.1,0,0.0,1,25.0,1.07,1.232,0.0,0.0,0.0,1,1.0,0.0,100.0,14.2,1.2
+Social Sciences,Labour and Social Welfare,Industrial disputes and trade unions,16,0.27,0.25,2,3.1,0,0.0,1,25.0,1.07,1.544,6.2,0.0,0.0,3,2.4,6.2,100.0,14.2,31.9
+Forensic Science,Questioned Documents,Handwriting and signatures,12,0.21,0.24,2,3.1,0,0.0,1,25.0,1.07,1.898,16.7,8.3,0.0,3,2.5,0.0,100.0,14.0,40.2
+Agriculture & Allied,Veterinary Science,"Veterinary extension, surgery and legislation",9,0.15,0.14,2,3.1,0,0.0,2,50.0,1.07,1.289,0.0,0.0,0.0,1,1.0,0.0,100.0,14.0,2.3
+Law,Law,Criminal law and penal code,15,0.26,0.25,1,1.6,0,0.0,1,25.0,1.07,2.734,26.7,46.7,0.0,3,2.8,0.0,100.0,13.9,60.6
+Social Sciences,Labour and Social Welfare,Social welfare programmes,14,0.24,0.23,2,3.1,0,0.0,1,25.0,1.07,2.098,28.6,14.3,0.0,3,2.6,7.1,100.0,13.8,45.5
+Agriculture & Allied,Veterinary Science,Parasitology and veterinary public health,8,0.14,0.13,2,3.1,0,0.0,2,50.0,1.07,1.311,0.0,0.0,0.0,1,1.0,0.0,100.0,13.8,2.8
+Life Sciences,Zoology,Developmental biology and ecology,13,0.22,0.21,3,4.7,0,0.0,1,25.0,1.07,1.515,7.7,0.0,0.0,2,1.3,7.7,100.0,13.7,13.3
+Education & Child Development,Home Science,General,14,0.24,0.24,1,1.6,0,0.0,1,25.0,1.07,1.671,28.6,0.0,0.0,1,1.0,0.0,100.0,13.6,9.9
+Civil Engineering,Civil Engineering,General questions in the paper,24,0.41,0.47,1,1.6,0,0.0,1,25.0,0.0,1.482,0.0,0.0,0.0,1,1.0,8.3,100.0,13.6,6.1
+Social Sciences,Labour and Social Welfare,"Wages, bonus and employment",14,0.24,0.22,2,3.1,0,0.0,1,25.0,1.07,1.739,21.4,0.0,0.0,2,2.0,0.0,100.0,13.5,30.0
+Social Sciences,Social Work,Social welfare agencies and fields,13,0.22,0.22,2,3.1,0,0.0,1,25.0,1.07,1.922,30.8,0.0,0.0,3,2.8,0.0,100.0,13.5,44.5
+Education & Child Development,Education and Psychology,Education system and curriculum,12,0.21,0.2,3,4.7,0,0.0,1,25.0,1.07,1.331,0.0,0.0,0.0,3,3.0,0.0,100.0,13.4,35.2
+Economics & Statistics,Mathematics,Complex analysis,5,0.09,0.08,3,4.7,0,0.0,3,75.0,0.64,2.04,0.0,0.0,100.0,1,1.0,0.0,100.0,13.3,17.2
+Agriculture & Allied,Horticulture,Propagation and nursery management,12,0.21,0.19,3,4.7,0,0.0,1,25.0,1.07,1.237,0.0,0.0,0.0,1,1.0,0.0,100.0,13.2,1.3
+Economics & Statistics,Mathematics,Differential equations,10,0.17,0.16,5,7.8,0,0.0,2,50.0,0.53,1.871,0.0,0.0,70.0,1,1.0,0.0,100.0,13.2,13.8
+Social Sciences,Philosophy,Ethics and moral philosophy,10,0.17,0.16,5,7.8,0,0.0,1,25.0,1.07,1.747,30.0,0.0,0.0,3,2.5,0.0,100.0,13.2,37.3
+Life Sciences,Botany,Ecology and economic botany,11,0.19,0.18,3,4.7,0,0.0,1,25.0,1.07,1.491,18.2,0.0,0.0,2,2.0,0.0,100.0,12.9,25.1
+Life Sciences,Botany,"Bacteria, viruses and origin of life",11,0.19,0.18,3,4.7,0,0.0,1,25.0,1.07,1.319,0.0,0.0,0.0,2,1.6,0.0,100.0,12.9,15.1
+Social Sciences,Philosophy,General,13,0.22,0.21,1,1.6,0,0.0,1,25.0,1.07,1.418,7.7,0.0,0.0,1,1.0,0.0,100.0,12.9,4.9
+Life Sciences,Botany,Plant anatomy and morphology,12,0.21,0.19,2,3.1,0,0.0,1,25.0,1.07,1.342,8.3,0.0,0.0,2,1.9,0.0,100.0,12.8,20.6
+Social Sciences,Social Work,Social work research and evaluation,10,0.17,0.17,3,4.7,0,0.0,1,25.0,1.07,1.617,10.0,0.0,0.0,2,2.0,0.0,100.0,12.7,27.6
+Education & Child Development,Home Science,Extension and family development,10,0.17,0.17,2,3.1,0,0.0,1,25.0,1.07,1.459,10.0,0.0,0.0,2,2.0,0.0,100.0,12.3,24.4
+Social Sciences,Sociology,General,11,0.19,0.17,1,1.6,0,0.0,1,25.0,1.07,1.91,9.1,27.3,0.0,1,1.0,0.0,100.0,11.9,14.6
+Law,Law,Contract law,10,0.17,0.17,1,1.6,0,0.0,1,25.0,1.07,2.69,30.0,40.0,0.0,2,2.0,10.0,100.0,11.9,48.8
+Law,Law,General,10,0.17,0.17,1,1.6,0,0.0,1,25.0,1.07,2.304,30.0,20.0,0.0,1,1.0,0.0,100.0,11.9,22.4
+Agriculture & Allied,Environmental Science,"Environmental laws, policies and impact assessment",9,0.15,0.14,3,4.7,0,0.0,1,25.0,1.07,1.381,0.0,0.0,0.0,1,1.0,0.0,100.0,11.9,4.2
+Agriculture & Allied,Forestry,"Forest policy, laws and governance",9,0.15,0.14,3,4.7,0,0.0,1,25.0,1.07,1.413,0.0,0.0,0.0,1,1.0,11.1,100.0,11.9,4.8
+Commerce & Management,Human Resource Management,HR planning and recruitment,9,0.15,0.15,2,3.1,0,0.0,1,25.0,1.07,1.479,0.0,0.0,0.0,2,1.9,0.0,100.0,11.8,23.3
+Commerce & Management,Accountancy,Insurance and bank accounts,3,0.05,0.05,2,3.1,0,0.0,2,50.0,1.07,1.7,33.3,0.0,0.0,1,1.0,0.0,100.0,11.6,10.5
+Physical Sciences,Geology,Palaeontology and fossils,9,0.15,0.14,2,3.1,0,0.0,1,25.0,1.07,1.289,0.0,0.0,0.0,2,1.4,11.1,100.0,11.5,10.8
+Physical Sciences,Geology,General,9,0.15,0.14,2,3.1,0,0.0,1,25.0,1.07,1.452,0.0,0.0,22.2,1,1.0,0.0,100.0,11.5,5.6
+Law,Law,Constitutional law and fundamental rights,9,0.15,0.15,1,1.6,0,0.0,1,25.0,1.07,3.214,55.6,44.4,0.0,3,2.3,0.0,100.0,11.4,63.5
+Education & Child Development,Home Science,Textile fibres and fabrics,9,0.15,0.15,1,1.6,0,0.0,1,25.0,1.07,1.454,11.1,0.0,0.0,2,1.7,0.0,100.0,11.4,19.5
+Education & Child Development,Child Development,Theories of child development,7,0.12,0.12,3,4.7,0,0.0,1,25.0,1.07,1.282,0.0,0.0,0.0,2,1.8,0.0,100.0,11.4,17.7
+Education & Child Development,Home Science,Food science and cookery,8,0.14,0.13,2,3.1,0,0.0,1,25.0,1.07,1.409,12.5,0.0,0.0,2,1.5,0.0,100.0,11.3,15.0
+Social Sciences,Labour and Social Welfare,Labour policy and movements,8,0.14,0.13,2,3.1,0,0.0,1,25.0,1.07,1.677,12.5,0.0,0.0,2,1.9,0.0,100.0,11.3,27.2
+Forensic Science,Questioned Documents,"Printing, typewriting and currency",7,0.12,0.14,1,1.6,0,0.0,1,25.0,1.07,1.269,0.0,0.0,0.0,1,1.0,0.0,100.0,11.2,1.9
+Social Sciences,Philosophy,Metaphysics and epistemology,7,0.12,0.11,3,4.7,0,0.0,1,25.0,1.07,1.302,0.0,0.0,0.0,2,2.0,0.0,100.0,11.2,21.3
+Economics & Statistics,Economics,General,2,0.03,0.03,2,3.1,0,0.0,2,50.0,1.07,1.629,0.0,0.0,50.0,1,1.0,0.0,100.0,11.1,9.1
+Computer Science,Computer Application,Software engineering and web technology,8,0.14,0.13,1,1.6,0,0.0,1,25.0,1.07,1.221,0.0,0.0,0.0,2,2.0,0.0,100.0,10.9,19.7
+Law,Law,Law of evidence,8,0.14,0.13,1,1.6,0,0.0,1,25.0,1.07,2.245,37.5,25.0,0.0,3,2.8,0.0,100.0,10.9,50.9
+Commerce & Management,Human Resource Management,Training and development,6,0.1,0.1,2,3.1,0,0.0,1,25.0,1.07,1.824,33.3,0.0,0.0,2,1.9,0.0,100.0,10.5,30.1
+Civil Engineering,Civil Engineering,Structural mechanics and design,16,0.27,0.32,1,1.6,0,0.0,1,25.0,0.0,1.371,0.0,0.0,0.0,5,3.9,0.0,100.0,10.5,45.4
+Education & Child Development,Child Development,Children with special needs and learning disorders,6,0.1,0.1,2,3.1,0,0.0,1,25.0,1.07,1.56,16.7,0.0,0.0,2,1.6,0.0,100.0,10.5,19.8
+Social Sciences,Philosophy,Political and social philosophy,6,0.1,0.1,2,3.1,0,0.0,1,25.0,1.07,1.326,0.0,0.0,0.0,2,1.9,0.0,100.0,10.5,20.2
+Social Sciences,Sociology,Social change and social problems,5,0.09,0.08,3,4.7,0,0.0,1,25.0,1.07,2.72,40.0,40.0,0.0,2,2.0,0.0,100.0,10.4,49.4
+Law,Law,Land revenue and administrative law,6,0.1,0.1,1,1.6,0,0.0,1,25.0,1.07,2.219,16.7,16.7,0.0,2,1.6,50.0,100.0,10.1,32.8
+Law,Law,"Labour, industrial and regulatory law",6,0.1,0.1,1,1.6,0,0.0,1,25.0,1.07,2.162,16.7,0.0,0.0,2,1.9,0.0,100.0,10.1,36.8
+Social Sciences,Anthropology,Anthropological theory,6,0.1,0.1,1,1.6,0,0.0,1,25.0,1.07,1.233,0.0,0.0,0.0,2,1.6,0.0,100.0,10.1,13.4
+Life Sciences,Zoology,Human and animal reproduction,4,0.07,0.07,2,3.1,0,0.0,1,25.0,1.07,1.286,0.0,0.0,0.0,2,1.8,0.0,100.0,9.7,17.8
+Social Sciences,Criminology,General,5,0.09,0.08,1,1.6,0,0.0,1,25.0,1.07,2.02,40.0,0.0,0.0,1,1.0,0.0,100.0,9.6,16.8
+Social Sciences,Criminology,Criminal typology and offences,5,0.09,0.08,1,1.6,0,0.0,1,25.0,1.07,1.303,0.0,0.0,0.0,2,2.0,0.0,100.0,9.6,21.3
+Social Sciences,Criminology,Victimology and crime statistics,5,0.09,0.08,1,1.6,0,0.0,1,25.0,1.07,1.483,20.0,0.0,0.0,2,2.0,0.0,100.0,9.6,24.9
+Computer Science,Computer Application,General,5,0.09,0.08,1,1.6,0,0.0,1,25.0,1.07,1.56,0.0,0.0,0.0,1,1.0,0.0,100.0,9.6,7.7
+Computer Science,Computer Application,Operating systems and processes,5,0.09,0.08,1,1.6,0,0.0,1,25.0,1.07,1.386,0.0,0.0,0.0,2,2.0,0.0,100.0,9.6,23.0
+Agriculture & Allied,Horticulture,"Horticultural institutions, schemes and statistics",4,0.07,0.06,2,3.1,0,0.0,1,25.0,1.07,1.179,0.0,0.0,0.0,1,1.0,0.0,100.0,9.4,0.2
+Agriculture & Allied,Horticulture,"Plantation crops, spices and medicinal plants",4,0.07,0.06,2,3.1,0,0.0,1,25.0,1.07,1.236,0.0,0.0,0.0,1,1.0,0.0,100.0,9.4,1.3
+Education & Child Development,Home Science,"Housing, interior and household management",4,0.07,0.07,1,1.6,0,0.0,1,25.0,1.07,1.279,0.0,0.0,0.0,2,1.8,0.0,100.0,9.3,17.7
+Social Sciences,Sociology,Research methods in sociology,3,0.05,0.05,2,3.1,0,0.0,1,25.0,1.07,1.5,0.0,0.0,0.0,2,1.9,0.0,100.0,9.1,23.7
+Social Sciences,Anthropology,Economic and political anthropology,3,0.05,0.05,2,3.1,0,0.0,1,25.0,1.07,1.219,0.0,0.0,0.0,1,1.0,0.0,100.0,9.1,0.9
+Computer Science,Computer Application,Cyber security and cryptography,3,0.05,0.05,1,1.6,0,0.0,1,25.0,1.07,1.276,0.0,0.0,0.0,2,1.9,0.0,100.0,8.8,19.2
+Social Sciences,Labour and Social Welfare,General,3,0.05,0.05,1,1.6,0,0.0,1,25.0,1.07,1.695,33.3,0.0,0.0,1,1.0,0.0,100.0,8.8,10.4
+Agriculture & Allied,Agriculture,Water management and irrigation,2,0.03,0.03,2,3.1,0,0.0,1,25.0,1.07,1.229,0.0,0.0,0.0,1,1.0,0.0,100.0,8.6,1.1
+Forensic Science,Questioned Documents,Legal and procedural aspects of documents,2,0.03,0.04,1,1.6,0,0.0,1,25.0,1.07,1.543,0.0,0.0,0.0,1,1.0,0.0,100.0,8.5,7.4
+Agriculture & Allied,Agriculture,Agricultural engineering and farm power,2,0.03,0.03,1,1.6,0,0.0,1,25.0,1.07,1.2,0.0,0.0,0.0,1,1.0,0.0,100.0,8.2,0.6
+Commerce & Management,Accountancy,General,2,0.03,0.03,1,1.6,0,0.0,1,25.0,1.07,1.171,0.0,0.0,0.0,1,1.0,0.0,100.0,8.2,0.0
+Education & Child Development,Home Science,"Dyeing, printing and garments",2,0.03,0.03,1,1.6,0,0.0,1,25.0,1.07,1.971,50.0,0.0,0.0,2,2.0,0.0,100.0,8.2,34.6
+Computer Science,Computer Application,Databases and SQL,2,0.03,0.03,1,1.6,0,0.0,1,25.0,1.07,1.486,0.0,0.0,0.0,2,2.0,0.0,100.0,8.2,25.0
+Computer Science,Computer Application,Computer hardware and peripherals,1,0.02,0.02,1,1.6,0,0.0,1,25.0,1.07,2.557,100.0,0.0,0.0,1,1.0,0.0,100.0,7.9,27.4
+Law,Law,International law and human rights,1,0.02,0.02,1,1.6,0,0.0,1,25.0,1.07,3.7,100.0,0.0,0.0,1,1.0,0.0,100.0,7.9,50.0
+Social Sciences,Social Work,Social work values and history,1,0.02,0.02,1,1.6,0,0.0,1,25.0,1.07,1.257,0.0,0.0,0.0,1,1.0,0.0,100.0,7.9,1.7
+Civil Engineering,Civil Engineering,Building materials and construction,8,0.14,0.16,1,1.6,0,0.0,1,25.0,0.0,1.377,0.0,0.0,0.0,1,1.0,0.0,100.0,6.7,4.1
+Civil Engineering,Civil Engineering,Fluid mechanics and hydrology,7,0.12,0.14,1,1.6,0,0.0,1,25.0,0.0,1.306,0.0,0.0,0.0,2,2.0,0.0,100.0,6.2,21.4
+Civil Engineering,Civil Engineering,Soil mechanics and foundations,7,0.12,0.14,1,1.6,0,0.0,1,25.0,0.0,1.453,0.0,0.0,0.0,1,1.0,0.0,100.0,6.2,5.6
+Civil Engineering,Civil Engineering,Highways and environmental engineering,7,0.12,0.14,1,1.6,0,0.0,1,25.0,0.0,1.441,0.0,0.0,0.0,1,1.0,0.0,100.0,6.2,5.3
+Civil Engineering,Civil Engineering,Surveying,6,0.1,0.12,1,1.6,0,0.0,1,25.0,0.0,1.579,16.7,0.0,0.0,1,1.0,0.0,100.0,5.6,8.1
+Civil Engineering,Civil Engineering,Irrigation and hydraulic structures,4,0.07,0.08,1,1.6,0,0.0,1,25.0,0.0,1.343,0.0,0.0,0.0,2,1.8,0.0,100.0,4.6,19.0

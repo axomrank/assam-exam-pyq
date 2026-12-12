@@ -1,0 +1,43 @@
+# Reasoning = General
+
+## Verbal Reasoning = verbal ~ verbal reasoning
+### Analogy = analogy|analogous|is to|related to .{0,30} in the same way|:: ~ analogy
+#### *Word analogy = words?|is to
+#### Number analogy = \d+ ?: ?\d+ ?::
+#### Letter analogy = (?-i:[A-Z]{2,}) ?: ?(?-i:[A-Z]{2,})
+### Classification (odd one out) = odd one|odd man|different from the (other|rest)|does not belong|not of (the )?same|which is different|doesn'?t belong ~ classification|odd one out
+#### *Word odd one out = words?
+#### Number odd one out = numbers?|\d{2,}
+#### Letter odd one out = letters?|(?-i:\b[A-Z]{3,}\b ?,)
+### Series = series|next (term|number|letter)|missing (term|number|letter)|comes next|continue the|_ ?,|\? ?$ ~ series
+#### Number series = \d+ ?, ?\d+ ?, ?\d+
+#### Letter and alphanumeric series = (?-i:[A-Z]{2,}) ?, ?(?-i:[A-Z]{2,})|letters?|alphabet
+### Coding-decoding = cod(ed|ing|e)|written as|in a certain (code|language)|decode ~ coding-decoding
+#### Letter coding = (?-i:[A-Z]{4,})
+#### Number coding = \d{3,}
+#### Word and symbol coding = language|symbols?|means
+### Alphabet test = alphabet\w*|letters?|english alphabet|from the left|from the right|dictionary order ~ alphabet
+### Word arrangement = meaningful (order|sequence)|dictionary|logical order|arrange the (following )?words ~ word arrangement
+
+## Logical and Analytical Reasoning = logical|analytical ~ logical & analytical
+### Blood relations = father|mother|brother|sister|son|daughter|uncle|aunt|nephew|niece|husband|wife|grandfather|grandmother|cousin|related to|relation ~ blood relations
+### Direction sense = north|south|east|west|direction|turned (left|right)|walked|facing|towards the ~ direction sense
+### Ranking and order = rank\w*|position|from the top|from the bottom|from the left|from the right|tallest|shortest|heaviest|lightest|in a (row|queue|class) ~ ranking
+### Seating and arrangement = sitting|seated|seating|circular table|around a|row facing|arrangement|puzzle|floors?|boxes ~ arrangement|puzzle
+### Calendar = calendar|day of the week|monday|tuesday|wednesday|thursday|friday|saturday|sunday|leap year|odd days ~ calendar
+### Clock = clocks?|hands of|minute hand|hour hand|o'clock|mirror image of (the )?clock ~ clock
+### Syllogism = syllogism|all [a-z]+ are|some [a-z]+ are|no [a-z]+ (is|are)|conclusions? follow ~ syllogism
+### Statements and conclusions = statements?|conclusions?|assumptions?|arguments?|courses? of action|inference|implicit ~ statements
+### Mathematical operations = mathematical operations?|symbols?|interchang\w*|bodmas|signs? (are|is) interchanged|stands for|if .{0,4}\+.{0,4} means ~ mathematical operations
+### Venn diagrams = venn|diagram (best )?represents|relationship between ~ venn
+### Inequalities = [≤≥]| [<>] |greater than|less than|inequalit\w* ~ inequalit\w*
+### Data sufficiency = sufficient|statements? (i|1) alone|data sufficiency ~ data sufficiency
+### Number puzzles = how many|count the|total number of|which number ~ number puzzles
+
+## Non-Verbal Reasoning = non-verbal|figures? ~ non-verbal reasoning|figures and diagrams
+### Mirror and water images = mirror|water image|reflection ~ mirror
+### Paper folding and cutting = fold\w*|cut\w*|punched|unfolded ~ paper folding
+### Embedded and hidden figures = embedded|hidden|contains the (given )?figure ~ embedded
+### Counting figures = how many (triangles|squares|rectangles|lines)|count the number of ~ counting figures
+### Cubes and dice = cubes?|dice|die|faces?|painted ~ cubes|dice
+### *Figure series and analogy = figures?|pattern|completes the|problem figure|answer figure ~ figures

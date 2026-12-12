@@ -7,7 +7,7 @@ B = str(__import__('pathlib').Path(__file__).resolve().parents[2]) + '/'
 csv.field_size_limit(10**9)
 q = pd.read_csv(B + 'dataset/questions.csv', dtype=str).fillna('')
 c = pd.read_csv(B + 'dataset/analysis/classified.csv', dtype=str).fillna('')
-cat = json.loads(re.sub(r'^window.PYQ_CATALOG=|;\s*$', '', open(B + 'practice/data/catalog.js').read()))
+cat = json.loads(re.sub(r'^window.PYQ_CATALOG=|;\s*$', '', open(B + 'site/practice/data/catalog.js').read()))
 title = {c_['id']: c_['title'] for c_ in cat}
 pid = lambda r: re.sub(r'[^A-Za-z0-9-]+', '-', f"{r.exam}-{r.cycle}-{r.paper}")
 
@@ -23,7 +23,7 @@ def family(e):
     return 'Other state bodies'
 
 JUNK = re.compile(r'(?i)examination hall|mobile phone|electronic (communication )?device|OMR|rough work|test booklet|invigilator|candidates? (must|should|shall|will)|answer[- ]sheet|negative marking|ball ?point pen')
-cl = c.set_index('id')[['scope', 'subject', 'topic', 'subtopic', 'subsubtopic', 'method', 'model_conf']]
+cl = c.set_index('id')[['scope', 'subject', 'topic', 'subtopic', 'subsubtopic', 'microtopic', 'method', 'model_conf']]
 q = q.rename(columns={'subject': 'repo_subject', 'topic': 'repo_topic', 'subtopic': 'repo_subtopic'}).join(cl, on='id')
 
 def status(r):
@@ -33,7 +33,7 @@ def status(r):
     if JUNK.search(r.question): return 'excluded: exam instructions'
     return 'excluded'
 q['status'] = q.apply(status, axis=1)
-for k in ('scope', 'subject', 'topic', 'subtopic', 'subsubtopic', 'method', 'model_conf'):
+for k in ('scope', 'subject', 'topic', 'subtopic', 'subsubtopic', 'microtopic', 'method', 'model_conf'):
     q[k] = q[k].fillna('')
 # excluded rows that still carry a hand label keep it
 m = (q.status != 'classified') & (q.repo_subject != '')
@@ -62,7 +62,7 @@ sc = pd.concat(sc).rename(columns={'importance': 'subtopic_importance', 'depth':
 q = q.merge(sc, on=['scope', 'subject', 'topic', 'subtopic'], how='left')
 
 cols = ['id', 'exam', 'family', 'cycle', 'year', 'paper', 'paper_title', 'q_no', 'status', 'scope',
-        'subject', 'topic', 'subtopic', 'subsubtopic', 'method', 'model_conf',
+        'subject', 'topic', 'subtopic', 'subsubtopic', 'microtopic', 'method', 'model_conf',
         'context', 'question', 'option_a', 'option_b', 'option_c', 'option_d', 'answer', 'answer_text', 'answer_source',
         'is_statement_type', 'is_match_type', 'is_negative', 'is_multistep', 'complexity', 'assam_related',
         'subtopic_importance', 'subtopic_depth', 'has_visual', 'images', 'page', 'text_source', 'flags',

@@ -1,0 +1,48 @@
+# General Awareness = General
+
+## Sports = sports? ~ sports
+### Olympics and multi-sport events = olympics?|paralympics?|asian games|commonwealth games|khelo india|national games|olympic ~ olympics
+#### Olympics and Paralympics = olympics?|paralympics?|olympic
+#### Asian and Commonwealth Games = asian games|commonwealth games
+#### National games = khelo india|national games
+### Cricket = cricket|ipl|bcci|icc|test match|odi|t20|wicket|ranji|world cup cricket ~ cricket
+### Football = football|fifa|durand|santosh trophy|isl|goal ~ football
+### Hockey = hockey|dhyan chand ~ hockey
+### Racquet sports = badminton|tennis|table tennis|squash|wimbledon|grand slam|thomas cup|uber cup|davis cup ~ badminton|tennis
+### Athletics and other sports = athletics|chess|boxing|wrestling|shooting|archery|weightlifting|kabaddi|kho-?kho|golf|polo|swimming|marathon|javelin|sprint|grandmaster ~ athletics
+### Trophies, terms and venues = trophy|cups?|terms?|stadium|associated with|venue|players?|number of players|court|field ~ sports terms
+### Sportspersons of Assam = hima das|lovlina|lovlina borgohain|shiva thapa|jayanta talukdar|monika|bhogeswar baruah|assam ~ assam sports
+
+## Awards and Honours = awards?|honours? ~ awards & honours|awards
+### National awards = bharat ratna|padma|param vir|ashoka chakra|kirti chakra|gallantry|national awards? ~ national awards
+#### Bharat Ratna and Padma awards = bharat ratna|padma vibhushan|padma bhushan|padma shri|padma
+#### Gallantry awards = param vir|ashoka chakra|kirti chakra|shaurya|gallantry|vir chakra
+### Sports awards = khel ratna|arjuna|dronacharya|dhyan chand award|sports award ~ sports awards
+### Literature, film and arts awards = jnanpith|sahitya akademi|dadasaheb phalke|national film|saraswati samman|vyas samman|sangeet natak|booker|pulitzer|oscar|grammy ~ literature awards
+### International awards = nobel|magsaysay|booker|pulitzer|oscar|templeton|abel|fields medal|right livelihood ~ international awards
+### Assam awards = asom ratna|asom baibhav|asom saurav|asom gourav|sankardev award|bishnu rabha award|assam ~ assam awards
+
+## Books and Authors = books?|authors? ~ books & authors|books and authors
+### Books by Indian authors = written by|author of|wrote|autobiography|novel|book ~ books and authors
+### Books by Assamese authors = assam|assamese|bezbarua|hazarika|goswami|borgohain|bhattacharya|bharali
+### Books by foreign authors = shakespeare|tolstoy|dickens|orwell|hemingway|homer|marx
+
+## Important Days and Events = days?|observed ~ important days
+### National days = national (day|youth|science|sports|unity|voters?)|republic day|independence day|teachers'? day|children'?s day|army day|navy day|air force day ~ important days
+### International days = world [a-z]+ day|international [a-z]+ day|un day|earth day|environment day|yoga day ~ important days
+### Assam days = assam|sankardev tithi|bir lachit|lachit divas|silpi divas|bohag|swahid divas
+
+## Personalities = personalit\w*|known as|famous ~ important persons|personalities
+### Famous Indians = father of|known as|nicknamed|associated with|founder of|first (indian|woman|man) ~ personalities
+### Firsts and records = first|largest|longest|highest|tallest|smallest|biggest ~ records
+### Famous people of Assam = assam|assamese
+
+## Current Affairs = current affairs|recent|2019|2020|2021|2022|2023|2024|2025|2026 ~ current affairs
+### National current affairs = india|national|government|launched|announced|summit|recently ~ current affairs
+### International current affairs = international|world|global|country|summit|agreement ~ international
+### Assam current affairs = assam|guwahati|dispur
+
+## Organisations and Miscellaneous = organisations?|headquarters? ~ organisations|miscellaneous
+### Headquarters and organisations = headquarters?|organi[sz]ations?|located|founded|established ~ organisations
+### Symbols, mottos and nicknames = mottos?|symbols?|emblem|national (animal|bird|flower|tree|song|anthem|flag)|nicknames?|city of|land of ~ symbols
+### *Miscellaneous facts = which|what|who ~ miscellaneous

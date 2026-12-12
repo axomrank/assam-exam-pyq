@@ -1,0 +1,101 @@
+// Smaller general-paper subjects: Environment, Economy, Computer, Commerce, Aptitude, Driving.
+# Environment = General
+
+## Ecology and Environment = ecology|environment ~ ecology & environment
+### Ecology and ecosystems = ecology|ecosystems?|food chain|food web|trophic|producers?|consumers?|decomposers?|biome|ecological pyramid|succession|niche|habitat|biotic|abiotic ~ ecology
+#### Food chains and energy flow = food chain|food web|trophic|producers?|consumers?|decomposers?|energy flow|pyramid
+#### Ecosystems and biomes = ecosystems?|biome|habitat|niche|succession|biotic|abiotic|wetland|grassland|desert|forest ecosystem
+#### Biogeochemical cycles = carbon cycle|nitrogen cycle|water cycle|phosphorus|biogeochemical
+### Biodiversity and conservation = biodiversity|conservation|endangered|extinct|iucn|red (data|list)|hotspots?|national parks?|sanctuar\w*|biosphere|tiger|rhino|elephant|project tiger|in-?situ|ex-?situ|cites|cbd|wildlife|species|flora|fauna ~ biodiversity and conservation
+#### Endangered species and IUCN = endangered|extinct|iucn|red (data|list)|critically|vulnerable|threatened
+#### Protected areas = national parks?|sanctuar\w*|biosphere|reserves?|ramsar|hotspots?
+#### Conservation projects and laws = project tiger|project elephant|wildlife protection act|cites|cbd|in-?situ|ex-?situ|forest conservation|biological diversity act
+### Pollution = pollution|pollutants?|air quality|aqi|smog|acid rain|water pollution|noise|soil pollution|plastic|e-?waste|waste management|sewage|eutrophication|bod|particulate|pm ?2\.5|pm ?10 ~ pollution
+#### Air pollution = air|aqi|smog|acid rain|particulate|pm ?2\.5|pm ?10|carbon monoxide|sulphur dioxide
+#### Water and soil pollution = water|eutrophication|bod|sewage|soil|arsenic|fluoride
+#### Waste management = waste|plastic|e-?waste|recycl\w*|landfill|compost\w*
+### Climate change and global issues = climate change|global warming|greenhouse|carbon (dioxide|footprint|credit)|ozone|cfc|montreal|kyoto|paris agreement|cop\d*|ipcc|unfccc|net zero|sea level ~ pollution and climate change|climate
+#### Greenhouse effect and global warming = greenhouse|global warming|carbon dioxide|methane|carbon footprint
+#### Ozone depletion = ozone|cfc|montreal
+#### Climate agreements = kyoto|paris agreement|cop\d*|ipcc|unfccc|net zero|summit|protocol
+### Natural resources and disasters = renewable|non-?renewable|natural resources|forests?|deforestation|afforestation|soil erosion|floods?|droughts?|landslides?|disaster|ndma|sdma ~ resources
+
+# Economy = General
+
+## Indian Economy = indian economy ~ indian economy
+### Planning and development = five[- ]year plans?|planning commission|niti aayog|development|growth|gdp|gnp|national income|per capita|hdi|poverty|unemployment|inflation ~ planning and budget
+#### National income and growth = gdp|gnp|nnp|national income|per capita|growth rate|gva
+#### Five-year plans and NITI Aayog = five[- ]year plans?|planning commission|niti aayog|plan
+#### Poverty, unemployment and inflation = poverty|unemployment|inflation|cpi|wpi|bpl|mgnrega|employment
+### Budget and fiscal policy = budget|fiscal|tax\w*|gst|deficit|subsidy|direct tax|indirect tax|income tax|finance commission|revenue ~ budget
+#### Union budget = budget|union budget|deficit|expenditure
+#### Taxation and GST = tax\w*|gst|direct tax|indirect tax|income tax|cess
+### Sectors of the economy = agriculture|industry|services|primary sector|secondary sector|tertiary|msme|make in india|startup|infrastructure|green revolution|white revolution ~ sectors
+### External sector and trade = exports?|imports?|trade|balance of payments|foreign exchange|fdi|fii|wto|rupee|exchange rate ~ trade
+
+## Banking and Finance = banking|finance ~ banking & finance|banking and monetary policy
+### Reserve Bank and monetary policy = rbi|reserve bank|repo|reverse repo|crr|slr|bank rate|monetary policy|mpc|money supply|currency ~ monetary
+### Banks and financial inclusion = banks?|nationali[sz]ation|nabard|sidbi|exim|regional rural|jan dhan|mudra|financial inclusion|upi|neft|rtgs|payment banks? ~ banks
+### Markets and insurance = stock exchange|sebi|sensex|nifty|bse|nse|shares?|mutual funds?|insurance|lic|irdai|pension ~ markets
+
+## Economic Concepts = economic|concepts ~ economic concepts
+### Micro and macro concepts = demand|supply|elasticity|utility|market|monopoly|oligopoly|perfect competition|cost|price|consumer surplus|opportunity cost ~ economic concepts
+### Economic terms and organisations = imf|world bank|wto|adb|aiib|brics bank|ndb|oecd|terms?|stands for ~ organisations
+
+## Assam Economy = assam ~ assam economy
+### Assam's economy and budget = assam|state budget|orunodoi|tea|oil|economic survey of assam|gsdp|per capita income of assam ~ assam economy
+
+# Computer = General
+
+## Computer Fundamentals = computer ~ computer & it
+### Hardware and memory = hardware|cpu|processor|alu|control unit|ram|rom|memory|cache|hard disk|ssd|input devices?|output devices?|keyboard|mouse|monitor|printer|scanner|motherboard|bits?|bytes?|kilobyte|megabyte|gigabyte ~ hardware and memory
+#### Input and output devices = input|output|keyboard|mouse|monitor|printer|scanner|joystick|plotter
+#### Memory and storage = ram|rom|memory|cache|hard disk|ssd|storage|pen drive|cd|dvd|bits?|bytes?|kilobyte|megabyte|gigabyte|terabyte
+#### CPU and architecture = cpu|processor|alu|control unit|registers?|motherboard|chip
+### Software and operating systems = software|operating systems?|windows|linux|unix|android|ios|dos|application software|system software|compiler|interpreter|programming|languages?|algorithm|flowchart ~ software and os
+#### Operating systems = operating systems?|windows|linux|unix|android|ios|dos|boot
+#### Programming and languages = programming|languages?|compiler|interpreter|assembler|algorithm|flowchart|c\+\+|java|python|html
+#### Application software = application software|system software|utility|software
+### MS Office and productivity tools = ms office|word|excel|powerpoint|spreadsheet|cells?|formula|slides?|shortcut|ctrl|keyboard shortcut|font|document ~ office
+#### Word processing = word|document|font|paragraph|mail merge|header|footer
+#### Spreadsheets = excel|spreadsheet|cells?|formula|rows?|columns?|chart
+#### Presentations = powerpoint|slides?|presentation|animation|transition
+#### Keyboard shortcuts = ctrl|shortcut|alt|function key|f\d
+### Internet and networks = internet|www|web|browser|email|e-mail|url|http|html|ip address|domain|network\w*|lan|wan|man|router|modem|wi-?fi|bluetooth|protocol|tcp|isp|search engine ~ internet and networks
+#### Internet and the web = internet|www|web|browser|url|http|html|domain|search engine|website
+#### Email = email|e-mail|cc|bcc|inbox|attachment
+#### Networks and protocols = network\w*|lan|wan|man|router|modem|wi-?fi|bluetooth|protocol|tcp|ip|topology
+### Cyber security = virus|malware|phishing|firewall|antivirus|hacking|cyber|password|encryption|trojan|worm|spam|ransomware ~ security
+### History and generations of computers = generations?|charles babbage|father of computer|eniac|abacus|vacuum tubes?|transistors?|integrated circuits?|history of computer ~ history
+### Emerging technology = artificial intelligence|ai|cloud|iot|internet of things|big data|blockchain|machine learning|5g|e-governance|digital india ~ emerging technology
+
+# Commerce = General
+
+## Accounting = accounting|accounts ~ accounting
+### Basics of accounting = accounting|journal|ledger|trial balance|debit|credit|double entry|assets?|liabilit\w*|capital|balance sheet|depreciation|final accounts|cash book ~ accounting
+## Business Studies = business ~ business studies
+### Business organisation = business|sole proprietor\w*|partnership|company|joint stock|cooperative|public enterprise|entrepreneur\w* ~ business
+## Finance and Insurance = finance|insurance ~ finance & insurance
+### Finance, banking and insurance = finance|financial|insurance|premium|policy|bank|loan|interest|investment|shares?|capital market ~ finance
+## Marketing and Management = marketing|management ~ marketing & management
+### Principles of management = management|planning|organi[sz]ing|staffing|directing|controlling|fayol|taylor|motivation|leadership ~ management
+### Marketing = marketing|market|advertising|consumer|product|price|promotion|brand\w*|sales ~ marketing
+
+# Aptitude = General
+
+## Communication and Interpersonal Skills = communication|interpersonal ~ communication & interpersonal skills
+### Communication skills = communicat\w*|listening|feedback|barriers?|verbal|non-?verbal|body language ~ communication
+### Interpersonal skills = interpersonal|team\w*|conflict|empathy|cooperat\w*|colleague|behaviour|attitude ~ interpersonal
+## Decision Making = decision ~ decision making|situational judgement
+### Situational judgement = situation|you are|what (would|will) you do|best course|appropriate (action|response)|should you ~ situational judgement
+### Problem solving and decision making = decision|problem|priorit\w*|judgement ~ decision making
+## Data Interpretation = data|table|graph|chart ~ data interpretation
+### Tables and charts = table|graph|chart|bar|pie|data ~ data interpretation
+
+# Driving = General
+
+## Traffic Rules and Motor Law = traffic|road|driving|motor ~ traffic rules & motor law|driving
+### Road signs and signals = signs?|signals?|traffic light|red light|amber|zebra|markings?|symbol ~ signs
+### Rules of the road = overtak\w*|lane|speed|right of way|parking|horn|turn|reverse|u-turn|junction|roundabout|pedestrian|seat belt|helmet ~ driving
+### Motor Vehicles Act and documents = motor vehicles? act|licen[cs]e|registration|insurance|pollution certificate|puc|rc|fine|penalty|challan|rto ~ act
+### Vehicle mechanics and safety = engine|brake|clutch|gear|tyre|battery|radiator|oil|mileage|first aid|accident|safety ~ mechanics
