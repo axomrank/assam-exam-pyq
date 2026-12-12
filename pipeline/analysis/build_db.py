@@ -53,6 +53,9 @@ q['complexity'] = (1 + q.is_statement_type + q.is_match_type + 0.3 * q.is_negati
                    + np.minimum(q.question.str.split().str.len().fillna(0) / 35.0, 1.5)).round(2)
 q['assam_related'] = (q.topic.str.contains('Assam') | txt.str.contains(r'(?i)\bassam|ahom|kamarupa|brahmaputra|guwahati|bihu|sankardev|kaziranga|majuli|bodo|karbi|mishing|dimasa')).astype(int)
 q['q_num'] = pd.to_numeric(q.q_no, errors='coerce').astype('Int64')
+# question format (match, statements, assertion-reason ...): pipeline/taxonomy/qformat.py
+import sys; sys.path.insert(0, B + 'pipeline/taxonomy'); import qformat
+q['qtype'] = [qformat.qtype(r) for r in q[['question', 'option_a', 'option_b', 'option_c', 'option_d', 'context', 'has_visual']].to_dict('records')]
 # join the subtopic importance/depth scores
 sc = []
 for scope, f in (('General', 'general'), ('Specialist', 'specialist')):
@@ -64,7 +67,7 @@ q = q.merge(sc, on=['scope', 'subject', 'topic', 'subtopic'], how='left')
 cols = ['id', 'exam', 'family', 'cycle', 'year', 'paper', 'paper_title', 'q_no', 'status', 'scope',
         'subject', 'topic', 'subtopic', 'subsubtopic', 'microtopic', 'method', 'model_conf',
         'context', 'question', 'option_a', 'option_b', 'option_c', 'option_d', 'answer', 'answer_text', 'answer_source',
-        'is_statement_type', 'is_match_type', 'is_negative', 'is_multistep', 'complexity', 'assam_related',
+        'qtype', 'is_statement_type', 'is_match_type', 'is_negative', 'is_multistep', 'complexity', 'assam_related',
         'subtopic_importance', 'subtopic_depth', 'has_visual', 'images', 'page', 'text_source', 'flags',
         'repo_subject', 'repo_topic', 'repo_subtopic']
 q = q.sort_values(['exam', 'cycle', 'paper', 'q_num'])[cols]
@@ -72,7 +75,7 @@ q.to_csv(B + 'dataset/assam_pyq_all_questions.csv', index=False)
 db = B + 'dataset/assam_pyq.sqlite'
 con = sqlite3.connect(db); con.execute('DROP TABLE IF EXISTS questions')
 q.to_sql('questions', con, index=False)
-for ix in ('exam', 'year', 'subject', 'topic', 'subtopic', 'status'):
+for ix in ('exam', 'year', 'subject', 'topic', 'subtopic', 'status', 'qtype'):
     con.execute(f'CREATE INDEX ix_{ix} ON questions({ix})')
 con.commit(); con.close()
 print(len(q), q.status.value_counts().to_dict())

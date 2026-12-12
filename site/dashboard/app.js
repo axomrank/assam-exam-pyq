@@ -1,7 +1,7 @@
 (function () {
 'use strict';
 var P = window.PYQ, D = P.dicts, PAPERS = P.papers, Q = P.q;
-var PA = 0, SC = 1, SU = 2, TO = 3, ST = 4, SS = 5, TH = 6, CX = 7, FL = 8, AS = 9, QN = 10, QT = 11, OP = 12, AN = 13, KT = 14, EN = 15, YM = 16;
+var PA = 0, SC = 1, SU = 2, TO = 3, ST = 4, SS = 5, TH = 6, CX = 7, FL = 8, AS = 9, QN = 10, QT = 11, OP = 12, AN = 13, KT = 14, EN = 15, YM = 16, QY = 17;
 var LEVELS = [SU, TO, ST, SS], LNAMES = ['Subject', 'Topic', 'Subtopic', 'Sub-subtopic'], LDICT = ['subject', 'topic', 'subtopic', 'subsubtopic'];
 var fmt = d3.format(','), f1 = d3.format('.1f');
 var $ = function (id) { return document.getElementById(id); };
@@ -266,6 +266,19 @@ function renderOverview() {
   var sy = shareByYear(F, function (r) { return name(0, r[SU]); }, ov.trendPick, F);
   lines($('ov-trend'), sy.series, {x: sy.x, aria: 'Subject share by year'});
   treemap($('ov-tree'), F, ov.tree);
+  // question formats
+  var qt = {}; F.forEach(function (r) { qt[r[QY]] = (qt[r[QY]] || 0) + 1; });
+  var qitems = Object.keys(qt).map(function (k) { return {key: +k, n: qt[k], pct: 100 * qt[k] / F.length}; }).sort(function (a, b) { return b.n - a.n; });
+  hbars($('ov-qtype'), qitems, {label: function (d) { return D.qtype[d.key]; }, value: function (d) { return d.pct; }, fmt: f1,
+    click: function (d) { $('qs-type').value = String(d.key); $('qs-subject').value = ''; qs.page = 0; location.hash = 'questions'; },
+    tip: function (d) { return [D.qtype[d.key], fmt(d.n) + ' questions', f1(d.pct) + '% of the filtered set']; }});
+  var qOrder = qitems.map(function (d) { return d.key; });
+  // rows are types, columns subjects, so each cell is a share of that subject's questions
+  heat($('ov-qtype-heat'), F, function (r) { return D.qtype[r[QY]]; }, function (r) { return r[SU]; }, qOrder.map(function (k) { return D.qtype[k]; }), subOrder.slice(0, 12),
+    {colLabel: function (c) { return name(0, c); }, colWord: 'the subject\'s', aria: 'Question type by subject'});
+  var structured = ['Multiple statements', 'Match the following', 'Matched pairs', 'Assertion and reason', 'Chronology and sequence'].filter(function (t) { return D.qtype.indexOf(t) >= 0; });
+  var qy = shareByYear(F, function (r) { return D.qtype[r[QY]]; }, structured, F);
+  lines($('ov-qtype-trend'), qy.series, {x: qy.x, aria: 'Structured question types by year'});
 }
 
 // ---------- explore ----------
@@ -401,18 +414,20 @@ function renderDeep(subject) {
 // ---------- questions ----------
 var qs = {page: 0};
 fillSelect($('qs-subject'), D.subject.slice().sort());
+D.qtype.forEach(function (t, i) { $('qs-type').appendChild(new Option(t, String(i))); });
 function renderQuestions() {
-  var t = $('qs-text').value.trim().toLowerCase(), s = $('qs-subject').value, ty = +$('qs-type').value, sc = s ? subjCode(s) : -1;
+  var t = $('qs-text').value.trim().toLowerCase(), s = $('qs-subject').value, ty = $('qs-type').value === '' ? -1 : +$('qs-type').value, as = $('qs-assam').checked, sc = s ? subjCode(s) : -1;
   var rows = F.filter(function (r) {
     if (sc >= 0 && r[SU] !== sc) return false;
-    if (ty && !(r[FL] & ty)) return false;
+    if (ty >= 0 && r[QY] !== ty) return false;
+    if (as && !(r[FL] & 16)) return false;
     if (t && (r[QT] + ' ' + (r[OP] || []).join(' ')).toLowerCase().indexOf(t) < 0) return false;
     return true;
   });
   qList($('qs-list'), $('qs-pager'), rows, $('qs-ans').checked, qs.page, function (p) { qs.page = p; renderQuestions(); window.scrollTo(0, 0); });
 }
 var qtimer; $('qs-text').addEventListener('input', function () { clearTimeout(qtimer); qtimer = setTimeout(function () { qs.page = 0; renderQuestions(); }, 200); });
-['qs-subject', 'qs-type', 'qs-ans'].forEach(function (id) { $(id).addEventListener('change', function () { qs.page = 0; renderQuestions(); }); });
+['qs-subject', 'qs-type', 'qs-ans', 'qs-assam'].forEach(function (id) { $(id).addEventListener('change', function () { qs.page = 0; renderQuestions(); }); });
 
 // ---------- routing ----------
 var VIEWS = ['overview', 'explore', 'history', 'geography', 'polity', 'questions', 'method'];

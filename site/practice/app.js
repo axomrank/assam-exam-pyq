@@ -126,13 +126,44 @@
     screen(label(p), up, [h('div', { className: 'card' }, h('p', { className: 'score', style: 'font-size:22px' }, p.title), h('p', { className: 'muted' }, sub), p.topicSet ? '' : keyTag(p), p.note ? h('div', { className: 'note' }, p.note) : '', p.topicSet ? h('div', { className: 'note plain' }, 'Each answer shows its source: an official key or a worked solution.') : '', btns)]);
   }
 
+  // structured layouts: match as two columns, statements as a list, assertion and reason
+  var QTYPE = { match: 'Match the following', assertion_reason: 'Assertion and reason', pairs: 'Matched pairs', statements: 'Multiple statements', sequence: 'Chronology and sequence' };
+  function layout(q) {
+    var t = q.st, out = [];
+    if (!t) return [h('div', { className: 'q' }, q.q)];
+    if (QTYPE[q.y]) out.push(h('div', { className: 'qtype' }, QTYPE[q.y]));
+    if (t.stem) out.push(h('div', { className: 'q' }, t.stem));
+    if (t.t === 'match') {
+      var tb = h('table', { className: 'mt' }), n = Math.max(t.l.length, t.r.length), i;
+      tb.append(h('thead', {}, h('tr', {}, h('th', {}, t.h[0]), h('th', {}, t.h[1]))));
+      var bd = h('tbody', {});
+      for (i = 0; i < n; i++) {
+        var L = t.l[i], R = t.r[i];
+        bd.append(h('tr', {}, h('td', {}, L ? h('b', {}, L[0] + '. ') : '', L ? L[1] : ''), h('td', {}, R ? h('b', {}, R[0] + '. ') : '', R ? R[1] : '')));
+      }
+      tb.append(bd); out.push(h('div', { className: 'scroll' }, tb));
+    } else if (t.t === 'pairs') {
+      var pb = h('tbody', {});
+      t.items.forEach(function (x, i) { pb.append(h('tr', {}, h('td', { className: 'n' }, String(i + 1) + '.'), h('td', {}, x[0]), h('td', {}, x[1]))); });
+      out.push(h('div', { className: 'scroll' }, h('table', { className: 'mt pairs' }, pb)));
+    } else if (t.t === 'list') {
+      var ul = h('ul', { className: 'stl' });
+      t.items.forEach(function (x) { ul.append(h('li', {}, h('b', {}, x[0] + '.'), h('span', {}, x[1]))); });
+      out.push(ul);
+    } else if (t.t === 'ar') {
+      out.push(h('div', { className: 'ar' }, h('p', {}, h('b', {}, 'Assertion (A): '), t.a), h('p', {}, h('b', {}, 'Reason (R): '), t.r)));
+    }
+    if (t.ask) out.push(h('div', { className: 'q ask' }, t.ask));
+    return out;
+  }
+
   function correct(q, a) { return q.a && (q.a === 'ALL' || q.a.split(',').indexOf(a) >= 0); }
   function body(q, st, reveal, pick) {
     var out = [];
     if (q.src) out.push(h('div', { className: 'muted small' }, q.src));
     if (q.c) out.push(h('div', { className: 'ctx' }, q.c));
     if (q.g) q.g.forEach(function (g) { out.push(h('img', { className: 'qi', src: g, alt: 'Printed question ' + q.n, loading: 'lazy' })); });
-    if (q.q && !(q.g && q.r)) out.push(h('div', { className: 'q' }, q.q));
+    if (q.q && !(q.g && q.r)) out = out.concat(layout(q));
     if (q.r) out.push(h('div', { className: 'note' }, q.g ? 'Use the printed image; the scanned text may contain errors.' : 'Read from a scan; the text may contain errors.'));
     var mine = st.ans[q.k];
     'ABCD'.split('').forEach(function (l) {

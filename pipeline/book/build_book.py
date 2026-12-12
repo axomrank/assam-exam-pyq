@@ -23,6 +23,7 @@ sys.path.insert(0, str(ROOT / 'pipeline/site'))
 sys.path.insert(0, str(ROOT / 'pipeline/taxonomy'))
 from frame import bar, foot, head  # noqa: E402
 from classify_tree import load_tree  # noqa: E402
+import qformat  # noqa: E402
 
 OUT = ROOT / 'site/book'
 RELEASE = 'https://github.com/axomrank/assam-exam-pyq/releases/latest/download/'
@@ -123,7 +124,7 @@ def question_html(n, r, ex):
     meta = f"{r['exam'].replace('-', ' ')} {r['cycle']} · {r['paper_title'] or r['paper']} · Q{r['q_no']}"
     h = [f'<div class="bq" id="q{n}"><div class="bq-h"><b>{n}.</b><span>{escape(meta)}</span></div>']
     if r['question'].strip() and not hide:
-        h.append(f'<div class="bq-t">{fmt(r["question"])}</div>')
+        h.append(layout_html(r))
     for p in imgs:
         h.append(f'<img class="bq-img" src="{escape(img_src(p))}" alt="Question {n} as printed" loading="lazy">')
     if not hide:
@@ -131,9 +132,40 @@ def question_html(n, r, ex):
         opts = [(l, v) for l, v in opts if v]
         if opts:
             two = all(len(v) <= 40 and '\n' not in v for _, v in opts)
+            opts = [(l, qformat.code_option(v)) for l, v in opts]
             h.append(f'<ol class="bq-o{" two" if two else ""}">' + ''.join(f'<li><i>{l}</i>{fmt(v)}</li>' for l, v in opts) + '</ol>')
     h.append('</div>')
     return ''.join(h)
+
+
+STRUCTURED = {'match', 'assertion_reason', 'pairs', 'statements', 'sequence'}
+
+
+def layout_html(r):
+    """Match as a two-column table, statements as a list, assertion and reason as two blocks."""
+    kind = r.get('qtype') or qformat.qtype(r)
+    st = qformat.parse(r, kind) if kind in STRUCTURED else None
+    if not st:
+        return f'<div class="bq-t">{fmt(r["question"])}</div>'
+    e = escape
+    out = [f'<div class="bq-t"><span class="bq-type">{e(qformat.LABEL[kind])}</span> {e(st["stem"])}</div>' if st.get('stem')
+           else f'<div class="bq-t"><span class="bq-type">{e(qformat.LABEL[kind])}</span></div>']
+    if st['t'] == 'match':
+        rows = ''.join(
+            '<tr><td>' + (f'<b>{e(L[0])}.</b> {e(L[1])}' if L else '') + '</td><td>' + (f'<b>{e(R[0])}.</b> {e(R[1])}' if R else '') + '</td></tr>'
+            for L, R in ((st['l'][i] if i < len(st['l']) else None, st['r'][i] if i < len(st['r']) else None)
+                         for i in range(max(len(st['l']), len(st['r'])))))
+        out.append(f'<table class="bq-mt"><thead><tr><th>{e(st["h"][0])}</th><th>{e(st["h"][1])}</th></tr></thead><tbody>{rows}</tbody></table>')
+    elif st['t'] == 'pairs':
+        out.append('<table class="bq-mt pairs"><tbody>' + ''.join(
+            f'<tr><td class="n">{i}.</td><td>{e(a)}</td><td>{e(b)}</td></tr>' for i, (a, b) in enumerate(st['items'], 1)) + '</tbody></table>')
+    elif st['t'] == 'list':
+        out.append('<ul class="bq-st">' + ''.join(f'<li><b>{e(l)}.</b> <span>{e(t)}</span></li>' for l, t in st['items']) + '</ul>')
+    elif st['t'] == 'ar':
+        out.append(f'<div class="bq-ar"><p><b>Assertion (A):</b> {e(st["a"])}</p><p><b>Reason (R):</b> {e(st["r"])}</p></div>')
+    if st.get('ask'):
+        out.append(f'<div class="bq-t bq-ask">{e(st["ask"])}</div>')
+    return ''.join(out)
 
 
 def answers_html(items, ex):
@@ -328,6 +360,18 @@ BOOK_CSS = '''/* AxomRank PYQ book: screen and print */
 .bk-ch summary em{font-style:normal;color:var(--ink-muted);font-size:14px}
 .bk-ch ol{columns:2 260px;margin:8px 0 0;font-size:15px}
 .bk-ch ol span{color:var(--ink-muted);font-size:13px}
+.bq-type{display:inline-block;margin-right:6px;padding:0 8px;border:1px solid var(--hairline);border-radius:var(--radius-badge);color:var(--brand-text);font:700 11px/18px var(--font-sans);letter-spacing:.04em;text-transform:uppercase;vertical-align:1px}
+.bq-mt{width:100%;border-collapse:collapse;margin:4px 0 8px;font-size:15px;break-inside:avoid}
+.bq-mt th{text-align:left;padding:6px 10px;background:var(--brand-fill);color:var(--on-brand);font-size:13px}
+.bq-mt td{padding:6px 10px;border:1px solid var(--hairline);vertical-align:top;width:50%;overflow-wrap:anywhere}
+.bq-mt.pairs td{width:auto}.bq-mt td.n{width:2.5em}
+.bq-mt b,.bq-st b,.bq-ar b{color:var(--brand-text)}
+.bq-st{list-style:none;margin:4px 0 8px;padding:0;display:grid;gap:4px}
+.bq-st li{display:flex;gap:8px;padding-left:4px;border-left:3px solid var(--accent);padding:2px 0 2px 10px}
+.bq-st li b{flex:0 0 auto;min-width:1.8em}
+.bq-ar p{margin:4px 0;padding-left:10px;border-left:3px solid var(--accent)}
+.bq-ask{margin-top:6px}
+@media print{.bq-mt th{background:#eee;color:#000}}
 @media (max-width:560px){.bq-o.two{grid-template-columns:1fr}}
 @media print{
  @page{size:A4;margin:16mm 14mm}

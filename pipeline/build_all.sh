@@ -10,6 +10,7 @@ $PY pipeline/analysis/build_db.py           # all-questions CSV and SQLite
 $PY pipeline/analysis/deepdive.py           # themes for History, Geography, Polity
 $PY pipeline/taxonomy/check.py              # integrity checks
 $PY pipeline/analysis/dashboard_data.py     # site/dashboard/data.js
+$PY pipeline/site/annotate_formats.py      # question type and layout into practice data
 $PY pipeline/site/build_topics.py           # site/practice topic sets
 $PY pipeline/book/build_book.py             # site/book
 $PY pipeline/site/build_site.py             # site/index.html, site/download

@@ -36,6 +36,18 @@
 .bk-ch summary em{font-style:normal;color:var(--ink-muted);font-size:14px}
 .bk-ch ol{columns:2 260px;margin:8px 0 0;font-size:15px}
 .bk-ch ol span{color:var(--ink-muted);font-size:13px}
+.bq-type{display:inline-block;margin-right:6px;padding:0 8px;border:1px solid var(--hairline);border-radius:var(--radius-badge);color:var(--brand-text);font:700 11px/18px var(--font-sans);letter-spacing:.04em;text-transform:uppercase;vertical-align:1px}
+.bq-mt{width:100%;border-collapse:collapse;margin:4px 0 8px;font-size:15px;break-inside:avoid}
+.bq-mt th{text-align:left;padding:6px 10px;background:var(--brand-fill);color:var(--on-brand);font-size:13px}
+.bq-mt td{padding:6px 10px;border:1px solid var(--hairline);vertical-align:top;width:50%;overflow-wrap:anywhere}
+.bq-mt.pairs td{width:auto}.bq-mt td.n{width:2.5em}
+.bq-mt b,.bq-st b,.bq-ar b{color:var(--brand-text)}
+.bq-st{list-style:none;margin:4px 0 8px;padding:0;display:grid;gap:4px}
+.bq-st li{display:flex;gap:8px;padding-left:4px;border-left:3px solid var(--accent);padding:2px 0 2px 10px}
+.bq-st li b{flex:0 0 auto;min-width:1.8em}
+.bq-ar p{margin:4px 0;padding-left:10px;border-left:3px solid var(--accent)}
+.bq-ask{margin-top:6px}
+@media print{.bq-mt th{background:#eee;color:#000}}
 @media (max-width:560px){.bq-o.two{grid-template-columns:1fr}}
 @media print{
  @page{size:A4;margin:16mm 14mm}

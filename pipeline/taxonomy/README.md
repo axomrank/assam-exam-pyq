@@ -48,3 +48,9 @@ python pipeline/taxonomy/check.py                 # integrity checks on the fina
 ## Accuracy (12 December 2026)
 
 A model-graded random sample of 200 questions found 129 with L1–L3 correct before the competitive subject switch was added. Seven of the 71 misses were advanced maths that is deliberately filed under Economics & Statistics. Most remaining errors are wrong subjects inherited from the first classifier where no rule covers the topic (for example, a newspaper-history question kept under Science). Of the L4/L5 labels that were set, 54 of 75 were right. Improve accuracy by adding keywords to the tree, then rerun `pipeline/build_all.sh`.
+
+## Question type
+
+Besides its topic, every question has one `qtype` (`pipeline/taxonomy/qformat.py`): match the following, assertion and reason, matched pairs, multiple statements, chronology and sequence, passage based, figure based, fill in the blank, odd one out, series completion, numerical, definition and term, or direct question. The first rule that fits wins, in that order.
+
+For the five structured types, `qformat.parse()` splits the text into a layout. Match questions and pairs become a two-column table, statements and sequences a list (labels renumbered when OCR damaged them), and assertion and reason two blocks. A parse is kept only when the labels run in order and every cell has text; otherwise the question shows as plain text. `pipeline/site/annotate_formats.py` writes the type and layout into the practice data (`y`, `st`), the book lays them out the same way, and the dashboard charts types by subject and year.
