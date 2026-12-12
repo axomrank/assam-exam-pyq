@@ -12,17 +12,20 @@
 - **Start with [`questions.csv`](questions.csv).** Per-paper JSON files are the canonical data
 - Analysis built from this data: [ADRE](https://blog.axomrank.com/adre-previous-year-questions-analysis/) and [APSC](https://blog.axomrank.com/apsc-cce-prelims-previous-year-questions-analysis/)
 
-## Full dataset: 194 papers, 18,853 questions, analysis dashboard
+## Full dataset: 194 papers, 18,853 questions, and the website
 
-Alongside the curated bank above, this repository holds a wider set built from every Assam paper that could be found:
+Alongside the curated bank above, this repository holds a wider set built from every Assam paper that could be found, and the website built from it:
 
 - **[`dataset/`](dataset/)**: 194 MCQ papers from 77 exams and posts (2012–2026), with original PDFs, official keys, extracted text and one JSON file per paper. See [`dataset/README.md`](dataset/README.md)
-- **[`dataset/assam_pyq_all_questions.csv`](dataset/assam_pyq_all_questions.csv)** and **[`dataset/assam_pyq.sqlite`](dataset/assam_pyq.sqlite)**: every question in one table, with subject → topic → subtopic → sub-subtopic, question-format flags, complexity, and importance and depth scores
-- **[`dashboard/`](dashboard/)**: interactive analysis of what is asked most and how deeply, with deep dives into History, Geography and Polity. Live at **[https://pyq.axomrank.com/dashboard](https://pyq.axomrank.com/dashboard/)**, or run locally with `python -m http.server -d dashboard`
-- **[`practice/`](practice/)**: a mobile-friendly site to attempt any paper, live at [https://pyq.axomrank.com/practice](https://pyq.axomrank.com/practice/)
-- **[`pipeline/`](pipeline/)**: the scripts that built the dataset, the classification and the dashboard data
+- **[`dataset/assam_pyq_all_questions.csv`](dataset/assam_pyq_all_questions.csv)** and **[`dataset/assam_pyq.sqlite`](dataset/assam_pyq.sqlite)**: every question in one table, with a five-level topic path (`subject > topic > subtopic > subsubtopic > microtopic`), question-format flags, complexity, and importance and depth scores
+- **[`site/`](site/)**: the whole of [pyq.axomrank.com](https://pyq.axomrank.com/), in AxomRank's brand (maroon and ivory, Rang Ghar wordmark, gold winged insignia):
+  - [`/practice`](https://pyq.axomrank.com/practice/): attempt any paper as a timed test, or practise by topic (592 topic sets)
+  - [`/book`](https://pyq.axomrank.com/book/): the question bank as a book, one chapter per subject, ordered by the topic tree, with answers and reasons. PDF volumes are release assets
+  - [`/download`](https://pyq.axomrank.com/download/): every original booklet and answer key, linked from this repository
+  - [`/dashboard`](https://pyq.axomrank.com/dashboard/): what is asked most and how deeply, with deep dives into History, Geography and Polity
+- **[`pipeline/`](pipeline/)**: the scripts that built the dataset, the taxonomy ([`pipeline/taxonomy/`](pipeline/taxonomy/README.md)), the book and the site. `pipeline/build_all.sh` rebuilds everything after the data
 
-Labels in the full dataset are machine-made (topic right about 70% of the time on a check) and about 80% of its text is OCR. Match-the-following questions are text, with options as pairs (`a-3, b-1, ...`); page images are kept only where text cannot carry the question. Where no official key was found, answers were written by Claude and are marked `ai_answer`. The curated 23-paper bank above remains the checked reference.
+Topic labels come from a curated tree with a closed vocabulary (`pipeline/taxonomy/tree/`), assigned by keyword rules and checked by `pipeline/taxonomy/check.py`. L1–L3 are always filled. L4 and L5 are filled where the tree has a finer level, and say `General` when no rule matched. About 80% of the wider set's text is OCR. Match-the-following questions are text, with options as pairs (`a-3, b-1, ...`); page images are kept only where text cannot carry the question. Where no official key was found, answers were written by Claude and are marked `ai_answer`. The curated 23-paper bank above remains the checked reference.
 
 ## Quick start
 
