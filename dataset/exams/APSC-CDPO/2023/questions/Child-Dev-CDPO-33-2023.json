@@ -634,11 +634,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "match_unverified"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-CDPO-2023-Child-Dev-CDPO-33-2023/q022.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -1631,10 +1629,10 @@
   "subject": "",
   "topic": "",
   "subtopic": "",
-  "flags": [],
-  "images": [
-   "images/APSC-CDPO-2023-Child-Dev-CDPO-33-2023/q056.webp"
+  "flags": [
+   "reocr"
   ],
+  "images": [],
   "in_site": true
  },
  {
@@ -2545,7 +2543,7 @@
   "context": null,
   "question": "Gross motor skills refer to the child's ability to",
   "options": {
-   "A": "use a spoon to feed himself/ herself",
+   "A": "use a spoon to feed himself/herself",
    "B": "use large muscles of the body",
    "C": "turn pages in a picture book",
    "D": "interact positively with his/her peers"
@@ -2561,10 +2559,10 @@
   "subject": "",
   "topic": "",
   "subtopic": "",
-  "flags": [],
-  "images": [
-   "images/APSC-CDPO-2023-Child-Dev-CDPO-33-2023/q088.webp"
+  "flags": [
+   "reocr"
   ],
+  "images": [],
   "in_site": true
  },
  {

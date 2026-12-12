@@ -404,11 +404,11 @@
   "paper": "BTR-Graduate-Teacher",
   "q_no": 14,
   "context": null,
-  "question": "What is the primary river that Bogamati is centered around? GA RK ED aIL N",
+  "question": "What is the primary river that Bogamati is centered around?",
   "options": {
    "A": "Brahmaputra",
-   "B": "Dhansiri EFRR $",
-   "C": "Barak ORT",
+   "B": "Dhansiri",
+   "C": "Barak",
    "D": "Teesta"
   },
   "answer": "A",
@@ -423,11 +423,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "symbols"
+   "reocr"
   ],
-  "images": [
-   "images/TET-cum-Recruitment-2024-BTR-Graduate-Teacher/q014.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -1385,10 +1383,10 @@
   "context": null,
   "question": "What is the primary focus of the Auniati Satra's collections?",
   "options": {
-   "A": "Musical instruments H 1KH",
-   "B": "Ancient artifacts and Assamese handicrafts M R 3R 3R ICY DE K M",
-   "C": "Religious texts $",
-   "D": "Historical documents K B-"
+   "A": "Musical instruments",
+   "B": "Ancient artifacts and Assamese handicrafts",
+   "C": "Religious texts",
+   "D": "Historical documents"
   },
   "answer": "B",
   "answer_text": null,
@@ -1402,11 +1400,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "symbols"
+   "reocr"
   ],
-  "images": [
-   "images/TET-cum-Recruitment-2024-BTR-Graduate-Teacher/q053.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -3650,10 +3646,10 @@
   "context": null,
   "question": "Education system of Pakistan is inspired by whom?",
   "options": {
-   "A": "US $3.",
-   "B": "Russia 4 $$\\\\a2$",
-   "C": "UK $}$",
-   "D": "South Korea 9 *****"
+   "A": "US",
+   "B": "Russia",
+   "C": "UK",
+   "D": "South Korea"
   },
   "answer": "C",
   "answer_text": null,
@@ -3667,11 +3663,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "symbols"
+   "reocr"
   ],
-  "images": [
-   "images/TET-cum-Recruitment-2024-BTR-Graduate-Teacher/q140.webp"
-  ],
+  "images": [],
   "in_site": true
  }
 ]

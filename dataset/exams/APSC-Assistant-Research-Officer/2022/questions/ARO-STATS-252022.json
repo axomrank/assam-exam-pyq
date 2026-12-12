@@ -540,7 +540,7 @@
   "paper": "ARO-STATS-252022",
   "q_no": 19,
   "context": null,
-  "question": "If for a distribution, the coefficient of kurtosis Y2 <0, then the frequency curve is",
+  "question": "If for a distribution, the coefficient of kurtosis γ2 < 0, then the frequency curve is",
   "options": {
    "A": "platykurtic",
    "B": "mesokurtic",
@@ -559,11 +559,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "match_unverified"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-Assistant-Research-Officer-2022-ARO-STATS-252022/q019.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -914,11 +912,10 @@
   "subtopic": "",
   "match": true,
   "flags": [
-   "symbols"
+   "symbols",
+   "image_dropped_checked"
   ],
-  "images": [
-   "images/APSC-Assistant-Research-Officer-2022-ARO-STATS-252022/q031.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -1668,11 +1665,10 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "symbols"
+   "symbols",
+   "image_dropped_checked"
   ],
-  "images": [
-   "images/APSC-Assistant-Research-Officer-2022-ARO-STATS-252022/q057.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -2602,11 +2598,11 @@
   "paper": "ARO-STATS-252022",
   "q_no": 89,
   "context": null,
-  "question": "If population variance of an infinite population is σ2 and a sample of 25 items is selected from this population, then the standard error of the sample mean is",
+  "question": "If population variance of an infinite population is σ² and a sample of 25 items is selected from this population, then the standard error of the sample mean is",
   "options": {
-   "A": "",
-   "B": "6150",
-   "C": "σ 25",
+   "A": "σ²/25",
+   "B": "σ/5",
+   "C": "σ/25",
    "D": "σ"
   },
   "answer": "C",
@@ -2621,11 +2617,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-Assistant-Research-Officer-2022-ARO-STATS-252022/q089.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {

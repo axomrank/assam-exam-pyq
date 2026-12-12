@@ -332,10 +332,10 @@
    "C": "187",
    "D": "173"
   },
-  "answer": null,
+  "answer": "C",
   "answer_text": null,
   "answer_note": null,
-  "answer_source": null,
+  "answer_source": "ai_answer",
   "has_visual": false,
   "text_source": "pdf_text",
   "page": 13,
@@ -680,10 +680,10 @@
    "C": "It is okay if he takes time to calculate, it is better to provide him with distributed practice, and portable chart containing addition and multiplication tables to help him recall the facts by viewing and using the chart regularly",
    "D": "It is a technology-driven era, it is okay if the child is unable to remember basic arithmetic facts, it is better to provide access to electronic calculators"
   },
-  "answer": null,
+  "answer": "C",
   "answer_text": null,
   "answer_note": null,
-  "answer_source": null,
+  "answer_source": "ai_answer",
   "has_visual": false,
   "text_source": "pdf_text",
   "page": 19,
@@ -1878,10 +1878,10 @@
    "C": "72",
    "D": "36"
   },
-  "answer": null,
+  "answer": "A",
   "answer_text": null,
   "answer_note": null,
-  "answer_source": null,
+  "answer_source": "ai_answer",
   "has_visual": false,
   "text_source": "pdf_text",
   "page": 36,
@@ -2654,7 +2654,7 @@
   "paper": "Paper-I",
   "q_no": 92,
   "context": "Direction : Each of the questions (Question Nos. 92 to 96) is based on the passage given below.\nThe questions are to be answered on the basis of what is stated or implied in the passage. Choose\nthe most appropriate response that accurately and completely answers the question.\nUnbound by human owners and the constraints of ‘petdom’, they live the doggiest of dog lives :\nthey sleep when they want, mingle with friends they choose, pee when the urge hits, and eat when\nhungry—as long as food can be found. Wandering the streets of Chennai in Southern India, we saw\nthem dozing alone or in company on pavements, seeking shelter from the heat under a van,\nwatching children playing on the beach, or being cared for by local residents. Part of Indian street\nlife, these free-living dogs stand in stark contrast to the culture of pet ownership found in the West.\nNot only do they defy the image of the out-of-control and marauding canine stalking the\nsensationalist articles of 19th century newspapers in Western Europe and North America, they ask\nus to question our sanitized cities and stewardship of a world with nature at so much risk.\nIndia’s robust street dogs also challenge the supposed superiority of pedigree that dominates dog\nbreeding today. One of us recently adopted a street dog from Romania. Bell Kanmani was brought\nto the United Kingdom by one of the many charities picking up street dogs there and finding them\nnew homes abroad. While walking her in the UK, Bell Kanmani’s human is regularly confronted\nwith the question, “What breed is your dog?” The response that she is just a ‘dog’ only serves to\nprompt further speculation about what mix of breeds she might be : everything from a collie to a\nJack Russell. Having grown up in India, Kanmani’s human finds strange, and rather disturbing,\nthis idea of dogs as necessarily belonging to a particular breed or mixture of breeds. She is familiar\nwith dogs who have lineages free of any human breeding, not necessarily belonging to humans or\ndoing what humans command them to. These unowned and breed-free dogs are now often known\nas street or village dogs, or—our preferred term—free-living dogs.\nToo often in the West, dogs are seen through the prism of pedigree, and connected to their owner\nvia collars and leashes. All too often, the realities of how dogs and humans live together in the\nGlobal South are overlooked. As a country with a significant street dog population, India is a good\nplace from which to explore how humans and canines share street life in cooperative ways that\nmove beyond images of free-living dogs as dangerous.\nExposing the reality is crucial given rising media calls for culling Indian street dogs, exposing them\nto rhetorical and actual violence. The condemnation of street dogs as risky and unwelcome is\nrooted in colonial attitudes, and overlooks complex and varied everyday interactions, often\npositive, between dogs and humans. Discussing their lived experience will help the dogs\nthemselves, and also help us reflect on how humankind can share the planet with all the other\ncreatures who live on it.",
-  "question": "How are Indian street dogs viewed by humans in India?",
+  "question": "Unbound by human owners and the constraints of 'petdom', they live the doggiest of dog lives : they sleep when they want, mingle with friends they choose, pee when the urge hits, and eat when hungry—as long as food can be found. Wandering the streets of Chennai in Southern India, we saw them dozing alone or in company on pavements, seeking shelter from the heat under a van, watching children playing on the beach, or being cared for by local residents. Part of Indian street life, these free-living dogs stand in stark contrast to the culture of pet ownership found in the West. Not only do they defy the image of the out-of-control and marauding canine stalking the sensationalist articles of 19th century newspapers in Western Europe and North America, they ask us to question our sanitized cities and stewardship of a world with nature at so much risk.\n\nIndia's robust street dogs also challenge the supposed superiority of pedigree that dominates dog breeding today. One of us recently adopted a street dog from Romania. Bell Kanmani was brought to the United Kingdom by one of the many charities picking up street dogs there and finding them new homes abroad. While walking her in the UK, Bell Kanmani's human is regularly confronted with the question, \"What breed is your dog?\" The response that she is just a 'dog' only serves to prompt further speculation about what mix of breeds she might be : everything from a collie to a Jack Russell. Having grown up in India, Kanmani's human finds strange, and rather disturbing, this idea of dogs as necessarily belonging to a particular breed or mixture of breeds. She is familiar with dogs who have lineages free of any human breeding, not necessarily belonging to humans or doing what humans command them to. These unowned and breed-free dogs are now often known as street or village dogs, or—our preferred term—free-living dogs.\n\n'Too often in the West, dogs are seen through the prism of pedigree, and connected to their owner via collars and leashes.' All too often, the realities of how dogs and humans live together in the Global South are overlooked. As a country with a significant street dog population, India is a good place from which to explore how humans and canines share street life in cooperative ways that move beyond images of free-living dogs as dangerous.\n\nExposing the reality is crucial given rising media calls for culling Indian street dogs, exposing them to rhetorical and actual violence. The condemnation of street dogs as risky and unwelcome is rooted in colonial attitudes, and overlooks complex and varied everyday interactions, often positive, between dogs and humans. Discussing their lived experience will help the dogs themselves, and also help us reflect on how humankind can share the planet with all the other creatures who live on it.\nHow are Indian street dogs viewed by humans in India?",
   "options": {
    "A": "Indians prefer owning pedigree dogs, but they tolerate street dogs",
    "B": "Indians are very curious about what mix of breeds could a street dog be",
@@ -2672,11 +2672,11 @@
   "subject": "",
   "topic": "",
   "subtopic": "",
-  "flags": [],
-  "images": [
-   "images/TET-cum-Recruitment-2025-Paper-I/q092.webp",
-   "images/TET-cum-Recruitment-2025-Paper-I/q092-1.webp"
+  "flags": [
+   "possibly_merged",
+   "reocr"
   ],
+  "images": [],
   "in_site": true
  },
  {
@@ -2686,17 +2686,17 @@
   "paper": "Paper-I",
   "q_no": 93,
   "context": "Direction : Each of the questions (Question Nos. 92 to 96) is based on the passage given below.\nThe questions are to be answered on the basis of what is stated or implied in the passage. Choose\nthe most appropriate response that accurately and completely answers the question.\nUnbound by human owners and the constraints of ‘petdom’, they live the doggiest of dog lives :\nthey sleep when they want, mingle with friends they choose, pee when the urge hits, and eat when\nhungry—as long as food can be found. Wandering the streets of Chennai in Southern India, we saw\nthem dozing alone or in company on pavements, seeking shelter from the heat under a van,\nwatching children playing on the beach, or being cared for by local residents. Part of Indian street\nlife, these free-living dogs stand in stark contrast to the culture of pet ownership found in the West.\nNot only do they defy the image of the out-of-control and marauding canine stalking the\nsensationalist articles of 19th century newspapers in Western Europe and North America, they ask\nus to question our sanitized cities and stewardship of a world with nature at so much risk.\nIndia’s robust street dogs also challenge the supposed superiority of pedigree that dominates dog\nbreeding today. One of us recently adopted a street dog from Romania. Bell Kanmani was brought\nto the United Kingdom by one of the many charities picking up street dogs there and finding them\nnew homes abroad. While walking her in the UK, Bell Kanmani’s human is regularly confronted\nwith the question, “What breed is your dog?” The response that she is just a ‘dog’ only serves to\nprompt further speculation about what mix of breeds she might be : everything from a collie to a\nJack Russell. Having grown up in India, Kanmani’s human finds strange, and rather disturbing,\nthis idea of dogs as necessarily belonging to a particular breed or mixture of breeds. She is familiar\nwith dogs who have lineages free of any human breeding, not necessarily belonging to humans or\ndoing what humans command them to. These unowned and breed-free dogs are now often known\nas street or village dogs, or—our preferred term—free-living dogs.\nToo often in the West, dogs are seen through the prism of pedigree, and connected to their owner\nvia collars and leashes. All too often, the realities of how dogs and humans live together in the\nGlobal South are overlooked. As a country with a significant street dog population, India is a good\nplace from which to explore how humans and canines share street life in cooperative ways that\nmove beyond images of free-living dogs as dangerous.\nExposing the reality is crucial given rising media calls for culling Indian street dogs, exposing them\nto rhetorical and actual violence. The condemnation of street dogs as risky and unwelcome is\nrooted in colonial attitudes, and overlooks complex and varied everyday interactions, often\npositive, between dogs and humans. Discussing their lived experience will help the dogs\nthemselves, and also help us reflect on how humankind can share the planet with all the other\ncreatures who live on it.",
-  "question": "How is the perception of a dog of indeterminate breed different in India from in the West?",
+  "question": "Unbound by human owners and the constraints of 'petdom', they live the doggiest of dog lives : they sleep when they want, mingle with friends they choose, pee when the urge hits, and eat when hungry—as long as food can be found. Wandering the streets of Chennai in Southern India, we saw them dozing alone or in company on pavements, seeking shelter from the heat under a van, watching children playing on the beach, or being cared for by local residents. Part of Indian street life, these free-living dogs stand in stark contrast to the culture of pet ownership found in the West. Not only do they defy the image of the out-of-control and marauding canine stalking the sensationalist articles of 19th century newspapers in Western Europe and North America, they ask us to question our sanitized cities and stewardship of a world with nature at so much risk.\n\nIndia's robust street dogs also challenge the supposed superiority of pedigree that dominates dog breeding today. One of us recently adopted a street dog from Romania. Bell Kanmani was brought to the United Kingdom by one of the many charities picking up street dogs there and finding them new homes abroad. While walking her in the UK, Bell Kanmani's human is regularly confronted with the question, \"What breed is your dog?\" The response that she is just a 'dog' only serves to prompt further speculation about what mix of breeds she might be : everything from a collie to a Jack Russell. Having grown up in India, Kanmani's human finds strange, and rather disturbing, this idea of dogs as necessarily belonging to a particular breed or mixture of breeds. She is familiar with dogs who have lineages free of any human breeding, not necessarily belonging to humans or doing what humans command them to. These unowned and breed-free dogs are now often known as street or village dogs, or—our preferred term—free-living dogs.\n\n'Too often in the West, dogs are seen through the prism of pedigree, and connected to their owner via collars and leashes.' All too often, the realities of how dogs and humans live together in the Global South are overlooked. As a country with a significant street dog population, India is a good place from which to explore how humans and canines share street life in cooperative ways that move beyond images of free-living dogs as dangerous.\n\nExposing the reality is crucial given rising media calls for culling Indian street dogs, exposing them to rhetorical and actual violence. The condemnation of street dogs as risky and unwelcome is rooted in colonial attitudes, and overlooks complex and varied everyday interactions, often positive, between dogs and humans. Discussing their lived experience will help the dogs themselves, and also help us reflect on how humankind can share the planet with all the other creatures who live on it.\nHow is the perception of a dog of indeterminate breed different in India from in the West?",
   "options": {
    "A": "In the West, it evokes curiosity, while in India, it does not hold any importance",
    "B": "While Westerners cull such dogs, Indians prefer coexisting with them",
    "C": "Both Indians and Westerners acknowledge the inferiority of street dogs",
    "D": "None of these"
   },
-  "answer": null,
+  "answer": "A",
   "answer_text": null,
   "answer_note": null,
-  "answer_source": null,
+  "answer_source": "ai_answer",
   "has_visual": true,
   "text_source": "pdf_text",
   "page": 52,
@@ -2704,11 +2704,11 @@
   "subject": "",
   "topic": "",
   "subtopic": "",
-  "flags": [],
-  "images": [
-   "images/TET-cum-Recruitment-2025-Paper-I/q093.webp",
-   "images/TET-cum-Recruitment-2025-Paper-I/q093-1.webp"
+  "flags": [
+   "possibly_merged",
+   "reocr"
   ],
+  "images": [],
   "in_site": true
  },
  {
@@ -2718,17 +2718,17 @@
   "paper": "Paper-I",
   "q_no": 94,
   "context": "Direction : Each of the questions (Question Nos. 92 to 96) is based on the passage given below.\nThe questions are to be answered on the basis of what is stated or implied in the passage. Choose\nthe most appropriate response that accurately and completely answers the question.\nUnbound by human owners and the constraints of ‘petdom’, they live the doggiest of dog lives :\nthey sleep when they want, mingle with friends they choose, pee when the urge hits, and eat when\nhungry—as long as food can be found. Wandering the streets of Chennai in Southern India, we saw\nthem dozing alone or in company on pavements, seeking shelter from the heat under a van,\nwatching children playing on the beach, or being cared for by local residents. Part of Indian street\nlife, these free-living dogs stand in stark contrast to the culture of pet ownership found in the West.\nNot only do they defy the image of the out-of-control and marauding canine stalking the\nsensationalist articles of 19th century newspapers in Western Europe and North America, they ask\nus to question our sanitized cities and stewardship of a world with nature at so much risk.\nIndia’s robust street dogs also challenge the supposed superiority of pedigree that dominates dog\nbreeding today. One of us recently adopted a street dog from Romania. Bell Kanmani was brought\nto the United Kingdom by one of the many charities picking up street dogs there and finding them\nnew homes abroad. While walking her in the UK, Bell Kanmani’s human is regularly confronted\nwith the question, “What breed is your dog?” The response that she is just a ‘dog’ only serves to\nprompt further speculation about what mix of breeds she might be : everything from a collie to a\nJack Russell. Having grown up in India, Kanmani’s human finds strange, and rather disturbing,\nthis idea of dogs as necessarily belonging to a particular breed or mixture of breeds. She is familiar\nwith dogs who have lineages free of any human breeding, not necessarily belonging to humans or\ndoing what humans command them to. These unowned and breed-free dogs are now often known\nas street or village dogs, or—our preferred term—free-living dogs.\nToo often in the West, dogs are seen through the prism of pedigree, and connected to their owner\nvia collars and leashes. All too often, the realities of how dogs and humans live together in the\nGlobal South are overlooked. As a country with a significant street dog population, India is a good\nplace from which to explore how humans and canines share street life in cooperative ways that\nmove beyond images of free-living dogs as dangerous.\nExposing the reality is crucial given rising media calls for culling Indian street dogs, exposing them\nto rhetorical and actual violence. The condemnation of street dogs as risky and unwelcome is\nrooted in colonial attitudes, and overlooks complex and varied everyday interactions, often\npositive, between dogs and humans. Discussing their lived experience will help the dogs\nthemselves, and also help us reflect on how humankind can share the planet with all the other\ncreatures who live on it.",
-  "question": "Which of the following most accurately describes what the underlined sentence means in the\ncontext of the passage?",
+  "question": "Unbound by human owners and the constraints of 'petdom', they live the doggiest of dog lives : they sleep when they want, mingle with friends they choose, pee when the urge hits, and eat when hungry—as long as food can be found. Wandering the streets of Chennai in Southern India, we saw them dozing alone or in company on pavements, seeking shelter from the heat under a van, watching children playing on the beach, or being cared for by local residents. Part of Indian street life, these free-living dogs stand in stark contrast to the culture of pet ownership found in the West. Not only do they defy the image of the out-of-control and marauding canine stalking the sensationalist articles of 19th century newspapers in Western Europe and North America, they ask us to question our sanitized cities and stewardship of a world with nature at so much risk.\n\nIndia's robust street dogs also challenge the supposed superiority of pedigree that dominates dog breeding today. One of us recently adopted a street dog from Romania. Bell Kanmani was brought to the United Kingdom by one of the many charities picking up street dogs there and finding them new homes abroad. While walking her in the UK, Bell Kanmani's human is regularly confronted with the question, \"What breed is your dog?\" The response that she is just a 'dog' only serves to prompt further speculation about what mix of breeds she might be : everything from a collie to a Jack Russell. Having grown up in India, Kanmani's human finds strange, and rather disturbing, this idea of dogs as necessarily belonging to a particular breed or mixture of breeds. She is familiar with dogs who have lineages free of any human breeding, not necessarily belonging to humans or doing what humans command them to. These unowned and breed-free dogs are now often known as street or village dogs, or—our preferred term—free-living dogs.\n\n'Too often in the West, dogs are seen through the prism of pedigree, and connected to their owner via collars and leashes.' All too often, the realities of how dogs and humans live together in the Global South are overlooked. As a country with a significant street dog population, India is a good place from which to explore how humans and canines share street life in cooperative ways that move beyond images of free-living dogs as dangerous.\n\nExposing the reality is crucial given rising media calls for culling Indian street dogs, exposing them to rhetorical and actual violence. The condemnation of street dogs as risky and unwelcome is rooted in colonial attitudes, and overlooks complex and varied everyday interactions, often positive, between dogs and humans. Discussing their lived experience will help the dogs themselves, and also help us reflect on how humankind can share the planet with all the other creatures who live on it.\nWhich of the following most accurately describes what the underlined sentence means in the context of the passage?",
   "options": {
    "A": "In the West, dog owners are more affectionate towards their dogs than dog owners in India",
    "B": "In the West, dog owners are more possessive of their dogs than dog owners in India",
    "C": "In the West, dog owners use high-tech dog-care accessories to track their pets",
    "D": "Dog owners in the West care more about the pedigree of their dogs than about a genuine connection"
   },
-  "answer": null,
+  "answer": "D",
   "answer_text": null,
   "answer_note": null,
-  "answer_source": null,
+  "answer_source": "ai_answer",
   "has_visual": true,
   "text_source": "pdf_text",
   "page": 52,
@@ -2737,12 +2737,10 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "layout"
+   "possibly_merged",
+   "reocr"
   ],
-  "images": [
-   "images/TET-cum-Recruitment-2025-Paper-I/q094.webp",
-   "images/TET-cum-Recruitment-2025-Paper-I/q094-1.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -2752,7 +2750,7 @@
   "paper": "Paper-I",
   "q_no": 95,
   "context": "Direction : Each of the questions (Question Nos. 92 to 96) is based on the passage given below.\nThe questions are to be answered on the basis of what is stated or implied in the passage. Choose\nthe most appropriate response that accurately and completely answers the question.\nUnbound by human owners and the constraints of ‘petdom’, they live the doggiest of dog lives :\nthey sleep when they want, mingle with friends they choose, pee when the urge hits, and eat when\nhungry—as long as food can be found. Wandering the streets of Chennai in Southern India, we saw\nthem dozing alone or in company on pavements, seeking shelter from the heat under a van,\nwatching children playing on the beach, or being cared for by local residents. Part of Indian street\nlife, these free-living dogs stand in stark contrast to the culture of pet ownership found in the West.\nNot only do they defy the image of the out-of-control and marauding canine stalking the\nsensationalist articles of 19th century newspapers in Western Europe and North America, they ask\nus to question our sanitized cities and stewardship of a world with nature at so much risk.\nIndia’s robust street dogs also challenge the supposed superiority of pedigree that dominates dog\nbreeding today. One of us recently adopted a street dog from Romania. Bell Kanmani was brought\nto the United Kingdom by one of the many charities picking up street dogs there and finding them\nnew homes abroad. While walking her in the UK, Bell Kanmani’s human is regularly confronted\nwith the question, “What breed is your dog?” The response that she is just a ‘dog’ only serves to\nprompt further speculation about what mix of breeds she might be : everything from a collie to a\nJack Russell. Having grown up in India, Kanmani’s human finds strange, and rather disturbing,\nthis idea of dogs as necessarily belonging to a particular breed or mixture of breeds. She is familiar\nwith dogs who have lineages free of any human breeding, not necessarily belonging to humans or\ndoing what humans command them to. These unowned and breed-free dogs are now often known\nas street or village dogs, or—our preferred term—free-living dogs.\nToo often in the West, dogs are seen through the prism of pedigree, and connected to their owner\nvia collars and leashes. All too often, the realities of how dogs and humans live together in the\nGlobal South are overlooked. As a country with a significant street dog population, India is a good\nplace from which to explore how humans and canines share street life in cooperative ways that\nmove beyond images of free-living dogs as dangerous.\nExposing the reality is crucial given rising media calls for culling Indian street dogs, exposing them\nto rhetorical and actual violence. The condemnation of street dogs as risky and unwelcome is\nrooted in colonial attitudes, and overlooks complex and varied everyday interactions, often\npositive, between dogs and humans. Discussing their lived experience will help the dogs\nthemselves, and also help us reflect on how humankind can share the planet with all the other\ncreatures who live on it.",
-  "question": "Which of the following best describes the tone used by the author?",
+  "question": "Unbound by human owners and the constraints of 'petdom', they live the doggiest of dog lives : they sleep when they want, mingle with friends they choose, pee when the urge hits, and eat when hungry—as long as food can be found. Wandering the streets of Chennai in Southern India, we saw them dozing alone or in company on pavements, seeking shelter from the heat under a van, watching children playing on the beach, or being cared for by local residents. Part of Indian street life, these free-living dogs stand in stark contrast to the culture of pet ownership found in the West. Not only do they defy the image of the out-of-control and marauding canine stalking the sensationalist articles of 19th century newspapers in Western Europe and North America, they ask us to question our sanitized cities and stewardship of a world with nature at so much risk.\n\nIndia's robust street dogs also challenge the supposed superiority of pedigree that dominates dog breeding today. One of us recently adopted a street dog from Romania. Bell Kanmani was brought to the United Kingdom by one of the many charities picking up street dogs there and finding them new homes abroad. While walking her in the UK, Bell Kanmani's human is regularly confronted with the question, \"What breed is your dog?\" The response that she is just a 'dog' only serves to prompt further speculation about what mix of breeds she might be : everything from a collie to a Jack Russell. Having grown up in India, Kanmani's human finds strange, and rather disturbing, this idea of dogs as necessarily belonging to a particular breed or mixture of breeds. She is familiar with dogs who have lineages free of any human breeding, not necessarily belonging to humans or doing what humans command them to. These unowned and breed-free dogs are now often known as street or village dogs, or—our preferred term—free-living dogs.\n\n'Too often in the West, dogs are seen through the prism of pedigree, and connected to their owner via collars and leashes.' All too often, the realities of how dogs and humans live together in the Global South are overlooked. As a country with a significant street dog population, India is a good place from which to explore how humans and canines share street life in cooperative ways that move beyond images of free-living dogs as dangerous.\n\nExposing the reality is crucial given rising media calls for culling Indian street dogs, exposing them to rhetorical and actual violence. The condemnation of street dogs as risky and unwelcome is rooted in colonial attitudes, and overlooks complex and varied everyday interactions, often positive, between dogs and humans. Discussing their lived experience will help the dogs themselves, and also help us reflect on how humankind can share the planet with all the other creatures who live on it.\nWhich of the following best describes the tone used by the author?",
   "options": {
    "A": "Informative and analytical",
    "B": "Indifferent and detached",
@@ -2770,11 +2768,11 @@
   "subject": "",
   "topic": "",
   "subtopic": "",
-  "flags": [],
-  "images": [
-   "images/TET-cum-Recruitment-2025-Paper-I/q095.webp",
-   "images/TET-cum-Recruitment-2025-Paper-I/q095-1.webp"
+  "flags": [
+   "possibly_merged",
+   "reocr"
   ],
+  "images": [],
   "in_site": true
  },
  {
@@ -2784,12 +2782,12 @@
   "paper": "Paper-I",
   "q_no": 96,
   "context": "Direction : Each of the questions (Question Nos. 92 to 96) is based on the passage given below.\nThe questions are to be answered on the basis of what is stated or implied in the passage. Choose\nthe most appropriate response that accurately and completely answers the question.\nUnbound by human owners and the constraints of ‘petdom’, they live the doggiest of dog lives :\nthey sleep when they want, mingle with friends they choose, pee when the urge hits, and eat when\nhungry—as long as food can be found. Wandering the streets of Chennai in Southern India, we saw\nthem dozing alone or in company on pavements, seeking shelter from the heat under a van,\nwatching children playing on the beach, or being cared for by local residents. Part of Indian street\nlife, these free-living dogs stand in stark contrast to the culture of pet ownership found in the West.\nNot only do they defy the image of the out-of-control and marauding canine stalking the\nsensationalist articles of 19th century newspapers in Western Europe and North America, they ask\nus to question our sanitized cities and stewardship of a world with nature at so much risk.\nIndia’s robust street dogs also challenge the supposed superiority of pedigree that dominates dog\nbreeding today. One of us recently adopted a street dog from Romania. Bell Kanmani was brought\nto the United Kingdom by one of the many charities picking up street dogs there and finding them\nnew homes abroad. While walking her in the UK, Bell Kanmani’s human is regularly confronted\nwith the question, “What breed is your dog?” The response that she is just a ‘dog’ only serves to\nprompt further speculation about what mix of breeds she might be : everything from a collie to a\nJack Russell. Having grown up in India, Kanmani’s human finds strange, and rather disturbing,\nthis idea of dogs as necessarily belonging to a particular breed or mixture of breeds. She is familiar\nwith dogs who have lineages free of any human breeding, not necessarily belonging to humans or\ndoing what humans command them to. These unowned and breed-free dogs are now often known\nas street or village dogs, or—our preferred term—free-living dogs.\nToo often in the West, dogs are seen through the prism of pedigree, and connected to their owner\nvia collars and leashes. All too often, the realities of how dogs and humans live together in the\nGlobal South are overlooked. As a country with a significant street dog population, India is a good\nplace from which to explore how humans and canines share street life in cooperative ways that\nmove beyond images of free-living dogs as dangerous.\nExposing the reality is crucial given rising media calls for culling Indian street dogs, exposing them\nto rhetorical and actual violence. The condemnation of street dogs as risky and unwelcome is\nrooted in colonial attitudes, and overlooks complex and varied everyday interactions, often\npositive, between dogs and humans. Discussing their lived experience will help the dogs\nthemselves, and also help us reflect on how humankind can share the planet with all the other\ncreatures who live on it.",
-  "question": "Which of the following words from the passage means ‘descent’?",
+  "question": "Unbound by human owners and the constraints of 'petdom', they live the doggiest of dog lives : they sleep when they want, mingle with friends they choose, pee when the urge hits, and eat when hungry—as long as food can be found. Wandering the streets of Chennai in Southern India, we saw them dozing alone or in company on pavements, seeking shelter from the heat under a van, watching children playing on the beach, or being cared for by local residents. Part of Indian street life, these free-living dogs stand in stark contrast to the culture of pet ownership found in the West. Not only do they defy the image of the out-of-control and marauding canine stalking the sensationalist articles of 19th century newspapers in Western Europe and North America, they ask us to question our sanitized cities and stewardship of a world with nature at so much risk.\n\nIndia's robust street dogs also challenge the supposed superiority of pedigree that dominates dog breeding today. One of us recently adopted a street dog from Romania. Bell Kanmani was brought to the United Kingdom by one of the many charities picking up street dogs there and finding them new homes abroad. While walking her in the UK, Bell Kanmani's human is regularly confronted with the question, \"What breed is your dog?\" The response that she is just a 'dog' only serves to prompt further speculation about what mix of breeds she might be : everything from a collie to a Jack Russell. Having grown up in India, Kanmani's human finds strange, and rather disturbing, this idea of dogs as necessarily belonging to a particular breed or mixture of breeds. She is familiar with dogs who have lineages free of any human breeding, not necessarily belonging to humans or doing what humans command them to. These unowned and breed-free dogs are now often known as street or village dogs, or—our preferred term—free-living dogs.\n\n'Too often in the West, dogs are seen through the prism of pedigree, and connected to their owner via collars and leashes.' All too often, the realities of how dogs and humans live together in the Global South are overlooked. As a country with a significant street dog population, India is a good place from which to explore how humans and canines share street life in cooperative ways that move beyond images of free-living dogs as dangerous.\n\nExposing the reality is crucial given rising media calls for culling Indian street dogs, exposing them to rhetorical and actual violence. The condemnation of street dogs as risky and unwelcome is rooted in colonial attitudes, and overlooks complex and varied everyday interactions, often positive, between dogs and humans. Discussing their lived experience will help the dogs themselves, and also help us reflect on how humankind can share the planet with all the other creatures who live on it.\nWhich of the following words from the passage means 'descent'?",
   "options": {
    "A": "Stewardship",
    "B": "Pedigree",
    "C": "Prompt",
-   "D": "Speculation www..com"
+   "D": "Speculation"
   },
   "answer": "B",
   "answer_text": null,
@@ -2803,12 +2801,10 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "layout"
+   "possibly_merged",
+   "reocr"
   ],
-  "images": [
-   "images/TET-cum-Recruitment-2025-Paper-I/q096.webp",
-   "images/TET-cum-Recruitment-2025-Paper-I/q096-1.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -4078,12 +4074,12 @@
   "paper": "Paper-I",
   "q_no": 140,
   "context": null,
-  "question": "“To uphold and protect the sovereignty, unity and integrity of India” is a provision made in\nwhich of the following?",
+  "question": "\"To uphold and protect the sovereignty, unity and integrity of India\" is a provision made in which of the following?",
   "options": {
    "A": "The Preamble of the Constitution",
    "B": "The Directive Principles of State Policy",
-   "C": "The Fundamental Rights GOVERNMENT OF OFFICE OF THE DIRECTOR OF SECONDARY EDUCATION, TCR - 2024 (Paper-I - Provisional Question Booklet Code (Set) - A Q.No. key Q.No. key Q.No. key 1 A 29 C 57 B 2 A 30 B 58 C 3 A 31 C 59 D 4 B 32 C 60 D 5 D 33 B 61 A 6 D 34 C 62 A 7 D 35 A 63 C 8 B 36 D 64 C 9 B 37 A 65 A 10 A 38 B 66 B 11 A 39 B 67 A 12 C 40 A 68 C 13 B 41 C 69 B 14 B 42 D 70 A 15 D 43 A 71 D 16 D 44 C 72 D 17 A 45 C 73 D 18 D 46 A 74 A 19 B 47 B 75 A 20 C 48 D 76 A 21 A 49 A 77 D 22 D 50 D 78 B 23 A 51 B 79 B 24 C 52 C 80 D 25 B 53 B 81 A 26 A 54 B 82 D 27 B 55 A 83 A 28 C 56 D 84 D",
-   "D": "The Fundamental Duties BDS25 ASSAM ASSAM KAHILIPARA, GUWAHATI-19 Answerkey) Q.No. key Q.No. key 85 A 113 D 86 D 114 C 87 A 115 B 88 D 116 A 89 D 117 C 90 C 118 C 91 D 119 D 92 C 120 A 93 A 121 D 94 D 122 C 95 A 123 D 96 B 124 C 97 C 125 D 98 A 126 B 99 D 127 A 100 A 128 B 101 D 129 A 102 D 130 B 103 C 131 D 104 D 132 B 105 A 133 B 106 B 134 A 107 B 135 B 108 C 136 A 109 D 137 A 110 C 138 A 111 D 139 B 112 A 140 D"
+   "C": "The Fundamental Rights",
+   "D": "The Fundamental Duties"
   },
   "answer": "D",
   "answer_text": null,
@@ -4097,14 +4093,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "possibly_merged"
+   "reocr"
   ],
-  "images": [
-   "images/TET-cum-Recruitment-2025-Paper-I/q140.webp",
-   "images/TET-cum-Recruitment-2025-Paper-I/q140-1.webp",
-   "images/TET-cum-Recruitment-2025-Paper-I/q140-2.webp",
-   "images/TET-cum-Recruitment-2025-Paper-I/q140-3.webp"
-  ],
+  "images": [],
   "in_site": true
  }
 ]

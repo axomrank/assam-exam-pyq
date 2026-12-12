@@ -1886,8 +1886,13 @@
   "paper": "Paper",
   "q_no": 74,
   "context": null,
-  "question": "Painting is silent poetry, and poetry is speaking picture. the (b) a c) an ) none of these B-8",
-  "options": {},
+  "question": "Painting is silent poetry, and poetry is '_''_' speaking picture.",
+  "options": {
+   "A": "the",
+   "B": "a",
+   "C": "an",
+   "D": "none of these"
+  },
   "answer": null,
   "answer_text": null,
   "answer_note": null,
@@ -1900,11 +1905,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete"
+   "reocr"
   ],
-  "images": [
-   "images/Secretariat-JAA-2018-Paper/q074.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -2696,12 +2699,17 @@
   "paper": "Paper",
   "q_no": 106,
   "context": null,
-  "question": "The Harappan civilization was non-Aryan because\n(a) it had an agricultural economy\n(b)it was urban.",
-  "options": {},
-  "answer": null,
+  "question": "The Harappan civilization was non-Aryan because",
+  "options": {
+   "A": "it had an agricultural economy",
+   "B": "it was urban",
+   "C": "it extended upto the Narmada valley",
+   "D": "it had a pictographic script"
+  },
+  "answer": "B",
   "answer_text": null,
   "answer_note": null,
-  "answer_source": null,
+  "answer_source": "ai_answer",
   "has_visual": false,
   "text_source": "ocr",
   "page": 11,
@@ -2710,11 +2718,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete"
+   "reocr"
   ],
-  "images": [
-   "images/Secretariat-JAA-2018-Paper/q106.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -5599,12 +5605,17 @@
   "paper": "Paper",
   "q_no": 236,
   "context": null,
-  "question": "(a) obscure/abstruse\n(b) abridge/condense",
-  "options": {},
-  "answer": null,
+  "question": "In each of the following questions four pairs of synonyms are given and marked a, b, c, d. One of the pairs may be wrong. Select the wrong pair.",
+  "options": {
+   "A": "obscure/abstruse",
+   "B": "abridge/condense",
+   "C": "ample/abundant",
+   "D": "enlarge/curtail"
+  },
+  "answer": "D",
   "answer_text": null,
   "answer_note": null,
-  "answer_source": null,
+  "answer_source": "ai_answer",
   "has_visual": false,
   "text_source": "ocr",
   "page": 26,
@@ -5613,11 +5624,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete"
+   "reocr"
   ],
-  "images": [
-   "images/Secretariat-JAA-2018-Paper/q236.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {

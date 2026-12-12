@@ -95,12 +95,12 @@
   "paper": "GS-GE-JE-PWD-10-2024",
   "q_no": 4,
   "context": null,
-  "question": "Match the following key initiatives/ launched by the Government of India with their respective objectives : Objective SVAMITVA i. Free LPG connections to women belonging to the Below Poverty Line (BPL) house-holds ii. A special micro-credit facility for providing affordable loans to street vendors\nc. SVANidhi iii. Record of Rights' to village household owners with the issuance of legal ownership cards through precise mapping iv. Ensuring energy security for farmers and increasing the share of installed capacity of electric power from non-fossil fuel sources to 40% by 2030\nChoose the correct answer from the options given below.",
+  "question": "Match the following key initiatives/schemes launched by the Government of India with their respective objectives :\nList-I (Schemes):\n  a. SVAMITVA\n  b. Ujjwala Yojana\n  c. SVANidhi\n  d. KUSUM\nList-II (Objective):\n  i. Free LPG connections to women belonging to the Below Poverty Line (BPL) households\n  ii. A special micro-credit facility for providing affordable loans to street vendors\n  iii. 'Record of Rights' to village household owners with the issuance of legal ownership cards through precise mapping\n  iv. Ensuring energy security for farmers and increasing the share of installed capacity of electric power from non-fossil fuel sources to 40% by 2030\nChoose the correct answer from the options given below.",
   "options": {
-   "A": "b-iv, c-iii, d-i",
-   "B": "b-i, c-ii, d-iv",
-   "C": "b-iii, c-i, d-iv",
-   "D": "b-iv, c-i, d-iii"
+   "A": "a-ii, b-iv, c-iii, d-i",
+   "B": "a-iii, b-i, c-ii, d-iv",
+   "C": "a-ii, b-iii, c-i, d-iv",
+   "D": "a-ii, b-iv, c-i, d-iii"
   },
   "answer": "A",
   "answer_text": null,
@@ -114,11 +114,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "match_unverified"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-JE-PWD-Mechanical-2024-GS-GE-JE-PWD-10-2024/q004.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {

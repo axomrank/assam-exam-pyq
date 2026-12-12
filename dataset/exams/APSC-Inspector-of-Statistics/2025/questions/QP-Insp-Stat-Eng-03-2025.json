@@ -6,12 +6,12 @@
   "paper": "QP-Insp-Stat-Eng-03-2025",
   "q_no": 1,
   "context": null,
-  "question": "Write an essay on any one of the following topics : 30",
+  "question": "Write an essay on any one of the following topics :",
   "options": {
    "A": "The role of Skill India Mission in bridging the education and employability gap",
-   "B": "w n i public health priority",
-   "C": "3) Assam's economic growth : Tourism as the game changer",
-   "D": "p) Risk of cyber bullying in social media"
+   "B": "Mental health in India : A neglected public health priority",
+   "C": "Assam's economic growth : Tourism as the game changer",
+   "D": "Risk of cyber bullying in social media"
   },
   "answer": null,
   "answer_text": null,
@@ -25,11 +25,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "low_confidence"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-Inspector-of-Statistics-2025-QP-Insp-Stat-Eng-03-2025/q001.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -58,6 +56,7 @@
   "topic": "",
   "subtopic": "",
   "flags": [
+   "image_dropped_checked",
    "possibly_merged",
    "symbols"
   ],
@@ -92,6 +91,7 @@
   "topic": "",
   "subtopic": "",
   "flags": [
+   "image_dropped_checked",
    "possibly_merged",
    "symbols"
   ],

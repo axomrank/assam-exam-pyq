@@ -335,12 +335,12 @@
   "paper": "GS-I",
   "q_no": 12,
   "context": null,
-  "question": "Consider the following statements regarding the Delimitation Commission of India :\n(i) The Delimitation Commission is appointed by the President of India and works in collaboration with the Election Commission of India.\n(ii) Article 82 of the Constitution of India states that the Parliament is required by law to enact a Delimitation Act following each Census.\n(iii) The first delimitation exercise in post-independent India was held in 1952 as per the 1951 Census.\n(iv) The present delimitation of parliamentary constituencies has been done on the basis of the 2001 Census figures under the provision of the Delimitation Act, 2002.\nSelect the correct t statement/ statements using the codes given below.\n(A) (i) only",
+  "question": "Consider the following statements regarding the Delimitation Commission of India :\n(i) The Delimitation Commission is appointed by the President of India and works in collaboration with the Election Commission of India.\n(ii) Article 82 of the Constitution of India states that the Parliament is required by law to enact a Delimitation Act following each Census.\n(iii) The first delimitation exercise in post-independent India was held in 1952 as per the 1951 Census.\n(iv) The present delimitation of parliamentary constituencies has been done on the basis of the 2001 Census figures under the provision of the Delimitation Act, 2002.\nSelect the correct statement/ statements using the codes given below.",
   "options": {
-   "A": "and (ii) only",
-   "B": ",ii) and iii) only",
-   "C": "i) (ii),(iii) and (iv)",
-   "D": "*"
+   "A": "(i) only",
+   "B": "(i) and (ii) only",
+   "C": "(i), (ii) and (iii) only",
+   "D": "(i), (ii), (iii) and (iv)"
   },
   "answer": "D",
   "answer_text": null,
@@ -353,10 +353,10 @@
   "subject": "Polity",
   "topic": "Governance & Institutions",
   "subtopic": "Delimitation Commission",
-  "flags": [],
-  "images": [
-   "images/APSC-CCE-Prelims-2023-GS-I/q012.webp"
+  "flags": [
+   "reocr"
   ],
+  "images": [],
   "in_site": true
  },
  {

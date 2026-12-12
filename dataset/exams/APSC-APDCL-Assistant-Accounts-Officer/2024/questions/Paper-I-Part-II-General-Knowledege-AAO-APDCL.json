@@ -1244,7 +1244,7 @@
   "options": {
    "A": "1 and 2 are correct",
    "B": "Only 2 is correct",
-   "C": "2 and 3 are correct bhe\"T",
+   "C": "2 and 3 are correct",
    "D": "1, 2 and 4 are correct"
   },
   "answer": "B",
@@ -1259,11 +1259,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "low_confidence"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-APDCL-Assistant-Accounts-Officer-2024-Paper-I-Part-II-General-Knowledege-AAO-APDCL/q043.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {

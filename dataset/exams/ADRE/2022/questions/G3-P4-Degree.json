@@ -2885,7 +2885,7 @@
   "paper": "G3-P4-Degree",
   "q_no": 98,
   "context": null,
-  "question": "Choose the option which will best replace the underlined words in the\nsentence to make it correct :\n“She done it to quick so it came out looking rough.”",
+  "question": "Choose the option which will best replace the underlined words in the sentence to make it correct :\n“She done it to quick so it came out looking rough.”",
   "options": {
    "A": "done it too quickly",
    "B": "did it too quick",
@@ -2903,10 +2903,10 @@
   "subject": "English",
   "topic": "Usage & Sentence Structure",
   "subtopic": "Sentence correction",
-  "flags": [],
-  "images": [
-   "images/ADRE-2022-G3-P4-Degree/q098.webp"
+  "flags": [
+   "reocr"
   ],
+  "images": [],
   "in_site": true
  },
  {

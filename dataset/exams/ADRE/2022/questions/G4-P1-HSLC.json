@@ -1224,9 +1224,9 @@
   "paper": "G4-P1-HSLC",
   "q_no": 43,
   "context": null,
-  "question": "The Right to Education Act as a Fundamental Right was enacted under\n_____.\n(A) Article 21",
+  "question": "The Right to Education Act as a Fundamental Right was enacted under '_'.",
   "options": {
-   "A": "",
+   "A": "Article 21 (a)",
    "B": "Article 25",
    "C": "Article 18",
    "D": "Article 23"
@@ -1243,11 +1243,9 @@
   "topic": "Indian Constitution",
   "subtopic": "Fundamental Rights",
   "flags": [
-   "options_incomplete"
+   "reocr"
   ],
-  "images": [
-   "images/ADRE-2022-G4-P1-HSLC/q043.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {

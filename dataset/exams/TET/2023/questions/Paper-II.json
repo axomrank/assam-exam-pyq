@@ -267,17 +267,17 @@
   "paper": "Paper-II",
   "q_no": 10,
   "context": null,
-  "question": "Which of the following guiding agencies is not directly involved with primary\neducation system?",
+  "question": "Which of the following guiding agencies is not directly involved with primary education system?",
   "options": {
-   "A": "",
+   "A": "UGC",
    "B": "NCERT",
    "C": "DIET",
    "D": "SCERT"
   },
-  "answer": null,
+  "answer": "A",
   "answer_text": null,
   "answer_note": null,
-  "answer_source": null,
+  "answer_source": "ai_answer",
   "has_visual": true,
   "text_source": "pdf_text",
   "page": 10,
@@ -286,11 +286,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete"
+   "reocr"
   ],
-  "images": [
-   "images/TET-2023-Paper-II/q010.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -2706,7 +2704,7 @@
   "paper": "Paper-II",
   "q_no": 92,
   "context": null,
-  "question": "Identify the part of speech of the underlined word :\nHe screamed loudly when he hit his thumb while hammering the nail.",
+  "question": "Identify the part of speech of the underlined word :\nHe screamed 'loudly' when he hit his thumb while hammering the nail.",
   "options": {
    "A": "Noun",
    "B": "Verb",
@@ -2724,10 +2722,10 @@
   "subject": "",
   "topic": "",
   "subtopic": "",
-  "flags": [],
-  "images": [
-   "images/TET-2023-Paper-II/q092.webp"
+  "flags": [
+   "reocr"
   ],
+  "images": [],
   "in_site": true
  },
  {
@@ -2766,7 +2764,7 @@
   "paper": "Paper-II",
   "q_no": 94,
   "context": null,
-  "question": "We hardly noticed her.\nIn the above sentence, if the underlined word is changed to adjective form without\nchanging the meaning of the sentence, we get",
+  "question": "We hardly 'noticed' her.\nIn the above sentence, if the underlined word is changed to adjective form without changing the meaning of the sentence, we get",
   "options": {
    "A": "We hardly notified her.",
    "B": "She was noticeably heard.",
@@ -2784,10 +2782,10 @@
   "subject": "",
   "topic": "",
   "subtopic": "",
-  "flags": [],
-  "images": [
-   "images/TET-2023-Paper-II/q094.webp"
+  "flags": [
+   "reocr"
   ],
+  "images": [],
   "in_site": true
  },
  {
@@ -3029,7 +3027,7 @@
   "paper": "Paper-II",
   "q_no": 103,
   "context": null,
-  "question": "Which part of speech does the underlined word belong to?\nI met your brother.",
+  "question": "Which part of speech does the underlined word belong to?\nI met 'your' brother.",
   "options": {
    "A": "Noun",
    "B": "Adjective",
@@ -3047,10 +3045,10 @@
   "subject": "",
   "topic": "",
   "subtopic": "",
-  "flags": [],
-  "images": [
-   "images/TET-2023-Paper-II/q103.webp"
+  "flags": [
+   "reocr"
   ],
+  "images": [],
   "in_site": true
  },
  {
@@ -3118,7 +3116,7 @@
   "paper": "Paper-II",
   "q_no": 106,
   "context": null,
-  "question": "The underlined word belongs to which part of speech?\nUnless you book the ticket, you are not allowed to board the train.",
+  "question": "The underlined word belongs to which part of speech?\n'Unless' you book the ticket, you are not allowed to board the train.",
   "options": {
    "A": "Interjection",
    "B": "Conjunction",
@@ -3136,10 +3134,10 @@
   "subject": "",
   "topic": "",
   "subtopic": "",
-  "flags": [],
-  "images": [
-   "images/TET-2023-Paper-II/q106.webp"
+  "flags": [
+   "reocr"
   ],
+  "images": [],
   "in_site": true
  },
  {
@@ -3207,7 +3205,7 @@
   "paper": "Paper-II",
   "q_no": 109,
   "context": null,
-  "question": "What would be an antonym for the underlined word?\nThe orchestra played to a packed house.",
+  "question": "What would be an antonym for the underlined word?\nThe orchestra played to a 'packed' house.",
   "options": {
    "A": "Crammed",
    "B": "Crowded",
@@ -3225,10 +3223,10 @@
   "subject": "",
   "topic": "",
   "subtopic": "",
-  "flags": [],
-  "images": [
-   "images/TET-2023-Paper-II/q109.webp"
+  "flags": [
+   "reocr"
   ],
+  "images": [],
   "in_site": true
  },
  {
@@ -3532,8 +3530,8 @@
   "options": {
    "A": "correlation method",
    "B": "deductive method",
-   "C": "inductive method PART—V : Language—I –I OMR –I OMR I 30 I — 30 Important : This Part contains 30 questions each Assamese, Bengali, Bodo, Hindi, Hmar, Karbi and answer the questions for only that Language–I option Form and recorded in the OMR Answer-Sheet. (ASSAMESE",
-   "D": "informal method (Optional) — 30 –I — 30 –I — OMR I OMR I in Language–I, for which the options are Alternative English. Candidates should which they have given in their Application)"
+   "C": "inductive method",
+   "D": "informal method"
   },
   "answer": "C",
   "answer_text": null,
@@ -3547,12 +3545,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "possibly_merged"
+   "reocr"
   ],
-  "images": [
-   "images/TET-2023-Paper-II/q120.webp",
-   "images/TET-2023-Paper-II/q120-1.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {

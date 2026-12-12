@@ -106,12 +106,12 @@
   "paper": "Forest-Ranger-Chemistry-QP-22-2025",
   "q_no": 6,
   "context": null,
-  "question": "opening the Booklet. In case any page(s) is/are missing, please report the same to the Invigilator.\nNo candidate shall be admitted to the Examination Hall/Room 20 minutes after the commencement of the",
+  "question": "The correct order of increasing acidity is",
   "options": {
-   "A": "",
-   "B": "",
-   "C": "",
-   "D": ""
+   "A": "ClCH₂COOH < CH₃COOH < FCH₂COOH < C₆H₅COOH",
+   "B": "CH₃COOH < C₆H₅COOH < ClCH₂COOH < FCH₂COOH",
+   "C": "FCH₂COOH < CH₃COOH < ClCH₂COOH < C₆H₅COOH",
+   "D": "C₆H₅COOH < CH₃COOH < FCH₂COOH < ClCH₂COOH"
   },
   "answer": "B",
   "answer_text": null,
@@ -125,12 +125,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete",
-   "options_repeat"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-Forest-Ranger-2025-Forest-Ranger-Chemistry-QP-22-2025/q006.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -188,11 +185,10 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "symbols"
+   "symbols",
+   "image_dropped_checked"
   ],
-  "images": [
-   "images/APSC-Forest-Ranger-2025-Forest-Ranger-Chemistry-QP-22-2025/q008.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -502,11 +498,10 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "symbols"
+   "symbols",
+   "image_dropped_checked"
   ],
-  "images": [
-   "images/APSC-Forest-Ranger-2025-Forest-Ranger-Chemistry-QP-22-2025/q019.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -2520,11 +2515,10 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "symbols"
+   "symbols",
+   "image_dropped_checked"
   ],
-  "images": [
-   "images/APSC-Forest-Ranger-2025-Forest-Ranger-Chemistry-QP-22-2025/q086.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {

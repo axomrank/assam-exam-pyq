@@ -240,7 +240,7 @@
   "paper": "G4-P1-HSLC",
   "q_no": 9,
   "context": null,
-  "question": "Which single word would mean the same as underlined portion of “The vaccine made the\nperson resistant to infection from Covid-19 Virus”.",
+  "question": "Which single word would mean the same as underlined portion of “The vaccine made the person resistant to infection from Covid-19 Virus”.",
   "options": {
    "A": "Immune",
    "B": "Healthy",
@@ -259,11 +259,9 @@
   "topic": "Vocabulary",
   "subtopic": "One word substitution",
   "flags": [
-   "needs_review"
+   "reocr"
   ],
-  "images": [
-   "images/ADRE-2024-G4-P1-HSLC/q009.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {

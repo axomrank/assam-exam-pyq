@@ -64,12 +64,12 @@
   "paper": "JrInfoPR-19-2023",
   "q_no": 4,
   "context": null,
-  "question": "Use of eraser, blade, chemical whitener fluid to rectify any response is prohibited. Ms82A",
+  "question": "Which Indian railway station recently received the 'Green Railway Station' certificate?",
   "options": {
-   "A": "",
-   "B": "",
-   "C": "",
-   "D": ""
+   "A": "Vijayawada",
+   "B": "Patna",
+   "C": "Gwalior",
+   "D": "Siliguri"
   },
   "answer": "A",
   "answer_text": null,
@@ -83,12 +83,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete",
-   "options_repeat"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-Junior-IPR-Officer-2023-JrInfoPR-19-2023/q004.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {

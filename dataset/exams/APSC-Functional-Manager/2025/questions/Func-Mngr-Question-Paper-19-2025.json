@@ -279,12 +279,12 @@
   "paper": "Func-Mngr-Question-Paper-19-2025",
   "q_no": 10,
   "context": null,
-  "question": "Consider the following sets of banks functioning in India : List the set of banks which is not aligned either to the criteria of functions or ownership.",
+  "question": "Consider the following sets of banks functioning in India :\nList the set of banks which is not aligned either to the criteria of functions or ownership.",
   "options": {
    "A": "State Bank of India, Punjab National Bank, Bank of Baroda, UCO Bank",
    "B": "HDFC Bank, ICICI Bank, Axis Bank",
    "C": "NABARD, SIDBI, IDBI",
-   "D": "BS, Citi Bank, Standard Chartered, BNP Paribas"
+   "D": "DBS, Citi Bank, Standard Chartered, BNP Paribas"
   },
   "answer": "C",
   "answer_text": null,
@@ -297,10 +297,10 @@
   "subject": "",
   "topic": "",
   "subtopic": "",
-  "flags": [],
-  "images": [
-   "images/APSC-Functional-Manager-2025-Func-Mngr-Question-Paper-19-2025/q010.webp"
+  "flags": [
+   "reocr"
   ],
+  "images": [],
   "in_site": true
  },
  {

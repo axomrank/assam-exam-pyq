@@ -385,12 +385,12 @@
   "paper": "Paper-II-OptionC",
   "q_no": 14,
   "context": null,
-  "question": "GST",
+  "question": "What is the full form of GST ?",
   "options": {
    "A": "Goods and Sales Tax",
    "B": "Goods and Service Tax",
-   "C": "Government’s Service Tax",
-   "D": ""
+   "C": "Government's Service Tax",
+   "D": "None of the above"
   },
   "answer": "B",
   "answer_text": null,
@@ -404,12 +404,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete",
-   "question_short"
+   "reocr"
   ],
-  "images": [
-   "images/HS-TET-2021-Paper-II-OptionC/q014.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -1347,12 +1344,12 @@
   "paper": "Paper-II-OptionC",
   "q_no": 47,
   "context": null,
-  "question": "Consumer Protection Act, 2019",
+  "question": "Consumer Protection Act, 2019 facilitated the establishment of '_''_'.",
   "options": {
    "A": "Central Consumer Protection Authority",
    "B": "State Consumer Service Authority",
    "C": "Union Consumer Rights Authority",
-   "D": ""
+   "D": "None of the above"
   },
   "answer": "A",
   "answer_text": null,
@@ -1366,11 +1363,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete"
+   "reocr"
   ],
-  "images": [
-   "images/HS-TET-2021-Paper-II-OptionC/q047.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -1561,10 +1556,10 @@
    "C": "(ii), (iv), (v)",
    "D": "(iii), (iv), (v)"
   },
-  "answer": null,
+  "answer": "B",
   "answer_text": null,
   "answer_note": null,
-  "answer_source": null,
+  "answer_source": "ai_answer",
   "has_visual": false,
   "text_source": "pdf_text",
   "page": 37,
@@ -1759,17 +1754,17 @@
   "paper": "Paper-II-OptionC",
   "q_no": 61,
   "context": null,
-  "question": "- 2",
+  "question": "Chandrayaan - 2 was launched from which Indian space centre ?",
   "options": {
-   "A": "",
+   "A": "Pokhran",
    "B": "Bhabha Atomic Research Centre",
    "C": "Satish Dhawan Space Centre",
    "D": "Vikram Sarabhai Space Centre"
   },
-  "answer": null,
+  "answer": "C",
   "answer_text": null,
   "answer_note": null,
-  "answer_source": null,
+  "answer_source": "ai_answer",
   "has_visual": true,
   "text_source": "pdf_text",
   "page": 40,
@@ -1778,12 +1773,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete",
-   "question_short"
+   "reocr"
   ],
-  "images": [
-   "images/HS-TET-2021-Paper-II-OptionC/q061.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -2141,12 +2133,12 @@
   "paper": "Paper-II-OptionC",
   "q_no": 74,
   "context": null,
-  "question": "F.C.I.",
+  "question": "F.C.I. stands for '_''_'.",
   "options": {
    "A": "Food Company of India",
    "B": "Food Corporation of India",
-   "C": "Food Co-operative of India",
-   "D": ""
+   "C": "Food Cooperative of India",
+   "D": "None of the above"
   },
   "answer": "B",
   "answer_text": null,
@@ -2160,12 +2152,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete",
-   "question_short"
+   "reocr"
   ],
-  "images": [
-   "images/HS-TET-2021-Paper-II-OptionC/q074.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -2496,17 +2485,17 @@
   "paper": "Paper-II-OptionC",
   "q_no": 86,
   "context": null,
-  "question": "National Income",
+  "question": "National Income estimates in India are prepared by :",
   "options": {
-   "A": "",
-   "B": "",
-   "C": "Central Statistical Organisation-",
-   "D": "National Sample Survey Organisation-"
+   "A": "NITI Aayog",
+   "B": "Reserve Bank of India",
+   "C": "Central Statistical Organisation",
+   "D": "National Sample Survey Organisation"
   },
-  "answer": null,
+  "answer": "C",
   "answer_text": null,
   "answer_note": null,
-  "answer_source": null,
+  "answer_source": "ai_answer",
   "has_visual": true,
   "text_source": "pdf_text",
   "page": 53,
@@ -2515,12 +2504,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete",
-   "options_repeat"
+   "reocr"
   ],
-  "images": [
-   "images/HS-TET-2021-Paper-II-OptionC/q086.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {

@@ -35,8 +35,13 @@
   "paper": "GS-I",
   "q_no": 2,
   "context": null,
-  "question": "The recognition enables to establish a Central University for Assamese Language.",
-  "options": {},
+  "question": "Match the monuments mentioned in the left with their places in the right :\nList-I (Monuments):\n  a. Rock-cut temple\n  b. Bhubaneswari temple\n  c. Mahabhairab temple\n  d. Ghanashyam temple (Dol)\nList-II (Places):\n  1. Joysagar\n  2. Tezpur\n  3. Maibong\n  4. Guwahati",
+  "options": {
+   "A": "a-3, b-4, c-1, d-2",
+   "B": "a-3, b-4, c-2, d-1",
+   "C": "a-2, b-3, c-1, d-4",
+   "D": "a-4, b-2, c-1, d-3"
+  },
   "answer": "B",
   "answer_text": null,
   "answer_note": null,
@@ -49,11 +54,9 @@
   "topic": "Assam Culture",
   "subtopic": "Monuments of Assam",
   "flags": [
-   "options_incomplete"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-CCE-Prelims-2025-GS-I/q002.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -92,7 +95,7 @@
   "paper": "GS-I",
   "q_no": 4,
   "context": null,
-  "question": "As a result of the recognition, Assam Sahitya Sabha will be receiving financial grant from the Government of India directly.\nSelect the correct statement(s) from above using the codes given below.\n(A) 1 only : (B) 2 and 3 () 3 only () 1 and 4 1 0 0 : I\n2. 4\n3. 2 1 $q1$ 30 /\n(A) 1 : ) 2 () 3 () 1 4\n2. Match the monuments mentioned in the left with their places in the right : Monuments Places\na. Rock-cut temple : 1. Joysagar\nb. Bhubaneswari temple : 2. Tezpur\nc. Mahabhairab temple : 3. Maibong\nd. Ghanashyam temple (Dol) : 4. Guwahati\nSelect the correct match using the codes given below.\nA)a b c d : ( a b d c 4 1 2 3 4 2 1 () a b c d ) a d c 2 3 1 4 4 2 1 3 : $ h 1 e 1. 575\nb. : 2.10594\nc. 0 : 3. T9\nd. 7' : 4. 3120 b d (B)a b c d\n(A) a c 3 4 1 2 3 4 2 1 b d () a b c d )a c 2 3 1 4 4 2 1 3\n3. Which distinction did Mayank Chakraborty achieve in 2026 for the first time for Assam and North-East India?\n(A) Chess Grandmaster\n(B)All England Open Badminton Champion\n(C) Wimbledon Junior Boys' Champion in Tennis\n(D) Played for India in Under 19 T20 World Cup - 0\n(A)\n(B) 200 0\n(C) 0 0 6 )\n4. The monumental work compiled and edited by Sir G. A. Grierson and published in 1904 is popularly known as LSI. What is the full form of LSI?\n(A) Languages Survey of India : (B)Linguistic Survey of India () Lingual Survey of India (D) Languages and Speeches of India\nL",
+  "question": "The monumental work compiled and edited by Sir G. A. Grierson and published in 1904 is popularly known as LSI. What is the full form of LSI?",
   "options": {
    "A": "Languages Survey of India",
    "B": "Linguistic Survey of India",
@@ -111,14 +114,9 @@
   "topic": "Indian Culture",
   "subtopic": "Languages of India",
   "flags": [
-   "symbols",
-   "low_confidence",
-   "match_unverified"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-CCE-Prelims-2025-GS-I/q004.webp",
-   "images/APSC-CCE-Prelims-2025-GS-I/q004-1.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -492,12 +490,12 @@
   "paper": "GS-I",
   "q_no": 17,
   "context": null,
-  "question": "Direct Air Capture' is an emerging technology. Which of the following is true about Direct Air Capture?\n(A) It is a technology used to segregate carbon dioxide (CO2) from the atmosphere for storage or other use\n(B) This technology enables us to capture CO_ from atmosphere and release it into the ocean\ncarbon and oxygen",
+  "question": "'Direct Air Capture' is an emerging technology. Which of the following is true about 'Direct Air Capture'?",
   "options": {
-   "A": "None of the above 1 ( ( , k 1 1 6 00 6 (V",
-   "B": "0 8",
-   "C": "4 27 0",
-   "D": "3 4"
+   "A": "It is a technology used to segregate carbon dioxide (CO2) from the atmosphere for storage or other use",
+   "B": "This technology enables us to capture CO2 from atmosphere and release it into the ocean",
+   "C": "This technology enables to chemically break down CO2 from captured air into carbon and oxygen",
+   "D": "None of the above"
   },
   "answer": "A",
   "answer_text": null,
@@ -511,11 +509,9 @@
   "topic": "Ecology & Environment",
   "subtopic": "Carbon capture",
   "flags": [
-   "low_confidence"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-CCE-Prelims-2025-GS-I/q017.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -2057,12 +2053,12 @@
   "paper": "GS-I",
   "q_no": 68,
   "context": null,
-  "question": "The criteria for identifying Particularly Vulnerable Tribal Groups (PVTGs) are\n1. pre-agricultural level of technology\n2. low level of literacy\n3. economic backwardness\n4. a declining or stagnant population\nSelect the correct answer using the codes given below.\n(A) 1 and 2 only : (B) 3 and 4 only\n(C) 2, 3 and 4 only : (D) 1, 2, 3 and 4 [e e D $^ 1.- 2.\n3. RO 40 4.2525",
+  "question": "The criteria for identifying Particularly Vulnerable Tribal Groups (PVTGs) are\n1. pre-agricultural level of technology\n2. low level of literacy\n3. economic backwardness\n4. a declining or stagnant population\nSelect the correct answer using the codes given below.",
   "options": {
-   "A": "12",
-   "B": "4",
-   "C": "2, 3 4",
-   "D": "1,2,34"
+   "A": "1 and 2 only",
+   "B": "3 and 4 only",
+   "C": "2, 3 and 4 only",
+   "D": "1, 2, 3 and 4"
   },
   "answer": "D",
   "answer_text": null,
@@ -2076,11 +2072,9 @@
   "topic": "Governance & Institutions",
   "subtopic": "Particularly Vulnerable Tribal Groups",
   "flags": [
-   "symbols"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-CCE-Prelims-2025-GS-I/q068.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -2121,12 +2115,12 @@
   "paper": "GS-I",
   "q_no": 70,
   "context": null,
-  "question": "Match the schemes pertaining to Assam in List-I with their provisions in List-II :\nList-I:\n  a. Orunodoi Scheme\n  b. Assam Arogya Nidhi (AAN) Scheme\n  c. Swahid Kushal Konwar Achoni\n  d. Kanaklata Mahila Sabalikaran\nList-II:\n  1. A pension scheme for senior citizens covering all eligible individuals in the State\n  2. A flagship scheme under the Assam State Rural Livelihoods Mission aiming to generate sustainable livelihood for women in rural areas by forming Self-Help Groups (SHGs)\n  3. A major poverty alleviation programme that Sarbajanin Briddha Pension provides monthly financial assistance to poor households through Direct Benefit Transfer (DBT)\n  4. Provides financial assistance for the treatment\nYojana\tof serious diseases and injuries, including those\ncaused by natural or man-made disasters\nfor families with an annual income of less than\n5 lakh\nSelect the correct match using the codes given below.\na b c d\t(Ba\nb c d\n3 4 1 2\n4 3 2 1\na b c d\t(D)a\nb c d\n3 1 2 4\n1 4 2 3",
+  "question": "Match the schemes pertaining to Assam in List-I with their provisions in List-II :\nList-I:\n  a. Orunodoi Scheme\n  b. Assam Arogya Nidhi (AAN) Scheme\n  c. Swahid Kushal Konwar Sarbajanin Briddha Pension Achoni\n  d. Kanaklata Mahila Sabalikaran Yojana\nList-II:\n  1. A pension scheme for senior citizens covering all eligible individuals in the State.\n  2. A flagship scheme under the Assam State Rural Livelihoods Mission aiming to generate sustainable livelihood for women in rural areas by forming Self-Help Groups (SHGs).\n  3. A major poverty alleviation programme that provides monthly financial assistance to poor households through Direct Benefit Transfer (DBT).\n  4. Provides financial assistance for the treatment of serious diseases and injuries, including those caused by natural or man-made disasters for families with an annual income of less than ₹5 lakh.",
   "options": {
-   "A": "",
-   "B": "",
-   "C": "",
-   "D": ""
+   "A": "a-3, b-4, c-1, d-2",
+   "B": "a-4, b-3, c-2, d-1",
+   "C": "a-3, b-1, c-2, d-4",
+   "D": "a-1, b-4, c-2, d-3"
   },
   "answer": "A",
   "answer_text": null,
@@ -2140,12 +2134,9 @@
   "topic": "Assam Administration",
   "subtopic": "State schemes of Assam",
   "flags": [
-   "options_incomplete",
-   "options_repeat"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-CCE-Prelims-2025-GS-I/q070.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {

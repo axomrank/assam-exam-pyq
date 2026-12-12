@@ -17,6 +17,15 @@ for f in sys.argv[1:]:
         if t.get('missing') or not t.get('complete'): c['incomplete_or_missing'] += 1; continue
         st = (t.get('question') or '').strip()
         st = re.sub(r'(?m)^(List\s*[-–—]\s*(?:I|II)\b[^:\n]*?)\s*$', lambda m: re.sub(r'List\s*[-–—]\s*', 'List-', m[1]) + ':', st)
+        st = re.sub(r'Column\s*[-–—]+\s*(II|I)\b', r'List-\1', st)
+        st = re.sub(r'__(.+?)__', r"'\1'", st)  # underlined word
+        if 'List-I' not in st and re.search(r'(?m)^\s*a[.)]\s', st) and re.search(r'(?m)^\s*1[.)]\s', st):
+            L = st.split('\n'); ia = next(i for i, x in enumerate(L) if re.match(r'\s*a[.)]\s', x)); i1 = next((i for i, x in enumerate(L) if re.match(r'\s*1[.)]\s', x)), None)
+            if i1 and i1 > ia:
+                j = i1
+                while j < len(L) and re.match(r'\s*\d[.)]\s', L[j]): j += 1
+                L = L[:ia] + ['List-I:'] + ['  ' + x.strip() for x in L[ia:i1]] + ['List-II:'] + ['  ' + x.strip() for x in L[i1:j]] + L[j:]
+                st = '\n'.join(L)
         O = {k: re.sub(r'\s+', ' ', str(v)).strip() for k, v in (t.get('options') or {}).items() if k in 'ABCD'}
         q = {'question': st, 'options': O}
         # same normalisation as the OCR path
@@ -24,11 +33,15 @@ for f in sys.argv[1:]:
         P = [R.as_pairs(v) for v in O.values()]
         if len(P) == 4 and all(P): O = dict(zip('ABCD', P))
         if 'List-I' in st: st = R.fix_lists(st)
-        ok = len(O) == 4 and all(O.values()) and len(set(O.values())) == 4 and len(st) >= 10 and not R.suspicious(st, O) and R.labels_present(st, O)
-        if ok and ('List-I' in st or any(R.PAIRISH.match(v) for v in O.values())): ok = R.match_valid(st, O)
+        # labels are checked only in code-like options ("I and III only", "(i), (ii)"), not in sentences that use the pronoun I
+        CODE = {k: v for k, v in O.items() if re.fullmatch(r'(?i)[\s,()&IVXivx\d.]*(?:(?:and|or|only|both|all|none|neither|nor|of|the|above)[\s,()&IVXivx\d.]*)*', v)}
+        ok = len(O) == 4 and all(O.values()) and len(set(O.values())) == 4 and len(st) >= 10 and not R.suspicious('', O) and R.labels_present(st, CODE)
+        # list rows from a clean transcription may be long; the length guard is for OCR merges
+        short = re.sub(r'(?m)^(  \S.{0,80}).*$', r'\1', st)
+        if ok and ('List-I' in st or any(R.PAIRISH.match(v) for v in O.values())): ok = R.match_valid(short, O)
         if not O and len(st) >= 30: ok = True  # written-answer question: text only, no options
-        if ok and re.search(r'\[figure|\bsqrt\b|\^|[A-Za-z]_[A-Za-z0-9{]|\[(?:diagram|image|structure)', st + ' '.join(O.values()), re.I): ok = False
-        if re.search(r'-(Math|Mathematics|Stats|Statistics)-', t['id']): ok = False
+        if ok and re.search(r'\[figure|\bsqrt\b|\^|[A-Za-z]_[A-Za-z0-9{]|\[(?:diagram|image|structure)|\[[^\]]*(?:not transcribed|Bengali|Assamese|drawn|summary|passage)', st + ' '.join(O.values()), re.I): ok = False
+        if re.search(r'-(Math|Mathematics|Stats|Statistics)-', t['id'].replace('Inspector-of-Statistics', '')): ok = False
         if not ok: c['failed_checks'] += 1; continue
         D[t['id']] = {'question': st, 'options': O, 'conf': 'vision'}; c['accepted'] += 1
 json.dump(D, open(RO, 'w'), ensure_ascii=False, indent=0)

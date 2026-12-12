@@ -35,7 +35,7 @@
   "paper": "QP-Insp-Stat-Eco-03-2025",
   "q_no": 2,
   "context": null,
-  "question": "Discuss the limitations of Keynesian investment multiplier in a developing economy. 10",
+  "question": "Discuss the limitations of Keynesian investment multiplier in a developing economy.",
   "options": {},
   "answer": null,
   "answer_text": null,
@@ -49,11 +49,10 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete"
+   "options_incomplete",
+   "reocr"
   ],
-  "images": [
-   "images/APSC-Inspector-of-Statistics-2025-QP-Insp-Stat-Eco-03-2025/q002.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -63,7 +62,7 @@
   "paper": "QP-Insp-Stat-Eco-03-2025",
   "q_no": 3,
   "context": null,
-  "question": "Critically discuss the marginal productivity theory of distribution. 10",
+  "question": "Critically discuss the marginal productivity theory of distribution.",
   "options": {},
   "answer": null,
   "answer_text": null,
@@ -77,11 +76,10 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete"
+   "options_incomplete",
+   "reocr"
   ],
-  "images": [
-   "images/APSC-Inspector-of-Statistics-2025-QP-Insp-Stat-Eco-03-2025/q003.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -122,7 +120,7 @@
   "paper": "QP-Insp-Stat-Eco-03-2025",
   "q_no": 5,
   "context": null,
-  "question": "Explain the process of credit creation by commercial banks. How do quantitative methods of credit control of the Central Bank work? 5+5=10\n26T/4 ( Turn Over )",
+  "question": "Explain the process of credit creation by commercial banks. How do quantitative methods of credit control of the Central Bank work?",
   "options": {},
   "answer": null,
   "answer_text": null,
@@ -137,11 +135,9 @@
   "subtopic": "",
   "flags": [
    "options_incomplete",
-   "math"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-Inspector-of-Statistics-2025-QP-Insp-Stat-Eco-03-2025/q005.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -151,91 +147,7 @@
   "paper": "QP-Insp-Stat-Eco-03-2025",
   "q_no": 6,
   "context": null,
-  "question": "\"Poverty is multidimensional, but policies remain one-dimensional.\" Critically examine India's approach to poverty alleviation through this lens. 10",
-  "options": {},
-  "answer": null,
-  "answer_text": null,
-  "answer_note": null,
-  "answer_source": null,
-  "has_visual": false,
-  "text_source": "ocr",
-  "page": 2,
-  "series": null,
-  "subject": "",
-  "topic": "",
-  "subtopic": "",
-  "flags": [
-   "options_incomplete"
-  ],
-  "images": [
-   "images/APSC-Inspector-of-Statistics-2025-QP-Insp-Stat-Eco-03-2025/q006.webp"
-  ],
-  "in_site": true
- },
- {
-  "id": "APSC-Inspector-of-Statistics-2025-QP-Insp-Stat-Eco-03-2025-Q007",
-  "exam": "APSC-Inspector-of-Statistics",
-  "cycle": "2025",
-  "paper": "QP-Insp-Stat-Eco-03-2025",
-  "q_no": 7,
-  "context": null,
-  "question": "Using Musgrave framework, analyze the trade-offs involved in vertical and horizontal fiscal imbalances in India's federal structure. 10",
-  "options": {},
-  "answer": null,
-  "answer_text": null,
-  "answer_note": null,
-  "answer_source": null,
-  "has_visual": false,
-  "text_source": "ocr",
-  "page": 2,
-  "series": null,
-  "subject": "",
-  "topic": "",
-  "subtopic": "",
-  "flags": [
-   "options_incomplete"
-  ],
-  "images": [
-   "images/APSC-Inspector-of-Statistics-2025-QP-Insp-Stat-Eco-03-2025/q007.webp"
-  ],
-  "in_site": true
- },
- {
-  "id": "APSC-Inspector-of-Statistics-2025-QP-Insp-Stat-Eco-03-2025-Q008",
-  "exam": "APSC-Inspector-of-Statistics",
-  "cycle": "2025",
-  "paper": "QP-Insp-Stat-Eco-03-2025",
-  "q_no": 8,
-  "context": null,
-  "question": "Is inflation always a monetary phenomenon? Discuss in the light of the monetarist and structuralist perspectives with contemporary relevance to emerging economies. 10",
-  "options": {},
-  "answer": null,
-  "answer_text": null,
-  "answer_note": null,
-  "answer_source": null,
-  "has_visual": false,
-  "text_source": "ocr",
-  "page": 2,
-  "series": null,
-  "subject": "",
-  "topic": "",
-  "subtopic": "",
-  "flags": [
-   "options_incomplete"
-  ],
-  "images": [
-   "images/APSC-Inspector-of-Statistics-2025-QP-Insp-Stat-Eco-03-2025/q008.webp"
-  ],
-  "in_site": true
- },
- {
-  "id": "APSC-Inspector-of-Statistics-2025-QP-Insp-Stat-Eco-03-2025-Q009",
-  "exam": "APSC-Inspector-of-Statistics",
-  "cycle": "2025",
-  "paper": "QP-Insp-Stat-Eco-03-2025",
-  "q_no": 9,
-  "context": null,
-  "question": "Assess the economic significance for Assam in India's Act East Policy. What hurdles tend to slow down the policy initiatives? 8+2=10",
+  "question": "\"Poverty is multidimensional, but policies remain one-dimensional.\" Critically examine India's approach to poverty alleviation through this lens.",
   "options": {},
   "answer": null,
   "answer_text": null,
@@ -250,11 +162,90 @@
   "subtopic": "",
   "flags": [
    "options_incomplete",
-   "math"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-Inspector-of-Statistics-2025-QP-Insp-Stat-Eco-03-2025/q009.webp"
+  "images": [],
+  "in_site": true
+ },
+ {
+  "id": "APSC-Inspector-of-Statistics-2025-QP-Insp-Stat-Eco-03-2025-Q007",
+  "exam": "APSC-Inspector-of-Statistics",
+  "cycle": "2025",
+  "paper": "QP-Insp-Stat-Eco-03-2025",
+  "q_no": 7,
+  "context": null,
+  "question": "Using Musgrave framework, analyze the trade-offs involved in vertical and horizontal fiscal imbalances in India's federal structure.",
+  "options": {},
+  "answer": null,
+  "answer_text": null,
+  "answer_note": null,
+  "answer_source": null,
+  "has_visual": false,
+  "text_source": "ocr",
+  "page": 2,
+  "series": null,
+  "subject": "",
+  "topic": "",
+  "subtopic": "",
+  "flags": [
+   "options_incomplete",
+   "reocr"
   ],
+  "images": [],
+  "in_site": true
+ },
+ {
+  "id": "APSC-Inspector-of-Statistics-2025-QP-Insp-Stat-Eco-03-2025-Q008",
+  "exam": "APSC-Inspector-of-Statistics",
+  "cycle": "2025",
+  "paper": "QP-Insp-Stat-Eco-03-2025",
+  "q_no": 8,
+  "context": null,
+  "question": "Is inflation always a monetary phenomenon? Discuss in the light of the monetarist and structuralist perspectives with contemporary relevance to emerging economies.",
+  "options": {},
+  "answer": null,
+  "answer_text": null,
+  "answer_note": null,
+  "answer_source": null,
+  "has_visual": false,
+  "text_source": "ocr",
+  "page": 2,
+  "series": null,
+  "subject": "",
+  "topic": "",
+  "subtopic": "",
+  "flags": [
+   "options_incomplete",
+   "reocr"
+  ],
+  "images": [],
+  "in_site": true
+ },
+ {
+  "id": "APSC-Inspector-of-Statistics-2025-QP-Insp-Stat-Eco-03-2025-Q009",
+  "exam": "APSC-Inspector-of-Statistics",
+  "cycle": "2025",
+  "paper": "QP-Insp-Stat-Eco-03-2025",
+  "q_no": 9,
+  "context": null,
+  "question": "Assess the economic significance for Assam in India's Act East Policy. What hurdles tend to slow down the policy initiatives?",
+  "options": {},
+  "answer": null,
+  "answer_text": null,
+  "answer_note": null,
+  "answer_source": null,
+  "has_visual": false,
+  "text_source": "ocr",
+  "page": 2,
+  "series": null,
+  "subject": "",
+  "topic": "",
+  "subtopic": "",
+  "flags": [
+   "options_incomplete",
+   "reocr"
+  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -293,7 +284,7 @@
   "paper": "QP-Insp-Stat-Eco-03-2025",
   "q_no": 11,
   "context": null,
-  "question": "Discuss the problem of market failure in environmental economics. 10",
+  "question": "Discuss the problem of market failure in environmental economics.",
   "options": {},
   "answer": null,
   "answer_text": null,
@@ -307,11 +298,10 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete"
+   "options_incomplete",
+   "reocr"
   ],
-  "images": [
-   "images/APSC-Inspector-of-Statistics-2025-QP-Insp-Stat-Eco-03-2025/q011.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -340,10 +330,13 @@
   "topic": "",
   "subtopic": "",
   "flags": [
+   "image_dropped_checked",
    "math",
-   "image_dropped_checked"
+   "symbols"
   ],
-  "images": [],
+  "images": [
+   "images/APSC-Inspector-of-Statistics-2025-QP-Insp-Stat-Eco-03-2025/q012.webp"
+  ],
   "in_site": true
  },
  {

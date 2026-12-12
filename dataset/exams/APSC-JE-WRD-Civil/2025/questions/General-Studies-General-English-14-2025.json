@@ -2479,7 +2479,7 @@
   "paper": "General-Studies-General-English-14-2025",
   "q_no": 86,
   "context": null,
-  "question": "Identify the adjective in the following sentence : There are no pictures in this book.",
+  "question": "Identify the adjective in the following sentence :\n\"There are no pictures in this book.\"",
   "options": {
    "A": "this",
    "B": "There",
@@ -2497,10 +2497,10 @@
   "subject": "",
   "topic": "",
   "subtopic": "",
-  "flags": [],
-  "images": [
-   "images/APSC-JE-WRD-Civil-2025-General-Studies-General-English-14-2025/q086.webp"
+  "flags": [
+   "reocr"
   ],
+  "images": [],
   "in_site": true
  },
  {

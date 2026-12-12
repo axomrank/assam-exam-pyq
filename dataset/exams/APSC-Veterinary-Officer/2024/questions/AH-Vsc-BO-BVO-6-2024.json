@@ -994,7 +994,7 @@
   "paper": "AH-Vsc-BO-BVO-6-2024",
   "q_no": 35,
   "context": null,
-  "question": "is the essential amino acid required for wool production in sheep.",
+  "question": "____ is the essential amino acid required for wool production in sheep.",
   "options": {
    "A": "Threonine",
    "B": "Methionine",
@@ -1013,11 +1013,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "match_unverified"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-Veterinary-Officer-2024-AH-Vsc-BO-BVO-6-2024/q035.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -2470,11 +2468,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "match_unverified"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-Veterinary-Officer-2024-AH-Vsc-BO-BVO-6-2024/q085.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {

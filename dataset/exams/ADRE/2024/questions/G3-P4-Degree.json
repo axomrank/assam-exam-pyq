@@ -1610,7 +1610,7 @@
   "paper": "G3-P4-Degree",
   "q_no": 54,
   "context": null,
-  "question": "Which word would substitute the marked portion - “The Zebra stripes on roads are for crossing by\npeople who are walking.” ?",
+  "question": "Which word would substitute the marked portion - “The Zebra stripes on roads are for crossing by people who are walking .” ?",
   "options": {
    "A": "Pedestrian",
    "B": "Pediatrician",
@@ -1629,11 +1629,9 @@
   "topic": "Vocabulary",
   "subtopic": "One word substitution",
   "flags": [
-   "needs_review"
+   "reocr"
   ],
-  "images": [
-   "images/ADRE-2024-G3-P4-Degree/q054.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -1788,7 +1786,7 @@
   "paper": "G3-P4-Degree",
   "q_no": 60,
   "context": null,
-  "question": "Which word would you replace for the underlined word to reverse the meaning of the\nsentence ?\n“Food in this hotel is worse than that provided at our hostel.”",
+  "question": "Which word would you replace for the underlined word to reverse the meaning of the sentence ?\n“Food in this hotel is worse than that provided at our hostel.”",
   "options": {
    "A": "good",
    "B": "better",
@@ -1807,11 +1805,9 @@
   "topic": "Vocabulary",
   "subtopic": "Antonyms",
   "flags": [
-   "needs_review"
+   "reocr"
   ],
-  "images": [
-   "images/ADRE-2024-G3-P4-Degree/q060.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -2377,7 +2373,7 @@
   "paper": "G3-P4-Degree",
   "q_no": 80,
   "context": null,
-  "question": "“The invigilator could not detect that the two boys were exchanging notes under his nose.” What\nis the meaning of the marked portion ?",
+  "question": "“The invigilator could not detect that the two boys were exchanging notes under his nose.” What is the meaning of the marked portion ?",
   "options": {
    "A": "With due permission",
    "B": "Right in front",
@@ -2396,11 +2392,9 @@
   "topic": "Vocabulary",
   "subtopic": "Idioms and phrases",
   "flags": [
-   "needs_review"
+   "reocr"
   ],
-  "images": [
-   "images/ADRE-2024-G3-P4-Degree/q080.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -4190,7 +4184,7 @@
   "paper": "G3-P4-Degree",
   "q_no": 141,
   "context": "Read the following passage and answer the questions (139-142) that follow :\nToday, bicycles are elegantly simple machines that are common around the world. Many people ride\nbicycles for recreation, whereas others use them as a means of transportation. The first bicycle, called a\ndraisienne, was invented in Germany in 1818 by Baron Karl de Drais de Sauerbrun. Because it was made\nof wood, the draisienne wasn’t very durable nor did it have pedals. Riders moved it by pushing their feet\nagainst the ground.\nIn 1839, Kirkpatrick Macmillan, a Scottish blacksmith, invented a much better bicycle. Macmillan’s\nmachine had tyres with iron rims to keep them from getting worn down. He also used foot-operated\ncranks, similar to pedals, so his bicycle could be ridden at a quick pace. It didn’t look much like the\nmodern bicycle, though, because its back wheel was substantially larger than its front wheel. Although\nMacmillan’s bicycles could be ridden easily, they were never produced in large numbers.\nIn 1861, Frenchman Pierre Michaux and his brother Ernest invented a bicycle with an improved\ncrank mechanism. They called their bicycle a vélocipède, but most people called it a “bone shaker”\nbecause of the jarring effect of the wood and iron frame. Despite the unflattering nickname, the vélocipède\nwas a hit. After a few years, the Michaux family was making hundreds of the machines annually,\nmostly for fun-seeking young people.\nTen years later, James Starley, an English inventor, made several innovations that revolutionized\nbicycle design. He made the front wheel many times larger than the back wheel, put a gear on the\npedals to make the bicycle more efficient, and lightened the wheels by using wire spokes. Although this\nbicycle was much lighter and less tiring to ride, it was still clumsy, extremely top-heavy, and ridden\nmostly for entertainment.\nIt wasn’t until 1874 that the first truly modern bicycle appeared on the scene. Invented by another\nEnglishman, H.J. Lawson, the safety bicycle would look familiar to today’s cyclists. The safety bicycle\nhad equal-sized wheels, which made it much less prone to toppling over. Lawson also attached a chain\nto the pedals to drive the rear wheel. By 1893, the safety bicycle had been further improved with air-\nfilled rubber tyres, a diamond-shaped frame, and easy braking. With the improvements provided by\nLawson, bicycles became extremely popular and useful for transportation. Today, they are built, used,\nand enjoyed all over the world.",
-  "question": "Read the following sentence from the fourth paragraph :\nTen years later, James Starley, an English inventor, made several innovations that revolutionized\nbicycle design.\nAs it is used in the sentence, the underlined word revolutionized means :",
+  "question": "Read the following sentence from the fourth paragraph :\nTen years later, James Starley, an English inventor, made several innovations that revolutionized bicycle design.\nAs it is used in the sentence, the underlined word revolutionized means :",
   "options": {
    "A": "cancelled",
    "B": "changed drastically",
@@ -4209,11 +4203,9 @@
   "topic": "Reading Comprehension",
   "subtopic": "Passage on bicycles",
   "flags": [
-   "needs_review"
+   "reocr"
   ],
-  "images": [
-   "images/ADRE-2024-G3-P4-Degree/q141.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {

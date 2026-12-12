@@ -6,12 +6,12 @@
   "paper": "Paper-II",
   "q_no": 1,
   "context": null,
-  "question": "Types of Motives and their examples are given below :\nTypes of Motive:\n  (a) Organic motive\n  (b) Social motive\n  (c) Personal motive\n  (d) Artificial motive\n  (A) (a) - (i), (b) - (ii), (c) - (iii), (d) -\n  (C) (a) - (iii), (b) - (iv), (c) - (i), (d) -\nExamples:\n  (i) Aim of Life\n  (ii) Honesty\n  (iii) Food\n  (iv) Award Find the correct match :\n  (iv) (B) (a) - (iv), (b) - (i), (c) - (ii), (d) - (iii)\n  (ii) (D)",
+  "question": "Types of Motives and their examples are given below :\nList-I (Types of Motive):\n  a. Organic motive\n  b. Social motive\n  c. Personal motive\n  d. Artificial motive\nList-II (Examples):\n  i. Aim of Life\n  ii. Honesty\n  iii. Food\n  iv. Award\nFind the correct match :",
   "options": {
-   "A": "- (iii),",
-   "B": "- (ii),",
-   "C": "- (iv),",
-   "D": "- (i)"
+   "A": "a-i, b-ii, c-iii, d-iv",
+   "B": "a-iv, b-i, c-ii, d-iii",
+   "C": "a-iii, b-iv, c-i, d-ii",
+   "D": "a-iii, b-ii, c-iv, d-i"
   },
   "answer": null,
   "answer_text": null,
@@ -24,10 +24,10 @@
   "subject": "",
   "topic": "",
   "subtopic": "",
-  "flags": [],
-  "images": [
-   "images/TET-2019-Paper-II/q001.webp"
+  "flags": [
+   "reocr"
   ],
+  "images": [],
   "in_site": true
  },
  {
@@ -37,12 +37,12 @@
   "paper": "Paper-II",
   "q_no": 2,
   "context": null,
-  "question": "Aspects of Development of a child and characteristics are given as :\nAspects of Development of a child:\n  (a) Language Development\n  (b) Cognitive Development\n  (c) Emotional Development\n  (d) Physical Development\n  (A) (a) - (i), (b) - (iv), (c) - (iii), (d) -\n  (C) (a) - (iv), (b) - (i), (c) - (iii), (d) -\nCharacteristics:\n  (i) The child ask questions\n  (ii) The child is able to walk\n  (iii) The child feels happy\n  (iv) The child takes part in discussion Find the correct match :\n  (ii) (B) (a) - (iv), (b) - (iii), (c) - (i), (d) - (ii)\n  (ii) (D)",
+  "question": "Aspects of Development of a child and characteristics are given as :\nList-I (Aspects of Development of a child):\n  a. Language Development\n  b. Cognitive Development\n  c. Emotional Development\n  d. Physical Development\nList-II (Characteristics):\n  i. The child ask questions\n  ii. The child is able to walk\n  iii. The child feels happy\n  iv. The child takes part in discussion\nFind the correct match :",
   "options": {
-   "A": "- (i), UPT-19/P-II/L 10",
-   "B": "- (ii),",
-   "C": "- (iv),",
-   "D": "- (iii)"
+   "A": "a-i, b-iv, c-iii, d-ii",
+   "B": "a-iv, b-iii, c-i, d-ii",
+   "C": "a-iv, b-i, c-iii, d-ii",
+   "D": "a-i, b-ii, c-iv, d-iii"
   },
   "answer": null,
   "answer_text": null,
@@ -55,10 +55,10 @@
   "subject": "",
   "topic": "",
   "subtopic": "",
-  "flags": [],
-  "images": [
-   "images/TET-2019-Paper-II/q002.webp"
+  "flags": [
+   "reocr"
   ],
+  "images": [],
   "in_site": true
  },
  {
@@ -126,17 +126,17 @@
   "paper": "Paper-II",
   "q_no": 5,
   "context": null,
-  "question": "List of Defense mechanisms and their examples are given :\nList of Defense mechanisms:\n  (a) Compensation\n  (b) Regression\n  (c) Rationalization\n  (d) Identification\n  (A) (a) - (ii), (b) - (iii), (c) - (i), (d) -\n  (C) (a) - (ii), (b) - (i), (c) - (iv), (d) -\nExamples:\n  (i) The student who fails in examination blame teachers for his failure.\n  (ii) The student who is weak in English but good in Cricket.\n  (iii) The old man who always talks about his youth.\n  (iv) Child attempts to acquire characteristics of Political leader. Choose the correct match :\n  (iv) (B) (a) - (i), (b) - (ii), (c) - (iii), (d) - (iv)\n  (iii) (D)",
+  "question": "List of Defense mechanisms and their examples are given :\nList-I (List of Defense mechanisms):\n  a. Compensation\n  b. Regression\n  c. Rationalization\n  d. Identification\nList-II (Examples):\n  i. The student who fails in examination blame teachers for his failure.\n  ii. The student who is weak in English but good in Cricket.\n  iii. The old man who always talks about his youth.\n  iv. Child attempts to acquire characteristics of Political leader.\nChoose the correct match :",
   "options": {
-   "A": "- (iii),",
-   "B": "- (iv),",
-   "C": "- (ii),",
-   "D": "- (i)"
+   "A": "a-ii, b-iii, c-i, d-iv",
+   "B": "a-i, b-ii, c-iii, d-iv",
+   "C": "a-ii, b-i, c-iv, d-iii",
+   "D": "a-iii, b-iv, c-ii, d-i"
   },
-  "answer": null,
+  "answer": "A",
   "answer_text": null,
   "answer_note": null,
-  "answer_source": null,
+  "answer_source": "ai_answer",
   "has_visual": true,
   "text_source": "pdf_text",
   "page": 13,
@@ -144,10 +144,10 @@
   "subject": "",
   "topic": "",
   "subtopic": "",
-  "flags": [],
-  "images": [
-   "images/TET-2019-Paper-II/q005.webp"
+  "flags": [
+   "reocr"
   ],
+  "images": [],
   "in_site": true
  },
  {
@@ -360,17 +360,17 @@
   "paper": "Paper-II",
   "q_no": 13,
   "context": null,
-  "question": "(Theory of learning)\t(Propounder)\n(a) Connectionism\t(i) Kohler\n(b) Gestalt theory of learning\t(ii) Skinner\n(c) Theory of operant conditioning\t(iii) Pavlov\n(d) Theory of classical conditioning\t(iv) Thorndike\n(A) (a)-(iv), (a)-(iv), (b)-(ii), (b)-(ii), (c)-(i), (c)-(i), (d)-(iii) (d)-(iii)\t(B) (a)-(i), (a)-(i), (b)-(ii), (b)-(ii), (c)-(iii), (c)-(iii), (d)-(iv) (d)-(iv)\n(C) (a)-(iv), (a)-(iv), (b)-(i), (b)-(i), (c)-(ii), (c)-(ii), (d)-(iii) (d)-(iii)\t(D)",
+  "question": "Names of the Learning Theories and their Propounders are given :\nList-I (Learning Theories):\n  a. Connectionism\n  b. Gestalt theory of learning\n  c. Theory of operant conditioning\n  d. Theory of classical conditioning\nList-II (Propounders):\n  i. Kohler\n  ii. Skinner\n  iii. Pavlov\n  iv. Thorndike\nChoose the correct match :",
   "options": {
-   "A": "-(ii), UPT-19/P-II/L 20",
-   "B": "-(i),",
-   "C": "-(iii),",
-   "D": "-(iv)"
+   "A": "a-iv, b-ii, c-i, d-iii",
+   "B": "a-i, b-ii, c-iii, d-iv",
+   "C": "a-iv, b-i, c-ii, d-iii",
+   "D": "a-ii, b-i, c-iii, d-iv"
   },
-  "answer": null,
+  "answer": "C",
   "answer_text": null,
   "answer_note": null,
-  "answer_source": null,
+  "answer_source": "ai_answer",
   "has_visual": true,
   "text_source": "pdf_text",
   "page": 20,
@@ -378,10 +378,10 @@
   "subject": "",
   "topic": "",
   "subtopic": "",
-  "flags": [],
-  "images": [
-   "images/TET-2019-Paper-II/q013.webp"
+  "flags": [
+   "reocr"
   ],
+  "images": [],
   "in_site": true
  },
  {
@@ -710,17 +710,17 @@
   "paper": "Paper-II",
   "q_no": 25,
   "context": null,
-  "question": "In the period of adolescence, which of the following problems are faced by a child ?\n(a) Sex related problems\n(b) Problem of mental complexity\n(c) Problem of Delinquency\n(d) Problem of Social adjustment\n(e) Problem of self-dependent\nChoose the correct option :\n(A) (a), (a), (b) and (c)\t(B) (a), (a), (c) and (d)\n(C)",
+  "question": "In the period of adolescence, which of the following problems are faced by a child ?\n(a) Sex related problems\n(b) Problem of mental complexity\n(c) Problem of Delinquency\n(d) Problem of Social adjustment\n(e) Problem of self-dependent\nChoose the correct option :",
   "options": {
-   "A": ",",
-   "B": ",,",
-   "C": ",",
-   "D": "and (e) and (e)"
+   "A": "(a), (b) and (c)",
+   "B": "(a), (c) and (d)",
+   "C": "(a), (b), (c), (d) and (e)",
+   "D": "(b), (d) and (e)"
   },
-  "answer": null,
+  "answer": "C",
   "answer_text": null,
   "answer_note": null,
-  "answer_source": null,
+  "answer_source": "ai_answer",
   "has_visual": true,
   "text_source": "pdf_text",
   "page": 33,
@@ -729,11 +729,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_repeat"
+   "reocr"
   ],
-  "images": [
-   "images/TET-2019-Paper-II/q025.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -743,17 +741,17 @@
   "paper": "Paper-II",
   "q_no": 26,
   "context": null,
-  "question": "Personality types\nPersonality types\tName of Propounders\n(a) Introvert and Extrovert\t(i) Kretschmer\n(b) Theoretical, Economic and Aesthetic\t(ii) Freud\n(c) Oral erotic, Anal and Genital\t(iii) Spranger\n(d) Pyknic, Asthenic, Athletic and Dysplastic (iv) Jung\n(A) (a)-(i), (a)-(i), (b)-(ii),(c)-(iii), (b)-(ii),(c)-(iii), (d)-(iv) (d)-(iv)\t(B) (a)-(iii), (a)-(iii), (b)-(i), (b)-(i), (c)-(ii), (c)-(ii), (d)-(iv) (d)-(iv)\n(C) (a)-(iv), (a)-(iv), (b)-(iii), (b)-(iii), (c)-(i), (c)-(i), (d)-(ii) (d)-(ii)\t(D)",
+  "question": "List of Personality types and their Propounders are given below :\nList-I (Personality types):\n  (a) Introvert and Extrovert\n  (b) Theoretical, Economic and Aesthetic\n  (c) Oral erotic, Anal and Genital\n  (d) Pyknic, Asthenic, Athletic and Dysplastic\nList-II (Name of Propounders):\n  (i) Kretschmer\n  (ii) Freud\n  (iii) Spranger\n  (iv) Jung\nChoose the correct match :",
   "options": {
-   "A": "-(iv),",
-   "B": "-(iii),",
-   "C": "-(ii),",
-   "D": "-(i)"
+   "A": "(a) - (i), (b) - (ii), (c) - (iii), (d) - (iv)",
+   "B": "(a) - (iii), (b) - (i), (c) - (ii), (d) - (iv)",
+   "C": "(a) - (iv), (b) - (iii), (c) - (i), (d) - (ii)",
+   "D": "(a) - (iv), (b) - (iii), (c) - (ii), (d) - (i)"
   },
-  "answer": null,
+  "answer": "D",
   "answer_text": null,
   "answer_note": null,
-  "answer_source": null,
+  "answer_source": "ai_answer",
   "has_visual": true,
   "text_source": "pdf_text",
   "page": 34,
@@ -761,10 +759,10 @@
   "subject": "",
   "topic": "",
   "subtopic": "",
-  "flags": [],
-  "images": [
-   "images/TET-2019-Paper-II/q026.webp"
+  "flags": [
+   "reocr"
   ],
+  "images": [],
   "in_site": true
  },
  {
@@ -1470,17 +1468,17 @@
   "paper": "Paper-II",
   "q_no": 50,
   "context": null,
-  "question": "−y\nCoefficient of y in the term 3 is :\n1\t1\n−\t−",
+  "question": "Coefficient of y in the term −y/3 is :",
   "options": {
-   "A": "1",
+   "A": "−1",
    "B": "1",
-   "C": "3",
-   "D": "3"
+   "C": "1/3",
+   "D": "−1/3"
   },
-  "answer": null,
+  "answer": "D",
   "answer_text": null,
   "answer_note": null,
-  "answer_source": null,
+  "answer_source": "ai_answer",
   "has_visual": true,
   "text_source": "pdf_text",
   "page": 49,
@@ -1489,12 +1487,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_repeat",
-   "symbols"
+   "reocr"
   ],
-  "images": [
-   "images/TET-2019-Paper-II/q050.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -1839,9 +1834,9 @@
   "question": "When Zinc (Zn) is added to a solution of CuSO₄, Copper (Cu) is precipitated out. It is due to :",
   "options": {
    "A": "Zn is reduced",
-   "B": "CuSO₄ is hydrolysed SO 2−",
+   "B": "CuSO₄ is hydrolysed",
    "C": "Zn is oxidised",
-   "D": "4 ion is reduced"
+   "D": "SO₄²⁻ ion is reduced"
   },
   "answer": "C",
   "answer_text": null,
@@ -1855,11 +1850,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "symbols"
+   "reocr"
   ],
-  "images": [
-   "images/TET-2019-Paper-II/q062.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -2697,7 +2690,7 @@
   "paper": "Paper-II",
   "q_no": 91,
   "context": "Direction (Q.No. 91 - 93) :\n\nRead the following sentences. In each sentence one word is underlined. A set of four alternatives are given\nagainst each underlined word. Select the word opposite in meaning for each of the underlined word.",
-  "question": "The Judge thought that the offence was deliberate.",
+  "question": "The Judge thought that the offence was 'deliberate' .\nSelect the word opposite in meaning for each of the underlined word.",
   "options": {
    "A": "negligible",
    "B": "unintentional",
@@ -2715,10 +2708,10 @@
   "subject": "",
   "topic": "",
   "subtopic": "",
-  "flags": [],
-  "images": [
-   "images/TET-2019-Paper-II/q091.webp"
+  "flags": [
+   "reocr"
   ],
+  "images": [],
   "in_site": true
  },
  {
@@ -2728,7 +2721,7 @@
   "paper": "Paper-II",
   "q_no": 92,
   "context": "Direction (Q.No. 91 - 93) :",
-  "question": "Modesty is a virtue but it must not be allowed to be exploited.",
+  "question": "'Modesty' is a virtue but it must not be allowed to be exploited.\nSelect the word opposite in meaning for each of the underlined word.",
   "options": {
    "A": "reserve",
    "B": "mildness",
@@ -2746,10 +2739,10 @@
   "subject": "",
   "topic": "",
   "subtopic": "",
-  "flags": [],
-  "images": [
-   "images/TET-2019-Paper-II/q092.webp"
+  "flags": [
+   "reocr"
   ],
+  "images": [],
   "in_site": true
  },
  {
@@ -2790,7 +2783,7 @@
   "paper": "Paper-II",
   "q_no": 94,
   "context": "Direction (Q. No. 94 - 98) :\nSelect the correct alternative for the underlined word in each item given below. Against each underlined word a\nset of four alternatives are given. Choose the correct one.",
-  "question": "Prognostic test discriminates learners and provides guidance for future career.",
+  "question": "'Prognostic' test discriminates learners and provides guidance for future career.\nSelect the correct alternative for the underlined word in each item given below. Choose the correct one.",
   "options": {
    "A": "Achievement",
    "B": "Diagnostic",
@@ -2808,10 +2801,10 @@
   "subject": "",
   "topic": "",
   "subtopic": "",
-  "flags": [],
-  "images": [
-   "images/TET-2019-Paper-II/q094.webp"
+  "flags": [
+   "reocr"
   ],
+  "images": [],
   "in_site": true
  },
  {
@@ -2821,7 +2814,7 @@
   "paper": "Paper-II",
   "q_no": 95,
   "context": "Direction (Q. No. 94 - 98) :\nSelect the correct alternative for the underlined word in each item given below. Against each underlined word a\nset of four alternatives are given. Choose the correct one.",
-  "question": "Learning a language involves the establishment of the links between the language form and their meaning.",
+  "question": "Learning a language involves the establishment of the links between the language 'form' and their meaning.\nSelect the correct alternative for the underlined word in each item given below. Choose the correct one.",
   "options": {
    "A": "style",
    "B": "pattern",
@@ -2839,10 +2832,10 @@
   "subject": "",
   "topic": "",
   "subtopic": "",
-  "flags": [],
-  "images": [
-   "images/TET-2019-Paper-II/q095.webp"
+  "flags": [
+   "reocr"
   ],
+  "images": [],
   "in_site": true
  },
  {
@@ -2852,7 +2845,7 @@
   "paper": "Paper-II",
   "q_no": 96,
   "context": "Direction (Q. No. 94 - 98) :\nSelect the correct alternative for the underlined word in each item given below. Against each underlined word a\nset of four alternatives are given. Choose the correct one.",
-  "question": "A sense of success and achievement is especially vital in any teaching learning environment for motivation\nto learn.",
+  "question": "A sense of success and achievement is especially vital in any teaching learning environment for 'motivation' to learn.\nSelect the correct alternative for the underlined word in each item given below. Choose the correct one.",
   "options": {
    "A": "incentive",
    "B": "willingness",
@@ -2870,10 +2863,10 @@
   "subject": "",
   "topic": "",
   "subtopic": "",
-  "flags": [],
-  "images": [
-   "images/TET-2019-Paper-II/q096.webp"
+  "flags": [
+   "reocr"
   ],
+  "images": [],
   "in_site": true
  },
  {
@@ -2912,7 +2905,7 @@
   "paper": "Paper-II",
   "q_no": 98,
   "context": "Direction (Q. No. 94 - 98) :\nSelect the correct alternative for the underlined word in each item given below. Against each underlined word a\nset of four alternatives are given. Choose the correct one.",
-  "question": "Language teaching methodology indicates the sequence to be followed in a language activity, and the role\nof the teacher and the learner in the sequence.",
+  "question": "Language teaching 'methodology' indicates the sequence to be followed in a language activity, and the role of the teacher and the learner in the sequence.\nSelect the correct alternative for the underlined word in each item given below. Choose the correct one.",
   "options": {
    "A": "technique",
    "B": "design",
@@ -2930,10 +2923,10 @@
   "subject": "",
   "topic": "",
   "subtopic": "",
-  "flags": [],
-  "images": [
-   "images/TET-2019-Paper-II/q098.webp"
+  "flags": [
+   "reocr"
   ],
+  "images": [],
   "in_site": true
  },
  {
@@ -2943,17 +2936,17 @@
   "paper": "Paper-II",
   "q_no": 99,
   "context": "Direction (Q.No. 99 - 101) :\nIn the following sentences some are correct and some are incorrect. Find out which part of the sentence has an\nerror. Mark it as (a), (b) or (c). If there is no error mark (d).",
-  "question": "No other hill station is as beautiful as Shillong with its scenic beauties. Noerror",
+  "question": "(a) No other hill station\n(b) is as beautiful as Shillong\n(c) with its scenic beauties.\n(d) No error\nIn the following sentences some are correct and some are incorrect. Find out which part of the sentence has an error. Mark it as (a), (b) or (c). If there is no error mark (d).",
   "options": {
-   "A": "",
-   "B": "",
-   "C": "",
-   "D": ""
+   "A": "(a)",
+   "B": "(b)",
+   "C": "(c)",
+   "D": "(d)"
   },
-  "answer": null,
+  "answer": "D",
   "answer_text": null,
   "answer_note": null,
-  "answer_source": null,
+  "answer_source": "ai_answer",
   "has_visual": true,
   "text_source": "pdf_text",
   "page": 111,
@@ -2962,12 +2955,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete",
-   "options_repeat"
+   "reocr"
   ],
-  "images": [
-   "images/TET-2019-Paper-II/q099.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -2977,17 +2967,17 @@
   "paper": "Paper-II",
   "q_no": 100,
   "context": "Direction (Q.No. 99 - 101) :\nIn the following sentences some are correct and some are incorrect. Find out which part of the sentence has an\nerror. Mark it as (a), (b) or (c). If there is no error mark (d).",
-  "question": "Perhaps you know that I have passed the examination in 2015. Noerror",
+  "question": "(a) Perhaps you know that\n(b) I have passed the examination\n(c) in 2015.\n(d) No error\nIn the following sentences some are correct and some are incorrect. Find out which part of the sentence has an error. Mark it as (a), (b) or (c). If there is no error mark (d).",
   "options": {
-   "A": "",
-   "B": "",
-   "C": "",
-   "D": ""
+   "A": "(a)",
+   "B": "(b)",
+   "C": "(c)",
+   "D": "(d)"
   },
-  "answer": null,
+  "answer": "B",
   "answer_text": null,
   "answer_note": null,
-  "answer_source": null,
+  "answer_source": "ai_answer",
   "has_visual": true,
   "text_source": "pdf_text",
   "page": 111,
@@ -2996,12 +2986,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete",
-   "options_repeat"
+   "reocr"
   ],
-  "images": [
-   "images/TET-2019-Paper-II/q100.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -3011,17 +2998,17 @@
   "paper": "Paper-II",
   "q_no": 101,
   "context": "Direction (Q.No. 99 - 101) :\nIn the following sentences some are correct and some are incorrect. Find out which part of the sentence has an\nerror. Mark it as (a), (b) or (c). If there is no error mark (d).",
-  "question": "The world today is totally different than we have seen in the last century. Noerror",
+  "question": "(a) The world today is totally\n(b) different than we have seen\n(c) in the last century.\n(d) No error\nIn the following sentences some are correct and some are incorrect. Find out which part of the sentence has an error. Mark it as (a), (b) or (c). If there is no error mark (d).",
   "options": {
-   "A": "",
-   "B": "",
-   "C": "",
-   "D": ""
+   "A": "(a)",
+   "B": "(b)",
+   "C": "(c)",
+   "D": "(d)"
   },
-  "answer": null,
+  "answer": "B",
   "answer_text": null,
   "answer_note": null,
-  "answer_source": null,
+  "answer_source": "ai_answer",
   "has_visual": true,
   "text_source": "pdf_text",
   "page": 111,
@@ -3030,12 +3017,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete",
-   "options_repeat"
+   "reocr"
   ],
-  "images": [
-   "images/TET-2019-Paper-II/q101.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -3225,7 +3209,7 @@
   "paper": "Paper-II",
   "q_no": 108,
   "context": "Direction (Q.No. 108 - 110) :\nIn each of the following items one word is underlined. Four alternatives are given against each underlined word.\nSelect/Choose the word/phrases nearest in meaning to the underlined words.",
-  "question": "There is no single method to teach in every class. The teacher must be eclectic in his approach.",
+  "question": "There is no single method to teach in every class. The teacher must be 'eclectic' in his approach.\nSelect/Choose the word/phrases nearest in meaning to the underlined words.",
   "options": {
    "A": "unusual",
    "B": "proximate",
@@ -3243,10 +3227,10 @@
   "subject": "",
   "topic": "",
   "subtopic": "",
-  "flags": [],
-  "images": [
-   "images/TET-2019-Paper-II/q108.webp"
+  "flags": [
+   "reocr"
   ],
+  "images": [],
   "in_site": true
  },
  {
@@ -3256,7 +3240,7 @@
   "paper": "Paper-II",
   "q_no": 109,
   "context": "Direction (Q.No. 108 - 110) :\nIn each of the following items one word is underlined. Four alternatives are given against each underlined word.\nSelect/Choose the word/phrases nearest in meaning to the underlined words.",
-  "question": "One should be precise in his speech and should not be impertinent in expression.",
+  "question": "One should be precise in his speech and should not be 'impertinent' in expression.\nSelect/Choose the word/phrases nearest in meaning to the underlined words.",
   "options": {
    "A": "impudent",
    "B": "restrained",
@@ -3274,10 +3258,10 @@
   "subject": "",
   "topic": "",
   "subtopic": "",
-  "flags": [],
-  "images": [
-   "images/TET-2019-Paper-II/q109.webp"
+  "flags": [
+   "reocr"
   ],
+  "images": [],
   "in_site": true
  },
  {
@@ -3287,7 +3271,7 @@
   "paper": "Paper-II",
   "q_no": 110,
   "context": "Direction (Q.No. 108 - 110) :\nIn each of the following items one word is underlined. Four alternatives are given against each underlined word.\nSelect/Choose the word/phrases nearest in meaning to the underlined words.",
-  "question": "A scientist generally carries out his investigations empirically.",
+  "question": "A scientist generally carries out his investigations 'empirically'.\nSelect/Choose the word/phrases nearest in meaning to the underlined words.",
   "options": {
    "A": "by intuitively",
    "B": "by observation and experiment",
@@ -3305,10 +3289,10 @@
   "subject": "",
   "topic": "",
   "subtopic": "",
-  "flags": [],
-  "images": [
-   "images/TET-2019-Paper-II/q110.webp"
+  "flags": [
+   "reocr"
   ],
+  "images": [],
   "in_site": true
  },
  {
@@ -3318,7 +3302,7 @@
   "paper": "Paper-II",
   "q_no": 111,
   "context": "Direction (Q.No. 111 - 114) :\nIn the following passage there are blanks each of which has been numbered. The suitable word for the blank has\nbeen mentioned against the number given below. Select the most appropriate word in the context of the whole\n\npassage.\nWhen I go into a stranger’s library I 111 round the book shelves. This is to know the type of person he is and\nI feel that I know the 112 to his mind.\nA house without books is a 113 house, no matter how rich the carpets are. These only tell you whether\nhe 114 a lot of money, but the books tell you whether he has a mind as well.",
-  "question": "",
+  "question": "In the following passage there are blanks each of which has been numbered. When I go into a stranger's library I '_'_ (111) round the book shelves. This is to know the type of person he is and I feel that I know the '_'_ (112) to his mind. A house without books is a '_'_ (113) house, no matter how rich the carpets are. These only tell you whether he '_'_ (114) a lot of money, but the books tell you whether he has a mind as well.\nSelect the most appropriate word in the context of the whole passage for blank (111).",
   "options": {
    "A": "wonder",
    "B": "run",
@@ -3337,12 +3321,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "question_short"
+   "reocr"
   ],
-  "images": [
-   "images/TET-2019-Paper-II/q111.webp",
-   "images/TET-2019-Paper-II/q111-1.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -3445,17 +3426,17 @@
   "paper": "Paper-II",
   "q_no": 115,
   "context": "Direction (Q.No. 115 - 117) :\nIn the following items some parts of the sentences have been jumbled. You are required to rearrange these parts\nwhich are labelled as PQRS. Choose the correct sequence of the labels to get the meaningful sentence.",
-  "question": "The management having agreed the workers called off the strike\nS\tR\nto increase their wages and returned to work\nQ\tP",
+  "question": "S: The management having agreed\nR: the workers called off the strike\nQ: to increase their wages\nP: and returned to work\nIn the following items some parts of the sentences have been jumbled. You are required to rearrange these parts which are labelled as PQRS. Choose the correct sequence of the labels to get the meaningful sentence.",
   "options": {
    "A": "SPQR",
    "B": "SQRP",
    "C": "SRPQ",
    "D": "SRQP"
   },
-  "answer": null,
+  "answer": "B",
   "answer_text": null,
   "answer_note": null,
-  "answer_source": null,
+  "answer_source": "ai_answer",
   "has_visual": true,
   "text_source": "pdf_text",
   "page": 113,
@@ -3463,10 +3444,10 @@
   "subject": "",
   "topic": "",
   "subtopic": "",
-  "flags": [],
-  "images": [
-   "images/TET-2019-Paper-II/q115.webp"
+  "flags": [
+   "reocr"
   ],
+  "images": [],
   "in_site": true
  },
  {
@@ -3476,17 +3457,17 @@
   "paper": "Paper-II",
   "q_no": 116,
   "context": "Direction (Q.No. 115 - 117) :\nIn the following items some parts of the sentences have been jumbled. You are required to rearrange these parts\nwhich are labelled as PQRS. Choose the correct sequence of the labels to get the meaningful sentence.",
-  "question": "Scientists carrying out a study of an ancient caused by man made carbondioxide emission\nP\tQ\nst\nglacier feeding the Ganga may melt before the end of 21 century because of climatic changes\nR\tS",
+  "question": "P: Scientists carrying out a study of an ancient\nQ: caused by man made carbondioxide emission\nR: glacier feeding the Ganga may melt before the end of 21ˢᵗ century\nS: because of climatic changes\nIn the following items some parts of the sentences have been jumbled. You are required to rearrange these parts which are labelled as PQRS. Choose the correct sequence of the labels to get the meaningful sentence.",
   "options": {
    "A": "SRPQ",
    "B": "PRSQ",
    "C": "PQSR",
    "D": "RQSP"
   },
-  "answer": null,
+  "answer": "B",
   "answer_text": null,
   "answer_note": null,
-  "answer_source": null,
+  "answer_source": "ai_answer",
   "has_visual": true,
   "text_source": "pdf_text",
   "page": 113,
@@ -3494,10 +3475,10 @@
   "subject": "",
   "topic": "",
   "subtopic": "",
-  "flags": [],
-  "images": [
-   "images/TET-2019-Paper-II/q116.webp"
+  "flags": [
+   "reocr"
   ],
+  "images": [],
   "in_site": true
  },
  {
@@ -3507,7 +3488,7 @@
   "paper": "Paper-II",
   "q_no": 117,
   "context": "Direction (Q.No. 115 - 117) :\nIn the following items some parts of the sentences have been jumbled. You are required to rearrange these parts\nwhich are labelled as PQRS. Choose the correct sequence of the labels to get the meaningful sentence.",
-  "question": "The essence of democracy for which every citizen must be\nP\tQ\neducated and matured is the active participation of the people in govt. affairs\nS\tR",
+  "question": "P: The essence of democracy\nQ: for which every citizen must be\nS: educated and matured\nR: is the active participation of the people in govt. affairs\nIn the following items some parts of the sentences have been jumbled. You are required to rearrange these parts which are labelled as PQRS. Choose the correct sequence of the labels to get the meaningful sentence.",
   "options": {
    "A": "PQSR",
    "B": "PRQS",
@@ -3525,10 +3506,10 @@
   "subject": "",
   "topic": "",
   "subtopic": "",
-  "flags": [],
-  "images": [
-   "images/TET-2019-Paper-II/q117.webp"
+  "flags": [
+   "reocr"
   ],
+  "images": [],
   "in_site": true
  },
  {

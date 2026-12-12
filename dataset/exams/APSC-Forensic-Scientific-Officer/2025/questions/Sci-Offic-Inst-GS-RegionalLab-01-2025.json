@@ -1462,7 +1462,7 @@
   "paper": "Sci-Offic-Inst-GS-RegionalLab-01-2025",
   "q_no": 51,
   "context": null,
-  "question": "Match List—I with List-—II and select the correct answer using the codes given below the Lists :\nList-I:\n  a. Sua Lua\n  b. Singhi Chham\n  c. Yak Chham\n  d. Ka Shad Suk Mynsiem\nList-II:\n  1. A folk dance of the Chang tribe of Nagaland\n  2. A harvest dance of Meghalaya\n  3. A snow lion dance of Sikkim\n  4.Tibetan-influenced masked dance performed by communities like the Monpa and Sherdukpen in Arunachal Pradesh, and by the Bhutia and Lepcha commu-nities in Sikkim\nCodes :",
+  "question": "Match List-I with List-II and select the correct answer using the codes given below the Lists :\nList-I:\n  a. Sua Lua\n  b. Singhi Chham\n  c. Yak Chham\n  d. Ka Shad Suk Mynsiem\nList-II:\n  1. A folk dance of the Chang tribe of Nagaland\n  2. A harvest dance of Meghalaya\n  3. A snow lion dance of Sikkim\n  4. Tibetan-influenced masked dance performed by communities like the Monpa and Sherdukpen in Arunachal Pradesh, and by the Bhutia and Lepcha communities in Sikkim",
   "options": {
    "A": "a-1, b-3, c-4, d-2",
    "B": "a-2, b-4, c-3, d-1",
@@ -1482,11 +1482,9 @@
   "subtopic": "",
   "match": true,
   "flags": [
-   "match_unverified"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-Forensic-Scientific-Officer-2025-Sci-Offic-Inst-GS-RegionalLab-01-2025/q051.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -1925,11 +1923,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "match_unverified"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-Forensic-Scientific-Officer-2025-Sci-Offic-Inst-GS-RegionalLab-01-2025/q066.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {

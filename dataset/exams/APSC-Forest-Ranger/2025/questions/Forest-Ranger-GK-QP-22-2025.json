@@ -35,12 +35,12 @@
   "paper": "Forest-Ranger-GK-QP-22-2025",
   "q_no": 2,
   "context": null,
-  "question": "Consider the following in the list given below : Carbon dioxide (CO2), Nitrogen oxides (NOx), Carbon monoxide (CO), Sulfur dioxide (SO2), ? Identify the most appropriate choice that can be included in the above list.\n(A) Hydrocarbons (HC) (Particulate matter (PM)\n(C) Volatile organic compounds (VOCs)",
+  "question": "Consider the following in the list given below :\nCarbon dioxide (CO₂), Nitrogen oxides (NOₓ), Carbon monoxide (CO), Sulfur dioxide (SO₂), ?\nIdentify the most appropriate choice that can be included in the above list.",
   "options": {
-   "A": "Any one of the above three choices",
-   "B": "3. Consider the following statements :",
-   "C": "1. The first batch of cheetahs was flown in from Namibia to Kuno National Park in Madhya Pradesh under the Project Cheetah in the year 2022.",
-   "D": "2. The first batch of cheetahs was flown in from South Africa to Kuno National Park in Madhya Pradesh under the Project Cheetah in the year 2022."
+   "A": "Hydrocarbons (HC)",
+   "B": "Particulate matter (PM)",
+   "C": "Volatile organic compounds (VOCs)",
+   "D": "Any one of the above three choices"
   },
   "answer": "D",
   "answer_text": null,
@@ -53,7 +53,9 @@
   "subject": "",
   "topic": "",
   "subtopic": "",
-  "flags": [],
+  "flags": [
+   "reocr"
+  ],
   "images": [],
   "in_site": true
  },

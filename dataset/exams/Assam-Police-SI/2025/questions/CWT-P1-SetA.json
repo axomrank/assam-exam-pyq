@@ -354,7 +354,7 @@
   "paper": "CWT-P1-SetA",
   "q_no": 13,
   "context": null,
-  "question": "The unique title ‘Roxoraj’ was given to Lakshminath Bezbaruah by which institution?",
+  "question": "The unique title 'Roxoraj' was given to Lakshminath Bezbaruah by which institution?",
   "options": {
    "A": "Asam Sahitya Sabha, at Sibsagar",
    "B": "Kashi Hindu Vishwavidyalaya, at Varanasi",
@@ -372,10 +372,10 @@
   "subject": "Art & Culture",
   "topic": "Assam Culture",
   "subtopic": "Assamese literary honours",
-  "flags": [],
-  "images": [
-   "images/Assam-Police-SI-2025-CWT-P1-SetA/q013.webp"
+  "flags": [
+   "reocr"
   ],
+  "images": [],
   "in_site": true
  },
  {

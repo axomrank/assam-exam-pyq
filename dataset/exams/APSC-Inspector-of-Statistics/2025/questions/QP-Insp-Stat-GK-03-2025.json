@@ -141,11 +141,10 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "symbols"
+   "symbols",
+   "image_dropped_checked"
   ],
-  "images": [
-   "images/APSC-Inspector-of-Statistics-2025-QP-Insp-Stat-GK-03-2025/q005.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -184,12 +183,12 @@
   "paper": "QP-Insp-Stat-GK-03-2025",
   "q_no": 7,
   "context": null,
-  "question": "Recently, one of the States became the first in India to implement the Scheduled Caste sub-categorization. With reference to this, consider the following statements and select the correct statement(s) from the codes given below.\n(i) Sub-categorization aims address the intra-category inequalities and ensure a more equitable distribution of benefits.\n(ii) Andhra Pradesh is the first State to implement SC sub-categorization. iii The Madiga community primarily in Telangana, Andhra Pradesh and Karnataka have been actively involved in agitation for sub-categorization of the SCs.\n(iv) The Supreme Court of India, in the case of E. V. Chinnaiah vs. the State of Andhra Pradesh, asserted that States have the authority to sub-classify SCs and STs based on varying levels of backwardness.\nCodes : (A (i) and (ii) ((i) and (iii)\n(i) and (iv)\n(i), (ii) and (iv)\n8. In 2004, the Indian Government began designating languages as 'Classical Languages' to acknowledge and preserve their ancient legacy. In 2024, Assamese language was also granted classical language status. With reference to the revised criteria for designating languages as classical language in 2024, consider the following statements and select the correct one from the codes given below.\n(i) High antiquity of (its) early texts/recorded history over a period of 500 to 1000 years.\n(ii) A rich body of ancient literature/texts, which is considered a heritage by generations of speakers.\n(iii) Presence of an original literary tradition not borrowed from another speech community.\n(iv) The language should possess knowledge texts, particularly prose texts, alongside poetry and epigraphical evidence.\nCodes :\n(A) (i)",
+  "question": "Recently, one of the States became the first in India to implement the Scheduled Caste sub-categorization. With reference to this, consider the following statements and select the correct statement(s) from the codes given below.\n(i) Sub-categorization aims to address the intra-category inequalities and ensure a more equitable distribution of benefits.\n(ii) Andhra Pradesh is the first State to implement SC sub-categorization.\n(iii) The Madiga community primarily in Telangana, Andhra Pradesh and Karnataka have been actively involved in agitation for sub-categorization of the SCs.\n(iv) The Supreme Court of India, in the case of E. V. Chinnaiah vs. the State of Andhra Pradesh, asserted that States have the authority to sub-classify SCs and STs based on varying levels of backwardness.",
   "options": {
-   "A": "(ii) and (iii)",
-   "B": "ii), (iii) and (iv)",
-   "C": "All statements are correct",
-   "D": "3 [ P.T.O."
+   "A": "(i) and (ii)",
+   "B": "(i) and (iii)",
+   "C": "(i) and (iv)",
+   "D": "(i), (iii) and (iv)"
   },
   "answer": "D",
   "answer_text": null,
@@ -203,11 +202,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "match_unverified"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-Inspector-of-Statistics-2025-QP-Insp-Stat-GK-03-2025/q007.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -217,12 +214,12 @@
   "paper": "QP-Insp-Stat-GK-03-2025",
   "q_no": 8,
   "context": null,
-  "question": "expiry of the full time allotted for each paper.\nNo Mobile Phone, Electronic Communication Device, etc., are allowed to be carried inside the Examination\nHall/Room by the candidates. Any Mobile Phone, Electronic Communication Device, etc., found in possession",
+  "question": "In 2004, the Indian Government began designating languages as 'Classical Languages' to acknowledge and preserve their ancient legacy. In 2024, Assamese language was also granted classical language status. With reference to the revised criteria for designating languages as classical language in 2024, consider the following statements and select the correct one from the codes given below.\n(i) High antiquity of (its) early texts/recorded history over a period of 500 to 1000 years.\n(ii) A rich body of ancient literature/texts, which is considered a heritage by generations of speakers.\n(iii) Presence of an original literary tradition not borrowed from another speech community.\n(iv) The language should possess knowledge texts, particularly prose texts, alongside poetry and epigraphical evidence.",
   "options": {
-   "A": "",
-   "B": "",
-   "C": "",
-   "D": ""
+   "A": "(i)",
+   "B": "(ii) and (iii)",
+   "C": "(ii), (iii) and (iv)",
+   "D": "All statements are correct"
   },
   "answer": "C",
   "answer_text": null,
@@ -236,12 +233,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete",
-   "options_repeat"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-Inspector-of-Statistics-2025-QP-Insp-Stat-GK-03-2025/q008.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -475,11 +469,10 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "possibly_merged"
+   "possibly_merged",
+   "reocr"
   ],
-  "images": [
-   "images/APSC-Inspector-of-Statistics-2025-QP-Insp-Stat-GK-03-2025/q016.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {

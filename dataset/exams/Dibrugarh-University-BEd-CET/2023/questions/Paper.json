@@ -170,10 +170,10 @@
    "C": "11:43 am",
    "D": "11: 49 am 12.10 3"
   },
-  "answer": null,
+  "answer": "A",
   "answer_text": null,
   "answer_note": null,
-  "answer_source": null,
+  "answer_source": "ai_answer",
   "has_visual": false,
   "text_source": "ocr",
   "page": 5,
@@ -885,10 +885,10 @@
    "C": "a-II, b-IV, c-III, d-I BED/D Scanned with OKEN Scanner",
    "D": "Lh2eppV"
   },
-  "answer": null,
+  "answer": "A",
   "answer_text": null,
   "answer_note": null,
-  "answer_source": null,
+  "answer_source": "ai_answer",
   "has_visual": false,
   "text_source": "ocr",
   "page": 12,
@@ -971,17 +971,17 @@
   "paper": "Paper",
   "q_no": 47,
   "context": null,
-  "question": "The name of Scientists and Inventions are given as- Name of Scientists\na. Graham Bell\nb. Marie Curie\nC. Thomas Edition\nd. Wilhelm Rontgen Find the correct match—\n(A) a-II, b-III, c-I, d-IV\n(B) a-I, b-II, c-III, d-IV\n(C) a-III, b−I, c-IV, d−II ()a-II, b−I, c-IV, d−III\n(A) Gulzar\n(B) Bhanu Athaiya\n(C) A. R. Rahman\n(D) M. M. Keeravani\nDelhi\n(C) Odisha )Tamil Nadu\n56. Who won the Orange Cap in IPL, 2023 ?\n(A) Rituraj Gaikwad Shubman Gill\n(C) Suryakumar Yadav\n(D) Y. Jaiswal\nBED/D Inventions",
+  "question": "The name of Scientists and Inventions are given as—\nList-I (Name of Scientists):\n  a. Graham Bell\n  b. Marie Curie\n  c. Thomas Edition\n  d. Wilhelm Rontgen\nList-II (Inventions):\n  I. Radioactivity\n  II. Telephone\n  III. X-Ray\n  IV. Phonograph\nFind the correct match—",
   "options": {
-   "A": "I. Radioactivity",
-   "B": "II. Telephone",
-   "C": "III. X-Ray",
-   "D": "IV. Phonograph"
+   "A": "a-II, b-III, c-I, d-IV",
+   "B": "a-I, b-II, c-III, d-IV",
+   "C": "a-III, b-I, c-IV, d-II",
+   "D": "a-II, b-I, c-IV, d-III"
   },
-  "answer": null,
+  "answer": "D",
   "answer_text": null,
   "answer_note": null,
-  "answer_source": null,
+  "answer_source": "ai_answer",
   "has_visual": false,
   "text_source": "ocr",
   "page": 14,
@@ -990,12 +990,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "symbols",
-   "match_unverified"
+   "reocr"
   ],
-  "images": [
-   "images/Dibrugarh-University-BEd-CET-2023-Paper/q047.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -1250,10 +1247,10 @@
    "C": "Laishram Sarita Devi",
    "D": "Mary Kom"
   },
-  "answer": null,
+  "answer": "B",
   "answer_text": null,
   "answer_note": null,
-  "answer_source": null,
+  "answer_source": "ai_answer",
   "has_visual": false,
   "text_source": "ocr",
   "page": 17,

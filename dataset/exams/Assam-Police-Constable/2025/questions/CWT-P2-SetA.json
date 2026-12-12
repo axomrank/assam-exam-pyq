@@ -39,7 +39,7 @@
   "options": {
    "A": "WHO",
    "B": "UNICEF",
-   "C": "",
+   "C": "UNDP",
    "D": "World Bank"
   },
   "answer": "B",
@@ -54,11 +54,9 @@
   "topic": "Organisations",
   "subtopic": "UNICEF reports",
   "flags": [
-   "options_incomplete"
+   "reocr"
   ],
-  "images": [
-   "images/Assam-Police-Constable-2025-CWT-P2-SetA/q002.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {

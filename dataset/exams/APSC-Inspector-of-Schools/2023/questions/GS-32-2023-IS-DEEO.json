@@ -548,10 +548,10 @@
   "subject": "",
   "topic": "",
   "subtopic": "",
-  "flags": [],
-  "images": [
-   "images/APSC-Inspector-of-Schools-2023-GS-32-2023-IS-DEEO/q019.webp"
+  "flags": [
+   "reocr"
   ],
+  "images": [],
   "in_site": true
  },
  {
@@ -2220,11 +2220,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "match_unverified"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-Inspector-of-Schools-2023-GS-32-2023-IS-DEEO/q076.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {

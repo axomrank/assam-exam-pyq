@@ -267,12 +267,12 @@
   "paper": "Insp-Stat-GK-04-2023",
   "q_no": 10,
   "context": null,
-  "question": "Which of the following statements are correct with regard to 'Orunodoi' Scheme of the Government of Assam?\n(i) It envisages poverty alleviation.",
+  "question": "Which of the following statements are correct with regard to 'Orunodoi' Scheme of the Government of Assam?\n(i) It envisages poverty alleviation.\n(ii) It envisages socio-economic inclusion of financially vulnerable families.\n(iii) It aims to generate employment through intermittent financial assistance.\n(iv) It provides minimum cash flow to underprivileged families.\nSelect the correct statements using the codes given below.",
   "options": {
-   "A": "ii) It envisages socio-economic inclusion of financially vulnerable families.",
-   "B": "iii) It aims to generate employment through intermittent financial assistance.",
-   "C": "iv) It provides minimum cash flow to underprivileged families. Select the correct statements using the codes given below.",
-   "D": "Only (i), (ii) and (iii) Only (ii), (iii) and (iv) Only (i), (iii) and (iv) Only (i),(ii) and (iv)"
+   "A": "Only (i), (ii) and (iii)",
+   "B": "Only (ii), (iii) and (iv)",
+   "C": "Only (i), (iii) and (iv)",
+   "D": "Only (i), (ii) and (iv)"
   },
   "answer": "D",
   "answer_text": null,
@@ -286,11 +286,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "match_unverified"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-Inspector-of-Statistics-2023-Insp-Stat-GK-04-2023/q010.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -493,11 +491,10 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "symbols"
+   "symbols",
+   "image_dropped_checked"
   ],
-  "images": [
-   "images/APSC-Inspector-of-Statistics-2023-Insp-Stat-GK-04-2023/q017.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -2231,10 +2228,10 @@
   "subject": "",
   "topic": "",
   "subtopic": "",
-  "flags": [],
-  "images": [
-   "images/APSC-Inspector-of-Statistics-2023-Insp-Stat-GK-04-2023/q076.webp"
+  "flags": [
+   "reocr"
   ],
+  "images": [],
   "in_site": true
  },
  {
@@ -2302,11 +2299,11 @@
   "paper": "Insp-Stat-GK-04-2023",
   "q_no": 79,
   "context": null,
-  "question": "According to the GDP growth forecast report of the Asian Development Bank\n(i) India's economy to grow by 6·4% in FY-2023, rise to 6·7% in FY-2024\n(ii) inflation will likely moderate to 5% in FY-2023 and slow further to 4·5% in FY-2024",
+  "question": "According to the GDP growth forecast report of the Asian Development Bank\n(i) India's economy to grow by 6.4% in FY-2023, rise to 6.7% in FY-2024\n(ii) inflation will likely moderate to 5% in FY-2023 and slow further to 4.5% in FY-2024\n(iii) geopolitical tensions and weather-related shocks are key risks to India's economic outlook\n(iv) manufacturing growth in FY-2023 is expected to improve by a strong global demand\nSelect the correct answer using the codes given below.",
   "options": {
-   "A": "iii geopolitical tensions and weather-related shocks are key risks to India's economic outlook",
-   "B": "iv) manufacturing growth in FY-2023 is expected to improve by a strong global demand Select the correct answer using the codes given below.",
-   "C": "Only (i) and (iv) are correct Only (i), (iii) and (iv) are correct Only (i), (ii) and (iii) are correct",
+   "A": "Only (i) and (iv) are correct",
+   "B": "Only (i), (iii) and (iv) are correct",
+   "C": "Only (i), (ii) and (iii) are correct",
    "D": "All of the above are correct"
   },
   "answer": "C",
@@ -2321,11 +2318,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "match_unverified"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-Inspector-of-Statistics-2023-Insp-Stat-GK-04-2023/q079.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -2335,12 +2330,12 @@
   "paper": "Insp-Stat-GK-04-2023",
   "q_no": 80,
   "context": null,
-  "question": "Consider the following statements and ascertain their correctness :",
+  "question": "Consider the following statements and ascertain their correctness :\n(i) Nepal has decided to allow India to develop a second hydropower project in the country.\n(ii) At present, India is developing a 900 MW Arun–III hydroelectric project in Nepal which is scheduled to be completed in 2024.\n(iii) Indo-Nepal collaboration in the field of hydroelectric power will continue another 27 years.\n(iv) This collaboration is made on the basis of 50 : 50 power sharing pattern.\nSelect the correct statements using the codes given below.",
   "options": {
-   "A": "i) Nepal has decided to allow India to develop a second hydropower project in the country.",
-   "B": "ii) At present, India is developing a 900 MW Arun-III hydroelectric project in Nepal which is scheduled to be completed in 2024.",
-   "C": "iii) Indo-Nepal collaboration in the field of hydroelectric power will continue another 27 years.",
-   "D": "iv) This collaboration is made on the basis of 50:50 power sharing pattern. Select the correct statements using the codes given below. Only (i) and (ii) are correct Only (ii) and (ii) are correct Only (ii) and (iv) are correct Only (iv) and (i) are correct"
+   "A": "Only (i) and (ii) are correct",
+   "B": "Only (ii) and (iii) are correct",
+   "C": "Only (iii) and (iv) are correct",
+   "D": "Only (iv) and (i) are correct"
   },
   "answer": "A",
   "answer_text": null,
@@ -2354,12 +2349,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "possibly_merged",
-   "match_unverified"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-Inspector-of-Statistics-2023-Insp-Stat-GK-04-2023/q080.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -2514,12 +2506,12 @@
   "paper": "Insp-Stat-GK-04-2023",
   "q_no": 86,
   "context": null,
-  "question": "On April 19, 2023, the Union Cabinet approved the 'National Quantum Mission' for promoting the quantum technology sector and promoting economic growth through its development. Consider the following in connection with this mission :",
+  "question": "On April 19, 2023, the Union Cabinet approved the 'National Quantum Mission' for promoting the quantum technology sector and promoting economic growth through its development. Consider the following in connection with this mission :\n(i) The mission aims to make India a leading nation in the quantum technology sector and promote economic growth\n(ii) The total cost of the mission is over six thousand crore rupees\n(iii) The mission will run from 2023-24 to 2028-29\n(iv) Currently, six countries including USA, Canada, and France have quantum technology\nSelect the correct answer using the codes given below.",
   "options": {
-   "A": "i)The mission aims to make India a leading nation in the quantum technology sector and promote economic growth",
-   "B": "ii) The total cost of the mission is over six thousand crore rupees",
-   "C": "iii) The mission will run from 2023-24 to 2028-29",
-   "D": "iv) Currently, six countries including USA, Canada, and France have quantum technology Select the correct answer using the codes given below. Only (i), (ii) and (iii) are true Onlyi),(ii) and(ivare true Only (i), (ii) and (iv) are true Only (ii), (ii and (iv are true"
+   "A": "Only (i), (ii) and (iii) are true",
+   "B": "Only (i), (iii) and (iv) are true",
+   "C": "Only (i), (ii) and (iv) are true",
+   "D": "Only (ii), (iii) and (iv) are true"
   },
   "answer": "C",
   "answer_text": null,
@@ -2533,12 +2525,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "possibly_merged",
-   "match_unverified"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-Inspector-of-Statistics-2023-Insp-Stat-GK-04-2023/q086.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -2716,11 +2705,10 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "possibly_merged"
+   "possibly_merged",
+   "reocr"
   ],
-  "images": [
-   "images/APSC-Inspector-of-Statistics-2023-Insp-Stat-GK-04-2023/q092.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -2788,9 +2776,9 @@
   "paper": "Insp-Stat-GK-04-2023",
   "q_no": 95,
   "context": null,
-  "question": "Consider the following statements :\n(i) The first census of water bodies\nacross the nation was\nconducted by the Ministry of\nJal Shakti.\n(ii) Top five States in terms of the\nnumber of water bodies are\nWest Bengal, Uttar Pradesh,\nAndhra Pradesh, Odisha and\nAssam.\n(iii) These five States constituted\naround 53% of the total water\nbodies in the country.\nWhich of the above statements is/\nare correct?",
+  "question": "Consider the following statements :\n(i) The first census of water bodies across the nation was conducted by the Ministry of Jal Shakti.\n(ii) Top five States in terms of the number of water bodies are West Bengal, Uttar Pradesh, Andhra Pradesh, Odisha and Assam.\n(iii) These five States constituted around 53% of the total water bodies in the country.\nWhich of the above statements is/are correct?",
   "options": {
-   "A": "Only (i) and (ii) are correct",
+   "A": "Only (i) and (iii) are correct",
    "B": "Only (ii) and (iii) are correct",
    "C": "Only (i) and (ii) are correct",
    "D": "All of the above are correct"
@@ -2807,11 +2795,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_repeat"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-Inspector-of-Statistics-2023-Insp-Stat-GK-04-2023/q095.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {

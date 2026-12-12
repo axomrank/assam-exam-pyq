@@ -209,11 +209,11 @@
   "paper": "GS-INSPFAC-01-2024",
   "q_no": 8,
   "context": null,
-  "question": "Consider the following statements :\n(i) The Government of India Act, 1935 introduced provincial autonomy and abolished dyarchy.\n(ii) The Government of India Act, 1935 was opposed by the Indian National Congress.\n(iii) Mahatma Gandhi remarked about the Act that \"It was a new charter of bondage\".\n(iv) The Government of India Act, 1935 led to the separation of Burma from British India.\nWhich of the statements given above are correct?",
+  "question": "Consider the following statements :\n  (i) The Government of India Act, 1935 introduced provincial autonomy and abolished dyarchy.\n  (ii) The Government of India Act, 1935 was opposed by the Indian National Congress.\n  (iii) Mahatma Gandhi remarked about the Act that \"It was a new charter of bondage\".\n  (iv) The Government of India Act, 1935 led to the separation of Burma from British India.\nWhich of the statements given above are correct?",
   "options": {
    "A": "(i) and (ii) only",
-   "B": "i) and (iii) only",
-   "C": "i), (i) and (iv) only",
+   "B": "(i) and (iii) only",
+   "C": "(i), (ii) and (iv) only",
    "D": "All of the above"
   },
   "answer": "C",
@@ -227,10 +227,10 @@
   "subject": "",
   "topic": "",
   "subtopic": "",
-  "flags": [],
-  "images": [
-   "images/APSC-Inspector-of-Factories-2024-GS-INSPFAC-01-2024/q008.webp"
+  "flags": [
+   "reocr"
   ],
+  "images": [],
   "in_site": true
  },
  {
@@ -2805,12 +2805,12 @@
   "paper": "GS-INSPFAC-01-2024",
   "q_no": 95,
   "context": null,
-  "question": "If λ1 and λ2 be the wavelengths of an electron accelerated by potential difference of 49 volts and 100 volts respectively, then the relation between λ1 and λ2 is 7",
+  "question": "If λ₁ and λ₂ be the wavelengths of an electron accelerated by potential difference of 49 volts and 100 volts respectively, then the relation between λ₁ and λ₂ is",
   "options": {
-   "A": "λ1 10",
-   "B": "λ1 10 = 7",
-   "C": "$λ_1$ 7 100",
-   "D": "λ_1 = 49 100"
+   "A": "λ₁ = (7/10)λ₂",
+   "B": "λ₁ = (10/7)λ₂",
+   "C": "λ₁ = (7/100)λ₂",
+   "D": "λ₁ = (49/100)λ₂"
   },
   "answer": "B",
   "answer_text": null,
@@ -2824,11 +2824,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "symbols"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-Inspector-of-Factories-2024-GS-INSPFAC-01-2024/q095.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -2944,11 +2942,10 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "symbols"
+   "symbols",
+   "image_dropped_checked"
   ],
-  "images": [
-   "images/APSC-Inspector-of-Factories-2024-GS-INSPFAC-01-2024/q099.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {

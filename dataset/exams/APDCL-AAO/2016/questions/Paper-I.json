@@ -572,17 +572,17 @@
   "paper": "Paper-I",
   "q_no": 101,
   "context": null,
-  "question": "Asomiya Lorar Mitra was authored by -\nAnandaram Dhekial Phukan\tS.K. Bhuyan\nH.K. Barpujari\tAnundooram Barooah",
+  "question": "Asomiya Lorar Mitra was authored by -",
   "options": {
-   "A": "",
-   "B": "",
-   "C": "",
-   "D": ""
+   "A": "Anandaram Dhekial Phukan",
+   "B": "H.K. Barpujari",
+   "C": "S.K. Bhuyan",
+   "D": "Anundooram Barooah"
   },
-  "answer": null,
+  "answer": "A",
   "answer_text": null,
   "answer_note": null,
-  "answer_source": null,
+  "answer_source": "ai_answer",
   "has_visual": true,
   "text_source": "pdf_text",
   "page": 11,
@@ -591,12 +591,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete",
-   "options_repeat"
+   "reocr"
   ],
-  "images": [
-   "images/APDCL-AAO-2016-Paper-I/q101.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -606,17 +603,17 @@
   "paper": "Paper-I",
   "q_no": 102,
   "context": null,
-  "question": "The Aligarh Movement wanted to\nRevive Islam\tPartition India\nPurify Islam\tWage a religious war",
+  "question": "The Aligarh Movement wanted to",
   "options": {
-   "A": "",
-   "B": "",
-   "C": "",
-   "D": ""
+   "A": "Revive Islam",
+   "B": "Purify Islam",
+   "C": "Partition India",
+   "D": "Wage a religious war"
   },
-  "answer": null,
+  "answer": "A",
   "answer_text": null,
   "answer_note": null,
-  "answer_source": null,
+  "answer_source": "ai_answer",
   "has_visual": true,
   "text_source": "pdf_text",
   "page": 11,
@@ -625,12 +622,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete",
-   "options_repeat"
+   "reocr"
   ],
-  "images": [
-   "images/APDCL-AAO-2016-Paper-I/q102.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -640,17 +634,17 @@
   "paper": "Paper-I",
   "q_no": 103,
   "context": null,
-  "question": "Utilitarianism was a political philosophy attributed to\nJeremy Bentham\tLord William Bentinck\nLord Macaulay\tLord Ripon",
+  "question": "Utilitarianism was a political philosophy attributed to",
   "options": {
-   "A": "",
-   "B": "",
-   "C": "",
-   "D": ""
+   "A": "Jeremy Bentham",
+   "B": "Lord Macaulay",
+   "C": "Lord William Bentinck",
+   "D": "Lord Ripon"
   },
-  "answer": null,
+  "answer": "A",
   "answer_text": null,
   "answer_note": null,
-  "answer_source": null,
+  "answer_source": "ai_answer",
   "has_visual": true,
   "text_source": "pdf_text",
   "page": 11,
@@ -659,12 +653,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete",
-   "options_repeat"
+   "reocr"
   ],
-  "images": [
-   "images/APDCL-AAO-2016-Paper-I/q103.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -703,17 +694,17 @@
   "paper": "Paper-I",
   "q_no": 105,
   "context": null,
-  "question": "Which is not a major port on the east coast?\nParadeep\tCochin\nKolkata\tVishakhapatnam",
+  "question": "Which is not a major port on the east coast?",
   "options": {
-   "A": "",
-   "B": "",
-   "C": "",
-   "D": ""
+   "A": "Paradeep",
+   "B": "Kolkata",
+   "C": "Cochin",
+   "D": "Vishakhapatnam"
   },
-  "answer": null,
+  "answer": "C",
   "answer_text": null,
   "answer_note": null,
-  "answer_source": null,
+  "answer_source": "ai_answer",
   "has_visual": true,
   "text_source": "pdf_text",
   "page": 11,
@@ -722,12 +713,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete",
-   "options_repeat"
+   "reocr"
   ],
-  "images": [
-   "images/APDCL-AAO-2016-Paper-I/q105.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -737,17 +725,17 @@
   "paper": "Paper-I",
   "q_no": 106,
   "context": null,
-  "question": "How far apart are rails in a broad gauge line system?\n1.676 metres\t1.845 metres\n1.576 metres\t1.453",
+  "question": "How far apart are rails in a broad gauge line system?",
   "options": {
-   "A": "",
-   "B": "",
-   "C": "",
-   "D": ""
+   "A": "1.676 metres",
+   "B": "1.576 metres",
+   "C": "1.845 metres",
+   "D": "1.453"
   },
-  "answer": null,
+  "answer": "A",
   "answer_text": null,
   "answer_note": null,
-  "answer_source": null,
+  "answer_source": "ai_answer",
   "has_visual": true,
   "text_source": "pdf_text",
   "page": 11,
@@ -756,12 +744,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete",
-   "options_repeat"
+   "reocr"
   ],
-  "images": [
-   "images/APDCL-AAO-2016-Paper-I/q106.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -805,17 +790,17 @@
   "paper": "Paper-I",
   "q_no": 108,
   "context": null,
-  "question": "For how long can a member of the council of ministers in the state hold office without being\na member of the state legislature?\nOne year\tSix months\nNine months\tThree months",
+  "question": "For how long can a member of the council of ministers in the state hold office without being a member of the state legislature?",
   "options": {
-   "A": "",
-   "B": "",
-   "C": "",
-   "D": ""
+   "A": "One year",
+   "B": "Nine months",
+   "C": "Six months",
+   "D": "Three months"
   },
-  "answer": null,
+  "answer": "C",
   "answer_text": null,
   "answer_note": null,
-  "answer_source": null,
+  "answer_source": "ai_answer",
   "has_visual": true,
   "text_source": "pdf_text",
   "page": 12,
@@ -824,12 +809,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete",
-   "options_repeat"
+   "reocr"
   ],
-  "images": [
-   "images/APDCL-AAO-2016-Paper-I/q108.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -868,17 +850,17 @@
   "paper": "Paper-I",
   "q_no": 110,
   "context": null,
-  "question": "In which state was Panchayati Raj first introduced?\n(a) Gujarat\t(c) Tamil Nadu\n(b) Andhra Pradesh\t(d) Rajasthan\n111.The Ninth Schedule of the Indian Constitution\n(a) Formed part of the original constitution\n(b) Was added to the constitution by the First Amendment\n(c) Was added to the constitution by the 24th Amendment\n(d) Was added to the constitution by the 42nd Amendment\n112.The local MLAs and MPs are ex-offiicio members of?\n(a) Zilla Parishad\t(c) Panchayat\n(b) Panchayat Samiti\t(d) All these bodies\n113. The Reserve Bank of India (RBI) was established in the year\n(a) 1935\t(c) 1949\n(b) 1947\t(d) 1951\n114. A tax that takes away a higher proportion of one’s income as the income rises is termed as\n(a) Indirect tax\t(c) Regressive tax\n(b) Proportional tax\t(d) Progressive tax\n115. Foot and mouth disease occurs in\n(a) cattle\t(c) cattle and pigs\n(b) cattle and sheep\t(d) cattle, sheep and pigs\n116. The Prime Minister holds office\n(a) For a fixed term of five years\n(b) During the pleasure of the President\n(c) As long as he enjoys the confidence of the parliament\n(d) As long as he enjoys the confidence of the council of ministers\n117. Who wrote a book describing the theory of economic drain of India during the British rule?\n(a) Dadabhai Naoroji\t(c) Jawaharlal Nehru\n(b) Lala Lajpat Rai\t(d) Gopal Krishna Gokhale\n118. What is meant by the ‘roaring forties’\n(a) Tides around 40 degree\n(b) Seasonal winds over Australia\n(c) Westerlies between 40 and 60 degree latitudes North and south\n(d) A country with most people in the middle age group\n-12-\n119. The rocks in the Himalayan system are mainly\n(a) sedimentary\t(c) plutonic\n(b) igneous\t(d) none of these\n120. Which of the following political party enjoys the distinction of having formed the first non-\nCongress Government in an Indian state?\n(a) DMK in Tamil Nadu\t(c) Communists in Kerala\n(b) Akalis in Punjab\t(d) Janata Party in Karnataka\n121. Directive Principles in Indian Constitution are\n(a) Directives to the state to pursue a policy of non-alignment\n(b) Positive instructions to government to work for the attainment of set objectives\n(c) Negative injunctions to government to refrain from encroaching on the freedom of the\npeople\n(d) Directives to the state to enhance the international prestige of the country\n122. The President of India can declare national emergency\n(a) Only in the event of foreign attack\n(b) Only in the event of armed rebellion\n(c) Due to threat arising on account of foreign attack or armed rebellion\n(d) In none of these cases\n123. Which President of India held office for two consecutive terms?\n(a) Dr. Rajendra Prasad\t(c) Dr. Zakir Hussain\n(b) Dr. S. Radhakrishnan\t(d) Both (a) and (b)\n124. Vinegar is acidic in nature due to the presence of\n(a) Citric acid\t(c) Hydrochloric acid\n(b) Sulphuric acid\t(d) Acetic acid\n125. Farrel’s Law is concerned with the\n(a) Direction of winds\t(c) Intensity of waves\n(b) Velocity of winds\t(d) Thermal flow\n126. The Noble Peace Prize 2015 was awarded to\n(a) Kailash Satyatarthi\t(c) National Dialogue Quartet\n(b) Kailash Satyatarthi and Mallala jointly\t(d) None of these\n127. A gas which is not present in normal samples of air is\n(a) neon\t(c) carbon dioxide\n(b) chlorine\t(d) helium\n128. What is incoming solar radiation known as?\n(a) radiation\t(c) insolation\n(b) refraction\t(d) reflection\n129. The gland that contains the body’s thermostat is\n(a) pineal\t(c) thyroid\n(b) pituitary\t(d) hypothalamus\n130. A catalyst is a substance which\n(a) Stops a chemical reaction\t(c) Increases the speed of a reaction\n(b) Helps initiate a reaction\t(d) Decreases the speed of a reaction\n131. In which sequence did the Europeans arrive in India?\n(A) French (B) British (C) Portuguese (D) Dutch\n(a) CDBA\t(c) DCBA\n(b) CADB\t(d) BCDA\n-13-\n132. Who were the first kings to issue gold coins in India?\n(a) Mauryas\t(c) Guptas\n(b) Indo-Greeks\t(d) Kushans\n133. Who is generally referred to as the ‘Grand Old man of India’?\n(a) Khan Abdul Gaffar Khan\t(c) Lal Bahadur Shastri\n(b) Jayaprakash Narayan\t(d) Dadabhai Naoroji\n134. The seats of power of the Holkar and Bhonsle were respectively at\n(a) Indore and Nagpur\t(c) Baroda and Indore\n(b) Baroda and Nagpur\t(d) Nagpur and Indore\n135. India Divided was authored by\n(a) Firoz Shah Mehta\t(c) Vallabhbhai Patel\n(b) Rajendra Prasad\t(d) Lala Lajpat Rai\n136. Hirakud multi-purpose project is on the river\n(a) Chambal\t(c) Sutlej\n(b) Godavari\t(d) Mahanadi\n137. Who commented, “ The Cripps’ Mission was a post-dated cheque…”?\n(a) Mahatma Gandhi\t(c) Subhash Chandra Bose\n(b) Jawaharlal Nehru\t(d) Sardar Patel\n138. An object weighs most in\n(a) air\t(c) hydrogen\n(b) water\t(d) vacuum\n139. Raindrops are spherical due to\n(a) viscosity of water\t(c) continuous evaporation\n(b) surface tension\t(d) air friction\n140. Which of the following is not included in Mughal paintings?\n(a) Islamic theology\t(c) Flowers and trees\n(b) Hunting scenes\t(d) Portraits\n141. Which crop will be ideal in an area with annual rainfall of more than 200 cms and sloping\nhills?\n(a) Jute\t(c) Maize\n(b) Cotton\t(d) Tea\n142. Which of the following classes participated the least in the Indian national Movement?\n(a) Capitalists\t(c) Government officials\n(b) Princes of states\t(d) Peasants\n143. Proteins are made up from\n(a) sugars\t(c) amino acids\n(b) fatty acids\t(d) hydroxy acids\n-14-\n144. Match the following\nA. Chalukyas\t1. Madurai\nB. Pallavas\t2. Kanauj\nC. Harsha\t3. Badami\nD. Pandyas\t4. Kanchipuram\nA B C D\n(a) 3 4 2 1\n(b) 4 3 2 1\n(c) 1 4 2 3\n(d) 1 3 2 4\n145. Which of the following is not true about Reserve Bank of India (RBI)?\n(a) It regulates the currency and credit system of India\n(b) Foreign exchange reserves are kept by RBI\n(c) One rupee notes are issued by RBI\n(d) It formulates the monetary policy of India\n146. The headquarters of Asian Development Bank is in\n(a) Tokyo\t(c) Manila\n(b) Singapore\t(d) Bangkok\n147. Which of the following about the Football World Cup is incorrect?\n(a) The Football World Cup is organised by FIFA\n(b) The World Cup is called ‘Jules Rimet Cup’\n(c) The first Football World Cup was organised in 1931\n(d) The first Football World Cup was held in Uruguay\n148. The 18th Asian Games will be held in\n(a) Jakarta\t(c) South Korea\n(b) Colombo\t(d) Kuala Lampur\n149. Which of the following venues and years regarding Cricket World Cup is wrongly matched?\n(a) 1975 – England\t(c) 1983 - England\n(b) 1979 – Australia\t(d) 1987 - India\n150. Find out the wrong match in the following newspapers and their country of publication",
+  "question": "In which state was Panchayati Raj first introduced?",
   "options": {
-   "A": "The Age - Australia",
-   "B": "The Gazette - Canada",
-   "C": "The Courier – United States of America",
-   "D": "International Herald Tribune – France ***** -15- Space for Rough Work -16-"
+   "A": "Gujarat",
+   "B": "Andhra Pradesh",
+   "C": "Tamil Nadu",
+   "D": "Rajasthan"
   },
-  "answer": null,
+  "answer": "D",
   "answer_text": null,
   "answer_note": null,
-  "answer_source": null,
+  "answer_source": "ai_answer",
   "has_visual": true,
   "text_source": "pdf_text",
   "page": 12,
@@ -887,15 +869,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "possibly_merged"
+   "reocr"
   ],
-  "images": [
-   "images/APDCL-AAO-2016-Paper-I/q110.webp",
-   "images/APDCL-AAO-2016-Paper-I/q110-1.webp",
-   "images/APDCL-AAO-2016-Paper-I/q110-2.webp",
-   "images/APDCL-AAO-2016-Paper-I/q110-3.webp",
-   "images/APDCL-AAO-2016-Paper-I/q110-4.webp"
-  ],
+  "images": [],
   "in_site": true
  }
 ]

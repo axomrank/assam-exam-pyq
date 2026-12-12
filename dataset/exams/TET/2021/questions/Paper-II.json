@@ -93,17 +93,17 @@
   "paper": "Paper-II",
   "q_no": 4,
   "context": null,
-  "question": "– “Education is not preparation for life, Education is life\nitself” ?",
+  "question": "Who said, \"Education is not preparation for life, Education is life itself\" ?",
   "options": {
-   "A": "’",
-   "B": "",
-   "C": "",
-   "D": ""
+   "A": "Aristotle",
+   "B": "John Dewey",
+   "C": "Allan Bloom",
+   "D": "Herbert Spencer"
   },
-  "answer": null,
+  "answer": "B",
   "answer_text": null,
   "answer_note": null,
-  "answer_source": null,
+  "answer_source": "ai_answer",
   "has_visual": true,
   "text_source": "pdf_text",
   "page": 10,
@@ -112,12 +112,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete",
-   "options_repeat"
+   "reocr"
   ],
-  "images": [
-   "images/TET-2021-Paper-II/q004.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -243,7 +240,7 @@
   "paper": "Paper-II",
   "q_no": 9,
   "context": null,
-  "question": "Which among the following action by a teacher can help to motivate\nchildren ?\na. Rewarding good behaviour\tb. Lively classroom atmosphere\nc. Use of teaching aids\td. Frequent test\ne. Stress on memorising\tf. Giving free periods\nChoose the correct options.",
+  "question": "Which among the following action by a teacher can help to motivate children ?\na. Rewarding good behaviour\nb. Lively classroom atmosphere\nc. Use of teaching aids\nd. Frequent test\ne. Stress on memorising\nf. Giving free periods\nChoose the correct options.",
   "options": {
    "A": "a, b and c only",
    "B": "d, e and f only",
@@ -261,10 +258,10 @@
   "subject": "",
   "topic": "",
   "subtopic": "",
-  "flags": [],
-  "images": [
-   "images/TET-2021-Paper-II/q009.webp"
+  "flags": [
+   "reocr"
   ],
+  "images": [],
   "in_site": true
  },
  {
@@ -332,7 +329,7 @@
   "paper": "Paper-II",
   "q_no": 12,
   "context": null,
-  "question": "Theory of Intelligence and their procedures are given below :\nTheory of Intelligence Procedures\nList-I:\n  a. Two factor theory\n  b. Multi-factor theory\n  c. Group factor theory\n  d. Sampling theory\nList-II:\n  i. Thorndike\n  ii. Spearman\n  iii. Thomson\n  iv. Thurstone\nChoose the correct match :",
+  "question": "Theory of Intelligence and their procedures are given below :\nList-I (Theory of Intelligence):\n  a. Two factor theory\n  b. Multi-factor theory\n  c. Group factor theory\n  d. Sampling theory\nList-II (Procedures):\n  i. Thorndike\n  ii. Spearman\n  iii. Thomson\n  iv. Thurstone\nChoose the correct match :",
   "options": {
    "A": "a-ii, b-iii, c-i, d-iv",
    "B": "a-i, b-ii, c-iii, d-iv",
@@ -350,10 +347,10 @@
   "subject": "",
   "topic": "",
   "subtopic": "",
-  "flags": [],
-  "images": [
-   "images/TET-2021-Paper-II/q012.webp"
+  "flags": [
+   "reocr"
   ],
+  "images": [],
   "in_site": true
  },
  {
@@ -1701,7 +1698,7 @@
   "options": {
    "A": "ax² + bx + c < 0",
    "B": "ax + by + c ≥ 0",
-   "C": "ax + b < 0 UPT-2021/P-II/A 50",
+   "C": "ax + b < 0",
    "D": "ax² + bx + c ≤ 0"
   },
   "answer": "A",
@@ -1715,10 +1712,10 @@
   "subject": "",
   "topic": "",
   "subtopic": "",
-  "flags": [],
-  "images": [
-   "images/TET-2021-Paper-II/q058.webp"
+  "flags": [
+   "reocr"
   ],
+  "images": [],
   "in_site": true
  },
  {
@@ -2326,11 +2323,11 @@
   "paper": "Paper-II",
   "q_no": 79,
   "context": null,
-  "question": "Time required to liberate 3 g of copper by passing a current of 5 A through a\nsolution of copper sulphate will be :",
+  "question": "Time required to liberate 3 g of copper by passing a current of 5 A through a solution of copper sulphate will be :",
   "options": {
    "A": "1.82 × 10³ s",
    "B": "1.82 × 10⁴ s",
-   "C": "1.82 × 10⁵ s UPT-2021/P-II/A 66",
+   "C": "1.82 × 10⁵ s",
    "D": "1.82 × 10⁶ s"
   },
   "answer": "A",
@@ -2344,10 +2341,10 @@
   "subject": "",
   "topic": "",
   "subtopic": "",
-  "flags": [],
-  "images": [
-   "images/TET-2021-Paper-II/q079.webp"
+  "flags": [
+   "reocr"
   ],
+  "images": [],
   "in_site": true
  },
  {
@@ -3314,7 +3311,7 @@
   "paper": "Paper-II",
   "q_no": 113,
   "context": "Direction (Q. No. 91 to 120)\nFor the following questions match the correct alternative :",
-  "question": "The girl always hangs about her mother. (Phrasal Verb Meaning)",
+  "question": "The girl always 'hangs about' her mother. (Phrasal Verb Meaning)",
   "options": {
    "A": "remain near",
    "B": "hanging up",
@@ -3332,10 +3329,10 @@
   "subject": "",
   "topic": "",
   "subtopic": "",
-  "flags": [],
-  "images": [
-   "images/TET-2021-Paper-II/q113.webp"
+  "flags": [
+   "reocr"
   ],
+  "images": [],
   "in_site": true
  },
  {

@@ -1589,12 +1589,12 @@
   "paper": "AM-AEGCL-GS-13-2023",
   "q_no": 57,
   "context": null,
-  "question": "Match the countries of Central Asia with their capitals correctly : Countries of Capitals Central Asia\nList-I:\n  a. Azerbaijan\n  b. Uzbekistan\n  C. Turkmenistan\n  d. Kazakhstan\nList-II:\n  1. Ashgabat\n  2. Astana\n  3. Baku\n  4. Tashkent\nSelect the correct answer using the codes given below. 2a",
+  "question": "Match the countries of Central Asia with their capitals correctly :\nList-I (Countries of Central Asia):\n  a. Azerbaijan\n  b. Uzbekistan\n  c. Turkmenistan\n  d. Kazakhstan\nList-II (Capitals):\n  1. Ashgabat\n  2. Astana\n  3. Baku\n  4. Tashkent\nSelect the correct answer using the codes given below.",
   "options": {
-   "A": "a b c d 4 1 2 3",
-   "B": "a b 2 3 4",
-   "C": "a b c d 1 4 2 3",
-   "D": "a b c d 3 4 1 2"
+   "A": "a-4, b-1, c-2, d-3",
+   "B": "a-2, b-3, c-4, d-1",
+   "C": "a-1, b-4, c-2, d-3",
+   "D": "a-3, b-4, c-1, d-2"
   },
   "answer": "D",
   "answer_text": null,
@@ -1609,11 +1609,9 @@
   "subtopic": "",
   "match": true,
   "flags": [
-   "match_unverified"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-AEGCL-Assistant-Manager-2023-AM-AEGCL-GS-13-2023/q057.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -1710,12 +1708,12 @@
   "paper": "AM-AEGCL-GS-13-2023",
   "q_no": 61,
   "context": null,
-  "question": "Match the folk theatres of India with their States of origin : Folk theatres States\na. Tamasha . Tamil Nadu +\nb. Therukoothu 2. Maharashtra b\nc. Theyyam 3. West Bengal\nd. Jatra : 4. Kerala\ne. Bhaona : 5. Goa and Konkan region\nf. Dashavatar 6.Assam\nSelect the correct answer using the\ncodes given below.\n(A) a b : f luqyo 4 3 6 5",
+  "question": "Match the folk theatres of India with their States of origin :\nList-I (Folk theatres):\n  a. Tamasha\n  b. Therukoothu\n  c. Theyyam\n  d. Jatra\n  e. Bhaona\n  f. Dashavatar\nList-II (States):\n  1. Tamil Nadu\n  2. Maharashtra\n  3. West Bengal\n  4. Kerala\n  5. Goa and Konkan region\n  6. Assam\nSelect the correct answer using the codes given below.",
   "options": {
-   "A": "a b c d e f 5 4 1 6 3 2",
-   "B": "a b d e f 2 1 4 5 3 6",
-   "C": "a b c d e f 5 4 1 6 2 3",
-   "D": "11 C-INES|EOIDE[P.T.O."
+   "A": "a-2, b-1, c-4, d-3, e-6, f-5",
+   "B": "a-5, b-4, c-1, d-6, e-3, f-2",
+   "C": "a-2, b-1, c-4, d-5, e-3, f-6",
+   "D": "a-5, b-4, c-1, d-6, e-2, f-3"
   },
   "answer": "A",
   "answer_text": null,
@@ -1729,11 +1727,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "match_unverified"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-AEGCL-Assistant-Manager-2023-AM-AEGCL-GS-13-2023/q061.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -1743,7 +1739,7 @@
   "paper": "AM-AEGCL-GS-13-2023",
   "q_no": 62,
   "context": null,
-  "question": "Match the freedom fighters with their sobriquets correctly Freedom fighters Sobriquets\nList-I:\n  a. Tarun Ram Phukan1. Lok Nayak\n  b. Omeo Kumar Das\n  c. Nabin Chandra Bordoloi\n  d. Dr. Bhubaneswar Barua\nList-II:\n  2. Karmaveer\n  3. Loka Bandhu\n  4. Deshbhakta\nSelect the correct answer using the codes given below. sibal Ia",
+  "question": "Match the freedom fighters with their sobriquets correctly :\nList-I (Freedom fighters):\n  a. Tarun Ram Phukan\n  b. Omeo Kumar Das\n  c. Nabin Chandra Bordoloi\n  d. Dr. Bhubaneswar Barua\nList-II (Sobriquets):\n  1. Lok Nayak\n  2. Karmaveer\n  3. Loka Bandhu\n  4. Deshbhakta\nSelect the correct answer using the codes given below.",
   "options": {
    "A": "a-4, b-1, c-2, d-3",
    "B": "a-4, b-3, c-2, d-1",
@@ -1763,11 +1759,9 @@
   "subtopic": "",
   "match": true,
   "flags": [
-   "match_unverified"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-AEGCL-Assistant-Manager-2023-AM-AEGCL-GS-13-2023/q062.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -1835,12 +1829,12 @@
   "paper": "AM-AEGCL-GS-13-2023",
   "q_no": 65,
   "context": null,
-  "question": "Match the National Parks/Wildlife Sanctuaries with their locations :\nNational Parks/Wildlife Sanctuaries\na. Nameri National Park\nb. Raimona National Park\nc. Laokhowa Wildlife Sanctuary\nd. Gibbon Wildlife Sanctuary\ne. Pabitora Wildlife Sanctuary\nf. Pani-Dihing Wildlife Sanctuary\nSelect the correct answer using the\ncodes given below.\n(A) a b c 5 4 1\n(B) a b c 6 4 2\n(C) a b c 2 1 6\n(D) a b c 6 4 1 Locations\n1. Jorhat\n2.Nagaon\n3. Morigaon\n4. Kokrajhar\n5. Sibsagar\n6. Sonitpur",
+  "question": "Match the National Parks/Wildlife Sanctuaries with their locations :\nList-I (National Parks/Wildlife Sanctuaries):\n  a. Nameri National Park\n  b. Raimona National Park\n  c. Laokhowa Wildlife Sanctuary\n  d. Gibbon Wildlife Sanctuary\n  e. Pabitora Wildlife Sanctuary\n  f. Pani-Dihing Wildlife Sanctuary\nList-II (Locations):\n  1. Jorhat\n  2. Nagaon\n  3. Morigaon\n  4. Kokrajhar\n  5. Sibsagar\n  6. Sonitpur\nSelect the correct answer using the codes given below.",
   "options": {
-   "A": "d-6, e-3, f-2",
-   "B": "d-1, e-3, f-5",
-   "C": "d-4, e-3, f-5",
-   "D": "d-2, e-3, f-5"
+   "A": "a-5, b-4, c-1, d-6, e-3, f-2",
+   "B": "a-6, b-4, c-2, d-1, e-3, f-5",
+   "C": "a-2, b-1, c-6, d-4, e-3, f-5",
+   "D": "a-6, b-4, c-1, d-2, e-3, f-5"
   },
   "answer": "B",
   "answer_text": null,
@@ -1854,11 +1848,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "match_unverified"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-AEGCL-Assistant-Manager-2023-AM-AEGCL-GS-13-2023/q065.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -1868,12 +1860,12 @@
   "paper": "AM-AEGCL-GS-13-2023",
   "q_no": 66,
   "context": null,
-  "question": "Match the writers with their novels : Writers Novels\nList-I:\n  a. Homen Borgohain\n  b. Syed Abdul Malik\n  c. Debendranath Acharya\n  d. Chandra Prasad Saikia\n  e. Birendra Kumar Bhattacharya\n  f. Nirupama Borgohain\nList-II:\n  1. Abhijatri\n  2. Mrityunjay\n  3. Maharathi\n  4. Aghari Atmar Kahini\n  5. Jangam\n  6. Pita Putra\nSelect the correct answer using the codes given below.",
+  "question": "Match the writers with their novels :\nList-I (Writers):\n  a. Homen Borgohain\n  b. Syed Abdul Malik\n  c. Debendranath Acharya\n  d. Chandra Prasad Saikia\n  e. Birendra Kumar Bhattacharya\n  f. Nirupama Borgohain\nList-II (Novels):\n  1. Abhijatri\n  2. Mrityunjay\n  3. Maharathi\n  4. Aghari Atmar Kahini\n  5. Jangam\n  6. Pita Putra\nSelect the correct answer using the codes given below.",
   "options": {
-   "A": "a b c d e f 5 4 2 1 3 6 B (A)",
-   "B": "a b c d e f 5 6 1 2 3 4 b",
-   "C": "a b C d e f 6 1 2 3 5 4",
-   "D": "a b c d e f 6 4 5 3 2 1"
+   "A": "a-5, b-4, c-2, d-1, e-3, f-6",
+   "B": "a-5, b-6, c-1, d-2, e-3, f-4",
+   "C": "a-6, b-1, c-2, d-3, e-5, f-4",
+   "D": "a-6, b-4, c-5, d-3, e-2, f-1"
   },
   "answer": "D",
   "answer_text": null,
@@ -1888,11 +1880,9 @@
   "subtopic": "",
   "match": true,
   "flags": [
-   "match_unverified"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-AEGCL-Assistant-Manager-2023-AM-AEGCL-GS-13-2023/q066.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -2105,12 +2095,12 @@
   "paper": "AM-AEGCL-GS-13-2023",
   "q_no": 74,
   "context": null,
-  "question": "Match the poets sobriquets : Poets\na. Kamalakanta Bhattacharya\nb. Parvati Prasad Baruah\nc. Ratnakanta Borkakoti\nd. Raghunath Choudhary\ne. Rudra Baruah\nf. Binanda Chandra Baruah\nSelect the correct answer using the\ncodes given below.",
+  "question": "Match the poets with their sobriquets :\nList-I (Poets):\n  a. Kamalakanta Bhattacharya\n  b. Parvati Prasad Baruah\n  c. Ratnakanta Borkakoti\n  d. Raghunath Choudhary\n  e. Rudra Baruah\n  f. Binanda Chandra Baruah\nList-II (Sobriquets):\n  1. Sewali Kavi\n  2. Bihogi Kavi\n  3. Luit Konwar\n  4. Geeti Kavi\n  5. Dhwani Kavi\n  6. Agni Kavi\nSelect the correct answer using the codes given below.",
   "options": {
-   "A": "a-6, b-4, c-1",
-   "B": "a-5, b-3, c-1",
-   "C": "a-4, b-5, c-6",
-   "D": "a-3, b-2, c-5"
+   "A": "a-6, b-4, c-1, d-2, e-3, f-5",
+   "B": "a-5, b-3, c-1, d-2, e-4, f-6",
+   "C": "a-4, b-5, c-6, d-3, e-1, f-2",
+   "D": "a-3, b-2, c-5, d-1, e-6, f-4"
   },
   "answer": "A",
   "answer_text": null,
@@ -2124,11 +2114,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "match_unverified"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-AEGCL-Assistant-Manager-2023-AM-AEGCL-GS-13-2023/q074.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -2169,7 +2157,7 @@
   "paper": "AM-AEGCL-GS-13-2023",
   "q_no": 76,
   "context": null,
-  "question": "Penitent",
+  "question": "Direction : In the following questions (76-79), choose the correct word which is similar in meaning to the word given below.\nPenitent",
   "options": {
    "A": "Remorseful",
    "B": "Obedient",
@@ -2188,11 +2176,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "question_short"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-AEGCL-Assistant-Manager-2023-AM-AEGCL-GS-13-2023/q076.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -2202,12 +2188,12 @@
   "paper": "AM-AEGCL-GS-13-2023",
   "q_no": 77,
   "context": null,
-  "question": "Monticule",
+  "question": "Direction : In the following questions (76-79), choose the correct word which is similar in meaning to the word given below.\nMonticule",
   "options": {
    "A": "A small hut",
-   "B": "small lake",
-   "C": "small hill",
-   "D": "narrow lane"
+   "B": "A small lake",
+   "C": "A small hill",
+   "D": "A narrow lane"
   },
   "answer": "C",
   "answer_text": null,
@@ -2221,11 +2207,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "question_short"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-AEGCL-Assistant-Manager-2023-AM-AEGCL-GS-13-2023/q077.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -2267,12 +2251,12 @@
   "paper": "AM-AEGCL-GS-13-2023",
   "q_no": 79,
   "context": null,
-  "question": "Veracity\n(A) Truth\n(B) Various",
+  "question": "Direction : In the following questions (76-79), choose the correct word which is similar in meaning to the word given below.\nVeracity",
   "options": {
-   "A": "Perfection",
-   "B": "Judgement",
-   "C": "Direction : In the following questions",
-   "D": "80-83), choose the correct word which is opposite in meaning to the word given below. ,P8"
+   "A": "Truth",
+   "B": "Various",
+   "C": "Perfection",
+   "D": "Judgement"
   },
   "answer": "A",
   "answer_text": null,
@@ -2286,11 +2270,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "match_unverified"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-AEGCL-Assistant-Manager-2023-AM-AEGCL-GS-13-2023/q079.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -2394,12 +2376,12 @@
   "paper": "AM-AEGCL-GS-13-2023",
   "q_no": 83,
   "context": null,
-  "question": "Rancid\n(A) Delicious\n(B) Stale",
+  "question": "Direction : In the following questions (80-83), choose the correct word which is opposite in meaning to the word given below.\nRancid",
   "options": {
-   "A": "Fresh",
-   "B": "Rotten",
-   "C": "Direction.: In the following questions",
-   "D": "84-87), choose the correct meaning of the idioms given below. stieoqqo"
+   "A": "Delicious",
+   "B": "Stale",
+   "C": "Fresh",
+   "D": "Rotten"
   },
   "answer": "C",
   "answer_text": null,
@@ -2413,12 +2395,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "match_unverified"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-AEGCL-Assistant-Manager-2023-AM-AEGCL-GS-13-2023/q083.webp",
-   "images/APSC-AEGCL-Assistant-Manager-2023-AM-AEGCL-GS-13-2023/q083-1.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {

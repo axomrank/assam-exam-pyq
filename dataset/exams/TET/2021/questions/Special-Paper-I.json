@@ -209,12 +209,12 @@
   "paper": "Special-Paper-I",
   "q_no": 8,
   "context": null,
-  "question": "Primary school children will learn most effectively in an atmosphere :\n(a) Where their emotional needs are met, and they feel that they are valued\n(b) Where the teacher is authoritative and clearly dictates what should be done\n(c) Where the focus and stress are only on mastering primarily cognitive skills of reading, writing and\nmathematics\n(d) Where the teacher leads all the learning and expects students to play a passive role\n₉.\t’\t’",
+  "question": "Primary school children will learn most effectively in an atmosphere :\n(a) Where their emotional needs are met, and they feel that they are valued\n(b) Where the teacher is authoritative and clearly dictates what should be done\n(c) Where the focus and stress are only on mastering primarily cognitive skills of reading, writing and mathematics\n(d) Where the teacher leads all the learning and expects students to play a passive role",
   "options": {
-   "A": "",
-   "B": "",
-   "C": "",
-   "D": ""
+   "A": "(a)",
+   "B": "(b)",
+   "C": "(c)",
+   "D": "(d)"
   },
   "answer": "A",
   "answer_text": null,
@@ -228,12 +228,9 @@
   "topic": "Teaching Methods",
   "subtopic": "Learning environment",
   "flags": [
-   "options_incomplete",
-   "options_repeat"
+   "reocr"
   ],
-  "images": [
-   "images/TET-2021-Special-Paper-I/q008.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -2887,7 +2884,7 @@
   "paper": "Special-Paper-I",
   "q_no": 99,
   "context": "Direction (Q. No. 99 to 103) :\n\nRead the following passage given below. There are five gaps in the passage which are numbered serially. Against\neach numbered gap four alternatives are given below. Select the most appropriate alternative.\nTo see 99 unseen and to know the 100 is inherent in human nature. And this curiosity leads people to\n101 from one place to another. Besides this, travelling has a great 102 value. Books provide us with\n103 knowledge but travelling enhances it much beyond that.",
-  "question": "",
+  "question": "Read the following passage given below. There are five gaps in the passage which are numbered serially. Against each numbered gap four alternatives are given below. Select the most appropriate alternative.\nTo see '_'_ (99) unseen and to know the '_'_ (100) is inherent in human nature. And this curiosity leads people to '_'_ (101) from one place to another. Besides this, travelling has a great '_'_ (102) value. Books provide us with '_'_ (103) knowledge but travelling enhances it much beyond that.",
   "options": {
    "A": "the",
    "B": "a",
@@ -2906,12 +2903,9 @@
   "topic": "Grammar",
   "subtopic": "Articles",
   "flags": [
-   "question_short"
+   "reocr"
   ],
-  "images": [
-   "images/TET-2021-Special-Paper-I/q099.webp",
-   "images/TET-2021-Special-Paper-I/q099-1.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -3190,7 +3184,7 @@
   "paper": "Special-Paper-I",
   "q_no": 109,
   "context": "Direction (Q. No. 109 to 111) :\n\nRead the following items. There are four alternatives given against the underlined words in the sentences.\nChoose the most appropriate alternative for the underlined words.",
-  "question": "Over and above this gain, he won the goodwill of the people.",
+  "question": "'Over and above' this gain, he won the goodwill of the people.\nChoose the most appropriate alternative for the underlined words.",
   "options": {
    "A": "upto",
    "B": "in addition to",
@@ -3209,11 +3203,9 @@
   "topic": "Vocabulary",
   "subtopic": "Idioms and phrases",
   "flags": [
-   "needs_review"
+   "reocr"
   ],
-  "images": [
-   "images/TET-2021-Special-Paper-I/q109.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -3223,7 +3215,7 @@
   "paper": "Special-Paper-I",
   "q_no": 110,
   "context": "Direction (Q. No. 109 to 111) :",
-  "question": "He comes to see me off and on.",
+  "question": "He comes to see me 'off and on' .\nChoose the most appropriate alternative for the underlined words.",
   "options": {
    "A": "beyond",
    "B": "regularly",
@@ -3242,11 +3234,9 @@
   "topic": "Vocabulary",
   "subtopic": "Idioms and phrases",
   "flags": [
-   "needs_review"
+   "reocr"
   ],
-  "images": [
-   "images/TET-2021-Special-Paper-I/q110.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -3256,7 +3246,7 @@
   "paper": "Special-Paper-I",
   "q_no": 111,
   "context": "Direction (Q. No. 109 to 111) :",
-  "question": "Before long, the fog disappeared and we drove further.",
+  "question": "'Before long', the fog disappeared and we drove further.\nChoose the most appropriate alternative for the underlined words.",
   "options": {
    "A": "soon",
    "B": "well",
@@ -3275,11 +3265,9 @@
   "topic": "Vocabulary",
   "subtopic": "Idioms and phrases",
   "flags": [
-   "needs_review"
+   "reocr"
   ],
-  "images": [
-   "images/TET-2021-Special-Paper-I/q111.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -3440,7 +3428,7 @@
   "paper": "Special-Paper-I",
   "q_no": 117,
   "context": "Direction (Q. No. 117 to 120) :\nIn the following items some parts of the sentences have been jumbled. You are required to rearrange these parts in\nproper order. Parts are labelled as P, Q, R, S. Choose the proper sequence.",
-  "question": "He was ill / and during that week / for a week / he ate nothing.\nP\tQ\tR\tS",
+  "question": "In the following items some parts of the sentences have been jumbled. You are required to rearrange these parts in proper order. Parts are labelled as P, Q, R, S. Choose the proper sequence.\nP: He was ill\nQ: and during that week\nR: for a week\nS: he ate nothing.",
   "options": {
    "A": "PRQS",
    "B": "PQRS",
@@ -3459,11 +3447,9 @@
   "topic": "Usage & Sentence Structure",
   "subtopic": "Sentence arrangement",
   "flags": [
-   "needs_review"
+   "reocr"
   ],
-  "images": [
-   "images/TET-2021-Special-Paper-I/q117.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -3473,7 +3459,7 @@
   "paper": "Special-Paper-I",
   "q_no": 118,
   "context": "Direction (Q. No. 117 to 120) :\nIn the following items some parts of the sentences have been jumbled. You are required to rearrange these parts in\nproper order. Parts are labelled as P, Q, R, S. Choose the proper sequence.",
-  "question": "When the meeting / was over / the delegates / went home.\nP\tQ\tR\tS",
+  "question": "In the following items some parts of the sentences have been jumbled. You are required to rearrange these parts in proper order. Parts are labelled as P, Q, R, S. Choose the proper sequence.\nP: When the meeting\nQ: was over\nR: the delegates\nS: went home.",
   "options": {
    "A": "PQRS",
    "B": "RPQS",
@@ -3492,11 +3478,9 @@
   "topic": "Usage & Sentence Structure",
   "subtopic": "Sentence arrangement",
   "flags": [
-   "needs_review"
+   "reocr"
   ],
-  "images": [
-   "images/TET-2021-Special-Paper-I/q118.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -3506,7 +3490,7 @@
   "paper": "Special-Paper-I",
   "q_no": 119,
   "context": "Direction (Q. No. 117 to 120) :\nIn the following items some parts of the sentences have been jumbled. You are required to rearrange these parts in\nproper order. Parts are labelled as P, Q, R, S. Choose the proper sequence.",
-  "question": "Being idle sometimes is agreeable, / but being idle / all the time / might become monotonous.\nP\tQ\tR\tS",
+  "question": "In the following items some parts of the sentences have been jumbled. You are required to rearrange these parts in proper order. Parts are labelled as P, Q, R, S. Choose the proper sequence.\nP: Being idle sometimes is agreeable,\nQ: but being idle\nR: all the time\nS: might become monotonous.",
   "options": {
    "A": "RSPQ",
    "B": "QRSP",
@@ -3525,11 +3509,9 @@
   "topic": "Usage & Sentence Structure",
   "subtopic": "Sentence arrangement",
   "flags": [
-   "needs_review"
+   "reocr"
   ],
-  "images": [
-   "images/TET-2021-Special-Paper-I/q119.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {

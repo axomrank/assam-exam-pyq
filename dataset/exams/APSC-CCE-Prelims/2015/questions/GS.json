@@ -679,12 +679,12 @@
   "paper": "GS",
   "q_no": 28,
   "context": null,
-  "question": "The East India Company established on 31st December, 1600 as per the Royal Charter issued by",
+  "question": "The East India Company was established on 31st December, 1600 as per the Royal Charter issued by",
   "options": {
    "A": "Queen Victoria",
-   "B": "Queen ElizabethI",
+   "B": "Queen Elizabeth I",
    "C": "Henry VII",
-   "D": "British Parliament UPSC"
+   "D": "British Parliament"
   },
   "answer": "A",
   "answer_text": null,
@@ -697,10 +697,10 @@
   "subject": "",
   "topic": "",
   "subtopic": "",
-  "flags": [],
-  "images": [
-   "images/APSC-CCE-Prelims-2015-GS/q028.webp"
+  "flags": [
+   "reocr"
   ],
+  "images": [],
   "in_site": true
  },
  {

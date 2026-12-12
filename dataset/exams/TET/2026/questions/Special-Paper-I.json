@@ -82,10 +82,10 @@
   "subject": "",
   "topic": "",
   "subtopic": "",
-  "flags": [],
-  "images": [
-   "images/TET-2026-Special-Paper-I/q003.webp"
+  "flags": [
+   "reocr"
   ],
+  "images": [],
   "in_site": true
  },
  {
@@ -95,7 +95,7 @@
   "paper": "Special-Paper-I",
   "q_no": 4,
   "context": null,
-  "question": "Match the developmental stages with the specific cognitive developmental characteristics of\nthose stages :\nList-I:\n  a. Sensory motor\n  b. Preoperational (Preconceptual)\n  c. Preoperational (Intuitive)\n  d. Concrete operational\nList-II:\n  1. Object permanence\n  2. Reversibility\n  3. Egocentric\n  4. Symbolic thought",
+  "question": "Match the developmental stages with the specific cognitive developmental characteristics of those stages :\nList-I:\n  a. Sensory motor\n  b. Preoperational (Preconceptual)\n  c. Preoperational (Intuitive)\n  d. Concrete operational\nList-II:\n  1. Object permanence\n  2. Reversibility\n  3. Egocentric\n  4. Symbolic thought",
   "options": {
    "A": "a-1, b-3, c-2, d-4",
    "B": "a-4, b-3, c-1, d-2",
@@ -113,10 +113,10 @@
   "subject": "",
   "topic": "",
   "subtopic": "",
-  "flags": [],
-  "images": [
-   "images/TET-2026-Special-Paper-I/q004.webp"
+  "flags": [
+   "reocr"
   ],
+  "images": [],
   "in_site": true
  },
  {
@@ -213,7 +213,7 @@
   "paper": "Special-Paper-I",
   "q_no": 8,
   "context": null,
-  "question": "Match the Child Right Acts/Plans with the years of commencement :\nList-I:\n  a. The Juvenile Justice (Care and Protection\n  b. The Protection of Children from\n  c. The Right to Education (RTE) Act\n  d. The National Plan of Action for Children\nList-II:\n  1. 2016 of Children) Act\n  2. 2015 Sexual Offences (POCSO) Act\n  3. 2012\n  4. 2009",
+  "question": "Match the Child Right Acts/Plans with the years of commencement :\nList-I:\n  a. The Juvenile Justice (Care and Protection of Children) Act\n  b. The Protection of Children from Sexual Offences (POCSO) Act\n  c. The Right to Education (RTE) Act\n  d. The National Plan of Action for Children\nList-II:\n  1. 2016\n  2. 2015\n  3. 2012\n  4. 2009",
   "options": {
    "A": "a-2, b-3, c-4, d-1",
    "B": "a-2, b-1, c-4, d-3",
@@ -231,10 +231,10 @@
   "subject": "",
   "topic": "",
   "subtopic": "",
-  "flags": [],
-  "images": [
-   "images/TET-2026-Special-Paper-I/q008.webp"
+  "flags": [
+   "reocr"
   ],
+  "images": [],
   "in_site": true
  },
  {
@@ -1342,12 +1342,12 @@
   "paper": "Special-Paper-I",
   "q_no": 46,
   "context": null,
-  "question": "What should be subtracted from 5y−13x − 8a to obtain 11x −16y+ 7a?",
+  "question": "What should be subtracted from 5y − 13x − 8a to obtain 11x − 16y + 7a ?",
   "options": {
-   "A": "6x +21y+15a",
-   "B": "21y− 5x −a",
-   "C": "21y−24x −15a",
-   "D": "24x −21y+a"
+   "A": "6x + 21y + 15a",
+   "B": "21y − 5x − a",
+   "C": "21y − 24x − 15a",
+   "D": "24x − 21y + a"
   },
   "answer": "C",
   "answer_text": null,
@@ -1361,11 +1361,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "symbols"
+   "reocr"
   ],
-  "images": [
-   "images/TET-2026-Special-Paper-I/q046.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {

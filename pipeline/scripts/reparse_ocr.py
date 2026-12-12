@@ -302,7 +302,7 @@ def suspicious(stem, opts):
     V = [re.sub(r'\s+', ' ', v or '').strip() for v in opts.values()]
     if not V: return False
     for v in V:
-        if re.search(r'(?i)p\.?\s?t\.?\s?o|select the correct|choose the correct|codes? given|[A-Z]{2,}/[A-Z]+/', v): return True
+        if re.search(r'(?i)\bp\.\s?t\.\s?o\b|\bPTO\b|select the correct|choose the correct|codes? given|[A-Z]{2,}/[A-Z]+/', v): return True
         if re.match(r'^\(?[a-f]\)?[.)]\s*\S+.*\s\(?(?:[1-8]|[ivx]{1,4})\)?[.)]?\s', v) and len(V) == 4: return True
         if len(re.findall(r'(?:^|\s|\))[a-fA-F]\s*[-–−]\s*\w', v)) > 6 or len(re.findall(r'\ba b c d\b', v)) > 1: return True
     kinds = [bool(PAIRISH.match(v) or GRID.match(v)) for v in V]

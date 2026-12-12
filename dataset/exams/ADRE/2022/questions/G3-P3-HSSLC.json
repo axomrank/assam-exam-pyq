@@ -2342,10 +2342,10 @@
   "subject": "English",
   "topic": "Vocabulary",
   "subtopic": "Word meaning",
-  "flags": [],
-  "images": [
-   "images/ADRE-2022-G3-P3-HSSLC/q079.webp"
+  "flags": [
+   "reocr"
   ],
+  "images": [],
   "in_site": true
  },
  {
@@ -2852,12 +2852,12 @@
   "paper": "G3-P3-HSSLC",
   "q_no": 97,
   "context": "From Q. 96 – Q. 98 : Three out of the following four options are alike in a\nparticular pattern and hence form a group. Find the one which does NOT\nbelong to the group.",
-  "question": "225\t100",
+  "question": "From Q. 96 – Q. 98 : Three out of the following four options are alike in a particular pattern and hence form a group. Find the one which does NOT belong to the group.",
   "options": {
-   "A": "3375 169",
-   "B": "1331 289",
-   "C": "2744",
-   "D": "5832"
+   "A": "225/3375",
+   "B": "100/1331",
+   "C": "169/2744",
+   "D": "289/5832"
   },
   "answer": "A",
   "answer_text": null,
@@ -2871,11 +2871,9 @@
   "topic": "Verbal Reasoning",
   "subtopic": "Odd one out",
   "flags": [
-   "question_short"
+   "reocr"
   ],
-  "images": [
-   "images/ADRE-2022-G3-P3-HSSLC/q097.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {

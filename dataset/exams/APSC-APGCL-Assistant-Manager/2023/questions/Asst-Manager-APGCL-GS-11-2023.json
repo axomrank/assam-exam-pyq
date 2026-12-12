@@ -451,12 +451,12 @@
   "paper": "Asst-Manager-APGCL-GS-11-2023",
   "q_no": 16,
   "context": null,
-  "question": "to 18):\n1. Plagiarism",
+  "question": "Select the synonyms (Question Nos. 16 to 18) :\n16. Plagiarism",
   "options": {
-   "A": "Theft of funds Noy bsH SI",
-   "B": "Theft of ideas Belief in Gods",
-   "C": "",
-   "D": "Arson t80"
+   "A": "Theft of funds",
+   "B": "Theft of ideas",
+   "C": "Belief in Gods",
+   "D": "Arson"
   },
   "answer": "B",
   "answer_text": null,
@@ -470,11 +470,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-APGCL-Assistant-Manager-2023-Asst-Manager-APGCL-GS-11-2023/q016.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -1683,7 +1681,7 @@
   "paper": "Asst-Manager-APGCL-GS-11-2023",
   "q_no": 60,
   "context": null,
-  "question": "The word spectrum' in autism spectrum disorder signifies",
+  "question": "The word 'spectrum' in autism spectrum disorder signifies",
   "options": {
    "A": "heterogeneity in the presentation and severity of symptoms",
    "B": "childhood related fixed symptoms",
@@ -1702,11 +1700,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "match_unverified"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-APGCL-Assistant-Manager-2023-Asst-Manager-APGCL-GS-11-2023/q060.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -2269,12 +2265,12 @@
   "paper": "Asst-Manager-APGCL-GS-11-2023",
   "q_no": 80,
   "context": null,
-  "question": "Match the followingCabinet Ministers Assam to their respective portfolios in June 2023 : Cabinet Minister Respective of Assam portfolio\nList-I:\n  a. Ranoj Pegu\n  b. Ashok Singhal\n  c. Ajanta Neog\n  d. Atul Bora Select the correct answer using the codes given below.\n  (A) a b 3 4\nList-II:\n  1. Finance\n  2. Education\n  3. Agriculture and Horticulture\n  4. Irrigation c d\n  2 1",
+  "question": "Match the following Cabinet Ministers of Assam to their respective portfolios in June 2023 :\nList-I (Cabinet Minister of Assam):\n  a. Ranoj Pegu\n  b. Ashok Singhal\n  c. Ajanta Neog\n  d. Atul Bora\nList-II (Respective portfolio):\n  1. Finance\n  2. Education\n  3. Agriculture and Horticulture\n  4. Irrigation\nSelect the correct answer using the codes given below.",
   "options": {
-   "A": "a b c d 4 1 2 3",
-   "B": "a b c d 2 4 1 3",
-   "C": "a b 4 3",
-   "D": "d 2 1"
+   "A": "a-3, b-4, c-2, d-1",
+   "B": "a-4, b-1, c-2, d-3",
+   "C": "a-2, b-4, c-1, d-3",
+   "D": "a-4, b-3, c-2, d-1"
   },
   "answer": "C",
   "answer_text": null,
@@ -2289,11 +2285,9 @@
   "subtopic": "",
   "match": true,
   "flags": [
-   "match_unverified"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-APGCL-Assistant-Manager-2023-Asst-Manager-APGCL-GS-11-2023/q080.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -2332,7 +2326,7 @@
   "paper": "Asst-Manager-APGCL-GS-11-2023",
   "q_no": 82,
   "context": null,
-  "question": "Match the following CEOs to their companies : jerridsCEOnwollet ad Company .08 uart\nList-I:\n  a. Elon Musk\n  b. Sam Altman\n  c. Shantanu Narayen\n  d. Thierry Delaporte\nList-II:\n  1. Wipro\n  3.Tesla\n  4. OpenAI atneiA\n  2Adobe\nSelect the correct answer using the codes given below.",
+  "question": "Match the following CEOs to their companies : jerridsCEOnwollet ad Company .08 uart\nList-I:\n  a. Elon Musk\n  b. Sam Altman\n  c. Shantanu Narayen\n  d. Thierry Delaporte\nList-II:\n  1. Wipro\n  2Adobe\n  3.Tesla\n  4. OpenAI atneiA\nSelect the correct answer using the codes given below.",
   "options": {
    "A": "a-3, b-4, c-2, d-1",
    "B": "a-3, b-2, c-1, d-4",
@@ -2455,7 +2449,7 @@
   "paper": "Asst-Manager-APGCL-GS-11-2023",
   "q_no": 86,
   "context": null,
-  "question": "Match the following books to their authors: bas () Book Author\nList-I:\n  a. Aatmanusandhan l. Birendra\n  b. Asimat Jar Heral\n  c. Iyaruingam\n  d. Dhanya Nara Tanu Bhal\nList-II:\n  2. Homen Seema\n  3. Syed Abdul Malik\n  4. Kanchan eBaruah\n  Kumar Bhattacharya Borgohain\nSelect the correct answer using the codes given below.",
+  "question": "Match the following books to their authors :\nList-I (Book):\n  a. Aatmanusandhan\n  b. Asimat Jar Heral Seema\n  c. Iyaruingam\n  d. Dhanya Nara Tanu Bhal\nList-II (Author):\n  1. Birendra Kumar Bhattacharya\n  2. Homen Borgohain\n  3. Syed Abdul Malik\n  4. Kanchan Baruah\nSelect the correct answer using the codes given below.",
   "options": {
    "A": "a-1, b-2, c-3, d-4",
    "B": "a-2, b-4, c-1, d-3",
@@ -2475,11 +2469,9 @@
   "subtopic": "",
   "match": true,
   "flags": [
-   "match_unverified"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-APGCL-Assistant-Manager-2023-Asst-Manager-APGCL-GS-11-2023/q086.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -2840,12 +2832,12 @@
   "paper": "Asst-Manager-APGCL-GS-11-2023",
   "q_no": 99,
   "context": null,
-  "question": "Match the following days to their Date\n1. 17 January\n2. 31 January 3.24 November\n4. 20 June\nSelect the correct answer using the",
+  "question": "Match the following days to their dates :\nList-I (Day):\n  a. Me-Dam-Me-Phi\n  b. Rabha Divas\n  c. Silpi Divas\n  d. Lachit Divas\nList-II (Date):\n  1. 17 January\n  2. 31 January\n  3. 24 November\n  4. 20 June\nSelect the correct answer using the codes given below.",
   "options": {
-   "A": "c d 1 3",
-   "B": "c d 1 4",
-   "C": "c d 4 2",
-   "D": "c d 2 1"
+   "A": "a-2, b-4, c-1, d-3",
+   "B": "a-2, b-3, c-1, d-4",
+   "C": "a-3, b-1, c-4, d-2",
+   "D": "a-4, b-3, c-2, d-1"
   },
   "answer": "A",
   "answer_text": null,
@@ -2859,11 +2851,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "match_unverified"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-APGCL-Assistant-Manager-2023-Asst-Manager-APGCL-GS-11-2023/q099.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -2873,12 +2863,12 @@
   "paper": "Asst-Manager-APGCL-GS-11-2023",
   "q_no": 100,
   "context": null,
-  "question": "Match the following persons with the fields they are known for : Name of persons Field\na. Jatin Goswami Classical singing\nb. Parveen Sultana 2. Filmmaking/ Direction\nc. Dipak Sarma 3.Sattriya dance\nd. Jahnu Barua Flute playing\nSelect the correct answer using the\ncodes given below.\n(A) a b c d 3 1 4 2",
+  "question": "Match the following persons with the fields they are known for :\nList-I (Name of persons):\n  a. Jatin Goswami\n  b. Parveen Sultana\n  c. Dipak Sarma\n  d. Jahnu Barua\nList-II (Field):\n  1. Classical singing\n  2. Filmmaking/Direction\n  3. Sattriya dance\n  4. Flute playing\nSelect the correct answer using the codes given below.",
   "options": {
-   "A": "b c d 1 2 3 4",
-   "B": "a b c d 2 3 4 1",
-   "C": "a b c d 3 4 d1 2 A-B\\ECOMJOO|",
-   "D": "AM/APGCL/III/23/5-A 20 A-218I24T-350×4"
+   "A": "a-3, b-1, c-4, d-2",
+   "B": "a-1, b-2, c-3, d-4",
+   "C": "a-2, b-3, c-4, d-1",
+   "D": "a-3, b-4, c-1, d-2"
   },
   "answer": "A",
   "answer_text": null,
@@ -2892,14 +2882,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "symbols",
-   "match_unverified"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-APGCL-Assistant-Manager-2023-Asst-Manager-APGCL-GS-11-2023/q100.webp",
-   "images/APSC-APGCL-Assistant-Manager-2023-Asst-Manager-APGCL-GS-11-2023/q100-1.webp",
-   "images/APSC-APGCL-Assistant-Manager-2023-Asst-Manager-APGCL-GS-11-2023/q100-2.webp"
-  ],
+  "images": [],
   "in_site": true
  }
 ]

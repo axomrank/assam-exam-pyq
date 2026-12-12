@@ -617,12 +617,12 @@
   "paper": "ARO-ECO-252022",
   "q_no": 22,
   "context": null,
-  "question": "Which of the following statements about Gini coefficient is correct?\n(A) Gini coefficient is calculated using Lorenz curve.\n() Gini coefficient can vary between 0 (perfect equality) to 1 (perfect inequality).\n) Gini coefficient is a measure of inequality.\n(DAll of the above\n23. According to Coase theorem, externalities can be removed\n(A) by voluntary negotiations between parties\n(B) by imposing new taxes\n(C) by internalising externalities\n(D) by providing subsidies\n24. If nominal GDP for the current year is 1,500 crore and real GDP is 1,300 crore, what is the value of GDP deflator?",
+  "question": "Which of the following statements about Gini coefficient is correct?",
   "options": {
-   "A": "86·7",
-   "B": "110",
-   "C": "115",
-   "D": "5 [ P.T.O."
+   "A": "Gini coefficient is calculated using Lorenz curve.",
+   "B": "Gini coefficient can vary between 0 (perfect equality) to 1 (perfect inequality).",
+   "C": "Gini coefficient is a measure of inequality.",
+   "D": "All of the above"
   },
   "answer": "D",
   "answer_text": null,
@@ -636,11 +636,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "match_unverified"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-Assistant-Research-Officer-2022-ARO-ECO-252022/q022.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {

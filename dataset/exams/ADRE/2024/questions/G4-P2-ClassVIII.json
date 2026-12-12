@@ -1632,7 +1632,7 @@
   "context": null,
   "question": "In which language was Munshi Premchand’s novel Godaan written?",
   "options": {
-   "A": "",
+   "A": "Urdu",
    "B": "Konkani",
    "C": "Hindi",
    "D": "Gujarati"
@@ -1649,11 +1649,9 @@
   "topic": "Literature",
   "subtopic": "Hindi literature",
   "flags": [
-   "options_incomplete"
+   "reocr"
   ],
-  "images": [
-   "images/ADRE-2024-G4-P2-ClassVIII/q057.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {

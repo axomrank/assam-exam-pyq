@@ -605,10 +605,10 @@
   "subject": "",
   "topic": "",
   "subtopic": "",
-  "flags": [],
-  "images": [
-   "images/APSC-Law-Assistant-2024-Question-Paper-GA-II-LawAssistt-3-2024/q022.webp"
+  "flags": [
+   "reocr"
   ],
+  "images": [],
   "in_site": true
  },
  {
@@ -1655,7 +1655,7 @@
   "paper": "Question-Paper-GA-II-LawAssistt-3-2024",
   "q_no": 58,
   "context": null,
-  "question": "58. List-I gives the names of prize winning books in Assamese and List-I gives the names of the authors. Match List-I with ListII : List-I:\n  a. Patal Bhairavi 1. Devendranath\n  b. Iyaruingam\n  c. Aghari Atmar 3. Birendra Kumar Kahini\n  d. Jangam\nList-II:\n  Acharya\n  2. LakshmiNandan Bora Bhattacharya\n  4. SyedAbdul Malik\nSelect the correct answer from the codes given below.",
+  "question": "List-I gives the names of prize winning books in Assamese and List-II gives the names of the authors. Match List-I with List-II :\nList-I:\n  a. Patal Bhairavi\n  b. Iyaruingam\n  c. Aghari Atmar Kahini\n  d. Jangam\nList-II:\n  1. Devendranath Acharya\n  2. Lakshmi Nandan Bora\n  3. Birendra Kumar Bhattacharya\n  4. Syed Abdul Malik\nSelect the correct answer from the codes given below.",
   "options": {
    "A": "a-2, b-3, c-4, d-1",
    "B": "a-4, b-3, c-1, d-2",
@@ -1675,11 +1675,9 @@
   "subtopic": "",
   "match": true,
   "flags": [
-   "match_unverified"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-Law-Assistant-2024-Question-Paper-GA-II-LawAssistt-3-2024/q058.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -2720,7 +2718,7 @@
   "paper": "Question-Paper-GA-II-LawAssistt-3-2024",
   "q_no": 94,
   "context": null,
-  "question": "Match List-I with List-II:\nList-I (Festival):\n  a. Losar festival\n  b. Moatsu Mong\n  c. Saga Dawa\n  d. Nongkrem Dance\nList-II (State):\n  2. Meghalaya\n  3. Nagaland Pradesh\n  4. Arunachal festival\n  . Sikkim\nSelect the correct answer from the codes given below.",
+  "question": "Match List-I with List-II :\nList-I (Festival):\n  a. Losar festival\n  b. Moatsu Mong\n  c. Saga Dawa\n  d. Nongkrem Dance festival\nList-II (State):\n  1. Sikkim\n  2. Meghalaya\n  3. Nagaland\n  4. Arunachal Pradesh\nSelect the correct answer from the codes given below.",
   "options": {
    "A": "a-2, b-1, c-4, d-3",
    "B": "a-3, b-4, c-2, d-1",
@@ -2740,11 +2738,9 @@
   "subtopic": "",
   "match": true,
   "flags": [
-   "match_unverified"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-Law-Assistant-2024-Question-Paper-GA-II-LawAssistt-3-2024/q094.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -2844,10 +2840,10 @@
   "paper": "Question-Paper-GA-II-LawAssistt-3-2024",
   "q_no": 98,
   "context": null,
-  "question": "Consider the following statements regarding a prominent personality of the North-East :\n1. He is a playwright and theatre director from North-East India.\n2. He was awarded the Sangeet Natak Academy Award. a\n3. He was the Chairperson of the National School of Drama.\n4. He was a leading figure of a movement called 'theatre of roots'.\nThe person who has achieved the above recognition is",
+  "question": "Consider the following statements regarding a prominent personality of the North-East :\n1. He is a playwright and theatre director from North-East India.\n2. He was awarded the Sangeet Natak Academy Award.\n3. He was the Chairperson of the National School of Drama.\n4. He was a leading figure of a movement called 'theatre of roots'.\nThe person who has achieved the above recognition is",
   "options": {
    "A": "Ratan Thiyam",
-   "B": "BrajanathSarma",
+   "B": "Brajanath Sarma",
    "C": "Jahnu Barua",
    "D": "Damenshan Hynniewta"
   },
@@ -2862,10 +2858,10 @@
   "subject": "",
   "topic": "",
   "subtopic": "",
-  "flags": [],
-  "images": [
-   "images/APSC-Law-Assistant-2024-Question-Paper-GA-II-LawAssistt-3-2024/q098.webp"
+  "flags": [
+   "reocr"
   ],
+  "images": [],
   "in_site": true
  },
  {
@@ -2875,12 +2871,12 @@
   "paper": "Question-Paper-GA-II-LawAssistt-3-2024",
   "q_no": 99,
   "context": null,
-  "question": "Match List-I with List-II : List-I List-II (Popular folk music (Names of instrument) community)\na. Pena : 1. Rabha\nb. Bengbung : 2. Meitei\nc. Pongsi : 3. Mizo\nd. Badungduppa 4. Karbi\ncodes given below.\n(A) a b 2 3\n(B) a b 3 4\n(C) b 2 1\n(D)a b 1 3\nwith List-II: List-I (Real names)\na. Padmanath Gohain Barua\nb. Rudra Barua\nc. Phani Sarma\nd. Raghunath Choudhury\ncodes given below.\n(A) a b 2 3 Ba b 1 4\n(C) a b 3 2",
+  "question": "Match List-I with List-II :\nList-I (Popular folk music instrument):\n  a. Pena\n  b. Bengbung\n  c. Pongsi\n  d. Badungduppa\nList-II (Names of community):\n  1. Rabha\n  2. Meitei\n  3. Mizo\n  4. Karbi\nSelect the correct answer from the codes given below.",
   "options": {
-   "A": "a b 4 3 Select the correct answer from the c d 4 1 c d 1 2 c d 3 4 c d 2 4 100. List-I gives the names of the personalities of Assam and List-II gives the titles with which they are popularly known as or distinctions conferred to them. Match List-I List-II",
-   "B": "istinction conferred) . Bihogi Kobi 2.Natasurya 3. Luit Konwar 4. Sahitya Kandari Select the correct answer from the c d 4 1 c d 3 2 c d 1 4 c d 2 1",
-   "C": "AL/DWL/II/25/5/48-A 31 [ P.T.O. *",
-   "D": "AL/DWL/II/25/5/48-A 32 T25—40×4"
+   "A": "a-2, b-3, c-4, d-1",
+   "B": "a-3, b-4, c-1, d-2",
+   "C": "a-2, b-1, c-3, d-4",
+   "D": "a-1, b-3, c-2, d-4"
   },
   "answer": "A",
   "answer_text": null,
@@ -2894,14 +2890,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "possibly_merged",
-   "match_unverified"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-Law-Assistant-2024-Question-Paper-GA-II-LawAssistt-3-2024/q099.webp",
-   "images/APSC-Law-Assistant-2024-Question-Paper-GA-II-LawAssistt-3-2024/q099-1.webp",
-   "images/APSC-Law-Assistant-2024-Question-Paper-GA-II-LawAssistt-3-2024/q099-2.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {

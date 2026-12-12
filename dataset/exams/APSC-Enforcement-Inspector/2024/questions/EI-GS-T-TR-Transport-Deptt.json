@@ -1224,12 +1224,12 @@
   "paper": "EI-GS-T-TR-Transport-Deptt",
   "q_no": 43,
   "context": null,
-  "question": "The road sign shown below signifies A",
+  "question": "The meaning of 'blackspot' for the purpose of road safety is",
   "options": {
-   "A": "hilly road ahead",
-   "B": "hairpin curve ahead",
-   "C": "usual curve ahead",
-   "D": "slippery road ahead"
+   "A": "a large pot-hole in the road",
+   "B": "a stretch of road which has rumble strips",
+   "C": "short stretch of road or a location with number of crashes, fatalities or injuries for a period of time",
+   "D": "None of the above"
   },
   "answer": "D",
   "answer_text": null,
@@ -1243,11 +1243,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "layout"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-Enforcement-Inspector-2024-EI-GS-T-TR-Transport-Deptt/q043.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -1983,12 +1981,12 @@
   "paper": "EI-GS-T-TR-Transport-Deptt",
   "q_no": 69,
   "context": null,
-  "question": "Identify the place in Assam which receives the lowest annual rainfall from among the following.\n(A) Lumding\n(B) North Lakhimpur\n(C) Nagaon\nDibrugarh\n70. Consider the following statements and identify the incorrect statement(s) from the codes given below :\n(i) Molai forest is the world's largest single handedly man-made forest created by the well-known environmentalist Sunderlal Bahuguna.\n(ii) Orang National Park, a national park located on the northern bank of the Brahmaputra River is the smallest national park in Assam.\n(iii) Assam has 18 forest types belonging to five forest type groups, viz., Tropical Wet Evergreen, Tropical Semi- Evergreen, Tropical Moist Deciduous, Tropical Dry Deciduous and Sub-Tropical Pine Forests.\n(iv) The State of Assam can be divided into two physio-graphical units, viz., the Brahmaputra Valley and the Barak Valley.\n: cops\nA) (i) only",
+  "question": "Identify the place in Assam which receives the lowest annual rainfall from among the following.",
   "options": {
-   "A": "(i) and (ii) only",
-   "B": "(i), (ii) and (iii)",
-   "C": "(i) and (iv)",
-   "D": "15 [ P.T.O."
+   "A": "Lumding",
+   "B": "North Lakhimpur",
+   "C": "Nagaon",
+   "D": "Dibrugarh"
   },
   "answer": "A",
   "answer_text": null,
@@ -2002,11 +2000,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "match_unverified"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-Enforcement-Inspector-2024-EI-GS-T-TR-Transport-Deptt/q069.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -2643,10 +2639,10 @@
   "paper": "EI-GS-T-TR-Transport-Deptt",
   "q_no": 91,
   "context": null,
-  "question": "Consider the following statements and select the correct answer from the codes given below :\n(i) Lithium-ion batteries are primary cells.\n(ii) Lithium-ion batteries are secondary cells.\n(iii) The anode (or the negative electrode) in a lithium-ion battery is usually made up of graphite, coated on copper foil.\n(iv) The anode (or the negative electrode) in a lithium-ion battery is usually made up of zinc, coated on copper foil. : spos",
+  "question": "Consider the following statements and select the correct answer from the codes given below :\n(i) Lithium-ion batteries are primary cells.\n(ii) Lithium-ion batteries are secondary cells.\n(iii) The anode (or the negative electrode) in a lithium-ion battery is usually made up of graphite, coated on copper foil.\n(iv) The anode (or the negative electrode) in a lithium-ion battery is usually made up of zinc, coated on copper foil.",
   "options": {
    "A": "(i)",
-   "B": "ii) only",
+   "B": "(ii) only",
    "C": "(ii) and (iii)",
    "D": "(ii) and (iv)"
   },
@@ -2661,10 +2657,10 @@
   "subject": "",
   "topic": "",
   "subtopic": "",
-  "flags": [],
-  "images": [
-   "images/APSC-Enforcement-Inspector-2024-EI-GS-T-TR-Transport-Deptt/q091.webp"
+  "flags": [
+   "reocr"
   ],
+  "images": [],
   "in_site": true
  },
  {

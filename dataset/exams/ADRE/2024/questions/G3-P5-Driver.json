@@ -39,7 +39,7 @@
   "options": {
    "A": "ATM",
    "B": "NEFT",
-   "C": "",
+   "C": "UPI",
    "D": "IFSC"
   },
   "answer": "A",
@@ -54,11 +54,9 @@
   "topic": "Banking & Finance",
   "subtopic": "Banking services",
   "flags": [
-   "options_incomplete"
+   "reocr"
   ],
-  "images": [
-   "images/ADRE-2024-G3-P5-Driver/q002.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -191,7 +189,7 @@
    "A": "Dirty",
    "B": "Unruly",
    "C": "Handsome",
-   "D": ""
+   "D": "Ugly"
   },
   "answer": "D",
   "answer_text": null,
@@ -205,11 +203,9 @@
   "topic": "Vocabulary",
   "subtopic": "Antonyms",
   "flags": [
-   "options_incomplete"
+   "reocr"
   ],
-  "images": [
-   "images/ADRE-2024-G3-P5-Driver/q007.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -3493,7 +3489,7 @@
   "paper": "G3-P5-Driver",
   "q_no": 120,
   "context": null,
-  "question": "“ Two weeks from now, the festivals would start”. Identify a single word substitution of the\nunderlined phrase.",
+  "question": "“Two weeks from now, the festivals would start”. Identify a single word substitution of the underlined phrase.",
   "options": {
    "A": "Weekend",
    "B": "Month",
@@ -3512,11 +3508,9 @@
   "topic": "Vocabulary",
   "subtopic": "One word substitution",
   "flags": [
-   "needs_review"
+   "reocr"
   ],
-  "images": [
-   "images/ADRE-2024-G3-P5-Driver/q120.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {

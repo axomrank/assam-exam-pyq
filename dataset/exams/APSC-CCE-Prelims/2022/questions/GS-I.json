@@ -66,8 +66,13 @@
   "paper": "GS-I",
   "q_no": 3,
   "context": null,
-  "question": "2 4 1 Match the epigraphs in List-I with the rulers who issued them in List-II :\nList-I:\n  a. Barganga\n  b. Nidhanpur\n  c. Hayunthal\n  d. Gachtal Select the correct codes given below.\n  (A) a b\nList-II:\n  1. Bhaskaravarman\n  2. Bhutivarman Y\n  3. Gopalavarman\n  4. Harjaravarman answer using the c d",
-  "options": {},
+  "question": "Match the events in List-I with their respective years in List-II :\nList-I:\n  a. Treaty of Yandaboo\n  b. First Assamese magazine Orunodoi published\n  c. Establishment of Assam Medical College\n  d. Annulment of the IMDT Act, 1983 by the Supreme Court\nList-II:\n  1. 1846\n  2. 1826\n  3. 2005\n  4. 1947",
+  "options": {
+   "A": "a-2, b-1, c-3, d-4",
+   "B": "a-2, b-1, c-4, d-3",
+   "C": "a-4, b-3, c-1, d-2",
+   "D": "a-3, b-2, c-4, d-1"
+  },
   "answer": "B",
   "answer_text": null,
   "answer_note": null,
@@ -80,11 +85,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-CCE-Prelims-2022-GS-I/q003.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -551,7 +554,7 @@
   "paper": "GS-I",
   "q_no": 21,
   "context": null,
-  "question": "Match the Indian Prime Ministers (List-I) with their initiatives/policies (List-II) :\nList-I:\n  a. P.\n  b. Morarji Desai\n  c. A. B. Vajpayee\n  d. Rajiv Gandhi\nList-II:\n  1. Six-Nation Disarmament Conference\n  2. Pokhran-II\n  3. Look East Policy\n  4. Genuine Non- Alignment\n  V. Narasimha Rao\nSelect the correct answer using the codes given below.",
+  "question": "Match the Indian Prime Ministers (List-I) with their initiatives/policies (List-II) :\nList-I:\n  a. P. V. Narasimha Rao\n  b. Morarji Desai\n  c. A. B. Vajpayee\n  d. Rajiv Gandhi\nList-II:\n  1. Six-Nation Disarmament Conference\n  2. Pokhran-II\n  3. Look East Policy\n  4. Genuine Non- Alignment\nSelect the correct answer using the codes given below.",
   "options": {
    "A": "a-4, b-1, c-2, d-3",
    "B": "a-2, b-4, c-3, d-1",

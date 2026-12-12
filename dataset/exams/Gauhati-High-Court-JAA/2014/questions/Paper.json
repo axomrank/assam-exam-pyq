@@ -1388,10 +1388,10 @@
    "C": "Dravidian System",
    "D": "Archaen System"
   },
-  "answer": null,
+  "answer": "D",
   "answer_text": null,
   "answer_note": null,
-  "answer_source": null,
+  "answer_source": "ai_answer",
   "has_visual": false,
   "text_source": "ocr",
   "page": 6,
@@ -1787,10 +1787,10 @@
    "C": "Two States",
    "D": "The 3 Mistakes of My Life"
   },
-  "answer": null,
+  "answer": "D",
   "answer_text": null,
   "answer_note": null,
-  "answer_source": null,
+  "answer_source": "ai_answer",
   "has_visual": false,
   "text_source": "ocr",
   "page": 7,
@@ -2094,10 +2094,10 @@
    "C": "Centrifugal force",
    "D": "Frictional force"
   },
-  "answer": null,
+  "answer": "C",
   "answer_text": null,
   "answer_note": null,
-  "answer_source": null,
+  "answer_source": "ai_answer",
   "has_visual": false,
   "text_source": "ocr",
   "page": 7,
@@ -2308,10 +2308,10 @@
    "C": "Raghuram Rajan",
    "D": "Nirupama Rao"
   },
-  "answer": null,
+  "answer": "C",
   "answer_text": null,
   "answer_note": null,
-  "answer_source": null,
+  "answer_source": "ai_answer",
   "has_visual": false,
   "text_source": "ocr",
   "page": 8,
@@ -4214,12 +4214,17 @@
   "paper": "Paper",
   "q_no": 146,
   "context": null,
-  "question": "A mistake, fad D) fetish",
-  "options": {},
-  "answer": null,
+  "question": "A mistake, an error:",
+  "options": {
+   "A": "fad",
+   "B": "faux pas",
+   "C": "fait accompli",
+   "D": "fetish"
+  },
+  "answer": "B",
   "answer_text": null,
   "answer_note": null,
-  "answer_source": null,
+  "answer_source": "ai_answer",
   "has_visual": false,
   "text_source": "ocr",
   "page": 14,
@@ -4228,11 +4233,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete"
+   "reocr"
   ],
-  "images": [
-   "images/Gauhati-High-Court-JAA-2014-Paper/q146.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {

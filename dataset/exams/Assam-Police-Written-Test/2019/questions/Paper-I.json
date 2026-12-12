@@ -282,17 +282,17 @@
   "paper": "Paper-I",
   "q_no": 10,
   "context": null,
-  "question": "Who is the Director of 10. Intelligence Bureau\nIntelligence Bureau ?\t?\nSamant Goel\nK.P. Jain\t..\nArvinda Kumar\nR.K. Mishra\t..\nQ1\t5\tSeries-A",
+  "question": "Who is the Director of Intelligence Bureau ?",
   "options": {
-   "A": "",
-   "B": "",
-   "C": "",
-   "D": ""
+   "A": "Samant Goel",
+   "B": "K.P. Jain",
+   "C": "Arvinda Kumar",
+   "D": "R.K. Mishra"
   },
-  "answer": null,
+  "answer": "C",
   "answer_text": null,
   "answer_note": null,
-  "answer_source": null,
+  "answer_source": "ai_answer",
   "has_visual": true,
   "text_source": "pdf_text",
   "page": 5,
@@ -301,12 +301,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete",
-   "options_repeat"
+   "reocr"
   ],
-  "images": [
-   "images/Assam-Police-Written-Test-2019-Paper-I/q010.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -403,17 +400,17 @@
   "paper": "Paper-I",
   "q_no": 14,
   "context": null,
-  "question": "“Village Rockstars” was directed 14.\t’\t–\nby –\nJahnu Barua\nManju Bora\nRima Das\nZubin Garg\nSeries-A\t6\tQ1",
+  "question": "\"Village Rockstars\" was directed by –",
   "options": {
-   "A": "",
-   "B": "",
-   "C": "",
-   "D": ""
+   "A": "Jahnu Barua",
+   "B": "Manju Bora",
+   "C": "Rima Das",
+   "D": "Zubin Garg"
   },
-  "answer": null,
+  "answer": "C",
   "answer_text": null,
   "answer_note": null,
-  "answer_source": null,
+  "answer_source": "ai_answer",
   "has_visual": true,
   "text_source": "pdf_text",
   "page": 6,
@@ -422,12 +419,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete",
-   "options_repeat"
+   "reocr"
   ],
-  "images": [
-   "images/Assam-Police-Written-Test-2019-Paper-I/q014.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -524,17 +518,17 @@
   "paper": "Paper-I",
   "q_no": 18,
   "context": null,
-  "question": "The term “monopoly” is 18. ‘Monopoly’\nassociated with\t?\nCapitalism\nSocialism\nCommunism\nMixed Economy\nQ1\t7\tSeries-A",
+  "question": "The term \"monopoly\" is associated with",
   "options": {
-   "A": "",
-   "B": "",
-   "C": "",
-   "D": ""
+   "A": "Capitalism",
+   "B": "Socialism",
+   "C": "Communism",
+   "D": "Mixed Economy"
   },
-  "answer": null,
+  "answer": "A",
   "answer_text": null,
   "answer_note": null,
-  "answer_source": null,
+  "answer_source": "ai_answer",
   "has_visual": true,
   "text_source": "pdf_text",
   "page": 7,
@@ -543,12 +537,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete",
-   "options_repeat"
+   "reocr"
   ],
-  "images": [
-   "images/Assam-Police-Written-Test-2019-Paper-I/q018.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -645,17 +636,17 @@
   "paper": "Paper-I",
   "q_no": 22,
   "context": null,
-  "question": "Which District of Assam has no 22.\nInternational Boundary ?\t?\nDhubri\nKarimganj\nTinsukia\nKamrup (Rural)\t()\nSeries-A\t8\tQ1",
+  "question": "Which District of Assam has no International Boundary ?",
   "options": {
-   "A": "",
-   "B": "",
-   "C": "",
-   "D": ""
+   "A": "Dhubri",
+   "B": "Karimganj",
+   "C": "Tinsukia",
+   "D": "Kamrup (Rural)"
   },
-  "answer": null,
+  "answer": "C",
   "answer_text": null,
   "answer_note": null,
-  "answer_source": null,
+  "answer_source": "ai_answer",
   "has_visual": true,
   "text_source": "pdf_text",
   "page": 8,
@@ -664,12 +655,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete",
-   "options_repeat"
+   "reocr"
   ],
-  "images": [
-   "images/Assam-Police-Written-Test-2019-Paper-I/q022.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -766,17 +754,17 @@
   "paper": "Paper-I",
   "q_no": 26,
   "context": null,
-  "question": "Whom Bhaskar Barman sent as 26.\nambassador to Harshavardhan ?\t?\nVayu\nVaruna\nMeghadut\nHang Savega\nQ1\t9\tSeries-A",
+  "question": "Whom Bhaskar Barman sent as ambassador to Harshavardhan ?",
   "options": {
-   "A": "",
-   "B": "",
-   "C": "",
-   "D": ""
+   "A": "Vayu",
+   "B": "Varuna",
+   "C": "Meghadut",
+   "D": "Hang Savega"
   },
-  "answer": null,
+  "answer": "D",
   "answer_text": null,
   "answer_note": null,
-  "answer_source": null,
+  "answer_source": "ai_answer",
   "has_visual": true,
   "text_source": "pdf_text",
   "page": 9,
@@ -785,12 +773,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete",
-   "options_repeat"
+   "reocr"
   ],
-  "images": [
-   "images/Assam-Police-Written-Test-2019-Paper-I/q026.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -1008,12 +993,12 @@
   "paper": "Paper-I",
   "q_no": 34,
   "context": null,
-  "question": "A combination of Row and 34. Row and Column\nColumn is called\t?\n(A) Line\t(B) Column",
+  "question": "A combination of Row and Column is called",
   "options": {
    "A": "Line",
    "B": "Column",
-   "C": "Row Row",
-   "D": "Cell Cell"
+   "C": "Row",
+   "D": "Cell"
   },
   "answer": "D",
   "answer_text": null,
@@ -1026,10 +1011,10 @@
   "subject": "",
   "topic": "",
   "subtopic": "",
-  "flags": [],
-  "images": [
-   "images/Assam-Police-Written-Test-2019-Paper-I/q034.webp"
+  "flags": [
+   "reocr"
   ],
+  "images": [],
   "in_site": true
  },
  {
@@ -1039,17 +1024,17 @@
   "paper": "Paper-I",
   "q_no": 35,
   "context": null,
-  "question": "Choose the Word most similar in 35. FIASCO\nmeaning.\n?\nFIASCO\nFestival\nFestival\nHappening\tHappening\nCeremony\tCeremony\nDisaster\tDisaster\nQ1\t11\tSeries-A",
+  "question": "Choose the Word most similar in meaning.\nFIASCO",
   "options": {
-   "A": "",
-   "B": "",
-   "C": "",
-   "D": ""
+   "A": "Festival",
+   "B": "Happening",
+   "C": "Ceremony",
+   "D": "Disaster"
   },
-  "answer": null,
+  "answer": "D",
   "answer_text": null,
   "answer_note": null,
-  "answer_source": null,
+  "answer_source": "ai_answer",
   "has_visual": true,
   "text_source": "pdf_text",
   "page": 11,
@@ -1058,12 +1043,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete",
-   "options_repeat"
+   "reocr"
   ],
-  "images": [
-   "images/Assam-Police-Written-Test-2019-Paper-I/q035.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -1251,17 +1233,17 @@
   "paper": "Paper-I",
   "q_no": 43,
   "context": "Q. 42 & 43 : Three words are given in\t42 - 43 :\t’\neach question which have something in\ncommon among themselves. Choose\nthe most appropriate description about\nthese three words.\t42.\t,,",
-  "question": "43.\t,,\nCoal, Iron, Mica\nGold\nRock\nEarth\nMinerals\nQ1\t13\tSeries-A",
+  "question": "Three words are given in each question which have something in common among themselves. Choose the most appropriate description about these three words.\nCoal, Iron, Mica",
   "options": {
-   "A": "",
-   "B": "",
-   "C": "",
-   "D": ""
+   "A": "Gold",
+   "B": "Rock",
+   "C": "Earth",
+   "D": "Minerals"
   },
-  "answer": null,
+  "answer": "D",
   "answer_text": null,
   "answer_note": null,
-  "answer_source": null,
+  "answer_source": "ai_answer",
   "has_visual": true,
   "text_source": "pdf_text",
   "page": 13,
@@ -1270,12 +1252,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete",
-   "options_repeat"
+   "reocr"
   ],
-  "images": [
-   "images/Assam-Police-Written-Test-2019-Paper-I/q043.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {

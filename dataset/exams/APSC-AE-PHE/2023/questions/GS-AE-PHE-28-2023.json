@@ -186,7 +186,7 @@
   "paper": "GS-AE-PHE-28-2023",
   "q_no": 7,
   "context": null,
-  "question": "Which of the following statements is not correct?",
+  "question": "Which of the following statements is not correct ?",
   "options": {
    "A": "The Khel Maharan, 2023 is an initiative of the State Government of Assam.",
    "B": "The Khel Maharan, 2023 is to ensure that many good players in the State can demonstrate their abilities.",
@@ -206,11 +206,9 @@
   "subtopic": "",
   "flags": [
    "possibly_merged",
-   "match_unverified"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-AE-PHE-2023-GS-AE-PHE-28-2023/q007.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -1469,7 +1467,7 @@
   "paper": "GS-AE-PHE-28-2023",
   "q_no": 50,
   "context": null,
-  "question": "Match the following pairs : (Name) (Known as/ Mentioned to as)\nList-I:\n  a. Subhas Chandra Bose\n  b. Bal Gangadhar Tilak\n  c. Sardar Vallabh-bhai Patel\n  d. Lala Lajpat Rai\nList-II:\n  1.Punjab Kesari\n  3. Iron Man. of India\n  4. Lokmanya\n  2Patriot of Patriots\nSelect the correct answer using the codes given below.",
+  "question": "Match the following pairs : (Name) (Known as/ Mentioned to as)\nList-I:\n  a. Subhas Chandra Bose\n  b. Bal Gangadhar Tilak\n  c. Sardar Vallabh-bhai Patel\n  d. Lala Lajpat Rai\nList-II:\n  1.Punjab Kesari\n  2Patriot of Patriots\n  3. Iron Man. of India\n  4. Lokmanya\nSelect the correct answer using the codes given below.",
   "options": {
    "A": "a-2, b-4, c-3, d-1",
    "B": "a-1, b-2, c-3, d-4",
@@ -2047,11 +2045,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "match_unverified"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-AE-PHE-2023-GS-AE-PHE-28-2023/q069.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {

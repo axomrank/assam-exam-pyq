@@ -97,12 +97,17 @@
   "paper": "GS-II",
   "q_no": 4,
   "context": null,
-  "question": "If it is sunny, I am wet. If I wear a raincoat, I sweat. When it rains, when there is wind _and no sun, my sweat evaporates. In a rainy day, if it is windy and I wear a raincoat, which one of the following statements is most appropriate?\n(A) I am dry,\n(B) I am wet. I sweat. and my sweat evaporates.",
-  "options": {},
-  "answer": null,
+  "question": "If it is sunny, I am wet. If I wear a raincoat, I sweat. When it rains, there is no sun, but I am dry; and when there is wind and no sun, my sweat evaporates. In a rainy day, if it is windy and I wear a raincoat, which one of the following statements is most appropriate?",
+  "options": {
+   "A": "I am dry.",
+   "B": "I am wet.",
+   "C": "I sweat.",
+   "D": "I sweat and my sweat evaporates."
+  },
+  "answer": "D",
   "answer_text": null,
   "answer_note": null,
-  "answer_source": null,
+  "answer_source": "ai_answer",
   "has_visual": false,
   "text_source": "ocr",
   "page": 1,
@@ -111,11 +116,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-CCE-Prelims-2020-GS-II/q004.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -1721,12 +1724,12 @@
   "paper": "GS-II",
   "q_no": 71,
   "context": "Read the following passage carefully and answer Question No. 69 :\nquality in itself.\nWho\tt\tlpy\nthe above passage?\n(A) ()The power of greatness is always ineffective.\n(B) Inherent energy is inconsequential in matters of greatness.\n(C) History plays an important role in determining greatness.\n(D) ()Greatness as a quality is never visible in public mind.\n\nRead the following passage carefully and answer Question No. 70 :\nWhat is social is public and what is public is governed by public interest or public wel-being.\nPublic good or good for all would be its foundation. Science, therefore, cannot be amoral,\nunethical or anti-human. Maximum good for minimum number cannot be the founding\nblock of science. Science becomes slave and loses its public character the moment it\nbecomes instrument of few selfish people or societies.\n70Which statement(s) below capture(s) the idea of the above passage properly?\n(A) Science is universal and for entre humanity.\n(?).\n(?) Both (A) and (C)\n4 \nGGoe Play\n\nRead the following passage carefully and answer Question No. 71:\nGeorge Bernard Shaw wrote, \"If you have an apple and I have an apple, and we exchange\napp, then you nd I will still have e app But if you have n ea and I have\nand we exchange these ideas, then each of us will have two ideas.\"",
-  "question": "The basic philosophy inherent in the above quote of George Bernard Shaw can be captured as () exchange of commodities and products creates a strong economy",
+  "question": "George Bernard Shaw wrote, \"If you have an apple and I have an apple, and we exchange apples, then you and I will still have one apple. But if you have an idea and I have an idea, and we exchange these ideas, then each of us will have two ideas.\"\nThe basic philosophy inherent in the above quote of George Bernard Shaw can be captured as",
   "options": {
-   "A": "knowledge economy is supreme and the more we accumulate knowledge, the more rich we become ()ideas and opinions must always be shared with all All of the above Read the following passage carefully and answer Question No. 72: The school dropout rate in many districts of the country has increased sharply in the last few years, because the parents of these children make them work in the fields owned by landlords to carn some additional money to earn two square meals in the house. In this situation, the remedial action may be I. through PDS to encourage them to send their children to school the government should close down some of these schools and deploy the teachers and students in other nearby schools with sufficient students III.the government should issue arrest warrants for al parents who force their children to work in fields 7.Basedon the givenpassage, find the correct choice from the above options.",
-   "B": "Only I",
-   "C": "Only II )Only II ()None of the above Scanned by CamScanner",
-   "D": "Lh2epp Read the following passage carefully and answer Question No. 73: s a attgy"
+   "A": "exchange of commodities and products creates a strong economy",
+   "B": "knowledge economy is supreme and the more we accumulate knowledge, the more rich we become",
+   "C": "ideas and opinions must always be shared with all",
+   "D": "All of the above"
   },
   "answer": "C",
   "answer_text": null,
@@ -1740,12 +1743,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "possibly_merged"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-CCE-Prelims-2020-GS-II/q071.webp",
-   "images/APSC-CCE-Prelims-2020-GS-II/q071-1.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {

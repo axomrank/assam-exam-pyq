@@ -1588,11 +1588,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "match_unverified"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-APDCL-Junior-Manager-2023-Jun-Mana-GS-APDCL-08-2023/q055.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -2739,12 +2737,12 @@
   "paper": "Jun-Mana-GS-APDCL-08-2023",
   "q_no": 96,
   "context": null,
-  "question": "eyewitnesses, the news reporter gave a graphic description of how the fire broke out.",
+  "question": "'_' eyewitnesses, the news reporter gave a graphic description of how the fire broke out.\nThe correct option to complete the above sentence is",
   "options": {
-   "A": "The correct option to complete the",
-   "B": "above sentence is",
-   "C": "Reporting () Seeing",
-   "D": "Hearing(D) Quoting"
+   "A": "Reporting",
+   "B": "Seeing",
+   "C": "Hearing",
+   "D": "Quoting"
   },
   "answer": "D",
   "answer_text": null,
@@ -2757,10 +2755,10 @@
   "subject": "",
   "topic": "",
   "subtopic": "",
-  "flags": [],
-  "images": [
-   "images/APSC-APDCL-Junior-Manager-2023-Jun-Mana-GS-APDCL-08-2023/q096.webp"
+  "flags": [
+   "reocr"
   ],
+  "images": [],
   "in_site": true
  },
  {

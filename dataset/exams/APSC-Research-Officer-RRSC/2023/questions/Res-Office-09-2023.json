@@ -1681,7 +1681,7 @@
   "paper": "Res-Office-09-2023",
   "q_no": 58,
   "context": null,
-  "question": "Match List—I with List—II and select the correct answer using the codes given below :\nList-I:\n  a. Mung-Dun-Sun- 1. Kingdom of Kham\n  b. Mung-Kong\n  c. Daikaerang\nList-I:\n  Nara\n  2. Collection of nine hills\n  3. A country full of golden gardens\nCodes :",
+  "question": "Match List-I with List-II and select the correct answer using the codes given below :\nList-I:\n  a. Mung-Dun-Sun-Kham\n  b. Mung-Kong\n  c. Daikaerang\nList-II:\n  1. Kingdom of Nara\n  2. Collection of nine hills\n  3. A country full of golden gardens",
   "options": {
    "A": "a-3, b-1, c-2",
    "B": "a-2, b-1, c-3",
@@ -1701,11 +1701,9 @@
   "subtopic": "",
   "match": true,
   "flags": [
-   "match_unverified"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-Research-Officer-RRSC-2023-Res-Office-09-2023/q058.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {

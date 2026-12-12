@@ -1514,7 +1514,7 @@
   "paper": "Paper-I",
   "q_no": 53,
   "context": "Directions : (Q.No. 53 and 54)\nIn the following questions, choose from among the options the word/phrases nearest in meaning\nto the underlined part.",
-  "question": "This young man appears to be quite head strong.",
+  "question": "Choose from among the options the word/phrase nearest in meaning to the underlined part: This young man appears to be quite head strong.",
   "options": {
    "A": "thick-headed",
    "B": "obstinate",
@@ -1532,10 +1532,10 @@
   "subject": "English",
   "topic": "Vocabulary",
   "subtopic": "Synonyms",
-  "flags": [],
-  "images": [
-   "images/HS-TET-2021-Paper-I/q053.webp"
+  "flags": [
+   "reocr"
   ],
+  "images": [],
   "in_site": true
  },
  {
@@ -1545,7 +1545,7 @@
   "paper": "Paper-I",
   "q_no": 54,
   "context": "Directions : (Q.No. 53 and 54)\nIn the following questions, choose from among the options the word/phrases nearest in meaning\nto the underlined part.",
-  "question": "Only those who are gullible take every advertisement seriously.",
+  "question": "Choose from among the options the word/phrase nearest in meaning to the underlined part: Only those who are gullible take every advertisement seriously.",
   "options": {
    "A": "fallible",
    "B": "enthusiastic",
@@ -1563,10 +1563,10 @@
   "subject": "English",
   "topic": "Vocabulary",
   "subtopic": "Synonyms",
-  "flags": [],
-  "images": [
-   "images/HS-TET-2021-Paper-I/q054.webp"
+  "flags": [
+   "reocr"
   ],
+  "images": [],
   "in_site": true
  },
  {
@@ -1576,7 +1576,7 @@
   "paper": "Paper-I",
   "q_no": 55,
   "context": "Directions : (Q.No. 55 to 57)\nIn the following questions, choose from among the options the word/phrase that is closest to the\nopposite in meaning of the underlined word/phrase.",
-  "question": "This new magazine is known for its comprehensive coverage of news.",
+  "question": "Choose from among the options the word/phrase that is closest to the opposite in meaning of the underlined word/phrase: This new magazine is known for its comprehensive coverage of news.",
   "options": {
    "A": "casual",
    "B": "inadequate",
@@ -1594,10 +1594,10 @@
   "subject": "English",
   "topic": "Vocabulary",
   "subtopic": "Antonyms",
-  "flags": [],
-  "images": [
-   "images/HS-TET-2021-Paper-I/q055.webp"
+  "flags": [
+   "reocr"
   ],
+  "images": [],
   "in_site": true
  },
  {
@@ -1607,7 +1607,7 @@
   "paper": "Paper-I",
   "q_no": 56,
   "context": "Directions : (Q.No. 55 to 57)\nIn the following questions, choose from among the options the word/phrase that is closest to the\nopposite in meaning of the underlined word/phrase.",
-  "question": "There was something strange and morbid about the whole house.",
+  "question": "Choose from among the options the word/phrase that is closest to the opposite in meaning of the underlined word/phrase: There was something strange and morbid about the whole house.",
   "options": {
    "A": "healthy",
    "B": "cheerful",
@@ -1625,10 +1625,10 @@
   "subject": "English",
   "topic": "Vocabulary",
   "subtopic": "Antonyms",
-  "flags": [],
-  "images": [
-   "images/HS-TET-2021-Paper-I/q056.webp"
+  "flags": [
+   "reocr"
   ],
+  "images": [],
   "in_site": true
  },
  {
@@ -1638,17 +1638,17 @@
   "paper": "Paper-I",
   "q_no": 57,
   "context": "Directions : (Q.No. 55 to 57)\nIn the following questions, choose from among the options the word/phrase that is closest to the\nopposite in meaning of the underlined word/phrase.",
-  "question": "Many people suffer setbacks in their career because of their inherent levity.",
+  "question": "Choose from among the options the word/phrase that is closest to the opposite in meaning of the underlined word/phrase: Many people suffer setbacks in their career because of their inherent levity.",
   "options": {
    "A": "seriousness",
    "B": "solemnity",
    "C": "religiosity",
    "D": "gravity"
   },
-  "answer": "A,B,D",
+  "answer": "D",
   "answer_text": null,
   "answer_note": "Seriousness, solemnity and gravity can all contrast with levity; the printed single-choice item is not unique.",
-  "answer_source": "worked_solution",
+  "answer_source": "ai_answer",
   "has_visual": true,
   "text_source": "pdf_text",
   "page": 25,
@@ -1656,10 +1656,10 @@
   "subject": "English",
   "topic": "Vocabulary",
   "subtopic": "Antonyms",
-  "flags": [],
-  "images": [
-   "images/HS-TET-2021-Paper-I/q057.webp"
+  "flags": [
+   "reocr"
   ],
+  "images": [],
   "in_site": true
  },
  {
@@ -1669,12 +1669,12 @@
   "paper": "Paper-I",
   "q_no": 58,
   "context": "Directions : (Q.No. 58 to 60)\nFill in the blanks with the correct option given below each question.",
-  "question": "My sister is my best friend and __________.\nconfident\tconfidante\nboth and\tneither nor",
+  "question": "Fill in the blanks with the correct option given below each question: My sister is my best friend and '_''_'.",
   "options": {
-   "A": "",
-   "B": "",
-   "C": "",
-   "D": ""
+   "A": "confident",
+   "B": "confidante",
+   "C": "both (a) and (b)",
+   "D": "neither (a) nor (b)"
   },
   "answer": "B",
   "answer_text": null,
@@ -1688,13 +1688,9 @@
   "topic": "Vocabulary",
   "subtopic": "Confusable words",
   "flags": [
-   "options_incomplete",
-   "options_repeat",
-   "needs_review"
+   "reocr"
   ],
-  "images": [
-   "images/HS-TET-2021-Paper-I/q058.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -1704,12 +1700,12 @@
   "paper": "Paper-I",
   "q_no": 59,
   "context": "Directions : (Q.No. 58 to 60)\nFill in the blanks with the correct option given below each question.",
-  "question": "You should __________ to the rules of the club if you want to retain its membership.",
+  "question": "Fill in the blanks with the correct option given below each question: You should '_''_' to the rules of the club if you want to retain its membership.",
   "options": {
-   "A": "confirm and",
+   "A": "confirm",
    "B": "conform",
    "C": "obey",
-   "D": ""
+   "D": "(a) and (b)"
   },
   "answer": "B",
   "answer_text": null,
@@ -1723,11 +1719,9 @@
   "topic": "Vocabulary",
   "subtopic": "Confusable words",
   "flags": [
-   "options_incomplete"
+   "reocr"
   ],
-  "images": [
-   "images/HS-TET-2021-Paper-I/q059.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {

@@ -3664,7 +3664,7 @@
   "options": {
    "A": "(-)",
    "B": "(/)",
-   "C": "",
+   "C": "(’)",
    "D": "(:)"
   },
   "answer": "C",
@@ -3679,11 +3679,9 @@
   "topic": "Grammar",
   "subtopic": "Punctuation",
   "flags": [
-   "options_incomplete"
+   "reocr"
   ],
-  "images": [
-   "images/ADRE-2024-G3-P3-HSSLC/q125.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -4219,7 +4217,7 @@
   "options": {
    "A": "(-)",
    "B": "(/)",
-   "C": "",
+   "C": "(’)",
    "D": "(:)"
   },
   "answer": "A",
@@ -4234,11 +4232,9 @@
   "topic": "Grammar",
   "subtopic": "Punctuation",
   "flags": [
-   "options_incomplete"
+   "reocr"
   ],
-  "images": [
-   "images/ADRE-2024-G3-P3-HSSLC/q144.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {

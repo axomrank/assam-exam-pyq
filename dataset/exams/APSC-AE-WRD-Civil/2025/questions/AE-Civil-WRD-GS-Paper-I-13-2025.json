@@ -2932,12 +2932,12 @@
   "paper": "AE-Civil-WRD-GS-Paper-I-13-2025",
   "q_no": 100,
   "context": null,
-  "question": "Which of the following statements is\nlogically incorrect?",
+  "question": "Which of the following statements is logically incorrect?",
   "options": {
    "A": "I always lie.",
    "B": "I occasionally lie.",
    "C": "I always speak the truth.",
-   "D": "I occasionally speak the truth"
+   "D": "I occasionally speak the truth."
   },
   "answer": "B",
   "answer_text": null,
@@ -2951,13 +2951,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "match_unverified"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-AE-WRD-Civil-2025-AE-Civil-WRD-GS-Paper-I-13-2025/q100.webp",
-   "images/APSC-AE-WRD-Civil-2025-AE-Civil-WRD-GS-Paper-I-13-2025/q100-1.webp",
-   "images/APSC-AE-WRD-Civil-2025-AE-Civil-WRD-GS-Paper-I-13-2025/q100-2.webp"
-  ],
+  "images": [],
   "in_site": true
  }
 ]

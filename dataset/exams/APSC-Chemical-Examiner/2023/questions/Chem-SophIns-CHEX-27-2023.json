@@ -869,11 +869,10 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "symbols"
+   "symbols",
+   "image_dropped_checked"
   ],
-  "images": [
-   "images/APSC-Chemical-Examiner-2023-Chem-SophIns-CHEX-27-2023/q029.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -1435,11 +1434,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "match_unverified"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-Chemical-Examiner-2023-Chem-SophIns-CHEX-27-2023/q048.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {

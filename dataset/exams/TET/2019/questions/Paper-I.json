@@ -387,17 +387,17 @@
   "paper": "Paper-I",
   "q_no": 14,
   "context": null,
-  "question": "Schools of Psychology and their supporters are listed below :\nSchools of Psychology\tSupporters\n(a) Behaviourism\t(i) Vygotsky\n(b) Psychoanalysis\t(ii) Skinner\n(c) Gestaltism\t(iii) Freud\n(d) Constructivism\t(iv) Wertheimer\nFind the correct match :\n(A) (a)-(i), (a)-(i), (b)-(ii), (b)-(ii), (c)-(iii), (c)-(iii), (d)-(iv) (d)-(iv)\t(B) (a)-(ii), (a)-(ii), (b)-(iii), (b)-(iii), (c)-(iv), (c)-(iv), (d)-(i) (d)-(i)\n(C) (a)-(iv), (a)-(iv), (b)-(ii), (b)-(ii), (c)-(i), (c)-(i), (d)-(iii) (d)-(iii)\t(D)",
+  "question": "Schools of Psychology and their supporters are listed below :\nList-I (Schools of Psychology):\n  a. Behaviourism\n  b. Psychoanalysis\n  c. Gestaltism\n  d. Constructivism\nList-II (Supporters):\n  i. Vygotsky\n  ii. Skinner\n  iii. Freud\n  iv. Wertheimer\nFind the correct match :",
   "options": {
-   "A": "-(ii),",
-   "B": "-(iii),",
-   "C": "-(i),",
-   "D": "-(iv)"
+   "A": "a-i, b-ii, c-iii, d-iv",
+   "B": "a-ii, b-iii, c-iv, d-i",
+   "C": "a-iv, b-ii, c-i, d-iii",
+   "D": "a-ii, b-iii, c-i, d-iv"
   },
-  "answer": null,
+  "answer": "B",
   "answer_text": null,
   "answer_note": null,
-  "answer_source": null,
+  "answer_source": "ai_answer",
   "has_visual": true,
   "text_source": "pdf_text",
   "page": 18,
@@ -405,10 +405,10 @@
   "subject": "",
   "topic": "",
   "subtopic": "",
-  "flags": [],
-  "images": [
-   "images/TET-2019-Paper-I/q014.webp"
+  "flags": [
+   "reocr"
   ],
+  "images": [],
   "in_site": true
  },
  {
@@ -801,7 +801,7 @@
   "paper": "Paper-I",
   "q_no": 28,
   "context": null,
-  "question": "",
+  "question": "What is the correct sequence of steps of affective domain of learning ?",
   "options": {
    "A": "Receiving → Responding → Valuing → Organization → Characterization",
    "B": "Receiving → Valuing → Organization → Responding → Characterization",
@@ -820,11 +820,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "question_short"
+   "reocr"
   ],
-  "images": [
-   "images/TET-2019-Paper-I/q028.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -834,17 +832,17 @@
   "paper": "Paper-I",
   "q_no": 29,
   "context": null,
-  "question": "Theory of Intelligence\nTheory of Intelligence\tPropounders\n(a) Two factor theory\t(i) Thorndike\n(b) Multi factor theory\t(ii) Spearman\n(c) Group factor theory\t(iii) Thomson\n(d) Sampling theory\t(iv) Thurstone\n(A) (a)-(ii), (a)-(ii), (b)-(iii), (b)-(iii), (c)-(i), (c)-(i), (d)-(iv) (d)-(iv)\t(B) (a)-(i), (a)-(i), (b)-(ii), (b)-(ii), (c)-(iii), (c)-(iii), (d)-(iv) (d)-(iv)\n(C) (a)-(iii), (a)-(iii), (b)-(iv), (b)-(iv), (c)-(i), (c)-(i), (d)-(ii) (d)-(ii)\t(D)",
+  "question": "Theory of Intelligence and their Propounders are given below :\nList-I (Theory of Intelligence):\n  a. Two factor theory\n  b. Multi factor theory\n  c. Group factor theory\n  d. Sampling theory\nList-II (Propounders):\n  i. Thorndike\n  ii. Spearman\n  iii. Thomson\n  iv. Thurstone\nChoose the correct match :",
   "options": {
-   "A": "-(ii),",
-   "B": "-(i),",
-   "C": "-(iv),",
-   "D": "-(iii)"
+   "A": "a-ii, b-iii, c-i, d-iv",
+   "B": "a-i, b-ii, c-iii, d-iv",
+   "C": "a-iii, b-iv, c-i, d-ii",
+   "D": "a-ii, b-i, c-iv, d-iii"
   },
-  "answer": null,
+  "answer": "D",
   "answer_text": null,
   "answer_note": null,
-  "answer_source": null,
+  "answer_source": "ai_answer",
   "has_visual": true,
   "text_source": "pdf_text",
   "page": 29,
@@ -852,10 +850,10 @@
   "subject": "",
   "topic": "",
   "subtopic": "",
-  "flags": [],
-  "images": [
-   "images/TET-2019-Paper-I/q029.webp"
+  "flags": [
+   "reocr"
   ],
+  "images": [],
   "in_site": true
  },
  {
@@ -1335,7 +1333,7 @@
   "paper": "Paper-I",
   "q_no": 46,
   "context": null,
-  "question": "?\nGH, JL, NQ, SW, YD,",
+  "question": "GH, JL, NQ, SW, YD, ____ ?",
   "options": {
    "A": "LF",
    "B": "EJ",
@@ -1353,10 +1351,10 @@
   "subject": "",
   "topic": "",
   "subtopic": "",
-  "flags": [],
-  "images": [
-   "images/TET-2019-Paper-I/q046.webp"
+  "flags": [
+   "reocr"
   ],
+  "images": [],
   "in_site": true
  },
  {
@@ -1575,7 +1573,7 @@
   "paper": "Paper-I",
   "q_no": 54,
   "context": null,
-  "question": "3C\t2B\t4A\n27A\t?\t64B\n9C\t4A\t16B",
+  "question": "3C | 2B | 4A\n27A | ? | 64B\n9C | 4A | 16B",
   "options": {
    "A": "8C",
    "B": "12B",
@@ -1593,10 +1591,10 @@
   "subject": "",
   "topic": "",
   "subtopic": "",
-  "flags": [],
-  "images": [
-   "images/TET-2019-Paper-I/q054.webp"
+  "flags": [
+   "reocr"
   ],
+  "images": [],
   "in_site": true
  },
  {
@@ -2794,10 +2792,10 @@
   "subject": "",
   "topic": "",
   "subtopic": "",
-  "flags": [],
-  "images": [
-   "images/TET-2019-Paper-I/q095.webp"
+  "flags": [
+   "reocr"
   ],
+  "images": [],
   "in_site": true
  },
  {
@@ -2825,10 +2823,10 @@
   "subject": "",
   "topic": "",
   "subtopic": "",
-  "flags": [],
-  "images": [
-   "images/TET-2019-Paper-I/q096.webp"
+  "flags": [
+   "reocr"
   ],
+  "images": [],
   "in_site": true
  },
  {
@@ -2896,7 +2894,7 @@
   "paper": "Paper-I",
   "q_no": 99,
   "context": "Direction (Q.No. 99 to 102) :\nIn the following items some parts of the sentences have been jumbled. You are required to rearrange these parts in\nthe proper order. Parts are labelled as P, Q, R, S. Choose the proper sequence.",
-  "question": "through incessant research / Science does / but it also destroys old fallacies /\n(S)\t(P)\t(Q)\nnot only discover new truths\n(R)",
+  "question": "Direction (Q.No. 99 to 102): In the following items some parts of the sentences have been jumbled. You are required to rearrange these parts in the proper order. Parts are labelled as P, Q, R, S. Choose the proper sequence.\nScience does (P) / through incessant research (S) / but it also destroys old fallacies (Q) / not only discover new truths (R)",
   "options": {
    "A": "SQRP",
    "B": "PQSR",
@@ -2914,10 +2912,10 @@
   "subject": "",
   "topic": "",
   "subtopic": "",
-  "flags": [],
-  "images": [
-   "images/TET-2019-Paper-I/q099.webp"
+  "flags": [
+   "reocr"
   ],
+  "images": [],
   "in_site": true
  },
  {
@@ -2927,7 +2925,7 @@
   "paper": "Paper-I",
   "q_no": 100,
   "context": "Direction (Q.No. 99 to 102) :\nIn the following items some parts of the sentences have been jumbled. You are required to rearrange these parts in\nthe proper order. Parts are labelled as P, Q, R, S. Choose the proper sequence.",
-  "question": "Good writing is an art / like any other art / through constant practice / which can be acquired\n(P)\t(Q)\t(R)\t(S)",
+  "question": "Direction (Q.No. 99 to 102): In the following items some parts of the sentences have been jumbled. You are required to rearrange these parts in the proper order. Parts are labelled as P, Q, R, S. Choose the proper sequence.\nGood writing is an art (P) / like any other art (Q) / through constant practice (R) / which can be acquired (S)",
   "options": {
    "A": "RPQS",
    "B": "PQSR",
@@ -2945,10 +2943,10 @@
   "subject": "",
   "topic": "",
   "subtopic": "",
-  "flags": [],
-  "images": [
-   "images/TET-2019-Paper-I/q100.webp"
+  "flags": [
+   "reocr"
   ],
+  "images": [],
   "in_site": true
  },
  {
@@ -2987,7 +2985,7 @@
   "paper": "Paper-I",
   "q_no": 102,
   "context": "Direction (Q.No. 99 to 102) :\nIn the following items some parts of the sentences have been jumbled. You are required to rearrange these parts in\nthe proper order. Parts are labelled as P, Q, R, S. Choose the proper sequence.",
-  "question": "Each problem child in the class / and should be treated differently /\n(P)\t(Q)\nis an individual entity / to help him to adjust with environment\n(R)\t(S)",
+  "question": "Direction (Q.No. 99 to 102): In the following items some parts of the sentences have been jumbled. You are required to rearrange these parts in the proper order. Parts are labelled as P, Q, R, S. Choose the proper sequence.\nEach problem child in the class (P) / and should be treated differently (Q) / is an individual entity (R) / to help him to adjust with environment (S)",
   "options": {
    "A": "SRQP",
    "B": "PSQR",
@@ -3005,10 +3003,10 @@
   "subject": "",
   "topic": "",
   "subtopic": "",
-  "flags": [],
-  "images": [
-   "images/TET-2019-Paper-I/q102.webp"
+  "flags": [
+   "reocr"
   ],
+  "images": [],
   "in_site": true
  },
  {
@@ -3192,7 +3190,7 @@
   "paper": "Paper-I",
   "q_no": 109,
   "context": "Direction (Q.No. 109 to 113) :\n\nRead the following passage given below. There are five gaps in the passage which are numbered serially. Against\neach numbered gap four alternatives are given below. Select the most appropriate alternative.\nA passage used in (109) cloze test is a (110) of written material in (111) words have been\nregularly removed. The students must then (112) to reconstruct the passage (113) filling in the\nmissing words.",
-  "question": "",
+  "question": "Direction (Q.No. 109 to 113): Read the following passage given below. There are five gaps in the passage which are numbered serially. Against each numbered gap four alternatives are given below. Select the most appropriate alternative.\nA passage used in (109) cloze test is a (110) of written material in (111) words have been regularly removed. The students must then (112) to reconstruct the passage (113) filling in the missing words.\n(109)",
   "options": {
    "A": "the;",
    "B": "a;",
@@ -3211,11 +3209,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "question_short"
+   "reocr"
   ],
-  "images": [
-   "images/TET-2019-Paper-I/q109.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -3349,9 +3345,9 @@
   "paper": "Paper-I",
   "q_no": 114,
   "context": "Direction (Q.No. 114 to 116) :\n\nRead the following items. In each item one word is underlined against which four alternatives are given. Choose\nthe most appropriate alternative which is opposite in meaning to the underlined word.",
-  "question": "Human civilization discards many obsolete ideas as superstition.",
+  "question": "Direction (Q.No. 114 to 116): Read the following items. In each item one word is underlined against which four alternatives are given. Choose the most appropriate alternative which is opposite in meaning to the underlined word.\nHuman civilization discards many obsolete ideas as superstition.",
   "options": {
-   "A": "Occassional",
+   "A": "Occasional",
    "B": "up-to-date",
    "C": "dominant",
    "D": "remote"
@@ -3367,10 +3363,10 @@
   "subject": "",
   "topic": "",
   "subtopic": "",
-  "flags": [],
-  "images": [
-   "images/TET-2019-Paper-I/q114.webp"
+  "flags": [
+   "reocr"
   ],
+  "images": [],
   "in_site": true
  },
  {
@@ -3398,10 +3394,10 @@
   "subject": "",
   "topic": "",
   "subtopic": "",
-  "flags": [],
-  "images": [
-   "images/TET-2019-Paper-I/q115.webp"
+  "flags": [
+   "reocr"
   ],
+  "images": [],
   "in_site": true
  },
  {
@@ -3429,10 +3425,10 @@
   "subject": "",
   "topic": "",
   "subtopic": "",
-  "flags": [],
-  "images": [
-   "images/TET-2019-Paper-I/q116.webp"
+  "flags": [
+   "reocr"
   ],
+  "images": [],
   "in_site": true
  },
  {

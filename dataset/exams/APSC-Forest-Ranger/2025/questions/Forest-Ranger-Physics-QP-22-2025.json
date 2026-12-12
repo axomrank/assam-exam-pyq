@@ -25,11 +25,10 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "symbols"
+   "symbols",
+   "image_dropped_checked"
   ],
-  "images": [
-   "images/APSC-Forest-Ranger-2025-Forest-Ranger-Physics-QP-22-2025/q001.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -985,8 +984,13 @@
   "paper": "Forest-Ranger-Physics-QP-22-2025",
   "q_no": 35,
   "context": null,
-  "question": "p-type semiconductors are formed when silicon or germanium is doped with elements of group\n(A) 13 B14 )12",
-  "options": {},
+  "question": "p-type semiconductors are formed when silicon or germanium is doped with elements of group",
+  "options": {
+   "A": "13",
+   "B": "14",
+   "C": "12",
+   "D": "15"
+  },
   "answer": "A",
   "answer_text": null,
   "answer_note": null,
@@ -999,11 +1003,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-Forest-Ranger-2025-Forest-Ranger-Physics-QP-22-2025/q035.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -1123,11 +1125,10 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "symbols"
+   "symbols",
+   "image_dropped_checked"
   ],
-  "images": [
-   "images/APSC-Forest-Ranger-2025-Forest-Ranger-Physics-QP-22-2025/q039.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -1311,8 +1312,13 @@
   "paper": "Forest-Ranger-Physics-QP-22-2025",
   "q_no": 46,
   "context": null,
-  "question": "If radius of the 27 Al nucleus is estimated to be 3·6 fermi, then the radius of 125 Te nucleus is nearly () 6 fermi 8 fermi ) 4 fermi () 5 fermi",
-  "options": {},
+  "question": "If radius of the ²⁷₁₃Al nucleus is estimated to be 3.6 fermi, then the radius of ¹²⁵₅₃Te nucleus is nearly",
+  "options": {
+   "A": "6 fermi",
+   "B": "8 fermi",
+   "C": "4 fermi",
+   "D": "5 fermi"
+  },
   "answer": "A",
   "answer_text": null,
   "answer_note": null,
@@ -1325,11 +1331,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-Forest-Ranger-2025-Forest-Ranger-Physics-QP-22-2025/q046.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -1358,11 +1362,10 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "symbols"
+   "symbols",
+   "image_dropped_checked"
   ],
-  "images": [
-   "images/APSC-Forest-Ranger-2025-Forest-Ranger-Physics-QP-22-2025/q047.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -1511,11 +1514,10 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "symbols"
+   "symbols",
+   "image_dropped_checked"
   ],
-  "images": [
-   "images/APSC-Forest-Ranger-2025-Forest-Ranger-Physics-QP-22-2025/q052.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -1689,11 +1691,10 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "symbols"
+   "symbols",
+   "image_dropped_checked"
   ],
-  "images": [
-   "images/APSC-Forest-Ranger-2025-Forest-Ranger-Physics-QP-22-2025/q058.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -1722,11 +1723,10 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "symbols"
+   "symbols",
+   "image_dropped_checked"
   ],
-  "images": [
-   "images/APSC-Forest-Ranger-2025-Forest-Ranger-Physics-QP-22-2025/q059.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -1813,11 +1813,10 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "symbols"
+   "symbols",
+   "image_dropped_checked"
   ],
-  "images": [
-   "images/APSC-Forest-Ranger-2025-Forest-Ranger-Physics-QP-22-2025/q062.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -1846,11 +1845,10 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "symbols"
+   "symbols",
+   "image_dropped_checked"
   ],
-  "images": [
-   "images/APSC-Forest-Ranger-2025-Forest-Ranger-Physics-QP-22-2025/q063.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -2506,11 +2504,10 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "symbols"
+   "symbols",
+   "image_dropped_checked"
   ],
-  "images": [
-   "images/APSC-Forest-Ranger-2025-Forest-Ranger-Physics-QP-22-2025/q086.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -2839,11 +2836,10 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "symbols"
+   "symbols",
+   "image_dropped_checked"
   ],
-  "images": [
-   "images/APSC-Forest-Ranger-2025-Forest-Ranger-Physics-QP-22-2025/q097.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {

@@ -533,7 +533,7 @@
   "question": "Calligraphy is",
   "options": {
    "A": "the art related to ornate, good handwriting",
-   "B": "the art of taking good photo-graphs",
+   "B": "the art of taking good photographs",
    "C": "the art of dance",
    "D": "the art of cooking"
   },
@@ -548,10 +548,10 @@
   "subject": "",
   "topic": "",
   "subtopic": "",
-  "flags": [],
-  "images": [
-   "images/APSC-AEGCL-Junior-Manager-2023-GS-JR-Manager-AEGCL-14-2023/q020.webp"
+  "flags": [
+   "reocr"
   ],
+  "images": [],
   "in_site": true
  },
  {

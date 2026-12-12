@@ -64,7 +64,7 @@
   "paper": "Paper-I",
   "q_no": 3,
   "context": null,
-  "question": "Which of the following is correct sequence of “needs” according to Maslow’s\ntheory of motivation ?",
+  "question": "Which of the following is correct sequence of \"needs\" according to Maslow's theory of motivation ?",
   "options": {
    "A": "Safety needs → Love and belongingness needs → Physiological needs → Esteem needs → Self-actualization needs.",
    "B": "Physiological needs → Safety needs → Love and belongingness needs → Esteem needs → Self-actualization needs.",
@@ -82,10 +82,10 @@
   "subject": "",
   "topic": "",
   "subtopic": "",
-  "flags": [],
-  "images": [
-   "images/TET-2021-Paper-I/q003.webp"
+  "flags": [
+   "reocr"
   ],
+  "images": [],
   "in_site": true
  },
  {
@@ -298,17 +298,17 @@
   "paper": "Paper-I",
   "q_no": 11,
   "context": null,
-  "question": "Match the following :\n(a) Dyslexia\t(i) Difficulty of language\n(b) Dysgraphia\t(ii) Difficulty of writing\n(c) Dyspraxia\t(iii) Difficulty with fine motor skills\n(d) Visual processing Disorder (iv) Difficulty interpreting information\nChoose the correct option –\n(A) (a) – (i), (b) – (ii), (c) – (iii), (d) – (iv)\n(B) (a) – (ii), (b) – (iv), (c) – (i), (d) – (iii)\n(C) (a) – (i), (b) – (iv), (c) – (iii), (d) – (ii)\n(D)",
+  "question": "Match the following :\nList-I:\n  (a) Dyslexia\n  (b) Dysgraphia\n  (c) Dyspraxia\n  (d) Visual processing Disorder\nList-II:\n  (i) Difficulty of language\n  (ii) Difficulty of writing\n  (iii) Difficulty with fine motor skills\n  (iv) Difficulty interpreting information\nChoose the correct option –",
   "options": {
-   "A": "– (iii),",
-   "B": "– (ii),",
-   "C": "– (iv),",
-   "D": "– (i)"
+   "A": "(a) – (i), (b) – (ii), (c) – (iii), (d) – (iv)",
+   "B": "(a) – (ii), (b) – (iv), (c) – (i), (d) – (iii)",
+   "C": "(a) – (i), (b) – (iv), (c) – (iii), (d) – (ii)",
+   "D": "(a) – (iii), (b) – (ii), (c) – (iv), (d) – (i)"
   },
-  "answer": null,
+  "answer": "A",
   "answer_text": null,
   "answer_note": null,
-  "answer_source": null,
+  "answer_source": "ai_answer",
   "has_visual": true,
   "text_source": "pdf_text",
   "page": 19,
@@ -316,10 +316,10 @@
   "subject": "",
   "topic": "",
   "subtopic": "",
-  "flags": [],
-  "images": [
-   "images/TET-2021-Paper-I/q011.webp"
+  "flags": [
+   "reocr"
   ],
+  "images": [],
   "in_site": true
  },
  {
@@ -1907,10 +1907,10 @@
    "C": "West Bengal",
    "D": "Condapur"
   },
-  "answer": null,
+  "answer": "D",
   "answer_text": null,
   "answer_note": null,
-  "answer_source": null,
+  "answer_source": "ai_answer",
   "has_visual": false,
   "text_source": "pdf_text",
   "page": 59,
@@ -2016,17 +2016,17 @@
   "paper": "Paper-I",
   "q_no": 69,
   "context": null,
-  "question": "Which type of citizenship is provided by the Indian Constitution ?\nSingle citizenship\tDual citizenship\nBoth and\tNone of these",
+  "question": "Which type of citizenship is provided by the Indian Constitution ?",
   "options": {
-   "A": "",
-   "B": "",
-   "C": "",
-   "D": ""
+   "A": "Single citizenship",
+   "B": "Dual citizenship",
+   "C": "Both (A) and (B)",
+   "D": "None of these"
   },
-  "answer": null,
+  "answer": "A",
   "answer_text": null,
   "answer_note": null,
-  "answer_source": null,
+  "answer_source": "ai_answer",
   "has_visual": true,
   "text_source": "pdf_text",
   "page": 61,
@@ -2035,12 +2035,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete",
-   "options_repeat"
+   "reocr"
   ],
-  "images": [
-   "images/TET-2021-Paper-I/q069.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -2543,17 +2540,17 @@
   "paper": "Paper-I",
   "q_no": 87,
   "context": null,
-  "question": "The latitudinal extension of India ranges from –\n8°4'28\" N line of latitude to 37°17'53\" N line of latitude\n9°4'28\" N line of latitude to 34°17'53\" N line of latitude\nBoth and\nNone of these",
+  "question": "The latitudinal extension of India ranges from –",
   "options": {
-   "A": "",
-   "B": "",
-   "C": "",
-   "D": ""
+   "A": "8°4'28\" N line of latitude to 37°17'53\" N line of latitude",
+   "B": "9°4'28\" N line of latitude to 34°17'53\" N line of latitude",
+   "C": "Both (A) and (B)",
+   "D": "None of these"
   },
-  "answer": null,
+  "answer": "D",
   "answer_text": null,
   "answer_note": null,
-  "answer_source": null,
+  "answer_source": "ai_answer",
   "has_visual": true,
   "text_source": "pdf_text",
   "page": 74,
@@ -2562,12 +2559,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete",
-   "options_repeat"
+   "reocr"
   ],
-  "images": [
-   "images/TET-2021-Paper-I/q087.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -2664,7 +2658,7 @@
   "paper": "Paper-I",
   "q_no": 91,
   "context": "PART - IV : Language - II [English (Compulsory)]\n:\t-II (\t)- 30\n:\t-II (\t)-\t30\n:\t-II ()\t30\n:\t-II ()\t30\nImportant : This Part contains 30 questions for Language-II (English) and it\nis compulsory for all candidates.\n(English)\nSelect the correct option from the following :",
-  "question": "I am accustomed _________ hot water.",
+  "question": "I am accustomed '_'____ hot water.",
   "options": {
    "A": "with",
    "B": "to",
@@ -2682,11 +2676,10 @@
   "subject": "",
   "topic": "",
   "subtopic": "",
-  "flags": [],
-  "images": [
-   "images/TET-2021-Paper-I/q091.webp",
-   "images/TET-2021-Paper-I/q091-1.webp"
+  "flags": [
+   "reocr"
   ],
+  "images": [],
   "in_site": true
  },
  {
@@ -2870,7 +2863,7 @@
   "paper": "Paper-I",
   "q_no": 98,
   "context": null,
-  "question": "Which the of following will serve as the substitute for enunciate ?",
+  "question": "Which the of following will serve as the substitute for 'enunciate' ?",
   "options": {
    "A": "to state",
    "B": "to be silent",
@@ -2888,10 +2881,10 @@
   "subject": "",
   "topic": "",
   "subtopic": "",
-  "flags": [],
-  "images": [
-   "images/TET-2021-Paper-I/q098.webp"
+  "flags": [
+   "reocr"
   ],
+  "images": [],
   "in_site": true
  },
  {
@@ -2959,7 +2952,7 @@
   "paper": "Paper-I",
   "q_no": 101,
   "context": null,
-  "question": "You spoke convincingly. (Identify the part of speech)",
+  "question": "You spoke 'convincingly'. (Identify the part of speech)",
   "options": {
    "A": "adverb",
    "B": "adjective",
@@ -2977,10 +2970,10 @@
   "subject": "",
   "topic": "",
   "subtopic": "",
-  "flags": [],
-  "images": [
-   "images/TET-2021-Paper-I/q101.webp"
+  "flags": [
+   "reocr"
   ],
+  "images": [],
   "in_site": true
  },
  {
@@ -3077,7 +3070,7 @@
   "paper": "Paper-I",
   "q_no": 105,
   "context": null,
-  "question": "The opposite of lenient is :",
+  "question": "The opposite of 'lenient' is :",
   "options": {
    "A": "busy",
    "B": "strict",
@@ -3095,10 +3088,10 @@
   "subject": "",
   "topic": "",
   "subtopic": "",
-  "flags": [],
-  "images": [
-   "images/TET-2021-Paper-I/q105.webp"
+  "flags": [
+   "reocr"
   ],
+  "images": [],
   "in_site": true
  },
  {
@@ -3253,7 +3246,7 @@
   "paper": "Paper-I",
   "q_no": 111,
   "context": null,
-  "question": "The walls were white.",
+  "question": "The walls were 'white'.",
   "options": {
    "A": "noun",
    "B": "adjective",
@@ -3271,10 +3264,10 @@
   "subject": "",
   "topic": "",
   "subtopic": "",
-  "flags": [],
-  "images": [
-   "images/TET-2021-Paper-I/q111.webp"
+  "flags": [
+   "reocr"
   ],
+  "images": [],
   "in_site": true
  },
  {
@@ -3313,7 +3306,7 @@
   "paper": "Paper-I",
   "q_no": 113,
   "context": null,
-  "question": "You should not get worked up so easily.\n(Most appropriate alternative of the underlined words)",
+  "question": "You should not get 'worked up' so easily. (Most appropriate alternative of the underlined words)",
   "options": {
    "A": "excited",
    "B": "tired",
@@ -3331,10 +3324,10 @@
   "subject": "",
   "topic": "",
   "subtopic": "",
-  "flags": [],
-  "images": [
-   "images/TET-2021-Paper-I/q113.webp"
+  "flags": [
+   "reocr"
   ],
+  "images": [],
   "in_site": true
  },
  {
@@ -3460,7 +3453,7 @@
   "paper": "Paper-I",
   "q_no": 118,
   "context": null,
-  "question": "Can’t you break away from this habit ?\n(Most appropriate alternative of the underlined words)",
+  "question": "Can't you 'break away' from this habit ? (Most appropriate alternative of the underlined words)",
   "options": {
    "A": "emit",
    "B": "show out",
@@ -3478,10 +3471,10 @@
   "subject": "",
   "topic": "",
   "subtopic": "",
-  "flags": [],
-  "images": [
-   "images/TET-2021-Paper-I/q118.webp"
+  "flags": [
+   "reocr"
   ],
+  "images": [],
   "in_site": true
  },
  {

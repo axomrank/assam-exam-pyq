@@ -13,10 +13,10 @@
    "C": "PH3",
    "D": "P2O5"
   },
-  "answer": null,
+  "answer": "C",
   "answer_text": null,
   "answer_note": null,
-  "answer_source": null,
+  "answer_source": "ai_answer",
   "has_visual": false,
   "text_source": "ocr",
   "page": 2,
@@ -95,12 +95,12 @@
   "paper": "Sci-Offic-Drugs-Narco-GS-Directr-01-2025",
   "q_no": 4,
   "context": null,
-  "question": "What is the oxidation number of Cr in Cr2Oγ2-?\n(A) +6",
+  "question": "What is the oxidation number of Cr in Cr₂O₇²⁻?",
   "options": {
-   "A": "B+2",
-   "B": "+3",
-   "C": "+8",
-   "D": "SO/DFS/D&N/25/9/30-A"
+   "A": "+6",
+   "B": "+2",
+   "C": "+3",
+   "D": "+8"
   },
   "answer": "A",
   "answer_text": null,
@@ -114,11 +114,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "match_unverified"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-Forensic-Scientific-Officer-2025-Sci-Offic-Drugs-Narco-GS-Directr-01-2025/q004.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -135,10 +133,10 @@
    "C": "620 nm",
    "D": "700 nm"
   },
-  "answer": null,
+  "answer": "B",
   "answer_text": null,
   "answer_note": null,
-  "answer_source": null,
+  "answer_source": "ai_answer",
   "has_visual": false,
   "text_source": "ocr",
   "page": 2,
@@ -2405,12 +2403,12 @@
   "paper": "Sci-Offic-Drugs-Narco-GS-Directr-01-2025",
   "q_no": 83,
   "context": null,
-  "question": "Which of the following literary figures of Assam used the pen name 'Ejon Axomiya?\n(A) Nabakanta Barua",
+  "question": "Which of the following literary figures of Assam used the pen name 'Ejon Axomiya'?",
   "options": {
-   "A": "Syed Abdul Malik",
-   "B": "Satyanath Borah",
-   "C": "Lakshminath Bezbarua",
-   "D": "SO/DFS/D&N/25/9/30-A"
+   "A": "Nabakanta Barua",
+   "B": "Syed Abdul Malik",
+   "C": "Satyanath Borah",
+   "D": "Lakshminath Bezbarua"
   },
   "answer": "C",
   "answer_text": null,
@@ -2424,11 +2422,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "match_unverified"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-Forensic-Scientific-Officer-2025-Sci-Offic-Drugs-Narco-GS-Directr-01-2025/q083.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {

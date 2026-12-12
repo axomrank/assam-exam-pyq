@@ -1911,11 +1911,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "match_unverified"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-Tourism-Development-Officer-2024-GKAMT-TDO-05-2024/q065.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -2917,9 +2915,9 @@
   "paper": "GKAMT-TDO-05-2024",
   "q_no": 100,
   "context": null,
-  "question": "According to the World Tourism\nOrganization (WTO), sustainable\ntourism should",
+  "question": "According to the World Tourism Organization (WTO), sustainable tourism should",
   "options": {
-   "A": "make optimal use JO environmental resources maintaining essential ecological processes and help to conserve natural heritage and biodiversity",
+   "A": "make optimal use of environmental resources maintaining essential ecological processes and help to conserve natural heritage and biodiversity",
    "B": "respect the sociocultural authenticity of host community, conserve their living culture, heritage and traditional values",
    "C": "contribute to intercultural understanding and tolerance among tourists and the host community",
    "D": "include participation of tourists with the host community in all economic and development activities of the local people"
@@ -2936,13 +2934,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "match_unverified"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-Tourism-Development-Officer-2024-GKAMT-TDO-05-2024/q100.webp",
-   "images/APSC-Tourism-Development-Officer-2024-GKAMT-TDO-05-2024/q100-1.webp",
-   "images/APSC-Tourism-Development-Officer-2024-GKAMT-TDO-05-2024/q100-2.webp"
-  ],
+  "images": [],
   "in_site": true
  }
 ]

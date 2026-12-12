@@ -2259,12 +2259,12 @@
   "paper": "GK-CDPO-33-2023",
   "q_no": 78,
   "context": null,
-  "question": "Which of the following statements is/are correct about UNICEF's mission?\n(i) UNICEF insists that the survival, protection and development of children are universal development imper-atives that are integral to human progress.\n(ii) UNICEF is committed to ensuring special protection for the most disadvantaged children-victims of war, disasters, extreme poverty, all forms of violence and exploitation, and those with disabilities.\n(iii) UNICEF is non-partisan and its cooperation is free of discrimination. In everything it does, the most disadvantaged children and the countries in greatest need have priority.\n(iv) UNICEF works with all its partners towards the attainment of the sustainable human development goals adopted by the world community and the realization of the vision of peace and social progress enshrined in the Charter of the United Nations.\nSelect the correct option using the\ncodes given below.",
+  "question": "Which of the following statements is/are correct about UNICEF's mission?\n(i) UNICEF insists that the survival, protection and development of children are universal development imperatives that are integral to human progress.\n(ii) UNICEF is committed to ensuring special protection for the most disadvantaged children-victims of war, disasters, extreme poverty, all forms of violence and exploitation, and those with disabilities.\n(iii) UNICEF is non-partisan and its cooperation is free of discrimination. In everything it does, the most disadvantaged children and the countries in greatest need have priority.\n(iv) UNICEF works with all its partners towards the attainment of the sustainable human development goals adopted by the world community and the realization of the vision of peace and social progress enshrined in the Charter of the United Nations.\nSelect the correct option using the codes given below.",
   "options": {
    "A": "(i) only",
-   "B": "ii), (iii) and v) only",
-   "C": "i),(ii), (ii) and (iv)",
-   "D": "ii) and iii) only"
+   "B": "(ii), (iii) and (iv) only",
+   "C": "(i), (ii), (iii) and (iv)",
+   "D": "(ii) and (iii) only"
   },
   "answer": "D",
   "answer_text": null,
@@ -2278,11 +2278,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "layout"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-CDPO-2023-GK-CDPO-33-2023/q078.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {

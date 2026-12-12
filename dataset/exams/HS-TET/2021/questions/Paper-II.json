@@ -1175,7 +1175,7 @@
    "A": "Australia",
    "B": "UK",
    "C": "India",
-   "D": ""
+   "D": "USA"
   },
   "answer": "D",
   "answer_text": null,
@@ -1189,11 +1189,9 @@
   "topic": "Finance & Insurance",
   "subtopic": "Tax compliance",
   "flags": [
-   "options_incomplete"
+   "reocr"
   ],
-  "images": [
-   "images/HS-TET-2021-Paper-II/q041.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
