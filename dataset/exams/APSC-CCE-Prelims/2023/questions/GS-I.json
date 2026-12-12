@@ -6,12 +6,12 @@
   "paper": "GS-I",
   "q_no": 1,
   "context": null,
-  "question": "Match the following books (List-I) with the authors (List-II) :\nList-I:\n  a. A Comprehensive History of Assam\n  b. The Quest for Modern Assam : A History\n  c. The Ahoms : A Reimagined History\n  d. Asamiya Manuhar Itihas\nList-II:\n  1. Arup Jyoti Saikia\n  2. Arup Kumar Dutta\n  3. Dr. Nagen Saikia\n  4. Swarnalata Baruah\nSelect the correct answer using the codes given below.",
+  "question": "Match the following books (List-I) with the authors (List-II) :\nList-I:\n  a. A Comprehensive History of Assam\n  b. The Quest for Modern Assam : A History\n  c. The Ahoms : A Reimagined History\n  d. Asamiya Manuhar Itihas\nList-II:\n  1. Arup Jyoti Saikia\n  2. Arup Kumar Dutta\n  3. Dr. Nagen Saikia\n  4. Swarnalata Baruah",
   "options": {
-   "A": "a b c d 2 3 4 1",
-   "B": "a b c d 4 1 3 2",
-   "C": "b c d 1 2 4 3",
-   "D": "a b c d 4 1 2 3"
+   "A": "a-2, b-3, c-4, d-1",
+   "B": "a-4, b-1, c-3, d-2",
+   "C": "a-1, b-2, c-4, d-3",
+   "D": "a-4, b-1, c-2, d-3"
   },
   "answer": "D",
   "answer_text": null,

@@ -6,7 +6,7 @@
   "paper": "Question-Paper-GA-II-LawAssistt-3-2024",
   "q_no": 1,
   "context": null,
-  "question": "Match List-I with List-II regarding the Kumbh Mela :\nList-I (Mela type):\n  a. Kumbh Mela\n  b. Ardh Kumbh Mela\n  c. Purna Kumbh Mela\n  d. Maha Kumbh Mela\nList-II (Frequency in years):\n  1. Every 6 years\n  2. Every 3 years\n  3. Every 144 years\n  4. Every 12 years\nSelect the correct answer from the codes given below.",
+  "question": "Match List-I with List-II regarding the Kumbh Mela:\nList-I (Mela type):\n  a. Kumbh Mela\n  b. Ardh Kumbh Mela\n  c. Purna Kumbh Mela\n  d. Maha Kumbh Mela\nList-II (Frequency in years):\n  1. Every 6 years\n  2. Every 3 years\n  3. Every 144 years\n  4. Every 12 years\nSelect the correct answer from the codes given below.",
   "options": {
    "A": "a-1, b-2, c-4, d-3",
    "B": "a-4, b-3, c-1, d-2",
@@ -312,12 +312,12 @@
   "paper": "Question-Paper-GA-II-LawAssistt-3-2024",
   "q_no": 11,
   "context": null,
-  "question": "Consider the following pairs. Which of the following pairs is/are matched correctly? Name Organization\na. Badruddin Tyabji 1. Bombay Presidency Association",
+  "question": "Consider the following pairs. Which of the following pairs is/are matched correctly?\nList-I (Name):\n  a. Badruddin Tyabji\n  b. Mahadev Govind Ranade\n  c. Surendranath Banerjee\n  d. M. Veera Raghavachari\nList-II (Organization):\n  1. Bombay Presidency Association\n  2. Madras Mahajana Sabha\n  3. East India Association\n  4. Poona Sarvajanik Sabha",
   "options": {
-   "A": "b. Mahadev Govind 2. Madras Mahajana Ranade Sabha",
-   "B": "c. Surendranath 3. East India Banerjee Association",
-   "C": "d.M. Veera 4.Poona Sarvajanik Raghavachari Sabha Select the correct answer from the codes given below.",
-   "D": "a, b, c and d a, b and c only a only d only"
+   "A": "a, b, c and d",
+   "B": "a, b and c only",
+   "C": "a only",
+   "D": "d only"
   },
   "answer": "C",
   "answer_text": null,
@@ -331,11 +331,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "match_unverified"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-Law-Assistant-2024-Question-Paper-GA-II-LawAssistt-3-2024/q011.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -1502,9 +1500,9 @@
   "paper": "Question-Paper-GA-II-LawAssistt-3-2024",
   "q_no": 53,
   "context": null,
-  "question": "Well-known literateurs of Assam are better known by their pen names. Examine the following pairs. Which of the following pairs is/are incorrectly matched?\nOriginal name Pen name\nList-I:\n  a. Bhubanmohan\n  b. Ranju Hazarika\n  c. Tirthanath\nList-II:\n  1. Kanchan Baruah Baruah\n  2. Silabhadra\n  3. Nirmala Devi Sharma",
+  "question": "Well-known literateurs of Assam are better known by their pen names. Examine the following pairs. Which of the following pairs is/are incorrectly matched?\nList-I (Original name):\n  a. Bhubanmohan Baruah\n  b. Ranju Hazarika\n  c. Tirthanath Sharma\n  d. Bhabananda Dutta\nList-II (Pen name):\n  1. Kanchan Baruah\n  2. Silabhadra\n  3. Nirmala Devi\n  4. Nachiketa",
   "options": {
-   "A": "d. Bhabananda 4. Nachiketa Dutta Select the correct answer from the codes given below. a only",
+   "A": "a only",
    "B": "b",
    "C": "a and c",
    "D": "c and d"
@@ -1521,11 +1519,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "match_unverified"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-Law-Assistant-2024-Question-Paper-GA-II-LawAssistt-3-2024/q053.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -1685,12 +1681,12 @@
   "paper": "Question-Paper-GA-II-LawAssistt-3-2024",
   "q_no": 59,
   "context": null,
-  "question": "Which one of the following is not a literary work of Mahapurush Srimanta Sankardeva?\n(A) Bhakti Ratnawali\n(B) Anadi Patana\n(C) Ajamila Upakhyana\n(D) Bhakti Pradipa\n60. Legendary footballer T. Ao was born in undivided Assam (in Naga hills district presently Nagaland) and went into study at Cotton College, Guwahati and R. G. Kar Medical College, Kolkata for his degree in Medicine. He holds a unique status in Indian Football. Which of the following statements are correct?\n1. He scored the first goal for India in International matches.\n2. He was the first football captain of Independent India.\n3. He was the flag bearer of Indian contingent in 1948 London Olympics.\n4. He led the Indian Football Team to FIFA World Cup in 1950.\nSelect the correct answer from the\ncodes given below.",
+  "question": "Which one of the following is not a literary work of Mahapurush Srimanta Sankardeva?",
   "options": {
-   "A": "1 and 3",
-   "B": "2 and 4",
-   "C": "2 and 3",
-   "D": "1 and 4"
+   "A": "Bhakti Ratnawali",
+   "B": "Anadi Patana",
+   "C": "Ajamila Upakhyana",
+   "D": "Bhakti Pradipa"
   },
   "answer": "A",
   "answer_text": null,
@@ -1703,7 +1699,9 @@
   "subject": "",
   "topic": "",
   "subtopic": "",
-  "flags": [],
+  "flags": [
+   "reocr"
+  ],
   "images": [],
   "in_site": true
  },

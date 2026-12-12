@@ -6,7 +6,7 @@
   "paper": "AE-PHE-GS-QP-31-2025",
   "q_no": 1,
   "context": null,
-  "question": "Consider the following statements about Dibru-Saikhowa National Park in Assam :\n1. It hosts one of the largest populations of feral horses in India.\n2. It contains extensive riverine islands and alluvial flood plains.\n3. It is a high-altitude ecosystem supporting grizzly bears.\n4. It features mangrove forests similar to the Sundarbans.\nSelect the correct statement/ statements using the codes given below.",
+  "question": "Consider the following statements about Dibru-Saikhowa National Park in Assam :\n  1. It hosts one of the largest populations of feral horses in India.\n  2. It contains extensive riverine islands and alluvial flood plains.\n  3. It is a high-altitude ecosystem supporting grizzly bears.\n  4. It features mangrove forests similar to the Sundarbans.\nSelect the correct statement/statements using the codes given below.",
   "options": {
    "A": "1 and 2 are correct",
    "B": "3 and 4 are correct",
@@ -24,7 +24,9 @@
   "subject": "",
   "topic": "",
   "subtopic": "",
-  "flags": [],
+  "flags": [
+   "reocr"
+  ],
   "images": [],
   "in_site": true
  },

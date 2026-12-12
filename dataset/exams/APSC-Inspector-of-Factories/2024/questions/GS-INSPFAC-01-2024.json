@@ -1269,11 +1269,11 @@
   "paper": "GS-INSPFAC-01-2024",
   "q_no": 44,
   "context": null,
-  "question": "Given {an}, {bn} two monotonous sequence of real numbers and that ∑anbn is convergent, then which of the following is true?",
+  "question": "Given \\(\\{a_n\\}\\), \\(\\{b_n\\}\\) two monotonous sequence of real numbers and that \\(\\sum a_n b_n\\) is convergent, then which of the following is true?",
   "options": {
-   "A": "∑an is convergent and also Σbn is convergent",
-   "B": "Only Σan is convergent",
-   "C": "{an} is bounded and also {bn} is bounded",
+   "A": "\\(\\sum a_n\\) is convergent and also \\(\\sum b_n\\) is convergent",
+   "B": "Only \\(\\sum a_n\\) is convergent",
+   "C": "\\(\\{a_n\\}\\) is bounded and also \\(\\{b_n\\}\\) is bounded",
    "D": "None of the above"
   },
   "answer": "D",
@@ -1288,11 +1288,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "symbols"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-Inspector-of-Factories-2024-GS-INSPFAC-01-2024/q044.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {

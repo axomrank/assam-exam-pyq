@@ -354,10 +354,10 @@
   "paper": "UTO-GS-General-Eng-Question-Paper-29-2025",
   "q_no": 13,
   "context": null,
-  "question": "Match the following and select the correct answer from the codes given below : Queen Dynasty\nList-I:\n  a. Rani Ahilyabai\n  b. Queen Sugandha\n  c. Prabhavati Devi\n  d. Kota Rani\nList-II:\n  1. Vakataka dynasty\n  2.Utpala dynasty\n  3. Holkar dynasty\n  4. Lohara dynasty\nCodes :",
+  "question": "Match the following and select the correct answer from the codes given below:\nList-I (Queen):\n  a. Rani Ahilyabai\n  b. Queen Sugandha\n  c. Prabhavati Devi\n  d. Kota Rani\nList-II (Dynasty):\n  1. Vakataka dynasty\n  2. Utpala dynasty\n  3. Holkar dynasty\n  4. Lohara dynasty",
   "options": {
-   "A": "a-3,b-2, c-1, d-4",
-   "B": "a-2, b3, c-4, d-1",
+   "A": "a-3, b-2, c-1, d-4",
+   "B": "a-2, b-3, c-4, d-1",
    "C": "a-4, b-1, c-2, d-3",
    "D": "a-1, b-4, c-3, d-2"
   },
@@ -374,11 +374,9 @@
   "subtopic": "",
   "match": true,
   "flags": [
-   "match_unverified"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-Urban-Technical-Officer-2025-UTO-GS-General-Eng-Question-Paper-29-2025/q013.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {

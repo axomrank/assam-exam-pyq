@@ -583,12 +583,12 @@
   "paper": "Paper",
   "q_no": 21,
   "context": null,
-  "question": "A Web is a series of web pages on a specific topic. )Site.",
+  "question": "A Web '_'_ is a series of web pages on a specific topic.",
   "options": {
-   "A": "Home",
-   "B": "22. Internet.",
-   "C": "VoIP",
-   "D": "GSM"
+   "A": "Site",
+   "B": "Home",
+   "C": "Group",
+   "D": "URL"
   },
   "answer": "B",
   "answer_text": null,
@@ -601,7 +601,9 @@
   "subject": "",
   "topic": "",
   "subtopic": "",
-  "flags": [],
+  "flags": [
+   "reocr"
+  ],
   "images": [],
   "in_site": true
  },
@@ -705,12 +707,12 @@
   "paper": "Paper",
   "q_no": 25,
   "context": null,
-  "question": "Verification of a login name and password is known as:\na)Configuration\n(b) Accessibility B-4 Status. None of these\n(c=time().\nd)=currentTime()\nMax ) None of these,\n(c) =. None of these can be used. alias mailserver\n)Telephones (Monitors.\n)21\n(d) 25\nGroup\n(d) URL\n)Modem.\n(d) CDMA\nc)IP address\n(d)None of the above\nWorld wide word",
+  "question": "Verification of a login name and password is known as:",
   "options": {
-   "A": "None of these . )Authentication",
-   "B": "Logging in Scanned by CamScanner",
-   "C": "The two big differences between desktop and notebook computers are Physical size and a) Cost",
-   "D": "Power"
+   "A": "Configuration",
+   "B": "Accessibility",
+   "C": "Authentication",
+   "D": "Logging in"
   },
   "answer": "B",
   "answer_text": null,
@@ -724,7 +726,7 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "math"
+   "reocr"
   ],
   "images": [],
   "in_site": true
@@ -1044,12 +1046,12 @@
   "paper": "Paper",
   "q_no": 38,
   "context": null,
-  "question": "Post stands for\na)Power on self test\n(b) Power on single test B-5 Operating systems\nd) Hardware,\n(c) Both a and b , Neither a nor b\nTrojan Horse Computer Virus\n(c) 25%\n(d) 4%\nSoftware Hardware\nWIN-7 ()DOS\n)Telnet ( SMTP\n(c) Shift + Enter. Ctrl + Enter\nProcessor All of these\n(c) Add new programs,",
+  "question": "Post stands for",
   "options": {
-   "A": "All of these",
-   "B": "UTP cable Twisted pair cable",
+   "A": "Power on self test",
+   "B": "Power on single test",
    "C": "Power on simple test",
-   "D": "Power on sequence test Scanned by CamScanner"
+   "D": "Power on sequence test"
   },
   "answer": "A",
   "answer_text": null,
@@ -1062,7 +1064,9 @@
   "subject": "",
   "topic": "",
   "subtopic": "",
-  "flags": [],
+  "flags": [
+   "reocr"
+  ],
   "images": [],
   "in_site": true
  },
@@ -1557,12 +1561,12 @@
   "paper": "Paper",
   "q_no": 57,
   "context": null,
-  "question": "Which of the following is opposite in meaning to the word 'anarchy' in the middle of the (The role of science in ensuring peace in the world is subsidiary to that of man. passage ? (c) Economic prosperity\na) Order : (d) Communal harmony",
+  "question": "Which of the following is opposite in meaning to the word 'anarchy' in the middle of the passage ?",
   "options": {
-   "A": "Political dominance",
-   "B": "B-7",
-   "C": "Scanned by CamScanner",
-   "D": "FRESHERS NOW"
+   "A": "Order",
+   "B": "Political dominance",
+   "C": "Economic prosperity",
+   "D": "Communal harmony"
   },
   "answer": "A",
   "answer_text": null,
@@ -1575,7 +1579,9 @@
   "subject": "",
   "topic": "",
   "subtopic": "",
-  "flags": [],
+  "flags": [
+   "reocr"
+  ],
   "images": [],
   "in_site": true
  },
@@ -1827,17 +1833,17 @@
   "paper": "Paper",
   "q_no": 69,
   "context": null,
-  "question": "Each child was given a paper and a pencil. a b c d\na b C d\nthe following sentences.\n71. The blind man was feeling the table. ) in (b) about c) for (d) by\n72. I live on the of Guwahati. () outskirt (b) outskirts. (c) outside (d) inside he says that she has paid backmoney but I canot rmber, s I hav\n(a)- take her word true : take her word for it",
+  "question": "In each of the following sentences certain parts have been underlined and marked a, b, c, d. One of the underlined parts may contain an error. Mark that part as your answer.\nEach child was given a paper and a pencil.",
   "options": {
-   "A": "take her at her word take her words 74. Painting is silent poetry, and poetry is speaking picture.",
-   "B": "the",
-   "C": "a c) an",
-   "D": "nona a c."
+   "A": "Each child",
+   "B": "was given",
+   "C": "a paper",
+   "D": "a pencil"
   },
-  "answer": null,
+  "answer": "C",
   "answer_text": null,
   "answer_note": null,
-  "answer_source": null,
+  "answer_source": "ai_answer",
   "has_visual": false,
   "text_source": "ocr",
   "page": 8,

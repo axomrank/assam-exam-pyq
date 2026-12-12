@@ -68,7 +68,7 @@
   "paper": "CDO-GS",
   "q_no": 3,
   "context": null,
-  "question": "Match the following Indigenous Communities of Assam (List-I) with their respective Traditional Gods and Goddesses (List-II) :\nList-I List—II:\n  a. Bodo\n  b. Deuri\n  c. Dimasa\n  d. Tiwa\nList-II:\n  1. Sibrai\n  2. Gira-Girasi\n  3. Pha-Mahadeo\n  4. Bathou-Brai\nSelect the correct answer using the codes given below.",
+  "question": "Match the following Indigenous Communities of Assam (List-I) with their respective Traditional Gods and Goddesses (List-II) :\nList-I:\n  a. Bodo\n  b. Deuri\n  c. Dimasa\n  d. Tiwa\nList-II:\n  1. Sibrai\n  2. Gira-Girasi\n  3. Pha-Mahadeo\n  4. Bathou-Brai\nSelect the correct answer using the codes given below.",
   "options": {
    "A": "a-4, b-2, c-3, d-1",
    "B": "a-4, b-3, c-2, d-1",
@@ -86,7 +86,9 @@
   "subject": "",
   "topic": "",
   "subtopic": "",
-  "flags": [],
+  "flags": [
+   "reocr"
+  ],
   "images": [],
   "in_site": true
  },

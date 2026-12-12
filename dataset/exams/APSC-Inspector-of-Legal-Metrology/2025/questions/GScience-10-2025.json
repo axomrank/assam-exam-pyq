@@ -1382,7 +1382,7 @@
   "context": null,
   "question": "Identify the correct statement about electromagnetic induction.",
   "options": {
-   "A": "Induced electric field E i$ related to induced emf e as e= $fE.asfr}$ where S is the surface area.",
+   "A": "Induced electric field \\(\\vec{E}\\) is related to induced emf \\(e\\) as \\(e = \\iint \\vec{E}\\cdot d\\vec{S}\\) where \\(S\\) is the surface area.",
    "B": "Induced emf is produced by static electric charges.",
    "C": "Lenz's law of electromagnetic induction gives the magnitude of the induced emf.",
    "D": "Induced emf is produced by a changing magnetic field."
@@ -1399,14 +1399,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "image_dropped_checked",
-   "low_confidence",
-   "math",
-   "symbols"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-Inspector-of-Legal-Metrology-2025-GScience-10-2025/q046.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {

@@ -153,12 +153,12 @@
   "paper": "GS",
   "q_no": 7,
   "context": null,
-  "question": "In India, the RTI Act came into force on\n(A) 15th June, 2005\n(B) 15th August, 2005\n(C) 12th October, 2005",
+  "question": "In India, the RTI Act came into force on",
   "options": {
-   "A": "1st November, 2005 Scanned by CamScanner Test Prime ALL EXAMS, ONE SUBSCRIPTION",
-   "B": "70,000+ Personalised Unlimited Mock Tests Report Card Re-Attempt B 600+ Previous Year 500% Exam Covered Papers Refund",
-   "C": "IBPS NABARD",
-   "D": "INDIANR ATTEMPT FREE MOCK NOW"
+   "A": "15th June, 2005",
+   "B": "15th August, 2005",
+   "C": "12th October, 2005",
+   "D": "1st November, 2005"
   },
   "answer": "C",
   "answer_text": null,
@@ -331,12 +331,12 @@
   "paper": "GS",
   "q_no": 13,
   "context": null,
-  "question": "Whichof the deals with the administration of following Schedules tribal areas in Assam, Meghalaya, Tripura and Mizoram?",
+  "question": "Which of the following Schedules deals with the administration of tribal areas in Assam, Meghalaya, Tripura and Mizoram?",
   "options": {
    "A": "Fifth Schedule",
    "B": "Sixth Schedule",
    "C": "Seventh Schedule",
-   "D": "Eighth Schedule Scanned by CamScanner"
+   "D": "Eighth Schedule"
   },
   "answer": "B",
   "answer_text": null,
@@ -349,7 +349,9 @@
   "subject": "",
   "topic": "",
   "subtopic": "",
-  "flags": [],
+  "flags": [
+   "reocr"
+  ],
   "images": [],
   "in_site": true
  },
@@ -505,12 +507,12 @@
   "paper": "GS",
   "q_no": 19,
   "context": null,
-  "question": "Who was founder of Pala Dynasty?",
+  "question": "Who was the founder of Pala Dynasty?",
   "options": {
    "A": "Brahmapala",
    "B": "Viradutta",
    "C": "Indrapala",
-   "D": "Dharmapala Scanned by CamScanner"
+   "D": "Dharmapala"
   },
   "answer": "A",
   "answer_text": null,
@@ -523,7 +525,9 @@
   "subject": "",
   "topic": "",
   "subtopic": "",
-  "flags": [],
+  "flags": [
+   "reocr"
+  ],
   "images": [],
   "in_site": true
  },
@@ -713,7 +717,7 @@
    "A": "Bongaigaon Thermal Power Station",
    "B": "Lawka Gas Thermal Power Station",
    "C": "Namrup Thermal Power Station",
-   "D": "Kathalguri Thermal Power Station Scanned by CamScanner"
+   "D": "Kathalguri Thermal Power Station"
   },
   "answer": "D",
   "answer_text": null,
@@ -726,7 +730,9 @@
   "subject": "",
   "topic": "",
   "subtopic": "",
-  "flags": [],
+  "flags": [
+   "reocr"
+  ],
   "images": [],
   "in_site": true
  },
@@ -884,10 +890,10 @@
   "context": null,
   "question": "The aggregate growth model followed by First Five-Year Plan in India was the growth model developed by",
   "options": {
-   "A": "Harrod-Domar ) R. Solow",
-   "B": "J. Robinson",
-   "C": "None of them Scanned by CamScanner",
-   "D": "Lh2epp"
+   "A": "Harrod-Domar",
+   "B": "R. Solow",
+   "C": "J. Robinson",
+   "D": "None of them"
   },
   "answer": "A",
   "answer_text": null,
@@ -900,7 +906,9 @@
   "subject": "",
   "topic": "",
   "subtopic": "",
-  "flags": [],
+  "flags": [
+   "reocr"
+  ],
   "images": [],
   "in_site": true
  },
@@ -1157,7 +1165,7 @@
    "A": "an indirect tax",
    "B": "goods and services tax",
    "C": "non-excise duties",
-   "D": "general sales tax Scanned by CamScanner"
+   "D": "general sales tax"
   },
   "answer": "B",
   "answer_text": null,
@@ -1170,7 +1178,9 @@
   "subject": "",
   "topic": "",
   "subtopic": "",
-  "flags": [],
+  "flags": [
+   "reocr"
+  ],
   "images": [],
   "in_site": true
  },
@@ -1747,7 +1757,7 @@
    "A": "fungus",
    "B": "bacteria",
    "C": "worms",
-   "D": "animals Scanned by CamScanner"
+   "D": "animals"
   },
   "answer": "C",
   "answer_text": null,
@@ -1760,7 +1770,9 @@
   "subject": "",
   "topic": "",
   "subtopic": "",
-  "flags": [],
+  "flags": [
+   "reocr"
+  ],
   "images": [],
   "in_site": true
  },
@@ -1918,12 +1930,12 @@
   "paper": "GS",
   "q_no": 68,
   "context": null,
-  "question": "Which country has celebrated 25th year of diplomatic ties with India in 2017?\n(A) Syria\nSaudi Arabia\n)Israel\n(D) Afghanistan Scanned by CamScanner",
+  "question": "Which country has celebrated 25th year of diplomatic ties with India in 2017?",
   "options": {
-   "A": "Lh2eppy",
-   "B": "6 In which city did India's first e-court open?",
-   "C": "Bengaluru -",
-   "D": "Mysuru ) Chennai Hyderabad"
+   "A": "Syria",
+   "B": "Saudi Arabia",
+   "C": "Israel",
+   "D": "Afghanistan"
   },
   "answer": "C",
   "answer_text": null,
@@ -1936,7 +1948,9 @@
   "subject": "",
   "topic": "",
   "subtopic": "",
-  "flags": [],
+  "flags": [
+   "reocr"
+  ],
   "images": [],
   "in_site": true
  },
@@ -2098,10 +2112,10 @@
   "context": null,
   "question": "Which one of the following is a profusely illustrated treatise on elephants, dated 1734?",
   "options": {
-   "A": "hitra-Bhagavata",
+   "A": "Chitra-Bhagavata",
    "B": "Hastividyarnava",
    "C": "Kadambari",
-   "D": "Parijatharan Scanned by CamScanner"
+   "D": "Parijatharan"
   },
   "answer": "B",
   "answer_text": null,
@@ -2114,7 +2128,9 @@
   "subject": "",
   "topic": "",
   "subtopic": "",
-  "flags": [],
+  "flags": [
+   "reocr"
+  ],
   "images": [],
   "in_site": true
  },
@@ -2272,12 +2288,12 @@
   "paper": "GS",
   "q_no": 81,
   "context": null,
-  "question": "Ima Keithel is the largest\n(A) freshwater lake in Manipur\n(B) association of Manipuri mothers\n(C) association of Naga mothers\n(D) all-women market in Manipur Scanned by CamScanner . Which Indian actor is also a recipient of Jnanpith Award in literature?",
+  "question": "Ima Keithel is the largest",
   "options": {
-   "A": "Girish Karnad",
-   "B": "Habib Tanvir",
-   "C": "Utpal Dutt",
-   "D": "Shyam Benegal"
+   "A": "freshwater lake in Manipur",
+   "B": "association of Manipuri mothers",
+   "C": "association of Naga mothers",
+   "D": "all-women market in Manipur"
   },
   "answer": "D",
   "answer_text": null,
@@ -2290,7 +2306,9 @@
   "subject": "",
   "topic": "",
   "subtopic": "",
-  "flags": [],
+  "flags": [
+   "reocr"
+  ],
   "images": [],
   "in_site": true
  },
@@ -2422,7 +2440,7 @@
    "A": "Italian word",
    "B": "Spanish word",
    "C": "Greek word",
-   "D": "French word Scanned by CamScanner"
+   "D": "French word"
   },
   "answer": "D",
   "answer_text": null,
@@ -2435,7 +2453,9 @@
   "subject": "",
   "topic": "",
   "subtopic": "",
-  "flags": [],
+  "flags": [
+   "reocr"
+  ],
   "images": [],
   "in_site": true
  },
@@ -2562,12 +2582,12 @@
   "paper": "GS",
   "q_no": 93,
   "context": null,
-  "question": "Who is known as the father of Assamese prose?\n(A) Ratnakar Kandali\nBhattadeva\n(C) Sarbavauma Bhattacharyya\n()Gopal Aata witnessed the growth and development of the 'Charit Puthi?",
+  "question": "Who is known as the father of Assamese prose?",
   "options": {
-   "A": "14th century",
-   "B": "15th century",
-   "C": "16th century",
-   "D": "17th century Scanned by CamScanner"
+   "A": "Ratnakar Kandali",
+   "B": "Bhattadeva",
+   "C": "Sarbavauma Bhattacharyya",
+   "D": "Gopal Aata"
   },
   "answer": "B",
   "answer_text": null,
@@ -2580,7 +2600,9 @@
   "subject": "",
   "topic": "",
   "subtopic": "",
-  "flags": [],
+  "flags": [
+   "reocr"
+  ],
   "images": [],
   "in_site": true
  },
@@ -2743,9 +2765,9 @@
   "question": "Who among the following writers from Assam was awarded the 'Padma Shri' in 2018?",
   "options": {
    "A": "Arup Kumar Dutta",
-   "B": "rupa Patangia",
+   "B": "Arupa Patangia",
    "C": "Dr. Dhrubajyoti Bora",
-   "D": "Debabrata Das Scanned by CamScanner"
+   "D": "Debabrata Das"
   },
   "answer": "A",
   "answer_text": null,
@@ -2758,7 +2780,9 @@
   "subject": "",
   "topic": "",
   "subtopic": "",
-  "flags": [],
+  "flags": [
+   "reocr"
+  ],
   "images": [],
   "in_site": true
  }

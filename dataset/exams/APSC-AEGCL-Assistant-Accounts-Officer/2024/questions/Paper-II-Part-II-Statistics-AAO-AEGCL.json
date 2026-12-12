@@ -577,9 +577,9 @@
   "question": "If A and B are two events which have no point in common, the events A and B are",
   "options": {
    "A": "complementary event to each other",
-   "B": "independent mutually exclusive dependent",
-   "C": "21. It is known that an event A has occurred, the probability of an event E given A is called empirical probability a priori probability posterior probability",
-   "D": "onditional probability"
+   "B": "independent",
+   "C": "mutually exclusive",
+   "D": "dependent"
   },
   "answer": "C",
   "answer_text": null,
@@ -592,7 +592,9 @@
   "subject": "",
   "topic": "",
   "subtopic": "",
-  "flags": [],
+  "flags": [
+   "reocr"
+  ],
   "images": [],
   "in_site": true
  },
@@ -848,12 +850,12 @@
   "paper": "Paper-II-Part-II-Statistics-AAO-AEGCL",
   "q_no": 30,
   "context": null,
-  "question": "The probability of drawing a unit at each selection remains same in () simple random sampling with replacement simple random sampling without replacement Both (A) and (B) Neither (A) nor (B)\n31. 'Sampling frame' is a term used for\n(A) a list of random numbers a list of voters",
+  "question": "The probability of drawing a unit at each selection remains same in",
   "options": {
-   "A": "a complete list of sampling units of a population None of the above",
-   "B": "32. Which of the following statements is true?",
-   "C": "More the standard error, better it is.",
-   "D": "Less the standard error, better it is. ) Standard error is always zero. Standard error is always unity."
+   "A": "simple random sampling with replacement",
+   "B": "simple random sampling without replacement",
+   "C": "Both (A) and (B)",
+   "D": "Neither (A) nor (B)"
   },
   "answer": "A",
   "answer_text": null,
@@ -866,7 +868,9 @@
   "subject": "",
   "topic": "",
   "subtopic": "",
-  "flags": [],
+  "flags": [
+   "reocr"
+  ],
   "images": [],
   "in_site": true
  },
@@ -2101,12 +2105,12 @@
   "paper": "Paper-II-Part-II-Statistics-AAO-AEGCL",
   "q_no": 74,
   "context": null,
-  "question": "Local control is a device to maintain\n(A) homogeneity among blocks\n(homogeneity within blocks\nBoth (A) and (B)\nNeither (A)nor (B)\n75. While analyzing the data of a k×k Latin square design, the error d.f. in analysis of variance is equal to",
+  "question": "Local control is a device to maintain",
   "options": {
-   "A": "(k-1)(k-2)",
-   "B": "k(k-1)(k-2)",
-   "C": "(k{2-2)",
-   "D": "(k-2)"
+   "A": "homogeneity among blocks",
+   "B": "homogeneity within blocks",
+   "C": "Both (A) and (B)",
+   "D": "Neither (A) nor (B)"
   },
   "answer": "B",
   "answer_text": null,
@@ -2120,7 +2124,7 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "symbols"
+   "reocr"
   ],
   "images": [],
   "in_site": true
@@ -2161,12 +2165,12 @@
   "paper": "Paper-II-Part-II-Statistics-AAO-AEGCL",
   "q_no": 77,
   "context": null,
-  "question": "The ratio of the number of replications required in completely randomized design (CRD) and randomized block design (RBD) for the same amount of information is\n(A) 6:4 B10:6\n(C)10:8 6:10",
+  "question": "The ratio of the number of replications required in completely randomized design (CRD) and randomized block design (RBD) for the same amount of information is",
   "options": {
-   "A": "78. The total number of possibilities in which arrangement can be made in 3× 3 Latin square (LS) is",
-   "B": "6",
-   "C": "9",
-   "D": "12"
+   "A": "6:4",
+   "B": "10:6",
+   "C": "10:8",
+   "D": "6:10"
   },
   "answer": "B",
   "answer_text": null,
@@ -2179,7 +2183,9 @@
   "subject": "",
   "topic": "",
   "subtopic": "",
-  "flags": [],
+  "flags": [
+   "reocr"
+  ],
   "images": [],
   "in_site": true
  },
@@ -2498,12 +2504,12 @@
   "paper": "Paper-II-Part-II-Statistics-AAO-AEGCL",
   "q_no": 91,
   "context": null,
-  "question": "Interpolation approach of estimation\nis\nprobabilistic\nnon-probabilistic\nnon-mathematical\n(D)None (D)None of the above\n92. Interpolation and extrapolation are\nsame in the sense that",
+  "question": "Interpolation approach of estimation is",
   "options": {
-   "A": "both determine most likely estimates",
-   "B": "both result into same value",
-   "C": "both are complementary to each other",
-   "D": "All of the above"
+   "A": "probabilistic",
+   "B": "non-probabilistic",
+   "C": "non-mathematical",
+   "D": "None of the above"
   },
   "answer": "B",
   "answer_text": null,
@@ -2516,7 +2522,9 @@
   "subject": "",
   "topic": "",
   "subtopic": "",
-  "flags": [],
+  "flags": [
+   "reocr"
+  ],
   "images": [],
   "in_site": true
  },

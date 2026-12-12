@@ -1154,12 +1154,12 @@
   "paper": "Question-Paper-GS-JAA-24-2024",
   "q_no": 40,
   "context": null,
-  "question": "Micro Units Development and Refinance Agency (MUDRA) Banks have been set · up to provide development and refinance to",
+  "question": "Micro Units Development and Refinance Agency (MUDRA) Banks have been set up to provide development and refinance to",
   "options": {
    "A": "Commercial Banks only",
    "B": "Cooperative Banks only",
    "C": "Commercial and Regional Rural Banks",
-   "D": "Commercial Banks/NBFCs/ Cooperative Banks for loan to micro units"
+   "D": "Commercial Banks/NBFCs/Cooperative Banks for loan to micro units"
   },
   "answer": "D",
   "answer_text": null,
@@ -1173,11 +1173,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "match_unverified"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-Junior-Administrative-Assistant-2024-Question-Paper-GS-JAA-24-2024/q040.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -1813,11 +1811,11 @@
   "paper": "Question-Paper-GS-JAA-24-2024",
   "q_no": 62,
   "context": null,
-  "question": "Consider the following pairs. Which of the pairs does/do not match correctly? I. Kalibangan 1. Rajasthan II. Lothal 2. Gujarat III. Kot Bala 3. Delhi",
+  "question": "Consider the following pairs. Which of the pairs does/do not match correctly?\nI. Kalibangan - 1. Rajasthan\nII. Lothal - 2. Gujarat\nIII. Kot Bala - 3. Delhi\nIV. Hisar - 4. Haryana\nChoose the answer from the codes given below.",
   "options": {
-   "A": "IV. Hisar 4. Haryana Choose the answer from the codes given below.",
-   "B": "I only",
-   "C": "I II",
+   "A": "I only",
+   "B": "II",
+   "C": "III",
    "D": "I and IV"
   },
   "answer": "C",
@@ -1832,11 +1830,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "match_unverified"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-Junior-Administrative-Assistant-2024-Question-Paper-GS-JAA-24-2024/q062.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {

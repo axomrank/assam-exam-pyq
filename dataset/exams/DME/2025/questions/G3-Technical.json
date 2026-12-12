@@ -863,12 +863,12 @@
   "paper": "G3-Technical",
   "q_no": 30,
   "context": null,
-  "question": "Where the Headquarters of the UNESCO located? [A] Paris [B], New York [C) Geneva [D] Zurich IPTO.",
+  "question": "Where is the Headquarters of the UNESCO located?",
   "options": {
-   "A": "Malaria is caused",
-   "B": ". bacteria",
-   "C": "virus protozOa",
-   "D": "fungus"
+   "A": "Paris",
+   "B": "New York",
+   "C": "Geneva",
+   "D": "Zurich"
   },
   "answer": "A",
   "answer_text": null,
@@ -881,7 +881,9 @@
   "subject": "",
   "topic": "",
   "subtopic": "",
-  "flags": [],
+  "flags": [
+   "reocr"
+  ],
   "images": [],
   "in_site": true
  },

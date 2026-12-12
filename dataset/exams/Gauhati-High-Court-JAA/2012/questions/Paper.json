@@ -4727,12 +4727,17 @@
   "paper": "Paper",
   "q_no": 198,
   "context": null,
-  "question": "A meaningful word is made if we take the first, fourth, fifth, seventh, tenth, eleventh and the twelfth letters of the word 'FELICITATIONS'. Which of the following will be the fifth letter of that word from the right end of that word?\n(a)T (b) C (c) N (d) I",
-  "options": {},
-  "answer": null,
+  "question": "A meaningful word is made if we take the first, fourth, fifth, seventh, tenth, eleventh and the twelfth letters of the word 'FELICITATIONS'. Which of the following will be the fifth letter of that word from the right end of that word?",
+  "options": {
+   "A": "T",
+   "B": "C",
+   "C": "N",
+   "D": "I"
+  },
+  "answer": "B",
   "answer_text": null,
   "answer_note": null,
-  "answer_source": null,
+  "answer_source": "ai_answer",
   "has_visual": false,
   "text_source": "ocr",
   "page": 12,
@@ -4741,11 +4746,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete"
+   "reocr"
   ],
-  "images": [
-   "images/Gauhati-High-Court-JAA-2012-Paper/q198.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {

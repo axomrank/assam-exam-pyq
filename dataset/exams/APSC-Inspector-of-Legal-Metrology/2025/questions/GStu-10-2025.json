@@ -24,7 +24,9 @@
   "subject": "",
   "topic": "",
   "subtopic": "",
-  "flags": [],
+  "flags": [
+   "reocr"
+  ],
   "images": [],
   "in_site": true
  },
@@ -2705,12 +2707,12 @@
   "paper": "GStu-10-2025",
   "q_no": 94,
   "context": null,
-  "question": "Consider the following sentences :\na. I have a strong headache.\nb. There is no place in the bench.\nc. He has five brothers-in-law.\nd. Credit it in my name. Comment whether the above sentences are correct (C) or incorrect (IC) using the codes given below.",
+  "question": "Consider the following sentences:\na. I have a strong headache.\nb. There is no place in the bench.\nc. He has five brothers-in-law.\nd. Credit it in my name.\nComment whether the above sentences are correct (C) or incorrect (IC) using the codes given below.",
   "options": {
-   "A": "a-C, bC, c-C, d-C",
-   "B": "a-IC, b—C, c-IC, d—C",
-   "C": "a-IC, b-IC, c—C, d-IC",
-   "D": "a—C, b—C, c-C, d—IC"
+   "A": "a—C, b—C, c—C, d—C",
+   "B": "a—IC, b—C, c—IC, d—C",
+   "C": "a—IC, b—IC, c—C, d—IC",
+   "D": "a—C, b—C, c—C, d—IC"
   },
   "answer": "C",
   "answer_text": null,
@@ -2724,11 +2726,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "match_unverified"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-Inspector-of-Legal-Metrology-2025-GStu-10-2025/q094.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {

@@ -35,7 +35,7 @@
   "paper": "GS-32-2023-IS-DEEO",
   "q_no": 2,
   "context": null,
-  "question": "With respect to the funds under the Members of Parliament Local Area Development Scheme (MPLADS),\nwhich of the following are correct?\n1. MPLADS funds must be used to create durable assets like physical infrastructure for health, education, etc.\n2. A specified portion of each MP's fund must benefit SC/ST population\n3. MPLADS funds are sanctioned on a yearly basis and the unused funds cannot be carried forward to the next year\n4. The district authority must inspect at least 10% of all works under implementation every year",
+  "question": "With respect to the funds under the Members of Parliament Local Area Development Scheme (MPLADS), which of the following are correct?\n1. MPLADS funds must be used to create durable assets like physical infrastructure for health, education, etc.\n2. A specified portion of each MP's fund must benefit SC/ST population\n3. MPLADS funds are sanctioned on a yearly basis and the unused funds cannot be carried forward to the next year\n4. The district authority must inspect at least 10% of all works under implementation every year",
   "options": {
    "A": "1 and 2 only",
    "B": "3 and 4 only",
@@ -53,7 +53,9 @@
   "subject": "",
   "topic": "",
   "subtopic": "",
-  "flags": [],
+  "flags": [
+   "reocr"
+  ],
   "images": [],
   "in_site": true
  },

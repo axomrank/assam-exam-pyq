@@ -97,12 +97,12 @@
   "paper": "Technical",
   "q_no": 4,
   "context": null,
-  "question": "A person who sells flowers is called [A] flowerist [B] florist [C] flowerer [D] florer\n5. Complete the following proverb : \"An idle brain is the devil's",
+  "question": "According to NEP 2020, what is the full form of ECCE?",
   "options": {
-   "A": "house",
-   "B": "workshop",
-   "C": "heart",
-   "D": "kitchen"
+   "A": "Education of a caring child in elementary class",
+   "B": "Elementary classes of child education",
+   "C": "Educational classes for caring early childhood",
+   "D": "Early Childhood Care and Education"
   },
   "answer": "B",
   "answer_text": null,
@@ -115,7 +115,9 @@
   "subject": "",
   "topic": "",
   "subtopic": "",
-  "flags": [],
+  "flags": [
+   "reocr"
+  ],
   "images": [],
   "in_site": true
  },
@@ -1362,12 +1364,12 @@
   "paper": "Technical",
   "q_no": 49,
   "context": null,
-  "question": "Which of the following is produced by a vibrating diaphragm? [A] Light [B] Sound wave [C} Electromagnetic wave [D] X-ray\n50. Deficiency in vitamin A causes",
+  "question": "Which of the following is produced by a vibrating diaphragm?",
   "options": {
-   "A": "cataract",
-   "B": "night blindness",
-   "C": "myopia",
-   "D": "All of the above"
+   "A": "Light",
+   "B": "Sound wave",
+   "C": "Electromagnetic wave",
+   "D": "X-ray"
   },
   "answer": "B",
   "answer_text": null,
@@ -1381,7 +1383,7 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "symbols"
+   "reocr"
   ],
   "images": [],
   "in_site": true

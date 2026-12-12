@@ -1608,12 +1608,12 @@
   "paper": "HomeSc-CDPO-33-2023",
   "q_no": 56,
   "context": null,
-  "question": "Which of the following glands\nreleases the hormone necessary for\nhuman growth?\nThyroid gland\nPituitary gland\n(C) Adrenaline gland\n(D) None of the above\n57. The National Policy for Empowerment\nof Women started in the year\n(A) 2000\n(?) 2001\n2009\n2010\n58. Choose the correct formula for\ncomputing Intelligence Quotient (IQ)\nfrom the following.\n(A) IQ = MA/CA × 100\n(B) IQ = CA/MA × 100\n(?) IQ = MA/CA\nIQ = CA/MA\n59. Raffinose is a trisaccharide made up\nof which of the following?",
+  "question": "Which of the following glands releases the hormone necessary for human growth?",
   "options": {
-   "A": "Galactose, glucose and fructose",
-   "B": "Mannose, glucose and galactose",
-   "C": "Mannose, galactose and fructose",
-   "D": "Glucose, fructose and sucrose"
+   "A": "Thyroid gland",
+   "B": "Pituitary gland",
+   "C": "Adrenaline gland",
+   "D": "None of the above"
   },
   "answer": "B",
   "answer_text": null,
@@ -1627,8 +1627,7 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "math",
-   "match_unverified"
+   "reocr"
   ],
   "images": [],
   "in_site": true
@@ -2516,12 +2515,12 @@
   "paper": "HomeSc-CDPO-33-2023",
   "q_no": 87,
   "context": null,
-  "question": "Which of the following diets is recommended for a hypertensive patient?\nBrat diet\nDash diet\nLow-protein diet\n(High-fat diet\n88. Increased susceptibility to infection is a clinical impact of which of the following?",
+  "question": "Which of the following diets is recommended for a hypertensive patient?",
   "options": {
-   "A": "Neurological effects",
-   "B": "Endocrine system",
-   "C": "Immune system",
-   "D": "Gastrointestinal system"
+   "A": "Brat diet",
+   "B": "Dash diet",
+   "C": "Low-protein diet",
+   "D": "High-fat diet"
   },
   "answer": "B",
   "answer_text": null,
@@ -2534,7 +2533,9 @@
   "subject": "",
   "topic": "",
   "subtopic": "",
-  "flags": [],
+  "flags": [
+   "reocr"
+  ],
   "images": [],
   "in_site": true
  },

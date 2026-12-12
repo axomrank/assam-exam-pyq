@@ -779,17 +779,17 @@
   "paper": "Paper",
   "q_no": 28,
   "context": null,
-  "question": "More effective teachers\n(i) Make ideas clear to learners who may be at different levels of understanding A (ii) Explain concept in ways that help students follow along in a step by step order\n(ii) Try to find out the limitations of the students and take disciplinary action\n(iv) Have an oral delivery that is direct, audible to all students, and free of distracting mannerism\n(A) i, ii, iii : ()i, iii, iv ) ii, iii, iv (D) i, ii, iv\nBED/A 7 [ P.T.O. Lh2eppv to effectiveness of learning ?",
+  "question": "More effective teachers :\n(i) Make ideas clear to learners who may be at different levels of understanding\n(ii) Explain concept in ways that help students follow along in a step by step order\n(iii) Try to find out the limitations of the students and take disciplinary action\n(iv) Have an oral delivery that is direct, audible to all students, and free of distracting mannerism",
   "options": {
-   "A": "Educational and social background of the parents of the learner",
-   "B": "Prior experience of the learner",
-   "C": "Surrounding of the learner",
-   "D": "Family size from which the learner comes"
+   "A": "i, ii, iii",
+   "B": "i, iii, iv",
+   "C": "ii, iii, iv",
+   "D": "i, ii, iv"
   },
-  "answer": null,
+  "answer": "D",
   "answer_text": null,
   "answer_note": null,
-  "answer_source": null,
+  "answer_source": "ai_answer",
   "has_visual": false,
   "text_source": "ocr",
   "page": 7,
@@ -797,7 +797,9 @@
   "subject": "",
   "topic": "",
   "subtopic": "",
-  "flags": [],
+  "flags": [
+   "reocr"
+  ],
   "images": [],
   "in_site": true
  },

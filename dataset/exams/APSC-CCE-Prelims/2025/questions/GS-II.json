@@ -1160,17 +1160,17 @@
   "paper": "GS-II",
   "q_no": 39,
   "context": null,
-  "question": "You are heading a team working on a time-bound government project. One of your most skilled members consistently delivers high-quality work but often misses internal deadlines, affecting coordination with others. What should you do? I. Remove the member from the team to maintain discipline. II. Retain the member but assign tasks with flexible deadlines. III. Counsel the member and redesign the workflow to balance quality and timelines. IV. Ignore delays since output quality is high.\nWhich of the following options is correct?\n(A) II : III )I and IV ()II and II 2 400 0 4 0 5\nI ( II -I\nIV. 3 0 O0 5 ?\n(A) II : III IIV II III\n40. Given below are two statements labelled as Assertion and Reason :\nAssertion (A) : Transparency reduces corruption.\nReason (R) : Public scrutiny discourages malpractices.\nWhich of the following options is correct?\n(A) Both true, (R) explains (A) : (B) Both true, no explanation\nA) true,R) false : A) false,(R) true",
+  "question": "You are heading a team working on a time-bound government project. One of your most skilled members consistently delivers high-quality work but often misses internal deadlines, affecting coordination with others.\nWhat should you do?\nI. Remove the member from the team to maintain discipline.\nII. Retain the member but assign tasks with flexible deadlines.\nIII. Counsel the member and redesign the workflow to balance quality and timelines.\nIV. Ignore delays since output quality is high.\nWhich of the following options is correct?",
   "options": {
-   "A": "() :",
-   "B": "0 ?",
-   "C": ") ()",
-   "D": "()R) )(A),R)"
+   "A": "II",
+   "B": "III",
+   "C": "I and IV",
+   "D": "II and III"
   },
-  "answer": null,
+  "answer": "B",
   "answer_text": null,
   "answer_note": null,
-  "answer_source": null,
+  "answer_source": "ai_answer",
   "has_visual": false,
   "text_source": "ocr",
   "page": 14,
@@ -1178,7 +1178,9 @@
   "subject": "",
   "topic": "",
   "subtopic": "",
-  "flags": [],
+  "flags": [
+   "reocr"
+  ],
   "images": [],
   "in_site": true
  },

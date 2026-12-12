@@ -141,7 +141,7 @@
   "paper": "QP-Insp-Stat-Math-03-2025",
   "q_no": 6,
   "context": null,
-  "question": "(a) If S = 1 :nN then show that n b 1 infimum of S is O. aniwolfo?ar\n(b) The sequence (1 + (-1)n) is not a Cauchy sequence. Justify.\n(c)Prove that lim 1 ad cos does not exist x→0\nbut that lim xcos 1 =0. 3+2+5=10 x→0 3181.906 OJ Isr",
+  "question": "(a) If \\(S = \\{\\frac{1}{n} : n \\in \\mathbb{N}\\}\\), then show that infimum of \\(S\\) is \\(0\\).\n(b) The sequence \\((1+(-1)^{n})\\) is not a Cauchy sequence. Justify.\n(c) Prove that \\(\\lim_{x \\to 0} \\{\\cos(\\frac{1}{x})\\}\\) does not exist but that \\(\\lim_{x \\to 0} \\{x\\cos(\\frac{1}{x})\\} = 0\\).",
   "options": {},
   "answer": null,
   "answer_text": null,
@@ -156,11 +156,9 @@
   "subtopic": "",
   "flags": [
    "options_incomplete",
-   "math"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-Inspector-of-Statistics-2025-QP-Insp-Stat-Math-03-2025/q006.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {

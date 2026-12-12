@@ -2883,12 +2883,12 @@
   "paper": "Paper-II-Part-II-Mathematics-AAO-APDCL",
   "q_no": 95,
   "context": null,
-  "question": "If$= (x^{2} +$y^{3)}+(x{3}-$y^{2)}$thenh$ the value of F·dr following the path y2 = x joining (0, 0) to (1, 1) is",
+  "question": "If \\(\\vec{F}=(x^{2}+y^{3})\\hat{i}+(x^{3}-y^{2})\\hat{j}\\), then the value of \\(\\int_{C}\\vec{F}\\cdot d\\vec{r}\\) following the path \\(y^{2}=x\\) joining (0, 0) to (1, 1) is",
   "options": {
-   "A": "19/35",
-   "B": "128/331",
-   "C": "5/9",
-   "D": "2/3"
+   "A": "\\(\\frac{19}{35}\\)",
+   "B": "\\(\\frac{128}{331}\\)",
+   "C": "\\(\\frac{5}{9}\\)",
+   "D": "\\(\\frac{2}{3}\\)"
   },
   "answer": "A",
   "answer_text": null,
@@ -2902,13 +2902,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "symbols",
-   "math",
-   "low_confidence"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-APDCL-Assistant-Accounts-Officer-2024-Paper-II-Part-II-Mathematics-AAO-APDCL/q095.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {

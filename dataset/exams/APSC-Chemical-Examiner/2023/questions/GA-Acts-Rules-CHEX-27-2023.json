@@ -1290,12 +1290,12 @@
   "paper": "GA-Acts-Rules-CHEX-27-2023",
   "q_no": 45,
   "context": null,
-  "question": "One Nation One Ration Card Scheme is an () initiative by the Central Government to detect bogus ration card\n(B) initiative to provide security to beneficiaries across the States by enabling ration card portability\n(C) initiative to cover more people to provide food\n(D) initiative to issue ration card to all eligible citizens\n7 [ P.T.O.\n4. What is Iron Dome?",
+  "question": "One Nation One Ration Card Scheme is an",
   "options": {
-   "A": "Air defence system used by Israel",
-   "B": "Russia",
-   "C": "Highly advanced combat tank used by USA",
-   "D": "None of the above"
+   "A": "initiative by the Central Government to detect bogus ration card",
+   "B": "initiative to provide food security to beneficiaries across the States by enabling ration card portability",
+   "C": "initiative to cover more people to provide food",
+   "D": "initiative to issue ration card to all eligible citizens"
   },
   "answer": "B",
   "answer_text": null,
@@ -1308,7 +1308,9 @@
   "subject": "",
   "topic": "",
   "subtopic": "",
-  "flags": [],
+  "flags": [
+   "reocr"
+  ],
   "images": [],
   "in_site": true
  },

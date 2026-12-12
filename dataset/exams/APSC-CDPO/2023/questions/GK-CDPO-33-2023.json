@@ -64,12 +64,12 @@
   "paper": "GK-CDPO-33-2023",
   "q_no": 3,
   "context": null,
-  "question": "Match the following tributaries of Assam (List-I) with the places of their origins (List-II) :\nList-I:\n  a. Dikhow\n  b. Kulsi\n  c. Puthimari\n  d. Jinjiram\nList-II:\n  1. Meghalaya\n  2. Nagaland ·\n  3. Urpad Beel\n  4. Bhutan\nSelect the correct option from the following codes.",
+  "question": "Match the following tributaries of Assam (List-I) with the places of their origins (List-II) :\nList-I:\n  a. Dikhow\n  b. Kulsi\n  c. Puthimari\n  d. Jinjiram\nList-II:\n  1. Meghalaya\n  2. Nagaland\n  3. Urpad Beel\n  4. Bhutan\nSelect the correct option from the following codes.",
   "options": {
-   "A": "a-3, b-2,c-1, d-4",
-   "B": "a-2,b-3,c-4, d-1",
-   "C": "a-2,b-1,c-4,d-3",
-   "D": "a-1, b-2,c-3, d-4"
+   "A": "a-3, b-2, c-1, d-4",
+   "B": "a-2, b-3, c-4, d-1",
+   "C": "a-2, b-1, c-4, d-3",
+   "D": "a-1, b-2, c-3, d-4"
   },
   "answer": "C",
   "answer_text": null,
@@ -83,7 +83,9 @@
   "topic": "",
   "subtopic": "",
   "match": true,
-  "flags": [],
+  "flags": [
+   "reocr"
+  ],
   "images": [],
   "in_site": true
  },

@@ -580,12 +580,12 @@
   "paper": "Forest-Ranger-Physics-QP-22-2025",
   "q_no": 22,
   "context": null,
-  "question": "For the wave function V, the probability current density in quantum mechanics is defined as",
+  "question": "For the wave function \\(\\psi\\), the probability current density in quantum mechanics is defined as",
   "options": {
-   "A": "j(rt)= ih (4y*-4*4) 2m",
-   "B": "j(rt)=$ in (4V4*-4*4) 2m ih (hh+h)",
-   "C": "j(r,t)= 2m",
-   "D": "j(rt)= in (shh-mm) 2m"
+   "A": "\\(j(r,t) = -\\frac{i\\hbar}{2m}(\\psi\\nabla\\psi^{*} - \\psi^{*}\\nabla\\psi)\\)",
+   "B": "\\(j(r,t) = \\frac{i\\hbar}{2m}(\\psi\\nabla\\psi^{*} - \\psi^{*}\\nabla\\psi)\\)",
+   "C": "\\(j(r,t) = \\frac{i\\hbar}{2m}(\\psi\\nabla\\psi^{*} + \\psi^{*}\\nabla\\psi)\\)",
+   "D": "\\(j(r,t) = \\frac{i\\hbar}{2m}(\\psi\\nabla\\psi - \\psi\\nabla\\psi)\\)"
   },
   "answer": "B",
   "answer_text": null,
@@ -599,14 +599,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "image_dropped_checked",
-   "low_confidence",
-   "math",
-   "symbols"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-Forest-Ranger-2025-Forest-Ranger-Physics-QP-22-2025/q022.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {

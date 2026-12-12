@@ -6,7 +6,7 @@
   "paper": "GS-JE-PHE-29-2023",
   "q_no": 1,
   "context": null,
-  "question": "Match the Personalities and Sports associated to them who have been selected for Arjuna Award for the year, 2023 :\nList-I (Personalities):\n  a. Parul Choudhury\n  b. R. Vaisali\n  c. Md. Shami\n  d. Diksha Dagar\nList-II (Sports):\n  1. Cricket\n  2.Golf\n  3. Athletics\n  4. Chess\nCodes :",
+  "question": "Match the Personalities and Sports associated to them who have been selected for Arjuna Award for the year, 2023:\nList-I (Personalities):\n  a. Parul Choudhury\n  b. R. Vaisali\n  c. Md. Shami\n  d. Diksha Dagar\nList-II (Sports):\n  1. Cricket\n  2. Golf\n  3. Athletics\n  4. Chess",
   "options": {
    "A": "a-1, b-2, c-3, d-4",
    "B": "a-3, b-4, c-1, d-2",
@@ -25,7 +25,9 @@
   "topic": "",
   "subtopic": "",
   "match": true,
-  "flags": [],
+  "flags": [
+   "reocr"
+  ],
   "images": [],
   "in_site": true
  },

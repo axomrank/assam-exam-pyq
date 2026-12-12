@@ -6,12 +6,12 @@
   "paper": "Paper-II-Part-II-Accountancy-AAO-APDCL",
   "q_no": 1,
   "context": null,
-  "question": "Match the following in respect of types of costs :\nList-I:\n  a. Sunk cost\n  b. Expired cost\n  C. Marginal cost\n  d. Standard cost\nList-II:\n  1. A pre-determined cost\n  2. A variable cost\n  3. An irrecoverable cost\n  4. An expense of the current period\nChoose the correct option.",
+  "question": "Match the following in respect of types of costs :\nList-I:\n  a. Sunk cost\n  b. Expired cost\n  c. Marginal cost\n  d. Standard cost\nList-II:\n  1. A pre-determined cost\n  2. A variable cost\n  3. An irrecoverable cost\n  4. An expense of the current period\nChoose the correct option.",
   "options": {
-   "A": "b c d 2 1 4 3",
-   "B": "a b c d 2 1 3 4",
-   "C": "b c d 3 4 2 1",
-   "D": "b c d 3 4 1 2"
+   "A": "a-2, b-1, c-4, d-3",
+   "B": "a-2, b-1, c-3, d-4",
+   "C": "a-3, b-4, c-2, d-1",
+   "D": "a-3, b-4, c-1, d-2"
   },
   "answer": "C",
   "answer_text": null,
@@ -1979,12 +1979,12 @@
   "paper": "Paper-II-Part-II-Accountancy-AAO-APDCL",
   "q_no": 72,
   "context": null,
-  "question": "Which of the following items must be disclosed in the notes to accounts under the heading of share capital in the Balance Sheet, as per the Companies Act, 2013?\n(A) Number of shares allotted as fully paid-up bonus shares\n(B) Interest accrued on long-term borrowings Total amount of trade payables for the reporting period",
+  "question": "Which of the following items must be disclosed in the notes to accounts under the heading of share capital in the Balance Sheet, as per the Companies Act, 2013?",
   "options": {
-   "A": "Total amount of secured loans taken from financial institutions",
-   "B": "73. Which of the following principles is applied when revenue is recognized at the time of the delivery of goods, even if the cash payment is delayed?",
-   "C": "Prudence Going concern Accrual",
-   "D": "Matching concept"
+   "A": "Number of shares allotted as fully paid-up bonus shares",
+   "B": "Interest accrued on long-term borrowings",
+   "C": "Total amount of trade payables for the reporting period",
+   "D": "Total amount of secured loans taken from financial institutions"
   },
   "answer": "A",
   "answer_text": null,
@@ -1997,7 +1997,9 @@
   "subject": "",
   "topic": "",
   "subtopic": "",
-  "flags": [],
+  "flags": [
+   "reocr"
+  ],
   "images": [],
   "in_site": true
  },

@@ -114,7 +114,7 @@
   "paper": "Paper-II-Part-I-Mathematics-AAO-APDCL",
   "q_no": 6,
   "context": null,
-  "question": "The minute hand of a watch is 1·2 cm long. How far does its tip move in 20 minutes? (Use π =3·14)",
+  "question": "The minute hand of a watch is 1.2 cm long. How far does its tip move in 20 minutes? (Use \\(\\pi = 3.14\\))",
   "options": {},
   "answer": null,
   "answer_text": null,
@@ -129,11 +129,9 @@
   "subtopic": "",
   "flags": [
    "options_incomplete",
-   "math"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-APDCL-Assistant-Accounts-Officer-2024-Paper-II-Part-I-Mathematics-AAO-APDCL/q006.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -143,7 +141,7 @@
   "paper": "Paper-II-Part-I-Mathematics-AAO-APDCL",
   "q_no": 7,
   "context": null,
-  "question": "If xy ZX = b and yz =a{$ =c x+y z+x z+\nwhere a, b, c are other than zero, then prove that 2abc x= ac+bc-ab",
+  "question": "If \\(\\frac{xy}{x+y}=a\\), \\(\\frac{zx}{z+x}=b\\) and \\(\\frac{yz}{y+z}=c\\), where a, b, c are other than zero, then prove that \\(x=\\frac{2abc}{ac+bc-ab}\\)",
   "options": {},
   "answer": null,
   "answer_text": null,
@@ -158,12 +156,9 @@
   "subtopic": "",
   "flags": [
    "options_incomplete",
-   "symbols",
-   "math"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-APDCL-Assistant-Accounts-Officer-2024-Paper-II-Part-I-Mathematics-AAO-APDCL/q007.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {

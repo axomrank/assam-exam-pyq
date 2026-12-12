@@ -35,7 +35,7 @@ for f in sys.argv[1:]:
         if 'List-I' in st: st = R.fix_lists(st)
         # labels are checked only in code-like options ("I and III only", "(i), (ii)"), not in sentences that use the pronoun I
         CODE = {k: v for k, v in O.items() if re.fullmatch(r'(?i)[\s,()&IVXivx\d.]*(?:(?:and|or|only|both|all|none|neither|nor|of|the|above)[\s,()&IVXivx\d.]*)*', v)}
-        ok = len(O) == 4 and all(O.values()) and len(set(O.values())) == 4 and len(st) >= 10 and not R.suspicious('', O) and R.labels_present(st, CODE)
+        ok = sorted(O) in (list('ABCD'), list('ABC')) and all(O.values()) and len(set(O.values())) == len(O)  # a few papers print only three options and len(st) >= 10 and not R.suspicious('', O) and R.labels_present(st, CODE)
         # list rows from a clean transcription may be long; the length guard is for OCR merges
         short = re.sub(r'(?m)^(  \S.{0,80}).*$', r'\1', st)
         if ok and ('List-I' in st or any(R.PAIRISH.match(v) for v in O.values())): ok = R.match_valid(short, O)

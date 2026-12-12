@@ -35,7 +35,7 @@
   "paper": "Paper-I-Part-II-General-Knowledege-AAO-APDCL",
   "q_no": 2,
   "context": null,
-  "question": "Which of the following statements is/are true?\n1. India has more arable area than China. 2The proportion of irrigated area is more in India as compared to that of China.\n3. The average productivity per hectare in Indian agriculture is higher than in China.\nChoose the correct answer from the options given below.",
+  "question": "Which of the following statements is/are true?\n1. India has more arable area than China.\n2. The proportion of irrigated area is more in India as compared to that of China.\n3. The average productivity per hectare in Indian agriculture is higher than in China.",
   "options": {
    "A": "Only 1 is correct",
    "B": "1 and 2 are correct",
@@ -53,7 +53,9 @@
   "subject": "",
   "topic": "",
   "subtopic": "",
-  "flags": [],
+  "flags": [
+   "reocr"
+  ],
   "images": [],
   "in_site": true
  },

@@ -24,7 +24,9 @@
   "subject": "",
   "topic": "",
   "subtopic": "",
-  "flags": [],
+  "flags": [
+   "reocr"
+  ],
   "images": [],
   "in_site": true
  },
@@ -66,7 +68,7 @@
   "paper": "Forest-Ranger-GK-QP-22-2025",
   "q_no": 3,
   "context": null,
-  "question": "Consider the following statements:\n1. The first batch of cheetahs was flown in from Namibia to Kuno National Park in Madhya Pradesh under the Project Cheetah in the year 2022.\n2. The first batch of cheetahs was flown in from South Africa to Kuno National Park in Madhya Pradesh under the Project Cheetah in the year 2022.\n3. Gandhi Sagar Wildlife Sanctuary (Madhya Pradesh) has been identified as the primary second home for cheetahs reintroduced in India.\n4. Banni Grasslands (Gujarat) have been considered for future, long-term release, as part of efforts to restore and utilize suitable grassland ecosystems.\nWhich of the above statements are correct?",
+  "question": "Consider the following statements :\n1. The first batch of cheetahs was flown in from Namibia to Kuno National Park in Madhya Pradesh under the Project Cheetah in the year 2022.\n2. The first batch of cheetahs was flown in from South Africa to Kuno National Park in Madhya Pradesh under the Project Cheetah in the year 2022.\n3. Gandhi Sagar Wildlife Sanctuary (Madhya Pradesh) has been identified as the primary second home for cheetahs reintroduced in India.\n4. Banni Grasslands (Gujarat) have been considered for future, long-term release, as part of efforts to restore and utilize suitable grassland ecosystems.\nWhich of the above statements are correct?",
   "options": {
    "A": "1 and 3",
    "B": "2 and 3",
@@ -97,7 +99,7 @@
   "paper": "Forest-Ranger-GK-QP-22-2025",
   "q_no": 4,
   "context": null,
-  "question": "Banni Grasslands (Gujarat) have been considered for future, long-term release, as part of efforts to restore and utilize suitable grassland ecosystems.\nWhich of the above statements are correct?\n(A) 1 and 3\n(B) 2 and 3\n1, 3 and 4\n) 2, 3 and 4\n4. Consider the following statements :\n1. The revolutionaries under the leadership of Surya Sen set up a Provisional Revolutionary Government (often referred to as the Provisional Independent Government of India or Revolutionary Government) in Chittagong.\n2. Netaji Subhas Chandra Bose proclaimed the establishment of a Provisional Government of Free India, also known by its Indian name Azad Hind Sarkar, in Singapore.\nWhich of the statements given above is/are true?",
+  "question": "Consider the following statements :\n1. The revolutionaries under the leadership of Surya Sen set up a Provisional Revolutionary Government (often referred to as the Provisional Independent Government of India or Revolutionary Government) in Chittagong.\n2. Netaji Subhas Chandra Bose proclaimed the establishment of a Provisional Government of Free India, also known by its Indian name Azad Hind Sarkar, in Singapore.\nWhich of the above statements given above is/are true?",
   "options": {
    "A": "1",
    "B": "2",
@@ -116,12 +118,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "match_unverified"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-Forest-Ranger-2025-Forest-Ranger-GK-QP-22-2025/q004.webp",
-   "images/APSC-Forest-Ranger-2025-Forest-Ranger-GK-QP-22-2025/q004-1.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {

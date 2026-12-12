@@ -56,7 +56,9 @@
   "topic": "",
   "subtopic": "",
   "match": true,
-  "flags": [],
+  "flags": [
+   "reocr"
+  ],
   "images": [],
   "in_site": true
  },

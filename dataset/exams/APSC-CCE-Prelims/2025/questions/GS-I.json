@@ -6,7 +6,7 @@
   "paper": "GS-I",
   "q_no": 1,
   "context": null,
-  "question": "Assamese language is recognized as a classical language in 2024. In this respect,\nconsider the following statements :\n1. The recognition came from Central Institute of Indian Languages (CIIL), Mysuru.\n2. The recognition enables to establish a Central University for Assamese Language.\n3. The recognition facilitates the establishment of an Advanced Centre for Classical\nAssamese Language.\n4. As a result of the recognition, Assam Sahitya Sabha will be receiving financial\ngrant from the Government of India directly.\nSelect the correct statement(s) from above using the codes given below.",
+  "question": "Assamese language is recognized as a classical language in 2024. In this respect, consider the following statements :\n1. The recognition came from Central Institute of Indian Languages (CIIL), Mysuru.\n2. The recognition enables to establish a Central University for Assamese Language.\n3. The recognition facilitates the establishment of an Advanced Centre for Classical Assamese Language.\n4. As a result of the recognition, Assam Sahitya Sabha will be receiving financial grant from the Government of India directly.\n\nSelect the correct statement(s) from above using the codes given below.",
   "options": {
    "A": "1 only",
    "B": "2 and 3",
@@ -24,7 +24,9 @@
   "subject": "Art & Culture",
   "topic": "Assam Culture",
   "subtopic": "Assamese language",
-  "flags": [],
+  "flags": [
+   "reocr"
+  ],
   "images": [],
   "in_site": true
  },
@@ -126,12 +128,12 @@
   "paper": "GS-I",
   "q_no": 5,
   "context": null,
-  "question": "Consider the names of former Chief Minister of Assam :\n1. Mahendra Mohan Choudhury 2. Jogendra Nath Hazarika\n3. Kesab Chandra Gogoi 4. Anwara Taimur Who among them were once the Speaker of Legislative Assembly of Assam too? Select the correct answer using the codes given below.\n(A) 1 and 4 : (B) 2, 3 and 4\n(C) 1 and 2 : (D) 2 and 3 only PTCN-1-25/195-A 3 [ P.T.O.",
+  "question": "Consider the names of former Chief Minister of Assam :\n1. Mahendra Mohan Choudhury\n2. Jogendra Nath Hazarika\n3. Kesab Chandra Gogoi\n4. Anwara Taimur\nWho among them were once the Speaker of Legislative Assembly of Assam too? Select the correct answer using the codes given below.",
   "options": {
-   "A": "1.",
-   "B": "3.",
-   "C": "1 4",
-   "D": "12"
+   "A": "1 and 4",
+   "B": "2, 3 and 4",
+   "C": "1 and 2",
+   "D": "2 and 3 only"
   },
   "answer": "C",
   "answer_text": null,
@@ -144,7 +146,9 @@
   "subject": "Polity",
   "topic": "Assam Administration",
   "subtopic": "Assam Legislative Assembly",
-  "flags": [],
+  "flags": [
+   "reocr"
+  ],
   "images": [],
   "in_site": true
  },
@@ -550,12 +554,12 @@
   "paper": "GS-I",
   "q_no": 19,
   "context": null,
-  "question": "Consider the following statements about quantum computer (quantum computing) :\n1. It is a rapidly advancing field that uses quantum mechanics to process information using 'qubits' instead of binary bits.\n2. Many computer giants in the world are competing to produce working models of quantum computers.\n3. Majorana 1' by Microsoft is the world's first quantum processor powered by topological qubits.\nSelect the correct answer using the codes given below.\n(A) 1 only : (B) 1 and 2 only\n(C) 1, 2 and 3 : (D) None of the above PTCN-1-25/195-A 11 IP.T.O. : I",
+  "question": "Consider the following statements about quantum computer (quantum computing) :\n1. It is a rapidly advancing field that uses quantum mechanics to process information using 'qubits' instead of binary bits.\n2. Many computer giants in the world are competing to produce working models of quantum computers.\n3. 'Majorana 1' by Microsoft is the world's first quantum processor powered by topological qubits.\n\nSelect the correct answer using the codes given below.",
   "options": {
-   "A": "I E (quantum processor)",
-   "B": "1",
-   "C": "1 2",
-   "D": "1,23 () 4"
+   "A": "1 only",
+   "B": "1 and 2 only",
+   "C": "1, 2 and 3",
+   "D": "None of the above"
   },
   "answer": "D",
   "answer_text": null,
@@ -568,7 +572,9 @@
   "subject": "Computer",
   "topic": "Computer & IT",
   "subtopic": "Quantum computing",
-  "flags": [],
+  "flags": [
+   "reocr"
+  ],
   "images": [],
   "in_site": true
  },
@@ -766,12 +772,12 @@
   "paper": "GS-I",
   "q_no": 26,
   "context": null,
-  "question": "With reference to the Indus Valley Civilization, consider the following pairs of ancient sites and their notable archaeological findings : List-I List-II\na. Lothal : 1. Evidence of a ploughed field\nb. Kalibangan 2. Remains of a large dockyard\nc. Dholavira : 3. A terracotta replica of a plough\nd. Banawali : 4. Ten large-sized signs of the script\nSelect the correct match using the codes given below.\nA)a b c d : a b c d 1 2 3 4 2 1 4 3 a b c d a b c d 1 2 4 3 2 1 3 4 ' HCN 3 : 061-I II-111\na. C0912TOT : 1.9 29\nb. 5 : 2. 4 GG 9 8\nc. (0614 : 3.\nd.7 : 4. 0 23\n(A) a b c d : (Ba b c d 1 2 3 4 2 1 4 3 a b c d a b c d 1 2 4 3 2 1 3 4\n27. With reference to the contribution of Semsonsing Ingti, consider the following statements :\n1. He played a crucial role as a co-opted member in the Bordoloi Sub-Committee for the inclusion of the Karbis under the Sixth Schedule.\n2. He encouraged the scattered Karbi groups to settle in the Mikir Hills to acquire government facilities.\n3. He advocated for the complete separation of Karbi Anglong from the State of Assam to form an independent Karbi State.\n4. He is also known as the Father of Karbi Anglong Autonomous Council.\nWhich of the statements given above are correct? () 1 and 4 (B 1 and 2 only () 2 and 3 only () 1, 2 and 3 C0 50\n1. 0 0 -0 45 0 0 0 4",
+  "question": "With reference to the Indus Valley Civilization, consider the following pairs of ancient sites and their notable archaeological findings :\nList-I:\n  a. Lothal\n  b. Kalibangan\n  c. Dholavira\n  d. Banawali\nList-II:\n  1. Evidence of a ploughed field\n  2. Remains of a large dockyard\n  3. A terracotta replica of a plough\n  4. Ten large-sized signs of the script\nSelect the correct match using the codes given below.",
   "options": {
-   "A": "2 1",
-   "B": "3.5 0 01 -",
-   "C": "14 ) 1 2",
-   "D": "23 () 1,23"
+   "A": "a-1, b-2, c-3, d-4",
+   "B": "a-2, b-1, c-4, d-3",
+   "C": "a-1, b-2, c-4, d-3",
+   "D": "a-2, b-1, c-3, d-4"
   },
   "answer": "B",
   "answer_text": null,
@@ -784,7 +790,9 @@
   "subject": "History",
   "topic": "Ancient India",
   "subtopic": "Indus Valley Civilisation",
-  "flags": [],
+  "flags": [
+   "reocr"
+  ],
   "images": [],
   "in_site": true
  },
@@ -1131,12 +1139,12 @@
   "paper": "GS-I",
   "q_no": 38,
   "context": null,
-  "question": "Which of the following pairs regarding the festivals of North-East India are incorrectly matched?\n1. Moatsu Festival : Nagaland\n2. Bwisagu Festival : Meghalaya\n3. Sangai Festival : Manipur\n4. Thabal Chongba : Mizoram\nSelect the correct answer using the codes given below.\n(A) 1 and 3 : () 2 and 4\n(C) 2 and 3 : (D) 3 and 4 PTCN-I-25/195-A 19 [ P.T.O.",
+  "question": "Which of the following pairs regarding the festivals of North-East India are incorrectly matched?\n1. Moatsu Festival : Nagaland\n2. Bwisagu Festival : Meghalaya\n3. Sangai Festival : Manipur\n4. Thabal Chongba : Mizoram\nSelect the correct answer using the codes given below.",
   "options": {
-   "A": "M O -",
-   "B": "1.oat): 2. (Bwisagu) : 3. (Sangai) : 4. Thabal Chongba):",
-   "C": "1 ) 24",
-   "D": "23 ) 34"
+   "A": "1 and 3",
+   "B": "2 and 4",
+   "C": "2 and 3",
+   "D": "3 and 4"
   },
   "answer": "B",
   "answer_text": null,
@@ -1149,7 +1157,9 @@
   "subject": "Art & Culture",
   "topic": "Indian Culture",
   "subtopic": "Festivals of Northeast India",
-  "flags": [],
+  "flags": [
+   "reocr"
+  ],
   "images": [],
   "in_site": true
  },
@@ -2175,12 +2185,12 @@
   "paper": "GS-I",
   "q_no": 72,
   "context": null,
-  "question": "Which of the following Ramsar Sites are located in North-East India?\n1. Tampara Lake 2. Pala Wetland\n3. Ansupa Lake 4. Rudrasagar Lake\nSelect the correct answer using the codes given below.\n(A) 1 and 2 only : (B) 2 and 3 only\n(C) 2 and 4 only : (D) 1, 2, 3 and 4\nPTCN-I-25/195-A 37 [ P.T.O.\n0 O -\n1. 3 2. 910 G03 . LE t",
+  "question": "Which of the following Ramsar Sites are located in North-East India?\n1. Tampara Lake\n2. Pala Wetland\n3. Ansupa Lake\n4. Rudrasagar Lake\nSelect the correct answer using the codes given below.",
   "options": {
-   "A": "12",
-   "B": "23",
-   "C": "2 4",
-   "D": "1,2,34"
+   "A": "1 and 2 only",
+   "B": "2 and 3 only",
+   "C": "2 and 4 only",
+   "D": "1, 2, 3 and 4"
   },
   "answer": "C",
   "answer_text": null,
@@ -2840,12 +2850,12 @@
   "paper": "GS-I",
   "q_no": 94,
   "context": null,
-  "question": "Which of the following is/are the reason(s) for using 'mercury' in thermometers?\n1. It does not stick to the glass tube.\n2. It is a good conductor of heat.\n3. It is opaque and shining.\n4. It has a high boiling point.\nSelect the correct answer using the codes given below.\n(A) 1 and 2 only : (B 2 and 3 only C 1, 2, 3 and 4 ()4 only PTCN-I-25/195-A 45 [P.T.O.",
+  "question": "Which of the following is/are the reason(s) for using 'mercury' in thermometers?\n1. It does not stick to the glass tube.\n2. It is a good conductor of heat.\n3. It is opaque and shining.\n4. It has a high boiling point.\nSelect the correct answer using the codes given below.",
   "options": {
-   "A": "1.2060001 2. 3 3.3 01 4. 3 tw 3001",
-   "B": "1 2 23",
-   "C": "1,2,34",
-   "D": "(4"
+   "A": "1 and 2 only",
+   "B": "2 and 3 only",
+   "C": "1, 2, 3 and 4",
+   "D": "4 only"
   },
   "answer": "C",
   "answer_text": null,
@@ -2858,7 +2868,9 @@
   "subject": "Science",
   "topic": "Physics",
   "subtopic": "Thermometers",
-  "flags": [],
+  "flags": [
+   "reocr"
+  ],
   "images": [],
   "in_site": true
  },

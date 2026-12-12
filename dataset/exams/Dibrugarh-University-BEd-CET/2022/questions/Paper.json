@@ -1928,8 +1928,13 @@
   "paper": "Paper",
   "q_no": 69,
   "context": null,
-  "question": "The hummingbirds are exclusive in the sense that\n(A)they subsist only on nectar their pulse rate is more than 1000 per minute\n(they can fly backwards",
-  "options": {},
+  "question": "The hummingbirds are exclusive in the sense that",
+  "options": {
+   "A": "they subsist only on nectar",
+   "B": "their pulse rate is more than 1000 per minute",
+   "C": "they consume half their body weight everyday",
+   "D": "they can fly backwards"
+  },
   "answer": null,
   "answer_text": null,
   "answer_note": null,
@@ -1942,11 +1947,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete"
+   "reocr"
   ],
-  "images": [
-   "images/Dibrugarh-University-BEd-CET-2022-Paper/q069.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {

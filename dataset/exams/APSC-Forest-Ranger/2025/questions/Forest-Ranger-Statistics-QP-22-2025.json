@@ -1656,12 +1656,12 @@
   "paper": "Forest-Ranger-Statistics-QP-22-2025",
   "q_no": 55,
   "context": null,
-  "question": "Let (X,Y)~BvN(μ1,μ2,σ2,σ2,ρ), then the conditional distribution of X for fixed Y is given by",
+  "question": "Let \\((X,Y) \\sim B\\,v\\,N(\\mu_1,\\mu_2,\\sigma_1^{2},\\sigma_2^{2},\\rho)\\), then the conditional distribution of \\(X\\) for fixed \\(Y\\) is given by",
   "options": {
-   "A": "X/Y=y~ N μ1 + ρ 01 (y − 2),σ (1− ρ 2)] σ",
-   "B": "X/Y=y~ N μ1+ σ1 (y − µ2),σ(1− ρ2)] σ",
-   "C": "X/Y=y~ N μ1+ρ $σ$ 2(y −2),ρ2(1−σ) σ1",
-   "D": "X/Y=y~ N μ1 + ρ $σ2$ 2(y − µ2), σ2(1−ρ2)] σ1"
+   "A": "\\(X/Y=y \\sim N\\left[\\mu_1+\\rho\\frac{\\sigma_1}{\\sigma_2}(y-\\mu_2),\\,\\sigma_1^{2}(1-\\rho^{2})\\right]\\)",
+   "B": "\\(X/Y=y \\sim N\\left[\\mu_1+\\frac{\\sigma_1}{\\sigma_2}(y-\\mu_2),\\,\\sigma_1^{2}(1-\\rho^{2})\\right]\\)",
+   "C": "\\(X/Y=y \\sim N\\left[\\mu_1+\\rho\\frac{\\sigma_2}{\\sigma_1}(y-\\mu_2),\\,\\rho^{2}(1-\\sigma_1^{2})\\right]\\)",
+   "D": "\\(X/Y=y \\sim N\\left[\\mu_1+\\rho\\frac{\\sigma_2}{\\sigma_1}(y-\\mu_2),\\,\\sigma_2^{2}(1-\\rho^{2})\\right]\\)"
   },
   "answer": "A",
   "answer_text": null,
@@ -1675,14 +1675,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "image_dropped_checked",
-   "low_confidence",
-   "math",
-   "symbols"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-Forest-Ranger-2025-Forest-Ranger-Statistics-QP-22-2025/q055.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {

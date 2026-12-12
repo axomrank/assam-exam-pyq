@@ -6,7 +6,7 @@
   "paper": "Question-Paper-Law-I-3-2024",
   "q_no": 1,
   "context": null,
-  "question": "With reference to Panchayats, which of the statements is/are correct?\n1. 50% of seats shall be reserved for the women of SC/ST categories.\n2. Gram Sabha is a body consisting of all persons living in the village.\n3. There will be a Panchayat Samiti atintermediate.\nSelect the correct answer using the\ncodes given below.",
+  "question": "With reference to Panchayats, which of the statements is/are correct?\n1. 50% of seats shall be reserved for the women of SC/ST categories.\n2. Gram Sabha is a body consisting of all persons living in the village.\n3. There will be a Panchayat Samiti at intermediate.\nSelect the correct answer using the codes given below.",
   "options": {
    "A": "1 only",
    "B": "Both 2 and 3",
@@ -37,12 +37,12 @@
   "paper": "Question-Paper-Law-I-3-2024",
   "q_no": 2,
   "context": null,
-  "question": "Given below are two statements, one is labelled as Assertion (A) and the other is labelled as Reason (R). Read the statements and choose the correct answer using the codes given below :\nAssertion (A) : Directive Principles of State Policy are relevant for determining the reasonableness of restrictions under Article 19.\nReason (R) : Directive Principles of State Policy have been declared superior to the Fundamental Rights.\nCodes : Both (A) and (R) are true and (R) is the correct explanation of (A) )Both (A) and (R) are true but (R is not the correct explanation of (A)\n(A) is truebut(R) is false\n(D)(A) is false but (R) is true\n.Which of the following statements is incorrect regardingGramSabha?\n(A) The Gram Sabha is a key factor in making the Gram Panchayat play its role and be responsible.\n(B) It is the place where all plans for the work of the Gram Panchayat are placed before the people.\n(C) The Gram Panchayat has a secretary who is also the secretary of the Gram Sabha as an elected member.\n(D)The secretary is responsible for calling the meeting of the Gram Sabha.",
+  "question": "Given below are two statements, one is labelled as Assertion (A) and the other is labelled as Reason (R). Read the statements and choose the correct answer using the codes given below:\nAssertion (A): Directive Principles of State Policy are relevant for determining the reasonableness of restrictions under Article 19.\nReason (R): Directive Principles of State Policy have been declared superior to the Fundamental Rights.",
   "options": {
-   "A": "4. Which of the following statements are correct?",
-   "B": "Article 43 of the Constitution of India states enabling to",
-   "C": "1. make provision for just and humanconditions of work and maternity relief",
-   "D": "2. secure a living wage"
+   "A": "Both (A) and (R) are true and (R) is the correct explanation of (A)",
+   "B": "Both (A) and (R) are true but (R) is not the correct explanation of (A)",
+   "C": "(A) is true but (R) is false",
+   "D": "(A) is false but (R) is true"
   },
   "answer": "C",
   "answer_text": null,
@@ -55,7 +55,9 @@
   "subject": "",
   "topic": "",
   "subtopic": "",
-  "flags": [],
+  "flags": [
+   "reocr"
+  ],
   "images": [],
   "in_site": true
  },

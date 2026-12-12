@@ -6,7 +6,7 @@
   "paper": "25-2025-SCR-QP-GK",
   "q_no": 1,
   "context": null,
-  "question": "Which of the following qualifications for the Office of the President of India are necessary as per the Indian Constitution?\n1. She/he must be a citizen of India.\n2. She/he must be a qualified for election as a member of the House of the People.\n3. She/he must be 35 years of age or above.\nSelect the correct answer from the\ncodes given below.",
+  "question": "Which of the following qualifications for the Office of the President of India are necessary as per the Indian Constitution?\n1. She/he must be a citizen of India.\n2. She/he must be a qualified for election as a member of the House of the People.\n3. She/he must be 35 years of age or above.\nSelect the correct answer from the codes given below.",
   "options": {
    "A": "1, 2 and 3",
    "B": "1 and 2 only",
@@ -24,7 +24,9 @@
   "subject": "",
   "topic": "",
   "subtopic": "",
-  "flags": [],
+  "flags": [
+   "reocr"
+  ],
   "images": [],
   "in_site": true
  },
@@ -35,12 +37,12 @@
   "paper": "25-2025-SCR-QP-GK",
   "q_no": 2,
   "context": null,
-  "question": "Which of the following are sources of income (revenue) of Guwahati Municipal Corporation?\n1. Property Tax\n2. Scavenging Tax\n3. Street Lighting Tax\n4. Trade Licence Fee\nSelect the correct answer from the\ncodes given below.\n(A) 1, 2 and 3 only\n(1, 2 and 4 only\n2 and 3 only",
+  "question": "Which of the following are sources of income (revenue) of Guwahati Municipal Corporation?\n1. Property Tax\n2. Scavenging Tax\n3. Street Lighting Tax\n4. Trade Licence Fee\nSelect the correct answer from the codes given below.",
   "options": {
    "A": "1, 2, 3 and 4",
-   "B": "3. Consider the names of books with the authors :",
-   "C": "1. Sons of the Soil : Migration and Ethnic Conflict in India by Myron Weiner",
-   "D": "2. India Against Itself : Assam and the Politics of Nationality by Sanjib Baruah"
+   "B": "1, 2 and 3 only",
+   "C": "1 and 4 only",
+   "D": "1, 3 and 4 only"
   },
   "answer": "D",
   "answer_text": null,
@@ -53,7 +55,9 @@
   "subject": "",
   "topic": "",
   "subtopic": "",
-  "flags": [],
+  "flags": [
+   "reocr"
+  ],
   "images": [],
   "in_site": true
  },
@@ -64,7 +68,7 @@
   "paper": "25-2025-SCR-QP-GK",
   "q_no": 3,
   "context": null,
-  "question": "Consider the names of books with the authors :\n1. Sons of the Soil : Migration and Ethnic Conflict in India by Myron Weiner\n2. India Against Itself : Assam and the Politics of Nationality by Sanjib Baruah\n3. Gandhi's Political Philosophy : A Critical Examination by Bhikhu Parekh\n4. Identity : The Demand for Dignity and the Politics of Resentment by Francis Fukuyama\nWhich of the above are correctly matched?",
+  "question": "Consider the names of books with the authors:\n1. Sons of the Soil : Migration and Ethnic Conflict in India by Myron Weiner\n2. India Against Itself : Assam and the Politics of Nationality by Sanjib Baruah\n3. Gandhi's Political Philosophy : A Critical Examination by Bhikhu Parekh\n4. Identity : The Demand for Dignity and the Politics of Resentment by Francis Fukuyama\nWhich of the above are correctly matched?",
   "options": {
    "A": "1, 2, 3 and 4",
    "B": "1, 2 and 3 only",

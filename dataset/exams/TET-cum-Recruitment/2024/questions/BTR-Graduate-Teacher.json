@@ -2909,17 +2909,17 @@
   "paper": "BTR-Graduate-Teacher",
   "q_no": 112,
   "context": null,
-  "question": "Education is a process in which knowledge and skills are transferred. PET I E E C I .",
+  "question": "Education is a process in which knowledge and skills are transferred.",
   "options": {
-   "A": "H From a few persons to few persons From a few persons to a large number of people",
-   "B": "",
-   "C": "From a few persons to the next generation LOD DT OK",
+   "A": "From a few persons to few persons",
+   "B": "From a few persons to a large number of people",
+   "C": "From a few persons to the next generation",
    "D": "From a generation to the next generation"
   },
-  "answer": null,
+  "answer": "D",
   "answer_text": null,
   "answer_note": null,
-  "answer_source": null,
+  "answer_source": "ai_answer",
   "has_visual": false,
   "text_source": "ocr",
   "page": 29,
@@ -2928,12 +2928,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete"
+   "reocr"
   ],
-  "images": [
-   "images/TET-cum-Recruitment-2024-BTR-Graduate-Teacher/q112.webp",
-   "images/TET-cum-Recruitment-2024-BTR-Graduate-Teacher/q112-1.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {

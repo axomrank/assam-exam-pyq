@@ -6,12 +6,16 @@
   "paper": "Paper",
   "q_no": 1,
   "context": null,
-  "question": "Who coined the slogan 'Delhi Chalo'?\n() Subhas Chandra Bose /\n(B) Mahatma Gandhi /\n() Jawaharlal Nehr /",
-  "options": {},
-  "answer": null,
+  "question": "Who coined the slogan 'Delhi Chalo' ?",
+  "options": {
+   "A": "Subhas Chandra Bose",
+   "B": "Mahatma Gandhi",
+   "C": "Jawaharlal Nehru"
+  },
+  "answer": "A",
   "answer_text": null,
   "answer_note": null,
-  "answer_source": null,
+  "answer_source": "ai_answer",
   "has_visual": false,
   "text_source": "ocr",
   "page": 1,
@@ -20,11 +24,10 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete"
+   "options_incomplete",
+   "reocr"
   ],
-  "images": [
-   "images/Forest-Guard-2021-Paper/q001.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {

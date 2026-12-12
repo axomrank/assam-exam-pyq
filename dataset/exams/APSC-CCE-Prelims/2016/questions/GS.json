@@ -760,12 +760,12 @@
   "paper": "GS",
   "q_no": 29,
   "context": null,
-  "question": "Who said, 'India is the bright spot on the cloudy global horizon'?\n(a) UN Secretary General Ban Ki-moon",
+  "question": "Who said, 'India is the bright spot on the cloudy global horizon'?",
   "options": {
-   "A": "Former US President Barack Obama c) Indian President Pranab Mukherjee d) IMF Chef Christine Lagarde Scanned by CamScanner",
-   "B": "The Supreme Court was set up under the",
-   "C": "Regulating Act, 1773 Pitt's India Act, 1784",
-   "D": "Indian Councils Act, 1861 d) Indian Councils Act, 1892"
+   "A": "UN Secretary General Ban Ki-moon",
+   "B": "Former US President Barack Obama",
+   "C": "Indian President Pranab Mukherjee",
+   "D": "IMF Chef Christine Lagarde"
   },
   "answer": "D",
   "answer_text": null,
@@ -778,7 +778,9 @@
   "subject": "",
   "topic": "",
   "subtopic": "",
-  "flags": [],
+  "flags": [
+   "reocr"
+  ],
   "images": [],
   "in_site": true
  },
@@ -1485,12 +1487,12 @@
   "paper": "GS",
   "q_no": 58,
   "context": null,
-  "question": "Where do you find the clock and calendar in/ on your computer?\nScanned by CamScanner\n(a) Taskbar ) Menu bar\nc) Desktop",
+  "question": "Where do you find the clock and calendar in/on your computer?",
   "options": {
-   "A": "Startmenu 59. Which of the following groups has only the output devices?",
-   "B": "Scanner, keyboard, printer",
-   "C": "Mouse, printer, monitor",
-   "D": "Keyboard, monitor, printer Plotter, printer, monitor"
+   "A": "Taskbar",
+   "B": "Menu bar",
+   "C": "Desktop",
+   "D": "Startmenu"
   },
   "answer": "A",
   "answer_text": null,
@@ -1503,7 +1505,9 @@
   "subject": "",
   "topic": "",
   "subtopic": "",
-  "flags": [],
+  "flags": [
+   "reocr"
+  ],
   "images": [],
   "in_site": true
  },
@@ -2069,12 +2073,16 @@
   "paper": "GS",
   "q_no": 83,
   "context": null,
-  "question": "How many kilometres are represented by 1° of latitude?\n(a) 321 km\n(b) 211 km (111 km",
-  "options": {},
-  "answer": null,
+  "question": "How many kilometres are represented by 1° of latitude?",
+  "options": {
+   "A": "321 km",
+   "B": "211 km",
+   "C": "111 km"
+  },
+  "answer": "C",
   "answer_text": null,
   "answer_note": null,
-  "answer_source": null,
+  "answer_source": "ai_answer",
   "has_visual": false,
   "text_source": "ocr",
   "page": 5,
@@ -2083,11 +2091,10 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete"
+   "options_incomplete",
+   "reocr"
   ],
-  "images": [
-   "images/APSC-CCE-Prelims-2016-GS/q083.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -2097,12 +2104,12 @@
   "paper": "GS",
   "q_no": 84,
   "context": null,
-  "question": "Which one of the following was the first fort constructed by the British in India?\n(a) Fort William\nb) Fort St. George Fort St. David\nd) Fort St. Angelo\n85. Which one of the following Europeans were the last to pre independent India as traders?\n(a) Dutch\n(b) English French\n(d) Portuguese\n86. Jadav invested Rs. 15,000 @ 10% per annum for 1 year. If the interest is compound half yearly, then the amount received by Jadhav at the end of the year will be () Rs. 16000.00\n(b) Rs. 16,500.00 Rs.16,537.50 ) Rs. 16,507.00\n87. P is Q's sister, R is Q's mother, S is R's father, T is S's mother. How is P related to S?\n(a) Grandson Granddaughter\n(c) Son\nd) Daughter\n88. if in a certain code, MAITRE is written as NCLXWK, then KARTIK will be written as",
+  "question": "Which one of the following was the first fort constructed by the British in India?",
   "options": {
-   "A": "LCUXNQ",
-   "B": "LCVXNQ Scanned by CamScanner",
-   "C": "LCVXMQ",
-   "D": "LCUXMQ"
+   "A": "Fort William",
+   "B": "Fort St. George",
+   "C": "Fort St. David",
+   "D": "Fort St. Angelo"
   },
   "answer": "B",
   "answer_text": null,
@@ -2115,7 +2122,9 @@
   "subject": "",
   "topic": "",
   "subtopic": "",
-  "flags": [],
+  "flags": [
+   "reocr"
+  ],
   "images": [],
   "in_site": true
  },
@@ -2389,12 +2398,12 @@
   "paper": "GS",
   "q_no": 100,
   "context": null,
-  "question": "Which one of the following Committees of theParliament of India has no Members of the Rajya Sabha?",
+  "question": "Which one of the following Committees of the Parliament of India has no Members of the Rajya Sabha?",
   "options": {
    "A": "The Public Accounts Committee",
    "B": "The Estimates Committee",
    "C": "The Public Undertakings Committee",
-   "D": "Departmentally Related Standing Committee on Finance Scanned by CamScanner"
+   "D": "Departmentally Related Standing Committee on Finance"
   },
   "answer": "B",
   "answer_text": null,
@@ -2407,7 +2416,9 @@
   "subject": "",
   "topic": "",
   "subtopic": "",
-  "flags": [],
+  "flags": [
+   "reocr"
+  ],
   "images": [],
   "in_site": true
  }
