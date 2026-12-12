@@ -2183,8 +2183,13 @@
   "paper": "General-Studies-General-English-14-2025",
   "q_no": 76,
   "context": null,
-  "question": "Find the number in the question mark maintaining the series. 1,2,3,4,7,8, 15, 16,?\n(A) 30\n(B) 31\n(D) 51",
-  "options": {},
+  "question": "Find the number in the question mark maintaining the series.\n1, 2, 3, 4, 7, 8, 15, 16, ?",
+  "options": {
+   "A": "30",
+   "B": "31",
+   "C": "32",
+   "D": "51"
+  },
   "answer": "B",
   "answer_text": null,
   "answer_note": null,
@@ -2197,11 +2202,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-JE-WRD-Civil-2025-General-Studies-General-English-14-2025/q076.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -2240,8 +2243,13 @@
   "paper": "General-Studies-General-English-14-2025",
   "q_no": 78,
   "context": null,
-  "question": "How many different numbers can be formed by using the digits 2, 5, 7, 9?\n(A)\n(B) 9\n(C) 20",
-  "options": {},
+  "question": "How many different numbers can be formed by using the digits 2, 5, 7, 9?",
+  "options": {
+   "A": "6",
+   "B": "9",
+   "C": "20",
+   "D": "24"
+  },
   "answer": "D",
   "answer_text": null,
   "answer_note": null,
@@ -2254,11 +2262,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-JE-WRD-Civil-2025-General-Studies-General-English-14-2025/q078.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -2384,10 +2390,10 @@
   "paper": "General-Studies-General-English-14-2025",
   "q_no": 83,
   "context": null,
-  "question": "If7+6=3,8+4=2,6+3=-1,then 9+3=?",
+  "question": "If 7 + 6 = 3, 8 + 4 = 2, 6 + 3 = −1, then 9 + 3 = ?",
   "options": {
    "A": "4",
-   "B": "B2",
+   "B": "2",
    "C": "3",
    "D": "1"
   },
@@ -2403,11 +2409,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "math"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-JE-WRD-Civil-2025-General-Studies-General-English-14-2025/q083.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {

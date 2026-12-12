@@ -2203,12 +2203,12 @@
   "paper": "11-2025-jdo-qp",
   "q_no": 76,
   "context": null,
-  "question": "If TOUR is written as 1234, CLEAR is written as 56784 and SPARE is written as 90847, then find the code for CARE.\n(A) 1247\n(B) 4847\nC) 5247\n(D) 5847\n77. If 84×13=8, 37×13=6 and 26× 11= 6, then 56 × 22=?\n(A)36\n() 39\n) 7\n(D) 11\n78. How many pillars are needed to construct a bridge of 300 metres long if the pillars are at a distance of 12.5 metres each?",
+  "question": "If TOUR is written as 1234, CLEAR is written as 56784 and SPARE is written as 90847, then find the code for CARE.",
   "options": {
-   "A": "22",
-   "B": "25",
-   "C": "None of the above",
-   "D": "17 [ P.T.O."
+   "A": "1247",
+   "B": "4847",
+   "C": "5247",
+   "D": "5847"
   },
   "answer": "D",
   "answer_text": null,
@@ -2222,12 +2222,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "math",
-   "match_unverified"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-Junior-Development-Officer-2025-11-2025-jdo-qp/q076.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {

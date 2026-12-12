@@ -2904,12 +2904,12 @@
   "paper": "EI-GS-T-TR-Transport-Deptt",
   "q_no": 100,
   "context": null,
-  "question": "Consider the following statements\nand select the correct answer from\nthe codes given below :\n(i) The term cursor used in\ncomputer language comes from\nthe Latin word 'cursorem'.\n(ii) The term cursor used in\ncomputer language comes from\nthe Greek word 'cursorem'.\n(iii The word 'cursorem' means\nrunner.\n(iv) The word 'cursorem' means\nstationary.\nCodes :",
+  "question": "Consider the following statements and select the correct answer from the codes given below :\n(i) The term cursor used in computer language comes from the Latin word 'cursorem'.\n(ii) The term cursor used in computer language comes from the Greek word 'cursorem'.\n(iii) The word 'cursorem' means runner.\n(iv) The word 'cursorem' means stationary.",
   "options": {
    "A": "(i) only",
    "B": "(ii) only",
    "C": "(i) and (iii)",
-   "D": "((ii) and (iv) ENINS/TD/24/27-A 23 * ENINS/TD/24/27-A 24 T25-8050x4"
+   "D": "(ii) and (iv)"
   },
   "answer": "C",
   "answer_text": null,
@@ -2923,13 +2923,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "match_unverified"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-Enforcement-Inspector-2024-EI-GS-T-TR-Transport-Deptt/q100.webp",
-   "images/APSC-Enforcement-Inspector-2024-EI-GS-T-TR-Transport-Deptt/q100-1.webp",
-   "images/APSC-Enforcement-Inspector-2024-EI-GS-T-TR-Transport-Deptt/q100-2.webp"
-  ],
+  "images": [],
   "in_site": true
  }
 ]

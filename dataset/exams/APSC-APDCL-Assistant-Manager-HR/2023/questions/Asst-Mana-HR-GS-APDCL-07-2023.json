@@ -621,12 +621,17 @@
   "paper": "Asst-Mana-HR-GS-APDCL-07-2023",
   "q_no": 22,
   "context": null,
-  "question": "(A) appointed\nselected\n(C) arranged\n(D) framed",
-  "options": {},
-  "answer": null,
+  "question": "Direction (for Question Nos. 21-26) : In the following passage, there are blanks, each of which has been numbered. Four words for each blank have been mentioned against the number below the passage. Choose the correct alternatives to fill in the blanks in the context of the passage:\nIt is difficult to find a person who would put in a good word for the kind of bureaucracy we have in India. (21) '__ the attainment of the Independence, India, (22) '' from time-to-time, several power committees or commissions to (23) '' administration. In spite of all this, the impression (24) '' that the Indian variety of bureaucracy has been slow and slothful. Fact is that the (25) '' of bureaucracy happens to be (26) '__ the same all over the world.",
+  "options": {
+   "A": "appointed",
+   "B": "selected",
+   "C": "arranged",
+   "D": "framed"
+  },
+  "answer": "A",
   "answer_text": null,
   "answer_note": null,
-  "answer_source": null,
+  "answer_source": "ai_answer",
   "has_visual": false,
   "text_source": "ocr",
   "page": 5,
@@ -635,11 +640,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-APDCL-Assistant-Manager-HR-2023-Asst-Mana-HR-GS-APDCL-07-2023/q022.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {

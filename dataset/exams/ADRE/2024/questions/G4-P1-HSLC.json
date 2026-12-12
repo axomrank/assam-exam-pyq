@@ -2998,7 +2998,7 @@
   "paper": "G4-P1-HSLC",
   "q_no": 103,
   "context": null,
-  "question": "What should be the missing number ?\n6 9 15\n8 12 ?\n4 6 10",
+  "question": "What should be the missing number ?\n6 | 9 | 15\n8 | 12 | ?\n4 | 6 | 10",
   "options": {
    "A": "18",
    "B": "16",
@@ -3017,11 +3017,9 @@
   "topic": "Non-Verbal Reasoning",
   "subtopic": "Number matrix",
   "flags": [
-   "needs_review"
+   "reocr"
   ],
-  "images": [
-   "images/ADRE-2024-G4-P1-HSLC/q103.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -3416,7 +3414,7 @@
   "paper": "G4-P1-HSLC",
   "q_no": 117,
   "context": null,
-  "question": "Which set of letters would fill the gaps in :\nMAK, LEL,\t, JON, IUO",
+  "question": "Which set of letters would fill the gaps in :\nMAK, LEL, [four blank boxes], JON, IUO",
   "options": {
    "A": "JKL",
    "B": "KIN",
@@ -3434,10 +3432,10 @@
   "subject": "Reasoning",
   "topic": "Verbal Reasoning",
   "subtopic": "Letter series",
-  "flags": [],
-  "images": [
-   "images/ADRE-2024-G4-P1-HSLC/q117.webp"
+  "flags": [
+   "reocr"
   ],
+  "images": [],
   "in_site": true
  },
  {

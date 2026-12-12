@@ -1284,8 +1284,13 @@
   "paper": "JE-Soil-Civil-GK-QP-26-2025",
   "q_no": 45,
   "context": null,
-  "question": "Identify the next number in the following series : 1,4,9, 16, 25, ?\n(A) 28\n)40",
-  "options": {},
+  "question": "Identify the next number in the following series :\n1, 4, 9, 16, 25, ?",
+  "options": {
+   "A": "28",
+   "B": "32",
+   "C": "36",
+   "D": "40"
+  },
   "answer": "C",
   "answer_text": null,
   "answer_note": null,
@@ -1298,11 +1303,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-JE-Soil-Conservation-2025-JE-Soil-Civil-GK-QP-26-2025/q045.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {

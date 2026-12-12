@@ -1734,7 +1734,7 @@
   "paper": "Special-Paper-I",
   "q_no": 59,
   "context": null,
-  "question": "Find the number that can replace the question mark (?) in the series given below :\n4, 27, 16, 125, 36, ?, 64, 729",
+  "question": "Find the number that can replace the question mark (?) in the series given below:\n4, 27, 16, 125, 36, ?, 64, 729",
   "options": {
    "A": "343",
    "B": "81",
@@ -1752,10 +1752,10 @@
   "subject": "",
   "topic": "",
   "subtopic": "",
-  "flags": [],
-  "images": [
-   "images/TET-2026-Special-Paper-I/q059.webp"
+  "flags": [
+   "reocr"
   ],
+  "images": [],
   "in_site": true
  },
  {

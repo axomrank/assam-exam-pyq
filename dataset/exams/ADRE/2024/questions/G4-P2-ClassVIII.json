@@ -2526,12 +2526,12 @@
   "paper": "G4-P2-ClassVIII",
   "q_no": 87,
   "context": null,
-  "question": "If ‘×’ means subtraction, ‘−’ means addition, ‘+’ means division and ‘÷’ means\nmultiplication, then which of the following statements is correct if calculated from\nleft to right, ignoring BODMAS?",
+  "question": "If 'x' means subtraction, '–' means addition, '+' means division and '÷' means multiplication, then which of the following statements is correct if calculated from left to right, ignoring BODMAS?",
   "options": {
-   "A": "8×2÷5+3 =12",
-   "B": "7−2+3÷5 =13",
-   "C": "5− 4×3+2 = 3",
-   "D": "3÷2− 4+5 = 9"
+   "A": "8×2÷5+3 = 12",
+   "B": "7–2+3÷5 = 13",
+   "C": "5–4×3+2 = 3",
+   "D": "3÷2–4+5 = 9"
   },
   "answer": "C",
   "answer_text": null,
@@ -2545,13 +2545,9 @@
   "topic": "Logical & Analytical",
   "subtopic": "Mathematical operations",
   "flags": [
-   "symbols",
-   "math",
-   "needs_review"
+   "reocr"
   ],
-  "images": [
-   "images/ADRE-2024-G4-P2-ClassVIII/q087.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -3647,7 +3643,7 @@
   "paper": "G4-P2-ClassVIII",
   "q_no": 125,
   "context": null,
-  "question": "What would replace ‘??’ in the following grid?\nC6 F8 I10\nM5 ?? S9\nR7 U9 X11",
+  "question": "What would replace '??' in the following grid?\nC6 | F8 | I10\nM5 | ?? | S9\nR7 | U9 | X11",
   "options": {
    "A": "O6",
    "B": "P7",
@@ -3665,10 +3661,10 @@
   "subject": "Reasoning",
   "topic": "Non-Verbal Reasoning",
   "subtopic": "Number matrix",
-  "flags": [],
-  "images": [
-   "images/ADRE-2024-G4-P2-ClassVIII/q125.webp"
+  "flags": [
+   "reocr"
   ],
+  "images": [],
   "in_site": true
  },
  {

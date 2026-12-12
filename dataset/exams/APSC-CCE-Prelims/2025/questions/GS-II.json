@@ -434,8 +434,13 @@
   "paper": "GS-II",
   "q_no": 15,
   "context": null,
-  "question": "Which of the following is an active act? ) Hearing Listening Sleeping (D) None of these",
-  "options": {},
+  "question": "Which of the following is an active act?",
+  "options": {
+   "A": "Hearing",
+   "B": "Listening",
+   "C": "Sleeping",
+   "D": "None of these"
+  },
   "answer": "B",
   "answer_text": null,
   "answer_note": null,
@@ -448,11 +453,9 @@
   "topic": "Communication & Interpersonal Skills",
   "subtopic": "Active listening",
   "flags": [
-   "options_incomplete"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-CCE-Prelims-2025-GS-II/q015.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -520,8 +523,13 @@
   "paper": "GS-II",
   "q_no": 18,
   "context": null,
-  "question": "All communication events have a/an ) source resource start D) end",
-  "options": {},
+  "question": "All communication events have a/an",
+  "options": {
+   "A": "source",
+   "B": "resource",
+   "C": "start",
+   "D": "end"
+  },
   "answer": "A",
   "answer_text": null,
   "answer_note": null,
@@ -534,11 +542,9 @@
   "topic": "Communication & Interpersonal Skills",
   "subtopic": "Communication process",
   "flags": [
-   "options_incomplete"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-CCE-Prelims-2025-GS-II/q018.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -550,10 +556,10 @@
   "context": null,
   "question": "Letter, e-mail and telephone are examples of",
   "options": {
-   "A": "channel message feedback ()encoding",
-   "B": "'se ' Sc s e s w s herbicides, rodenticides, molluscicides, nematicides, plant growth regulators and others. Among these, organochlorine (OC) insecticides, used successfully in controlling a number of diseases, such as malaria and typhus, were banned or restricted after the 1960s in most of the technologically advanced countries. The introduction of other synthetic insecticides— organophosphate (OP) insecticides in the 1960s, carbamates in 1970s and pyrethroids in 1980s and the introduction of herbicides and fungicides in the 1970s-1980s contributed",
-   "C": "the case, so the controversy of use and abuse of pesticides has surfaced. The rampant use of these chemicals, under the adage, \"if little is good, a lot more will be better\" has played",
-   "D": "havoc with human and other life forms."
+   "A": "channel",
+   "B": "message",
+   "C": "feedback",
+   "D": "encoding"
   },
   "answer": "A",
   "answer_text": null,
@@ -567,13 +573,9 @@
   "topic": "Communication & Interpersonal Skills",
   "subtopic": "Communication channels",
   "flags": [
-   "possibly_merged",
-   "low_confidence"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-CCE-Prelims-2025-GS-II/q019.webp",
-   "images/APSC-CCE-Prelims-2025-GS-II/q019-1.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -850,12 +852,12 @@
   "paper": "GS-II",
   "q_no": 29,
   "context": null,
-  "question": "Two friends start walking simultaneously towards each other from two points 120 m apart. One friend takes a detour : after walking 40 m, he turns right and walks 15 m, then turns left and walks 25 m, and finally turns left again to return to the original road. If both friends walk at the same constant speed, what is the distance between them at the moment the first friend returns to the road?\n(A) 10 m : 15 m ) 25m ) 40 m\n1 :0 40 9 0 15 0025 0 0 4 0 2\n() 10 m () 15 m ) 25 m 40 m\nInstruction : Read the following information carefully and answer the Question Nos. 30 and 31 : : 0 2 30 31 3 : Adhir Mishra has three children : Urmila, Raghu and Sumit. Sumit married Roma, the eldest daughter of Mr. and Mrs. Mohan. The Mohans married their youngest daughter to the eldest",
+  "question": "Two friends start walking simultaneously towards each other from two points 120 m apart. One friend takes a detour : after walking 40 m, he turns right and walks 15 m, then turns left and walks 25 m, and finally turns left again to return to the original road. If both friends walk at the same constant speed, what is the distance between them at the moment the first friend returns to the road?",
   "options": {
-   "A": "son of Mr. and Mrs. Sharma and they have two children Sandeep and Shaifali. The Mohans",
-   "B": "have two more children, Roshan and Bimla, both elder than Sheila. Sohan and Shivendar are",
-   "C": "sons of Sumit and Roma. Leela is the daughter of Sandeep.",
-   "D": ": 6"
+   "A": "10 m",
+   "B": "15 m",
+   "C": "25 m",
+   "D": "40 m"
   },
   "answer": "D",
   "answer_text": null,
@@ -869,11 +871,9 @@
   "topic": "Logical & Analytical",
   "subtopic": "Direction sense",
   "flags": [
-   "low_confidence"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-CCE-Prelims-2025-GS-II/q029.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -883,12 +883,12 @@
   "paper": "GS-II",
   "q_no": 30,
   "context": "Instruction : Read the following information carefully and answer the Question Nos. 30\nand 31 :\n: 00\t2 30 31 30 :\nAdhir Mishra has three children : Urmila, Raghu and Sumit. Sumit married Roma, the eldest\ndaughter of Mr. and Mrs. Mohan. The Mohans married their youngest daughter to the eldest\nson of Mr. and Mrs. Sharma and they have two children Sandeep and Shaifali. The Mohans\nhave two more children, Roshan and Bimla, both elder than Sheila. Sohan and Shivendar are\nsons of Sumit and Roma. Leela is the daughter of Sandeep.\n:",
-  "question": "How is Shivendar related to Roma's father? Son-in-law Cousin ) Grandson )Son",
+  "question": "Adhir Mishra has three children : Urmila, Raghu and Sumit. Sumit married Roma, the eldest daughter of Mr. and Mrs. Mohan. The Mohans married their youngest daughter to the eldest son of Mr. and Mrs. Sharma and they have two children Sandeep and Shaifali. The Mohans have two more children, Roshan and Bimla, both elder than Sheila. Sohan and Shivendar are sons of Sumit and Roma. Leela is the daughter of Sandeep.\nHow is Shivendar related to Roma's father?",
   "options": {
-   "A": "1 0",
-   "B": "G 8",
-   "C": "",
-   "D": "9"
+   "A": "Son-in-law",
+   "B": "Cousin",
+   "C": "Grandson",
+   "D": "Son"
   },
   "answer": "C",
   "answer_text": null,
@@ -902,11 +902,9 @@
   "topic": "Logical & Analytical",
   "subtopic": "Blood relations",
   "flags": [
-   "options_incomplete"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-CCE-Prelims-2025-GS-II/q030.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -916,12 +914,12 @@
   "paper": "GS-II",
   "q_no": 31,
   "context": "Instruction : Read the following information carefully and answer the Question Nos. 30\nand 31 :\n: 00\t2 30 31 30 :\nAdhir Mishra has three children : Urmila, Raghu and Sumit. Sumit married Roma, the eldest\ndaughter of Mr. and Mrs. Mohan. The Mohans married their youngest daughter to the eldest\nson of Mr. and Mrs. Sharma and they have two children Sandeep and Shaifali. The Mohans\nhave two more children, Roshan and Bimla, both elder than Sheila. Sohan and Shivendar are\nsons of Sumit and Roma. Leela is the daughter of Sandeep.\n:",
-  "question": "What is the surname of Leela (from the paternal side)? () Sharma Mohan",
+  "question": "Adhir Mishra has three children : Urmila, Raghu and Sumit. Sumit married Roma, the eldest daughter of Mr. and Mrs. Mohan. The Mohans married their youngest daughter to the eldest son of Mr. and Mrs. Sharma and they have two children Sandeep and Shaifali. The Mohans have two more children, Roshan and Bimla, both elder than Sheila. Sohan and Shivendar are sons of Sumit and Roma. Leela is the daughter of Sandeep.\nWhat is the surname of Leela (from the paternal side)?",
   "options": {
-   "A": "None of the above",
-   "B": "*2",
-   "C": "1",
-   "D": ") 3 4"
+   "A": "Sharma",
+   "B": "Mohan",
+   "C": "Mishra",
+   "D": "None of the above"
   },
   "answer": "A",
   "answer_text": null,
@@ -935,11 +933,9 @@
   "topic": "Logical & Analytical",
   "subtopic": "Family relationship puzzles",
   "flags": [
-   "low_confidence"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-CCE-Prelims-2025-GS-II/q031.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -1046,12 +1042,12 @@
   "paper": "GS-II",
   "q_no": 35,
   "context": null,
-  "question": "In the figure given below, each of the nine boxes must be filled with an integer from\n1 to 9, so that by adding the numbers in each row and column you get the same\nnumber. No integer may be repeated. What is the value of x + y?\n8 y\nx\n4 9 2\n6\t(B)8\n6 ().\t()11",
+  "question": "In the figure given below, each of the nine boxes must be filled with an integer from 1 to 9, so that by adding the numbers in each row and column you get the same number. No integer may be repeated. What is the value of x + y?\n8 |  | y\nx |  | \n4 | 9 | 2",
   "options": {
-   "A": "",
-   "B": "",
-   "C": "",
-   "D": ""
+   "A": "6",
+   "B": "8",
+   "C": "9",
+   "D": "11"
   },
   "answer": "C",
   "answer_text": null,
@@ -1065,12 +1061,9 @@
   "topic": "Logical & Analytical",
   "subtopic": "Number grid puzzles",
   "flags": [
-   "options_incomplete",
-   "options_repeat"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-CCE-Prelims-2025-GS-II/q035.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -1080,12 +1073,12 @@
   "paper": "GS-II",
   "q_no": 36,
   "context": null,
-  "question": "Three of the following number pairs share a specific mathematical relationship and form a group. Which pair is the odd one out? (24-121),(20-100),(1664), (1449)\n(A) 24-121 : 16-64",
+  "question": "Three of the following number pairs share a specific mathematical relationship and form a group. Which pair is the odd one out?\n(24-121), (20-100), (16-64), (14-49)",
   "options": {
-   "A": "14-49 20-100",
-   "B": "- (24-121), (20100),(1664), (1449)",
-   "C": "24-121 16-64",
-   "D": "14-49 20-100"
+   "A": "24-121",
+   "B": "16-64",
+   "C": "14-49",
+   "D": "20-100"
   },
   "answer": "A",
   "answer_text": null,
@@ -1099,12 +1092,9 @@
   "topic": "Verbal Reasoning",
   "subtopic": "Odd one out",
   "flags": [
-   "options_repeat",
-   "math"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-CCE-Prelims-2025-GS-II/q036.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -1116,10 +1106,10 @@
   "context": null,
   "question": "A simple mathematical operation in each number of the sequence 14, 18, 20, 24, 30, 32, ... results in a sequence of prime numbers. Which one of the following is the next number in the given sequence?",
   "options": {
-   "A": "34 36",
-   "B": "38 )40",
-   "C": "14, 18,20, 24, 30, 32,. 40 5 10 270 5",
-   "D": "34 36 38 40"
+   "A": "34",
+   "B": "36",
+   "C": "38",
+   "D": "40"
   },
   "answer": "C",
   "answer_text": null,
@@ -1133,11 +1123,9 @@
   "topic": "Verbal Reasoning",
   "subtopic": "Number series",
   "flags": [
-   "low_confidence"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-CCE-Prelims-2025-GS-II/q037.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -1147,12 +1135,12 @@
   "paper": "GS-II",
   "q_no": 38,
   "context": null,
-  "question": "What is the missing term in the series 6, 12, 36, 180, , 13860, 180180, ... ?\n(A) 1080 : 1260 1440 1620",
+  "question": "What is the missing term in the series\n6, 12, 36, 180, ____, 13860, 180180, ... ?",
   "options": {
-   "A": "6, 12, 36, 180, - —, 13860,180180,. ?",
-   "B": "1080 1260",
-   "C": "1440 1620",
-   "D": "PTCN-II-25/295-A 13 [ P.T.O."
+   "A": "1080",
+   "B": "1260",
+   "C": "1440",
+   "D": "1620"
   },
   "answer": "B",
   "answer_text": null,
@@ -1166,11 +1154,9 @@
   "topic": "Verbal Reasoning",
   "subtopic": "Number series",
   "flags": [
-   "match_unverified"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-CCE-Prelims-2025-GS-II/q038.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -1209,12 +1195,12 @@
   "paper": "GS-II",
   "q_no": 40,
   "context": null,
-  "question": "Given below are two statements labelled as Assertion and Reason :\nAssertion (A) : Transparency reduces corruption.\nReason (R) : Public scrutiny discourages malpractices.\nWhich of the following options is correct?\n(A) Both true, (R) explains",
+  "question": "Given below are two statements labelled as Assertion and Reason :\nAssertion (A) : Transparency reduces corruption.\nReason (R) : Public scrutiny discourages malpractices.\nWhich of the following options is correct?",
   "options": {
-   "A": "",
+   "A": "Both true, (R) explains (A)",
    "B": "Both true, no explanation",
-   "C": "true,R) false",
-   "D": "false,R) true ((:"
+   "C": "(A) true, (R) false",
+   "D": "(A) false, (R) true"
   },
   "answer": "A",
   "answer_text": null,
@@ -1228,11 +1214,9 @@
   "topic": "Logical & Analytical",
   "subtopic": "Assertion and reason",
   "flags": [
-   "options_incomplete"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-CCE-Prelims-2025-GS-II/q040.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -1302,12 +1286,12 @@
   "paper": "GS-II",
   "q_no": 43,
   "context": null,
-  "question": "Three candidates—Amit, Bharat and Chirag—appeared for an interview. Given that at\nleast one of them is speaking the truth, consider the following statements :\nI. Amit : \"At least one of us is speaking the truth.\"\nII. Bharat : \"Exactly two of us are speaking the truth.\"\nIII. Chirag : \"All three of us are speaking the truth.\"\nHow many of them are actually speaking the truth?\nOne\t(Two\nThree\t(D)Inconclusive",
+  "question": "Three candidates—Amit, Bharat and Chirag—appeared for an interview. Given that at least one of them is speaking the truth, consider the following statements :\nI. Amit : “At least one of us is speaking the truth.”\nII. Bharat : “Exactly two of us are speaking the truth.”\nIII. Chirag : “All three of us are speaking the truth.”\nHow many of them are actually speaking the truth?",
   "options": {
-   "A": "",
-   "B": "",
-   "C": "",
-   "D": ""
+   "A": "One",
+   "B": "Two",
+   "C": "Three",
+   "D": "Inconclusive"
   },
   "answer": "D",
   "answer_text": null,
@@ -1321,12 +1305,9 @@
   "topic": "Logical & Analytical",
   "subtopic": "Truth and lies",
   "flags": [
-   "options_incomplete",
-   "options_repeat"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-CCE-Prelims-2025-GS-II/q043.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -1336,12 +1317,12 @@
   "paper": "GS-II",
   "q_no": 44,
   "context": null,
-  "question": "If X = 48 and ACT = 48, then BAT is equal to which of the following?\n(A) 46 : (B48",
+  "question": "If X = 48 and ACT = 48, then BAT is equal to which of the following?",
   "options": {
-   "A": "69 92",
-   "B": "2 X=48 ACT=48 C0 BAT 0",
-   "C": "46 48",
-   "D": "69 ()92"
+   "A": "46",
+   "B": "48",
+   "C": "69",
+   "D": "92"
   },
   "answer": "A",
   "answer_text": null,
@@ -1355,11 +1336,9 @@
   "topic": "Verbal Reasoning",
   "subtopic": "Coding-decoding",
   "flags": [
-   "math"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-CCE-Prelims-2025-GS-II/q044.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -1402,12 +1381,12 @@
   "paper": "GS-II",
   "q_no": 46,
   "context": null,
-  "question": "What is the number that does not logically fit in the given series? 445, 221, 109, 46, 25, 11, 4 () 221 109 )46 25",
+  "question": "What is the number that does not logically fit in the given series?\n445, 221, 109, 46, 25, 11, 4",
   "options": {
-   "A": "1 1 445, 221, 109, 46, 25, 11, 4",
-   "B": "221 109",
-   "C": "46 25",
-   "D": "PTCN-II-25/295-A 17 [ P.T.O."
+   "A": "221",
+   "B": "109",
+   "C": "46",
+   "D": "25"
   },
   "answer": "C",
   "answer_text": null,
@@ -1421,11 +1400,9 @@
   "topic": "Verbal Reasoning",
   "subtopic": "Number series",
   "flags": [
-   "match_unverified"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-CCE-Prelims-2025-GS-II/q046.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -1435,12 +1412,12 @@
   "paper": "GS-II",
   "q_no": 47,
   "context": null,
-  "question": "If 2 a × b 2 c 6 8 4 8 d 6 here a, b, c and d are digits, what is a+ b equal to?\n(A) 4 : (B)6 6 () 11",
+  "question": "If\n  2 a\n× b 2\n  c 6\n  8 4\n8 d 6\nhere a, b, c and d are digits, what is a + b equal to?",
   "options": {
-   "A": "$fqr$ 2 a × b 2 c 6 8 4 8 d 6",
-   "B": "a, b, c dq diit), a+b ?",
-   "C": "4 (6",
-   "D": "6 () ()11"
+   "A": "4",
+   "B": "6",
+   "C": "9",
+   "D": "11"
   },
   "answer": "D",
   "answer_text": null,
@@ -1454,12 +1431,9 @@
   "topic": "Logical & Analytical",
   "subtopic": "Digit puzzles",
   "flags": [
-   "symbols",
-   "low_confidence"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-CCE-Prelims-2025-GS-II/q047.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -1504,12 +1478,12 @@
   "paper": "GS-II",
   "q_no": 49,
   "context": null,
-  "question": "Consider the following statements :\n1. All analysts are researchers. 2. Some researchers are policymakers.\n3. No policymaker is an activist. 4. Some activists are journalists. Conclusions : I. Some researchers are not activists. II. No analyst is an activist. III. Some journalists are not researchers. IV. Some policymakers are not journalists.\nWhich of the following options is correct?",
+  "question": "Consider the following statements :\n1. All analysts are researchers.\n2. Some researchers are policymakers.\n3. No policymaker is an activist.\n4. Some activists are journalists.\nConclusions :\nI. Some researchers are not activists.\nII. No analyst is an activist.\nIII. Some journalists are not researchers.\nIV. Some policymakers are not journalists.\nWhich of the following options is correct?",
   "options": {
-   "A": "I () I and II",
-   "B": "I and IV ()I, II and III",
-   "C": "HEGRO : 1. 1 2. 3. 1 4. 1187 : I. 1 II. III. 51 IV. 0 O ?",
-   "D": "I (III I IV )I, II III"
+   "A": "I",
+   "B": "I and II",
+   "C": "I and IV",
+   "D": "I, II and III"
   },
   "answer": "A",
   "answer_text": null,
@@ -1523,11 +1497,9 @@
   "topic": "Logical & Analytical",
   "subtopic": "Syllogisms",
   "flags": [
-   "low_confidence"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-CCE-Prelims-2025-GS-II/q049.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -1920,12 +1892,12 @@
   "paper": "GS-II",
   "q_no": 62,
   "context": null,
-  "question": "Consider the query : Is n an even integer?\nStatement (I) : 3n is an even integer.\nStatement (II) : n+ 1 is an odd integer.\nWhich of the following options is correct?\nEach statement alone is sufficient.\nBoth statements together are sufficient, but neither statement alone is sufficient.\nStatement (I) alone is sufficient, but Statement (II) alone is not sufficient.",
+  "question": "Consider the query : Is n an even integer?\nStatement (I) : 3n is an even integer.\nStatement (II) : n+1 is an odd integer.\nWhich of the following options is correct?",
   "options": {
-   "A": "",
-   "B": "",
-   "C": "",
-   "D": ""
+   "A": "Each statement alone is sufficient.",
+   "B": "Both statements together are sufficient, but neither statement alone is sufficient.",
+   "C": "Statement (I) alone is sufficient, but Statement (II) alone is not sufficient.",
+   "D": "Statement (II) alone is sufficient, but Statement (I) alone is not sufficient."
   },
   "answer": "A",
   "answer_text": null,
@@ -1939,12 +1911,9 @@
   "topic": "Logical & Analytical",
   "subtopic": "Data sufficiency",
   "flags": [
-   "options_incomplete",
-   "options_repeat"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-CCE-Prelims-2025-GS-II/q062.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -2088,12 +2057,12 @@
   "paper": "GS-II",
   "q_no": 67,
   "context": null,
-  "question": "You are heading a multidisciplinary team tasked with developing a real-time disaster collection, satellite integration and AI-based prediction models, and must be completed before the monsoon season. Coordination challenges, data reliability, and time constraints are critical concerns. What will you do? I. Establish a central command dashboard where all data streams are integrated and monitored continuously. II. Mandate that all team members strictly follow a fixed 9-to-5 schedule to ensure accountability. III. Grant domain experts (e.g., AI specialists) flexible working arrangements, while ensuring field teams to follow location-based deployment. IV. Put a special mechanism in place to verify the field data before their integration into the model.\nWhich of the following options is correct?\n(A) I : (I and III II and IV ()I, III and IV\n-\nf91\nI. ashr\n6 1\n( 1 II 1 - N",
+  "question": "You are heading a multidisciplinary team tasked with developing a real-time disaster response system for a flood-prone region. The project involves on-ground data collection, satellite integration and AI-based prediction models, and must be completed before the monsoon season. Coordination challenges, data reliability, and time constraints are critical concerns.\nWhat will you do?\nI. Establish a central command dashboard where all data streams are integrated and monitored continuously.\nII. Mandate that all team members strictly follow a fixed 9-to-5 schedule to ensure accountability.\nIII. Grant domain experts (e.g., AI specialists) flexible working arrangements, while ensuring field teams to follow location-based deployment.\nIV. Put a special mechanism in place to verify the field data before their integration into the model.\nWhich of the following options is correct?",
   "options": {
-   "A": "0 0",
-   "B": "I (I II",
-   "C": "II IV I, III IV",
-   "D": "PTCN-II-25/295-A 25 [ P.T.O."
+   "A": "I",
+   "B": "I and III",
+   "C": "II and IV",
+   "D": "I, III and IV"
   },
   "answer": "D",
   "answer_text": null,
@@ -2107,12 +2076,9 @@
   "topic": "Decision Making",
   "subtopic": "Team management",
   "flags": [
-   "low_confidence",
-   "match_unverified"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-CCE-Prelims-2025-GS-II/q067.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -2151,12 +2117,12 @@
   "paper": "GS-II",
   "q_no": 69,
   "context": null,
-  "question": "The Chairman of a Selection Committee arrived at the interview hall at 10 minutes to 12:30 p.m. He arrived 20 minutes earlier than the other members, who arrived late by 30 minutes of the scheduled time. At what time the interview was scheduled?\n(A) 12:00 noon : (12:10 p.m.",
+  "question": "The Chairman of a Selection Committee arrived at the interview hall at 10 minutes to 12:30 p.m. He arrived 20 minutes earlier than the other members, who arrived late by 30 minutes of the scheduled time. At what time the interview was scheduled?",
   "options": {
-   "A": "12:30 p.m. ()12:40 p.m.",
-   "B": "0 0 0 0",
-   "C": "912:00 12:10",
-   "D": "12:30 0: ("
+   "A": "12:00 noon",
+   "B": "12:10 p.m.",
+   "C": "12:30 p.m.",
+   "D": "12:40 p.m."
   },
   "answer": "B",
   "answer_text": null,
@@ -2170,11 +2136,9 @@
   "topic": "Logical & Analytical",
   "subtopic": "Time sequence",
   "flags": [
-   "low_confidence"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-CCE-Prelims-2025-GS-II/q069.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -2271,12 +2235,12 @@
   "paper": "GS-II",
   "q_no": 73,
   "context": null,
-  "question": "A committee of five must include three instructors from amongst V, W, X, Y and Z, and\ntwo technicians from amongst α, β, γ and δ, under the following conditions :\nI. Z serves only if α serves.\nII. X serves only if Y and δ serve.\nIII. V and W must serve together.\nIV. Neither α nor β can serve, if γ serves.\nThen which of the following is an acceptable composition of the committee?\nX,Y,Z,γ and δ\t(V,W,Y,αand δ\nV, W, X, βand δ\t(D)X,Y,Z,αand β",
+  "question": "A committee of five must include three instructors from amongst V, W, X, Y and Z, and two technicians from amongst α, β, γ and δ, under the following conditions :\nI. Z serves only if α serves.\nII. X serves only if Y and δ serve.\nIII. V and W must serve together.\nIV. Neither α nor β can serve, if γ serves.\nThen which of the following is an acceptable composition of the committee?",
   "options": {
-   "A": "",
-   "B": "",
-   "C": "",
-   "D": ""
+   "A": "X, Y, Z, γ and δ",
+   "B": "V, W, Y, α and δ",
+   "C": "V, W, X, β and δ",
+   "D": "X, Y, Z, α and β"
   },
   "answer": "B",
   "answer_text": null,
@@ -2290,12 +2254,9 @@
   "topic": "Logical & Analytical",
   "subtopic": "Selection puzzles",
   "flags": [
-   "options_incomplete",
-   "options_repeat"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-CCE-Prelims-2025-GS-II/q073.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -2305,8 +2266,13 @@
   "paper": "GS-II",
   "q_no": 74,
   "context": "Instruction : Read the table below and answer the Question Nos. 74 and 75 :\n:\tM\t:\nYearly commission earned by five salesmen (in Z)\n050 1\t090\n2020 2021 2022 2023 2024 2025\nSalesman A\nOA 27,350 28,500 25,200 29,800 24,600 27,000\nSalesman B\nB 26,850 27,900 27,400 28,000 25,500 29,000\nSalesman C\n26,200 27,900 28,200 29,100 29,400 30,000\nSalesman D\nD 27,850 30,040 29,800 30,060 29,800 32,000\nSalesman E\nE 28,640 29,000 28,750 30,000 29,750 29,700",
-  "question": "In the year 2024, the commission earned by salesman D was approximately what percent more of the commission earned by salesman A?\n(B)21.14 27.05 D 6 6 07 21.14 27.05",
-  "options": {},
+  "question": "Instruction : Read the table below and answer the Question Nos. 74 and 75 :\nYearly commission earned by five salesmen (in ₹)\n | 2020 | 2021 | 2022 | 2023 | 2024 | 2025\nSalesman A | 27,350 | 28,500 | 25,200 | 29,800 | 24,600 | 27,000\nSalesman B | 26,850 | 27,900 | 27,400 | 28,000 | 25,500 | 29,000\nSalesman C | 26,200 | 27,900 | 28,200 | 29,100 | 29,400 | 30,000\nSalesman D | 27,850 | 30,040 | 29,800 | 30,060 | 29,800 | 32,000\nSalesman E | 28,640 | 29,000 | 28,750 | 30,000 | 29,750 | 29,700\nIn the year 2024, the commission earned by salesman D was approximately what percent more of the commission earned by salesman A?",
+  "options": {
+   "A": "17·21",
+   "B": "21·14",
+   "C": "24·34",
+   "D": "27·05"
+  },
   "answer": "B",
   "answer_text": null,
   "answer_note": null,
@@ -2319,11 +2285,9 @@
   "topic": "Data Interpretation",
   "subtopic": "Tables",
   "flags": [
-   "options_incomplete"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-CCE-Prelims-2025-GS-II/q074.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -2333,8 +2297,13 @@
   "paper": "GS-II",
   "q_no": 75,
   "context": "Instruction : Read the table below and answer the Question Nos. 74 and 75 :\n:\tM\t:\nYearly commission earned by five salesmen (in Z)\n050 1\t090\n2020 2021 2022 2023 2024 2025\nSalesman A\nOA 27,350 28,500 25,200 29,800 24,600 27,000\nSalesman B\nB 26,850 27,900 27,400 28,000 25,500 29,000\nSalesman C\n26,200 27,900 28,200 29,100 29,400 30,000\nSalesman D\nD 27,850 30,040 29,800 30,060 29,800 32,000\nSalesman E\nE 28,640 29,000 28,750 30,000 29,750 29,700",
-  "question": "In the year 2023, the commission of the salesman Bwas approximately what percent of the total commission earned by the five salesmen that year?\nM M 2 0",
-  "options": {},
+  "question": "Instruction : Read the table below and answer the Question Nos. 74 and 75 :\nYearly commission earned by five salesmen (in ₹)\n | 2020 | 2021 | 2022 | 2023 | 2024 | 2025\nSalesman A | 27,350 | 28,500 | 25,200 | 29,800 | 24,600 | 27,000\nSalesman B | 26,850 | 27,900 | 27,400 | 28,000 | 25,500 | 29,000\nSalesman C | 26,200 | 27,900 | 28,200 | 29,100 | 29,400 | 30,000\nSalesman D | 27,850 | 30,040 | 29,800 | 30,060 | 29,800 | 32,000\nSalesman E | 28,640 | 29,000 | 28,750 | 30,000 | 29,750 | 29,700\nIn the year 2023, the commission of the salesman B was approximately what percent of the total commission earned by the five salesmen that year?",
+  "options": {
+   "A": "12",
+   "B": "19",
+   "C": "28",
+   "D": "34"
+  },
   "answer": "B",
   "answer_text": null,
   "answer_note": null,
@@ -2347,11 +2316,9 @@
   "topic": "Data Interpretation",
   "subtopic": "Tables",
   "flags": [
-   "options_incomplete"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-CCE-Prelims-2025-GS-II/q075.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -2493,12 +2460,12 @@
   "paper": "GS-II",
   "q_no": 80,
   "context": null,
-  "question": "Consider the following two statements :\n1. All poets are creative.\n2. Some creative people are philosophers. Conclusions : (I) Some poets are philosophers. (II) Some philosophers are creative.\nWhich of the following options is correct? I (V) ) Both are correct : 2\n1. 1 1 2. 11872 : () 1\n0 0 ?",
+  "question": "Consider the following two statements :\n1. All poets are creative.\n2. Some creative people are philosophers.\nConclusions :\n(I) Some poets are philosophers.\n(II) Some philosophers are creative.\nWhich of the following options is correct?",
   "options": {
-   "A": "I ()",
-   "B": "11",
-   "C": "11 )15 (II ()Neither is correct (II ()",
-   "D": "PTCN-II-25/296-A 32 26T-10850×4"
+   "A": "I",
+   "B": "II",
+   "C": "Both are correct",
+   "D": "Neither is correct"
   },
   "answer": "B",
   "answer_text": null,
@@ -2512,12 +2479,9 @@
   "topic": "Logical & Analytical",
   "subtopic": "Syllogisms",
   "flags": [
-   "low_confidence"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-CCE-Prelims-2025-GS-II/q080.webp",
-   "images/APSC-CCE-Prelims-2025-GS-II/q080-1.webp"
-  ],
+  "images": [],
   "in_site": true
  }
 ]

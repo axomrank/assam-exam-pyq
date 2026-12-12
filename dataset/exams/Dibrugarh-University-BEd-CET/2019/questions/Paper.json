@@ -689,12 +689,17 @@
   "paper": "Paper",
   "q_no": 27,
   "context": null,
-  "question": "Introducing Jadu to her husband a woman said, \"His brother's father is the only child of my grandfather\". The woman is related to Jadu as\n(A) sister\n(B) aunt daughter\n(D) mother",
-  "options": {},
-  "answer": null,
+  "question": "Introducing Jadu to her husband a woman said, \"His brother's father is the only child of my grandfather\". The woman is related to Jadu as —",
+  "options": {
+   "A": "sister",
+   "B": "aunt",
+   "C": "daughter",
+   "D": "mother"
+  },
+  "answer": "A",
   "answer_text": null,
   "answer_note": null,
-  "answer_source": null,
+  "answer_source": "ai_answer",
   "has_visual": false,
   "text_source": "ocr",
   "page": 7,
@@ -703,11 +708,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete"
+   "reocr"
   ],
-  "images": [
-   "images/Dibrugarh-University-BEd-CET-2019-Paper/q027.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {

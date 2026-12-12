@@ -1489,12 +1489,17 @@
   "paper": "AE-PHE-GS-QP-31-2025",
   "q_no": 52,
   "context": null,
-  "question": "What will be the 20th term in the series 10, 15, 20, 25, ...?\n(A) 110",
-  "options": {},
-  "answer": null,
+  "question": "What will be the 20th term in the series 10, 15, 20, 25, ...?",
+  "options": {
+   "A": "110",
+   "B": "125",
+   "C": "105",
+   "D": "140"
+  },
+  "answer": "C",
   "answer_text": null,
   "answer_note": null,
-  "answer_source": null,
+  "answer_source": "ai_answer",
   "has_visual": false,
   "text_source": "ocr",
   "page": 9,
@@ -1503,11 +1508,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-AE-PHE-2025-AE-PHE-GS-QP-31-2025/q052.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -1606,12 +1609,12 @@
   "paper": "AE-PHE-GS-QP-31-2025",
   "q_no": 56,
   "context": null,
-  "question": "Consider two positions of a die. In the first position, the faces showing the numbers 2, 3 and 4 are adjacent to each other. In the second position, the faces showing the numbers 2, 5 and 1 are adjacent to each other. Which number is on the face opposite to the number 2?\n(A) 1\n(B)3 () 5\n(D) 6\n57. Pointing to a man, Surekha said, \"He is the brother of the mother of my father's son.\" How is the man related to Surekha? ) Father (Brother ) Maternal uncle Cousin\n58. If a person's shadow falls exactly to his North at noon, where is the sun located? Directly to the East Directly to the West ) Directly overhead",
+  "question": "Consider two positions of a die. In the first position, the faces showing the numbers 2, 3 and 4 are adjacent to each other. In the second position, the faces showing the numbers 2, 5 and 1 are adjacent to each other. Which number is on the face opposite to the number 2?",
   "options": {
-   "A": "Directly to the South 59. Which word will come first in an English dictionary from among the following words?",
-   "B": "Minority Minnows Ministry",
-   "C": "Minus",
-   "D": "9 [ P.T.O."
+   "A": "1",
+   "B": "3",
+   "C": "5",
+   "D": "6"
   },
   "answer": "D",
   "answer_text": null,
@@ -1625,11 +1628,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "match_unverified"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-AE-PHE-2025-AE-PHE-GS-QP-31-2025/q056.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {

@@ -1059,12 +1059,12 @@
   "paper": "GradeIV-GS-30-2025",
   "q_no": 37,
   "context": null,
-  "question": "What is the next number in the\nfollowing series?",
+  "question": "What is the next number in the following series?\n12, 11, 13, 12, 14, 13, ___",
   "options": {
-   "A": "12, 11, 13, 12,14, 13, _",
-   "B": "12",
-   "C": "B 15",
-   "D": "16"
+   "A": "12",
+   "B": "15",
+   "C": "16",
+   "D": "13"
   },
   "answer": "B",
   "answer_text": null,
@@ -1078,11 +1078,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "match_unverified"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-Grade-IV-2025-GradeIV-GS-30-2025/q037.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -1437,7 +1435,7 @@
   "paper": "GradeIV-GS-30-2025",
   "q_no": 48,
   "context": null,
-  "question": "0 6 0 I saw _ eagle in the sky.",
+  "question": "I saw ____ eagle in the sky.",
   "options": {
    "A": "a",
    "B": "an",
@@ -1456,11 +1454,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "low_confidence"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-Grade-IV-2025-GradeIV-GS-30-2025/q048.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {

@@ -35,8 +35,13 @@
   "paper": "JE-Civil-Fishery-GS-GE-QP-17-2025",
   "q_no": 2,
   "context": null,
-  "question": "Introducing a man, a woman said, \"He is the only son of my mother's mother.\" How is the woman related to the man?\n(A) Mother (B) Sister ) Aunt Niece",
-  "options": {},
+  "question": "Introducing a man, a woman said, \"He is the only son of my mother's mother.\" How is the woman related to the man?",
+  "options": {
+   "A": "Mother",
+   "B": "Sister",
+   "C": "Aunt",
+   "D": "Niece"
+  },
   "answer": "D",
   "answer_text": null,
   "answer_note": null,
@@ -49,11 +54,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-JE-Fishery-2025-JE-Civil-Fishery-GS-GE-QP-17-2025/q002.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {

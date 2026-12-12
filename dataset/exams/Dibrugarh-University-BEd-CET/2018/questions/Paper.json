@@ -151,12 +151,17 @@
   "paper": "Paper",
   "q_no": 6,
   "context": null,
-  "question": "My friend and I started walking simultaneously towards each other from two places 100m. Apart. After walking 30m, my friend turns left and goes 10m, then he turns right and goes 20m and then turns right again and comes back to the road on which he had started walking. If we walk with the samespeed, what is the distance between us at this point of time?\nA) 50m\n(D) 40m",
-  "options": {},
-  "answer": null,
+  "question": "My friend and I started walking simultaneously towards each other from two places 100m. Apart. After walking 30m, my friend turns left and goes 10m, then he turns right and goes 20m and then turns right again and comes back to the road on which he had started walking. If we walk with the same speed, what is the distance between us at this point of time?",
+  "options": {
+   "A": "50m",
+   "B": "20m",
+   "C": "30m",
+   "D": "40m"
+  },
+  "answer": "B",
   "answer_text": null,
   "answer_note": null,
-  "answer_source": null,
+  "answer_source": "ai_answer",
   "has_visual": false,
   "text_source": "ocr",
   "page": 3,
@@ -165,11 +170,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete"
+   "reocr"
   ],
-  "images": [
-   "images/Dibrugarh-University-BEd-CET-2018-Paper/q006.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {

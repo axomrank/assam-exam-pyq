@@ -2166,11 +2166,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "match_unverified"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-Research-Assistant-Economic-Affairs-2024-GS-CompApp-RA-09-2024/q074.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -2761,8 +2759,13 @@
   "paper": "GS-CompApp-RA-09-2024",
   "q_no": 95,
   "context": null,
-  "question": "What should come in the place of the question mark '?' in the following series? 20, 21, 23, 26, 30, ?\n(A) 32\n(B) 33\n) 34",
-  "options": {},
+  "question": "What should come in the place of the question mark '?' in the following series?\n20, 21, 23, 26, 30, ?",
+  "options": {
+   "A": "32",
+   "B": "33",
+   "C": "34",
+   "D": "35"
+  },
   "answer": "D",
   "answer_text": null,
   "answer_note": null,
@@ -2775,11 +2778,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-Research-Assistant-Economic-Affairs-2024-GS-CompApp-RA-09-2024/q095.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {

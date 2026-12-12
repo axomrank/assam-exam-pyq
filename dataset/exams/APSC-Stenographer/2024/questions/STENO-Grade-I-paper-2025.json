@@ -242,8 +242,13 @@
   "paper": "STENO-Grade-I-paper-2025",
   "q_no": 9,
   "context": null,
-  "question": "The interview did not_— as long as I expected. lest least lests last",
-  "options": {},
+  "question": "The interview did not '_' as long as I expected.",
+  "options": {
+   "A": "lest",
+   "B": "least",
+   "C": "lests",
+   "D": "last"
+  },
   "answer": "D",
   "answer_text": null,
   "answer_note": null,
@@ -256,11 +261,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-Stenographer-2024-STENO-Grade-I-paper-2025/q009.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {

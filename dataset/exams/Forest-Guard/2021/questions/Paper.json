@@ -2673,10 +2673,10 @@
   "paper": "Paper",
   "q_no": 87,
   "context": null,
-  "question": "If PINK is coded as 1691411, then RED will be coded as _. 1691411",
+  "question": "If PINK is coded as 1691411, then RED will be coded as _.",
   "options": {
    "A": "1963",
-   "B": "1854√",
+   "B": "1854",
    "C": "1853",
    "D": "1954"
   },
@@ -2692,11 +2692,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "math"
+   "reocr"
   ],
-  "images": [
-   "images/Forest-Guard-2021-Paper/q087.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -3024,7 +3022,7 @@
   "question": "My brother is __ NCC cadet.",
   "options": {
    "A": "A",
-   "B": "An√",
+   "B": "An",
    "C": "The",
    "D": "None of these"
   },
@@ -3040,12 +3038,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "math"
+   "reocr"
   ],
-  "images": [
-   "images/Forest-Guard-2021-Paper/q098.webp",
-   "images/Forest-Guard-2021-Paper/q098-1.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {

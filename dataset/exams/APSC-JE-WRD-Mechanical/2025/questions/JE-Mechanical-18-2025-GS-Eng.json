@@ -1781,7 +1781,7 @@
   "paper": "JE-Mechanical-18-2025-GS-Eng",
   "q_no": 63,
   "context": null,
-  "question": "Match List-I with List-II and select the correct answer using the codes given below the Lists :\nList-I:\n  a. Banawali\n  b. Ropar\n  c. Alamgirpur\n  d. Dholavira\n  e. Kalibangan\nList-II:\n  1. Punjab\n  2.Uttar Pradesh\n  3. Haryana\n  4.Rajasthan\n  5. Gujarat",
+  "question": "Match List-I with List-II and select the correct answer using the codes given below the Lists :\nList-I:\n  a. Banawali\n  b. Ropar\n  c. Alamgirpur\n  d. Dholavira\n  e. Kalibangan\nList-II:\n  1. Punjab\n  2. Uttar Pradesh\n  3. Haryana\n  4. Rajasthan\n  5. Gujarat",
   "options": {
    "A": "a-3, b-1, c-2, d-5, e-4",
    "B": "a-1, b-3, c-5, d-2, e-4",
@@ -1801,11 +1801,9 @@
   "subtopic": "",
   "match": true,
   "flags": [
-   "low_confidence"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-JE-WRD-Mechanical-2025-JE-Mechanical-18-2025-GS-Eng/q063.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -2690,12 +2688,12 @@
   "paper": "JE-Mechanical-18-2025-GS-Eng",
   "q_no": 94,
   "context": null,
-  "question": "Find the missing number in the\nfollowing sequence :\n2,3, 6,13, 28, ?",
+  "question": "Find the missing number in the following sequence :\n2, 3, 6, 13, 28, ?",
   "options": {
    "A": "49",
    "B": "57",
-   "C": "69",
-   "D": "MEJ/DRW/II/25/9/29-B 20"
+   "C": "59",
+   "D": "69"
   },
   "answer": "C",
   "answer_text": null,
@@ -2709,11 +2707,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "match_unverified"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-JE-WRD-Mechanical-2025-JE-Mechanical-18-2025-GS-Eng/q094.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {

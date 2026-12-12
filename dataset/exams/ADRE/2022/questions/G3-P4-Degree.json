@@ -1520,7 +1520,7 @@
   "paper": "G3-P4-Degree",
   "q_no": 53,
   "context": null,
-  "question": "If 72 96 = 6927, 58 87 = 7885, then 79 86 = ?",
+  "question": "If 72 ■ 96 = 6927, 58 ■ 87 = 7885, then 79 ■ 86 = ?",
   "options": {
    "A": "7689",
    "B": "8976",
@@ -1539,11 +1539,9 @@
   "topic": "Logical & Analytical",
   "subtopic": "Number puzzles",
   "flags": [
-   "math"
+   "reocr"
   ],
-  "images": [
-   "images/ADRE-2022-G3-P4-Degree/q053.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -1553,7 +1551,7 @@
   "paper": "G3-P4-Degree",
   "q_no": 54,
   "context": null,
-  "question": "If ‘ ÷’ means ‘addition’, ‘+’ means ‘subtraction’, ‘–’ means ‘multiplication’ and\n‘×’ means ‘division’, then the value of 18 ÷ 12 × 4 – 5 is",
+  "question": "If '÷' means 'addition', '+' means 'subtraction', '–' means 'multiplication' and '×' means 'division', then the value of 18 ÷ 12 × 4 – 5 is",
   "options": {
    "A": "25",
    "B": "35",
@@ -1572,11 +1570,9 @@
   "topic": "Logical & Analytical",
   "subtopic": "Mathematical operations",
   "flags": [
-   "needs_review"
+   "reocr"
   ],
-  "images": [
-   "images/ADRE-2022-G3-P4-Degree/q054.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -2006,7 +2002,7 @@
   "paper": "G3-P4-Degree",
   "q_no": 69,
   "context": null,
-  "question": "What number should replace the question mark (?) ?\n53\t?",
+  "question": "What number should replace the question mark (?) ?\n |  |  | 14 | \n  | 22 |  |  | \n  |  |  | 34 | \n 41 |  |  |  | \n  |  | 53 |  | ?",
   "options": {
    "A": "14",
    "B": "55",
@@ -2024,10 +2020,10 @@
   "subject": "Reasoning",
   "topic": "Non-Verbal Reasoning",
   "subtopic": "Missing number in figure",
-  "flags": [],
-  "images": [
-   "images/ADRE-2022-G3-P4-Degree/q069.webp"
+  "flags": [
+   "reocr"
   ],
+  "images": [],
   "in_site": true
  },
  {

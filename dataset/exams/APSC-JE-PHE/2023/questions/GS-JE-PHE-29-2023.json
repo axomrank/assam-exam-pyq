@@ -2750,8 +2750,13 @@
   "paper": "GS-JE-PHE-29-2023",
   "q_no": 95,
   "context": null,
-  "question": "In the following question, a number series is given with one term missing. Choose the correct alternative that will continue the same pattern and fill in the blank space : 6, 11, 21, 36, 56, —\n(A) 81\n(B) 51\nC) 91",
-  "options": {},
+  "question": "In the following question, a number series is given with one term missing. Choose the correct alternative that will continue the same pattern and fill in the blank space :\n6, 11, 21, 36, 56, ____",
+  "options": {
+   "A": "81",
+   "B": "51",
+   "C": "91",
+   "D": "42"
+  },
   "answer": "A",
   "answer_text": null,
   "answer_note": null,
@@ -2764,11 +2769,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-JE-PHE-2023-GS-JE-PHE-29-2023/q095.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {

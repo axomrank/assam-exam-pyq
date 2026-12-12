@@ -1357,12 +1357,17 @@
   "paper": "GS",
   "q_no": 49,
   "context": null,
-  "question": "If MINERAL is written as 'QRSTUVW' and SOUND is written as 'ABCSD', then how will READER be written in the same code?\n(A) SBFEFS UTVDTU )TUDVUT\n(D) QDZCDQ Scanned by CamScanner Lh2epp",
-  "options": {},
-  "answer": null,
+  "question": "If MINERAL is written as 'QRSTUVW' and SOUND is written as 'ABCSD', then how will READER be written in the same code?",
+  "options": {
+   "A": "SBFEFS",
+   "B": "UTVDTU",
+   "C": "TUDVUT",
+   "D": "QDZCDQ"
+  },
+  "answer": "B",
   "answer_text": null,
   "answer_note": null,
-  "answer_source": null,
+  "answer_source": "ai_answer",
   "has_visual": false,
   "text_source": "ocr",
   "page": 9,
@@ -1371,12 +1376,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-CCE-Prelims-2018-GS/q049.webp",
-   "images/APSC-CCE-Prelims-2018-GS/q049-1.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -1475,12 +1477,17 @@
   "paper": "GS",
   "q_no": 53,
   "context": null,
-  "question": "If second and fourth Saturdays and all Sundays are holidays in a 30-day month beginning on Saturday, then how many working days are there in that month?\n(A) 20\n(B)21\n(D) 23",
-  "options": {},
-  "answer": null,
+  "question": "If second and fourth Saturdays and all Sundays are holidays in a 30-day month beginning on Saturday, then how many working days are there in that month?",
+  "options": {
+   "A": "20",
+   "B": "21",
+   "C": "22",
+   "D": "23"
+  },
+  "answer": "D",
   "answer_text": null,
   "answer_note": null,
-  "answer_source": null,
+  "answer_source": "ai_answer",
   "has_visual": false,
   "text_source": "ocr",
   "page": 10,
@@ -1489,11 +1496,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-CCE-Prelims-2018-GS/q053.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {

@@ -95,7 +95,7 @@
   "paper": "G3-P4-Degree",
   "q_no": 4,
   "context": null,
-  "question": "What should correctly replace @ in the grid ?\n13 450 30\n21 @ 8\n32 782 23",
+  "question": "What should correctly replace @ in the grid ?\n13 | 450 | 30\n21 | @ | 8\n32 | 782 | 23",
   "options": {
    "A": "196",
    "B": "184",
@@ -114,11 +114,9 @@
   "topic": "Logical & Analytical",
   "subtopic": "Number puzzles",
   "flags": [
-   "needs_review"
+   "reocr"
   ],
-  "images": [
-   "images/ADRE-2024-G3-P4-Degree/q004.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {

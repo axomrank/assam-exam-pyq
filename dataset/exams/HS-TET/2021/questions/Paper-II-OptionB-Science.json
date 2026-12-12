@@ -2052,12 +2052,12 @@
   "paper": "Paper-II-OptionB-Science",
   "q_no": 66,
   "context": null,
-  "question": "Which of the following pairs has same bond order ?",
+  "question": "Which of the following pairs has same bond order?",
   "options": {
-   "A": "N−₂, O²₂−",
-   "B": "N+2, O−2",
-   "C": "N−2, O+2",
-   "D": "O+2, N22−"
+   "A": "N₂⁻, O₂²⁻",
+   "B": "N₂⁺, O₂⁻",
+   "C": "N₂⁻, O₂⁺",
+   "D": "O₂⁺, N₂²⁻"
   },
   "answer": "C",
   "answer_text": null,
@@ -2071,12 +2071,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "symbols",
-   "needs_review"
+   "reocr"
   ],
-  "images": [
-   "images/HS-TET-2021-Paper-II-OptionB-Science/q066.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -2515,11 +2512,11 @@
   "paper": "Paper-II-OptionB-Science",
   "q_no": 81,
   "context": null,
-  "question": "Which of the following pair have same shape ?",
+  "question": "Which of the following pair have same shape?",
   "options": {
-   "A": "XeF₂, IF⁻₂",
-   "B": "NH ₃, BF₃",
-   "C": "CO²₃⁻, SO²₃⁻",
+   "A": "XeF₂, IF₂⁻",
+   "B": "NH₃, BF₃",
+   "C": "CO₃²⁻, SO₃²⁻",
    "D": "PCl₅, ICl₅"
   },
   "answer": "A",
@@ -2534,11 +2531,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "needs_review"
+   "reocr"
   ],
-  "images": [
-   "images/HS-TET-2021-Paper-II-OptionB-Science/q081.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {

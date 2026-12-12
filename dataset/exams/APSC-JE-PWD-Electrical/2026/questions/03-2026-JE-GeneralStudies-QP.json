@@ -2410,8 +2410,13 @@
   "paper": "03-2026-JE-GeneralStudies-QP",
   "q_no": 83,
   "context": null,
-  "question": "Rahul ranks seventh from the top and twenty-sixth from the bottom in a class. How many students are there in the class?\nA) 30",
-  "options": {},
+  "question": "Rahul ranks seventh from the top and twenty-sixth from the bottom in a class. How many students are there in the class?",
+  "options": {
+   "A": "30",
+   "B": "32",
+   "C": "33",
+   "D": "34"
+  },
   "answer": "B",
   "answer_text": null,
   "answer_note": null,
@@ -2424,11 +2429,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-JE-PWD-Electrical-2026-03-2026-JE-GeneralStudies-QP/q083.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -2467,10 +2470,10 @@
   "paper": "03-2026-JE-GeneralStudies-QP",
   "q_no": 85,
   "context": null,
-  "question": "If A=1, B=3C=6, D=10,…, then which letter corresponds to 120?",
+  "question": "If A = 1, B = 3, C = 6, D = 10, .., then which letter corresponds to 120?",
   "options": {
    "A": "N",
-   "B": "",
+   "B": "O",
    "C": "P",
    "D": "Q"
   },
@@ -2486,12 +2489,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete",
-   "math"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-JE-PWD-Electrical-2026-03-2026-JE-GeneralStudies-QP/q085.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {

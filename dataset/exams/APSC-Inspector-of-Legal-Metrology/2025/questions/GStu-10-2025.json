@@ -2674,8 +2674,13 @@
   "paper": "GStu-10-2025",
   "q_no": 93,
   "context": null,
-  "question": "Choose the pair of words in which the words bear the same relationship to each other as the words of the pair Sheep : Mutton. Duck : Roast Hen : Poultry Deer : Venison Lamb : Veal",
-  "options": {},
+  "question": "Choose the pair of words in which the words bear the same relationship to each other as the words of the pair Sheep : Mutton.",
+  "options": {
+   "A": "Duck : Roast",
+   "B": "Hen : Poultry",
+   "C": "Deer : Venison",
+   "D": "Lamb : Veal"
+  },
   "answer": "C",
   "answer_text": null,
   "answer_note": null,
@@ -2688,11 +2693,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-Inspector-of-Legal-Metrology-2025-GStu-10-2025/q093.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {

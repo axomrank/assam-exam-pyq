@@ -3050,7 +3050,7 @@
   "paper": "G4-P1-HSLC",
   "q_no": 104,
   "context": null,
-  "question": "Consider the following steps –\nStep 1 : Add 4.\nStep 2 : Subtract 1.\nStep 3 : If less than 15, jump to step 1 and continue from there ; otherwise\nproceed to step 4.\nStep 4 : Add 3.\nStep 5 : If greater than 18, deduct 2.\nWhat would be the final result if the above steps are followed with the initial\nvalue of 2 ?",
+  "question": "Consider the following steps –\nStep 1 : Add 4.\nStep 2 : Subtract 1.\nStep 3 : If less than 15, jump to step 1 and continue from there ; otherwise proceed to step 4.\nStep 4 : Add 3.\nStep 5 : If greater than 18, deduct 2.\nWhat would be the final result if the above steps are followed with the initial value of 2 ?",
   "options": {
    "A": "11",
    "B": "18",
@@ -3068,10 +3068,10 @@
   "subject": "Reasoning",
   "topic": "Logical & Analytical",
   "subtopic": "Step-based logic",
-  "flags": [],
-  "images": [
-   "images/ADRE-2022-G4-P1-HSLC/q104.webp"
+  "flags": [
+   "reocr"
   ],
+  "images": [],
   "in_site": true
  },
  {
@@ -3574,7 +3574,7 @@
   "paper": "G4-P1-HSLC",
   "q_no": 122,
   "context": null,
-  "question": "If the words Parts and Strap are related in some ways, then which word\nshould be similarly related to Wolf ?",
+  "question": "If the words Parts and Strap are related in some ways, then which word should be similarly related to Wolf ?",
   "options": {
    "A": "Flow",
    "B": "Animal",
@@ -3592,10 +3592,10 @@
   "subject": "Reasoning",
   "topic": "Verbal Reasoning",
   "subtopic": "Word analogy",
-  "flags": [],
-  "images": [
-   "images/ADRE-2022-G4-P1-HSLC/q122.webp"
+  "flags": [
+   "reocr"
   ],
+  "images": [],
   "in_site": true
  },
  {

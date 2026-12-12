@@ -211,12 +211,12 @@
   "paper": "AM-AEGCL-GS-13-2023",
   "q_no": 9,
   "context": null,
-  "question": "19, 37, 61, 91, 127, 169\n(A) 17\n(B) 13 () 11\n(D) 7\n10.12, 32, 72, 152, 632\n(A) 815\n(B) 613",
+  "question": "____, 19, 37, 61, 91, 127, 169",
   "options": {
-   "A": "515",
-   "B": "312",
-   "C": "Direction : In the following questions",
-   "D": "11-16), choose the correct related option."
+   "A": "17",
+   "B": "13",
+   "C": "11",
+   "D": "7"
   },
   "answer": "D",
   "answer_text": null,
@@ -230,11 +230,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "match_unverified"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-AEGCL-Assistant-Manager-2023-AM-AEGCL-GS-13-2023/q009.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -2314,7 +2312,7 @@
   "paper": "AM-AEGCL-GS-13-2023",
   "q_no": 81,
   "context": null,
-  "question": "Cessation",
+  "question": "Direction : In the following questions (80-83), choose the correct word which is opposite in meaning to the word given below.\nCessation",
   "options": {
    "A": "Commencement",
    "B": "Renewal",
@@ -2333,11 +2331,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "question_short"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-AEGCL-Assistant-Manager-2023-AM-AEGCL-GS-13-2023/q081.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {

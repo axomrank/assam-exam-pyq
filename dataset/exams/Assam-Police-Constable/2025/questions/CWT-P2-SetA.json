@@ -1796,7 +1796,7 @@
   "paper": "CWT-P2-SetA",
   "q_no": 61,
   "context": null,
-  "question": "Select the missing number in the given diagrams :\n6\t4\t5\n24\t12\t?\n8\t12 6\t3 7\t2",
+  "question": "Select the missing number in the given diagrams :\nTriangle 1: top 6, bottom-left 8, bottom-right 12, centre 24\nTriangle 2: top 4, bottom-left 6, bottom-right 3, centre 12\nTriangle 3: top 5, bottom-left 7, bottom-right 2, centre ?",
   "options": {
    "A": "18",
    "B": "46",
@@ -1815,11 +1815,9 @@
   "topic": "Non-Verbal Reasoning",
   "subtopic": "Missing number diagrams",
   "flags": [
-   "layout"
+   "reocr"
   ],
-  "images": [
-   "images/Assam-Police-Constable-2025-CWT-P2-SetA/q061.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -1829,10 +1827,10 @@
   "paper": "CWT-P2-SetA",
   "q_no": 62,
   "context": null,
-  "question": "If 2× 3×4 = 432, 5× 6× 7 = 765, 7× 8× 9 = 987, then 2× 5× 7 = ?",
+  "question": "If 2 × 3 × 4 = 432, 5 × 6 × 7 = 765, 7 × 8 × 9 = 987, then 2 × 5 × 7 = ?",
   "options": {
-   "A": "572 CWT–2025/P–II/302-A",
-   "B": "752 26",
+   "A": "572",
+   "B": "752",
    "C": "725",
    "D": "257"
   },
@@ -1848,12 +1846,9 @@
   "topic": "Verbal Reasoning",
   "subtopic": "Number coding",
   "flags": [
-   "math",
-   "needs_review"
+   "reocr"
   ],
-  "images": [
-   "images/Assam-Police-Constable-2025-CWT-P2-SetA/q062.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -1863,12 +1858,12 @@
   "paper": "CWT-P2-SetA",
   "q_no": 63,
   "context": null,
-  "question": "Fill in the blank :\nC E G I\n,,,, _____\n6 10 14 18\nP\tK\tK\tK",
+  "question": "Fill in the blank :\nC/6, E/10, G/14, I/18, ____",
   "options": {
-   "A": "22",
-   "B": "20",
-   "C": "21",
-   "D": "22"
+   "A": "P/22",
+   "B": "K/20",
+   "C": "K/21",
+   "D": "K/22"
   },
   "answer": "D",
   "answer_text": null,
@@ -1882,11 +1877,9 @@
   "topic": "Verbal Reasoning",
   "subtopic": "Alphanumeric series",
   "flags": [
-   "options_repeat"
+   "reocr"
   ],
-  "images": [
-   "images/Assam-Police-Constable-2025-CWT-P2-SetA/q063.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -1983,7 +1976,7 @@
   "paper": "CWT-P2-SetA",
   "q_no": 67,
   "context": null,
-  "question": "Select the correct mathematical signs to balance the given expression :\n6∗ 4 ∗ 9∗15",
+  "question": "Select the correct mathematical signs to balance the given expression :\n6 * 4 * 9 * 15",
   "options": {
    "A": "−, ×, =",
    "B": "×, −, =",
@@ -2002,13 +1995,9 @@
   "topic": "Verbal Reasoning",
   "subtopic": "Mathematical operators",
   "flags": [
-   "symbols",
-   "math",
-   "needs_review"
+   "reocr"
   ],
-  "images": [
-   "images/Assam-Police-Constable-2025-CWT-P2-SetA/q067.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -2018,7 +2007,7 @@
   "paper": "CWT-P2-SetA",
   "q_no": 68,
   "context": null,
-  "question": "Select the missing number in the given diagram :\n? 14\n5 10\n7 9",
+  "question": "Select the missing number in the given diagram :\nCircle divided into six sectors: top-left ?, top-right 14, left 5, right 10, bottom-left 7, bottom-right 9",
   "options": {
    "A": "2",
    "B": "11",
@@ -2037,12 +2026,9 @@
   "topic": "Non-Verbal Reasoning",
   "subtopic": "Missing number diagrams",
   "flags": [
-   "layout",
-   "needs_review"
+   "reocr"
   ],
-  "images": [
-   "images/Assam-Police-Constable-2025-CWT-P2-SetA/q068.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -2207,7 +2193,7 @@
   "paper": "CWT-P2-SetA",
   "q_no": 74,
   "context": null,
-  "question": "Select the missing number in the given diagrams :\n225\t49\t121\n8 7\t3 4\t6 ?",
+  "question": "Select the missing number in the given diagrams :\nTriangle 1: top 225, bottom-left 8, bottom-right 7\nTriangle 2: top 49, bottom-left 3, bottom-right 4\nTriangle 3: top 121, bottom-left 6, bottom-right ?",
   "options": {
    "A": "4",
    "B": "21",
@@ -2226,11 +2212,9 @@
   "topic": "Non-Verbal Reasoning",
   "subtopic": "Missing number diagrams",
   "flags": [
-   "layout"
+   "reocr"
   ],
-  "images": [
-   "images/Assam-Police-Constable-2025-CWT-P2-SetA/q074.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -2364,7 +2348,7 @@
   "paper": "CWT-P2-SetA",
   "q_no": 79,
   "context": null,
-  "question": "Select the missing number in the given diagrams :\n20\t24\t32\n9 121\t11 169\t17 ?",
+  "question": "Select the missing number in the given diagrams :\nCircle 1: top 20, bottom-left 9, bottom-right 121\nCircle 2: top 24, bottom-left 11, bottom-right 169\nCircle 3: top 32, bottom-left 17, bottom-right ?",
   "options": {
    "A": "125",
    "B": "175",
@@ -2383,11 +2367,9 @@
   "topic": "Non-Verbal Reasoning",
   "subtopic": "Missing number diagrams",
   "flags": [
-   "layout"
+   "reocr"
   ],
-  "images": [
-   "images/Assam-Police-Constable-2025-CWT-P2-SetA/q079.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {

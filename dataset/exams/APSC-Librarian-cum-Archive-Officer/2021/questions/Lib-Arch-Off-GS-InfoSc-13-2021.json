@@ -2240,7 +2240,7 @@
   "paper": "Lib-Arch-Off-GS-InfoSc-13-2021",
   "q_no": 77,
   "context": null,
-  "question": "Match List--I with List-II and select the correct answer using the codes given below the Lists :\nList-I:\n  a. E-Pathshala\n  b. SWAYAM\n  c. SWAYAM PRABHA\n  d. NROER\nList-II:\n  1. Class 1-12\n  2. Class 9-PG\n  3. ClaSs 1-12\n  4. Class 9-PG\nCodes :",
+  "question": "Match List-I with List-II and select the correct answer using the codes given below the Lists :\nList-I:\n  a. E-Pathshala\n  b. SWAYAM\n  c. SWAYAM PRABHA\n  d. NROER\nList-II:\n  1. Class 1-12\n  2. Class 9-PG\n  3. Class 1-12\n  4. Class 9-PG",
   "options": {
    "A": "a-1, b-2, c-3, d-4",
    "B": "a-2, b-1, c-4, d-3",
@@ -2260,11 +2260,9 @@
   "subtopic": "",
   "match": true,
   "flags": [
-   "match_unverified"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-Librarian-cum-Archive-Officer-2021-Lib-Arch-Off-GS-InfoSc-13-2021/q077.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {

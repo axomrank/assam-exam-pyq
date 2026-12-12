@@ -516,12 +516,12 @@
   "paper": "GS-II",
   "q_no": 18,
   "context": null,
-  "question": "Consider the following sequence of combinations of three alphabets : LPP, MOO, NNN, OMM The combination of three alphabets that will come after OMM is\n(A) PPP BPXX PLL (DPQQ B, C, D, E and F. There are two married couples in the family. Now, consider the following statements in respect of the family.:\n1. F is the daughter of E, who is a policewoman by profession.\n2. B is the wife of A.\n3. D is the daughterofA.\n(i) C is the husbandofE.\n(ii) C is the son of A.\nSelect the correct answer using the codes given below.\n(A) Only (i)\n(Only (ii)",
+  "question": "Consider the following sequence of combinations of three alphabets :\nLPP, MOO, NNN, OMM\nThe combination of three alphabets that will come after OMM is",
   "options": {
-   "A": "Both (i) and (ii)",
-   "B": "Neither (i) nor (ii)",
-   "C": "BBDC-II-22/96-D 9 [ P.T.O.",
-   "D": "Goe Play"
+   "A": "PPP",
+   "B": "PXX",
+   "C": "PLL",
+   "D": "PQQ"
   },
   "answer": "C",
   "answer_text": null,
@@ -535,12 +535,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "match_unverified"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-CCE-Prelims-2022-GS-II/q018.webp",
-   "images/APSC-CCE-Prelims-2022-GS-II/q018-1.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -953,8 +950,13 @@
   "paper": "GS-II",
   "q_no": 34,
   "context": null,
-  "question": "If the code for CAT is 05-03-22, then the code for DOG will be )07-12-22 06-17-09 11-07-22 (D06-11-09\nBBDC-II-22/96-D 17 [P.T.O. Lh2eppV",
-  "options": {},
+  "question": "If the code for CAT is 05-03-22, then the code for DOG will be",
+  "options": {
+   "A": "07-12-22",
+   "B": "06-17-09",
+   "C": "11-07-22",
+   "D": "06-11-09"
+  },
   "answer": "B",
   "answer_text": null,
   "answer_note": null,
@@ -967,13 +969,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete",
-   "math"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-CCE-Prelims-2022-GS-II/q034.webp",
-   "images/APSC-CCE-Prelims-2022-GS-II/q034-1.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -1041,8 +1039,13 @@
   "paper": "GS-II",
   "q_no": 37,
   "context": null,
-  "question": "In the given list below, identify the word which is different from the rest : inflexible, stubborn, obstinate, acquiescent, rigid, dogged\n(A) acquiescent\n( obstinate () rigid —",
-  "options": {},
+  "question": "In the given list below, identify the word which is different from the rest :\ninflexible, stubborn, obstinate, acquiescent, rigid, dogged",
+  "options": {
+   "A": "acquiescent",
+   "B": "obstinate",
+   "C": "dogged",
+   "D": "rigid"
+  },
   "answer": "A",
   "answer_text": null,
   "answer_note": null,
@@ -1055,11 +1058,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-CCE-Prelims-2022-GS-II/q037.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -1069,12 +1070,12 @@
   "paper": "GS-II",
   "q_no": 38,
   "context": null,
-  "question": "If Cycle pairs with Velodrome, then Boxing will pair with\n(A) Arena\nRing",
+  "question": "If Cycle pairs with Velodrome, then Boxing will pair with",
   "options": {
-   "A": "Court",
-   "B": "Pitch",
-   "C": "BBDC-II-22/96-D 18 D888",
-   "D": "Gooe Play"
+   "A": "Arena",
+   "B": "Ring",
+   "C": "Court",
+   "D": "Pitch"
   },
   "answer": "B",
   "answer_text": null,
@@ -1088,12 +1089,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "low_confidence"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-CCE-Prelims-2022-GS-II/q038.webp",
-   "images/APSC-CCE-Prelims-2022-GS-II/q038-1.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -1767,12 +1765,12 @@
   "paper": "GS-II",
   "q_no": 62,
   "context": null,
-  "question": "In a row of 40 students, Saurav is 24th from the left end and Sachin is 26th from\n(A) 10\n(B) 9",
+  "question": "In a row of 40 students, Saurav is 24th from the left end and Sachin is 26th from the right end. How many students are there between Saurav and Sachin?",
   "options": {
-   "A": "8",
-   "B": "None of the above",
-   "C": "BBDC-II-22/96-D 25 [ P.T.O.",
-   "D": "Googe Play"
+   "A": "10",
+   "B": "9",
+   "C": "8",
+   "D": "None of the above"
   },
   "answer": "B",
   "answer_text": null,
@@ -1786,12 +1784,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "match_unverified"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-CCE-Prelims-2022-GS-II/q062.webp",
-   "images/APSC-CCE-Prelims-2022-GS-II/q062-1.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -1921,12 +1916,12 @@
   "paper": "GS-II",
   "q_no": 67,
   "context": null,
-  "question": "Identify the incorrect statement/statements from the following :\n(i) The word 'emoji' has its roots in the English word 'emotion'.\n(ii) The word 'emoji' is a blend of two Japanese words for picture and letter.\n(iii) Shigetaka Kurita is considered to be the founding father of today's emojis.\n(iv) Steve Wozniak, one of the founders of Apple, is considered to be the founding father of today's emojis.\nSelect the correct answer using the codes given below.",
+  "question": "Identify the incorrect statement/statements from the following :\n  (i) The word 'emoji' has its roots in the English word 'emotion'.\n  (ii) The word 'emoji' is a blend of two Japanese words for picture and letter.\n  (iii) Shigetaka Kurita is considered to be the founding father of today's emojis.\n  (iv) Steve Wozniak, one of the founders of Apple, is considered to be the founding father of today's emojis.\nSelect the correct answer using the codes given below.",
   "options": {
    "A": "Only (i)",
    "B": "Only (i) and (iv)",
    "C": "Only (iii)",
-   "D": "o(D)Only (i) and (iv)"
+   "D": "Only (ii) and (iv)"
   },
   "answer": "B",
   "answer_text": null,
@@ -1939,10 +1934,10 @@
   "subject": "",
   "topic": "",
   "subtopic": "",
-  "flags": [],
-  "images": [
-   "images/APSC-CCE-Prelims-2022-GS-II/q067.webp"
+  "flags": [
+   "reocr"
   ],
+  "images": [],
   "in_site": true
  },
  {
@@ -1981,12 +1976,12 @@
   "paper": "GS-II",
   "q_no": 69,
   "context": null,
-  "question": "The capacity to sense other people's emotion, together withthe capacity to imagine what someone else might be feeling, is called\nsympathy\n(B) understanding",
+  "question": "The capacity to sense other people's emotion, together with the capacity to imagine what someone else might be feeling, is called",
   "options": {
-   "A": "empathy",
-   "B": "caring",
-   "C": "BBDC-II-22/96-D 27 [P.T.O.",
-   "D": "Gooe Play"
+   "A": "sympathy",
+   "B": "understanding",
+   "C": "empathy",
+   "D": "caring"
   },
   "answer": "C",
   "answer_text": null,
@@ -2000,12 +1995,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "match_unverified"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-CCE-Prelims-2022-GS-II/q069.webp",
-   "images/APSC-CCE-Prelims-2022-GS-II/q069-1.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -2091,10 +2083,10 @@
   "subject": "",
   "topic": "",
   "subtopic": "",
-  "flags": [],
-  "images": [
-   "images/APSC-CCE-Prelims-2022-GS-II/q072.webp"
+  "flags": [
+   "reocr"
   ],
+  "images": [],
   "in_site": true
  },
  {
@@ -2193,12 +2185,12 @@
   "paper": "GS-II",
   "q_no": 76,
   "context": null,
-  "question": "Identify the correct statement/statements from the following :\n(i) Disfluencies are interruptions in the smooth flow of speech.nsbus\n(ii) Prolonged sound like 'Soooooo cute' is an example of disfluencies. atest\n(ii) Pausing silently during a speech is anexample of disfluencies.",
+  "question": "Identify the correct statement/statements from the following :\n  (i) Disfluencies are interruptions in the smooth flow of speech.\n  (ii) Prolonged sound like 'Sooooo cute' is an example of disfluencies.\n  (iii) Pausing silently during a speech is an example of disfluencies.\n  (iv) Repeating words during a speech is an example of disfluencies.\nSelect the correct answer using the codes given below.",
   "options": {
-   "A": "iv) Repeating words during a speech is an example of disfluencies. I jesT. (8) Select the correct answer using the codes given below. Leaf IlI (0)",
-   "B": "Only (i)",
-   "C": "Only (i) and (ii) VI JesT (0)",
-   "D": "Only (i), (ii) and (iii) .08"
+   "A": "Only (i)",
+   "B": "Only (i) and (ii)",
+   "C": "Only (i), (ii) and (iii)",
+   "D": "(i), (ii), (iii) and (iv)"
   },
   "answer": "D",
   "answer_text": null,
@@ -2212,11 +2204,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "match_unverified"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-CCE-Prelims-2022-GS-II/q076.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {

@@ -2435,7 +2435,7 @@
   "paper": "JE-PHE-GS-QP-27-2025",
   "q_no": 84,
   "context": null,
-  "question": "Introducing a man, Mukul said, \"His\nwife is the only daughter of my wife\".\nHow is Mukul related to the man?",
+  "question": "Introducing a man, Mukul said, \"His wife is the only daughter of my wife\". How is Mukul related to the man?",
   "options": {
    "A": "Father",
    "B": "Grandfather",
@@ -2454,11 +2454,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "match_unverified"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-JE-PHE-2025-JE-PHE-GS-QP-27-2025/q084.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -2903,10 +2901,10 @@
   "context": null,
   "question": "A is the father of B and C. B is the son of A but C is not the son of A. What is C's relation with A?",
   "options": {
-   "A": "Son",
-   "B": "Niece Nephew",
-   "C": "EJ/EPH/SG/I/25/12/44-A 15 [ P.T.O.",
-   "D": "EJ/EPH/SG/I/25/12/44-A 16 26T-2550×4"
+   "A": "Daughter",
+   "B": "Son",
+   "C": "Niece",
+   "D": "Nephew"
   },
   "answer": "A",
   "answer_text": null,
@@ -2920,13 +2918,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "match_unverified"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-JE-PHE-2025-JE-PHE-GS-QP-27-2025/q100.webp",
-   "images/APSC-JE-PHE-2025-JE-PHE-GS-QP-27-2025/q100-1.webp",
-   "images/APSC-JE-PHE-2025-JE-PHE-GS-QP-27-2025/q100-2.webp"
-  ],
+  "images": [],
   "in_site": true
  }
 ]

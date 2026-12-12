@@ -124,8 +124,13 @@
   "paper": "Home-Guards-Paper-I-QP-02-2026",
   "q_no": 5,
   "context": null,
-  "question": "Six people are seated around a circular table. P is opposite to Q. R is to the immediate of P. S is between Q and T. U is to the immediate of Q. Who is sitting opposite to R? S (∀)\n(B) () U\n(D) Cannot be determined",
-  "options": {},
+  "question": "Six people are seated around a circular table. P is opposite to Q. R is to the immediate of P. S is between Q and T. U is to the immediate of Q. Who is sitting opposite to R?",
+  "options": {
+   "A": "S",
+   "B": "T",
+   "C": "U",
+   "D": "Cannot be determined"
+  },
   "answer": "A",
   "answer_text": null,
   "answer_note": null,
@@ -138,12 +143,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete",
-   "symbols"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-Home-Guards-Class-I-2026-Home-Guards-Paper-I-QP-02-2026/q005.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {

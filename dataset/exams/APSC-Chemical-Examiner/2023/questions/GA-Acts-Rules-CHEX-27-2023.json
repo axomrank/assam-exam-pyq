@@ -996,9 +996,9 @@
   "paper": "GA-Acts-Rules-CHEX-27-2023",
   "q_no": 35,
   "context": null,
-  "question": "Which of the following statements are correct? I. Sweden became a member of NATO in the year 2024. II. Finland became a member of NATO in the year 2023. III. Ukraine is a member of NATO from 2022. IV. People's Republic of China is a member of NATO since 1949.",
+  "question": "Which of the following statements are correct?\nI. Sweden became a member of NATO in the year 2024.\nII. Finland became a member of NATO in the year 2023.\nIII. Ukraine is a member of NATO from 2022.\nIV. People's Republic of China is a member of NATO since 1949.\nSelect the correct option from the codes given below.",
   "options": {
-   "A": "Select the correct option from the codes given below. ⅡI pue I (∀)",
+   "A": "I and II",
    "B": "I, II and III",
    "C": "II, III and IV",
    "D": "All of the above"
@@ -1015,12 +1015,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "symbols",
-   "match_unverified"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-Chemical-Examiner-2023-GA-Acts-Rules-CHEX-27-2023/q035.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -1059,8 +1056,13 @@
   "paper": "GA-Acts-Rules-CHEX-27-2023",
   "q_no": 37,
   "context": null,
-  "question": "The Houthis, the armed political and religious group, operates from\n(A) Iran Syria Yemen (D) Qatar",
-  "options": {},
+  "question": "The Houthis, the armed political and religious group, operates from",
+  "options": {
+   "A": "Iran",
+   "B": "Syria",
+   "C": "Yemen",
+   "D": "Qatar"
+  },
   "answer": "C",
   "answer_text": null,
   "answer_note": null,
@@ -1073,11 +1075,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-Chemical-Examiner-2023-GA-Acts-Rules-CHEX-27-2023/q037.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {

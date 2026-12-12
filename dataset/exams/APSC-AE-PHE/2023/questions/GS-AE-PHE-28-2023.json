@@ -2824,11 +2824,11 @@
   "paper": "GS-AE-PHE-28-2023",
   "q_no": 96,
   "context": null,
-  "question": "Which of the following statements is/are correct? Vasudhaiva Kutumbakam is a philosophy that inculcates an understanding that the whole world is one family. II. The concept of Vasudhaiva Kutumbakam originates from Panchatantra, a collection of Sanskrit fables in prose and verses.",
+  "question": "Which of the following statements is/are correct?\nI. Vasudhaiva Kutumbakam is a philosophy that inculcates an understanding that the whole world is one family.\nII. The concept of Vasudhaiva Kutumbakam originates from Panchatantra, a collection of Sanskrit fables in prose and verses.",
   "options": {
-   "A": "Select the correct answer using the codes given below.",
-   "B": "I only",
-   "C": "II only Both I and II",
+   "A": "I only",
+   "B": "II only",
+   "C": "Both I and II",
    "D": "Neither I nor II"
   },
   "answer": "A",
@@ -2843,11 +2843,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "match_unverified"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-AE-PHE-2023-GS-AE-PHE-28-2023/q096.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {

@@ -1977,7 +1977,7 @@
   "paper": "Paper-II",
   "q_no": 68,
   "context": null,
-  "question": "If 9 is placed in the left side of a 5-digit number abcde, a 6-digit number is formed\n(i.e., 9abcde) which is 4 times the six-digit number where 9 is placed in the right side of\nthe original 5-digit number abcde (i.e., abcde9). The value of a +b +c +d +e is",
+  "question": "If 9 is placed in the left side of a 5-digit number abcde, a 6-digit number is formed (i.e., 9abcde) which is 4 times the six-digit number where 9 is placed in the right side of the original 5-digit number abcde (i.e., abcde9). The value of a + b + c + d + e is",
   "options": {
    "A": "18",
    "B": "12",
@@ -1995,10 +1995,10 @@
   "subject": "",
   "topic": "",
   "subtopic": "",
-  "flags": [],
-  "images": [
-   "images/TET-cum-Recruitment-2025-Paper-II/q068.webp"
+  "flags": [
+   "reocr"
   ],
+  "images": [],
   "in_site": true
  },
  {

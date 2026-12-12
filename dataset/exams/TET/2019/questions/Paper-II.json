@@ -2191,12 +2191,12 @@
   "paper": "Paper-II",
   "q_no": 74,
   "context": null,
-  "question": "Let C = A + B\n→\t→\t→ → → →",
+  "question": "Let C⃗ = A⃗ + B⃗",
   "options": {
-   "A": "C is always greater than A",
-   "B": "It is possible to have C < A and C < B",
-   "C": "C is always equal to A+B",
-   "D": "C is never equal to A+B"
+   "A": "|C⃗| is always greater than |A⃗|",
+   "B": "It is possible to have |C⃗| < |A⃗| and |C⃗| < |B⃗|",
+   "C": "C⃗ is always equal to A⃗ + B⃗",
+   "D": "C⃗ is never equal to A⃗ + B⃗"
   },
   "answer": "B",
   "answer_text": null,
@@ -2210,11 +2210,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "math"
+   "reocr"
   ],
-  "images": [
-   "images/TET-2019-Paper-II/q074.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {

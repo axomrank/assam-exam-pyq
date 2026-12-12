@@ -122,12 +122,17 @@
   "paper": "Paper",
   "q_no": 5,
   "context": null,
-  "question": "Which of the following should be used when you want to add a slide to an existing presentation? aFile, add a new slide File Open\n(b) Insert, New slide , : File, New.",
-  "options": {},
-  "answer": null,
+  "question": "Which of the following should be used when you want to add a slide to an existing presentation?",
+  "options": {
+   "A": "File, add a new slide",
+   "B": "Insert, New slide",
+   "C": "File Open",
+   "D": "File, New"
+  },
+  "answer": "B",
   "answer_text": null,
   "answer_note": null,
-  "answer_source": null,
+  "answer_source": "ai_answer",
   "has_visual": false,
   "text_source": "ocr",
   "page": 3,
@@ -136,11 +141,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete"
+   "reocr"
   ],
-  "images": [
-   "images/Secretariat-JAA-2018-Paper/q005.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -243,12 +246,17 @@
   "paper": "Paper",
   "q_no": 9,
   "context": null,
-  "question": "What are symbols used to identify items in a list? aIcons c) Bullets\n(b) Markers : Graphics",
-  "options": {},
-  "answer": null,
+  "question": "What are symbols used to identify items in a list?",
+  "options": {
+   "A": "Icons",
+   "B": "Markers",
+   "C": "Bullets",
+   "D": "Graphics"
+  },
+  "answer": "C",
   "answer_text": null,
   "answer_note": null,
-  "answer_source": null,
+  "answer_source": "ai_answer",
   "has_visual": true,
   "text_source": "ocr",
   "page": 3,
@@ -257,11 +265,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete"
+   "reocr"
   ],
-  "images": [
-   "images/Secretariat-JAA-2018-Paper/q009.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -727,12 +733,17 @@
   "paper": "Paper",
   "q_no": 27,
   "context": null,
-  "question": "A graphical user interface displays\na)Graphics\n(b) Text",
-  "options": {},
-  "answer": null,
+  "question": "A graphical user interface displays",
+  "options": {
+   "A": "Graphics",
+   "B": "Text",
+   "C": "Both a and b",
+   "D": "Neither a nor b"
+  },
+  "answer": "C",
   "answer_text": null,
   "answer_note": null,
-  "answer_source": null,
+  "answer_source": "ai_answer",
   "has_visual": true,
   "text_source": "ocr",
   "page": 5,
@@ -741,11 +752,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete"
+   "reocr"
   ],
-  "images": [
-   "images/Secretariat-JAA-2018-Paper/q027.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -1206,12 +1215,17 @@
   "paper": "Paper",
   "q_no": 46,
   "context": null,
-  "question": "ASCII stands for :\na)American standard code for information Interchange\n(b) Automatic standard code for instruction interchange\n(c) American standard code for information Intercode\n(d) American standard code for instruction Interchange",
-  "options": {},
-  "answer": null,
+  "question": "ASCII stands for :",
+  "options": {
+   "A": "American standard code for information Interchange",
+   "B": "Automatic standard code for instruction interchange",
+   "C": "American standard code for information Intercode",
+   "D": "American standard code for instruction Interchange"
+  },
+  "answer": "A",
   "answer_text": null,
   "answer_note": null,
-  "answer_source": null,
+  "answer_source": "ai_answer",
   "has_visual": false,
   "text_source": "ocr",
   "page": 6,
@@ -1220,11 +1234,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete"
+   "reocr"
   ],
-  "images": [
-   "images/Secretariat-JAA-2018-Paper/q046.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -1234,12 +1246,17 @@
   "paper": "Paper",
   "q_no": 47,
   "context": null,
-  "question": "A program is a set of instructions\n(b) set of instructions written in sequence",
-  "options": {},
-  "answer": null,
+  "question": "A program is a",
+  "options": {
+   "A": "set of instructions",
+   "B": "set of instructions written in sequence",
+   "C": "set of commands",
+   "D": "All of these"
+  },
+  "answer": "D",
   "answer_text": null,
   "answer_note": null,
-  "answer_source": null,
+  "answer_source": "ai_answer",
   "has_visual": false,
   "text_source": "ocr",
   "page": 6,
@@ -1248,11 +1265,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete"
+   "reocr"
   ],
-  "images": [
-   "images/Secretariat-JAA-2018-Paper/q047.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -1682,12 +1697,17 @@
   "paper": "Paper",
   "q_no": 65,
   "context": null,
-  "question": "This mechanic is the most skilled of all other mechanics in the town and is a much sought after man. a b c. d",
-  "options": {},
-  "answer": null,
+  "question": "Direction: In each of the following sentences certain parts have been underlined and marked a, b, c, d. One of the underlined parts may contain an error. Mark that part as your answer.\nThis mechanic is the most skilled of all other mechanics in the town and is a much sought after man.",
+  "options": {
+   "A": "is the most",
+   "B": "of all other mechanics",
+   "C": "and is",
+   "D": "sought after"
+  },
+  "answer": "B",
   "answer_text": null,
   "answer_note": null,
-  "answer_source": null,
+  "answer_source": "ai_answer",
   "has_visual": false,
   "text_source": "ocr",
   "page": 8,
@@ -1696,11 +1716,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete"
+   "reocr"
   ],
-  "images": [
-   "images/Secretariat-JAA-2018-Paper/q065.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -1738,12 +1756,17 @@
   "paper": "Paper",
   "q_no": 67,
   "context": null,
-  "question": "When I along with some others went to meet the officer the peon prevented us to enter his office a b c d",
-  "options": {},
-  "answer": null,
+  "question": "Direction: In each of the following sentences certain parts have been underlined and marked a, b, c, d. One of the underlined parts may contain an error. Mark that part as your answer.\nWhen I along with some others went to meet the officer the peon prevented us to enter his office",
+  "options": {
+   "A": "I along with some others",
+   "B": "meet the officer",
+   "C": "prevented",
+   "D": "to enter his office"
+  },
+  "answer": "D",
   "answer_text": null,
   "answer_note": null,
-  "answer_source": null,
+  "answer_source": "ai_answer",
   "has_visual": false,
   "text_source": "ocr",
   "page": 8,
@@ -1752,11 +1775,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete"
+   "reocr"
   ],
-  "images": [
-   "images/Secretariat-JAA-2018-Paper/q067.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -2968,7 +2989,7 @@
   "context": null,
   "question": "If water in a lake were to behave like other liquids, then in extremely cold weather it would freeze",
   "options": {
-   "A": "first on the surface, bottom and sides and then in the interior-",
+   "A": "first on the surface, bottom and sides and then in the interior",
    "B": "from top to bottom",
    "C": "simultaneously throughout the depth",
    "D": "from bottom to top"
@@ -2985,11 +3006,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "match_unverified"
+   "reocr"
   ],
-  "images": [
-   "images/Secretariat-JAA-2018-Paper/q122.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -3117,12 +3136,17 @@
   "paper": "Paper",
   "q_no": 128,
   "context": null,
-  "question": "The age of the earth can be estimated by Atomic clock\n(b) Uranium dating",
-  "options": {},
-  "answer": null,
+  "question": "The age of the earth can be estimated by",
+  "options": {
+   "A": "Atomic clock",
+   "B": "Uranium dating",
+   "C": "Carbon dating",
+   "D": "None of the above"
+  },
+  "answer": "B",
   "answer_text": null,
   "answer_note": null,
-  "answer_source": null,
+  "answer_source": "ai_answer",
   "has_visual": false,
   "text_source": "ocr",
   "page": 13,
@@ -3131,11 +3155,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete"
+   "reocr"
   ],
-  "images": [
-   "images/Secretariat-JAA-2018-Paper/q128.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -4293,12 +4315,17 @@
   "paper": "Paper",
   "q_no": 183,
   "context": null,
-  "question": "Find the missing number of 8, 7, 11, 12, 14, 17, 17, 22, (..). ) 23 20 d) 27 Out ofsnts and els, h r nts and els cn e ? (b) 24",
-  "options": {},
-  "answer": null,
+  "question": "Find the missing number of 8, 7, 11, 12, 14, 17, 17, 22, (....).",
+  "options": {
+   "A": "20",
+   "B": "24",
+   "C": "23",
+   "D": "27"
+  },
+  "answer": "A",
   "answer_text": null,
   "answer_note": null,
-  "answer_source": null,
+  "answer_source": "ai_answer",
   "has_visual": false,
   "text_source": "ocr",
   "page": 18,
@@ -4307,11 +4334,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete"
+   "reocr"
   ],
-  "images": [
-   "images/Secretariat-JAA-2018-Paper/q183.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -4965,8 +4990,13 @@
   "paper": "Paper",
   "q_no": 213,
   "context": null,
-  "question": "I was toldthat I was right to hold that opinion. a b C p",
-  "options": {},
+  "question": "Direction: Certain parts of the following sentences have been underlined and marked a, b, c, d. One of the parts may contain an error. Select the part containing the grammatical error.\nI was told that I was right to hold that opinion.",
+  "options": {
+   "A": "I was told",
+   "B": "that",
+   "C": "right to hold",
+   "D": "that opinion"
+  },
   "answer": null,
   "answer_text": null,
   "answer_note": null,
@@ -4979,11 +5009,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete"
+   "reocr"
   ],
-  "images": [
-   "images/Secretariat-JAA-2018-Paper/q213.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -4993,12 +5021,17 @@
   "paper": "Paper",
   "q_no": 214,
   "context": null,
-  "question": "Before you enter the temple you should take out your shoes. a b C",
-  "options": {},
-  "answer": null,
+  "question": "Direction: Certain parts of the following sentences have been underlined and marked a, b, c, d. One of the parts may contain an error. Select the part containing the grammatical error.\nBefore you enter the temple you should take out your shoes.",
+  "options": {
+   "A": "Before you",
+   "B": "enter the temple",
+   "C": "should take out",
+   "D": "your shoes"
+  },
+  "answer": "C",
   "answer_text": null,
   "answer_note": null,
-  "answer_source": null,
+  "answer_source": "ai_answer",
   "has_visual": false,
   "text_source": "ocr",
   "page": 25,
@@ -5007,11 +5040,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete"
+   "reocr"
   ],
-  "images": [
-   "images/Secretariat-JAA-2018-Paper/q214.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -5340,12 +5371,17 @@
   "paper": "Paper",
   "q_no": 227,
   "context": null,
-  "question": "(a) in (b) from",
-  "options": {},
-  "answer": null,
+  "question": "Direction: In the following paragraph in some of the sentences there are numbered blanks. For each numbered blank fillers are suggested in the answer choices. Pick up the correct filler for each blank.\nIt seems to be an accepted belief that if people only had plenty of money, they would be happy and useful and would get more out of life. As a rule, there is more genuine satisfaction (221) and more is obtained from life in the (222) cottages of the poor man than in the (223) of the rich. I always pity the sons and daughters of the rich men who are attended (224) servants and have governesses at a later age; at the same time I am glad to think that they do not know (225) they have missed. It is, because I know how sweet and happy and pure the home of honest (226) is, how free (227) perplexing care and from social envies and jealousies, how loving and united, its members are in the common interest of supporting the family, that I (228) with the rich man's boy and (229) the poor man's son. It is for these reasons that, from the (230) of the poor so many strong, eminent and self-reliant men have always sprung and always must spring.",
+  "options": {
+   "A": "in",
+   "B": "from",
+   "C": "for",
+   "D": "of"
+  },
+  "answer": "B",
   "answer_text": null,
   "answer_note": null,
-  "answer_source": null,
+  "answer_source": "ai_answer",
   "has_visual": false,
   "text_source": "ocr",
   "page": 26,
@@ -5354,11 +5390,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete"
+   "reocr"
   ],
-  "images": [
-   "images/Secretariat-JAA-2018-Paper/q227.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -5667,12 +5701,17 @@
   "paper": "Paper",
   "q_no": 238,
   "context": null,
-  "question": "(a) censorious/critical\n(b) bequeath/leave",
-  "options": {},
-  "answer": null,
+  "question": "Direction: In each of the following questions four pairs of synonyms are given and marked a, b, c, d. One of the pairs may be wrong. Select the wrong pair.",
+  "options": {
+   "A": "censorious/critical",
+   "B": "bequeath/leave",
+   "C": "aver/assert",
+   "D": "quash/restore"
+  },
+  "answer": "D",
   "answer_text": null,
   "answer_note": null,
-  "answer_source": null,
+  "answer_source": "ai_answer",
   "has_visual": false,
   "text_source": "ocr",
   "page": 26,
@@ -5681,11 +5720,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete"
+   "reocr"
   ],
-  "images": [
-   "images/Secretariat-JAA-2018-Paper/q238.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -5908,8 +5945,13 @@
   "paper": "Paper",
   "q_no": 247,
   "context": null,
-  "question": "He is quite late; the bus will have left the station by the time he reaches there. will leave would have left will be leaving would have been leaving",
-  "options": {},
+  "question": "Direction: In the following sentences one part is underlined. Below each sentence are given alternatives a, b, c, d to the underlined part. Choose the correct alternative to correct/improve the sentences.\nHe is quite late; the bus will have left the station by the time he reaches there.",
+  "options": {
+   "A": "will leave",
+   "B": "will be leaving",
+   "C": "would have left",
+   "D": "would have been leaving"
+  },
   "answer": null,
   "answer_text": null,
   "answer_note": null,
@@ -5922,11 +5964,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete"
+   "reocr"
   ],
-  "images": [
-   "images/Secretariat-JAA-2018-Paper/q247.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -5936,12 +5976,17 @@
   "paper": "Paper",
   "q_no": 248,
   "context": null,
-  "question": "I wish I have the time to do half of what you have done.\n(a) had the time : c)I will have the time\nb) have had the time : (d) No improvement",
-  "options": {},
-  "answer": null,
+  "question": "Direction: In the following sentences one part is underlined. Below each sentence are given alternatives a, b, c, d to the underlined part. Choose the correct alternative to correct/improve the sentences.\nI wish I have the time to do half of what you have done.",
+  "options": {
+   "A": "had the time",
+   "B": "have had the time",
+   "C": "I will have the time",
+   "D": "No improvement"
+  },
+  "answer": "A",
   "answer_text": null,
   "answer_note": null,
-  "answer_source": null,
+  "answer_source": "ai_answer",
   "has_visual": false,
   "text_source": "ocr",
   "page": 27,
@@ -5950,11 +5995,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete"
+   "reocr"
   ],
-  "images": [
-   "images/Secretariat-JAA-2018-Paper/q248.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -5964,12 +6007,17 @@
   "paper": "Paper",
   "q_no": 249,
   "context": null,
-  "question": "Why did you confide your secrets at a stranger ?\na)at the stranger : (c with a stranger\nb)in a stranger : )to a stranger *********************",
-  "options": {},
-  "answer": null,
+  "question": "Direction: In the following sentences one part is underlined. Below each sentence are given alternatives a, b, c, d to the underlined part. Choose the correct alternative to correct/improve the sentences.\nWhy did you confide your secrets at a stranger?",
+  "options": {
+   "A": "at the stranger",
+   "B": "in a stranger",
+   "C": "with a stranger",
+   "D": "to a stranger"
+  },
+  "answer": "D",
   "answer_text": null,
   "answer_note": null,
-  "answer_source": null,
+  "answer_source": "ai_answer",
   "has_visual": false,
   "text_source": "ocr",
   "page": 27,
@@ -5978,11 +6026,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete"
+   "reocr"
   ],
-  "images": [
-   "images/Secretariat-JAA-2018-Paper/q249.webp"
-  ],
+  "images": [],
   "in_site": true
  }
 ]

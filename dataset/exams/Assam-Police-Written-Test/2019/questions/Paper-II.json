@@ -64,17 +64,17 @@
   "paper": "Paper-II",
   "q_no": 3,
   "context": null,
-  "question": "Pointing towards a lady, Rajan 3.\nsaid, “She is the daughter of the\t, “\nwoman who is the mother of the\nhusband of my mother”. Who is\n”\t?\nthe lady to Rajan ?\nAunt\nDaughter\nSister\nSister-in-law\nQ2\t3\tSeries-A",
+  "question": "Pointing towards a lady, Rajan said, \"She is the daughter of the woman who is the mother of the husband of my mother\". Who is the lady to Rajan ?",
   "options": {
-   "A": "",
-   "B": "",
-   "C": "",
-   "D": ""
+   "A": "Aunt",
+   "B": "Daughter",
+   "C": "Sister",
+   "D": "Sister-in-law"
   },
-  "answer": null,
+  "answer": "A",
   "answer_text": null,
   "answer_note": null,
-  "answer_source": null,
+  "answer_source": "ai_answer",
   "has_visual": true,
   "text_source": "pdf_text",
   "page": 2,
@@ -83,12 +83,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete",
-   "options_repeat"
+   "reocr"
   ],
-  "images": [
-   "images/Assam-Police-Written-Test-2019-Paper-II/q003.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -127,17 +124,17 @@
   "paper": "Paper-II",
   "q_no": 5,
   "context": "Q. 4-6 are based on the following\t4 6\ninformation :\t-\nSix plays A, B, C, D, E and F are to A, B, C, D, E, F\nbe staged on each day from Monday to\t’\nSaturday. The schedule of the plays\nis to be in accordance with the\t–\nfollowing :\n(i) A\n(i) A must not be staged on Friday.\n’\n(ii) C must not be staged on the first\n(ii) C\nday of the schedule.\n’\n(iii) D should be staged on\n(iii) D\t’\nWednesday only but should not\nC\nbe followed immediately by C.\n’\n(iv) There should be a gap of two days\nbetween D and F.\t(iv) D\tF\n(v) E should be immediately\nfollowed by A.\t(v) E\tA\n’",
-  "question": "Which is correct sequence of 5.\nplays starting from Monday ?\t’ ?\nAEDBCF\tAEDBCF\nEADCBF\tEADCBF\nEADFBC\tEADFBC\nNone of these\nSeries-A\t4\tQ2",
+  "question": "Q. 4-6 are based on the following information :\nSix plays A, B, C, D, E and F are to be staged on each day from Monday to Saturday. The schedule of the plays is to be in accordance with the following :\n(i) A must not be staged on Friday.\n(ii) C must not be staged on the first day of the schedule.\n(iii) D should be staged on Wednesday only but should not be followed immediately by C.\n(iv) There should be a gap of two days between D and F.\n(v) E should be immediately followed by A.\nWhich is correct sequence of plays starting from Monday ?",
   "options": {
-   "A": "",
-   "B": "",
-   "C": "",
-   "D": ""
+   "A": "AEDBCF",
+   "B": "EADCBF",
+   "C": "EADFBC",
+   "D": "None of these"
   },
-  "answer": null,
+  "answer": "D",
   "answer_text": null,
   "answer_note": null,
-  "answer_source": null,
+  "answer_source": "ai_answer",
   "has_visual": true,
   "text_source": "pdf_text",
   "page": 3,
@@ -146,12 +143,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete",
-   "options_repeat"
+   "reocr"
   ],
-  "images": [
-   "images/Assam-Police-Written-Test-2019-Paper-II/q005.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -161,43 +155,12 @@
   "paper": "Paper-II",
   "q_no": 6,
   "context": "Q. 4-6 are based on the following\t4 6\ninformation :\t-\nSix plays A, B, C, D, E and F are to A, B, C, D, E, F\nbe staged on each day from Monday to\t’\nSaturday. The schedule of the plays\nis to be in accordance with the\t–\nfollowing :\n(i) A\n(i) A must not be staged on Friday.\n’\n(ii) C must not be staged on the first\n(ii) C\nday of the schedule.\n’\n(iii) D should be staged on\n(iii) D\t’\nWednesday only but should not\nC\nbe followed immediately by C.\n’\n(iv) There should be a gap of two days\nbetween D and F.\t(iv) D\tF\n(v) E should be immediately\nfollowed by A.\t(v) E\tA\n’",
-  "question": "Play D was immediately preceded 6. D\nby –\n–\n(A) A\t(B) B",
+  "question": "Q. 4-6 are based on the following information :\nSix plays A, B, C, D, E and F are to be staged on each day from Monday to Saturday. The schedule of the plays is to be in accordance with the following :\n(i) A must not be staged on Friday.\n(ii) C must not be staged on the first day of the schedule.\n(iii) D should be staged on Wednesday only but should not be followed immediately by C.\n(iv) There should be a gap of two days between D and F.\n(v) E should be immediately followed by A.\nPlay D was immediately preceded by –",
   "options": {
    "A": "A",
    "B": "B",
-   "C": "C C",
-   "D": "D D"
-  },
-  "answer": null,
-  "answer_text": null,
-  "answer_note": null,
-  "answer_source": null,
-  "has_visual": true,
-  "text_source": "pdf_text",
-  "page": 4,
-  "series": "A",
-  "subject": "",
-  "topic": "",
-  "subtopic": "",
-  "flags": [],
-  "images": [
-   "images/Assam-Police-Written-Test-2019-Paper-II/q006.webp"
-  ],
-  "in_site": true
- },
- {
-  "id": "Assam-Police-Written-Test-2019-Paper-II-Q007",
-  "exam": "Assam-Police-Written-Test",
-  "cycle": "2019",
-  "paper": "Paper-II",
-  "q_no": 7,
-  "context": "Q. 7-10 are based on the following\t7\t10\ninformation :\t:\nA + B means A is son of B.\tA + B\tA\tB\nA – B means A is wife of B.\tA – B\tA\tB\nA × B means A is brother of B.\t×\nA B\tA\tB\nA ÷ B means A is mother of B.\nA ÷ B\tA\tB\nA = B means A is sister of B.\nA = B\tA\tB",
-  "question": "What does S + T – U means ?\t7. S + T – U\t?",
-  "options": {
-   "A": "U is Father of S. S",
-   "B": "U is Son of S. S",
-   "C": "U is Uncle of S. S",
-   "D": "U is Brother of S. S"
+   "C": "C",
+   "D": "D"
   },
   "answer": "A",
   "answer_text": null,
@@ -210,11 +173,41 @@
   "subject": "",
   "topic": "",
   "subtopic": "",
-  "flags": [],
-  "images": [
-   "images/Assam-Police-Written-Test-2019-Paper-II/q007.webp",
-   "images/Assam-Police-Written-Test-2019-Paper-II/q007-1.webp"
+  "flags": [
+   "reocr"
   ],
+  "images": [],
+  "in_site": true
+ },
+ {
+  "id": "Assam-Police-Written-Test-2019-Paper-II-Q007",
+  "exam": "Assam-Police-Written-Test",
+  "cycle": "2019",
+  "paper": "Paper-II",
+  "q_no": 7,
+  "context": "Q. 7-10 are based on the following\t7\t10\ninformation :\t:\nA + B means A is son of B.\tA + B\tA\tB\nA – B means A is wife of B.\tA – B\tA\tB\nA × B means A is brother of B.\t×\nA B\tA\tB\nA ÷ B means A is mother of B.\nA ÷ B\tA\tB\nA = B means A is sister of B.\nA = B\tA\tB",
+  "question": "Q. 7-10 are based on the following information :\nA + B means A is son of B.\nA − B means A is wife of B.\nA × B means A is brother of B.\nA ÷ B means A is mother of B.\nA = B means A is sister of B.\nWhat does S + T − U means ?",
+  "options": {
+   "A": "U is Father of S.",
+   "B": "U is Son of S.",
+   "C": "U is Uncle of S.",
+   "D": "U is Brother of S."
+  },
+  "answer": "A",
+  "answer_text": null,
+  "answer_note": null,
+  "answer_source": "ai_answer",
+  "has_visual": true,
+  "text_source": "pdf_text",
+  "page": 4,
+  "series": "A",
+  "subject": "",
+  "topic": "",
+  "subtopic": "",
+  "flags": [
+   "reocr"
+  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -253,17 +246,17 @@
   "paper": "Paper-II",
   "q_no": 9,
   "context": "Q. 7-10 are based on the following\t7\t10\ninformation :\t:\nA + B means A is son of B.\tA + B\tA\tB\nA – B means A is wife of B.\tA – B\tA\tB\nA × B means A is brother of B.\t×\nA B\tA\tB\nA ÷ B means A is mother of B.\nA ÷ B\tA\tB\nA = B means A is sister of B.\nA = B\tA\tB",
-  "question": "What does A = B + C mean ?\t9. A = B + C\t?\nA is Aunt of C.\tA\tC\nA is Daughter of C.\tA\tC\nA is Niece of C.\tA\tC\nA is Sister of C.\tA\tC\nQ2\t5\tSeries-A",
+  "question": "Q. 7-10 are based on the following information :\nA + B means A is son of B.\nA − B means A is wife of B.\nA × B means A is brother of B.\nA ÷ B means A is mother of B.\nA = B means A is sister of B.\nWhat does A = B + C mean ?",
   "options": {
-   "A": "",
-   "B": "",
-   "C": "",
-   "D": ""
+   "A": "A is Aunt of C.",
+   "B": "A is Daughter of C.",
+   "C": "A is Niece of C.",
+   "D": "A is Sister of C."
   },
-  "answer": null,
+  "answer": "B",
   "answer_text": null,
   "answer_note": null,
-  "answer_source": null,
+  "answer_source": "ai_answer",
   "has_visual": true,
   "text_source": "pdf_text",
   "page": 4,
@@ -272,14 +265,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete",
-   "options_repeat",
-   "math"
+   "reocr"
   ],
-  "images": [
-   "images/Assam-Police-Written-Test-2019-Paper-II/q009.webp",
-   "images/Assam-Police-Written-Test-2019-Paper-II/q009-1.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -289,17 +277,17 @@
   "paper": "Paper-II",
   "q_no": 10,
   "context": "Q. 7-10 are based on the following\t7\t10\ninformation :\t:\nA + B means A is son of B.\tA + B\tA\tB\nA – B means A is wife of B.\tA – B\tA\tB\nA × B means A is brother of B.\t×\nA B\tA\tB\nA ÷ B means A is mother of B.\nA ÷ B\tA\tB\nA = B means A is sister of B.\nA = B\tA\tB",
-  "question": "What does J = K ÷ L mean ?\t10. J = K ÷ L\t?\nJ is Aunt of L.\tJ\tL\nJ is Sister of L.\tJ\tL\nL is Niece of J.\tL\tJ\nL is Daughter of J.\nL\tJ\nQ. (11 – 13) Each question is followed\t11\t13\nby two statements numbered (I) and\t(I)\t(II)\n(II). You have to decide whether the\n(I\tII)\ndata provided in the statements\n(I and/or II) are sufficient to answer\nthe question. Give answer as :\t’\nIf the data in statement (I) alone is\t’ :\nsufficient to answer the\n(I)\nquestion.\nIf the data in statement (II) alone\n(II)\nis sufficient to answer the\nquestion.\nIf the data in both the statements\t(I)\t(II)\n(I) and (II) together are\nnecessary to answer the question.\nIf the data in both the statements\ntogether are not sufficient to\nanswer the question.\nSeries-A\t6\tQ2",
+  "question": "Q. 7-10 are based on the following information :\nA + B means A is son of B.\nA − B means A is wife of B.\nA × B means A is brother of B.\nA ÷ B means A is mother of B.\nA = B means A is sister of B.\nWhat does J = K ÷ L mean ?",
   "options": {
-   "A": "",
-   "B": "",
-   "C": "",
-   "D": ""
+   "A": "J is Aunt of L.",
+   "B": "J is Sister of L.",
+   "C": "L is Niece of J.",
+   "D": "L is Daughter of J."
   },
-  "answer": null,
+  "answer": "A",
   "answer_text": null,
   "answer_note": null,
-  "answer_source": null,
+  "answer_source": "ai_answer",
   "has_visual": true,
   "text_source": "pdf_text",
   "page": 5,
@@ -308,14 +296,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete",
-   "options_repeat",
-   "math"
+   "reocr"
   ],
-  "images": [
-   "images/Assam-Police-Written-Test-2019-Paper-II/q010.webp",
-   "images/Assam-Police-Written-Test-2019-Paper-II/q010-1.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -325,12 +308,12 @@
   "paper": "Paper-II",
   "q_no": 14,
   "context": null,
-  "question": "Manoj remembers that his elder 14.\nbrother’s birthday is after fifteen\nbut before eighteen of February\nwhereas his sister remember that\nhis elder brother’s birthday is\nafter sixteen but before nineteenth\nof February. On which date is\t’\nManoj’s elder brother’s birthday ?\n?\n(A) 16th Feb (B) 17th Feb",
+  "question": "Manoj remembers that his elder brother's birthday is after fifteen but before eighteen of February whereas his sister remember that his elder brother's birthday is after sixteen but before nineteenth of February. On which date is Manoj's elder brother's birthday ?",
   "options": {
    "A": "16th Feb",
    "B": "17th Feb",
-   "C": "18th Feb 18th Feb",
-   "D": "19th Feb 19th Feb"
+   "C": "18th Feb",
+   "D": "19th Feb"
   },
   "answer": "B",
   "answer_text": null,
@@ -343,10 +326,10 @@
   "subject": "",
   "topic": "",
   "subtopic": "",
-  "flags": [],
-  "images": [
-   "images/Assam-Police-Written-Test-2019-Paper-II/q014.webp"
+  "flags": [
+   "reocr"
   ],
+  "images": [],
   "in_site": true
  },
  {

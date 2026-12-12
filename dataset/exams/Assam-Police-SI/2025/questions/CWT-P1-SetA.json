@@ -1297,9 +1297,9 @@
   "question": "If we represent the relationship as\nA + B indicates A is the mother of B\nA − B indicates A is the father of B\nA × B indicates A is the sister of B\nthen which of the following indicates that Jane is the daughter of Mr. Bennet?",
   "options": {
    "A": "Mrs. Bennet + Elizabeth + Jane",
-   "B": "Mr. Bennet – Elizabeth × Jane",
+   "B": "Mr. Bennet − Elizabeth × Jane",
    "C": "Mrs. Bennet × Jane × Elizabeth",
-   "D": "Mr. Bennet – Elizabeth + Jane"
+   "D": "Mr. Bennet − Elizabeth + Jane"
   },
   "answer": "B",
   "answer_text": null,
@@ -1313,12 +1313,9 @@
   "topic": "Logical & Analytical",
   "subtopic": "Coded blood relations",
   "flags": [
-   "symbols",
-   "needs_review"
+   "reocr"
   ],
-  "images": [
-   "images/Assam-Police-SI-2025-CWT-P1-SetA/q045.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -1415,12 +1412,12 @@
   "paper": "CWT-P1-SetA",
   "q_no": 49,
   "context": null,
-  "question": "Ramakanta walks Northwards. After a while, he turns to his right and a little further to his\nleft. Finally, after walking a distance of one kilometre, he turns to his left again. In which",
+  "question": "Ramakanta walks Northwards. After a while, he turns to his right and a little further to his left. Finally, after walking a distance of one kilometre, he turns to his left again. In which direction is he moving now?",
   "options": {
-   "A": "",
-   "B": "",
-   "C": "",
-   "D": ""
+   "A": "North",
+   "B": "South",
+   "C": "East",
+   "D": "West"
   },
   "answer": "D",
   "answer_text": null,
@@ -1434,13 +1431,9 @@
   "topic": "Logical & Analytical",
   "subtopic": "Direction sense",
   "flags": [
-   "options_incomplete",
-   "options_repeat",
-   "needs_review"
+   "reocr"
   ],
-  "images": [
-   "images/Assam-Police-SI-2025-CWT-P1-SetA/q049.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {

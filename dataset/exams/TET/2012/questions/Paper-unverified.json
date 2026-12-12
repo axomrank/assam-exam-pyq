@@ -2044,12 +2044,17 @@
   "paper": "Paper-unverified",
   "q_no": 92,
   "context": null,
-  "question": "Identify the correct plural number of 'knife'. knifes (b knifs (c) knives (d) knivs",
-  "options": {},
-  "answer": null,
+  "question": "Identify the correct plural number of 'knife'.",
+  "options": {
+   "A": "knifes",
+   "B": "knifs",
+   "C": "knives",
+   "D": "knivs"
+  },
+  "answer": "C",
   "answer_text": null,
   "answer_note": null,
-  "answer_source": null,
+  "answer_source": "ai_answer",
   "has_visual": false,
   "text_source": "ocr",
   "page": 10,
@@ -2058,11 +2063,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete"
+   "reocr"
   ],
-  "images": [
-   "images/TET-2012-Paper-unverified/q092.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -2103,8 +2106,13 @@
   "paper": "Paper-unverified",
   "q_no": 94,
   "context": null,
-  "question": "Identify the right ending of a letter.\n(a) yours' faithfully (b) yurs faithfully (c) your's faithfully () faithfully your's",
-  "options": {},
+  "question": "Identify the right ending of a letter.",
+  "options": {
+   "A": "yours' faithfully",
+   "B": "yurs faithfully",
+   "C": "your's faithfully",
+   "D": "faithfully your's"
+  },
   "answer": null,
   "answer_text": null,
   "answer_note": null,
@@ -2117,11 +2125,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete"
+   "reocr"
   ],
-  "images": [
-   "images/TET-2012-Paper-unverified/q094.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -2249,12 +2255,17 @@
   "paper": "Paper-unverified",
   "q_no": 99,
   "context": null,
-  "question": "Identify the odd word from the following :\n(a) Audible (Noisy : Loud : ( Silent",
-  "options": {},
-  "answer": null,
+  "question": "Identify the odd word from the following :",
+  "options": {
+   "A": "Audible",
+   "B": "Noisy",
+   "C": "Loud",
+   "D": "Silent"
+  },
+  "answer": "D",
   "answer_text": null,
   "answer_note": null,
-  "answer_source": null,
+  "answer_source": "ai_answer",
   "has_visual": false,
   "text_source": "ocr",
   "page": 11,
@@ -2263,11 +2274,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete"
+   "reocr"
   ],
-  "images": [
-   "images/TET-2012-Paper-unverified/q099.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {

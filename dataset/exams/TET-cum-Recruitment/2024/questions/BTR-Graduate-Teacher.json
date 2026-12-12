@@ -923,12 +923,17 @@
   "paper": "BTR-Graduate-Teacher",
   "q_no": 35,
   "context": null,
-  "question": "What kind of sculptures can be found in Madan Kamdev? HER CY GT?\n(v) Only Hindu deities -\n(B) Erotic sculptures WES IDAD RA Animal figures\n(D) Abstract art",
-  "options": {},
-  "answer": null,
+  "question": "What kind of sculptures can be found in Madan Kamdev?",
+  "options": {
+   "A": "Only Hindu deities",
+   "B": "Erotic sculptures",
+   "C": "Animal figures",
+   "D": "Abstract art"
+  },
+  "answer": "B",
   "answer_text": null,
   "answer_note": null,
-  "answer_source": null,
+  "answer_source": "ai_answer",
   "has_visual": true,
   "text_source": "ocr",
   "page": 12,
@@ -937,11 +942,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete"
+   "reocr"
   ],
-  "images": [
-   "images/TET-cum-Recruitment-2024-BTR-Graduate-Teacher/q035.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {

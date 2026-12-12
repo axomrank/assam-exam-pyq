@@ -1117,12 +1117,12 @@
   "paper": "GS-JR-Manager-APGCL-12-2023",
   "q_no": 39,
   "context": null,
-  "question": "27 : 3:: 64 :",
+  "question": "Pen : Poet :: Needle : ?",
   "options": {
-   "A": "6",
-   "B": "4",
-   "C": "",
-   "D": "3"
+   "A": "Thread",
+   "B": "Button",
+   "C": "Sewing",
+   "D": "Tailor"
   },
   "answer": "B",
   "answer_text": null,
@@ -1136,11 +1136,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-APGCL-Junior-Manager-2023-GS-JR-Manager-APGCL-12-2023/q039.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {

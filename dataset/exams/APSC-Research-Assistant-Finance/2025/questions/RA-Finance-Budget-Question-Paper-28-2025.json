@@ -63,12 +63,17 @@
   "paper": "RA-Finance-Budget-Question-Paper-28-2025",
   "q_no": 3,
   "context": null,
-  "question": "Find the next number in the series given below : 26,12,20,\n() 24\n)26\n)28",
-  "options": {},
-  "answer": null,
+  "question": "Find the next number in the series given below :\n2, 6, 12, 20, ____",
+  "options": {
+   "A": "24",
+   "B": "30",
+   "C": "26",
+   "D": "28"
+  },
+  "answer": "B",
   "answer_text": null,
   "answer_note": null,
-  "answer_source": null,
+  "answer_source": "ai_answer",
   "has_visual": false,
   "text_source": "ocr",
   "page": 2,
@@ -77,11 +82,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-Research-Assistant-Finance-2025-RA-Finance-Budget-Question-Paper-28-2025/q003.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -441,8 +444,13 @@
   "paper": "RA-Finance-Budget-Question-Paper-28-2025",
   "q_no": 16,
   "context": null,
-  "question": "If HE = 13 and MOVER = 73, then BASIC = ?\n(A) 55\n) 50\n()49",
-  "options": {},
+  "question": "If HE = 13 and MOVER = 73, then BASIC = ?",
+  "options": {
+   "A": "55",
+   "B": "34",
+   "C": "50",
+   "D": "49"
+  },
   "answer": "B",
   "answer_text": null,
   "answer_note": null,
@@ -455,12 +463,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete",
-   "math"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-Research-Assistant-Finance-2025-RA-Finance-Budget-Question-Paper-28-2025/q016.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -996,7 +1001,7 @@
    "A": "P",
    "B": "Q",
    "C": "R",
-   "D": ""
+   "D": "O"
   },
   "answer": "B",
   "answer_text": null,
@@ -1010,11 +1015,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-Research-Assistant-Finance-2025-RA-Finance-Budget-Question-Paper-28-2025/q035.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -1024,12 +1027,12 @@
   "paper": "RA-Finance-Budget-Question-Paper-28-2025",
   "q_no": 36,
   "context": null,
-  "question": "If all the vowels are dropped from the given arrangement, which of the following is 9th from the right end? CBTAEXFIMKEUVNXOD",
+  "question": "If all the vowels are dropped from the given arrangement, which of the following is 9th from the right end?\nCBTAEXFIMKEUVNXOD",
   "options": {
    "A": "T",
    "B": "X",
    "C": "B",
-   "D": ""
+   "D": "F"
   },
   "answer": "A",
   "answer_text": null,
@@ -1043,11 +1046,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-Research-Assistant-Finance-2025-RA-Finance-Budget-Question-Paper-28-2025/q036.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -1261,12 +1262,12 @@
   "paper": "RA-Finance-Budget-Question-Paper-28-2025",
   "q_no": 45,
   "context": null,
-  "question": "If S didn't sit next to Q, then who sat between Q and S?\n(A) R",
+  "question": "Direction (Q. Nos. 44 & 45) : Read the following and answer the questions.\nFive CEOs from corporate India—P, Q, R, S and T participated in a business conclave. It was noted that P sat two seats to the left of R. Q sat two seats to the right of R.\nIf S didn't sit next to Q, then who sat between Q and S?",
   "options": {
-   "A": "P ) T",
-   "B": "Can't be determined",
-   "C": "Direction (Q. Nos. 46-48) : Study the following information to answer the given questions.",
-   "D": "Six lectures are scheduled in a week starting from Monday and ending on Sunday of the same week. Computer Science is not on Tuesday or Saturday. Psychology is imme-diately after English. Statistics is not on Friday and there is one day gap between Statistics and Sociology. One day prior to the schedule of Economics, there is no lec-ture as that day is the 'off day and Monday is not the 'off day."
+   "A": "R",
+   "B": "P",
+   "C": "T",
+   "D": "Can't be determined"
   },
   "answer": "B",
   "answer_text": null,
@@ -1280,11 +1281,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "possibly_merged"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-Research-Assistant-Finance-2025-RA-Finance-Budget-Question-Paper-28-2025/q045.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -1468,8 +1467,13 @@
   "paper": "RA-Finance-Budget-Question-Paper-28-2025",
   "q_no": 52,
   "context": null,
-  "question": "Which number can replace the # in the following series? 2, 7,14,23, #,47 ) 30",
-  "options": {},
+  "question": "Which number can replace the # in the following series?\n2, 7, 14, 23, #, 47",
+  "options": {
+   "A": "30",
+   "B": "34",
+   "C": "39",
+   "D": "44"
+  },
   "answer": "B",
   "answer_text": null,
   "answer_note": null,
@@ -1482,11 +1486,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-Research-Assistant-Finance-2025-RA-Finance-Budget-Question-Paper-28-2025/q052.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {

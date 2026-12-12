@@ -1300,7 +1300,7 @@
   "context": null,
   "question": "P, Q, R, S and T are sitting in a queue. P is sitting next to Q, R is sitting next to S, S is not sitting next to T, who is sitting on the left end of the bench. R is in the second position from the right. P is to the right of Q and T. Counting from the left, in which position is P sitting?",
   "options": {
-   "A": "",
+   "A": "5",
    "B": "2",
    "C": "3",
    "D": "Cannot be determined from the given condition"
@@ -1317,11 +1317,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-JE-PWD-Mechanical-2024-GS-GE-JE-PWD-10-2024/q046.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {

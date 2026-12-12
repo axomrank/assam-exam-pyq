@@ -346,12 +346,12 @@
   "paper": "Paper",
   "q_no": 19,
   "context": null,
-  "question": "Compensatory\nFALLACIOUS\nTrue\nFaulty\nWrong",
+  "question": "FALLACIOUS",
   "options": {
-   "A": "",
-   "B": "",
-   "C": "",
-   "D": ""
+   "A": "True",
+   "B": "Faulty",
+   "C": "Wrong",
+   "D": "Dirty"
   },
   "answer": null,
   "answer_text": null,
@@ -365,12 +365,10 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete",
-   "options_repeat"
+   "question_short",
+   "reocr"
   ],
-  "images": [
-   "images/Gauhati-High-Court-JAA-2023-Paper/q019.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -443,17 +441,17 @@
   "paper": "Paper",
   "q_no": 22,
   "context": null,
-  "question": "Sonnet: Line ::\nBallad: Poetry",
+  "question": "For each question below, determine the relationship between the pair the words in the question and then select, from the options, the pair having a similar relationship to the first pair.\nSonnet: Line ::",
   "options": {
-   "A": "",
-   "B": "",
-   "C": "",
-   "D": ""
+   "A": "Ballad: Poetry",
+   "B": "Symphony: Harmony",
+   "C": "Novel: Chapter",
+   "D": "Game: Score"
   },
-  "answer": null,
+  "answer": "C",
   "answer_text": null,
   "answer_note": null,
-  "answer_source": null,
+  "answer_source": "ai_answer",
   "has_visual": false,
   "text_source": "ocr",
   "page": 4,
@@ -462,12 +460,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete",
-   "options_repeat"
+   "reocr"
   ],
-  "images": [
-   "images/Gauhati-High-Court-JAA-2023-Paper/q022.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -593,12 +588,12 @@
   "paper": "Paper",
   "q_no": 27,
   "context": null,
-  "question": "Intense: Persistent:: Acute:\nResistant\nAcrimonious\nAcrid",
+  "question": "Select the lettered pair that expresses a relationship similar to that expressed in the original pair.\nIntense: Persistent:: Acute:____",
   "options": {
-   "A": "",
-   "B": "",
-   "C": "",
-   "D": ""
+   "A": "Resistant",
+   "B": "Acrimonious",
+   "C": "Acrid",
+   "D": "Chronic"
   },
   "answer": null,
   "answer_text": null,
@@ -612,12 +607,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete",
-   "options_repeat"
+   "reocr"
   ],
-  "images": [
-   "images/Gauhati-High-Court-JAA-2023-Paper/q027.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {

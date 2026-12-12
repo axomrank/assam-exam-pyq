@@ -2744,8 +2744,8 @@
   "context": null,
   "question": "In an L-C-R series circuit, the capacitance is changed from C to 4C. For the same resonant frequency, the inductance should be changed from L to",
   "options": {
-   "A": "",
-   "B": "",
+   "A": "L/4",
+   "B": "L/2",
    "C": "2L",
    "D": "4L"
   },
@@ -2761,12 +2761,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete",
-   "options_repeat"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-Inspector-of-Factories-2024-GS-INSPFAC-01-2024/q093.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {

@@ -240,12 +240,17 @@
   "paper": "Field-Social-Worker",
   "q_no": 16,
   "context": null,
-  "question": "Which of the following is not a seaport?\n(A) Chennai\nKochi\n)Marmagao (DBhubaneswar\n4 [ Contd. vn",
-  "options": {},
-  "answer": null,
+  "question": "Which of the following is not a seaport?",
+  "options": {
+   "A": "Chennai",
+   "B": "Kochi",
+   "C": "Marmagao",
+   "D": "Bhubaneswar"
+  },
+  "answer": "D",
   "answer_text": null,
   "answer_note": null,
-  "answer_source": null,
+  "answer_source": "ai_answer",
   "has_visual": false,
   "text_source": "ocr",
   "page": 3,
@@ -254,12 +259,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete"
+   "reocr"
   ],
-  "images": [
-   "images/DHSFW-2019-Field-Social-Worker/q016.webp",
-   "images/DHSFW-2019-Field-Social-Worker/q016-1.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -2558,17 +2560,17 @@
   "paper": "Field-Social-Worker",
   "q_no": 98,
   "context": null,
-  "question": "Find the missing number in the figure ? 6 4 8 5.\n6 (∀)",
+  "question": "Find the missing number in the figure :\nCross-shaped figure of squares: top square 6; left square ?; centre cross: top 3, left 6, right 4, bottom 5; right square 8; bottom square 10",
   "options": {
-   "A": "2 (6",
-   "B": "16",
-   "C": "20",
-   "D": "16 15"
+   "A": "9",
+   "B": "12",
+   "C": "16",
+   "D": "20"
   },
-  "answer": null,
+  "answer": "B",
   "answer_text": null,
   "answer_note": null,
-  "answer_source": null,
+  "answer_source": "ai_answer",
   "has_visual": true,
   "text_source": "ocr",
   "page": 14,
@@ -2577,11 +2579,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "symbols"
+   "reocr"
   ],
-  "images": [
-   "images/DHSFW-2019-Field-Social-Worker/q098.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {

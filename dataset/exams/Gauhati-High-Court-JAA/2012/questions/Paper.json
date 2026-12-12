@@ -1332,8 +1332,13 @@
   "paper": "Paper",
   "q_no": 77,
   "context": null,
-  "question": "Pawan was hurried to reach the meeting when he slipped and fell down-\n(a) Was being hurried (b)Was hurried (c) Is hurried (d) No improvement.",
-  "options": {},
+  "question": "Pawan was hurried to reach the meeting when he slipped and fell down-",
+  "options": {
+   "A": "Was being hurried",
+   "B": "Was hurried",
+   "C": "Is hurried",
+   "D": "No improvement"
+  },
   "answer": null,
   "answer_text": null,
   "answer_note": null,
@@ -1346,11 +1351,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete"
+   "reocr"
   ],
-  "images": [
-   "images/Gauhati-High-Court-JAA-2012-Paper/q077.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -1419,12 +1422,17 @@
   "paper": "Paper",
   "q_no": 80,
   "context": null,
-  "question": "If I. you I would not stand this humilliation.\n(a) am (b) was (c) were (d) be",
-  "options": {},
-  "answer": null,
+  "question": "If I................ you I would not stand this humiliation.",
+  "options": {
+   "A": "am",
+   "B": "was",
+   "C": "were",
+   "D": "be"
+  },
+  "answer": "C",
   "answer_text": null,
   "answer_note": null,
-  "answer_source": null,
+  "answer_source": "ai_answer",
   "has_visual": false,
   "text_source": "ocr",
   "page": 5,
@@ -1433,11 +1441,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete"
+   "reocr"
   ],
-  "images": [
-   "images/Gauhati-High-Court-JAA-2012-Paper/q080.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -2371,12 +2377,17 @@
   "paper": "Paper",
   "q_no": 114,
   "context": null,
-  "question": "He does not hesitate to do whatever his brother does.\n(a) will do op pno (q) (c) shall do(d) no improvement",
-  "options": {},
-  "answer": null,
+  "question": "He does not hesitate to do whatever his brother does.",
+  "options": {
+   "A": "will do",
+   "B": "would do",
+   "C": "shall do",
+   "D": "No improvement"
+  },
+  "answer": "D",
   "answer_text": null,
   "answer_note": null,
-  "answer_source": null,
+  "answer_source": "ai_answer",
   "has_visual": false,
   "text_source": "ocr",
   "page": 7,
@@ -2385,11 +2396,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete"
+   "reocr"
   ],
-  "images": [
-   "images/Gauhati-High-Court-JAA-2012-Paper/q114.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -2515,12 +2524,17 @@
   "paper": "Paper",
   "q_no": 119,
   "context": null,
-  "question": "(a) obtain (b)recall ) attain (d) deserve",
-  "options": {},
-  "answer": null,
+  "question": "PASSAGE NO. -1\nWith the '118' of the peace in Darjeeling, the area's most important industry, tea, is once again receiving the attention of the planters that it '119'. A most '120' development has been the reopening of long '121' tea estates, one after another. This is as it should be since the current production of 11 to 11.5 million kg falls '122' of the combined world and domestic demand for this exclusive '123'. What should be remembered in this context is that it is only recently, following '124' of the Darjeeling logo, that there is scientific promotion of this tea in the world market. In fact, apart from intensifying the logo campaign, drinking Darjeeling tea should be '125' as a 'concept'. But the generic '126' of Darjeeling tea will have meaning only if the stagnation in production level is broken. The problem of '127' alone cannot explain the awfully low average yield of 570kg/hectare.\nBlank 119:",
+  "options": {
+   "A": "obtain",
+   "B": "recall",
+   "C": "attain",
+   "D": "deserve"
+  },
+  "answer": "D",
   "answer_text": null,
   "answer_note": null,
-  "answer_source": null,
+  "answer_source": "ai_answer",
   "has_visual": false,
   "text_source": "ocr",
   "page": 8,
@@ -2529,11 +2543,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete"
+   "reocr"
   ],
-  "images": [
-   "images/Gauhati-High-Court-JAA-2012-Paper/q119.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -3048,12 +3060,17 @@
   "paper": "Paper",
   "q_no": 140,
   "context": null,
-  "question": "(a) wave (b) Current (c) Tide (d) storm Direction: - Select the related letters/words/numbers from the given alternatives.",
-  "options": {},
-  "answer": null,
+  "question": "Direction: Select the one which is different from the other three responses\n140.",
+  "options": {
+   "A": "wave",
+   "B": "Current",
+   "C": "Tide",
+   "D": "storm"
+  },
+  "answer": "D",
   "answer_text": null,
   "answer_note": null,
-  "answer_source": null,
+  "answer_source": "ai_answer",
   "has_visual": false,
   "text_source": "ocr",
   "page": 9,
@@ -3062,11 +3079,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete"
+   "reocr"
   ],
-  "images": [
-   "images/Gauhati-High-Court-JAA-2012-Paper/q140.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -3104,12 +3119,17 @@
   "paper": "Paper",
   "q_no": 142,
   "context": null,
-  "question": "ABE:8::KLO:?\n(a) 37 _(b) 39 (c) 38 (d) 36",
-  "options": {},
-  "answer": null,
+  "question": "Direction: Select the related letters/words/numbers from the given alternatives.\nABE : 8 :: KLO : ?",
+  "options": {
+   "A": "37",
+   "B": "39",
+   "C": "38",
+   "D": "36"
+  },
+  "answer": "C",
   "answer_text": null,
   "answer_note": null,
-  "answer_source": null,
+  "answer_source": "ai_answer",
   "has_visual": false,
   "text_source": "ocr",
   "page": 9,
@@ -3118,11 +3138,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete"
+   "reocr"
   ],
-  "images": [
-   "images/Gauhati-High-Court-JAA-2012-Paper/q142.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -3132,12 +3150,17 @@
   "paper": "Paper",
   "q_no": 143,
   "context": null,
-  "question": "Sty: pig :: Byre : ?\n(a) Eagle (b) Cow (c) Tiger (d) Hen",
-  "options": {},
-  "answer": null,
+  "question": "Direction: Select the related letters/words/numbers from the given alternatives.\nSty : pig :: Byre : ?",
+  "options": {
+   "A": "Eagle",
+   "B": "Cow",
+   "C": "Tiger",
+   "D": "Hen"
+  },
+  "answer": "B",
   "answer_text": null,
   "answer_note": null,
-  "answer_source": null,
+  "answer_source": "ai_answer",
   "has_visual": false,
   "text_source": "ocr",
   "page": 9,
@@ -3146,11 +3169,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete"
+   "reocr"
   ],
-  "images": [
-   "images/Gauhati-High-Court-JAA-2012-Paper/q143.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -3191,12 +3212,17 @@
   "paper": "Paper",
   "q_no": 145,
   "context": null,
-  "question": "ADBC: EHFG:: ILJK:?\n(a) MOPN (b) MPNO (c) ORPQ (d) MPON",
-  "options": {},
-  "answer": null,
+  "question": "Direction: Select the related letters/words/numbers from the given alternatives.\nADBC : EHFG :: ILJK : ?",
+  "options": {
+   "A": "MOPN",
+   "B": "MPNO",
+   "C": "ORPQ",
+   "D": "MPON"
+  },
+  "answer": "B",
   "answer_text": null,
   "answer_note": null,
-  "answer_source": null,
+  "answer_source": "ai_answer",
   "has_visual": false,
   "text_source": "ocr",
   "page": 9,
@@ -3205,11 +3231,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete"
+   "reocr"
   ],
-  "images": [
-   "images/Gauhati-High-Court-JAA-2012-Paper/q145.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -3219,12 +3243,17 @@
   "paper": "Paper",
   "q_no": 146,
   "context": null,
-  "question": "ACEG:SUWY :: BDFH:?\n(a) TVZX (b) RTZV (c) TVXZ (d) RTVZ",
-  "options": {},
-  "answer": null,
+  "question": "Direction: Select the related letters/words/numbers from the given alternatives.\nACEG : SUWY :: BDFH : ?",
+  "options": {
+   "A": "TVZX",
+   "B": "RTZV",
+   "C": "TVXZ",
+   "D": "RTVZ"
+  },
+  "answer": "C",
   "answer_text": null,
   "answer_note": null,
-  "answer_source": null,
+  "answer_source": "ai_answer",
   "has_visual": false,
   "text_source": "ocr",
   "page": 9,
@@ -3233,11 +3262,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete"
+   "reocr"
   ],
-  "images": [
-   "images/Gauhati-High-Court-JAA-2012-Paper/q146.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -3247,12 +3274,17 @@
   "paper": "Paper",
   "q_no": 147,
   "context": null,
-  "question": "527::9:?\n(a) 83 (b) 81 (c) 36 (d) 18",
-  "options": {},
-  "answer": null,
+  "question": "Direction: Select the related letters/words/numbers from the given alternatives.\n5 : 27 :: 9 : ?",
+  "options": {
+   "A": "83",
+   "B": "81",
+   "C": "36",
+   "D": "18"
+  },
+  "answer": "A",
   "answer_text": null,
   "answer_note": null,
-  "answer_source": null,
+  "answer_source": "ai_answer",
   "has_visual": false,
   "text_source": "ocr",
   "page": 9,
@@ -3261,11 +3293,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete"
+   "reocr"
   ],
-  "images": [
-   "images/Gauhati-High-Court-JAA-2012-Paper/q147.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -3275,12 +3305,17 @@
   "paper": "Paper",
   "q_no": 148,
   "context": null,
-  "question": "6:64::11:?\n(a) 144 (b) 169 (c) 121 (d) 124 . Arrange the following in a meaningful / logical order\n1. Exhaust 2. Night 3. Day 4. Sleep 5. Work\n(a) 1,3,5,2,4 (b) 3,5,1,4,2 (c) 3,5,1,2,4(d) 3,5,2,1,4",
-  "options": {},
-  "answer": null,
+  "question": "Direction: Select the related letters/words/numbers from the given alternatives.\n6 : 64 :: 11 : ?",
+  "options": {
+   "A": "144",
+   "B": "169",
+   "C": "121",
+   "D": "124"
+  },
+  "answer": "B",
   "answer_text": null,
   "answer_note": null,
-  "answer_source": null,
+  "answer_source": "ai_answer",
   "has_visual": false,
   "text_source": "ocr",
   "page": 9,
@@ -3289,11 +3324,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete"
+   "reocr"
   ],
-  "images": [
-   "images/Gauhati-High-Court-JAA-2012-Paper/q148.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -3303,12 +3336,17 @@
   "paper": "Paper",
   "q_no": 150,
   "context": null,
-  "question": "Arrange the following words according to the dictionary 1Inventory2. Involuntary 3. Invisible 4. Invariable 5.Investigate\n(a) 4,2,5,3,1 (b) 4,5,1,3,2 (c) 2,5,4,1,3 (d) 4,1,5,3,2",
-  "options": {},
-  "answer": null,
+  "question": "Arrange the following words according to the dictionary\n1. Inventory 2. Involuntary 3. Invisible 4. Invariable 5. Investigate",
+  "options": {
+   "A": "4,2,5,3,1",
+   "B": "4,5,1,3,2",
+   "C": "2,5,4,1,3",
+   "D": "4,1,5,3,2"
+  },
+  "answer": "D",
   "answer_text": null,
   "answer_note": null,
-  "answer_source": null,
+  "answer_source": "ai_answer",
   "has_visual": false,
   "text_source": "ocr",
   "page": 9,
@@ -3317,11 +3355,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete"
+   "reocr"
   ],
-  "images": [
-   "images/Gauhati-High-Court-JAA-2012-Paper/q150.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -3331,12 +3367,17 @@
   "paper": "Paper",
   "q_no": 151,
   "context": null,
-  "question": "From the given alternative words, select the word which can be formed using the letters of the given words.' DETERMINATION'\n(a) DECLARATION (b)NATIONAL(c) TERMINATED (d) DEVIATION Direction:- In each of the following questions choose one word, which can be formed from the letters of the given words using each letter only once.",
-  "options": {},
-  "answer": null,
+  "question": "From the given alternative words, select the word which can be formed using the letters of the given words. 'DETERMINATION'",
+  "options": {
+   "A": "DECLARATION",
+   "B": "NATIONAL",
+   "C": "TERMINATED",
+   "D": "DEVIATION"
+  },
+  "answer": "C",
   "answer_text": null,
   "answer_note": null,
-  "answer_source": null,
+  "answer_source": "ai_answer",
   "has_visual": false,
   "text_source": "ocr",
   "page": 9,
@@ -3345,11 +3386,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete"
+   "reocr"
   ],
-  "images": [
-   "images/Gauhati-High-Court-JAA-2012-Paper/q151.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -3359,12 +3398,17 @@
   "paper": "Paper",
   "q_no": 152,
   "context": null,
-  "question": "CHOCOLATE\n(a) TELL (b) HEALTH(c)LATE(d)COOLER",
-  "options": {},
-  "answer": null,
+  "question": "Direction: In each of the following questions choose one word which can be formed from the letters of the given words using each letter only once.\nCHOCOLATE",
+  "options": {
+   "A": "TELL",
+   "B": "HEALTH",
+   "C": "LATE",
+   "D": "COOLER"
+  },
+  "answer": "C",
   "answer_text": null,
   "answer_note": null,
-  "answer_source": null,
+  "answer_source": "ai_answer",
   "has_visual": false,
   "text_source": "ocr",
   "page": 9,
@@ -3373,11 +3417,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete"
+   "reocr"
   ],
-  "images": [
-   "images/Gauhati-High-Court-JAA-2012-Paper/q152.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -3478,12 +3520,17 @@
   "paper": "Paper",
   "q_no": 156,
   "context": null,
-  "question": "If DELHI is coded as 73541 and CALCUTTA as 82589662, then how can CALICUT be coded ?\n(a) 5279431 (b)5978013 (c)8251896 (d) 8543691",
-  "options": {},
-  "answer": null,
+  "question": "If DELHI is coded as 73541 and CALCUTTA as 82589662, then how can CALICUT be coded ?",
+  "options": {
+   "A": "5279431",
+   "B": "5978013",
+   "C": "8251896",
+   "D": "8543691"
+  },
+  "answer": "C",
   "answer_text": null,
   "answer_note": null,
-  "answer_source": null,
+  "answer_source": "ai_answer",
   "has_visual": false,
   "text_source": "ocr",
   "page": 9,
@@ -3492,11 +3539,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete"
+   "reocr"
   ],
-  "images": [
-   "images/Gauhati-High-Court-JAA-2012-Paper/q156.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -3704,12 +3749,17 @@
   "paper": "Paper",
   "q_no": 166,
   "context": null,
-  "question": "If the day beforeyesterdaywas thrusday, when will the Sunday be ?\n(a) today(b) two days after today (c) tomorrow (d) day aftertomorrow",
-  "options": {},
-  "answer": null,
+  "question": "If the day before yesterday was thrusday, when will the Sunday be ?",
+  "options": {
+   "A": "today",
+   "B": "two days after today",
+   "C": "tomorrow",
+   "D": "day after tomorrow"
+  },
+  "answer": "C",
   "answer_text": null,
   "answer_note": null,
-  "answer_source": null,
+  "answer_source": "ai_answer",
   "has_visual": false,
   "text_source": "ocr",
   "page": 10,
@@ -3718,11 +3768,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete"
+   "reocr"
   ],
-  "images": [
-   "images/Gauhati-High-Court-JAA-2012-Paper/q166.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -3732,12 +3780,17 @@
   "paper": "Paper",
   "q_no": 167,
   "context": null,
-  "question": "If the day before yesterday was Saturday what day will fall on the day after tomorrow?\n(a) Friday (b) thursday (c) Wednesday (d) Tuesday",
-  "options": {},
-  "answer": null,
+  "question": "If the day before yesterday was Saturday what day will fall on the day after tomorrow?",
+  "options": {
+   "A": "Friday",
+   "B": "thursday",
+   "C": "Wednesday",
+   "D": "Tuesday"
+  },
+  "answer": "C",
   "answer_text": null,
   "answer_note": null,
-  "answer_source": null,
+  "answer_source": "ai_answer",
   "has_visual": false,
   "text_source": "ocr",
   "page": 10,
@@ -3746,11 +3799,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete"
+   "reocr"
   ],
-  "images": [
-   "images/Gauhati-High-Court-JAA-2012-Paper/q167.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -3760,12 +3811,17 @@
   "paper": "Paper",
   "q_no": 168,
   "context": null,
-  "question": "1-12-91 is the first Sunday which is the fourth Tuesday of December 1991?\n(a) 17-12-91 (b) 24-12-91 (c) 26-12-91 (d) 31-12-91",
-  "options": {},
-  "answer": null,
+  "question": "1-12-91 is the first Sunday which is the fourth Tuesday of December 1991?",
+  "options": {
+   "A": "17-12-91",
+   "B": "24-12-91",
+   "C": "26-12-91",
+   "D": "31-12-91"
+  },
+  "answer": "B",
   "answer_text": null,
   "answer_note": null,
-  "answer_source": null,
+  "answer_source": "ai_answer",
   "has_visual": false,
   "text_source": "ocr",
   "page": 10,
@@ -3774,11 +3830,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete"
+   "reocr"
   ],
-  "images": [
-   "images/Gauhati-High-Court-JAA-2012-Paper/q168.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -3788,12 +3842,17 @@
   "paper": "Paper",
   "q_no": 169,
   "context": null,
-  "question": "If February 1, 1996 is Wednesday what day is March 3, 1996?\n(a) Monday (b) Sunday (c) Saturday (d) Friday",
-  "options": {},
-  "answer": null,
+  "question": "If February 1, 1996 is Wednesday what day is March 3, 1996?",
+  "options": {
+   "A": "Monday",
+   "B": "Sunday",
+   "C": "Saturday",
+   "D": "Friday"
+  },
+  "answer": "C",
   "answer_text": null,
   "answer_note": null,
-  "answer_source": null,
+  "answer_source": "ai_answer",
   "has_visual": false,
   "text_source": "ocr",
   "page": 10,
@@ -3802,11 +3861,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete"
+   "reocr"
   ],
-  "images": [
-   "images/Gauhati-High-Court-JAA-2012-Paper/q169.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -3845,12 +3902,17 @@
   "paper": "Paper",
   "q_no": 171,
   "context": null,
-  "question": "Statements: only cats are animals no historian is an animal Conclusion: I. some cats are not historian II. Some historian are Cats",
-  "options": {},
-  "answer": null,
+  "question": "Statements: only cats are animals; no historian is an animal.\nConclusion: I. some cats are not historian\nII. Some historian are Cats",
+  "options": {
+   "A": "If only conclusion I follows",
+   "B": "If only conclusion II follows",
+   "C": "If neither I nor II follows and",
+   "D": "If both one and two follows"
+  },
+  "answer": "A",
   "answer_text": null,
   "answer_note": null,
-  "answer_source": null,
+  "answer_source": "ai_answer",
   "has_visual": false,
   "text_source": "ocr",
   "page": 11,
@@ -3859,11 +3921,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete"
+   "reocr"
   ],
-  "images": [
-   "images/Gauhati-High-Court-JAA-2012-Paper/q171.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -3873,12 +3933,17 @@
   "paper": "Paper",
   "q_no": 172,
   "context": null,
-  "question": "Statements: All chairs are tables All tables are chalks Conclusion: I. All Chalks are Chairs II. All Chairs are Chalks",
-  "options": {},
-  "answer": null,
+  "question": "Statements: All chairs are tables; All tables are chalks.\nConclusion: I. All Chalks are Chairs\nII. All Chairs are Chalks",
+  "options": {
+   "A": "If only conclusion I follows",
+   "B": "If only conclusion II follows",
+   "C": "If neither I nor II follows and",
+   "D": "If both one and two follows"
+  },
+  "answer": "B",
   "answer_text": null,
   "answer_note": null,
-  "answer_source": null,
+  "answer_source": "ai_answer",
   "has_visual": false,
   "text_source": "ocr",
   "page": 11,
@@ -3887,11 +3952,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete"
+   "reocr"
   ],
-  "images": [
-   "images/Gauhati-High-Court-JAA-2012-Paper/q172.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -3901,12 +3964,17 @@
   "paper": "Paper",
   "q_no": 173,
   "context": null,
-  "question": "Statements All politicians are dishonest. All dishonest people are lier Conclusion: I. All politicians are lier II. some dishonest people are not politicians",
-  "options": {},
-  "answer": null,
+  "question": "Statements: All politicians are dishonest. All dishonest people are lier.\nConclusion: I. All politicians are lier\nII. some dishonest people are not politicians",
+  "options": {
+   "A": "If only conclusion I follows",
+   "B": "If only conclusion II follows",
+   "C": "If neither I nor II follows and",
+   "D": "If both one and two follows"
+  },
+  "answer": "A",
   "answer_text": null,
   "answer_note": null,
-  "answer_source": null,
+  "answer_source": "ai_answer",
   "has_visual": false,
   "text_source": "ocr",
   "page": 11,
@@ -3915,11 +3983,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete"
+   "reocr"
   ],
-  "images": [
-   "images/Gauhati-High-Court-JAA-2012-Paper/q173.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -3929,12 +3995,17 @@
   "paper": "Paper",
   "q_no": 174,
   "context": null,
-  "question": "Statements: All man are heavy Some women are heavy Conclusion: I. some heavy are not man II. some women are man Direction: -An interrogative sentence is followed by two arguments One beginning with \"Yes\" and the other beginning with \"No\" you are to pick out one of the following answer choices which are applicable to each of the following questions?\n(a) If only argument I is forceful\n(b) If only argument II is forceful\nc) If both argument I & II are forceful\n(d) If neither I nor II is forceful",
-  "options": {},
-  "answer": null,
+  "question": "Statements: All man are heavy; Some women are heavy.\nConclusion: I. some heavy are not man\nII. some women are man",
+  "options": {
+   "A": "If only conclusion I follows",
+   "B": "If only conclusion II follows",
+   "C": "If neither I nor II follows and",
+   "D": "If both one and two follows"
+  },
+  "answer": "C",
   "answer_text": null,
   "answer_note": null,
-  "answer_source": null,
+  "answer_source": "ai_answer",
   "has_visual": false,
   "text_source": "ocr",
   "page": 11,
@@ -3943,11 +4014,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete"
+   "reocr"
   ],
-  "images": [
-   "images/Gauhati-High-Court-JAA-2012-Paper/q174.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -4194,12 +4263,17 @@
   "paper": "Paper",
   "q_no": 185,
   "context": null,
-  "question": "If water is called blue, blue is called red, red is called white, white is called sky, sky is called rain, rain is called green and green is called air then which of the following is the colour of milk?\n(a) air ( geen : (c) white (d) sky",
-  "options": {},
-  "answer": null,
+  "question": "If water is called blue, blue is called red, red is called white, white is called sky, sky is called rain, rain is called green and green is called air then which of the following is the colour of milk?",
+  "options": {
+   "A": "air",
+   "B": "green",
+   "C": "white",
+   "D": "sky"
+  },
+  "answer": "D",
   "answer_text": null,
   "answer_note": null,
-  "answer_source": null,
+  "answer_source": "ai_answer",
   "has_visual": false,
   "text_source": "ocr",
   "page": 12,
@@ -4208,11 +4282,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete"
+   "reocr"
   ],
-  "images": [
-   "images/Gauhati-High-Court-JAA-2012-Paper/q185.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -4222,12 +4294,17 @@
   "paper": "Paper",
   "q_no": 186,
   "context": null,
-  "question": "In a certain code, \"37\" means \"which class\" and \"583\"means \"caste and class\". what is the code for \"caste\"?\n(a) 3 (b)7 : (c) 8 (d) either 5 or 8 Direction: In each of the following questions a number series is given with one term missing.\nChoose the correct alternative that will continue the same pattern and fill in the blank spaces",
-  "options": {},
-  "answer": null,
+  "question": "In a certain code, \"37\" means \"which class\" and \"583\" means \"caste and class\". what is the code for \"caste\"?",
+  "options": {
+   "A": "3",
+   "B": "7",
+   "C": "8",
+   "D": "either 5 or 8"
+  },
+  "answer": "D",
   "answer_text": null,
   "answer_note": null,
-  "answer_source": null,
+  "answer_source": "ai_answer",
   "has_visual": false,
   "text_source": "ocr",
   "page": 12,
@@ -4236,11 +4313,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete"
+   "reocr"
   ],
-  "images": [
-   "images/Gauhati-High-Court-JAA-2012-Paper/q186.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -4481,12 +4556,17 @@
   "paper": "Paper",
   "q_no": 195,
   "context": null,
-  "question": "In the alphabet fromA to Zwhichisthe third letter to the right of theletterwhich is midway between K and S?\n(a) Q (b) P (c) R (d) 0",
-  "options": {},
-  "answer": null,
+  "question": "In the alphabet from A to Z which is the third letter to the right of the letter which is midway between K and S?",
+  "options": {
+   "A": "Q",
+   "B": "P",
+   "C": "R",
+   "D": "O"
+  },
+  "answer": "C",
   "answer_text": null,
   "answer_note": null,
-  "answer_source": null,
+  "answer_source": "ai_answer",
   "has_visual": false,
   "text_source": "ocr",
   "page": 12,
@@ -4495,11 +4575,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete"
+   "reocr"
   ],
-  "images": [
-   "images/Gauhati-High-Court-JAA-2012-Paper/q195.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -4509,12 +4587,17 @@
   "paper": "Paper",
   "q_no": 196,
   "context": null,
-  "question": "Two letters in the word 'BoxES' have as many letters between them as in the alphabet, which one of those two comes first in the alphabet?\n(a)O (b) B (c) x (d) E",
-  "options": {},
-  "answer": null,
+  "question": "Two letters in the word 'BOXES' have as many letters between them as in the alphabet, which one of those two comes first in the alphabet?",
+  "options": {
+   "A": "O",
+   "B": "B",
+   "C": "X",
+   "D": "E"
+  },
+  "answer": "B",
   "answer_text": null,
   "answer_note": null,
-  "answer_source": null,
+  "answer_source": "ai_answer",
   "has_visual": false,
   "text_source": "ocr",
   "page": 12,
@@ -4523,11 +4606,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete"
+   "reocr"
   ],
-  "images": [
-   "images/Gauhati-High-Court-JAA-2012-Paper/q196.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {

@@ -461,12 +461,17 @@
   "paper": "Paper",
   "q_no": 16,
   "context": null,
-  "question": "Find the odd term out. Internet Linux C) Unix Windows",
-  "options": {},
-  "answer": null,
+  "question": "Find the odd term out.",
+  "options": {
+   "A": "Internet",
+   "B": "Linux",
+   "C": "Unix",
+   "D": "Windows"
+  },
+  "answer": "A",
   "answer_text": null,
   "answer_note": null,
-  "answer_source": null,
+  "answer_source": "ai_answer",
   "has_visual": false,
   "text_source": "ocr",
   "page": 3,
@@ -475,11 +480,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete"
+   "reocr"
   ],
-  "images": [
-   "images/Gauhati-High-Court-JAA-2014-Paper/q016.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -675,12 +678,17 @@
   "paper": "Paper",
   "q_no": 23,
   "context": null,
-  "question": "In an ordinary year, which three months begin on the same day of the week? A January, May, October March, July, December\nC) February, March, November Never",
-  "options": {},
-  "answer": null,
+  "question": "In an ordinary year, which three months begin on the same day of the week?",
+  "options": {
+   "A": "January, May, October",
+   "B": "March, July, December",
+   "C": "February, March, November",
+   "D": "Never"
+  },
+  "answer": "C",
   "answer_text": null,
   "answer_note": null,
-  "answer_source": null,
+  "answer_source": "ai_answer",
   "has_visual": false,
   "text_source": "ocr",
   "page": 4,
@@ -689,11 +697,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete"
+   "reocr"
   ],
-  "images": [
-   "images/Gauhati-High-Court-JAA-2014-Paper/q023.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -1599,12 +1605,17 @@
   "paper": "Paper",
   "q_no": 54,
   "context": null,
-  "question": "A colour-blind person cannot differentiate between the colours- Yellow and green lack and BlueC)Red and green b Blue and green",
-  "options": {},
-  "answer": null,
+  "question": "A colour-blind person cannot differentiate between the colours-",
+  "options": {
+   "A": "Yellow and green",
+   "B": "Black and Blue",
+   "C": "Red and green",
+   "D": "Blue and green"
+  },
+  "answer": "C",
   "answer_text": null,
   "answer_note": null,
-  "answer_source": null,
+  "answer_source": "ai_answer",
   "has_visual": false,
   "text_source": "ocr",
   "page": 6,
@@ -1613,11 +1624,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete"
+   "reocr"
   ],
-  "images": [
-   "images/Gauhati-High-Court-JAA-2014-Paper/q054.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -2423,12 +2432,17 @@
   "paper": "Paper",
   "q_no": 83,
   "context": null,
-  "question": "If TEMPLE is coded as VHQURL, how would you code CHURCH? EKYWIO EKUWIO EKYWIN EQYWJO",
-  "options": {},
-  "answer": null,
+  "question": "If TEMPLE is coded as VHQURL, how would you code CHURCH?",
+  "options": {
+   "A": "EKYWIO",
+   "B": "EKUWIO",
+   "C": "EKYWIN",
+   "D": "EQYWJO"
+  },
+  "answer": "A",
   "answer_text": null,
   "answer_note": null,
-  "answer_source": null,
+  "answer_source": "ai_answer",
   "has_visual": false,
   "text_source": "ocr",
   "page": 8,
@@ -2437,11 +2451,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete"
+   "reocr"
   ],
-  "images": [
-   "images/Gauhati-High-Court-JAA-2014-Paper/q083.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -2451,12 +2463,17 @@
   "paper": "Paper",
   "q_no": 84,
   "context": null,
-  "question": "If the following scrambled letters are rearranged to form the name of a city, which letter will appear in the middle -A I D M U R A? M R U ) None of the above",
-  "options": {},
-  "answer": null,
+  "question": "If the following scrambled letters are rearranged to form the name of a city, which letter will appear in the middle - A I D M U R A?",
+  "options": {
+   "A": "M",
+   "B": "R",
+   "C": "U",
+   "D": "None of the above"
+  },
+  "answer": "C",
   "answer_text": null,
   "answer_note": null,
-  "answer_source": null,
+  "answer_source": "ai_answer",
   "has_visual": false,
   "text_source": "ocr",
   "page": 8,
@@ -2465,11 +2482,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete"
+   "reocr"
   ],
-  "images": [
-   "images/Gauhati-High-Court-JAA-2014-Paper/q084.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -2479,12 +2494,17 @@
   "paper": "Paper",
   "q_no": 85,
   "context": null,
-  "question": "In a certain Code, COMPUTER is written as LNBVQSFU. Give us BULKHEAD written in that code? MVCILEBF KTAILEBF MTAGJEBF KTAGJEBF Page 7 of 14 Lh2eppv",
-  "options": {},
-  "answer": null,
+  "question": "In a certain Code, COMPUTER is written as LNBVQSFU. Give us BULKHEAD written in that code?",
+  "options": {
+   "A": "MVCILEBF",
+   "B": "KTAILEBF",
+   "C": "MTAGJEBF",
+   "D": "KTAGJEBF"
+  },
+  "answer": "B",
   "answer_text": null,
   "answer_note": null,
-  "answer_source": null,
+  "answer_source": "ai_answer",
   "has_visual": false,
   "text_source": "ocr",
   "page": 8,
@@ -2493,12 +2513,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete"
+   "reocr"
   ],
-  "images": [
-   "images/Gauhati-High-Court-JAA-2014-Paper/q085.webp",
-   "images/Gauhati-High-Court-JAA-2014-Paper/q085-1.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -2508,12 +2525,17 @@
   "paper": "Paper",
   "q_no": 86,
   "context": null,
-  "question": "Find out the missing number from the following series- 101,,.0.....,71,4 92 88 89 9",
-  "options": {},
-  "answer": null,
+  "question": "Find out the missing number from the following series-\n101, 100, ..........., 87, 71, 46",
+  "options": {
+   "A": "92",
+   "B": "88",
+   "C": "89",
+   "D": "96"
+  },
+  "answer": "D",
   "answer_text": null,
   "answer_note": null,
-  "answer_source": null,
+  "answer_source": "ai_answer",
   "has_visual": false,
   "text_source": "ocr",
   "page": 9,
@@ -2522,11 +2544,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete"
+   "reocr"
   ],
-  "images": [
-   "images/Gauhati-High-Court-JAA-2014-Paper/q086.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -2536,12 +2556,17 @@
   "paper": "Paper",
   "q_no": 87,
   "context": null,
-  "question": "Find out the wrong number in the pattern of the following series- 864, 420, 200, 96, 40,16,6 420 00 9",
-  "options": {},
-  "answer": null,
+  "question": "Find out the wrong number in the pattern of the following series-\n864, 420, 200, 96, 40, 16, 6",
+  "options": {
+   "A": "420",
+   "B": "200",
+   "C": "96",
+   "D": "40"
+  },
+  "answer": "C",
   "answer_text": null,
   "answer_note": null,
-  "answer_source": null,
+  "answer_source": "ai_answer",
   "has_visual": false,
   "text_source": "ocr",
   "page": 9,
@@ -2550,11 +2575,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete"
+   "reocr"
   ],
-  "images": [
-   "images/Gauhati-High-Court-JAA-2014-Paper/q087.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -2564,12 +2587,17 @@
   "paper": "Paper",
   "q_no": 88,
   "context": null,
-  "question": "Find the missing number- 5, 16, 49, 104, ?, 280 115 148 170 181",
-  "options": {},
-  "answer": null,
+  "question": "Find the missing number-\n5, 16, 49, 104, ?, 280",
+  "options": {
+   "A": "115",
+   "B": "148",
+   "C": "170",
+   "D": "181"
+  },
+  "answer": "D",
   "answer_text": null,
   "answer_note": null,
-  "answer_source": null,
+  "answer_source": "ai_answer",
   "has_visual": false,
   "text_source": "ocr",
   "page": 9,
@@ -2578,11 +2606,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete"
+   "reocr"
   ],
-  "images": [
-   "images/Gauhati-High-Court-JAA-2014-Paper/q088.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -2592,12 +2618,17 @@
   "paper": "Paper",
   "q_no": 89,
   "context": null,
-  "question": "In a certain language CAT is coded as 24, what will be the code number for BAT in the same code language? 32 2 23",
-  "options": {},
-  "answer": null,
+  "question": "In a certain language CAT is coded as 24, what will be the code number for BAT in the same code language?",
+  "options": {
+   "A": "32",
+   "B": "21",
+   "C": "23",
+   "D": "42"
+  },
+  "answer": "C",
   "answer_text": null,
   "answer_note": null,
-  "answer_source": null,
+  "answer_source": "ai_answer",
   "has_visual": false,
   "text_source": "ocr",
   "page": 9,
@@ -2606,11 +2637,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete"
+   "reocr"
   ],
-  "images": [
-   "images/Gauhati-High-Court-JAA-2014-Paper/q089.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -2620,12 +2649,17 @@
   "paper": "Paper",
   "q_no": 90,
   "context": null,
-  "question": "A man is facing north; He turns 45 degree in the clockwise direction and then 90 degree in the anticlockwise direction. Which direction is he facing now? Souh-wes North-west C) South-east North-east",
-  "options": {},
-  "answer": null,
+  "question": "A man is facing north; He turns 45 degree in the clockwise direction and then 90 degree in the anticlockwise direction. Which direction is he facing now?",
+  "options": {
+   "A": "South-west",
+   "B": "North-west",
+   "C": "South-east",
+   "D": "North-east"
+  },
+  "answer": "B",
   "answer_text": null,
   "answer_note": null,
-  "answer_source": null,
+  "answer_source": "ai_answer",
   "has_visual": false,
   "text_source": "ocr",
   "page": 9,
@@ -2634,11 +2668,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete"
+   "reocr"
   ],
-  "images": [
-   "images/Gauhati-High-Court-JAA-2014-Paper/q090.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -2648,12 +2680,17 @@
   "paper": "Paper",
   "q_no": 91,
   "context": null,
-  "question": "Pointing to a woman in a photograph a man says, \"Her mother's mother is the mother of my father.\" How is the man related to the woman in the photograph? Uncle Grandson C) Nephew Maternal Cousin",
-  "options": {},
-  "answer": null,
+  "question": "Pointing to a woman in a photograph a man says, \"Her mother's mother is the mother of my father.\" How is the man related to the woman in the photograph?",
+  "options": {
+   "A": "Uncle",
+   "B": "Grandson",
+   "C": "Nephew",
+   "D": "Maternal Cousin"
+  },
+  "answer": "D",
   "answer_text": null,
   "answer_note": null,
-  "answer_source": null,
+  "answer_source": "ai_answer",
   "has_visual": false,
   "text_source": "ocr",
   "page": 9,
@@ -2662,11 +2699,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete"
+   "reocr"
   ],
-  "images": [
-   "images/Gauhati-High-Court-JAA-2014-Paper/q091.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -2707,12 +2742,17 @@
   "paper": "Paper",
   "q_no": 93,
   "context": null,
-  "question": "Today is Tuesday. Whatwil it be after 65 days? Monday Thursday )Friday Saturday",
-  "options": {},
-  "answer": null,
+  "question": "Today is Tuesday. What will it be after 65 days?",
+  "options": {
+   "A": "Monday",
+   "B": "Thursday",
+   "C": "Friday",
+   "D": "Saturday"
+  },
+  "answer": "B",
   "answer_text": null,
   "answer_note": null,
-  "answer_source": null,
+  "answer_source": "ai_answer",
   "has_visual": false,
   "text_source": "ocr",
   "page": 9,
@@ -2721,11 +2761,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete"
+   "reocr"
   ],
-  "images": [
-   "images/Gauhati-High-Court-JAA-2014-Paper/q093.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -2763,12 +2801,17 @@
   "paper": "Paper",
   "q_no": 95,
   "context": null,
-  "question": "Kavita walked from A to B in the East 10 feet. Then she turned to the right and walked 3 feet. Again she turned to the right and walked 14 feet. Now, how far is she from point A? 27 feet 24feet 5 feet 4 feet",
-  "options": {},
-  "answer": null,
+  "question": "Kavita walked from A to B in the East 10 feet. Then she turned to the right and walked 3 feet. Again she turned to the right and walked 14 feet. Now, how far is she from point A?",
+  "options": {
+   "A": "27 feet",
+   "B": "24feet",
+   "C": "5 feet",
+   "D": "4 feet"
+  },
+  "answer": "C",
   "answer_text": null,
   "answer_note": null,
-  "answer_source": null,
+  "answer_source": "ai_answer",
   "has_visual": false,
   "text_source": "ocr",
   "page": 9,
@@ -2777,11 +2820,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete"
+   "reocr"
   ],
-  "images": [
-   "images/Gauhati-High-Court-JAA-2014-Paper/q095.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -3019,12 +3060,17 @@
   "paper": "Paper",
   "q_no": 104,
   "context": null,
-  "question": "How is A related to E? Father Grandfather Uncle Brother",
-  "options": {},
-  "answer": null,
+  "question": "Directions- Read the following information carefully and answer the next five questions given below:\nThere is a group of six persons A, B, C, D, E and F in a family. They are Psychologist, Manager, Lawyer, Jeweller, Doctor and Engineer. The doctor is the grandfather of F who is a Psychologist. The manager D is married to A. C, the Jeweller, is married to the lawyer. B is the mother of F and E. There are two married couples in the family.\nHow is A related to E?",
+  "options": {
+   "A": "Father",
+   "B": "Grandfather",
+   "C": "Uncle",
+   "D": "Brother"
+  },
+  "answer": "B",
   "answer_text": null,
   "answer_note": null,
-  "answer_source": null,
+  "answer_source": "ai_answer",
   "has_visual": false,
   "text_source": "ocr",
   "page": 10,
@@ -3033,11 +3079,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete"
+   "reocr"
   ],
-  "images": [
-   "images/Gauhati-High-Court-JAA-2014-Paper/q104.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -3047,12 +3091,17 @@
   "paper": "Paper",
   "q_no": 105,
   "context": null,
-  "question": "Which of the following are the married couples in family? AD a A FC AD and BE AD and BC",
-  "options": {},
-  "answer": null,
+  "question": "Directions- Read the following information carefully and answer the next five questions given below:\nThere is a group of six persons A, B, C, D, E and F in a family. They are Psychologist, Manager, Lawyer, Jeweller, Doctor and Engineer. The doctor is the grandfather of F who is a Psychologist. The manager D is married to A. C, the Jeweller, is married to the lawyer. B is the mother of F and E. There are two married couples in the family.\nWhich of the following are the married couples in family?",
+  "options": {
+   "A": "AD and CE",
+   "B": "AD and FC",
+   "C": "AD and BE",
+   "D": "AD and BC"
+  },
+  "answer": "D",
   "answer_text": null,
   "answer_note": null,
-  "answer_source": null,
+  "answer_source": "ai_answer",
   "has_visual": false,
   "text_source": "ocr",
   "page": 10,
@@ -3061,11 +3110,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete"
+   "reocr"
   ],
-  "images": [
-   "images/Gauhati-High-Court-JAA-2014-Paper/q105.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -3162,12 +3209,17 @@
   "paper": "Paper",
   "q_no": 109,
   "context": null,
-  "question": "Who is sitting to the left of A? H",
-  "options": {},
-  "answer": null,
+  "question": "Directions-. The next 5 questions are based on the information given below-\nFour ladies A,B,C,D and four gentlemen E,F,G,H are sitting in a circle round a table facing each other under the following arrangement-\ni. No two ladies or two gentlemen are sitting side by side\nii. C, who is sitting between G and E, is facing D\niii. F is between D and A is facing G.\niv. H is to the right of B\nWho is sitting to the left of A?",
+  "options": {
+   "A": "E",
+   "B": "F",
+   "C": "G",
+   "D": "H"
+  },
+  "answer": "B",
   "answer_text": null,
   "answer_note": null,
-  "answer_source": null,
+  "answer_source": "ai_answer",
   "has_visual": false,
   "text_source": "ocr",
   "page": 11,
@@ -3176,11 +3228,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete"
+   "reocr"
   ],
-  "images": [
-   "images/Gauhati-High-Court-JAA-2014-Paper/q109.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -3190,12 +3240,17 @@
   "paper": "Paper",
   "q_no": 110,
   "context": null,
-  "question": "E is facing whom? B H\nA) G and H E and F : C) E and H : F and H",
-  "options": {},
-  "answer": null,
+  "question": "Directions-. The next 5 questions are based on the information given below-\nFour ladies A,B,C,D and four gentlemen E,F,G,H are sitting in a circle round a table facing each other under the following arrangement-\ni. No two ladies or two gentlemen are sitting side by side\nii. C, who is sitting between G and E, is facing D\niii. F is between D and A is facing G.\niv. H is to the right of B\nE is facing whom?",
+  "options": {
+   "A": "F",
+   "B": "B",
+   "C": "G",
+   "D": "H"
+  },
+  "answer": "D",
   "answer_text": null,
   "answer_note": null,
-  "answer_source": null,
+  "answer_source": "ai_answer",
   "has_visual": false,
   "text_source": "ocr",
   "page": 11,
@@ -3204,11 +3259,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete"
+   "reocr"
   ],
-  "images": [
-   "images/Gauhati-High-Court-JAA-2014-Paper/q110.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -3218,12 +3271,17 @@
   "paper": "Paper",
   "q_no": 112,
   "context": null,
-  "question": "D is facing whom? A B d24",
-  "options": {},
-  "answer": null,
+  "question": "Directions-. The next 5 questions are based on the information given below-\nFour ladies A,B,C,D and four gentlemen E,F,G,H are sitting in a circle round a table facing each other under the following arrangement-\ni. No two ladies or two gentlemen are sitting side by side\nii. C, who is sitting between G and E, is facing D\niii. F is between D and A is facing G.\niv. H is to the right of B\nD is facing whom?",
+  "options": {
+   "A": "A",
+   "B": "B",
+   "C": "C",
+   "D": "H"
+  },
+  "answer": "C",
   "answer_text": null,
   "answer_note": null,
-  "answer_source": null,
+  "answer_source": "ai_answer",
   "has_visual": false,
   "text_source": "ocr",
   "page": 11,
@@ -3232,11 +3290,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete"
+   "reocr"
   ],
-  "images": [
-   "images/Gauhati-High-Court-JAA-2014-Paper/q112.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -3246,12 +3302,17 @@
   "paper": "Paper",
   "q_no": 113,
   "context": null,
-  "question": "Who is sitting to the left of H? B",
-  "options": {},
-  "answer": null,
+  "question": "Directions-. The next 5 questions are based on the information given below-\nFour ladies A,B,C,D and four gentlemen E,F,G,H are sitting in a circle round a table facing each other under the following arrangement-\ni. No two ladies or two gentlemen are sitting side by side\nii. C, who is sitting between G and E, is facing D\niii. F is between D and A is facing G.\niv. H is to the right of B\nWho is sitting to the left of H?",
+  "options": {
+   "A": "A",
+   "B": "B",
+   "C": "C",
+   "D": "E"
+  },
+  "answer": "B",
   "answer_text": null,
   "answer_note": null,
-  "answer_source": null,
+  "answer_source": "ai_answer",
   "has_visual": false,
   "text_source": "ocr",
   "page": 11,
@@ -3260,11 +3321,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete"
+   "reocr"
   ],
-  "images": [
-   "images/Gauhati-High-Court-JAA-2014-Paper/q113.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -3580,12 +3639,17 @@
   "paper": "Paper",
   "q_no": 124,
   "context": null,
-  "question": "DRUNK ) inebriated guzzler alcoholic toss pot",
-  "options": {},
-  "answer": null,
+  "question": "Directions: In each of the following FIVE questions, a word printed in capital letters precedes four optional words or phrases. From these four optional words or phrases, pick the one most nearly similar in meaning to the capitalized word.\nDRUNK",
+  "options": {
+   "A": "inebriated",
+   "B": "guzzler",
+   "C": "alcoholic",
+   "D": "toss pot"
+  },
+  "answer": "A",
   "answer_text": null,
   "answer_note": null,
-  "answer_source": null,
+  "answer_source": "ai_answer",
   "has_visual": false,
   "text_source": "ocr",
   "page": 12,
@@ -3594,11 +3658,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete"
+   "reocr"
   ],
-  "images": [
-   "images/Gauhati-High-Court-JAA-2014-Paper/q124.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -3608,12 +3670,17 @@
   "paper": "Paper",
   "q_no": 125,
   "context": null,
-  "question": "CEREBRAL mental thinking intellectual reasoning Page 11 of 14 Lh2eppv Directions- The following questions consist of two words each that have a certain that has same relationship as the original pair of words.",
-  "options": {},
-  "answer": null,
+  "question": "Directions: In each of the following FIVE questions, a word printed in capital letters precedes four optional words or phrases. From these four optional words or phrases, pick the one most nearly similar in meaning to the capitalized word.\nCEREBRAL",
+  "options": {
+   "A": "mental",
+   "B": "thinking",
+   "C": "intellectual",
+   "D": "reasoning"
+  },
+  "answer": "C",
   "answer_text": null,
   "answer_note": null,
-  "answer_source": null,
+  "answer_source": "ai_answer",
   "has_visual": false,
   "text_source": "ocr",
   "page": 12,
@@ -3622,12 +3689,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete"
+   "reocr"
   ],
-  "images": [
-   "images/Gauhati-High-Court-JAA-2014-Paper/q125.webp",
-   "images/Gauhati-High-Court-JAA-2014-Paper/q125-1.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -3637,12 +3701,17 @@
   "paper": "Paper",
   "q_no": 126,
   "context": null,
-  "question": "War: Death:: Smoke :? A Burning Pollution",
-  "options": {},
-  "answer": null,
+  "question": "Directions: The following questions consist of two words each that have a certain relationship to each other followed by another pairs of words. Select the word that has same relationship as the original pair of words.\nWar: Death:: Smoke :?",
+  "options": {
+   "A": "Burning",
+   "B": "Pollution",
+   "C": "Fire",
+   "D": "Cigarette"
+  },
+  "answer": "B",
   "answer_text": null,
   "answer_note": null,
-  "answer_source": null,
+  "answer_source": "ai_answer",
   "has_visual": false,
   "text_source": "ocr",
   "page": 13,
@@ -3651,11 +3720,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete"
+   "reocr"
   ],
-  "images": [
-   "images/Gauhati-High-Court-JAA-2014-Paper/q126.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -4155,12 +4222,17 @@
   "paper": "Paper",
   "q_no": 144,
   "context": null,
-  "question": "The manner in which one conducts oneself:\nA)digress : demeanour : descry discreet",
-  "options": {},
-  "answer": null,
+  "question": "Directions: In next TEN Questions, choose the word which best expresses the meaning of given statement.\nThe manner in which one conducts oneself:",
+  "options": {
+   "A": "digress",
+   "B": "demeanour",
+   "C": "descry",
+   "D": "discreet"
+  },
+  "answer": "B",
   "answer_text": null,
   "answer_note": null,
-  "answer_source": null,
+  "answer_source": "ai_answer",
   "has_visual": false,
   "text_source": "ocr",
   "page": 14,
@@ -4169,11 +4241,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete"
+   "reocr"
   ],
-  "images": [
-   "images/Gauhati-High-Court-JAA-2014-Paper/q144.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {

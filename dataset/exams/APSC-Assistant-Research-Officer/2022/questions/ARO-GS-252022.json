@@ -1315,8 +1315,13 @@
   "paper": "ARO-GS-252022",
   "q_no": 47,
   "context": null,
-  "question": "Which number will continue the following series? 3, 8, 15, 24, 35, ..….\n(A) 46\n(B) 48\n(C) 50",
-  "options": {},
+  "question": "Which number will continue the following series?\n3, 8, 15, 24, 35, ...",
+  "options": {
+   "A": "46",
+   "B": "48",
+   "C": "50",
+   "D": "53"
+  },
   "answer": "B",
   "answer_text": null,
   "answer_note": null,
@@ -1329,11 +1334,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-Assistant-Research-Officer-2022-ARO-GS-252022/q047.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {

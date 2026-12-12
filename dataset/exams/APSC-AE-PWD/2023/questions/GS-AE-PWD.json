@@ -1341,8 +1341,13 @@
   "paper": "GS-AE-PWD",
   "q_no": 47,
   "context": null,
-  "question": "One morning Udai and Vishal were talking to each other face to face at a crossing. If Vishal's shadow was exactly to the left of Udai, which direction was Udai facing?\n(A) East () West )North (D) South",
-  "options": {},
+  "question": "One morning Udai and Vishal were talking to each other face to face at a crossing. If Vishal's shadow was exactly to the left of Udai, which direction was Udai facing?",
+  "options": {
+   "A": "East",
+   "B": "West",
+   "C": "North",
+   "D": "South"
+  },
   "answer": "C",
   "answer_text": null,
   "answer_note": null,
@@ -1355,11 +1360,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-AE-PWD-2023-GS-AE-PWD/q047.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {

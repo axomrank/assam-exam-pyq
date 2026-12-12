@@ -64,17 +64,17 @@
   "paper": "Paper",
   "q_no": 7,
   "context": null,
-  "question": "If VARANASI is coded as WCUESGZQ, then the code of DIBRUGARH will be EKEVZMHVI (B) EJCSVHBSI\n(A) EKEVZNIYP (DEKEVZMHZQ\n(C) VARANASI BED/D WCVESGZQ Gooe Play\nISY 10 v K 2 0 10 7 *10 120 (v\nHW-2M3x3 STT\nScanned with OKEN Scanner Lh2eppV\n(A) Sunday, 1 Jon 2096 1 Jon 1010 Saturday () Friday (D) Wednesday\nIf A + B means A is the sister of B; A x B means A is the wife of B; A % B means A is the father of B; and A -B means A is the brother of B. Which of the following means T is the daughter of P? )P×Q%+S-T 9istew ()P×Q%R+S+T wif father (P×Q%R-T+S 10 $1\n(D) P×Q%R+T-S\nFind the shape to replace the '?' mark :",
+  "question": "If VARANASI is coded as WCUESGZQ, then the code of DIBRUGARH will be '_'_ .",
   "options": {
-   "A": "",
-   "B": "",
-   "C": "BED/D Gooe Play 5 0 5 6 2006 : 7: 1 IU Scanned with OKEN Scanner",
-   "D": "Lh2eppv Gooe Play"
+   "A": "EKEVZMHVI",
+   "B": "EJCSVHBSI",
+   "C": "EKEVZNIYP",
+   "D": "EKEVZMHZQ"
   },
-  "answer": null,
+  "answer": "D",
   "answer_text": null,
   "answer_note": null,
-  "answer_source": null,
+  "answer_source": "ai_answer",
   "has_visual": false,
   "text_source": "ocr",
   "page": 3,
@@ -83,15 +83,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete",
-   "options_repeat",
-   "symbols"
+   "reocr"
   ],
-  "images": [
-   "images/Dibrugarh-University-BEd-CET-2023-Paper/q007.webp",
-   "images/Dibrugarh-University-BEd-CET-2023-Paper/q007-1.webp",
-   "images/Dibrugarh-University-BEd-CET-2023-Paper/q007-2.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -250,17 +244,17 @@
   "paper": "Paper",
   "q_no": 15,
   "context": null,
-  "question": "Five friends A, B, C, D and E are standing in a row facing south but not necessarily in the same order. Only B is between A and E, C is immediate right to E and D is immediate left to A. On the basis of above information,\nwhich of the following statements is definitely true?\n(A) B is to the left of A\n(B)D is third to the left of E X\n(C) B is to the right of E : 3",
+  "question": "Five friends A, B, C, D and E are standing in a row facing south but not necessarily in the same order. Only B is between A and E, C is immediate right to E and D is immediate left to A. On the basis of above information, which of the following statements is definitely true ?",
   "options": {
-   "A": "A is second to the left of C",
-   "B": "BED/D 5 [ P.T.O. Scanned with OKEN Scanner",
-   "C": "Lh2eppv oe Play",
-   "D": "1Pointing towards a girl, Rohit said, \"She is the daughter of ony son of my grandfather\". How is Rohit related to the girl ? A Brother (B) Cousin )Father (D) Uncle"
+   "A": "B is to the left of A",
+   "B": "D is third to the left of E",
+   "C": "B is to the right of E",
+   "D": "A is second to the left of C"
   },
-  "answer": null,
+  "answer": "D",
   "answer_text": null,
   "answer_note": null,
-  "answer_source": null,
+  "answer_source": "ai_answer",
   "has_visual": false,
   "text_source": "ocr",
   "page": 5,
@@ -269,12 +263,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "match_unverified"
+   "reocr"
   ],
-  "images": [
-   "images/Dibrugarh-University-BEd-CET-2023-Paper/q015.webp",
-   "images/Dibrugarh-University-BEd-CET-2023-Paper/q015-1.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {

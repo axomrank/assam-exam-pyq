@@ -64,7 +64,7 @@
   "paper": "G3-NonTechnical",
   "q_no": 3,
   "context": null,
-  "question": "Find A and B in the addition 3A + 25 = B2.",
+  "question": "Find the values of the letters in the following :\n  3 A\n+ 2 5\n-------\n  B 2",
   "options": {
    "A": "A = 6, B = 7",
    "B": "A = 5, B = 6",
@@ -83,11 +83,9 @@
   "topic": "Logical & Analytical",
   "subtopic": "Digit puzzles",
   "flags": [
-   "math"
+   "reocr"
   ],
-  "images": [
-   "images/DME-2025-G3-NonTechnical/q003.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {

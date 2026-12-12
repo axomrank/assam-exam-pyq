@@ -35,11 +35,11 @@
   "paper": "GS-II",
   "q_no": 2,
   "context": null,
-  "question": "Examine the following statements and select the correct answer using the codes given below the statements : I. All trains are run by diesel engine. II. Some trains are run by diesel engine. III., No trains are run by diesel engine. IV. Some trains are not run by diesel engine.",
+  "question": "Read the following instructions carefully for Question Nos. 1 and 2: Each of the following two items consists of four statements. Of these four statements two cannot be true, but both can be false. Study the statements carefully and identify the statements that satisfy the above conditions. Select the correct answer using the codes given below the each set of statements.\nExamine the following statements and select the correct answer using the codes given below the statements :\nI. All trains are run by diesel engine.\nII. Some trains are run by diesel engine.\nIII. No trains are run by diesel engine.\nIV. Some trains are not run by diesel engine.",
   "options": {
    "A": "I and II",
-   "B": "BII and III",
-   "C": "I and II",
+   "B": "II and III",
+   "C": "I and III",
    "D": "I and IV"
   },
   "answer": "D",
@@ -54,11 +54,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_repeat"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-CCE-Prelims-2020-GS-II/q002.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -337,12 +335,12 @@
   "paper": "GS-II",
   "q_no": 13,
   "context": null,
-  "question": "Two statements are given below followed by two conclusions, I and II. You have to consider the statements to be true even if they seem to be at variance from commonly known facts. You have to choose which of the given conclusions, if any, follow(s) only from the given statements.\nStatements :\na. Some horses are domestic animals.\nb. Domestic animals like human contacts.\nConclusions :\nX Some horses do not like human contacts. II. All those who like human contacts are domestic animals.\nOnly conclusion I follows from the given statements\n(B) Both conclusions I and II follow from the given statements Only conclusion II follows from thegiven statements () Neither conclusion I nor II follows from the given statements",
+  "question": "Two statements are given below followed by two conclusions, I and II. You have to consider the statements to be true even if they seem to be at variance from commonly known facts. You have to choose which of the given conclusions, if any, follow(s) only from the given statements.\nStatements :\n  a. Some horses are domestic animals.\n  b. Domestic animals like human contacts.\nConclusions :\n  I. Some horses do not like human contacts.\n  II. All those who like human contacts are domestic animals.",
   "options": {
-   "A": "1. Select the correct set of mathematical symbols to fit the given equation : 50375=20",
-   "B": "$×_, $×_, }",
-   "C": "x, +, ×",
-   "D": "+-,"
+   "A": "Only conclusion I follows from the given statements",
+   "B": "Both conclusions I and II follow from the given statements",
+   "C": "Only conclusion II follows from the given statements",
+   "D": "Neither conclusion I nor II follows from the given statements"
   },
   "answer": "D",
   "answer_text": null,
@@ -356,13 +354,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "symbols",
-   "math",
-   "match_unverified"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-CCE-Prelims-2020-GS-II/q013.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -551,12 +545,17 @@
   "paper": "GS-II",
   "q_no": 21,
   "context": null,
-  "question": "Consider the following statements : I. Man is mortal. II. Rajib is a man. III. Rekha is a female. IV. Therefore, Rekha is not mortal. We all know that the conclusion given in IV is wrong. Can you pinpoint the statement(s) given in I, II and III that need(s) to be rewritten to remove the confusion? ( Statement needs to be rewritten to justify the conclusion in statement IV above\n(B) Both statementsI and II need to be rewrittento justify the conclusion in statement IVabove\n(C) Both statements I and II need to be changed to justify the conclusion in statement IV above Rewriting statement I will be enough to justify the conclusion in statement IV above",
-  "options": {},
-  "answer": null,
+  "question": "Consider the following statements:\nI. Man is mortal.\nII. Rajib is a man.\nIII. Rekha is a female.\nIV. Therefore, Rekha is not mortal.\nWe all know that the conclusion given in IV is wrong. Can you pinpoint the statement(s) given in I, II and III that need(s) to be rewritten to remove the confusion?",
+  "options": {
+   "A": "Statement II needs to be rewritten to justify the conclusion in statement IV above",
+   "B": "Both statements II and III need to be rewritten to justify the conclusion in statement IV above",
+   "C": "Both statements I and II need to be changed to justify the conclusion in statement IV above",
+   "D": "Rewriting statement I will be enough to justify the conclusion in statement IV above"
+  },
+  "answer": "D",
   "answer_text": null,
   "answer_note": null,
-  "answer_source": null,
+  "answer_source": "ai_answer",
   "has_visual": false,
   "text_source": "ocr",
   "page": 4,
@@ -565,11 +564,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-CCE-Prelims-2020-GS-II/q021.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -815,12 +812,17 @@
   "paper": "GS-II",
   "q_no": 33,
   "context": null,
-  "question": "What would come next in the series given below? 2Z5, 7Y7, 14X9, 23W11, 34V13, ? 47U15 47V14\n(C) 45U15\nD)27U24",
-  "options": {},
-  "answer": null,
+  "question": "What would come next in the series given below?\n225, 7Y7, 14X9, 23W11, 34V13, ?",
+  "options": {
+   "A": "47U15",
+   "B": "47V14",
+   "C": "45U15",
+   "D": "27U24"
+  },
+  "answer": "A",
   "answer_text": null,
   "answer_note": null,
-  "answer_source": null,
+  "answer_source": "ai_answer",
   "has_visual": false,
   "text_source": "ocr",
   "page": 5,
@@ -829,11 +831,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-CCE-Prelims-2020-GS-II/q033.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -959,12 +959,17 @@
   "paper": "GS-II",
   "q_no": 38,
   "context": null,
-  "question": "If air is called water, water is called brown, brown is called dust, dust is called green and green is called cloud, then in which of the following do fishes live? TV (V) Water () Brown Dust",
-  "options": {},
-  "answer": null,
+  "question": "If air is called water, water is called brown, brown is called dust, dust is called green and green is called cloud, then in which of the following do fishes live?",
+  "options": {
+   "A": "Air",
+   "B": "Water",
+   "C": "Brown",
+   "D": "Dust"
+  },
+  "answer": "C",
   "answer_text": null,
   "answer_note": null,
-  "answer_source": null,
+  "answer_source": "ai_answer",
   "has_visual": false,
   "text_source": "ocr",
   "page": 5,
@@ -973,11 +978,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-CCE-Prelims-2020-GS-II/q038.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -987,12 +990,17 @@
   "paper": "GS-II",
   "q_no": 39,
   "context": null,
-  "question": "If 17th March, 2018 is Saturday, which day is 5th October, 2020? Monday ·\n(B) Saturday\n(C) Sunday\n(D)Tuesday",
-  "options": {},
-  "answer": null,
+  "question": "If 17th March, 2018 is Saturday, which day is 5th October, 2020?",
+  "options": {
+   "A": "Monday",
+   "B": "Saturday",
+   "C": "Sunday",
+   "D": "Tuesday"
+  },
+  "answer": "A",
   "answer_text": null,
   "answer_note": null,
-  "answer_source": null,
+  "answer_source": "ai_answer",
   "has_visual": false,
   "text_source": "ocr",
   "page": 5,
@@ -1001,11 +1009,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-CCE-Prelims-2020-GS-II/q039.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {

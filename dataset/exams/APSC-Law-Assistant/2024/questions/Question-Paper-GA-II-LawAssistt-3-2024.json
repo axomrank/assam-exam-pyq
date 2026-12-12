@@ -6,12 +6,12 @@
   "paper": "Question-Paper-GA-II-LawAssistt-3-2024",
   "q_no": 1,
   "context": null,
-  "question": "Match List-I with List-II regarding the Kumbh Mela :\nList-I List-II ( Mela type) (Frequency in years):\n  a. Kumbh Mela .Every\n  b. Ardh Kumbh Mela\n  c. Purna Kumbh Mela\nList-II:\n  2. Every 3 years\n  3. Every 144 years\n  6 years",
+  "question": "Match List-I with List-II regarding the Kumbh Mela :\nList-I (Mela type):\n  a. Kumbh Mela\n  b. Ardh Kumbh Mela\n  c. Purna Kumbh Mela\n  d. Maha Kumbh Mela\nList-II (Frequency in years):\n  1. Every 6 years\n  2. Every 3 years\n  3. Every 144 years\n  4. Every 12 years\nSelect the correct answer from the codes given below.",
   "options": {
-   "A": "d. Maha Kumbh Mela 4. Every 12 years Select the correct answer from the codes given below.",
-   "B": "a b c d 1 2 4 3 Ba b c d 4 3 1 2",
-   "C": "b c d 4 1 2 3",
-   "D": "a b c d 2 1 4 3"
+   "A": "a-1, b-2, c-4, d-3",
+   "B": "a-4, b-3, c-1, d-2",
+   "C": "a-4, b-1, c-2, d-3",
+   "D": "a-2, b-1, c-4, d-3"
   },
   "answer": "D",
   "answer_text": null,
@@ -26,11 +26,9 @@
   "subtopic": "",
   "match": true,
   "flags": [
-   "match_unverified"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-Law-Assistant-2024-Question-Paper-GA-II-LawAssistt-3-2024/q001.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {

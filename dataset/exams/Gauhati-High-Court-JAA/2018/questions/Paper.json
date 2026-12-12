@@ -903,12 +903,17 @@
   "paper": "Paper",
   "q_no": 31,
   "context": null,
-  "question": "Postpone A Defy B Defer C",
-  "options": {},
-  "answer": null,
+  "question": "Choose the correct synonym (question number 31 to 40)\nPostpone",
+  "options": {
+   "A": "Defy",
+   "B": "Defer",
+   "C": "Differ",
+   "D": "Advance"
+  },
+  "answer": "B",
   "answer_text": null,
   "answer_note": null,
-  "answer_source": null,
+  "answer_source": "ai_answer",
   "has_visual": false,
   "text_source": "ocr",
   "page": 3,
@@ -917,11 +922,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete"
+   "reocr"
   ],
-  "images": [
-   "images/Gauhati-High-Court-JAA-2018-Paper/q031.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -1024,12 +1027,17 @@
   "paper": "Paper",
   "q_no": 35,
   "context": null,
-  "question": "Paltry A Sufficient",
-  "options": {},
-  "answer": null,
+  "question": "Choose the correct synonym (question number 31 to 40)\nPaltry",
+  "options": {
+   "A": "Sufficient",
+   "B": "Average",
+   "C": "Poetry",
+   "D": "Insignificant"
+  },
+  "answer": "D",
   "answer_text": null,
   "answer_note": null,
-  "answer_source": null,
+  "answer_source": "ai_answer",
   "has_visual": false,
   "text_source": "ocr",
   "page": 4,
@@ -1038,11 +1046,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete"
+   "reocr"
   ],
-  "images": [
-   "images/Gauhati-High-Court-JAA-2018-Paper/q035.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -1145,12 +1151,17 @@
   "paper": "Paper",
   "q_no": 39,
   "context": null,
-  "question": "Essential A Unavoidable",
-  "options": {},
-  "answer": null,
+  "question": "Choose the correct synonym (question number 31 to 40)\nEssential",
+  "options": {
+   "A": "Unavoidable",
+   "B": "Desirable",
+   "C": "Advisable",
+   "D": "Beneficial"
+  },
+  "answer": "A",
   "answer_text": null,
   "answer_note": null,
-  "answer_source": null,
+  "answer_source": "ai_answer",
   "has_visual": false,
   "text_source": "ocr",
   "page": 4,
@@ -1159,11 +1170,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete"
+   "reocr"
   ],
-  "images": [
-   "images/Gauhati-High-Court-JAA-2018-Paper/q039.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -1449,12 +1458,17 @@
   "paper": "Paper",
   "q_no": 49,
   "context": null,
-  "question": "Frugal A Miserable",
-  "options": {},
-  "answer": null,
+  "question": "Choose the correct antonym (question number 41 to 50)\nFrugal",
+  "options": {
+   "A": "Miserable",
+   "B": "Poor",
+   "C": "Extravagant",
+   "D": "Happy"
+  },
+  "answer": "C",
   "answer_text": null,
   "answer_note": null,
-  "answer_source": null,
+  "answer_source": "ai_answer",
   "has_visual": false,
   "text_source": "ocr",
   "page": 4,
@@ -1463,11 +1477,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete"
+   "reocr"
   ],
-  "images": [
-   "images/Gauhati-High-Court-JAA-2018-Paper/q049.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -2509,12 +2521,17 @@
   "paper": "Paper",
   "q_no": 85,
   "context": null,
-  "question": "Look at this series: 5,8,13,11,14,19,..., What number should come next A -2 B 17",
-  "options": {},
-  "answer": null,
+  "question": "Complete the Series (Q. No. 85-90)\nLook at this series: 5,8,13,11,14,19,......... What number should come next",
+  "options": {
+   "A": "-2",
+   "B": "17",
+   "C": "0",
+   "D": "-3"
+  },
+  "answer": "B",
   "answer_text": null,
   "answer_note": null,
-  "answer_source": null,
+  "answer_source": "ai_answer",
   "has_visual": false,
   "text_source": "ocr",
   "page": 6,
@@ -2523,11 +2540,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete"
+   "reocr"
   ],
-  "images": [
-   "images/Gauhati-High-Court-JAA-2018-Paper/q085.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -2537,12 +2552,17 @@
   "paper": "Paper",
   "q_no": 86,
   "context": null,
-  "question": "Look at this series: 6,15,13,17,26,... What number should come next A 22 B 28",
-  "options": {},
-  "answer": null,
+  "question": "Complete the Series (Q. No. 85-90)\nLook at this series: 6,15,13,17,26,...... What number should come next",
+  "options": {
+   "A": "22",
+   "B": "28",
+   "C": "29",
+   "D": "24"
+  },
+  "answer": "D",
   "answer_text": null,
   "answer_note": null,
-  "answer_source": null,
+  "answer_source": "ai_answer",
   "has_visual": false,
   "text_source": "ocr",
   "page": 6,
@@ -2551,11 +2571,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete"
+   "reocr"
   ],
-  "images": [
-   "images/Gauhati-High-Court-JAA-2018-Paper/q086.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -2565,12 +2583,17 @@
   "paper": "Paper",
   "q_no": 87,
   "context": null,
-  "question": "Look at this series: 21,3,24,6,30, What number should come next A 3 B",
-  "options": {},
-  "answer": null,
+  "question": "Complete the Series (Q. No. 85-90)\nLook at this series: 21,3,24,6,30, ......... What number should come next",
+  "options": {
+   "A": "3",
+   "B": "5",
+   "C": "4",
+   "D": "7"
+  },
+  "answer": "A",
   "answer_text": null,
   "answer_note": null,
-  "answer_source": null,
+  "answer_source": "ai_answer",
   "has_visual": false,
   "text_source": "ocr",
   "page": 6,
@@ -2579,11 +2602,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete"
+   "reocr"
   ],
-  "images": [
-   "images/Gauhati-High-Court-JAA-2018-Paper/q087.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -2593,12 +2614,17 @@
   "paper": "Paper",
   "q_no": 88,
   "context": null,
-  "question": "Look at this series: 100,107,207,214,421,428 A 842 B 442",
-  "options": {},
-  "answer": null,
+  "question": "Complete the Series (Q. No. 85-90)\nLook at this series: 100,107,207,214,421,428 ......... What number should come next",
+  "options": {
+   "A": "842",
+   "B": "442",
+   "C": "435",
+   "D": "849"
+  },
+  "answer": "D",
   "answer_text": null,
   "answer_note": null,
-  "answer_source": null,
+  "answer_source": "ai_answer",
   "has_visual": false,
   "text_source": "ocr",
   "page": 6,
@@ -2607,11 +2633,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete"
+   "reocr"
   ],
-  "images": [
-   "images/Gauhati-High-Court-JAA-2018-Paper/q088.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -2652,12 +2676,17 @@
   "paper": "Paper",
   "q_no": 90,
   "context": null,
-  "question": "Look at this series: 45,51,57,53,59,65, …... What number should come next A 61 B E9",
-  "options": {},
-  "answer": null,
+  "question": "Complete the Series (Q. No. 85-90)\nLook at this series: 45,51,57,53,59,65, ......... What number should come next",
+  "options": {
+   "A": "61",
+   "B": "63",
+   "C": "71",
+   "D": "69"
+  },
+  "answer": "A",
   "answer_text": null,
   "answer_note": null,
-  "answer_source": null,
+  "answer_source": "ai_answer",
   "has_visual": false,
   "text_source": "ocr",
   "page": 6,
@@ -2666,11 +2695,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete"
+   "reocr"
   ],
-  "images": [
-   "images/Gauhati-High-Court-JAA-2018-Paper/q090.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -2880,12 +2907,17 @@
   "paper": "Paper",
   "q_no": 98,
   "context": null,
-  "question": "School A Building B Blackboard",
-  "options": {},
-  "answer": null,
+  "question": "Choose the word that is the most essential part of the underlined word.\nSchool",
+  "options": {
+   "A": "Building",
+   "B": "Blackboard",
+   "C": "Teacher",
+   "D": "Report Card"
+  },
+  "answer": "C",
   "answer_text": null,
   "answer_note": null,
-  "answer_source": null,
+  "answer_source": "ai_answer",
   "has_visual": false,
   "text_source": "ocr",
   "page": 7,
@@ -2894,11 +2926,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete"
+   "reocr"
   ],
-  "images": [
-   "images/Gauhati-High-Court-JAA-2018-Paper/q098.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {

@@ -1009,7 +1009,7 @@
    "A": "Avoiding any criticism of public figures",
    "B": "Reporting any positive news",
    "C": "Considering the potential harm of reporting and balancing it with the public right to know",
-   "D": "Ignoring the potential conse-quences of news reporting"
+   "D": "Ignoring the potential consequences of news reporting"
   },
   "answer": "C",
   "answer_text": null,
@@ -1022,10 +1022,10 @@
   "subject": "",
   "topic": "",
   "subtopic": "",
-  "flags": [],
-  "images": [
-   "images/APSC-Junior-IPR-Officer-2023-JrInfoPR-19-2023/q036.webp"
+  "flags": [
+   "reocr"
   ],
+  "images": [],
   "in_site": true
  },
  {
@@ -2451,11 +2451,11 @@
   "paper": "JrInfoPR-19-2023",
   "q_no": 85,
   "context": null,
-  "question": "NULM aims for IY universal coverage of urban poor II. skill development of urban poor III. credit facilities for urban poor IV. guaranteed employment of urban poor",
+  "question": "NULM aims for\nI. universal coverage of urban poor\nII. skill development of urban poor\nIII. credit facilities for urban poor\nIV. guaranteed employment of urban poor\nSelect the correct answer from the above using the codes given below.",
   "options": {
-   "A": "Select the correct answer from the above using the codes given below. ln ot (A) I and II only",
+   "A": "I and II only",
    "B": "II and III only",
-   "C": "d 'n(C) I, II and IIIw eablnU",
+   "C": "I, II and III",
    "D": "I and IV"
   },
   "answer": "C",
@@ -2470,11 +2470,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "match_unverified"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-Junior-IPR-Officer-2023-JrInfoPR-19-2023/q085.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {

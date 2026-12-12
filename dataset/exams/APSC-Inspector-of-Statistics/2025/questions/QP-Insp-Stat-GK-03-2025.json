@@ -839,8 +839,13 @@
   "paper": "QP-Insp-Stat-GK-03-2025",
   "q_no": 29,
   "context": "Directions (For Q. Nos. 28 to 30) : Study\nthe following information to answer the\ngiven questions.\nThere is a cube in which one pair of\nadjacent faces is painted red, the second\npair of adjacent faces is painted blue and\nthe third pair of adjacent faces is painted\ngreen. This cube is now cut into 216\nidentical smaller cubes.",
-  "question": "How many small cubes will be there with at least two different colours on their faces?\n(A) 64\n) 33",
-  "options": {},
+  "question": "Directions (For Q. Nos. 28 to 30) : Study the following information to answer the given questions.\nThere is a cube in which one pair of adjacent faces is painted red, the second pair of adjacent faces is painted blue and the third pair of adjacent faces is painted green. This cube is now cut into 216 identical smaller cubes.\nHow many small cubes will be there with at least two different colours on their faces?",
+  "options": {
+   "A": "64",
+   "B": "54",
+   "C": "33",
+   "D": "44"
+  },
   "answer": "D",
   "answer_text": null,
   "answer_note": null,
@@ -853,11 +858,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-Inspector-of-Statistics-2025-QP-Insp-Stat-GK-03-2025/q029.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -1223,12 +1226,12 @@
   "paper": "QP-Insp-Stat-GK-03-2025",
   "q_no": 43,
   "context": null,
-  "question": "If the second hand of a wall clock moves by 300°, then by how many degrees does the minute hand move in the same time?\n(A) 5° : (B) 20° ) 30° (D) 150°\nDirections (For Q. Nos. 44 and 45) : The following figure consists of three intersecting circles that represents the students of class X of a school. The",
+  "question": "If the second hand of a wall clock moves by 300°, then by how many degrees does the minute hand move in the same time?",
   "options": {
-   "A": "students who like the subjects Computer,",
-   "B": "Mathematics and Biology are represented",
-   "C": "by circles P, Q and R respectively as shown",
-   "D": "below. P a d e Q c f b g R"
+   "A": "5°",
+   "B": "20°",
+   "C": "30°",
+   "D": "150°"
   },
   "answer": "A",
   "answer_text": null,
@@ -1242,11 +1245,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "layout"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-Inspector-of-Statistics-2025-QP-Insp-Stat-GK-03-2025/q043.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -1729,7 +1730,7 @@
   "paper": "QP-Insp-Stat-GK-03-2025",
   "q_no": 59,
   "context": null,
-  "question": "lim(x)$==}$ x→∞",
+  "question": "lim (x→∞) x raised to the power (1/x) = ?",
   "options": {
    "A": "1",
    "B": "0",
@@ -1748,13 +1749,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "symbols",
-   "math",
-   "low_confidence"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-Inspector-of-Statistics-2025-QP-Insp-Stat-GK-03-2025/q059.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -2430,11 +2427,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "layout"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-Inspector-of-Statistics-2025-QP-Insp-Stat-GK-03-2025/q083.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {

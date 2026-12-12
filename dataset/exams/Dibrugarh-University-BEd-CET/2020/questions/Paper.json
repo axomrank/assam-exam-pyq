@@ -122,12 +122,12 @@
   "paper": "Paper",
   "q_no": 5,
   "context": null,
-  "question": "The project REPLAN is related to :\n(A) Rehabilitation of Divyangjan\n(B) Redevelopment of cities",
+  "question": "The project REPLAN is related to :",
   "options": {
-   "A": "Reallocation of funds between Centre and States",
-   "B": "Reducing Plastic in Nature",
-   "C": "B/EDA 3 [ P.T.O.",
-   "D": "ooe Play"
+   "A": "Rehabilitation of Divyangjan",
+   "B": "Redevelopment of cities",
+   "C": "Reallocation of funds between Centre and States",
+   "D": "Reducing Plastic in Nature"
   },
   "answer": "D",
   "answer_text": null,
@@ -141,13 +141,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "low_confidence",
-   "match_unverified"
+   "reocr"
   ],
-  "images": [
-   "images/Dibrugarh-University-BEd-CET-2020-Paper/q005.webp",
-   "images/Dibrugarh-University-BEd-CET-2020-Paper/q005-1.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -1077,12 +1073,17 @@
   "paper": "Paper",
   "q_no": 40,
   "context": null,
-  "question": "The sum of digits of a two digit number is 6. On reversing its digits, the new number is 18 less than the original number. The number is :\n(A) 24 : (B) 42 st )52 ? (C) 25 a certain code,GAMESMAN is Written asAGMEMSAN.How would",
-  "options": {},
-  "answer": null,
+  "question": "The sum of digits of a two digit number is 6. On reversing its digits, the new number is 18 less than the original number. The number is :",
+  "options": {
+   "A": "24",
+   "B": "42",
+   "C": "25",
+   "D": "52"
+  },
+  "answer": "B",
   "answer_text": null,
   "answer_note": null,
-  "answer_source": null,
+  "answer_source": "ai_answer",
   "has_visual": false,
   "text_source": "ocr",
   "page": 9,
@@ -1091,11 +1092,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete"
+   "reocr"
   ],
-  "images": [
-   "images/Dibrugarh-University-BEd-CET-2020-Paper/q040.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -1134,17 +1133,17 @@
   "paper": "Paper",
   "q_no": 42,
   "context": null,
-  "question": "Insert the missing number in the following series :\n11 16\n2 4 ?,\n13 7'\t21 31\nle\t10\n8\n5\tD 13\n13\nBED/A\nPage- 8\n\t\nooe Play",
+  "question": "Insert the missing number in the following series :\n2/3, 4/7, ?, 11/21, 16/31",
   "options": {
-   "A": "",
-   "B": "",
-   "C": "",
-   "D": ""
+   "A": "10/8",
+   "B": "6/10",
+   "C": "5/13",
+   "D": "7/13"
   },
-  "answer": null,
+  "answer": "D",
   "answer_text": null,
   "answer_note": null,
-  "answer_source": null,
+  "answer_source": "ai_answer",
   "has_visual": false,
   "text_source": "ocr",
   "page": 9,
@@ -1153,13 +1152,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete",
-   "options_repeat"
+   "reocr"
   ],
-  "images": [
-   "images/Dibrugarh-University-BEd-CET-2020-Paper/q042.webp",
-   "images/Dibrugarh-University-BEd-CET-2020-Paper/q042-1.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -1169,17 +1164,17 @@
   "paper": "Paper",
   "q_no": 43,
   "context": null,
-  "question": "Find out the odd number in the sequence : 126, 127, 130, 135, 142, 151, 165\nA)130\nC) 165 : 142\n(D) 151\nA and D, B is below E. Which is at the bottom ?",
+  "question": "Find out the odd number in the sequence :\n126, 127, 130, 135, 142, 151, 165",
   "options": {
-   "A": "E I lI",
-   "B": "A",
-   "C": "B",
-   "D": ""
+   "A": "130",
+   "B": "142",
+   "C": "165",
+   "D": "151"
   },
-  "answer": null,
+  "answer": "C",
   "answer_text": null,
   "answer_note": null,
-  "answer_source": null,
+  "answer_source": "ai_answer",
   "has_visual": false,
   "text_source": "ocr",
   "page": 10,
@@ -1188,11 +1183,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete"
+   "reocr"
   ],
-  "images": [
-   "images/Dibrugarh-University-BEd-CET-2020-Paper/q043.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -1231,12 +1224,17 @@
   "paper": "Paper",
   "q_no": 46,
   "context": null,
-  "question": "AGARTALA is written in the code as 14168171, the code of AGRA is : ) 1641\n(B) 1416\n(C) 1441 ( 1461",
-  "options": {},
-  "answer": null,
+  "question": "AGARTALA is written in the code as 14168171, the code of AGRA is :",
+  "options": {
+   "A": "1641",
+   "B": "1416",
+   "C": "1441",
+   "D": "1461"
+  },
+  "answer": "D",
   "answer_text": null,
   "answer_note": null,
-  "answer_source": null,
+  "answer_source": "ai_answer",
   "has_visual": false,
   "text_source": "ocr",
   "page": 10,
@@ -1245,11 +1243,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete"
+   "reocr"
   ],
-  "images": [
-   "images/Dibrugarh-University-BEd-CET-2020-Paper/q046.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -1374,17 +1370,17 @@
   "paper": "Paper",
   "q_no": 52,
   "context": null,
-  "question": "If 7*3/8 stands for 80, then 8/2*9 is: 1743, 86",
+  "question": "If 7*3/8 stands for 80, then 8/2*9 is :",
   "options": {
    "A": "90",
-   "B": "25 s4 -1301",
-   "C": "40 (6 t 5 )XB",
-   "D": "19"
+   "B": "25",
+   "C": "19",
+   "D": "40"
   },
-  "answer": null,
+  "answer": "B",
   "answer_text": null,
   "answer_note": null,
-  "answer_source": null,
+  "answer_source": "ai_answer",
   "has_visual": false,
   "text_source": "ocr",
   "page": 11,
@@ -1393,11 +1389,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "low_confidence"
+   "reocr"
   ],
-  "images": [
-   "images/Dibrugarh-University-BEd-CET-2020-Paper/q052.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -1467,12 +1461,12 @@
   "paper": "Paper",
   "q_no": 55,
   "context": null,
-  "question": "Read the following information to answer the given question. A B C D E F are sitting in a row. * E and F are in the centre, A and B are at the ends. int * * C is sitting on the left of A Who is sitting three places on the right of D?\n(B) C",
+  "question": "Read the following information to answer the given question.\n* A B C D E F are sitting in a row.\n* E and F are in the centre, A and B are at the ends.\n* C is sitting on the left of A.\nWho is sitting three places on the right of D ?",
   "options": {
    "A": "B",
-   "B": "D",
-   "C": "LA 11 CAEF [P.T.O.",
-   "D": "BED/A 2 D"
+   "B": "C",
+   "C": "A",
+   "D": "D"
   },
   "answer": "B",
   "answer_text": null,
@@ -1486,11 +1480,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "match_unverified"
+   "reocr"
   ],
-  "images": [
-   "images/Dibrugarh-University-BEd-CET-2020-Paper/q055.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {

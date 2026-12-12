@@ -758,12 +758,12 @@
   "paper": "Paper",
   "q_no": 28,
   "context": null,
-  "question": "As a teacher what will you do, if a student fails to answer a question asked by you?\n(A) You will ask the question to another student.\n(B)You yourself will give the answer of the question.",
+  "question": "As a teacher what will you do, if a student fails to answer a question asked by you ?",
   "options": {
-   "A": "You will suggest the student to study hard.",
-   "B": "You will give clues to lead the student to the answer of the question.",
-   "C": "BED/A 9 [ P.T.O.",
-   "D": "Lh2eppv Googe Play"
+   "A": "You will ask the question to another student.",
+   "B": "You yourself will give the answer of the question.",
+   "C": "You will suggest the student to study hard.",
+   "D": "You will give clues to lead the student to the answer of the question."
   },
   "answer": "D",
   "answer_text": null,
@@ -777,12 +777,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "match_unverified"
+   "reocr"
   ],
-  "images": [
-   "images/Dibrugarh-University-BEd-CET-2022-Paper/q028.webp",
-   "images/Dibrugarh-University-BEd-CET-2022-Paper/q028-1.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -1055,17 +1052,17 @@
   "paper": "Paper",
   "q_no": 39,
   "context": null,
-  "question": "FISCAL, SCRIBE, SELECT, INSIDE, MAYHEM, PURIFY, FLANGE , ????? Logically, what word comes next?\n(A)RHYTHM : (B)SACRED GUILTY (DOXYGEN\n40. + = C o + α = O\n? + =\nWhich square below should replace the question mark in the above figure ?",
+  "question": "FISCAL, SCRIBE, SELECT, INSIDE, MAYHEM, PURIFY, FLANGE, ?????\nLogically, what word comes next ?",
   "options": {
-   "A": "o O",
-   "B": "",
-   "C": "O",
-   "D": ""
+   "A": "RHYTHM",
+   "B": "SACRED",
+   "C": "GUILTY",
+   "D": "OXYGEN"
   },
-  "answer": null,
+  "answer": "A",
   "answer_text": null,
   "answer_note": null,
-  "answer_source": null,
+  "answer_source": "ai_answer",
   "has_visual": true,
   "text_source": "ocr",
   "page": 12,
@@ -1074,13 +1071,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete",
-   "options_repeat",
-   "math"
+   "reocr"
   ],
-  "images": [
-   "images/Dibrugarh-University-BEd-CET-2022-Paper/q039.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -1125,17 +1118,17 @@
   "paper": "Paper",
   "q_no": 41,
   "context": null,
-  "question": "A, AB, ABD, ABDG, ABDGK, ?????? What group of letters comes next?\n(A)ABDGKP : (ABDPKG\n(C)ABPDGK : (D)GKABDL\nBED/A 12 Lh2eppv Gola 42. Which set of symbols should replace the question marks?",
+  "question": "A, AB, ABD, ABDG, ABDGK, ??????\nWhat group of letters comes next ?",
   "options": {
-   "A": "",
-   "B": "",
-   "C": "",
-   "D": ""
+   "A": "ABDGKP",
+   "B": "ABDPKG",
+   "C": "ABPDGK",
+   "D": "GKABDL"
   },
-  "answer": null,
+  "answer": "A",
   "answer_text": null,
   "answer_note": null,
-  "answer_source": null,
+  "answer_source": "ai_answer",
   "has_visual": false,
   "text_source": "ocr",
   "page": 12,
@@ -1144,13 +1137,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete",
-   "options_repeat"
+   "reocr"
   ],
-  "images": [
-   "images/Dibrugarh-University-BEd-CET-2022-Paper/q041.webp",
-   "images/Dibrugarh-University-BEd-CET-2022-Paper/q041-1.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -1223,12 +1212,12 @@
   "paper": "Paper",
   "q_no": 44,
   "context": null,
-  "question": "Statement : The oceans are store house of practically every mineral including 38 U2. But like most other minerals it is found in extremely low concentration about 3 grams per 1000 tons of water. Conclusion-I: Sea water contains silver and iron. Conclusion-II : Gold is found about 3 grams per 1000 tons of water.\n(A) Only conclusion I follows",
+  "question": "Statement : The oceans are store house of practically every mineral including ²³⁸U₉₂. But like most other minerals it is found in extremely low concentration about 3 grams per 1000 tons of water.\nConclusion-I : Sea water contains silver and iron.\nConclusion-II : Gold is found about 3 grams per 1000 tons of water.",
   "options": {
-   "A": "Only conclusion II follows",
-   "B": "Both I and II follows",
-   "C": "Neither I nor II follows",
-   "D": "BED/A 13 [ P.T.O."
+   "A": "Only conclusion I follows",
+   "B": "Only conclusion II follows",
+   "C": "Both I and II follows",
+   "D": "Neither I nor II follows"
   },
   "answer": "B",
   "answer_text": null,
@@ -1242,11 +1231,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "match_unverified"
+   "reocr"
   ],
-  "images": [
-   "images/Dibrugarh-University-BEd-CET-2022-Paper/q044.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -1285,17 +1272,17 @@
   "paper": "Paper",
   "q_no": 46,
   "context": null,
-  "question": "In a group of 15 students, 7 students have studied Latin, 8 students have studied Greek, and 3 students have not studied either. How many of these studied both Latin and Greek?",
+  "question": "In a group of 15 students, 7 students have studied Latin, 8 students have studied Greek, and 3 students have not studied either. How many of these studied both Latin and Greek ?",
   "options": {
-   "A": "0 (0",
-   "B": "",
+   "A": "0",
+   "B": "3",
    "C": "4",
    "D": "5"
   },
-  "answer": null,
+  "answer": "B",
   "answer_text": null,
   "answer_note": null,
-  "answer_source": null,
+  "answer_source": "ai_answer",
   "has_visual": false,
   "text_source": "ocr",
   "page": 14,
@@ -1304,11 +1291,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete"
+   "reocr"
   ],
-  "images": [
-   "images/Dibrugarh-University-BEd-CET-2022-Paper/q046.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {

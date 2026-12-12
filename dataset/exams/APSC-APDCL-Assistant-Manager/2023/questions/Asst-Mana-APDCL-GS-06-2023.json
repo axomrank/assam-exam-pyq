@@ -646,10 +646,10 @@
   "paper": "Asst-Mana-APDCL-GS-06-2023",
   "q_no": 23,
   "context": null,
-  "question": "A total of how many bit codes are used for teleprinter machines by the Murray code'?",
+  "question": "A total of how many bit codes are used for teleprinter machines by the 'Murray code'?",
   "options": {
    "A": "25",
-   "B": "",
+   "B": "9",
    "C": "5",
    "D": "4"
   },
@@ -665,11 +665,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-APDCL-Assistant-Manager-2023-Asst-Mana-APDCL-GS-06-2023/q023.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -2074,8 +2072,13 @@
   "paper": "Asst-Mana-APDCL-GS-06-2023",
   "q_no": 72,
   "context": null,
-  "question": "The government has embarked on\n(A) : (B)",
-  "options": {},
+  "question": "Spot the grammatical errors in the given sentences (Question Nos. 71-76) :\nThe government has embarked on a intense industrialization programme.",
+  "options": {
+   "A": "The government",
+   "B": "has embarked on",
+   "C": "a intense",
+   "D": "industrialization programme"
+  },
   "answer": "C",
   "answer_text": null,
   "answer_note": null,
@@ -2088,11 +2091,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-APDCL-Assistant-Manager-2023-Asst-Mana-APDCL-GS-06-2023/q072.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {

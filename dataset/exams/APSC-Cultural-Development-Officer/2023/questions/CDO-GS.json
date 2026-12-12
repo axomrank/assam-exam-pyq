@@ -1945,8 +1945,13 @@
   "paper": "CDO-GS",
   "q_no": 67,
   "context": null,
-  "question": "If 'A3T15R' stands for 'ACTOR' and D1T5' stands for DATE', then how will you code ROTATE?\n(A) R15T1T5 (B) R16T1T5\n(C) R15T1T6 ·(D) L15C1T7",
-  "options": {},
+  "question": "If 'A3T15R' stands for 'ACTOR' and 'D1T5' stands for 'DATE', then how will you code 'ROTATE'?",
+  "options": {
+   "A": "R15T1T5",
+   "B": "R16T1T5",
+   "C": "R15T1T6",
+   "D": "L15C1T7"
+  },
   "answer": "A",
   "answer_text": null,
   "answer_note": null,
@@ -1959,11 +1964,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-Cultural-Development-Officer-2023-CDO-GS/q067.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -2059,8 +2062,13 @@
   "paper": "CDO-GS",
   "q_no": 71,
   "context": null,
-  "question": "If ROSE is coded as 6821, CHAIR is coded as 73456 and PREACH is coded as 961473, what will be the\ncode for SEARCH? )246173 (B) 214763\n(C) 214673 (216473",
-  "options": {},
+  "question": "If ROSE is coded as 6821, CHAIR is coded as 73456 and PREACH is coded as 961473, what will be the code for SEARCH?",
+  "options": {
+   "A": "246173",
+   "B": "214763",
+   "C": "214673",
+   "D": "216473"
+  },
   "answer": "C",
   "answer_text": null,
   "answer_note": null,
@@ -2073,11 +2081,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-Cultural-Development-Officer-2023-CDO-GS/q071.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -2203,8 +2209,13 @@
   "paper": "CDO-GS",
   "q_no": 76,
   "context": null,
-  "question": "Drama' is related to 'Director', in the same way as Magazine' is related to\n(A) Story (B) Editor\n(C) Reader Printer",
-  "options": {},
+  "question": "'Drama' is related to 'Director', in the same way as 'Magazine' is related to",
+  "options": {
+   "A": "Story",
+   "B": "Editor",
+   "C": "Reader",
+   "D": "Printer"
+  },
   "answer": "B",
   "answer_text": null,
   "answer_note": null,
@@ -2217,11 +2228,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-Cultural-Development-Officer-2023-CDO-GS/q076.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -2378,12 +2387,12 @@
   "paper": "CDO-GS",
   "q_no": 82,
   "context": null,
-  "question": "Fill in the missing number in the following arrangement based on some principle : 8 6 4 3 ? 7 14 16 18",
+  "question": "Fill in the missing number in the following arrangement based on some principle :\n8 | 6 | 4\n3 | ? | 7\n14 | 16 | 18",
   "options": {
-   "A": "",
+   "A": "4",
    "B": "5",
    "C": "6",
-   "D": "08"
+   "D": "8"
   },
   "answer": "B",
   "answer_text": null,
@@ -2397,11 +2406,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-Cultural-Development-Officer-2023-CDO-GS/q082.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -2469,8 +2476,13 @@
   "paper": "CDO-GS",
   "q_no": 85,
   "context": null,
-  "question": "X and Y are siblings. C and D are wife and husband, respectively. X is the only son of C. F is the sister of D. How is Y related to F? 8e () Niece Nephew Uncle ) Cousin",
-  "options": {},
+  "question": "X and Y are siblings. C and D are wife and husband, respectively. X is the only son of C. F is the sister of D. How is Y related to F?",
+  "options": {
+   "A": "Niece",
+   "B": "Nephew",
+   "C": "Uncle",
+   "D": "Cousin"
+  },
   "answer": "A",
   "answer_text": null,
   "answer_note": null,
@@ -2483,11 +2495,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-Cultural-Development-Officer-2023-CDO-GS/q085.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {

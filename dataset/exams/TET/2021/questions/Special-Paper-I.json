@@ -1617,7 +1617,7 @@
   "paper": "Special-Paper-I",
   "q_no": 56,
   "context": null,
-  "question": "What is the middle term of the magic square ?",
+  "question": "What is the middle term of the magic square?\n20 | 13 | 18\n15 | ? | 19\n16 | 21 | 14",
   "options": {
    "A": "12",
    "B": "22",
@@ -1635,10 +1635,10 @@
   "subject": "Reasoning",
   "topic": "Logical & Analytical",
   "subtopic": "Magic squares",
-  "flags": [],
-  "images": [
-   "images/TET-2021-Special-Paper-I/q056.webp"
+  "flags": [
+   "reocr"
   ],
+  "images": [],
   "in_site": true
  },
  {
@@ -1708,7 +1708,7 @@
   "paper": "Special-Paper-I",
   "q_no": 59,
   "context": null,
-  "question": "?\n3, 4, 7, 11, 18, 29,",
+  "question": "3, 4, 7, 11, 18, 29, ?",
   "options": {
    "A": "37",
    "B": "45",
@@ -1727,11 +1727,9 @@
   "topic": "Verbal Reasoning",
   "subtopic": "Number series",
   "flags": [
-   "needs_review"
+   "reocr"
   ],
-  "images": [
-   "images/TET-2021-Special-Paper-I/q059.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {

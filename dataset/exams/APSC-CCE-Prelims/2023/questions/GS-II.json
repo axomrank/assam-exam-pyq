@@ -514,11 +514,10 @@
   "topic": "Communication & Interpersonal Skills",
   "subtopic": "Interpersonal communication",
   "flags": [
-   "question_short"
+   "question_short",
+   "reocr"
   ],
-  "images": [
-   "images/APSC-CCE-Prelims-2023-GS-II/q017.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -528,12 +527,12 @@
   "paper": "GS-II",
   "q_no": 18,
   "context": null,
-  "question": "While communicating negative messages, it is important to\n(A) use a buffer writing in the beginning",
+  "question": "While communicating negative messages, it is important to",
   "options": {
-   "A": "use the me attitude",
-   "B": "blame someone specifically",
-   "C": "apologise profusely",
-   "D": "BBDC-II-23/31-A (2) 9 [ P.T.O."
+   "A": "use a buffer writing in the beginning",
+   "B": "use the me attitude",
+   "C": "blame someone specifically",
+   "D": "apologise profusely"
   },
   "answer": "A",
   "answer_text": null,
@@ -547,11 +546,9 @@
   "topic": "Communication & Interpersonal Skills",
   "subtopic": "Interpersonal communication",
   "flags": [
-   "match_unverified"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-CCE-Prelims-2023-GS-II/q018.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -764,12 +761,12 @@
   "paper": "GS-II",
   "q_no": 26,
   "context": null,
-  "question": "A barrier in communication can be\n(A) use of jargons",
+  "question": "A barrier in communication can be",
   "options": {
-   "A": "use of visual aids",
-   "B": "empathy with the speaker",
-   "C": "courtesy",
-   "D": "BBDC-II-23/31-A (2) 11 [ P.T.O."
+   "A": "use of jargons",
+   "B": "use of visual aids",
+   "C": "empathy with the speaker",
+   "D": "courtesy"
   },
   "answer": "A",
   "answer_text": null,
@@ -783,11 +780,9 @@
   "topic": "Communication & Interpersonal Skills",
   "subtopic": "Interpersonal communication",
   "flags": [
-   "match_unverified"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-CCE-Prelims-2023-GS-II/q026.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -913,8 +908,13 @@
   "paper": "GS-II",
   "q_no": 31,
   "context": null,
-  "question": "When the digits within the following numbers are multiplied with each other, the product of which number is the lowest?\n(A) 435\n)902",
-  "options": {},
+  "question": "When the digits within the following numbers are multiplied with each other, the product of which number is the lowest?",
+  "options": {
+   "A": "435",
+   "B": "224",
+   "C": "902",
+   "D": "823"
+  },
   "answer": "C",
   "answer_text": null,
   "answer_note": null,
@@ -927,11 +927,9 @@
   "topic": "Logical & Analytical",
   "subtopic": "Number puzzles",
   "flags": [
-   "options_incomplete"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-CCE-Prelims-2023-GS-II/q031.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -970,12 +968,12 @@
   "paper": "GS-II",
   "q_no": 33,
   "context": null,
-  "question": "If A + B indicates A is the brother of B A - B indicates A is the sister of B A * B indicates A is the father of B\nthen which of the following means that C is the son of M?\n(A) M - N *C + F",
+  "question": "If\nA + B indicates A is the brother of B\nA - B indicates A is the sister of B\nA * B indicates A is the father of B\nthen which of the following means that C is the son of M?",
   "options": {
-   "A": "F - C + N *M",
-   "B": "N + M − F * C",
-   "C": "M *N − C + F",
-   "D": "BBDC-II-23/31-A (2) 13 [ P.T.O."
+   "A": "M - N * C + F",
+   "B": "F - C + N * M",
+   "C": "N + M - F * C",
+   "D": "M * N - C + F"
   },
   "answer": "D",
   "answer_text": null,
@@ -989,12 +987,9 @@
   "topic": "Logical & Analytical",
   "subtopic": "Blood relations",
   "flags": [
-   "symbols",
-   "match_unverified"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-CCE-Prelims-2023-GS-II/q033.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -1155,12 +1150,12 @@
   "paper": "GS-II",
   "q_no": 39,
   "context": null,
-  "question": "A garbage truck visits your locality every alternate day. You have observed that the trashmen neither wear boots nor gloves while collecting garbage from the households. You will\n(A) ignore the situation",
+  "question": "A garbage truck visits your locality every alternate day. You have observed that the trashmen neither wear boots nor gloves while collecting garbage from the households. You will",
   "options": {
-   "A": "approach the trashmen and rebuke them for not wearing any protective gear",
-   "B": "approach the trashmen and offer some money to buy boots and gloves",
-   "C": "describe the situation in your social media account with a photo of the scene and tag the local municipal authority to your post",
-   "D": "BBDC-II-23/31-A (2) 15 [ P.T.O."
+   "A": "ignore the situation",
+   "B": "approach the trashmen and rebuke them for not wearing any protective gear",
+   "C": "approach the trashmen and offer some money to buy boots and gloves",
+   "D": "describe the situation in your social media account with a photo of the scene and tag the local municipal authority to your post"
   },
   "answer": "D",
   "answer_text": null,
@@ -1174,11 +1169,9 @@
   "topic": "Decision Making",
   "subtopic": "Situational judgement",
   "flags": [
-   "match_unverified"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-CCE-Prelims-2023-GS-II/q039.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -1333,8 +1326,13 @@
   "paper": "GS-II",
   "q_no": 45,
   "context": null,
-  "question": "If P' represents \"', 'Q' represents '+', R' represents \"' and 'S' represents '*', then what will be the value of 9P3S4Q8R7?\n(A) 12 B 15\nC) 10",
-  "options": {},
+  "question": "If ‘P’ represents ‘÷’, ‘Q’ represents ‘+’, ‘R’ represents ‘−’ and ‘S’ represents ‘×’, then what will be the value of 9P3S4Q8R7?",
+  "options": {
+   "A": "12",
+   "B": "15",
+   "C": "10",
+   "D": "13"
+  },
   "answer": "D",
   "answer_text": null,
   "answer_note": null,
@@ -1347,11 +1345,9 @@
   "topic": "Logical & Analytical",
   "subtopic": "Mathematical operations",
   "flags": [
-   "options_incomplete"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-CCE-Prelims-2023-GS-II/q045.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -1361,12 +1357,12 @@
   "paper": "GS-II",
   "q_no": 46,
   "context": null,
-  "question": "Which of the following does not belong to the rest of the group?\n(A) Brass",
+  "question": "Which of the following does not belong to the rest of the group?",
   "options": {
-   "A": "Bronze",
-   "B": "Aluminum",
-   "C": "Stainless steel",
-   "D": "BBDC-II-23/31-A (2) 17 [ P.T.O."
+   "A": "Brass",
+   "B": "Bronze",
+   "C": "Aluminum",
+   "D": "Stainless steel"
   },
   "answer": "C",
   "answer_text": null,
@@ -1380,11 +1376,9 @@
   "topic": "Verbal Reasoning",
   "subtopic": "Odd one out",
   "flags": [
-   "match_unverified"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-CCE-Prelims-2023-GS-II/q046.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -1516,12 +1510,12 @@
   "paper": "GS-II",
   "q_no": 51,
   "context": null,
-  "question": "A person walks towards the direction of his house at 7 a.m. and observes his shadow to the right. In which direction is he walking?\n(A) South",
+  "question": "A person walks towards the direction of his house at 7 a.m. and observes his shadow to the right. In which direction is he walking?",
   "options": {
-   "A": "North",
-   "B": "East",
-   "C": "West",
-   "D": "BBDC-II-23/31-A (2) 19 [ P.T.O."
+   "A": "South",
+   "B": "North",
+   "C": "East",
+   "D": "West"
   },
   "answer": "A",
   "answer_text": null,
@@ -1535,11 +1529,9 @@
   "topic": "Logical & Analytical",
   "subtopic": "Direction sense",
   "flags": [
-   "match_unverified"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-CCE-Prelims-2023-GS-II/q051.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -1946,12 +1938,12 @@
   "paper": "GS-II",
   "q_no": 66,
   "context": null,
-  "question": "A car travels 100 km from a location P to a location Q. The table below records the average speed of the car in different segments of the journey : Distance travelled Average speed (in kmph) First 20 km 40 Next 30 km 60 Next 10 km 40 Next 40 km 60",
+  "question": "A car travels 100 km from a location P to a location Q. The table below records the average speed of the car in different segments of the journey :\nDistance travelled | Average speed (in kmph)\nFirst 20 km | 40\nNext 30 km | 60\nNext 10 km | 40\nNext 40 km | 60\nWhat is the average speed of the car for the entire journey from P to Q?",
   "options": {
-   "A": "What is the average speed of the car for the entire journey from P to Q?",
-   "B": "50 kmph",
-   "C": "48·2 kmph 52.2 kmph",
-   "D": "55.4 kmph"
+   "A": "50 kmph",
+   "B": "48·2 kmph",
+   "C": "52·2 kmph",
+   "D": "55·4 kmph"
   },
   "answer": "A",
   "answer_text": null,
@@ -1965,11 +1957,9 @@
   "topic": "Data Interpretation",
   "subtopic": "Data tables",
   "flags": [
-   "match_unverified"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-CCE-Prelims-2023-GS-II/q066.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {

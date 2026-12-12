@@ -2339,12 +2339,12 @@
   "paper": "GS-JR-Manager-AEGCL-14-2023",
   "q_no": 84,
   "context": null,
-  "question": "The word MAN is coded as NBO.\nWhich of the following should be the\ncode for SKY? () ZLT",
+  "question": "The word MAN is coded as NBO. Which of the following should be the code for SKY?",
   "options": {
-   "A": "ANT",
-   "B": "TLZ",
-   "C": "LZT",
-   "D": "Direction (Question Nos. 85 to 90) : In each of the following questions, a related pair of words is given. Select the pair out of four pairs of words that expresses the relationship that is most similar to that of the given pair."
+   "A": "ZLT",
+   "B": "ANT",
+   "C": "TLZ",
+   "D": "LZT"
   },
   "answer": "C",
   "answer_text": null,
@@ -2358,11 +2358,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "possibly_merged"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-AEGCL-Junior-Manager-2023-GS-JR-Manager-AEGCL-14-2023/q084.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -2695,7 +2693,7 @@
   "options": {
    "A": "C",
    "B": "B",
-   "C": "",
+   "C": "D",
    "D": "A"
   },
   "answer": "A",
@@ -2710,11 +2708,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-AEGCL-Junior-Manager-2023-GS-JR-Manager-AEGCL-14-2023/q096.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {

@@ -1462,8 +1462,13 @@
   "paper": "GS-Asst-Dir-Cottage-Industries-06-2025",
   "q_no": 51,
   "context": null,
-  "question": "In a certain code, 2+3× 4 =20 and 3+4×5=35. Following the same pattern, what is the value of 4+5×6?\n(A) 44\n) 34",
-  "options": {},
+  "question": "In a certain code, 2 + 3 × 4 = 20 and 3 + 4 × 5 = 35. Following the same pattern, what is the value of 4 + 5 × 6?",
+  "options": {
+   "A": "44",
+   "B": "54",
+   "C": "34",
+   "D": "39"
+  },
   "answer": "A",
   "answer_text": null,
   "answer_note": null,
@@ -1476,12 +1481,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete",
-   "math"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-Assistant-Director-Cottage-Industries-2025-GS-Asst-Dir-Cottage-Industries-06-2025/q051.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -2092,11 +2094,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "layout"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-Assistant-Director-Cottage-Industries-2025-GS-Asst-Dir-Cottage-Industries-06-2025/q072.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {

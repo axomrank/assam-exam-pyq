@@ -64,10 +64,10 @@
   "paper": "AE-Civil-WRD-GS-Paper-I-13-2025",
   "q_no": 3,
   "context": null,
-  "question": "Which of the following is replaced by Bharatiya Nyaya Sanhita (BNS), 2023?\n(A) The Indian Evidence Act, 1872",
+  "question": "Which of the following is replaced by Bharatiya Nyaya Sanhita (BNS), 2023?",
   "options": {
-   "A": "The Code of Criminal Procedure",
-   "B": "rPC), 1973",
+   "A": "The Indian Evidence Act, 1872",
+   "B": "The Code of Criminal Procedure (CrPC), 1973",
    "C": "The Indian Penal Code, 1860",
    "D": "The Contempt of Courts Act, 1971"
   },
@@ -83,11 +83,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "match_unverified"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-AE-WRD-Civil-2025-AE-Civil-WRD-GS-Paper-I-13-2025/q003.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -2229,8 +2227,13 @@
   "paper": "AE-Civil-WRD-GS-Paper-I-13-2025",
   "q_no": 76,
   "context": null,
-  "question": "Eight friends are sitting around a square table, four at the corners and four in the middle of the four sides facing the centre. Ishun is an immediate neighbour of Manmeet and Jyoti. Only three people sit between Harsh and Rekha. Nandan is sitting third to the right of Ishun, Paresh is second to the left of Manmeet. Only three people sit between Meena and Ishun. Manmeet is sitting to the immediate right to Rekha. Who is sitting second to the right of Nandan?\n(A) Rekha (B) Meena\n(C) Paresh Jyoti",
-  "options": {},
+  "question": "Eight friends are sitting around a square table, four at the corners and four in the middle of the four sides facing the centre. Ishun is an immediate neighbour of Manmeet and Jyoti. Only three people sit between Harsh and Rekha. Nandan is sitting third to the right of Ishun, Paresh is second to the left of Manmeet. Only three people sit between Meena and Ishun. Manmeet is sitting to the immediate right to Rekha. Who is sitting second to the right of Nandan?",
+  "options": {
+   "A": "Rekha",
+   "B": "Meena",
+   "C": "Paresh",
+   "D": "Jyoti"
+  },
   "answer": "C",
   "answer_text": null,
   "answer_note": null,
@@ -2243,11 +2246,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-AE-WRD-Civil-2025-AE-Civil-WRD-GS-Paper-I-13-2025/q076.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -2875,8 +2876,13 @@
   "paper": "AE-Civil-WRD-GS-Paper-I-13-2025",
   "q_no": 98,
   "context": null,
-  "question": "At what time between 3 o'clock and 4 o'clock will the hands of the clock be exactly opposite to each other (to the nearest minute)? )3:36 3:40 3:49 3:45",
-  "options": {},
+  "question": "At what time between 3 o'clock and 4 o'clock will the hands of the clock be exactly opposite to each other (to the nearest minute)?",
+  "options": {
+   "A": "3 : 36",
+   "B": "3 : 40",
+   "C": "3 : 49",
+   "D": "3 : 45"
+  },
   "answer": "C",
   "answer_text": null,
   "answer_note": null,
@@ -2889,11 +2895,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-AE-WRD-Civil-2025-AE-Civil-WRD-GS-Paper-I-13-2025/q098.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {

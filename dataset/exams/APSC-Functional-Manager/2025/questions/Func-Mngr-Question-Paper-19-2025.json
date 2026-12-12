@@ -1591,10 +1591,10 @@
   "subject": "",
   "topic": "",
   "subtopic": "",
-  "flags": [],
-  "images": [
-   "images/APSC-Functional-Manager-2025-Func-Mngr-Question-Paper-19-2025/q054.webp"
+  "flags": [
+   "reocr"
   ],
+  "images": [],
   "in_site": true
  },
  {
@@ -1894,12 +1894,12 @@
   "paper": "Func-Mngr-Question-Paper-19-2025",
   "q_no": 65,
   "context": null,
-  "question": "If + means-, - means ×, × means ÷ and ÷ means +, find 18+6-3×2÷4",
+  "question": "If + means –, – means ×, × means ÷ and ÷ means +, find\n18 + 6 – 3 × 2 ÷ 4",
   "options": {
    "A": "11",
    "B": "12",
    "C": "13",
-   "D": "15 [ P.T.O."
+   "D": "14"
   },
   "answer": "C",
   "answer_text": null,
@@ -1913,11 +1913,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "match_unverified"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-Functional-Manager-2025-Func-Mngr-Question-Paper-19-2025/q065.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -2016,7 +2014,7 @@
   "paper": "Func-Mngr-Question-Paper-19-2025",
   "q_no": 69,
   "context": null,
-  "question": "Statements : Some State-run schools provide computer labs. All schools with computer labs have qualified IT instructors. Conclusions: I. All State-run schools have IT instructors. II. Some schools have IT instructors.\nChoose the correct answer from the\ncodes given below : : cpos",
+  "question": "Statements :\nSome State-run schools provide computer labs.\nAll schools with computer labs have qualified IT instructors.\nConclusions :\nI. All State-run schools have IT instructors.\nII. Some schools have IT instructors.\nChoose the correct answer from the codes given below :",
   "options": {
    "A": "Only I follows",
    "B": "Only II follows",
@@ -2035,11 +2033,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "low_confidence"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-Functional-Manager-2025-Func-Mngr-Question-Paper-19-2025/q069.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -2049,10 +2045,10 @@
   "paper": "Func-Mngr-Question-Paper-19-2025",
   "q_no": 70,
   "context": null,
-  "question": "Statements :\nAll traffic signals in the city are\nmonitored by CCTV cameras.\nSome intersections are over-\ncrowded during peak hours.\nConclusions :\nI. Some overcrowded inter-\nsections are monitored by\nCCTV.\nII. All intersections with CCTV\nare overcrowded.\nChoose the correct answer from the\ncodes given below :\nCodes :",
+  "question": "Statements :\nAll traffic signals in the city are monitored by CCTV cameras.\nSome intersections are overcrowded during peak hours.\nConclusions :\nI. Some overcrowded intersections are monitored by CCTV.\nII. All intersections with CCTV are overcrowded.\nChoose the correct answer from the codes given below :",
   "options": {
    "A": "Only I follows",
-   "B": "Only I follows",
+   "B": "Only II follows",
    "C": "Both I and II follow",
    "D": "Neither I nor II follows"
   },
@@ -2068,11 +2064,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_repeat"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-Functional-Manager-2025-Func-Mngr-Question-Paper-19-2025/q070.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {

@@ -361,12 +361,12 @@
   "paper": "GS-II",
   "q_no": 13,
   "context": null,
-  "question": "'Clothes maketh a man' means s p p n 'e n (",
+  "question": "'Clothes maketh a man' means",
   "options": {
-   "A": "by dressing in a certain way, we can shape our behaviour and the way we perform",
-   "B": "we can exert little control over our appearance",
-   "C": "we want to draw unwarranted attention",
-   "D": "DUCN-II-24/44-A (2) 5 [ P.T.O."
+   "A": "by dressing in a certain way, we can avoid being perceived by others",
+   "B": "by dressing in a certain way, we can shape our behaviour and the way we perform",
+   "C": "we can exert little control over our appearance",
+   "D": "we want to draw unwarranted attention"
   },
   "answer": "B",
   "answer_text": null,
@@ -380,12 +380,9 @@
   "topic": "Communication & Interpersonal Skills",
   "subtopic": "Personal presentation",
   "flags": [
-   "low_confidence",
-   "match_unverified"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-CCE-Prelims-2024-GS-II/q013.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -598,12 +595,12 @@
   "paper": "GS-II",
   "q_no": 21,
   "context": null,
-  "question": "The universal gesture that conveys the same meaning in all societies is\n(A) the handshake",
+  "question": "The universal gesture that conveys the same meaning in all societies is",
   "options": {
-   "A": "the eye contact",
-   "B": "the Indian nod",
-   "C": "the smile",
-   "D": "DUCN-II-24/44-A (2) 7 [ P.T.O."
+   "A": "the handshake",
+   "B": "the eye contact",
+   "C": "the Indian nod",
+   "D": "the smile"
   },
   "answer": "D",
   "answer_text": null,
@@ -617,11 +614,9 @@
   "topic": "Communication & Interpersonal Skills",
   "subtopic": "Non-verbal communication",
   "flags": [
-   "match_unverified"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-CCE-Prelims-2024-GS-II/q021.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -660,8 +655,13 @@
   "paper": "GS-II",
   "q_no": 23,
   "context": null,
-  "question": "Emotional intelligence is\n(A) blend of watching, sympathizing and communicating\n(B) critically watching human language\n(D) to be emotionally charged up",
-  "options": {},
+  "question": "Emotional intelligence is",
+  "options": {
+   "A": "blend of watching, sympathizing and communicating",
+   "B": "critically watching human language",
+   "C": "the ability to pick up subtle cues, even when no words are spoken",
+   "D": "to be emotionally charged up"
+  },
   "answer": "C",
   "answer_text": null,
   "answer_note": null,
@@ -674,11 +674,9 @@
   "topic": "Communication & Interpersonal Skills",
   "subtopic": "Emotional intelligence",
   "flags": [
-   "options_incomplete"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-CCE-Prelims-2024-GS-II/q023.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -1438,12 +1436,12 @@
   "paper": "GS-II",
   "q_no": 49,
   "context": null,
-  "question": "Four entities—rhino (Kaziranga), tea (Jorhat), silk (Sualkuchi) and tiger (Manas) are linked to four persons—Priya, Raju, Sumi and Tora. Priya avoids animals, Raju loves fabrics, Sumi studies plants, and Tora tracks wildlife. Who is linked to silk?\nPriya",
+  "question": "Four entities—rhino (Kaziranga), tea (Jorhat), silk (Sualkuchi) and tiger (Manas) are linked to four persons—Priya, Raju, Sumi and Tora. Priya avoids animals, Raju loves fabrics, Sumi studies plants, and Tora tracks wildlife. Who is linked to silk?",
   "options": {
-   "A": ".Raju",
-   "B": "Sumi",
-   "C": "Tora",
-   "D": "DUCN-II-24/44-A (2) 17 [P.T.O."
+   "A": "Priya",
+   "B": "Raju",
+   "C": "Sumi",
+   "D": "Tora"
   },
   "answer": "B",
   "answer_text": null,
@@ -1457,11 +1455,9 @@
   "topic": "Logical & Analytical",
   "subtopic": "Matching puzzles",
   "flags": [
-   "match_unverified"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-CCE-Prelims-2024-GS-II/q049.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -1558,8 +1554,13 @@
   "paper": "GS-II",
   "q_no": 53,
   "context": null,
-  "question": "In a group of 100 people, 60 like milk tea, 50 like green tea and 20 like neither. How many people like both milk tea and green tea?\n(A) 10\nD) 40\nDUCN-II-24/44-A (2) 18",
-  "options": {},
+  "question": "In a group of 100 people, 60 like milk tea, 50 like green tea and 20 like neither. How many people like both milk tea and green tea?",
+  "options": {
+   "A": "10",
+   "B": "20",
+   "C": "30",
+   "D": "40"
+  },
   "answer": "C",
   "answer_text": null,
   "answer_note": null,
@@ -1572,11 +1573,9 @@
   "topic": "Logical & Analytical",
   "subtopic": "Set relationships",
   "flags": [
-   "options_incomplete"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-CCE-Prelims-2024-GS-II/q053.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -1913,7 +1912,7 @@
   "question": "You are the leader of a team working on a certain project. On a certain issue pertaining to the project, opinion is divided among the team members on the steps to be taken. What will you do?",
   "options": {
    "A": "You will impose your idea",
-   "B": "You will consult each member of the team regarding the best way forward and",
+   "B": "You will consult each member of the team regarding the best way forward and then approve one of the suggestions coming from the team members",
    "C": "You will pick up a few alternative ideas and allow voting among the team members to select one",
    "D": "You will consult your seniors in the institution, go through some case studies, and then select the most appropriate approach to the problem. You will acquaint the team members with your solution to the problem and then implement it"
   },
@@ -1929,11 +1928,10 @@
   "topic": "Decision Making",
   "subtopic": "Conflict resolution",
   "flags": [
-   "possibly_merged"
+   "possibly_merged",
+   "reocr"
   ],
-  "images": [
-   "images/APSC-CCE-Prelims-2024-GS-II/q065.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -1972,12 +1970,12 @@
   "paper": "GS-II",
   "q_no": 67,
   "context": null,
-  "question": "You have planned a vacation and you have decided to fly to the destination. But, despite having a confirmed air ticket, you were denied boarding by the airline staff on the pretext that the flight is overbooked; however, you were offered boarding in the next available flight same day. What will you do?\n(A) You will vehemently and loudly protest, and sit on a Dharna in the airport itself and come back home after some time",
+  "question": "You have planned a vacation and you have decided to fly to the destination. But, despite having a confirmed air ticket, you were denied boarding by the airline staff on the pretext that the flight is overbooked; however, you were offered boarding in the next available flight same day. What will you do?",
   "options": {
-   "A": "You will express extreme displeasure but will take their offer for the next flight",
-   "B": "You will express extreme displeasure but will take their offer for the next flight and later, describe your unpleasant experience with the airline in your social media account",
-   "C": "You will vehemently and loudly protest, reject the offer for the next flight and book fresh ticket in a different airline and later, describe your unpleasant experience with the airline concerned in your social media account",
-   "D": "DUCN-II-24/44-A (2) 23"
+   "A": "You will vehemently and loudly protest, and sit on a Dharna in the airport itself and come back home after some time",
+   "B": "You will express extreme displeasure but will take their offer for the next flight",
+   "C": "You will express extreme displeasure but will take their offer for the next flight and later, describe your unpleasant experience with the airline in your social media account",
+   "D": "You will vehemently and loudly protest, reject the offer for the next flight and book fresh ticket in a different airline and later, describe your unpleasant experience with the airline concerned in your social media account"
   },
   "answer": "C",
   "answer_text": null,
@@ -1991,11 +1989,10 @@
   "topic": "Decision Making",
   "subtopic": "Consumer rights",
   "flags": [
-   "possibly_merged"
+   "possibly_merged",
+   "reocr"
   ],
-  "images": [
-   "images/APSC-CCE-Prelims-2024-GS-II/q067.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -2099,8 +2096,13 @@
   "paper": "GS-II",
   "q_no": 71,
   "context": null,
-  "question": "A cube is painted on all its faces and then cut into 27 smaller cubes. How many smaller cubes will have exactly 3 faces painted?\n(A) 6\n) 12",
-  "options": {},
+  "question": "A cube is painted on all its faces and then cut into 27 smaller cubes. How many smaller cubes will have exactly 3 faces painted?",
+  "options": {
+   "A": "6",
+   "B": "8",
+   "C": "12",
+   "D": "24"
+  },
   "answer": "B",
   "answer_text": null,
   "answer_note": null,
@@ -2113,11 +2115,9 @@
   "topic": "Non-Verbal Reasoning",
   "subtopic": "Cubes and dice",
   "flags": [
-   "options_incomplete"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-CCE-Prelims-2024-GS-II/q071.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {

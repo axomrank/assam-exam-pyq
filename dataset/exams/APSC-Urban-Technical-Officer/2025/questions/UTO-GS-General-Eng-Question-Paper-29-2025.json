@@ -2026,12 +2026,12 @@
   "paper": "UTO-GS-General-Eng-Question-Paper-29-2025",
   "q_no": 70,
   "context": null,
-  "question": "Consider the following matrix and\nselect the number from among the\ngiven codes that can replace the\nquestion mark (?) in it :\n6\t9\t99\n8\t12 168\n11 15\t?",
+  "question": "Consider the following matrix and select the number from among the given codes that can replace the question mark (?) in it :\n6 | 9 | 99\n8 | 12 | 168\n11 | 15 | ?\nCodes :",
   "options": {
-   "A": "Codes :",
-   "B": "258",
+   "A": "258",
+   "B": "399",
    "C": "487",
-   "D": "TOU/SG/DAUH/25/10/36-A"
+   "D": "599"
   },
   "answer": "A",
   "answer_text": null,
@@ -2045,11 +2045,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "match_unverified"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-Urban-Technical-Officer-2025-UTO-GS-General-Eng-Question-Paper-29-2025/q070.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -2059,8 +2057,13 @@
   "paper": "UTO-GS-General-Eng-Question-Paper-29-2025",
   "q_no": 71,
   "context": null,
-  "question": "Look at this series : 31, 29, 24, 22, 17, What number should come next?\n(A) 12\nC) 14\nD) 15",
-  "options": {},
+  "question": "Look at this series :\n31, 29, 24, 22, 17, ____\nWhat number should come next?",
+  "options": {
+   "A": "12",
+   "B": "13",
+   "C": "14",
+   "D": "15"
+  },
   "answer": "D",
   "answer_text": null,
   "answer_note": null,
@@ -2073,11 +2076,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-Urban-Technical-Officer-2025-UTO-GS-General-Eng-Question-Paper-29-2025/q071.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {

@@ -1273,8 +1273,13 @@
   "paper": "Urban-Tech-GS-Gen-Eng-16-2023",
   "q_no": 45,
   "context": null,
-  "question": "A couple has a son and a daughter. The age of the father is four times that of the son and the age of the daughter is one-third of that of her mother. The wife is 6 years younger to her husband and the sister is 3 years older than her brother. The mother's age is () 42 years ( 48 years\n(C) 54 years (53 years",
-  "options": {},
+  "question": "A couple has a son and a daughter. The age of the father is four times that of the son and the age of the daughter is one-third of that of her mother. The wife is 6 years younger to her husband and the sister is 3 years older than her brother. The mother's age is",
+  "options": {
+   "A": "42 years",
+   "B": "48 years",
+   "C": "54 years",
+   "D": "53 years"
+  },
   "answer": "C",
   "answer_text": null,
   "answer_note": null,
@@ -1287,11 +1292,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-Urban-Technical-Officer-2023-Urban-Tech-GS-Gen-Eng-16-2023/q045.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -2036,11 +2039,11 @@
   "paper": "Urban-Tech-GS-Gen-Eng-16-2023",
   "q_no": 71,
   "context": null,
-  "question": "Statement : The TV programmes, telecast specially for women, are packed with a variety of recipes and household hints. A major portion of magazines for women also contains the items mentioned above. Conclusions : I. Women are not interested in other things. II. An average woman's primary interest lies in home and specially in the kitchen.",
+  "question": "Statement :\nThe TV programmes, telecast specially for women, are packed with a variety of recipes and household hints. A major portion of magazines for women also contains the items mentioned above.\nConclusions :\nI. Women are not interested in other things.\nII. An average woman's primary interest lies in home and specially in the kitchen.\nChoose the correct answer.",
   "options": {
-   "A": "Choose the correct answer.",
-   "B": "Only conclusion I follows",
-   "C": "Only conclusion II follows Either I or II follows",
+   "A": "Only conclusion I follows",
+   "B": "Only conclusion II follows",
+   "C": "Either I or II follows",
    "D": "Neither I nor II follows"
   },
   "answer": "B",
@@ -2055,11 +2058,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "match_unverified"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-Urban-Technical-Officer-2023-Urban-Tech-GS-Gen-Eng-16-2023/q071.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -2069,11 +2070,11 @@
   "paper": "Urban-Tech-GS-Gen-Eng-16-2023",
   "q_no": 72,
   "context": null,
-  "question": "Statement : \"If you trouble me, I will slap you.\" A mother warns her child. Conclusions : I. With the warning, the child may stop troubling her. II. All children are basically naughty.",
+  "question": "Statement :\n\"If you trouble me, I will slap you.\" A mother warns her child.\nConclusions :\nI. With the warning, the child may stop troubling her.\nII. All children are basically naughty.\nChoose the correct answer.",
   "options": {
-   "A": "Choose the correct answer.",
-   "B": "Only conclusion I is implicit",
-   "C": "Only conclusion II is implicit Either I or II is implicit",
+   "A": "Only conclusion I is implicit",
+   "B": "Only conclusion II is implicit",
+   "C": "Either I or II is implicit",
    "D": "Neither I nor II is implicit"
   },
   "answer": "A",
@@ -2088,11 +2089,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "match_unverified"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-Urban-Technical-Officer-2023-Urban-Tech-GS-Gen-Eng-16-2023/q072.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {

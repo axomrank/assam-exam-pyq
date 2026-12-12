@@ -128,12 +128,12 @@
   "paper": "GS-I",
   "q_no": 5,
   "context": null,
-  "question": "Which of the following Puranas contain(s) references to ancient Assam?\n(i) Markandeya\n(ii) Skanda\n(iii) Naradiya",
+  "question": "Which of the following Puranas contain(s) references to ancient Assam?\n  (i) Markandeya\n  (ii) Skanda\n  (iii) Naradiya\n  (iv) Vishnu\nSelect the correct answer using the codes given below.",
   "options": {
-   "A": "iv) Vishnu Select the correct answer using the codes given below.",
-   "B": "Only (i) and (iv)",
-   "C": "Only (iv) Only (ii), (ii) and (iv)",
-   "D": "i),(ii), (iii) and iv)"
+   "A": "Only (i) and (iv)",
+   "B": "Only (iv)",
+   "C": "Only (ii), (iii) and (iv)",
+   "D": "(i), (ii), (iii) and (iv)"
   },
   "answer": "D",
   "answer_text": null,
@@ -147,11 +147,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "match_unverified"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-CCE-Prelims-2022-GS-I/q005.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -1329,12 +1327,12 @@
   "paper": "GS-I",
   "q_no": 49,
   "context": null,
-  "question": "Zoonosis' refers to any disease or infection that is naturally transmissible from\n(i) human to human dal\n(ii) animal to human",
+  "question": "'Zoonosis' refers to any disease or infection that is naturally transmissible from\n  (i) human to human\n  (ii) animal to human\n  (iii) animal to animal\n  (iv) bird to animal\nSelect the correct answer using the codes given below.",
   "options": {
-   "A": "iii) animal to animal ibird to animal Select the correct answer using the codes given below.",
-   "B": "Only (i) and (iii)",
-   "C": "Both (i) and (ii) Both (iii) and (iv) Only (ii)",
-   "D": "Google Py"
+   "A": "Only (i) and (iii)",
+   "B": "Both (i) and (ii)",
+   "C": "Both (iii) and (iv)",
+   "D": "Only (ii)"
   },
   "answer": "D",
   "answer_text": null,
@@ -1348,11 +1346,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "match_unverified"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-CCE-Prelims-2022-GS-I/q049.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -2168,11 +2164,11 @@
   "paper": "GS-I",
   "q_no": 83,
   "context": null,
-  "question": "Consider the following statements about Mauna Loa :\n(i) It is associated with volcanic eruption.\n(ii) It is located in Hawaii.\n(iv) It is located in Australia.",
+  "question": "Consider the following statements about Mauna Loa :\n  (i) It is associated with volcanic eruption.\n  (ii) It is located in Hawaii.\n  (iii) It is associated with forest fire.\n  (iv) It is located in Australia.\nSelect the correct statement(s) using the codes given below.",
   "options": {
-   "A": "the codes given below.",
-   "B": "Only (i) and (ii)",
-   "C": "Only (ii) and (ii) Only (iii) and (iv)",
+   "A": "Only (i) and (ii)",
+   "B": "Only (ii) and (iii)",
+   "C": "Only (iii) and (iv)",
    "D": "Only (ii)"
   },
   "answer": "A",
@@ -2187,11 +2183,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "match_unverified"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-CCE-Prelims-2022-GS-I/q083.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {

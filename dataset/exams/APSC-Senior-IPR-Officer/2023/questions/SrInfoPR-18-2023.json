@@ -1266,8 +1266,13 @@
   "paper": "SrInfoPR-18-2023",
   "q_no": 44,
   "context": null,
-  "question": "Which company has recently announced to launch 'AMBER Alerts' to find missing children? )Microsoft ) Google\n(C) Meta () Apple",
-  "options": {},
+  "question": "Which company has recently announced to launch 'AMBER Alerts' to find missing children?",
+  "options": {
+   "A": "Microsoft",
+   "B": "Google",
+   "C": "Meta",
+   "D": "Apple"
+  },
   "answer": "C",
   "answer_text": null,
   "answer_note": null,
@@ -1280,11 +1285,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-Senior-IPR-Officer-2023-SrInfoPR-18-2023/q044.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {

@@ -3711,7 +3711,7 @@
   "paper": "G4-P2-ClassVIII",
   "q_no": 127,
   "context": null,
-  "question": "Identify the value to replace the question mark (?) in the figures :",
+  "question": "Identify the value to replace the question mark (?) in the figures :\nFigure 1: left 7, centre 41, right 5, bottom 6\nFigure 2: left 8, centre 61, right 7, bottom 5\nFigure 3: left 6, centre ?, right 7, bottom 9",
   "options": {
    "A": "57",
    "B": "51",
@@ -3730,11 +3730,9 @@
   "topic": "Non-Verbal Reasoning",
   "subtopic": "Missing number in figure",
   "flags": [
-   "needs_review"
+   "reocr"
   ],
-  "images": [
-   "images/ADRE-2022-G4-P2-ClassVIII/q127.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {

@@ -2366,12 +2366,12 @@
   "paper": "G3-P5-Driver",
   "q_no": 81,
   "context": null,
-  "question": "Which letter should replace # in BFEC, KONL, PT # Q ?\nS\nR\tD",
+  "question": "BFEC, KONL, PT # Q\nWhich letter should replace # in BFEC, KONL, PT # Q ?",
   "options": {
-   "A": "",
-   "B": "",
-   "C": "",
-   "D": ""
+   "A": "S",
+   "B": "U",
+   "C": "R",
+   "D": "D"
   },
   "answer": "A",
   "answer_text": null,
@@ -2385,13 +2385,9 @@
   "topic": "Verbal Reasoning",
   "subtopic": "Letter series",
   "flags": [
-   "options_incomplete",
-   "options_repeat",
-   "needs_review"
+   "reocr"
   ],
-  "images": [
-   "images/ADRE-2022-G3-P5-Driver/q081.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -2811,12 +2807,12 @@
   "paper": "G3-P5-Driver",
   "q_no": 96,
   "context": null,
-  "question": "If the English alphabets are written horizontally in the reverse order, then\nwhat is the 6th letter from left ?\nV\nT\tF",
+  "question": "If the English alphabets are written horizontally in the reverse order, then what is the 6th letter from left ?",
   "options": {
-   "A": "",
-   "B": "",
-   "C": "",
-   "D": ""
+   "A": "V",
+   "B": "U",
+   "C": "T",
+   "D": "F"
   },
   "answer": "B",
   "answer_text": null,
@@ -2830,13 +2826,9 @@
   "topic": "Verbal Reasoning",
   "subtopic": "Alphabet position",
   "flags": [
-   "options_incomplete",
-   "options_repeat",
-   "needs_review"
+   "reocr"
   ],
-  "images": [
-   "images/ADRE-2022-G3-P5-Driver/q096.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {

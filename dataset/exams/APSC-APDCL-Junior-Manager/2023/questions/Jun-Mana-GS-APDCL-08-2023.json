@@ -1219,8 +1219,13 @@
   "paper": "Jun-Mana-GS-APDCL-08-2023",
   "q_no": 43,
   "context": null,
-  "question": "The average temperature for Wednesday, Thursday and Friday was 40 degree celsius. The average temperature for Thursday, Friday and Saturday was 41 degree celsius. If the temperature on Saturday was 42 degree celsius, what was the temperature on Wednesday? J06ε (0) (B 40 ) 25 35",
-  "options": {},
+  "question": "The average temperature for Wednesday, Thursday and Friday was 40 degree celsius. The average temperature for Thursday, Friday and Saturday was 41 degree celsius. If the temperature on Saturday was 42 degree celsius, what was the temperature on Wednesday?",
+  "options": {
+   "A": "39 °C",
+   "B": "40 °C",
+   "C": "25 °C",
+   "D": "35 °C"
+  },
   "answer": "A",
   "answer_text": null,
   "answer_note": null,
@@ -1233,12 +1238,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete",
-   "symbols"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-APDCL-Junior-Manager-2023-Jun-Mana-GS-APDCL-08-2023/q043.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {

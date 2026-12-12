@@ -790,11 +790,11 @@
   "paper": "Question-Paper-GS-JAA-24-2024",
   "q_no": 28,
   "context": null,
-  "question": "Consider the following pairs regarding famous names and their nicknames. Which of the pairs does/do not match correctly? Name of famous Nicknames personalities I.Mafizuddin Ahmed 1. Papori Kabi Hazarika",
+  "question": "Consider the following pairs regarding famous names and their nicknames. Which of the pairs does/do not match correctly?\nName of famous personalities:\n  I. Mafizuddin Ahmed Hazarika\n  II. Debakanta Barua\n  III. Radha Govinda Barua\n  IV. Ganesh Chandra Gogoi\nNicknames:\n  1. Papori Kabi\n  2. Atindriya badi Kabi\n  3. Singha Purush\n  4. Bihogi Kabi\nChoose the answer from the codes given below.",
   "options": {
-   "A": "II. Debakanta Barua 2. Atindriya badi Kabi",
-   "B": "III. Radha Govinda 3. Singha Purush Barua",
-   "C": "IV. Ganesh Chandra 4. Bihogi Kabi Gogoi Choose the answer from the codes given below. ) I only (I and II only I, II and III",
+   "A": "I only",
+   "B": "I and II only",
+   "C": "I, II and III",
    "D": "I, II and IV"
   },
   "answer": "D",
@@ -809,11 +809,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "match_unverified"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-Junior-Administrative-Assistant-2024-Question-Paper-GS-JAA-24-2024/q028.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -2483,8 +2481,13 @@
   "paper": "Question-Paper-GS-JAA-24-2024",
   "q_no": 84,
   "context": null,
-  "question": "Hari ranked 9th from the top and 36th from the bottom in a class. How many students are there in the class?\n(A) 45 : (B47 48 D44",
-  "options": {},
+  "question": "Hari ranked 9th from the top and 36th from the bottom in a class. How many students are there in the class?",
+  "options": {
+   "A": "45",
+   "B": "47",
+   "C": "48",
+   "D": "44"
+  },
   "answer": "D",
   "answer_text": null,
   "answer_note": null,
@@ -2497,11 +2500,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-Junior-Administrative-Assistant-2024-Question-Paper-GS-JAA-24-2024/q084.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -2742,8 +2743,13 @@
   "paper": "Question-Paper-GS-JAA-24-2024",
   "q_no": 94,
   "context": null,
-  "question": "Pointing to a lady in the photograph, Neelu said, \"Her son's father is the son-in-law of my mother\". How is Neelu related to the lady?\n(A) Aunt Mother Sister Cousin",
-  "options": {},
+  "question": "Pointing to a lady in the photograph, Neelu said, \"Her son's father is the son-in-law of my mother\". How is Neelu related to the lady?",
+  "options": {
+   "A": "Aunt",
+   "B": "Mother",
+   "C": "Sister",
+   "D": "Cousin"
+  },
   "answer": "C",
   "answer_text": null,
   "answer_note": null,
@@ -2756,11 +2762,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-Junior-Administrative-Assistant-2024-Question-Paper-GS-JAA-24-2024/q094.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -2798,8 +2802,13 @@
   "paper": "Question-Paper-GS-JAA-24-2024",
   "q_no": 96,
   "context": null,
-  "question": "In a certain code, KAMAL is written as 29894, VIJAY is written as 35196, then word VIMAL will be coded as ) 29196 35894 35194 35196",
-  "options": {},
+  "question": "In a certain code, KAMAL is written as 29894, VIJAY is written as 35196, then word VIMAL will be coded as",
+  "options": {
+   "A": "29196",
+   "B": "35894",
+   "C": "35194",
+   "D": "35196"
+  },
   "answer": "B",
   "answer_text": null,
   "answer_note": null,
@@ -2812,11 +2821,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-Junior-Administrative-Assistant-2024-Question-Paper-GS-JAA-24-2024/q096.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -2826,8 +2833,13 @@
   "paper": "Question-Paper-GS-JAA-24-2024",
   "q_no": 97,
   "context": null,
-  "question": "A man walks 6 km to the East and then turns to the South and walks 2 km. Again he turns to the East and walks 2 km. Next he turns Northwards and walks 8 km. How far is he now from his starting point?\n(A) 18 km 10 km 16 km 12 km",
-  "options": {},
+  "question": "A man walks 6 km to the East and then turns to the South and walks 2 km. Again he turns to the East and walks 2 km. Next he turns Northwards and walks 8 km. How far is he now from his starting point?",
+  "options": {
+   "A": "18 km",
+   "B": "10 km",
+   "C": "16 km",
+   "D": "12 km"
+  },
   "answer": "B",
   "answer_text": null,
   "answer_note": null,
@@ -2840,11 +2852,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-Junior-Administrative-Assistant-2024-Question-Paper-GS-JAA-24-2024/q097.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {

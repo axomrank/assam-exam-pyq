@@ -893,8 +893,13 @@
   "paper": "Res-Office-09-2023",
   "q_no": 31,
   "context": null,
-  "question": "Siu-Ka-Pha is said to have left Mong Mau in Upper Burma in the year\n(A) 1215 CE(B) 1227 CE 1228 CE(D) 1230 CE",
-  "options": {},
+  "question": "Siu-Ka-Pha is said to have left Mong Mau in Upper Burma in the year",
+  "options": {
+   "A": "1215 CE",
+   "B": "1227 CE",
+   "C": "1228 CE",
+   "D": "1230 CE"
+  },
   "answer": "A",
   "answer_text": null,
   "answer_note": null,
@@ -907,11 +912,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-Research-Officer-RRSC-2023-Res-Office-09-2023/q031.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {

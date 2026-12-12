@@ -1159,8 +1159,13 @@
   "paper": "Forest-Ranger-GK-QP-22-2025",
   "q_no": 40,
   "context": null,
-  "question": "What is X in the sequence 132, 129, 124, 117, 108, 97, X?\n(A) 82 : 83 84 ()86",
-  "options": {},
+  "question": "What is X in the sequence 132, 129, 124, 117, 108, 97, X ?",
+  "options": {
+   "A": "82",
+   "B": "83",
+   "C": "84",
+   "D": "86"
+  },
   "answer": "C",
   "answer_text": null,
   "answer_note": null,
@@ -1173,11 +1178,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-Forest-Ranger-2025-Forest-Ranger-GK-QP-22-2025/q040.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -1651,8 +1654,13 @@
   "paper": "Forest-Ranger-GK-QP-22-2025",
   "q_no": 57,
   "context": null,
-  "question": "Amongst the numbers from 1 to 1000, how many times the digit 1 comes at the tens place? 06(0) 66 (8)",
-  "options": {},
+  "question": "Amongst the numbers from 1 to 1000, how many times the digit 1 comes at the tens place?",
+  "options": {
+   "A": "90",
+   "B": "99",
+   "C": "100",
+   "D": "101"
+  },
   "answer": "C",
   "answer_text": null,
   "answer_note": null,
@@ -1665,11 +1673,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete"
+   "reocr"
   ],
-  "images": [
-   "images/APSC-Forest-Ranger-2025-Forest-Ranger-GK-QP-22-2025/q057.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {

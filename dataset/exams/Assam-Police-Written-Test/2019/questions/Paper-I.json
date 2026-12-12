@@ -1293,17 +1293,17 @@
   "paper": "Paper-I",
   "q_no": 45,
   "context": "Q. 44 & 45 : Select the words which\t44 - 45 :\nis least like the other words in the group.",
-  "question": "Humble\t45.\nCivil\nRude\nPolite",
+  "question": "Q. 44 & 45 : Select the words which is least like the other words in the group.",
   "options": {
-   "A": "",
-   "B": "",
-   "C": "",
-   "D": ""
+   "A": "Humble",
+   "B": "Civil",
+   "C": "Rude",
+   "D": "Polite"
   },
-  "answer": null,
+  "answer": "C",
   "answer_text": null,
   "answer_note": null,
-  "answer_source": null,
+  "answer_source": "ai_answer",
   "has_visual": true,
   "text_source": "pdf_text",
   "page": 14,
@@ -1312,12 +1312,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete",
-   "options_repeat"
+   "reocr"
   ],
-  "images": [
-   "images/Assam-Police-Written-Test-2019-Paper-I/q045.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -1327,17 +1324,17 @@
   "paper": "Paper-I",
   "q_no": 46,
   "context": null,
-  "question": "In a certain code STABILISE is 46. STABILISE\nwritten as UVCDKNKUG. How\t’\tCRICKET\nwould CRICKET be written in\n’\t’ ?\nthe same code ?\nDSJDLFS\nDSJDLFS\nETKEMGV\nETKEMGV\nKTMEVGV\nKTMEVGV\nEKTMEGV\tEKTMEGV\nSeries-A\t14\tQ1",
+  "question": "In a certain code STABILISE is written as UVCDKNKUG. How would CRICKET be written in the same code ?",
   "options": {
-   "A": "",
-   "B": "",
-   "C": "",
-   "D": ""
+   "A": "DSJDLFS",
+   "B": "ETKEMGV",
+   "C": "KTMEVGV",
+   "D": "EKTMEGV"
   },
-  "answer": null,
+  "answer": "B",
   "answer_text": null,
   "answer_note": null,
-  "answer_source": null,
+  "answer_source": "ai_answer",
   "has_visual": true,
   "text_source": "pdf_text",
   "page": 14,
@@ -1346,12 +1343,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete",
-   "options_repeat"
+   "reocr"
   ],
-  "images": [
-   "images/Assam-Police-Written-Test-2019-Paper-I/q046.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
