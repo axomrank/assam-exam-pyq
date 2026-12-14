@@ -1,4 +1,4 @@
-# Assam Exam PYQ: 18,741 previous-year questions from 194 Assam recruitment papers
+# Assam Exam PYQ: 18,699 previous-year questions from 194 Assam recruitment papers
 
 > Previous-year questions from 194 papers of 77 Assam exams and posts (ADRE, APSC, Assam Police, TET, HS TET, DME, DHS, Gauhati High Court and more, 2012–2026), with answers, five-level topic tags, the original PDFs and the website [pyq.axomrank.com](https://pyq.axomrank.com/).
 
@@ -17,7 +17,7 @@ Topic labels come from a curated tree with a closed vocabulary (`pipeline/taxono
 
 ## Hand-checked papers
 
-2,398 questions from 23 papers were checked by hand: ADRE 2022 and 2024, APSC CCE Prelims 2023–2025, Assam Police SI and Constable 2025, Assam Special TET 2021, Assam HS TET 2021 and DME 2025. In their JSON records they carry `checked: true`, `needs_review`, `review_notes`, `visual_in` and `visual_types`; the 14 revised for practice also carry `editorially_revised` and `revision_note`, and 344 whose topic label is uncertain carry `classification_needs_review`. These used to be a separate bank in `exams/`; in December 2026 it was merged into `dataset/` (see [`pipeline/checked_bank/`](pipeline/checked_bank/)) and removed. The old layout is in the git history at commit `5f73aef`.
+2,394 questions from 23 papers were checked by hand: ADRE 2022 and 2024, APSC CCE Prelims 2023–2025, Assam Police SI and Constable 2025, Assam Special TET 2021, Assam HS TET 2021 and DME 2025. In their JSON records they carry `checked: true`, `needs_review`, `review_notes`, `visual_in` and `visual_types`; the 14 revised for practice also carry `editorially_revised` and `revision_note`, and 344 whose topic label is uncertain carry `classification_needs_review`. These used to be a separate bank in `exams/`; in December 2026 it was merged into `dataset/` (see [`pipeline/checked_bank/`](pipeline/checked_bank/)) and removed. The old layout is in the git history at commit `5f73aef`.
 
 [`pipeline/checked_bank/`](pipeline/checked_bank/) keeps the editorial record:
 
