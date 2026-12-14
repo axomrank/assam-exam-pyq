@@ -26,7 +26,9 @@
   "subtopic": "Assam Legislative Assembly",
   "flags": [],
   "images": [],
-  "in_site": true
+  "in_site": true,
+  "checked": true,
+  "needs_review": false
  },
  {
   "id": "ADRE-2024-G3-P5-Driver-Q002",
@@ -57,7 +59,16 @@
    "reocr"
   ],
   "images": [],
-  "in_site": true
+  "in_site": true,
+  "checked": true,
+  "needs_review": false,
+  "visual_in": [
+   "question",
+   "options"
+  ],
+  "visual_types": [
+   "option_images"
+  ]
  },
  {
   "id": "ADRE-2024-G3-P5-Driver-Q003",
@@ -86,7 +97,9 @@
   "subtopic": "Direction sense",
   "flags": [],
   "images": [],
-  "in_site": true
+  "in_site": true,
+  "checked": true,
+  "needs_review": false
  },
  {
   "id": "ADRE-2024-G3-P5-Driver-Q004",
@@ -115,7 +128,9 @@
   "subtopic": "Blood relations",
   "flags": [],
   "images": [],
-  "in_site": true
+  "in_site": true,
+  "checked": true,
+  "needs_review": false
  },
  {
   "id": "ADRE-2024-G3-P5-Driver-Q005",
@@ -146,7 +161,9 @@
    "symbols"
   ],
   "images": [],
-  "in_site": true
+  "in_site": true,
+  "checked": true,
+  "needs_review": false
  },
  {
   "id": "ADRE-2024-G3-P5-Driver-Q006",
@@ -175,7 +192,9 @@
   "subtopic": "Antonyms",
   "flags": [],
   "images": [],
-  "in_site": true
+  "in_site": true,
+  "checked": true,
+  "needs_review": false
  },
  {
   "id": "ADRE-2024-G3-P5-Driver-Q007",
@@ -206,7 +225,16 @@
    "reocr"
   ],
   "images": [],
-  "in_site": true
+  "in_site": true,
+  "checked": true,
+  "needs_review": false,
+  "visual_in": [
+   "question",
+   "options"
+  ],
+  "visual_types": [
+   "option_images"
+  ]
  },
  {
   "id": "ADRE-2024-G3-P5-Driver-Q008",
@@ -235,7 +263,9 @@
   "subtopic": "Spelling",
   "flags": [],
   "images": [],
-  "in_site": true
+  "in_site": true,
+  "checked": true,
+  "needs_review": false
  },
  {
   "id": "ADRE-2024-G3-P5-Driver-Q009",
@@ -264,7 +294,9 @@
   "subtopic": "Prime numbers",
   "flags": [],
   "images": [],
-  "in_site": true
+  "in_site": true,
+  "checked": true,
+  "needs_review": false
  },
  {
   "id": "ADRE-2024-G3-P5-Driver-Q010",
@@ -293,7 +325,9 @@
   "subtopic": "Spelling",
   "flags": [],
   "images": [],
-  "in_site": true
+  "in_site": true,
+  "checked": true,
+  "needs_review": false
  },
  {
   "id": "ADRE-2024-G3-P5-Driver-Q011",
@@ -322,7 +356,9 @@
   "subtopic": "Percentage",
   "flags": [],
   "images": [],
-  "in_site": true
+  "in_site": true,
+  "checked": true,
+  "needs_review": false
  },
  {
   "id": "ADRE-2024-G3-P5-Driver-Q012",
@@ -351,7 +387,9 @@
   "subtopic": "Border points",
   "flags": [],
   "images": [],
-  "in_site": true
+  "in_site": true,
+  "checked": true,
+  "needs_review": false
  },
  {
   "id": "ADRE-2024-G3-P5-Driver-Q013",
@@ -380,7 +418,9 @@
   "subtopic": "Pronouns",
   "flags": [],
   "images": [],
-  "in_site": true
+  "in_site": true,
+  "checked": true,
+  "needs_review": false
  },
  {
   "id": "ADRE-2024-G3-P5-Driver-Q014",
@@ -409,7 +449,9 @@
   "subtopic": "Algebraic identities",
   "flags": [],
   "images": [],
-  "in_site": true
+  "in_site": true,
+  "checked": true,
+  "needs_review": false
  },
  {
   "id": "ADRE-2024-G3-P5-Driver-Q015",
@@ -438,7 +480,9 @@
   "subtopic": "Spelling",
   "flags": [],
   "images": [],
-  "in_site": true
+  "in_site": true,
+  "checked": true,
+  "needs_review": false
  },
  {
   "id": "ADRE-2024-G3-P5-Driver-Q016",
@@ -467,7 +511,9 @@
   "subtopic": "Ahom kingdom",
   "flags": [],
   "images": [],
-  "in_site": true
+  "in_site": true,
+  "checked": true,
+  "needs_review": false
  },
  {
   "id": "ADRE-2024-G3-P5-Driver-Q017",
@@ -496,7 +542,9 @@
   "subtopic": "Ancient Assam",
   "flags": [],
   "images": [],
-  "in_site": true
+  "in_site": true,
+  "checked": true,
+  "needs_review": false
  },
  {
   "id": "ADRE-2024-G3-P5-Driver-Q018",
@@ -525,7 +573,9 @@
   "subtopic": "Word meaning",
   "flags": [],
   "images": [],
-  "in_site": true
+  "in_site": true,
+  "checked": true,
+  "needs_review": false
  },
  {
   "id": "ADRE-2024-G3-P5-Driver-Q019",
@@ -554,7 +604,9 @@
   "subtopic": "Number puzzles",
   "flags": [],
   "images": [],
-  "in_site": true
+  "in_site": true,
+  "checked": true,
+  "needs_review": false
  },
  {
   "id": "ADRE-2024-G3-P5-Driver-Q020",
@@ -583,7 +635,9 @@
   "subtopic": "Licensing and vehicle rules",
   "flags": [],
   "images": [],
-  "in_site": true
+  "in_site": true,
+  "checked": true,
+  "needs_review": false
  },
  {
   "id": "ADRE-2024-G3-P5-Driver-Q021",
@@ -612,7 +666,9 @@
   "subtopic": "Licensing and vehicle rules",
   "flags": [],
   "images": [],
-  "in_site": true
+  "in_site": true,
+  "checked": true,
+  "needs_review": false
  },
  {
   "id": "ADRE-2024-G3-P5-Driver-Q022",
@@ -641,7 +697,9 @@
   "subtopic": "Hardware",
   "flags": [],
   "images": [],
-  "in_site": true
+  "in_site": true,
+  "checked": true,
+  "needs_review": false
  },
  {
   "id": "ADRE-2024-G3-P5-Driver-Q023",
@@ -670,7 +728,9 @@
   "subtopic": "One word substitution",
   "flags": [],
   "images": [],
-  "in_site": true
+  "in_site": true,
+  "checked": true,
+  "needs_review": false
  },
  {
   "id": "ADRE-2024-G3-P5-Driver-Q024",
@@ -699,7 +759,9 @@
   "subtopic": "National flags",
   "flags": [],
   "images": [],
-  "in_site": true
+  "in_site": true,
+  "checked": true,
+  "needs_review": false
  },
  {
   "id": "ADRE-2024-G3-P5-Driver-Q025",
@@ -728,7 +790,9 @@
   "subtopic": "Ancient authors",
   "flags": [],
   "images": [],
-  "in_site": true
+  "in_site": true,
+  "checked": true,
+  "needs_review": false
  },
  {
   "id": "ADRE-2024-G3-P5-Driver-Q026",
@@ -757,7 +821,9 @@
   "subtopic": "Irrational numbers",
   "flags": [],
   "images": [],
-  "in_site": true
+  "in_site": true,
+  "checked": true,
+  "needs_review": false
  },
  {
   "id": "ADRE-2024-G3-P5-Driver-Q027",
@@ -786,7 +852,9 @@
   "subtopic": "Unitary method",
   "flags": [],
   "images": [],
-  "in_site": true
+  "in_site": true,
+  "checked": true,
+  "needs_review": false
  },
  {
   "id": "ADRE-2024-G3-P5-Driver-Q028",
@@ -815,7 +883,9 @@
   "subtopic": "Number operations",
   "flags": [],
   "images": [],
-  "in_site": true
+  "in_site": true,
+  "checked": true,
+  "needs_review": false
  },
  {
   "id": "ADRE-2024-G3-P5-Driver-Q029",
@@ -844,7 +914,9 @@
   "subtopic": "Koch kingdom",
   "flags": [],
   "images": [],
-  "in_site": true
+  "in_site": true,
+  "checked": true,
+  "needs_review": false
  },
  {
   "id": "ADRE-2024-G3-P5-Driver-Q030",
@@ -873,7 +945,9 @@
   "subtopic": "Folk performing arts",
   "flags": [],
   "images": [],
-  "in_site": true
+  "in_site": true,
+  "checked": true,
+  "needs_review": false
  },
  {
   "id": "ADRE-2024-G3-P5-Driver-Q031",
@@ -902,7 +976,9 @@
   "subtopic": "Synonyms",
   "flags": [],
   "images": [],
-  "in_site": true
+  "in_site": true,
+  "checked": true,
+  "needs_review": false
  },
  {
   "id": "ADRE-2024-G3-P5-Driver-Q032",
@@ -933,7 +1009,9 @@
    "symbols"
   ],
   "images": [],
-  "in_site": true
+  "in_site": true,
+  "checked": true,
+  "needs_review": false
  },
  {
   "id": "ADRE-2024-G3-P5-Driver-Q033",
@@ -962,7 +1040,9 @@
   "subtopic": "Collective nouns",
   "flags": [],
   "images": [],
-  "in_site": true
+  "in_site": true,
+  "checked": true,
+  "needs_review": false
  },
  {
   "id": "ADRE-2024-G3-P5-Driver-Q034",
@@ -991,7 +1071,9 @@
   "subtopic": "Percentage",
   "flags": [],
   "images": [],
-  "in_site": true
+  "in_site": true,
+  "checked": true,
+  "needs_review": false
  },
  {
   "id": "ADRE-2024-G3-P5-Driver-Q035",
@@ -1020,7 +1102,9 @@
   "subtopic": "Road rules",
   "flags": [],
   "images": [],
-  "in_site": true
+  "in_site": true,
+  "checked": true,
+  "needs_review": false
  },
  {
   "id": "ADRE-2024-G3-P5-Driver-Q036",
@@ -1049,7 +1133,9 @@
   "subtopic": "Coding-decoding",
   "flags": [],
   "images": [],
-  "in_site": true
+  "in_site": true,
+  "checked": true,
+  "needs_review": false
  },
  {
   "id": "ADRE-2024-G3-P5-Driver-Q037",
@@ -1078,7 +1164,9 @@
   "subtopic": "Olympics",
   "flags": [],
   "images": [],
-  "in_site": true
+  "in_site": true,
+  "checked": true,
+  "needs_review": false
  },
  {
   "id": "ADRE-2024-G3-P5-Driver-Q038",
@@ -1107,7 +1195,9 @@
   "subtopic": "Assamese literature",
   "flags": [],
   "images": [],
-  "in_site": true
+  "in_site": true,
+  "checked": true,
+  "needs_review": false
  },
  {
   "id": "ADRE-2024-G3-P5-Driver-Q039",
@@ -1136,7 +1226,9 @@
   "subtopic": "Idioms and phrases",
   "flags": [],
   "images": [],
-  "in_site": true
+  "in_site": true,
+  "checked": true,
+  "needs_review": false
  },
  {
   "id": "ADRE-2024-G3-P5-Driver-Q040",
@@ -1165,7 +1257,9 @@
   "subtopic": "Place value",
   "flags": [],
   "images": [],
-  "in_site": true
+  "in_site": true,
+  "checked": true,
+  "needs_review": false
  },
  {
   "id": "ADRE-2024-G3-P5-Driver-Q041",
@@ -1194,7 +1288,9 @@
   "subtopic": "Odd one out",
   "flags": [],
   "images": [],
-  "in_site": true
+  "in_site": true,
+  "checked": true,
+  "needs_review": false
  },
  {
   "id": "ADRE-2024-G3-P5-Driver-Q042",
@@ -1223,7 +1319,9 @@
   "subtopic": "Scientists",
   "flags": [],
   "images": [],
-  "in_site": true
+  "in_site": true,
+  "checked": true,
+  "needs_review": false
  },
  {
   "id": "ADRE-2024-G3-P5-Driver-Q043",
@@ -1252,7 +1350,9 @@
   "subtopic": "Alphabet position",
   "flags": [],
   "images": [],
-  "in_site": true
+  "in_site": true,
+  "checked": true,
+  "needs_review": false
  },
  {
   "id": "ADRE-2024-G3-P5-Driver-Q044",
@@ -1281,7 +1381,9 @@
   "subtopic": "Himalayan peaks",
   "flags": [],
   "images": [],
-  "in_site": true
+  "in_site": true,
+  "checked": true,
+  "needs_review": false
  },
  {
   "id": "ADRE-2024-G3-P5-Driver-Q045",
@@ -1310,7 +1412,9 @@
   "subtopic": "Averages",
   "flags": [],
   "images": [],
-  "in_site": true
+  "in_site": true,
+  "checked": true,
+  "needs_review": false
  },
  {
   "id": "ADRE-2024-G3-P5-Driver-Q046",
@@ -1339,7 +1443,9 @@
   "subtopic": "Offences and penalties",
   "flags": [],
   "images": [],
-  "in_site": true
+  "in_site": true,
+  "checked": true,
+  "needs_review": false
  },
  {
   "id": "ADRE-2024-G3-P5-Driver-Q047",
@@ -1368,7 +1474,15 @@
   "subtopic": "Number arrangement",
   "flags": [],
   "images": [],
-  "in_site": true
+  "in_site": true,
+  "checked": true,
+  "needs_review": false,
+  "visual_in": [
+   "question"
+  ],
+  "visual_types": [
+   "table_layout"
+  ]
  },
  {
   "id": "ADRE-2024-G3-P5-Driver-Q048",
@@ -1397,7 +1511,9 @@
   "subtopic": "Number plates",
   "flags": [],
   "images": [],
-  "in_site": true
+  "in_site": true,
+  "checked": true,
+  "needs_review": false
  },
  {
   "id": "ADRE-2024-G3-P5-Driver-Q049",
@@ -1426,7 +1542,9 @@
   "subtopic": "Word analogy",
   "flags": [],
   "images": [],
-  "in_site": true
+  "in_site": true,
+  "checked": true,
+  "needs_review": false
  },
  {
   "id": "ADRE-2024-G3-P5-Driver-Q050",
@@ -1455,7 +1573,9 @@
   "subtopic": "Licensing and vehicle rules",
   "flags": [],
   "images": [],
-  "in_site": true
+  "in_site": true,
+  "checked": true,
+  "needs_review": false
  },
  {
   "id": "ADRE-2024-G3-P5-Driver-Q051",
@@ -1484,7 +1604,9 @@
   "subtopic": "Countries",
   "flags": [],
   "images": [],
-  "in_site": true
+  "in_site": true,
+  "checked": true,
+  "needs_review": false
  },
  {
   "id": "ADRE-2024-G3-P5-Driver-Q052",
@@ -1513,7 +1635,9 @@
   "subtopic": "Regions of Assam",
   "flags": [],
   "images": [],
-  "in_site": true
+  "in_site": true,
+  "checked": true,
+  "needs_review": false
  },
  {
   "id": "ADRE-2024-G3-P5-Driver-Q053",
@@ -1542,7 +1666,9 @@
   "subtopic": "Licensing and vehicle rules",
   "flags": [],
   "images": [],
-  "in_site": true
+  "in_site": true,
+  "checked": true,
+  "needs_review": false
  },
  {
   "id": "ADRE-2024-G3-P5-Driver-Q054",
@@ -1571,7 +1697,9 @@
   "subtopic": "Licensing and vehicle rules",
   "flags": [],
   "images": [],
-  "in_site": true
+  "in_site": true,
+  "checked": true,
+  "needs_review": false
  },
  {
   "id": "ADRE-2024-G3-P5-Driver-Q055",
@@ -1600,7 +1728,9 @@
   "subtopic": "Elections",
   "flags": [],
   "images": [],
-  "in_site": true
+  "in_site": true,
+  "checked": true,
+  "needs_review": false
  },
  {
   "id": "ADRE-2024-G3-P5-Driver-Q056",
@@ -1629,7 +1759,9 @@
   "subtopic": "Fill in the blanks",
   "flags": [],
   "images": [],
-  "in_site": true
+  "in_site": true,
+  "checked": true,
+  "needs_review": false
  },
  {
   "id": "ADRE-2024-G3-P5-Driver-Q057",
@@ -1660,7 +1792,9 @@
    "math"
   ],
   "images": [],
-  "in_site": true
+  "in_site": true,
+  "checked": true,
+  "needs_review": false
  },
  {
   "id": "ADRE-2024-G3-P5-Driver-Q058",
@@ -1689,7 +1823,9 @@
   "subtopic": "Ahom kingdom",
   "flags": [],
   "images": [],
-  "in_site": true
+  "in_site": true,
+  "checked": true,
+  "needs_review": false
  },
  {
   "id": "ADRE-2024-G3-P5-Driver-Q059",
@@ -1718,7 +1854,9 @@
   "subtopic": "Word analogy",
   "flags": [],
   "images": [],
-  "in_site": true
+  "in_site": true,
+  "checked": true,
+  "needs_review": false
  },
  {
   "id": "ADRE-2024-G3-P5-Driver-Q060",
@@ -1747,7 +1885,9 @@
   "subtopic": "Road markings",
   "flags": [],
   "images": [],
-  "in_site": true
+  "in_site": true,
+  "checked": true,
+  "needs_review": false
  },
  {
   "id": "ADRE-2024-G3-P5-Driver-Q061",
@@ -1776,7 +1916,9 @@
   "subtopic": "Dictionary order",
   "flags": [],
   "images": [],
-  "in_site": true
+  "in_site": true,
+  "checked": true,
+  "needs_review": false
  },
  {
   "id": "ADRE-2024-G3-P5-Driver-Q062",
@@ -1805,7 +1947,9 @@
   "subtopic": "Licensing and vehicle rules",
   "flags": [],
   "images": [],
-  "in_site": true
+  "in_site": true,
+  "checked": true,
+  "needs_review": false
  },
  {
   "id": "ADRE-2024-G3-P5-Driver-Q063",
@@ -1834,7 +1978,9 @@
   "subtopic": "Punctuation",
   "flags": [],
   "images": [],
-  "in_site": true
+  "in_site": true,
+  "checked": true,
+  "needs_review": false
  },
  {
   "id": "ADRE-2024-G3-P5-Driver-Q064",
@@ -1863,7 +2009,9 @@
   "subtopic": "Word formation",
   "flags": [],
   "images": [],
-  "in_site": true
+  "in_site": true,
+  "checked": true,
+  "needs_review": false
  },
  {
   "id": "ADRE-2024-G3-P5-Driver-Q065",
@@ -1894,7 +2042,19 @@
    "reocr"
   ],
   "images": [],
-  "in_site": true
+  "in_site": true,
+  "checked": true,
+  "needs_review": true,
+  "visual_in": [
+   "question"
+  ],
+  "visual_types": [
+   "drawing",
+   "math",
+   "table_layout"
+  ],
+  "classification_needs_review": true,
+  "classification_note": "The extracted question needs review; verify its classification against the image."
  },
  {
   "id": "ADRE-2024-G3-P5-Driver-Q066",
@@ -1923,7 +2083,9 @@
   "subtopic": "Offences and penalties",
   "flags": [],
   "images": [],
-  "in_site": true
+  "in_site": true,
+  "checked": true,
+  "needs_review": false
  },
  {
   "id": "ADRE-2024-G3-P5-Driver-Q067",
@@ -1952,7 +2114,9 @@
   "subtopic": "Borders of Assam",
   "flags": [],
   "images": [],
-  "in_site": true
+  "in_site": true,
+  "checked": true,
+  "needs_review": false
  },
  {
   "id": "ADRE-2024-G3-P5-Driver-Q068",
@@ -1981,7 +2145,9 @@
   "subtopic": "Number plates",
   "flags": [],
   "images": [],
-  "in_site": true
+  "in_site": true,
+  "checked": true,
+  "needs_review": false
  },
  {
   "id": "ADRE-2024-G3-P5-Driver-Q069",
@@ -2010,7 +2176,9 @@
   "subtopic": "Unitary method",
   "flags": [],
   "images": [],
-  "in_site": true
+  "in_site": true,
+  "checked": true,
+  "needs_review": false
  },
  {
   "id": "ADRE-2024-G3-P5-Driver-Q070",
@@ -2039,7 +2207,9 @@
   "subtopic": "Profit and loss",
   "flags": [],
   "images": [],
-  "in_site": true
+  "in_site": true,
+  "checked": true,
+  "needs_review": false
  },
  {
   "id": "ADRE-2024-G3-P5-Driver-Q071",
@@ -2068,7 +2238,9 @@
   "subtopic": "Letter series",
   "flags": [],
   "images": [],
-  "in_site": true
+  "in_site": true,
+  "checked": true,
+  "needs_review": false
  },
  {
   "id": "ADRE-2024-G3-P5-Driver-Q072",
@@ -2097,7 +2269,9 @@
   "subtopic": "Ancient Assam",
   "flags": [],
   "images": [],
-  "in_site": true
+  "in_site": true,
+  "checked": true,
+  "needs_review": false
  },
  {
   "id": "ADRE-2024-G3-P5-Driver-Q073",
@@ -2126,7 +2300,9 @@
   "subtopic": "Festivals of India",
   "flags": [],
   "images": [],
-  "in_site": true
+  "in_site": true,
+  "checked": true,
+  "needs_review": false
  },
  {
   "id": "ADRE-2024-G3-P5-Driver-Q074",
@@ -2155,7 +2331,9 @@
   "subtopic": "Licensing and vehicle rules",
   "flags": [],
   "images": [],
-  "in_site": true
+  "in_site": true,
+  "checked": true,
+  "needs_review": false
  },
  {
   "id": "ADRE-2024-G3-P5-Driver-Q075",
@@ -2184,7 +2362,9 @@
   "subtopic": "Elections",
   "flags": [],
   "images": [],
-  "in_site": true
+  "in_site": true,
+  "checked": true,
+  "needs_review": false
  },
  {
   "id": "ADRE-2024-G3-P5-Driver-Q076",
@@ -2213,7 +2393,9 @@
   "subtopic": "Ranking and order",
   "flags": [],
   "images": [],
-  "in_site": true
+  "in_site": true,
+  "checked": true,
+  "needs_review": false
  },
  {
   "id": "ADRE-2024-G3-P5-Driver-Q077",
@@ -2242,7 +2424,9 @@
   "subtopic": "Spelling",
   "flags": [],
   "images": [],
-  "in_site": true
+  "in_site": true,
+  "checked": true,
+  "needs_review": false
  },
  {
   "id": "ADRE-2024-G3-P5-Driver-Q078",
@@ -2271,7 +2455,9 @@
   "subtopic": "Music of Assam",
   "flags": [],
   "images": [],
-  "in_site": true
+  "in_site": true,
+  "checked": true,
+  "needs_review": false
  },
  {
   "id": "ADRE-2024-G3-P5-Driver-Q079",
@@ -2300,7 +2486,9 @@
   "subtopic": "Adverbs",
   "flags": [],
   "images": [],
-  "in_site": true
+  "in_site": true,
+  "checked": true,
+  "needs_review": false
  },
  {
   "id": "ADRE-2024-G3-P5-Driver-Q080",
@@ -2329,7 +2517,9 @@
   "subtopic": "Festivals of India",
   "flags": [],
   "images": [],
-  "in_site": true
+  "in_site": true,
+  "checked": true,
+  "needs_review": false
  },
  {
   "id": "ADRE-2024-G3-P5-Driver-Q081",
@@ -2358,7 +2548,9 @@
   "subtopic": "Assamese literature",
   "flags": [],
   "images": [],
-  "in_site": true
+  "in_site": true,
+  "checked": true,
+  "needs_review": false
  },
  {
   "id": "ADRE-2024-G3-P5-Driver-Q082",
@@ -2387,7 +2579,9 @@
   "subtopic": "Number plates",
   "flags": [],
   "images": [],
-  "in_site": true
+  "in_site": true,
+  "checked": true,
+  "needs_review": false
  },
  {
   "id": "ADRE-2024-G3-P5-Driver-Q083",
@@ -2418,7 +2612,19 @@
    "reocr"
   ],
   "images": [],
-  "in_site": true
+  "in_site": true,
+  "checked": true,
+  "needs_review": true,
+  "visual_in": [
+   "question"
+  ],
+  "visual_types": [
+   "drawing",
+   "math",
+   "table_layout"
+  ],
+  "classification_needs_review": true,
+  "classification_note": "The extracted question needs review; verify its classification against the image."
  },
  {
   "id": "ADRE-2024-G3-P5-Driver-Q084",
@@ -2449,7 +2655,19 @@
    "reocr"
   ],
   "images": [],
-  "in_site": true
+  "in_site": true,
+  "checked": true,
+  "needs_review": true,
+  "visual_in": [
+   "question"
+  ],
+  "visual_types": [
+   "drawing",
+   "math",
+   "table_layout"
+  ],
+  "classification_needs_review": true,
+  "classification_note": "The extracted question needs review; verify its classification against the image."
  },
  {
   "id": "ADRE-2024-G3-P5-Driver-Q085",
@@ -2478,7 +2696,9 @@
   "subtopic": "Elections",
   "flags": [],
   "images": [],
-  "in_site": true
+  "in_site": true,
+  "checked": true,
+  "needs_review": false
  },
  {
   "id": "ADRE-2024-G3-P5-Driver-Q086",
@@ -2507,7 +2727,9 @@
   "subtopic": "Earthquakes",
   "flags": [],
   "images": [],
-  "in_site": true
+  "in_site": true,
+  "checked": true,
+  "needs_review": false
  },
  {
   "id": "ADRE-2024-G3-P5-Driver-Q087",
@@ -2536,7 +2758,9 @@
   "subtopic": "Age problems",
   "flags": [],
   "images": [],
-  "in_site": true
+  "in_site": true,
+  "checked": true,
+  "needs_review": false
  },
  {
   "id": "ADRE-2024-G3-P5-Driver-Q088",
@@ -2565,7 +2789,9 @@
   "subtopic": "Offences and penalties",
   "flags": [],
   "images": [],
-  "in_site": true
+  "in_site": true,
+  "checked": true,
+  "needs_review": false
  },
  {
   "id": "ADRE-2024-G3-P5-Driver-Q089",
@@ -2594,7 +2820,9 @@
   "subtopic": "Odd one out",
   "flags": [],
   "images": [],
-  "in_site": true
+  "in_site": true,
+  "checked": true,
+  "needs_review": false
  },
  {
   "id": "ADRE-2024-G3-P5-Driver-Q090",
@@ -2623,7 +2851,9 @@
   "subtopic": "Neo-Vaishnavism",
   "flags": [],
   "images": [],
-  "in_site": true
+  "in_site": true,
+  "checked": true,
+  "needs_review": false
  },
  {
   "id": "ADRE-2024-G3-P5-Driver-Q091",
@@ -2654,7 +2884,18 @@
    "reocr"
   ],
   "images": [],
-  "in_site": true
+  "in_site": true,
+  "checked": true,
+  "needs_review": true,
+  "visual_in": [
+   "question"
+  ],
+  "visual_types": [
+   "drawing",
+   "math"
+  ],
+  "classification_needs_review": true,
+  "classification_note": "The extracted question needs review; verify its classification against the image."
  },
  {
   "id": "ADRE-2024-G3-P5-Driver-Q092",
@@ -2683,7 +2924,9 @@
   "subtopic": "Dictionary order",
   "flags": [],
   "images": [],
-  "in_site": true
+  "in_site": true,
+  "checked": true,
+  "needs_review": false
  },
  {
   "id": "ADRE-2024-G3-P5-Driver-Q093",
@@ -2712,7 +2955,9 @@
   "subtopic": "Synonyms",
   "flags": [],
   "images": [],
-  "in_site": true
+  "in_site": true,
+  "checked": true,
+  "needs_review": false
  },
  {
   "id": "ADRE-2024-G3-P5-Driver-Q094",
@@ -2741,7 +2986,9 @@
   "subtopic": "Landforms",
   "flags": [],
   "images": [],
-  "in_site": true
+  "in_site": true,
+  "checked": true,
+  "needs_review": false
  },
  {
   "id": "ADRE-2024-G3-P5-Driver-Q095",
@@ -2770,7 +3017,9 @@
   "subtopic": "Triangles",
   "flags": [],
   "images": [],
-  "in_site": true
+  "in_site": true,
+  "checked": true,
+  "needs_review": false
  },
  {
   "id": "ADRE-2024-G3-P5-Driver-Q096",
@@ -2799,7 +3048,9 @@
   "subtopic": "Articles",
   "flags": [],
   "images": [],
-  "in_site": true
+  "in_site": true,
+  "checked": true,
+  "needs_review": false
  },
  {
   "id": "ADRE-2024-G3-P5-Driver-Q097",
@@ -2828,7 +3079,9 @@
   "subtopic": "Offences and penalties",
   "flags": [],
   "images": [],
-  "in_site": true
+  "in_site": true,
+  "checked": true,
+  "needs_review": false
  },
  {
   "id": "ADRE-2024-G3-P5-Driver-Q098",
@@ -2857,7 +3110,9 @@
   "subtopic": "Sentence correction",
   "flags": [],
   "images": [],
-  "in_site": true
+  "in_site": true,
+  "checked": true,
+  "needs_review": false
  },
  {
   "id": "ADRE-2024-G3-P5-Driver-Q099",
@@ -2886,7 +3141,9 @@
   "subtopic": "Rectangles",
   "flags": [],
   "images": [],
-  "in_site": true
+  "in_site": true,
+  "checked": true,
+  "needs_review": false
  },
  {
   "id": "ADRE-2024-G3-P5-Driver-Q100",
@@ -2915,7 +3172,9 @@
   "subtopic": "Making of the Constitution",
   "flags": [],
   "images": [],
-  "in_site": true
+  "in_site": true,
+  "checked": true,
+  "needs_review": false
  },
  {
   "id": "ADRE-2024-G3-P5-Driver-Q101",
@@ -2944,7 +3203,9 @@
   "subtopic": "World capitals",
   "flags": [],
   "images": [],
-  "in_site": true
+  "in_site": true,
+  "checked": true,
+  "needs_review": false
  },
  {
   "id": "ADRE-2024-G3-P5-Driver-Q102",
@@ -2973,7 +3234,9 @@
   "subtopic": "Ahom-Mughal wars",
   "flags": [],
   "images": [],
-  "in_site": true
+  "in_site": true,
+  "checked": true,
+  "needs_review": false
  },
  {
   "id": "ADRE-2024-G3-P5-Driver-Q103",
@@ -3002,7 +3265,9 @@
   "subtopic": "Number series",
   "flags": [],
   "images": [],
-  "in_site": true
+  "in_site": true,
+  "checked": true,
+  "needs_review": false
  },
  {
   "id": "ADRE-2024-G3-P5-Driver-Q104",
@@ -3031,7 +3296,9 @@
   "subtopic": "Number operations",
   "flags": [],
   "images": [],
-  "in_site": true
+  "in_site": true,
+  "checked": true,
+  "needs_review": false
  },
  {
   "id": "ADRE-2024-G3-P5-Driver-Q105",
@@ -3060,7 +3327,9 @@
   "subtopic": "Licensing and vehicle rules",
   "flags": [],
   "images": [],
-  "in_site": true
+  "in_site": true,
+  "checked": true,
+  "needs_review": false
  },
  {
   "id": "ADRE-2024-G3-P5-Driver-Q106",
@@ -3089,7 +3358,9 @@
   "subtopic": "Licensing and vehicle rules",
   "flags": [],
   "images": [],
-  "in_site": true
+  "in_site": true,
+  "checked": true,
+  "needs_review": false
  },
  {
   "id": "ADRE-2024-G3-P5-Driver-Q107",
@@ -3118,7 +3389,9 @@
   "subtopic": "Stadiums",
   "flags": [],
   "images": [],
-  "in_site": true
+  "in_site": true,
+  "checked": true,
+  "needs_review": false
  },
  {
   "id": "ADRE-2024-G3-P5-Driver-Q108",
@@ -3147,7 +3420,9 @@
   "subtopic": "Explorers",
   "flags": [],
   "images": [],
-  "in_site": true
+  "in_site": true,
+  "checked": true,
+  "needs_review": false
  },
  {
   "id": "ADRE-2024-G3-P5-Driver-Q109",
@@ -3176,7 +3451,9 @@
   "subtopic": "Union Territories",
   "flags": [],
   "images": [],
-  "in_site": true
+  "in_site": true,
+  "checked": true,
+  "needs_review": false
  },
  {
   "id": "ADRE-2024-G3-P5-Driver-Q110",
@@ -3205,7 +3482,9 @@
   "subtopic": "Continents",
   "flags": [],
   "images": [],
-  "in_site": true
+  "in_site": true,
+  "checked": true,
+  "needs_review": false
  },
  {
   "id": "ADRE-2024-G3-P5-Driver-Q111",
@@ -3234,7 +3513,9 @@
   "subtopic": "Vehicle equipment",
   "flags": [],
   "images": [],
-  "in_site": true
+  "in_site": true,
+  "checked": true,
+  "needs_review": false
  },
  {
   "id": "ADRE-2024-G3-P5-Driver-Q112",
@@ -3263,7 +3544,9 @@
   "subtopic": "Decimals",
   "flags": [],
   "images": [],
-  "in_site": true
+  "in_site": true,
+  "checked": true,
+  "needs_review": false
  },
  {
   "id": "ADRE-2024-G3-P5-Driver-Q113",
@@ -3292,7 +3575,9 @@
   "subtopic": "Sportspersons of Assam",
   "flags": [],
   "images": [],
-  "in_site": true
+  "in_site": true,
+  "checked": true,
+  "needs_review": false
  },
  {
   "id": "ADRE-2024-G3-P5-Driver-Q114",
@@ -3321,7 +3606,9 @@
   "subtopic": "Continents",
   "flags": [],
   "images": [],
-  "in_site": true
+  "in_site": true,
+  "checked": true,
+  "needs_review": false
  },
  {
   "id": "ADRE-2024-G3-P5-Driver-Q115",
@@ -3350,7 +3637,9 @@
   "subtopic": "Decimals",
   "flags": [],
   "images": [],
-  "in_site": true
+  "in_site": true,
+  "checked": true,
+  "needs_review": false
  },
  {
   "id": "ADRE-2024-G3-P5-Driver-Q116",
@@ -3381,7 +3670,19 @@
    "reocr"
   ],
   "images": [],
-  "in_site": true
+  "in_site": true,
+  "checked": true,
+  "needs_review": true,
+  "visual_in": [
+   "question"
+  ],
+  "visual_types": [
+   "drawing",
+   "math",
+   "table_layout"
+  ],
+  "classification_needs_review": true,
+  "classification_note": "The extracted question needs review; verify its classification against the image."
  },
  {
   "id": "ADRE-2024-G3-P5-Driver-Q117",
@@ -3410,7 +3711,9 @@
   "subtopic": "Profit and loss",
   "flags": [],
   "images": [],
-  "in_site": true
+  "in_site": true,
+  "checked": true,
+  "needs_review": false
  },
  {
   "id": "ADRE-2024-G3-P5-Driver-Q118",
@@ -3439,7 +3742,9 @@
   "subtopic": "World leaders",
   "flags": [],
   "images": [],
-  "in_site": true
+  "in_site": true,
+  "checked": true,
+  "needs_review": false
  },
  {
   "id": "ADRE-2024-G3-P5-Driver-Q119",
@@ -3468,7 +3773,9 @@
   "subtopic": "Nouns",
   "flags": [],
   "images": [],
-  "in_site": true
+  "in_site": true,
+  "checked": true,
+  "needs_review": false
  },
  {
   "id": "ADRE-2024-G3-P5-Driver-Q120",
@@ -3499,7 +3806,18 @@
    "reocr"
   ],
   "images": [],
-  "in_site": true
+  "in_site": true,
+  "checked": true,
+  "needs_review": true,
+  "visual_in": [
+   "question"
+  ],
+  "visual_types": [
+   "drawing",
+   "math"
+  ],
+  "classification_needs_review": true,
+  "classification_note": "The extracted question needs review; verify its classification against the image."
  },
  {
   "id": "ADRE-2024-G3-P5-Driver-Q121",
@@ -3528,7 +3846,9 @@
   "subtopic": "Squares",
   "flags": [],
   "images": [],
-  "in_site": true
+  "in_site": true,
+  "checked": true,
+  "needs_review": false
  },
  {
   "id": "ADRE-2024-G3-P5-Driver-Q122",
@@ -3557,7 +3877,9 @@
   "subtopic": "Collective nouns",
   "flags": [],
   "images": [],
-  "in_site": true
+  "in_site": true,
+  "checked": true,
+  "needs_review": false
  },
  {
   "id": "ADRE-2024-G3-P5-Driver-Q123",
@@ -3586,7 +3908,9 @@
   "subtopic": "Conjunctions",
   "flags": [],
   "images": [],
-  "in_site": true
+  "in_site": true,
+  "checked": true,
+  "needs_review": false
  },
  {
   "id": "ADRE-2024-G3-P5-Driver-Q124",
@@ -3615,7 +3939,9 @@
   "subtopic": "Olympics",
   "flags": [],
   "images": [],
-  "in_site": true
+  "in_site": true,
+  "checked": true,
+  "needs_review": false
  },
  {
   "id": "ADRE-2024-G3-P5-Driver-Q125",
@@ -3644,7 +3970,9 @@
   "subtopic": "Place value",
   "flags": [],
   "images": [],
-  "in_site": true
+  "in_site": true,
+  "checked": true,
+  "needs_review": false
  },
  {
   "id": "ADRE-2024-G3-P5-Driver-Q126",
@@ -3673,7 +4001,9 @@
   "subtopic": "Revolt of 1857",
   "flags": [],
   "images": [],
-  "in_site": true
+  "in_site": true,
+  "checked": true,
+  "needs_review": false
  },
  {
   "id": "ADRE-2024-G3-P5-Driver-Q127",
@@ -3702,7 +4032,9 @@
   "subtopic": "Spelling",
   "flags": [],
   "images": [],
-  "in_site": true
+  "in_site": true,
+  "checked": true,
+  "needs_review": false
  },
  {
   "id": "ADRE-2024-G3-P5-Driver-Q128",
@@ -3731,7 +4063,9 @@
   "subtopic": "Licensing and vehicle rules",
   "flags": [],
   "images": [],
-  "in_site": true
+  "in_site": true,
+  "checked": true,
+  "needs_review": false
  },
  {
   "id": "ADRE-2024-G3-P5-Driver-Q129",
@@ -3760,7 +4094,9 @@
   "subtopic": "Vehicle equipment",
   "flags": [],
   "images": [],
-  "in_site": true
+  "in_site": true,
+  "checked": true,
+  "needs_review": false
  },
  {
   "id": "ADRE-2024-G3-P5-Driver-Q130",
@@ -3789,7 +4125,9 @@
   "subtopic": "Idioms and phrases",
   "flags": [],
   "images": [],
-  "in_site": true
+  "in_site": true,
+  "checked": true,
+  "needs_review": false
  },
  {
   "id": "ADRE-2024-G3-P5-Driver-Q131",
@@ -3818,7 +4156,9 @@
   "subtopic": "Fill in the blanks",
   "flags": [],
   "images": [],
-  "in_site": true
+  "in_site": true,
+  "checked": true,
+  "needs_review": false
  },
  {
   "id": "ADRE-2024-G3-P5-Driver-Q132",
@@ -3847,7 +4187,9 @@
   "subtopic": "LCM and HCF",
   "flags": [],
   "images": [],
-  "in_site": true
+  "in_site": true,
+  "checked": true,
+  "needs_review": false
  },
  {
   "id": "ADRE-2024-G3-P5-Driver-Q133",
@@ -3876,7 +4218,9 @@
   "subtopic": "Union Budget",
   "flags": [],
   "images": [],
-  "in_site": true
+  "in_site": true,
+  "checked": true,
+  "needs_review": false
  },
  {
   "id": "ADRE-2024-G3-P5-Driver-Q134",
@@ -3905,7 +4249,9 @@
   "subtopic": "Technology companies",
   "flags": [],
   "images": [],
-  "in_site": true
+  "in_site": true,
+  "checked": true,
+  "needs_review": false
  },
  {
   "id": "ADRE-2024-G3-P5-Driver-Q135",
@@ -3934,7 +4280,9 @@
   "subtopic": "Mahatma Gandhi",
   "flags": [],
   "images": [],
-  "in_site": true
+  "in_site": true,
+  "checked": true,
+  "needs_review": false
  },
  {
   "id": "ADRE-2024-G3-P5-Driver-Q136",
@@ -3965,7 +4313,9 @@
    "symbols"
   ],
   "images": [],
-  "in_site": true
+  "in_site": true,
+  "checked": true,
+  "needs_review": false
  },
  {
   "id": "ADRE-2024-G3-P5-Driver-Q137",
@@ -3994,7 +4344,9 @@
   "subtopic": "Odd one out",
   "flags": [],
   "images": [],
-  "in_site": true
+  "in_site": true,
+  "checked": true,
+  "needs_review": false
  },
  {
   "id": "ADRE-2024-G3-P5-Driver-Q138",
@@ -4023,7 +4375,9 @@
   "subtopic": "Antonyms",
   "flags": [],
   "images": [],
-  "in_site": true
+  "in_site": true,
+  "checked": true,
+  "needs_review": false
  },
  {
   "id": "ADRE-2024-G3-P5-Driver-Q139",
@@ -4052,7 +4406,9 @@
   "subtopic": "Tenses",
   "flags": [],
   "images": [],
-  "in_site": true
+  "in_site": true,
+  "checked": true,
+  "needs_review": false
  },
  {
   "id": "ADRE-2024-G3-P5-Driver-Q140",
@@ -4081,7 +4437,9 @@
   "subtopic": "Battle of Plassey",
   "flags": [],
   "images": [],
-  "in_site": true
+  "in_site": true,
+  "checked": true,
+  "needs_review": false
  },
  {
   "id": "ADRE-2024-G3-P5-Driver-Q141",
@@ -4110,7 +4468,9 @@
   "subtopic": "Pronouns",
   "flags": [],
   "images": [],
-  "in_site": true
+  "in_site": true,
+  "checked": true,
+  "needs_review": false
  },
  {
   "id": "ADRE-2024-G3-P5-Driver-Q142",
@@ -4139,7 +4499,9 @@
   "subtopic": "Speed limits",
   "flags": [],
   "images": [],
-  "in_site": true
+  "in_site": true,
+  "checked": true,
+  "needs_review": false
  },
  {
   "id": "ADRE-2024-G3-P5-Driver-Q143",
@@ -4168,7 +4530,9 @@
   "subtopic": "Gymnastics",
   "flags": [],
   "images": [],
-  "in_site": true
+  "in_site": true,
+  "checked": true,
+  "needs_review": false
  },
  {
   "id": "ADRE-2024-G3-P5-Driver-Q144",
@@ -4197,7 +4561,9 @@
   "subtopic": "Articles",
   "flags": [],
   "images": [],
-  "in_site": true
+  "in_site": true,
+  "checked": true,
+  "needs_review": false
  },
  {
   "id": "ADRE-2024-G3-P5-Driver-Q145",
@@ -4226,7 +4592,9 @@
   "subtopic": "Religious places of Assam",
   "flags": [],
   "images": [],
-  "in_site": true
+  "in_site": true,
+  "checked": true,
+  "needs_review": false
  },
  {
   "id": "ADRE-2024-G3-P5-Driver-Q146",
@@ -4255,7 +4623,9 @@
   "subtopic": "Quadrilaterals",
   "flags": [],
   "images": [],
-  "in_site": true
+  "in_site": true,
+  "checked": true,
+  "needs_review": false
  },
  {
   "id": "ADRE-2024-G3-P5-Driver-Q147",
@@ -4284,7 +4654,9 @@
   "subtopic": "Degrees of comparison",
   "flags": [],
   "images": [],
-  "in_site": true
+  "in_site": true,
+  "checked": true,
+  "needs_review": false
  },
  {
   "id": "ADRE-2024-G3-P5-Driver-Q148",
@@ -4313,7 +4685,9 @@
   "subtopic": "Folk tales of Assam",
   "flags": [],
   "images": [],
-  "in_site": true
+  "in_site": true,
+  "checked": true,
+  "needs_review": false
  },
  {
   "id": "ADRE-2024-G3-P5-Driver-Q149",
@@ -4342,7 +4716,9 @@
   "subtopic": "Traffic signs",
   "flags": [],
   "images": [],
-  "in_site": true
+  "in_site": true,
+  "checked": true,
+  "needs_review": false
  },
  {
   "id": "ADRE-2024-G3-P5-Driver-Q150",
@@ -4371,6 +4747,8 @@
   "subtopic": "Unitary method",
   "flags": [],
   "images": [],
-  "in_site": true
+  "in_site": true,
+  "checked": true,
+  "needs_review": false
  }
 ]

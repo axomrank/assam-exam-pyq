@@ -26,7 +26,9 @@
   "subtopic": "Debentures",
   "flags": [],
   "images": [],
-  "in_site": true
+  "in_site": true,
+  "checked": true,
+  "needs_review": false
  },
  {
   "id": "HS-TET-2021-Paper-II-Q002",
@@ -55,7 +57,9 @@
   "subtopic": "Sales promotion",
   "flags": [],
   "images": [],
-  "in_site": true
+  "in_site": true,
+  "checked": true,
+  "needs_review": false
  },
  {
   "id": "HS-TET-2021-Paper-II-Q003",
@@ -84,7 +88,9 @@
   "subtopic": "Buyback of shares",
   "flags": [],
   "images": [],
-  "in_site": true
+  "in_site": true,
+  "checked": true,
+  "needs_review": false
  },
  {
   "id": "HS-TET-2021-Paper-II-Q004",
@@ -115,7 +121,14 @@
    "needs_review"
   ],
   "images": [],
-  "in_site": true
+  "in_site": true,
+  "checked": true,
+  "needs_review": true,
+  "review_notes": [
+   "unusual number of language versions (3: beng,deva,en)"
+  ],
+  "classification_needs_review": true,
+  "classification_note": "The extracted question needs review; verify its classification against the image."
  },
  {
   "id": "HS-TET-2021-Paper-II-Q005",
@@ -146,7 +159,14 @@
    "needs_review"
   ],
   "images": [],
-  "in_site": true
+  "in_site": true,
+  "checked": true,
+  "needs_review": true,
+  "review_notes": [
+   "unusual number of language versions (3: beng,deva,en)"
+  ],
+  "classification_needs_review": true,
+  "classification_note": "The extracted question needs review; verify its classification against the image."
  },
  {
   "id": "HS-TET-2021-Paper-II-Q006",
@@ -175,7 +195,9 @@
   "subtopic": "Partnership admission",
   "flags": [],
   "images": [],
-  "in_site": true
+  "in_site": true,
+  "checked": true,
+  "needs_review": false
  },
  {
   "id": "HS-TET-2021-Paper-II-Q007",
@@ -204,7 +226,9 @@
   "subtopic": "Interest on drawings",
   "flags": [],
   "images": [],
-  "in_site": true
+  "in_site": true,
+  "checked": true,
+  "needs_review": false
  },
  {
   "id": "HS-TET-2021-Paper-II-Q008",
@@ -233,7 +257,9 @@
   "subtopic": "Capital structure",
   "flags": [],
   "images": [],
-  "in_site": true
+  "in_site": true,
+  "checked": true,
+  "needs_review": false
  },
  {
   "id": "HS-TET-2021-Paper-II-Q009",
@@ -246,7 +272,7 @@
   "options": {
    "A": "General delegation",
    "B": "Specific delegation",
-   "C": "Formal delegation",
+   "C": "Formal delegation OHT-21/P-II/Option-A/A",
    "D": "Informal delegation 10"
   },
   "answer": "C",
@@ -262,7 +288,9 @@
   "subtopic": "Delegation of authority",
   "flags": [],
   "images": [],
-  "in_site": true
+  "in_site": true,
+  "checked": true,
+  "needs_review": false
  },
  {
   "id": "HS-TET-2021-Paper-II-Q010",
@@ -291,7 +319,9 @@
   "subtopic": "Scientific management",
   "flags": [],
   "images": [],
-  "in_site": true
+  "in_site": true,
+  "checked": true,
+  "needs_review": false
  },
  {
   "id": "HS-TET-2021-Paper-II-Q011",
@@ -320,7 +350,9 @@
   "subtopic": "Non-profit accounts",
   "flags": [],
   "images": [],
-  "in_site": true
+  "in_site": true,
+  "checked": true,
+  "needs_review": false
  },
  {
   "id": "HS-TET-2021-Paper-II-Q012",
@@ -349,7 +381,9 @@
   "subtopic": "Sales incentives",
   "flags": [],
   "images": [],
-  "in_site": true
+  "in_site": true,
+  "checked": true,
+  "needs_review": false
  },
  {
   "id": "HS-TET-2021-Paper-II-Q013",
@@ -378,7 +412,9 @@
   "subtopic": "Banking history",
   "flags": [],
   "images": [],
-  "in_site": true
+  "in_site": true,
+  "checked": true,
+  "needs_review": false
  },
  {
   "id": "HS-TET-2021-Paper-II-Q014",
@@ -407,7 +443,9 @@
   "subtopic": "Partnership",
   "flags": [],
   "images": [],
-  "in_site": true
+  "in_site": true,
+  "checked": true,
+  "needs_review": false
  },
  {
   "id": "HS-TET-2021-Paper-II-Q015",
@@ -436,7 +474,9 @@
   "subtopic": "Functional foremanship",
   "flags": [],
   "images": [],
-  "in_site": true
+  "in_site": true,
+  "checked": true,
+  "needs_review": false
  },
  {
   "id": "HS-TET-2021-Paper-II-Q016",
@@ -465,7 +505,9 @@
   "subtopic": "Departmentation",
   "flags": [],
   "images": [],
-  "in_site": true
+  "in_site": true,
+  "checked": true,
+  "needs_review": false
  },
  {
   "id": "HS-TET-2021-Paper-II-Q017",
@@ -494,7 +536,9 @@
   "subtopic": "Banking history",
   "flags": [],
   "images": [],
-  "in_site": true
+  "in_site": true,
+  "checked": true,
+  "needs_review": false
  },
  {
   "id": "HS-TET-2021-Paper-II-Q018",
@@ -523,7 +567,9 @@
   "subtopic": "Balance sheet",
   "flags": [],
   "images": [],
-  "in_site": true
+  "in_site": true,
+  "checked": true,
+  "needs_review": false
  },
  {
   "id": "HS-TET-2021-Paper-II-Q019",
@@ -552,7 +598,9 @@
   "subtopic": "Dividends",
   "flags": [],
   "images": [],
-  "in_site": true
+  "in_site": true,
+  "checked": true,
+  "needs_review": false
  },
  {
   "id": "HS-TET-2021-Paper-II-Q020",
@@ -581,7 +629,9 @@
   "subtopic": "Consumer protection",
   "flags": [],
   "images": [],
-  "in_site": true
+  "in_site": true,
+  "checked": true,
+  "needs_review": false
  },
  {
   "id": "HS-TET-2021-Paper-II-Q021",
@@ -610,7 +660,9 @@
   "subtopic": "Revaluation of partnership assets",
   "flags": [],
   "images": [],
-  "in_site": true
+  "in_site": true,
+  "checked": true,
+  "needs_review": false
  },
  {
   "id": "HS-TET-2021-Paper-II-Q022",
@@ -639,7 +691,9 @@
   "subtopic": "Asian Development Bank",
   "flags": [],
   "images": [],
-  "in_site": true
+  "in_site": true,
+  "checked": true,
+  "needs_review": false
  },
  {
   "id": "HS-TET-2021-Paper-II-Q023",
@@ -668,7 +722,15 @@
   "subtopic": "Sales and promotion",
   "flags": [],
   "images": [],
-  "in_site": true
+  "in_site": true,
+  "checked": true,
+  "needs_review": false,
+  "visual_in": [
+   "question"
+  ],
+  "visual_types": [
+   "table_layout"
+  ]
  },
  {
   "id": "HS-TET-2021-Paper-II-Q024",
@@ -697,7 +759,9 @@
   "subtopic": "Marketing associations",
   "flags": [],
   "images": [],
-  "in_site": true
+  "in_site": true,
+  "checked": true,
+  "needs_review": false
  },
  {
   "id": "HS-TET-2021-Paper-II-Q025",
@@ -726,7 +790,9 @@
   "subtopic": "Marketing research bodies",
   "flags": [],
   "images": [],
-  "in_site": true
+  "in_site": true,
+  "checked": true,
+  "needs_review": false
  },
  {
   "id": "HS-TET-2021-Paper-II-Q026",
@@ -755,7 +821,9 @@
   "subtopic": "Insurance history",
   "flags": [],
   "images": [],
-  "in_site": true
+  "in_site": true,
+  "checked": true,
+  "needs_review": false
  },
  {
   "id": "HS-TET-2021-Paper-II-Q027",
@@ -784,7 +852,9 @@
   "subtopic": "Capitalisation",
   "flags": [],
   "images": [],
-  "in_site": true
+  "in_site": true,
+  "checked": true,
+  "needs_review": false
  },
  {
   "id": "HS-TET-2021-Paper-II-Q028",
@@ -813,7 +883,9 @@
   "subtopic": "Receipts and payments account",
   "flags": [],
   "images": [],
-  "in_site": true
+  "in_site": true,
+  "checked": true,
+  "needs_review": false
  },
  {
   "id": "HS-TET-2021-Paper-II-Q029",
@@ -842,7 +914,9 @@
   "subtopic": "RTGS",
   "flags": [],
   "images": [],
-  "in_site": true
+  "in_site": true,
+  "checked": true,
+  "needs_review": false
  },
  {
   "id": "HS-TET-2021-Paper-II-Q030",
@@ -871,7 +945,9 @@
   "subtopic": "Equity shareholders",
   "flags": [],
   "images": [],
-  "in_site": true
+  "in_site": true,
+  "checked": true,
+  "needs_review": false
  },
  {
   "id": "HS-TET-2021-Paper-II-Q031",
@@ -900,7 +976,9 @@
   "subtopic": "Life Insurance Corporation",
   "flags": [],
   "images": [],
-  "in_site": true
+  "in_site": true,
+  "checked": true,
+  "needs_review": false
  },
  {
   "id": "HS-TET-2021-Paper-II-Q032",
@@ -929,7 +1007,9 @@
   "subtopic": "Sales incentives",
   "flags": [],
   "images": [],
-  "in_site": true
+  "in_site": true,
+  "checked": true,
+  "needs_review": false
  },
  {
   "id": "HS-TET-2021-Paper-II-Q033",
@@ -958,7 +1038,9 @@
   "subtopic": "Insurance contracts",
   "flags": [],
   "images": [],
-  "in_site": true
+  "in_site": true,
+  "checked": true,
+  "needs_review": false
  },
  {
   "id": "HS-TET-2021-Paper-II-Q034",
@@ -987,7 +1069,9 @@
   "subtopic": "Publicity",
   "flags": [],
   "images": [],
-  "in_site": true
+  "in_site": true,
+  "checked": true,
+  "needs_review": false
  },
  {
   "id": "HS-TET-2021-Paper-II-Q035",
@@ -1016,7 +1100,9 @@
   "subtopic": "Interest on partner loans",
   "flags": [],
   "images": [],
-  "in_site": true
+  "in_site": true,
+  "checked": true,
+  "needs_review": false
  },
  {
   "id": "HS-TET-2021-Paper-II-Q036",
@@ -1045,7 +1131,9 @@
   "subtopic": "Financial statement analysis",
   "flags": [],
   "images": [],
-  "in_site": true
+  "in_site": true,
+  "checked": true,
+  "needs_review": false
  },
  {
   "id": "HS-TET-2021-Paper-II-Q037",
@@ -1074,7 +1162,15 @@
   "subtopic": "Promotion mix",
   "flags": [],
   "images": [],
-  "in_site": true
+  "in_site": true,
+  "checked": true,
+  "needs_review": false,
+  "visual_in": [
+   "question"
+  ],
+  "visual_types": [
+   "table_layout"
+  ]
  },
  {
   "id": "HS-TET-2021-Paper-II-Q038",
@@ -1103,7 +1199,9 @@
   "subtopic": "Principles of insurance",
   "flags": [],
   "images": [],
-  "in_site": true
+  "in_site": true,
+  "checked": true,
+  "needs_review": false
  },
  {
   "id": "HS-TET-2021-Paper-II-Q039",
@@ -1132,7 +1230,9 @@
   "subtopic": "Warehousing",
   "flags": [],
   "images": [],
-  "in_site": true
+  "in_site": true,
+  "checked": true,
+  "needs_review": false
  },
  {
   "id": "HS-TET-2021-Paper-II-Q040",
@@ -1161,7 +1261,9 @@
   "subtopic": "History of professional selling",
   "flags": [],
   "images": [],
-  "in_site": true
+  "in_site": true,
+  "checked": true,
+  "needs_review": false
  },
  {
   "id": "HS-TET-2021-Paper-II-Q041",
@@ -1192,7 +1294,16 @@
    "reocr"
   ],
   "images": [],
-  "in_site": true
+  "in_site": true,
+  "checked": true,
+  "needs_review": false,
+  "visual_in": [
+   "question",
+   "options"
+  ],
+  "visual_types": [
+   "option_images"
+  ]
  },
  {
   "id": "HS-TET-2021-Paper-II-Q042",
@@ -1221,7 +1332,9 @@
   "subtopic": "Private limited companies",
   "flags": [],
   "images": [],
-  "in_site": true
+  "in_site": true,
+  "checked": true,
+  "needs_review": false
  },
  {
   "id": "HS-TET-2021-Paper-II-Q043",
@@ -1250,7 +1363,9 @@
   "subtopic": "Non-profit accounts",
   "flags": [],
   "images": [],
-  "in_site": true
+  "in_site": true,
+  "checked": true,
+  "needs_review": false
  },
  {
   "id": "HS-TET-2021-Paper-II-Q044",
@@ -1279,7 +1394,9 @@
   "subtopic": "Sales force",
   "flags": [],
   "images": [],
-  "in_site": true
+  "in_site": true,
+  "checked": true,
+  "needs_review": false
  },
  {
   "id": "HS-TET-2021-Paper-II-Q045",
@@ -1308,7 +1425,9 @@
   "subtopic": "Wholesale banking",
   "flags": [],
   "images": [],
-  "in_site": true
+  "in_site": true,
+  "checked": true,
+  "needs_review": false
  },
  {
   "id": "HS-TET-2021-Paper-II-Q046",
@@ -1337,7 +1456,9 @@
   "subtopic": "Advertising pioneers",
   "flags": [],
   "images": [],
-  "in_site": true
+  "in_site": true,
+  "checked": true,
+  "needs_review": false
  },
  {
   "id": "HS-TET-2021-Paper-II-Q047",
@@ -1366,7 +1487,9 @@
   "subtopic": "Cash flow classification",
   "flags": [],
   "images": [],
-  "in_site": true
+  "in_site": true,
+  "checked": true,
+  "needs_review": false
  },
  {
   "id": "HS-TET-2021-Paper-II-Q048",
@@ -1395,7 +1518,9 @@
   "subtopic": "Scalar chain",
   "flags": [],
   "images": [],
-  "in_site": true
+  "in_site": true,
+  "checked": true,
+  "needs_review": false
  },
  {
   "id": "HS-TET-2021-Paper-II-Q049",
@@ -1424,7 +1549,9 @@
   "subtopic": "Nature of management",
   "flags": [],
   "images": [],
-  "in_site": true
+  "in_site": true,
+  "checked": true,
+  "needs_review": false
  },
  {
   "id": "HS-TET-2021-Paper-II-Q050",
@@ -1453,7 +1580,9 @@
   "subtopic": "Business environment",
   "flags": [],
   "images": [],
-  "in_site": true
+  "in_site": true,
+  "checked": true,
+  "needs_review": false
  },
  {
   "id": "HS-TET-2021-Paper-II-Q051",
@@ -1482,7 +1611,9 @@
   "subtopic": "Insurance legislation",
   "flags": [],
   "images": [],
-  "in_site": true
+  "in_site": true,
+  "checked": true,
+  "needs_review": false
  },
  {
   "id": "HS-TET-2021-Paper-II-Q052",
@@ -1511,7 +1642,9 @@
   "subtopic": "Consumer protection",
   "flags": [],
   "images": [],
-  "in_site": true
+  "in_site": true,
+  "checked": true,
+  "needs_review": false
  },
  {
   "id": "HS-TET-2021-Paper-II-Q053",
@@ -1540,7 +1673,9 @@
   "subtopic": "Insurance regulation",
   "flags": [],
   "images": [],
-  "in_site": true
+  "in_site": true,
+  "checked": true,
+  "needs_review": false
  },
  {
   "id": "HS-TET-2021-Paper-II-Q054",
@@ -1569,7 +1704,9 @@
   "subtopic": "Economic reforms",
   "flags": [],
   "images": [],
-  "in_site": true
+  "in_site": true,
+  "checked": true,
+  "needs_review": false
  },
  {
   "id": "HS-TET-2021-Paper-II-Q055",
@@ -1598,7 +1735,9 @@
   "subtopic": "Banking risk regulation",
   "flags": [],
   "images": [],
-  "in_site": true
+  "in_site": true,
+  "checked": true,
+  "needs_review": false
  },
  {
   "id": "HS-TET-2021-Paper-II-Q056",
@@ -1627,7 +1766,9 @@
   "subtopic": "Share capital",
   "flags": [],
   "images": [],
-  "in_site": true
+  "in_site": true,
+  "checked": true,
+  "needs_review": false
  },
  {
   "id": "HS-TET-2021-Paper-II-Q057",
@@ -1656,7 +1797,9 @@
   "subtopic": "Insurance history",
   "flags": [],
   "images": [],
-  "in_site": true
+  "in_site": true,
+  "checked": true,
+  "needs_review": false
  },
  {
   "id": "HS-TET-2021-Paper-II-Q058",
@@ -1685,7 +1828,9 @@
   "subtopic": "Sales force training",
   "flags": [],
   "images": [],
-  "in_site": true
+  "in_site": true,
+  "checked": true,
+  "needs_review": false
  },
  {
   "id": "HS-TET-2021-Paper-II-Q059",
@@ -1714,7 +1859,9 @@
   "subtopic": "Directing",
   "flags": [],
   "images": [],
-  "in_site": true
+  "in_site": true,
+  "checked": true,
+  "needs_review": false
  },
  {
   "id": "HS-TET-2021-Paper-II-Q060",
@@ -1743,7 +1890,9 @@
   "subtopic": "Asset reconstruction companies",
   "flags": [],
   "images": [],
-  "in_site": true
+  "in_site": true,
+  "checked": true,
+  "needs_review": false
  },
  {
   "id": "HS-TET-2021-Paper-II-Q061",
@@ -1772,7 +1921,9 @@
   "subtopic": "Marine insurance",
   "flags": [],
   "images": [],
-  "in_site": true
+  "in_site": true,
+  "checked": true,
+  "needs_review": false
  },
  {
   "id": "HS-TET-2021-Paper-II-Q062",
@@ -1801,7 +1952,9 @@
   "subtopic": "Marketing associations",
   "flags": [],
   "images": [],
-  "in_site": true
+  "in_site": true,
+  "checked": true,
+  "needs_review": false
  },
  {
   "id": "HS-TET-2021-Paper-II-Q063",
@@ -1830,7 +1983,9 @@
   "subtopic": "Advertising regulation",
   "flags": [],
   "images": [],
-  "in_site": true
+  "in_site": true,
+  "checked": true,
+  "needs_review": false
  },
  {
   "id": "HS-TET-2021-Paper-II-Q064",
@@ -1859,7 +2014,9 @@
   "subtopic": "Insurance investment",
   "flags": [],
   "images": [],
-  "in_site": true
+  "in_site": true,
+  "checked": true,
+  "needs_review": false
  },
  {
   "id": "HS-TET-2021-Paper-II-Q065",
@@ -1888,7 +2045,9 @@
   "subtopic": "Capital and revenue receipts",
   "flags": [],
   "images": [],
-  "in_site": true
+  "in_site": true,
+  "checked": true,
+  "needs_review": false
  },
  {
   "id": "HS-TET-2021-Paper-II-Q066",
@@ -1917,7 +2076,9 @@
   "subtopic": "Cash flow classification",
   "flags": [],
   "images": [],
-  "in_site": true
+  "in_site": true,
+  "checked": true,
+  "needs_review": false
  },
  {
   "id": "HS-TET-2021-Paper-II-Q067",
@@ -1946,7 +2107,9 @@
   "subtopic": "Financial regulation",
   "flags": [],
   "images": [],
-  "in_site": true
+  "in_site": true,
+  "checked": true,
+  "needs_review": false
  },
  {
   "id": "HS-TET-2021-Paper-II-Q068",
@@ -1975,7 +2138,9 @@
   "subtopic": "Reserve Bank of India",
   "flags": [],
   "images": [],
-  "in_site": true
+  "in_site": true,
+  "checked": true,
+  "needs_review": false
  },
  {
   "id": "HS-TET-2021-Paper-II-Q069",
@@ -2004,7 +2169,9 @@
   "subtopic": "Motor insurance",
   "flags": [],
   "images": [],
-  "in_site": true
+  "in_site": true,
+  "checked": true,
+  "needs_review": false
  },
  {
   "id": "HS-TET-2021-Paper-II-Q070",
@@ -2033,7 +2200,9 @@
   "subtopic": "Life Insurance Corporation",
   "flags": [],
   "images": [],
-  "in_site": true
+  "in_site": true,
+  "checked": true,
+  "needs_review": false
  },
  {
   "id": "HS-TET-2021-Paper-II-Q071",
@@ -2062,7 +2231,9 @@
   "subtopic": "Partnership law",
   "flags": [],
   "images": [],
-  "in_site": true
+  "in_site": true,
+  "checked": true,
+  "needs_review": false
  },
  {
   "id": "HS-TET-2021-Paper-II-Q072",
@@ -2091,7 +2262,9 @@
   "subtopic": "Dividends",
   "flags": [],
   "images": [],
-  "in_site": true
+  "in_site": true,
+  "checked": true,
+  "needs_review": false
  },
  {
   "id": "HS-TET-2021-Paper-II-Q073",
@@ -2120,7 +2293,9 @@
   "subtopic": "Test marketing",
   "flags": [],
   "images": [],
-  "in_site": true
+  "in_site": true,
+  "checked": true,
+  "needs_review": false
  },
  {
   "id": "HS-TET-2021-Paper-II-Q074",
@@ -2149,7 +2324,9 @@
   "subtopic": "Calls in arrears",
   "flags": [],
   "images": [],
-  "in_site": true
+  "in_site": true,
+  "checked": true,
+  "needs_review": false
  },
  {
   "id": "HS-TET-2021-Paper-II-Q075",
@@ -2178,7 +2355,9 @@
   "subtopic": "Sales organisation",
   "flags": [],
   "images": [],
-  "in_site": true
+  "in_site": true,
+  "checked": true,
+  "needs_review": false
  },
  {
   "id": "HS-TET-2021-Paper-II-Q076",
@@ -2207,7 +2386,9 @@
   "subtopic": "Capital and revenue receipts",
   "flags": [],
   "images": [],
-  "in_site": true
+  "in_site": true,
+  "checked": true,
+  "needs_review": false
  },
  {
   "id": "HS-TET-2021-Paper-II-Q077",
@@ -2236,7 +2417,9 @@
   "subtopic": "Insurance policies",
   "flags": [],
   "images": [],
-  "in_site": true
+  "in_site": true,
+  "checked": true,
+  "needs_review": false
  },
  {
   "id": "HS-TET-2021-Paper-II-Q078",
@@ -2265,7 +2448,9 @@
   "subtopic": "Marketing software",
   "flags": [],
   "images": [],
-  "in_site": true
+  "in_site": true,
+  "checked": true,
+  "needs_review": false
  },
  {
   "id": "HS-TET-2021-Paper-II-Q079",
@@ -2294,7 +2479,9 @@
   "subtopic": "Bank liabilities",
   "flags": [],
   "images": [],
-  "in_site": true
+  "in_site": true,
+  "checked": true,
+  "needs_review": false
  },
  {
   "id": "HS-TET-2021-Paper-II-Q080",
@@ -2323,7 +2510,9 @@
   "subtopic": "Non-profit organisations",
   "flags": [],
   "images": [],
-  "in_site": true
+  "in_site": true,
+  "checked": true,
+  "needs_review": false
  },
  {
   "id": "HS-TET-2021-Paper-II-Q081",
@@ -2352,7 +2541,9 @@
   "subtopic": "Current ratio",
   "flags": [],
   "images": [],
-  "in_site": true
+  "in_site": true,
+  "checked": true,
+  "needs_review": false
  },
  {
   "id": "HS-TET-2021-Paper-II-Q082",
@@ -2381,7 +2572,9 @@
   "subtopic": "Business environment",
   "flags": [],
   "images": [],
-  "in_site": true
+  "in_site": true,
+  "checked": true,
+  "needs_review": false
  },
  {
   "id": "HS-TET-2021-Paper-II-Q083",
@@ -2410,7 +2603,15 @@
   "subtopic": "Retail companies",
   "flags": [],
   "images": [],
-  "in_site": true
+  "in_site": true,
+  "checked": true,
+  "needs_review": false,
+  "visual_in": [
+   "question"
+  ],
+  "visual_types": [
+   "table_layout"
+  ]
  },
  {
   "id": "HS-TET-2021-Paper-II-Q084",
@@ -2439,7 +2640,9 @@
   "subtopic": "Subscriptions in advance",
   "flags": [],
   "images": [],
-  "in_site": true
+  "in_site": true,
+  "checked": true,
+  "needs_review": false
  },
  {
   "id": "HS-TET-2021-Paper-II-Q085",
@@ -2468,7 +2671,9 @@
   "subtopic": "Forfeiture of shares",
   "flags": [],
   "images": [],
-  "in_site": true
+  "in_site": true,
+  "checked": true,
+  "needs_review": false
  },
  {
   "id": "HS-TET-2021-Paper-II-Q086",
@@ -2497,7 +2702,9 @@
   "subtopic": "Advertising agencies",
   "flags": [],
   "images": [],
-  "in_site": true
+  "in_site": true,
+  "checked": true,
+  "needs_review": false
  },
  {
   "id": "HS-TET-2021-Paper-II-Q087",
@@ -2526,7 +2733,9 @@
   "subtopic": "Banking history",
   "flags": [],
   "images": [],
-  "in_site": true
+  "in_site": true,
+  "checked": true,
+  "needs_review": false
  },
  {
   "id": "HS-TET-2021-Paper-II-Q088",
@@ -2555,7 +2764,9 @@
   "subtopic": "Life insurance and savings",
   "flags": [],
   "images": [],
-  "in_site": true
+  "in_site": true,
+  "checked": true,
+  "needs_review": false
  },
  {
   "id": "HS-TET-2021-Paper-II-Q089",
@@ -2584,7 +2795,9 @@
   "subtopic": "History of advertising",
   "flags": [],
   "images": [],
-  "in_site": true
+  "in_site": true,
+  "checked": true,
+  "needs_review": false
  },
  {
   "id": "HS-TET-2021-Paper-II-Q090",
@@ -2613,7 +2826,9 @@
   "subtopic": "Bank payment instruments",
   "flags": [],
   "images": [],
-  "in_site": true
+  "in_site": true,
+  "checked": true,
+  "needs_review": false
  },
  {
   "id": "HS-TET-2021-Paper-II-Q091",
@@ -2642,7 +2857,9 @@
   "subtopic": "Preference shares",
   "flags": [],
   "images": [],
-  "in_site": true
+  "in_site": true,
+  "checked": true,
+  "needs_review": false
  },
  {
   "id": "HS-TET-2021-Paper-II-Q092",
@@ -2671,7 +2888,9 @@
   "subtopic": "Goodwill",
   "flags": [],
   "images": [],
-  "in_site": true
+  "in_site": true,
+  "checked": true,
+  "needs_review": false
  },
  {
   "id": "HS-TET-2021-Paper-II-Q093",
@@ -2700,7 +2919,9 @@
   "subtopic": "Insurance terminology",
   "flags": [],
   "images": [],
-  "in_site": true
+  "in_site": true,
+  "checked": true,
+  "needs_review": false
  },
  {
   "id": "HS-TET-2021-Paper-II-Q094",
@@ -2729,7 +2950,9 @@
   "subtopic": "Partnership admission",
   "flags": [],
   "images": [],
-  "in_site": true
+  "in_site": true,
+  "checked": true,
+  "needs_review": false
  },
  {
   "id": "HS-TET-2021-Paper-II-Q095",
@@ -2758,7 +2981,9 @@
   "subtopic": "Gang plank",
   "flags": [],
   "images": [],
-  "in_site": true
+  "in_site": true,
+  "checked": true,
+  "needs_review": false
  },
  {
   "id": "HS-TET-2021-Paper-II-Q096",
@@ -2787,7 +3012,9 @@
   "subtopic": "Personal accident insurance",
   "flags": [],
   "images": [],
-  "in_site": true
+  "in_site": true,
+  "checked": true,
+  "needs_review": false
  },
  {
   "id": "HS-TET-2021-Paper-II-Q097",
@@ -2816,7 +3043,9 @@
   "subtopic": "Internet banking",
   "flags": [],
   "images": [],
-  "in_site": true
+  "in_site": true,
+  "checked": true,
+  "needs_review": false
  },
  {
   "id": "HS-TET-2021-Paper-II-Q098",
@@ -2845,7 +3074,9 @@
   "subtopic": "Planning",
   "flags": [],
   "images": [],
-  "in_site": true
+  "in_site": true,
+  "checked": true,
+  "needs_review": false
  },
  {
   "id": "HS-TET-2021-Paper-II-Q099",
@@ -2874,7 +3105,9 @@
   "subtopic": "Specific-purpose donations",
   "flags": [],
   "images": [],
-  "in_site": true
+  "in_site": true,
+  "checked": true,
+  "needs_review": false
  },
  {
   "id": "HS-TET-2021-Paper-II-Q100",
@@ -2903,6 +3136,8 @@
   "subtopic": "Financial statements",
   "flags": [],
   "images": [],
-  "in_site": true
+  "in_site": true,
+  "checked": true,
+  "needs_review": false
  }
 ]

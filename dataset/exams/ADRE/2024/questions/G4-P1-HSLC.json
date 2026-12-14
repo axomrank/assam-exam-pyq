@@ -26,7 +26,9 @@
   "subtopic": "Antonyms",
   "flags": [],
   "images": [],
-  "in_site": true
+  "in_site": true,
+  "checked": true,
+  "needs_review": false
  },
  {
   "id": "ADRE-2024-G4-P1-HSLC-Q002",
@@ -57,7 +59,9 @@
    "symbols"
   ],
   "images": [],
-  "in_site": true
+  "in_site": true,
+  "checked": true,
+  "needs_review": false
  },
  {
   "id": "ADRE-2024-G4-P1-HSLC-Q003",
@@ -86,7 +90,9 @@
   "subtopic": "Collective nouns",
   "flags": [],
   "images": [],
-  "in_site": true
+  "in_site": true,
+  "checked": true,
+  "needs_review": false
  },
  {
   "id": "ADRE-2024-G4-P1-HSLC-Q004",
@@ -115,7 +121,9 @@
   "subtopic": "Idioms and phrases",
   "flags": [],
   "images": [],
-  "in_site": true
+  "in_site": true,
+  "checked": true,
+  "needs_review": false
  },
  {
   "id": "ADRE-2024-G4-P1-HSLC-Q005",
@@ -144,7 +152,9 @@
   "subtopic": "Synonyms",
   "flags": [],
   "images": [],
-  "in_site": true
+  "in_site": true,
+  "checked": true,
+  "needs_review": false
  },
  {
   "id": "ADRE-2024-G4-P1-HSLC-Q006",
@@ -173,7 +183,9 @@
   "subtopic": "Spelling",
   "flags": [],
   "images": [],
-  "in_site": true
+  "in_site": true,
+  "checked": true,
+  "needs_review": false
  },
  {
   "id": "ADRE-2024-G4-P1-HSLC-Q007",
@@ -202,7 +214,9 @@
   "subtopic": "Fill in the blanks",
   "flags": [],
   "images": [],
-  "in_site": true
+  "in_site": true,
+  "checked": true,
+  "needs_review": false
  },
  {
   "id": "ADRE-2024-G4-P1-HSLC-Q008",
@@ -231,7 +245,9 @@
   "subtopic": "Verbs",
   "flags": [],
   "images": [],
-  "in_site": true
+  "in_site": true,
+  "checked": true,
+  "needs_review": false
  },
  {
   "id": "ADRE-2024-G4-P1-HSLC-Q009",
@@ -262,7 +278,18 @@
    "reocr"
   ],
   "images": [],
-  "in_site": true
+  "in_site": true,
+  "checked": true,
+  "needs_review": true,
+  "visual_in": [
+   "question"
+  ],
+  "visual_types": [
+   "drawing",
+   "math"
+  ],
+  "classification_needs_review": true,
+  "classification_note": "The extracted question needs review; verify its classification against the image."
  },
  {
   "id": "ADRE-2024-G4-P1-HSLC-Q010",
@@ -291,7 +318,9 @@
   "subtopic": "Prepositions",
   "flags": [],
   "images": [],
-  "in_site": true
+  "in_site": true,
+  "checked": true,
+  "needs_review": false
  },
  {
   "id": "ADRE-2024-G4-P1-HSLC-Q011",
@@ -320,7 +349,9 @@
   "subtopic": "Chola Empire",
   "flags": [],
   "images": [],
-  "in_site": true
+  "in_site": true,
+  "checked": true,
+  "needs_review": false
  },
  {
   "id": "ADRE-2024-G4-P1-HSLC-Q012",
@@ -349,7 +380,9 @@
   "subtopic": "Ahom kingdom",
   "flags": [],
   "images": [],
-  "in_site": true
+  "in_site": true,
+  "checked": true,
+  "needs_review": false
  },
  {
   "id": "ADRE-2024-G4-P1-HSLC-Q013",
@@ -378,7 +411,9 @@
   "subtopic": "NITI Aayog",
   "flags": [],
   "images": [],
-  "in_site": true
+  "in_site": true,
+  "checked": true,
+  "needs_review": false
  },
  {
   "id": "ADRE-2024-G4-P1-HSLC-Q014",
@@ -407,7 +442,9 @@
   "subtopic": "State capitals",
   "flags": [],
   "images": [],
-  "in_site": true
+  "in_site": true,
+  "checked": true,
+  "needs_review": false
  },
  {
   "id": "ADRE-2024-G4-P1-HSLC-Q015",
@@ -436,7 +473,9 @@
   "subtopic": "Ancient world",
   "flags": [],
   "images": [],
-  "in_site": true
+  "in_site": true,
+  "checked": true,
+  "needs_review": false
  },
  {
   "id": "ADRE-2024-G4-P1-HSLC-Q016",
@@ -465,7 +504,9 @@
   "subtopic": "Borders of Assam",
   "flags": [],
   "images": [],
-  "in_site": true
+  "in_site": true,
+  "checked": true,
+  "needs_review": false
  },
  {
   "id": "ADRE-2024-G4-P1-HSLC-Q017",
@@ -494,7 +535,9 @@
   "subtopic": "Parliament",
   "flags": [],
   "images": [],
-  "in_site": true
+  "in_site": true,
+  "checked": true,
+  "needs_review": false
  },
  {
   "id": "ADRE-2024-G4-P1-HSLC-Q018",
@@ -523,7 +566,9 @@
   "subtopic": "Preamble",
   "flags": [],
   "images": [],
-  "in_site": true
+  "in_site": true,
+  "checked": true,
+  "needs_review": false
  },
  {
   "id": "ADRE-2024-G4-P1-HSLC-Q019",
@@ -552,7 +597,9 @@
   "subtopic": "Mountain ranges",
   "flags": [],
   "images": [],
-  "in_site": true
+  "in_site": true,
+  "checked": true,
+  "needs_review": false
  },
  {
   "id": "ADRE-2024-G4-P1-HSLC-Q020",
@@ -581,7 +628,9 @@
   "subtopic": "Districts of Assam",
   "flags": [],
   "images": [],
-  "in_site": true
+  "in_site": true,
+  "checked": true,
+  "needs_review": false
  },
  {
   "id": "ADRE-2024-G4-P1-HSLC-Q021",
@@ -610,7 +659,9 @@
   "subtopic": "Personalities of Assam",
   "flags": [],
   "images": [],
-  "in_site": true
+  "in_site": true,
+  "checked": true,
+  "needs_review": false
  },
  {
   "id": "ADRE-2024-G4-P1-HSLC-Q022",
@@ -639,7 +690,9 @@
   "subtopic": "Scientific instruments",
   "flags": [],
   "images": [],
-  "in_site": true
+  "in_site": true,
+  "checked": true,
+  "needs_review": false
  },
  {
   "id": "ADRE-2024-G4-P1-HSLC-Q023",
@@ -668,7 +721,9 @@
   "subtopic": "Festivals of Assam",
   "flags": [],
   "images": [],
-  "in_site": true
+  "in_site": true,
+  "checked": true,
+  "needs_review": false
  },
  {
   "id": "ADRE-2024-G4-P1-HSLC-Q024",
@@ -697,7 +752,9 @@
   "subtopic": "Glaciers",
   "flags": [],
   "images": [],
-  "in_site": true
+  "in_site": true,
+  "checked": true,
+  "needs_review": false
  },
  {
   "id": "ADRE-2024-G4-P1-HSLC-Q025",
@@ -726,7 +783,9 @@
   "subtopic": "Borders of India",
   "flags": [],
   "images": [],
-  "in_site": true
+  "in_site": true,
+  "checked": true,
+  "needs_review": false
  },
  {
   "id": "ADRE-2024-G4-P1-HSLC-Q026",
@@ -755,7 +814,9 @@
   "subtopic": "Districts of Assam",
   "flags": [],
   "images": [],
-  "in_site": true
+  "in_site": true,
+  "checked": true,
+  "needs_review": false
  },
  {
   "id": "ADRE-2024-G4-P1-HSLC-Q027",
@@ -784,7 +845,9 @@
   "subtopic": "International boundaries",
   "flags": [],
   "images": [],
-  "in_site": true
+  "in_site": true,
+  "checked": true,
+  "needs_review": false
  },
  {
   "id": "ADRE-2024-G4-P1-HSLC-Q028",
@@ -813,7 +876,9 @@
   "subtopic": "Classical dances",
   "flags": [],
   "images": [],
-  "in_site": true
+  "in_site": true,
+  "checked": true,
+  "needs_review": false
  },
  {
   "id": "ADRE-2024-G4-P1-HSLC-Q029",
@@ -842,7 +907,9 @@
   "subtopic": "Communities of Assam",
   "flags": [],
   "images": [],
-  "in_site": true
+  "in_site": true,
+  "checked": true,
+  "needs_review": false
  },
  {
   "id": "ADRE-2024-G4-P1-HSLC-Q030",
@@ -871,7 +938,9 @@
   "subtopic": "Countries",
   "flags": [],
   "images": [],
-  "in_site": true
+  "in_site": true,
+  "checked": true,
+  "needs_review": false
  },
  {
   "id": "ADRE-2024-G4-P1-HSLC-Q031",
@@ -900,7 +969,9 @@
   "subtopic": "Straits and canals",
   "flags": [],
   "images": [],
-  "in_site": true
+  "in_site": true,
+  "checked": true,
+  "needs_review": false
  },
  {
   "id": "ADRE-2024-G4-P1-HSLC-Q032",
@@ -929,7 +1000,9 @@
   "subtopic": "Communities of Assam",
   "flags": [],
   "images": [],
-  "in_site": true
+  "in_site": true,
+  "checked": true,
+  "needs_review": false
  },
  {
   "id": "ADRE-2024-G4-P1-HSLC-Q033",
@@ -958,7 +1031,9 @@
   "subtopic": "Hill stations",
   "flags": [],
   "images": [],
-  "in_site": true
+  "in_site": true,
+  "checked": true,
+  "needs_review": false
  },
  {
   "id": "ADRE-2024-G4-P1-HSLC-Q034",
@@ -987,7 +1062,9 @@
   "subtopic": "Delhi Sultanate",
   "flags": [],
   "images": [],
-  "in_site": true
+  "in_site": true,
+  "checked": true,
+  "needs_review": false
  },
  {
   "id": "ADRE-2024-G4-P1-HSLC-Q035",
@@ -1016,7 +1093,9 @@
   "subtopic": "Ancient Assam",
   "flags": [],
   "images": [],
-  "in_site": true
+  "in_site": true,
+  "checked": true,
+  "needs_review": false
  },
  {
   "id": "ADRE-2024-G4-P1-HSLC-Q036",
@@ -1045,7 +1124,9 @@
   "subtopic": "Preamble",
   "flags": [],
   "images": [],
-  "in_site": true
+  "in_site": true,
+  "checked": true,
+  "needs_review": false
  },
  {
   "id": "ADRE-2024-G4-P1-HSLC-Q037",
@@ -1074,7 +1155,9 @@
   "subtopic": "Citizenship",
   "flags": [],
   "images": [],
-  "in_site": true
+  "in_site": true,
+  "checked": true,
+  "needs_review": false
  },
  {
   "id": "ADRE-2024-G4-P1-HSLC-Q038",
@@ -1103,7 +1186,9 @@
   "subtopic": "Chutiya kingdom",
   "flags": [],
   "images": [],
-  "in_site": true
+  "in_site": true,
+  "checked": true,
+  "needs_review": false
  },
  {
   "id": "ADRE-2024-G4-P1-HSLC-Q039",
@@ -1132,7 +1217,9 @@
   "subtopic": "World leaders",
   "flags": [],
   "images": [],
-  "in_site": true
+  "in_site": true,
+  "checked": true,
+  "needs_review": false
  },
  {
   "id": "ADRE-2024-G4-P1-HSLC-Q040",
@@ -1161,7 +1248,9 @@
   "subtopic": "Rivers",
   "flags": [],
   "images": [],
-  "in_site": true
+  "in_site": true,
+  "checked": true,
+  "needs_review": false
  },
  {
   "id": "ADRE-2024-G4-P1-HSLC-Q041",
@@ -1190,7 +1279,9 @@
   "subtopic": "Age problems",
   "flags": [],
   "images": [],
-  "in_site": true
+  "in_site": true,
+  "checked": true,
+  "needs_review": false
  },
  {
   "id": "ADRE-2024-G4-P1-HSLC-Q042",
@@ -1221,7 +1312,19 @@
    "reocr"
   ],
   "images": [],
-  "in_site": true
+  "in_site": true,
+  "checked": true,
+  "needs_review": true,
+  "visual_in": [
+   "question"
+  ],
+  "visual_types": [
+   "drawing",
+   "math",
+   "table_layout"
+  ],
+  "classification_needs_review": true,
+  "classification_note": "The extracted question needs review; verify its classification against the image."
  },
  {
   "id": "ADRE-2024-G4-P1-HSLC-Q043",
@@ -1250,7 +1353,9 @@
   "subtopic": "Ratio and proportion",
   "flags": [],
   "images": [],
-  "in_site": true
+  "in_site": true,
+  "checked": true,
+  "needs_review": false
  },
  {
   "id": "ADRE-2024-G4-P1-HSLC-Q044",
@@ -1281,7 +1386,9 @@
    "symbols"
   ],
   "images": [],
-  "in_site": true
+  "in_site": true,
+  "checked": true,
+  "needs_review": false
  },
  {
   "id": "ADRE-2024-G4-P1-HSLC-Q045",
@@ -1312,7 +1419,18 @@
    "reocr"
   ],
   "images": [],
-  "in_site": true
+  "in_site": true,
+  "checked": true,
+  "needs_review": true,
+  "visual_in": [
+   "question"
+  ],
+  "visual_types": [
+   "drawing",
+   "math"
+  ],
+  "classification_needs_review": true,
+  "classification_note": "The extracted question needs review; verify its classification against the image."
  },
  {
   "id": "ADRE-2024-G4-P1-HSLC-Q046",
@@ -1341,7 +1459,9 @@
   "subtopic": "Percentage",
   "flags": [],
   "images": [],
-  "in_site": true
+  "in_site": true,
+  "checked": true,
+  "needs_review": false
  },
  {
   "id": "ADRE-2024-G4-P1-HSLC-Q047",
@@ -1370,7 +1490,9 @@
   "subtopic": "Roman numerals",
   "flags": [],
   "images": [],
-  "in_site": true
+  "in_site": true,
+  "checked": true,
+  "needs_review": false
  },
  {
   "id": "ADRE-2024-G4-P1-HSLC-Q048",
@@ -1401,7 +1523,17 @@
    "reocr"
   ],
   "images": [],
-  "in_site": true
+  "in_site": true,
+  "checked": true,
+  "needs_review": true,
+  "visual_in": [
+   "question"
+  ],
+  "visual_types": [
+   "math"
+  ],
+  "classification_needs_review": true,
+  "classification_note": "The extracted question needs review; verify its classification against the image."
  },
  {
   "id": "ADRE-2024-G4-P1-HSLC-Q049",
@@ -1432,7 +1564,19 @@
    "reocr"
   ],
   "images": [],
-  "in_site": true
+  "in_site": true,
+  "checked": true,
+  "needs_review": true,
+  "visual_in": [
+   "question"
+  ],
+  "visual_types": [
+   "drawing",
+   "math",
+   "table_layout"
+  ],
+  "classification_needs_review": true,
+  "classification_note": "The extracted question needs review; verify its classification against the image."
  },
  {
   "id": "ADRE-2024-G4-P1-HSLC-Q050",
@@ -1461,7 +1605,9 @@
   "subtopic": "Compound interest",
   "flags": [],
   "images": [],
-  "in_site": true
+  "in_site": true,
+  "checked": true,
+  "needs_review": false
  },
  {
   "id": "ADRE-2024-G4-P1-HSLC-Q051",
@@ -1490,7 +1636,9 @@
   "subtopic": "Clock angles",
   "flags": [],
   "images": [],
-  "in_site": true
+  "in_site": true,
+  "checked": true,
+  "needs_review": false
  },
  {
   "id": "ADRE-2024-G4-P1-HSLC-Q052",
@@ -1519,7 +1667,9 @@
   "subtopic": "Squares",
   "flags": [],
   "images": [],
-  "in_site": true
+  "in_site": true,
+  "checked": true,
+  "needs_review": false
  },
  {
   "id": "ADRE-2024-G4-P1-HSLC-Q053",
@@ -1548,7 +1698,9 @@
   "subtopic": "Integers",
   "flags": [],
   "images": [],
-  "in_site": true
+  "in_site": true,
+  "checked": true,
+  "needs_review": false
  },
  {
   "id": "ADRE-2024-G4-P1-HSLC-Q054",
@@ -1577,7 +1729,9 @@
   "subtopic": "Remainders",
   "flags": [],
   "images": [],
-  "in_site": true
+  "in_site": true,
+  "checked": true,
+  "needs_review": false
  },
  {
   "id": "ADRE-2024-G4-P1-HSLC-Q055",
@@ -1608,7 +1762,18 @@
    "reocr"
   ],
   "images": [],
-  "in_site": true
+  "in_site": true,
+  "checked": true,
+  "needs_review": true,
+  "visual_in": [
+   "question"
+  ],
+  "visual_types": [
+   "drawing",
+   "math"
+  ],
+  "classification_needs_review": true,
+  "classification_note": "The extracted question needs review; verify its classification against the image."
  },
  {
   "id": "ADRE-2024-G4-P1-HSLC-Q056",
@@ -1637,7 +1802,9 @@
   "subtopic": "Sum of odd numbers",
   "flags": [],
   "images": [],
-  "in_site": true
+  "in_site": true,
+  "checked": true,
+  "needs_review": false
  },
  {
   "id": "ADRE-2024-G4-P1-HSLC-Q057",
@@ -1666,7 +1833,9 @@
   "subtopic": "LCM and HCF",
   "flags": [],
   "images": [],
-  "in_site": true
+  "in_site": true,
+  "checked": true,
+  "needs_review": false
  },
  {
   "id": "ADRE-2024-G4-P1-HSLC-Q058",
@@ -1695,7 +1864,9 @@
   "subtopic": "Calendar",
   "flags": [],
   "images": [],
-  "in_site": true
+  "in_site": true,
+  "checked": true,
+  "needs_review": false
  },
  {
   "id": "ADRE-2024-G4-P1-HSLC-Q059",
@@ -1724,7 +1895,9 @@
   "subtopic": "Divisibility",
   "flags": [],
   "images": [],
-  "in_site": true
+  "in_site": true,
+  "checked": true,
+  "needs_review": false
  },
  {
   "id": "ADRE-2024-G4-P1-HSLC-Q060",
@@ -1753,7 +1926,9 @@
   "subtopic": "Algebraic expressions",
   "flags": [],
   "images": [],
-  "in_site": true
+  "in_site": true,
+  "checked": true,
+  "needs_review": false
  },
  {
   "id": "ADRE-2024-G4-P1-HSLC-Q061",
@@ -1782,7 +1957,9 @@
   "subtopic": "Olympics",
   "flags": [],
   "images": [],
-  "in_site": true
+  "in_site": true,
+  "checked": true,
+  "needs_review": false
  },
  {
   "id": "ADRE-2024-G4-P1-HSLC-Q062",
@@ -1811,7 +1988,9 @@
   "subtopic": "Inventors",
   "flags": [],
   "images": [],
-  "in_site": true
+  "in_site": true,
+  "checked": true,
+  "needs_review": false
  },
  {
   "id": "ADRE-2024-G4-P1-HSLC-Q063",
@@ -1840,7 +2019,9 @@
   "subtopic": "Age problems",
   "flags": [],
   "images": [],
-  "in_site": true
+  "in_site": true,
+  "checked": true,
+  "needs_review": false
  },
  {
   "id": "ADRE-2024-G4-P1-HSLC-Q064",
@@ -1869,7 +2050,9 @@
   "subtopic": "Sportspersons of Assam",
   "flags": [],
   "images": [],
-  "in_site": true
+  "in_site": true,
+  "checked": true,
+  "needs_review": false
  },
  {
   "id": "ADRE-2024-G4-P1-HSLC-Q065",
@@ -1898,7 +2081,9 @@
   "subtopic": "Hindi literature",
   "flags": [],
   "images": [],
-  "in_site": true
+  "in_site": true,
+  "checked": true,
+  "needs_review": false
  },
  {
   "id": "ADRE-2024-G4-P1-HSLC-Q066",
@@ -1927,7 +2112,9 @@
   "subtopic": "Rainforests",
   "flags": [],
   "images": [],
-  "in_site": true
+  "in_site": true,
+  "checked": true,
+  "needs_review": false
  },
  {
   "id": "ADRE-2024-G4-P1-HSLC-Q067",
@@ -1956,7 +2143,9 @@
   "subtopic": "Micro-organisms",
   "flags": [],
   "images": [],
-  "in_site": true
+  "in_site": true,
+  "checked": true,
+  "needs_review": false
  },
  {
   "id": "ADRE-2024-G4-P1-HSLC-Q068",
@@ -1985,7 +2174,9 @@
   "subtopic": "World arts",
   "flags": [],
   "images": [],
-  "in_site": true
+  "in_site": true,
+  "checked": true,
+  "needs_review": false
  },
  {
   "id": "ADRE-2024-G4-P1-HSLC-Q069",
@@ -2014,7 +2205,9 @@
   "subtopic": "Archaeological sites of Assam",
   "flags": [],
   "images": [],
-  "in_site": true
+  "in_site": true,
+  "checked": true,
+  "needs_review": false
  },
  {
   "id": "ADRE-2024-G4-P1-HSLC-Q070",
@@ -2043,7 +2236,9 @@
   "subtopic": "World currencies",
   "flags": [],
   "images": [],
-  "in_site": true
+  "in_site": true,
+  "checked": true,
+  "needs_review": false
  },
  {
   "id": "ADRE-2024-G4-P1-HSLC-Q071",
@@ -2072,7 +2267,9 @@
   "subtopic": "Countries",
   "flags": [],
   "images": [],
-  "in_site": true
+  "in_site": true,
+  "checked": true,
+  "needs_review": false
  },
  {
   "id": "ADRE-2024-G4-P1-HSLC-Q072",
@@ -2101,7 +2298,9 @@
   "subtopic": "Nobel Prize",
   "flags": [],
   "images": [],
-  "in_site": true
+  "in_site": true,
+  "checked": true,
+  "needs_review": false
  },
  {
   "id": "ADRE-2024-G4-P1-HSLC-Q073",
@@ -2130,7 +2329,9 @@
   "subtopic": "Gallantry awards",
   "flags": [],
   "images": [],
-  "in_site": true
+  "in_site": true,
+  "checked": true,
+  "needs_review": false
  },
  {
   "id": "ADRE-2024-G4-P1-HSLC-Q074",
@@ -2159,7 +2360,9 @@
   "subtopic": "Quit India Movement",
   "flags": [],
   "images": [],
-  "in_site": true
+  "in_site": true,
+  "checked": true,
+  "needs_review": false
  },
  {
   "id": "ADRE-2024-G4-P1-HSLC-Q075",
@@ -2188,7 +2391,9 @@
   "subtopic": "National flags",
   "flags": [],
   "images": [],
-  "in_site": true
+  "in_site": true,
+  "checked": true,
+  "needs_review": false
  },
  {
   "id": "ADRE-2024-G4-P1-HSLC-Q076",
@@ -2217,7 +2422,9 @@
   "subtopic": "Human body",
   "flags": [],
   "images": [],
-  "in_site": true
+  "in_site": true,
+  "checked": true,
+  "needs_review": false
  },
  {
   "id": "ADRE-2024-G4-P1-HSLC-Q077",
@@ -2246,7 +2453,9 @@
   "subtopic": "Assamese personalities",
   "flags": [],
   "images": [],
-  "in_site": true
+  "in_site": true,
+  "checked": true,
+  "needs_review": false
  },
  {
   "id": "ADRE-2024-G4-P1-HSLC-Q078",
@@ -2275,7 +2484,9 @@
   "subtopic": "Religious places of Assam",
   "flags": [],
   "images": [],
-  "in_site": true
+  "in_site": true,
+  "checked": true,
+  "needs_review": false
  },
  {
   "id": "ADRE-2024-G4-P1-HSLC-Q079",
@@ -2304,7 +2515,9 @@
   "subtopic": "Administrative divisions",
   "flags": [],
   "images": [],
-  "in_site": true
+  "in_site": true,
+  "checked": true,
+  "needs_review": false
  },
  {
   "id": "ADRE-2024-G4-P1-HSLC-Q080",
@@ -2333,7 +2546,9 @@
   "subtopic": "Monuments of India",
   "flags": [],
   "images": [],
-  "in_site": true
+  "in_site": true,
+  "checked": true,
+  "needs_review": false
  },
  {
   "id": "ADRE-2024-G4-P1-HSLC-Q081",
@@ -2362,7 +2577,9 @@
   "subtopic": "India-China relations",
   "flags": [],
   "images": [],
-  "in_site": true
+  "in_site": true,
+  "checked": true,
+  "needs_review": false
  },
  {
   "id": "ADRE-2024-G4-P1-HSLC-Q082",
@@ -2391,7 +2608,9 @@
   "subtopic": "Assamese literature",
   "flags": [],
   "images": [],
-  "in_site": true
+  "in_site": true,
+  "checked": true,
+  "needs_review": false
  },
  {
   "id": "ADRE-2024-G4-P1-HSLC-Q083",
@@ -2420,7 +2639,9 @@
   "subtopic": "UNESCO sites in Assam",
   "flags": [],
   "images": [],
-  "in_site": true
+  "in_site": true,
+  "checked": true,
+  "needs_review": false
  },
  {
   "id": "ADRE-2024-G4-P1-HSLC-Q084",
@@ -2449,7 +2670,9 @@
   "subtopic": "Assamese literature",
   "flags": [],
   "images": [],
-  "in_site": true
+  "in_site": true,
+  "checked": true,
+  "needs_review": false
  },
  {
   "id": "ADRE-2024-G4-P1-HSLC-Q085",
@@ -2478,7 +2701,9 @@
   "subtopic": "Airlines",
   "flags": [],
   "images": [],
-  "in_site": true
+  "in_site": true,
+  "checked": true,
+  "needs_review": false
  },
  {
   "id": "ADRE-2024-G4-P1-HSLC-Q086",
@@ -2507,7 +2732,9 @@
   "subtopic": "Tennis",
   "flags": [],
   "images": [],
-  "in_site": true
+  "in_site": true,
+  "checked": true,
+  "needs_review": false
  },
  {
   "id": "ADRE-2024-G4-P1-HSLC-Q087",
@@ -2536,7 +2763,9 @@
   "subtopic": "Vitamins",
   "flags": [],
   "images": [],
-  "in_site": true
+  "in_site": true,
+  "checked": true,
+  "needs_review": false
  },
  {
   "id": "ADRE-2024-G4-P1-HSLC-Q088",
@@ -2565,7 +2794,9 @@
   "subtopic": "Vijayanagara Empire",
   "flags": [],
   "images": [],
-  "in_site": true
+  "in_site": true,
+  "checked": true,
+  "needs_review": false
  },
  {
   "id": "ADRE-2024-G4-P1-HSLC-Q089",
@@ -2594,7 +2825,9 @@
   "subtopic": "Energy sources",
   "flags": [],
   "images": [],
-  "in_site": true
+  "in_site": true,
+  "checked": true,
+  "needs_review": false
  },
  {
   "id": "ADRE-2024-G4-P1-HSLC-Q090",
@@ -2623,7 +2856,9 @@
   "subtopic": "Assamese literature",
   "flags": [],
   "images": [],
-  "in_site": true
+  "in_site": true,
+  "checked": true,
+  "needs_review": false
  },
  {
   "id": "ADRE-2024-G4-P1-HSLC-Q091",
@@ -2652,7 +2887,9 @@
   "subtopic": "United Nations",
   "flags": [],
   "images": [],
-  "in_site": true
+  "in_site": true,
+  "checked": true,
+  "needs_review": false
  },
  {
   "id": "ADRE-2024-G4-P1-HSLC-Q092",
@@ -2681,7 +2918,9 @@
   "subtopic": "Cinema",
   "flags": [],
   "images": [],
-  "in_site": true
+  "in_site": true,
+  "checked": true,
+  "needs_review": false
  },
  {
   "id": "ADRE-2024-G4-P1-HSLC-Q093",
@@ -2710,7 +2949,9 @@
   "subtopic": "Union ministers",
   "flags": [],
   "images": [],
-  "in_site": true
+  "in_site": true,
+  "checked": true,
+  "needs_review": false
  },
  {
   "id": "ADRE-2024-G4-P1-HSLC-Q094",
@@ -2739,7 +2980,9 @@
   "subtopic": "Cricket",
   "flags": [],
   "images": [],
-  "in_site": true
+  "in_site": true,
+  "checked": true,
+  "needs_review": false
  },
  {
   "id": "ADRE-2024-G4-P1-HSLC-Q095",
@@ -2768,7 +3011,9 @@
   "subtopic": "Defence ranks",
   "flags": [],
   "images": [],
-  "in_site": true
+  "in_site": true,
+  "checked": true,
+  "needs_review": false
  },
  {
   "id": "ADRE-2024-G4-P1-HSLC-Q096",
@@ -2797,7 +3042,9 @@
   "subtopic": "Letter series",
   "flags": [],
   "images": [],
-  "in_site": true
+  "in_site": true,
+  "checked": true,
+  "needs_review": false
  },
  {
   "id": "ADRE-2024-G4-P1-HSLC-Q097",
@@ -2826,7 +3073,9 @@
   "subtopic": "Statement and conclusion",
   "flags": [],
   "images": [],
-  "in_site": true
+  "in_site": true,
+  "checked": true,
+  "needs_review": false
  },
  {
   "id": "ADRE-2024-G4-P1-HSLC-Q098",
@@ -2857,7 +3106,17 @@
    "needs_review"
   ],
   "images": [],
-  "in_site": true
+  "in_site": true,
+  "checked": true,
+  "needs_review": true,
+  "visual_in": [
+   "question"
+  ],
+  "visual_types": [
+   "text_mentions_visual"
+  ],
+  "classification_needs_review": true,
+  "classification_note": "The extracted question needs review; verify its classification against the image."
  },
  {
   "id": "ADRE-2024-G4-P1-HSLC-Q099",
@@ -2886,7 +3145,9 @@
   "subtopic": "Direction sense",
   "flags": [],
   "images": [],
-  "in_site": true
+  "in_site": true,
+  "checked": true,
+  "needs_review": false
  },
  {
   "id": "ADRE-2024-G4-P1-HSLC-Q100",
@@ -2915,7 +3176,9 @@
   "subtopic": "Dictionary order",
   "flags": [],
   "images": [],
-  "in_site": true
+  "in_site": true,
+  "checked": true,
+  "needs_review": false
  },
  {
   "id": "ADRE-2024-G4-P1-HSLC-Q101",
@@ -2944,7 +3207,9 @@
   "subtopic": "Number pattern",
   "flags": [],
   "images": [],
-  "in_site": true
+  "in_site": true,
+  "checked": true,
+  "needs_review": false
  },
  {
   "id": "ADRE-2024-G4-P1-HSLC-Q102",
@@ -2973,7 +3238,9 @@
   "subtopic": "Cube and dice",
   "flags": [],
   "images": [],
-  "in_site": true
+  "in_site": true,
+  "checked": true,
+  "needs_review": false
  },
  {
   "id": "ADRE-2024-G4-P1-HSLC-Q103",
@@ -2982,7 +3249,7 @@
   "paper": "G4-P1-HSLC",
   "q_no": 103,
   "context": null,
-  "question": "What should be the missing number ?\n6 | 9 | 15\n8 | 12 | ?\n4 | 6 | 10",
+  "question": "What should be the missing number ?\n6 9 15\n8 12 ?\n4 6 10",
   "options": {
    "A": "18",
    "B": "16",
@@ -3004,7 +3271,18 @@
    "reocr"
   ],
   "images": [],
-  "in_site": true
+  "in_site": true,
+  "checked": true,
+  "needs_review": true,
+  "visual_in": [
+   "question"
+  ],
+  "visual_types": [
+   "drawing",
+   "math"
+  ],
+  "classification_needs_review": true,
+  "classification_note": "The extracted question needs review; verify its classification against the image."
  },
  {
   "id": "ADRE-2024-G4-P1-HSLC-Q104",
@@ -3033,7 +3311,9 @@
   "subtopic": "Direction sense",
   "flags": [],
   "images": [],
-  "in_site": true
+  "in_site": true,
+  "checked": true,
+  "needs_review": false
  },
  {
   "id": "ADRE-2024-G4-P1-HSLC-Q105",
@@ -3062,7 +3342,9 @@
   "subtopic": "Units and powers",
   "flags": [],
   "images": [],
-  "in_site": true
+  "in_site": true,
+  "checked": true,
+  "needs_review": false
  },
  {
   "id": "ADRE-2024-G4-P1-HSLC-Q106",
@@ -3091,7 +3373,9 @@
   "subtopic": "Word analysis",
   "flags": [],
   "images": [],
-  "in_site": true
+  "in_site": true,
+  "checked": true,
+  "needs_review": false
  },
  {
   "id": "ADRE-2024-G4-P1-HSLC-Q107",
@@ -3124,7 +3408,18 @@
   "images": [
    "images/ADRE-2024-G4-P1-HSLC/q107.webp"
   ],
-  "in_site": true
+  "in_site": true,
+  "checked": true,
+  "needs_review": true,
+  "visual_in": [
+   "question"
+  ],
+  "visual_types": [
+   "drawing",
+   "text_mentions_visual"
+  ],
+  "classification_needs_review": true,
+  "classification_note": "The extracted question needs review; verify its classification against the image."
  },
  {
   "id": "ADRE-2024-G4-P1-HSLC-Q108",
@@ -3153,7 +3448,9 @@
   "subtopic": "Odd one out",
   "flags": [],
   "images": [],
-  "in_site": true
+  "in_site": true,
+  "checked": true,
+  "needs_review": false
  },
  {
   "id": "ADRE-2024-G4-P1-HSLC-Q109",
@@ -3182,7 +3479,9 @@
   "subtopic": "Age problems",
   "flags": [],
   "images": [],
-  "in_site": true
+  "in_site": true,
+  "checked": true,
+  "needs_review": false
  },
  {
   "id": "ADRE-2024-G4-P1-HSLC-Q110",
@@ -3211,7 +3510,9 @@
   "subtopic": "Word meaning",
   "flags": [],
   "images": [],
-  "in_site": true
+  "in_site": true,
+  "checked": true,
+  "needs_review": false
  },
  {
   "id": "ADRE-2024-G4-P1-HSLC-Q111",
@@ -3240,7 +3541,9 @@
   "subtopic": "Number series",
   "flags": [],
   "images": [],
-  "in_site": true
+  "in_site": true,
+  "checked": true,
+  "needs_review": false
  },
  {
   "id": "ADRE-2024-G4-P1-HSLC-Q112",
@@ -3269,7 +3572,9 @@
   "subtopic": "Syllogism and statements",
   "flags": [],
   "images": [],
-  "in_site": true
+  "in_site": true,
+  "checked": true,
+  "needs_review": false
  },
  {
   "id": "ADRE-2024-G4-P1-HSLC-Q113",
@@ -3298,7 +3603,9 @@
   "subtopic": "Letter series",
   "flags": [],
   "images": [],
-  "in_site": true
+  "in_site": true,
+  "checked": true,
+  "needs_review": false
  },
  {
   "id": "ADRE-2024-G4-P1-HSLC-Q114",
@@ -3327,7 +3634,9 @@
   "subtopic": "Roman numerals",
   "flags": [],
   "images": [],
-  "in_site": true
+  "in_site": true,
+  "checked": true,
+  "needs_review": false
  },
  {
   "id": "ADRE-2024-G4-P1-HSLC-Q115",
@@ -3356,7 +3665,9 @@
   "subtopic": "Blood relations",
   "flags": [],
   "images": [],
-  "in_site": true
+  "in_site": true,
+  "checked": true,
+  "needs_review": false
  },
  {
   "id": "ADRE-2024-G4-P1-HSLC-Q116",
@@ -3389,7 +3700,18 @@
   "images": [
    "images/ADRE-2024-G4-P1-HSLC/q116.webp"
   ],
-  "in_site": true
+  "in_site": true,
+  "checked": true,
+  "needs_review": true,
+  "visual_in": [
+   "question"
+  ],
+  "visual_types": [
+   "drawing",
+   "text_mentions_visual"
+  ],
+  "classification_needs_review": true,
+  "classification_note": "The extracted question needs review; verify its classification against the image."
  },
  {
   "id": "ADRE-2024-G4-P1-HSLC-Q117",
@@ -3420,7 +3742,16 @@
    "reocr"
   ],
   "images": [],
-  "in_site": true
+  "in_site": true,
+  "checked": true,
+  "needs_review": false,
+  "visual_in": [
+   "question"
+  ],
+  "visual_types": [
+   "drawing",
+   "table_layout"
+  ]
  },
  {
   "id": "ADRE-2024-G4-P1-HSLC-Q118",
@@ -3452,7 +3783,9 @@
    "math"
   ],
   "images": [],
-  "in_site": true
+  "in_site": true,
+  "checked": true,
+  "needs_review": false
  },
  {
   "id": "ADRE-2024-G4-P1-HSLC-Q119",
@@ -3481,7 +3814,9 @@
   "subtopic": "Odd pair",
   "flags": [],
   "images": [],
-  "in_site": true
+  "in_site": true,
+  "checked": true,
+  "needs_review": false
  },
  {
   "id": "ADRE-2024-G4-P1-HSLC-Q120",
@@ -3513,7 +3848,9 @@
    "math"
   ],
   "images": [],
-  "in_site": true
+  "in_site": true,
+  "checked": true,
+  "needs_review": false
  },
  {
   "id": "ADRE-2024-G4-P1-HSLC-Q121",
@@ -3544,7 +3881,15 @@
   "images": [
    "images/ADRE-2024-G4-P1-HSLC/q121.webp"
   ],
-  "in_site": true
+  "in_site": true,
+  "checked": true,
+  "needs_review": false,
+  "visual_in": [
+   "question"
+  ],
+  "visual_types": [
+   "drawing"
+  ]
  },
  {
   "id": "ADRE-2024-G4-P1-HSLC-Q122",
@@ -3573,7 +3918,9 @@
   "subtopic": "Spelling",
   "flags": [],
   "images": [],
-  "in_site": true
+  "in_site": true,
+  "checked": true,
+  "needs_review": false
  },
  {
   "id": "ADRE-2024-G4-P1-HSLC-Q123",
@@ -3602,7 +3949,9 @@
   "subtopic": "Roman numerals",
   "flags": [],
   "images": [],
-  "in_site": true
+  "in_site": true,
+  "checked": true,
+  "needs_review": false
  },
  {
   "id": "ADRE-2024-G4-P1-HSLC-Q124",
@@ -3631,7 +3980,9 @@
   "subtopic": "Coding-decoding",
   "flags": [],
   "images": [],
-  "in_site": true
+  "in_site": true,
+  "checked": true,
+  "needs_review": false
  },
  {
   "id": "ADRE-2024-G4-P1-HSLC-Q125",
@@ -3660,7 +4011,9 @@
   "subtopic": "Number puzzles",
   "flags": [],
   "images": [],
-  "in_site": true
+  "in_site": true,
+  "checked": true,
+  "needs_review": false
  },
  {
   "id": "ADRE-2024-G4-P1-HSLC-Q126",
@@ -3689,7 +4042,9 @@
   "subtopic": "Time sequence",
   "flags": [],
   "images": [],
-  "in_site": true
+  "in_site": true,
+  "checked": true,
+  "needs_review": false
  },
  {
   "id": "ADRE-2024-G4-P1-HSLC-Q127",
@@ -3718,7 +4073,9 @@
   "subtopic": "Inequalities",
   "flags": [],
   "images": [],
-  "in_site": true
+  "in_site": true,
+  "checked": true,
+  "needs_review": false
  },
  {
   "id": "ADRE-2024-G4-P1-HSLC-Q128",
@@ -3747,7 +4104,9 @@
   "subtopic": "Number arrangement",
   "flags": [],
   "images": [],
-  "in_site": true
+  "in_site": true,
+  "checked": true,
+  "needs_review": false
  },
  {
   "id": "ADRE-2024-G4-P1-HSLC-Q129",
@@ -3776,7 +4135,9 @@
   "subtopic": "Direction sense",
   "flags": [],
   "images": [],
-  "in_site": true
+  "in_site": true,
+  "checked": true,
+  "needs_review": false
  },
  {
   "id": "ADRE-2024-G4-P1-HSLC-Q130",
@@ -3805,7 +4166,9 @@
   "subtopic": "Word analysis",
   "flags": [],
   "images": [],
-  "in_site": true
+  "in_site": true,
+  "checked": true,
+  "needs_review": false
  },
  {
   "id": "ADRE-2024-G4-P1-HSLC-Q131",
@@ -3836,7 +4199,9 @@
    "math"
   ],
   "images": [],
-  "in_site": true
+  "in_site": true,
+  "checked": true,
+  "needs_review": false
  },
  {
   "id": "ADRE-2024-G4-P1-HSLC-Q132",
@@ -3865,7 +4230,9 @@
   "subtopic": "Odd one out",
   "flags": [],
   "images": [],
-  "in_site": true
+  "in_site": true,
+  "checked": true,
+  "needs_review": false
  },
  {
   "id": "ADRE-2024-G4-P1-HSLC-Q133",
@@ -3894,7 +4261,9 @@
   "subtopic": "Word formation",
   "flags": [],
   "images": [],
-  "in_site": true
+  "in_site": true,
+  "checked": true,
+  "needs_review": false
  },
  {
   "id": "ADRE-2024-G4-P1-HSLC-Q134",
@@ -3923,7 +4292,9 @@
   "subtopic": "Logical order of words",
   "flags": [],
   "images": [],
-  "in_site": true
+  "in_site": true,
+  "checked": true,
+  "needs_review": false
  },
  {
   "id": "ADRE-2024-G4-P1-HSLC-Q135",
@@ -3952,6 +4323,8 @@
   "subtopic": "Coding-decoding",
   "flags": [],
   "images": [],
-  "in_site": true
+  "in_site": true,
+  "checked": true,
+  "needs_review": false
  }
 ]

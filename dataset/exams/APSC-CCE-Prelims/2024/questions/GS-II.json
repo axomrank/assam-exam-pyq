@@ -26,7 +26,9 @@
   "subtopic": "Passage interpretation",
   "flags": [],
   "images": [],
-  "in_site": true
+  "in_site": true,
+  "checked": true,
+  "needs_review": false
  },
  {
   "id": "APSC-CCE-Prelims-2024-GS-II-Q002",
@@ -55,7 +57,21 @@
   "subtopic": "Passage inference",
   "flags": [],
   "images": [],
-  "in_site": true
+  "in_site": true,
+  "checked": true,
+  "needs_review": true,
+  "review_notes": [
+   "could not locate options (A)-(D)"
+  ],
+  "visual_in": [
+   "question",
+   "options"
+  ],
+  "visual_types": [
+   "parse_failed"
+  ],
+  "classification_needs_review": true,
+  "classification_note": "The extracted question needs review; verify its classification against the image."
  },
  {
   "id": "APSC-CCE-Prelims-2024-GS-II-Q003",
@@ -87,7 +103,9 @@
    "reocr"
   ],
   "images": [],
-  "in_site": true
+  "in_site": true,
+  "checked": true,
+  "needs_review": false
  },
  {
   "id": "APSC-CCE-Prelims-2024-GS-II-Q004",
@@ -116,7 +134,9 @@
   "subtopic": "Author intention",
   "flags": [],
   "images": [],
-  "in_site": true
+  "in_site": true,
+  "checked": true,
+  "needs_review": false
  },
  {
   "id": "APSC-CCE-Prelims-2024-GS-II-Q005",
@@ -145,7 +165,9 @@
   "subtopic": "Passage details",
   "flags": [],
   "images": [],
-  "in_site": true
+  "in_site": true,
+  "checked": true,
+  "needs_review": false
  },
  {
   "id": "APSC-CCE-Prelims-2024-GS-II-Q006",
@@ -176,7 +198,17 @@
    "reocr"
   ],
   "images": [],
-  "in_site": true
+  "in_site": true,
+  "checked": true,
+  "needs_review": true,
+  "visual_in": [
+   "question"
+  ],
+  "visual_types": [
+   "figure_gap"
+  ],
+  "classification_needs_review": true,
+  "classification_note": "The extracted question needs review; verify its classification against the image."
  },
  {
   "id": "APSC-CCE-Prelims-2024-GS-II-Q007",
@@ -205,7 +237,9 @@
   "subtopic": "Passage details",
   "flags": [],
   "images": [],
-  "in_site": true
+  "in_site": true,
+  "checked": true,
+  "needs_review": false
  },
  {
   "id": "APSC-CCE-Prelims-2024-GS-II-Q008",
@@ -234,7 +268,9 @@
   "subtopic": "Word meaning in context",
   "flags": [],
   "images": [],
-  "in_site": true
+  "in_site": true,
+  "checked": true,
+  "needs_review": false
  },
  {
   "id": "APSC-CCE-Prelims-2024-GS-II-Q009",
@@ -265,7 +301,9 @@
    "reocr"
   ],
   "images": [],
-  "in_site": true
+  "in_site": true,
+  "checked": true,
+  "needs_review": false
  },
  {
   "id": "APSC-CCE-Prelims-2024-GS-II-Q010",
@@ -294,7 +332,9 @@
   "subtopic": "Passage details",
   "flags": [],
   "images": [],
-  "in_site": true
+  "in_site": true,
+  "checked": true,
+  "needs_review": false
  },
  {
   "id": "APSC-CCE-Prelims-2024-GS-II-Q011",
@@ -323,7 +363,9 @@
   "subtopic": "Passage inference",
   "flags": [],
   "images": [],
-  "in_site": true
+  "in_site": true,
+  "checked": true,
+  "needs_review": false
  },
  {
   "id": "APSC-CCE-Prelims-2024-GS-II-Q012",
@@ -352,7 +394,9 @@
   "subtopic": "Word meaning in context",
   "flags": [],
   "images": [],
-  "in_site": true
+  "in_site": true,
+  "checked": true,
+  "needs_review": false
  },
  {
   "id": "APSC-CCE-Prelims-2024-GS-II-Q013",
@@ -383,7 +427,22 @@
    "reocr"
   ],
   "images": [],
-  "in_site": true
+  "in_site": true,
+  "checked": true,
+  "needs_review": true,
+  "review_notes": [
+   "could not locate options (A)-(D)"
+  ],
+  "visual_in": [
+   "question",
+   "options"
+  ],
+  "visual_types": [
+   "parse_failed",
+   "table_layout"
+  ],
+  "classification_needs_review": true,
+  "classification_note": "The extracted question needs review; verify its classification against the image."
  },
  {
   "id": "APSC-CCE-Prelims-2024-GS-II-Q014",
@@ -412,7 +471,9 @@
   "subtopic": "Sociolinguistic context",
   "flags": [],
   "images": [],
-  "in_site": true
+  "in_site": true,
+  "checked": true,
+  "needs_review": false
  },
  {
   "id": "APSC-CCE-Prelims-2024-GS-II-Q015",
@@ -441,7 +502,9 @@
   "subtopic": "Courtesy in communication",
   "flags": [],
   "images": [],
-  "in_site": true
+  "in_site": true,
+  "checked": true,
+  "needs_review": false
  },
  {
   "id": "APSC-CCE-Prelims-2024-GS-II-Q016",
@@ -470,7 +533,9 @@
   "subtopic": "Rapport building",
   "flags": [],
   "images": [],
-  "in_site": true
+  "in_site": true,
+  "checked": true,
+  "needs_review": false
  },
  {
   "id": "APSC-CCE-Prelims-2024-GS-II-Q017",
@@ -484,7 +549,7 @@
    "A": "resolve differences",
    "B": "polarize people",
    "C": "prejudge people",
-   "D": "DUCN-II-24/44-A (2) 6"
+   "D": ""
   },
   "answer": "B",
   "answer_text": null,
@@ -499,7 +564,21 @@
   "subtopic": "Active listening",
   "flags": [],
   "images": [],
-  "in_site": true
+  "in_site": true,
+  "checked": true,
+  "needs_review": true,
+  "review_notes": [
+   "could not locate options (A)-(D)"
+  ],
+  "visual_in": [
+   "question",
+   "options"
+  ],
+  "visual_types": [
+   "parse_failed"
+  ],
+  "classification_needs_review": true,
+  "classification_note": "The extracted question needs review; verify its classification against the image."
  },
  {
   "id": "APSC-CCE-Prelims-2024-GS-II-Q018",
@@ -528,7 +607,9 @@
   "subtopic": "Bullying and empathy",
   "flags": [],
   "images": [],
-  "in_site": true
+  "in_site": true,
+  "checked": true,
+  "needs_review": false
  },
  {
   "id": "APSC-CCE-Prelims-2024-GS-II-Q019",
@@ -557,7 +638,9 @@
   "subtopic": "Accountability in communication",
   "flags": [],
   "images": [],
-  "in_site": true
+  "in_site": true,
+  "checked": true,
+  "needs_review": false
  },
  {
   "id": "APSC-CCE-Prelims-2024-GS-II-Q020",
@@ -586,7 +669,9 @@
   "subtopic": "Cross-cultural communication",
   "flags": [],
   "images": [],
-  "in_site": true
+  "in_site": true,
+  "checked": true,
+  "needs_review": false
  },
  {
   "id": "APSC-CCE-Prelims-2024-GS-II-Q021",
@@ -617,7 +702,9 @@
    "reocr"
   ],
   "images": [],
-  "in_site": true
+  "in_site": true,
+  "checked": true,
+  "needs_review": false
  },
  {
   "id": "APSC-CCE-Prelims-2024-GS-II-Q022",
@@ -646,7 +733,9 @@
   "subtopic": "Personal space",
   "flags": [],
   "images": [],
-  "in_site": true
+  "in_site": true,
+  "checked": true,
+  "needs_review": false
  },
  {
   "id": "APSC-CCE-Prelims-2024-GS-II-Q023",
@@ -677,7 +766,22 @@
    "reocr"
   ],
   "images": [],
-  "in_site": true
+  "in_site": true,
+  "checked": true,
+  "needs_review": true,
+  "review_notes": [
+   "could not locate options (A)-(D)"
+  ],
+  "visual_in": [
+   "question",
+   "options"
+  ],
+  "visual_types": [
+   "figure_gap",
+   "parse_failed"
+  ],
+  "classification_needs_review": true,
+  "classification_note": "The extracted question needs review; verify its classification against the image."
  },
  {
   "id": "APSC-CCE-Prelims-2024-GS-II-Q024",
@@ -706,7 +810,9 @@
   "subtopic": "Idioms and phrases",
   "flags": [],
   "images": [],
-  "in_site": true
+  "in_site": true,
+  "checked": true,
+  "needs_review": false
  },
  {
   "id": "APSC-CCE-Prelims-2024-GS-II-Q025",
@@ -715,12 +821,12 @@
   "paper": "GS-II",
   "q_no": 25,
   "context": null,
-  "question": "Interpersonal skills involve\n(A) a rigid hierarchical attitude",
+  "question": "Interpersonal skills involve",
   "options": {
-   "A": "active listening",
-   "B": "absence of coordination and interdependence",
-   "C": "working solitarily to achieve goals",
-   "D": "DUCN-II-24/44-A (2) 8"
+   "A": "a rigid hierarchical attitude",
+   "B": "active listening",
+   "C": "absence of coordination and interdependence",
+   "D": "working solitarily to achieve goals"
   },
   "answer": "B",
   "answer_text": null,
@@ -735,7 +841,9 @@
   "subtopic": "Interpersonal skills",
   "flags": [],
   "images": [],
-  "in_site": true
+  "in_site": true,
+  "checked": true,
+  "needs_review": false
  },
  {
   "id": "APSC-CCE-Prelims-2024-GS-II-Q026",
@@ -764,7 +872,9 @@
   "subtopic": "Self-awareness",
   "flags": [],
   "images": [],
-  "in_site": true
+  "in_site": true,
+  "checked": true,
+  "needs_review": false
  },
  {
   "id": "APSC-CCE-Prelims-2024-GS-II-Q027",
@@ -793,7 +903,9 @@
   "subtopic": "Self-esteem",
   "flags": [],
   "images": [],
-  "in_site": true
+  "in_site": true,
+  "checked": true,
+  "needs_review": false
  },
  {
   "id": "APSC-CCE-Prelims-2024-GS-II-Q028",
@@ -822,7 +934,9 @@
   "subtopic": "Remainders",
   "flags": [],
   "images": [],
-  "in_site": true
+  "in_site": true,
+  "checked": true,
+  "needs_review": false
  },
  {
   "id": "APSC-CCE-Prelims-2024-GS-II-Q029",
@@ -853,7 +967,17 @@
    "reocr"
   ],
   "images": [],
-  "in_site": true
+  "in_site": true,
+  "checked": true,
+  "needs_review": true,
+  "visual_in": [
+   "question"
+  ],
+  "visual_types": [
+   "figure_gap"
+  ],
+  "classification_needs_review": true,
+  "classification_note": "The extracted question needs review; verify its classification against the image."
  },
  {
   "id": "APSC-CCE-Prelims-2024-GS-II-Q030",
@@ -884,7 +1008,22 @@
    "reocr"
   ],
   "images": [],
-  "in_site": true
+  "in_site": true,
+  "checked": true,
+  "needs_review": true,
+  "review_notes": [
+   "could not locate options (A)-(D)"
+  ],
+  "visual_in": [
+   "question",
+   "options"
+  ],
+  "visual_types": [
+   "figure_gap",
+   "parse_failed"
+  ],
+  "classification_needs_review": true,
+  "classification_note": "The extracted question needs review; verify its classification against the image."
  },
  {
   "id": "APSC-CCE-Prelims-2024-GS-II-Q031",
@@ -913,7 +1052,21 @@
   "subtopic": "Percentage change in area",
   "flags": [],
   "images": [],
-  "in_site": true
+  "in_site": true,
+  "checked": true,
+  "needs_review": true,
+  "review_notes": [
+   "could not locate options (A)-(D)"
+  ],
+  "visual_in": [
+   "question",
+   "options"
+  ],
+  "visual_types": [
+   "parse_failed"
+  ],
+  "classification_needs_review": true,
+  "classification_note": "The extracted question needs review; verify its classification against the image."
  },
  {
   "id": "APSC-CCE-Prelims-2024-GS-II-Q032",
@@ -922,12 +1075,12 @@
   "paper": "GS-II",
   "q_no": 32,
   "context": null,
-  "question": "The sides of a rectangular garden are 36 m × 64 m. Find the perimeter of a square garden which has the same area as that of the rectangular garden.\n(A) 192 m",
+  "question": "The sides of a rectangular garden are 36 m × 64 m. Find the perimeter of a square\ngarden which has the same area as that of the rectangular garden.",
   "options": {
-   "A": "140 m",
-   "B": "160 m",
-   "C": "182 m",
-   "D": "DUCN-II-24/44-A (2) 10"
+   "A": "192 m",
+   "B": "140 m",
+   "C": "160 m",
+   "D": "182 m"
   },
   "answer": "A",
   "answer_text": null,
@@ -942,7 +1095,9 @@
   "subtopic": "Squares and rectangles",
   "flags": [],
   "images": [],
-  "in_site": true
+  "in_site": true,
+  "checked": true,
+  "needs_review": false
  },
  {
   "id": "APSC-CCE-Prelims-2024-GS-II-Q033",
@@ -973,7 +1128,9 @@
    "reocr"
   ],
   "images": [],
-  "in_site": true
+  "in_site": true,
+  "checked": true,
+  "needs_review": false
  },
  {
   "id": "APSC-CCE-Prelims-2024-GS-II-Q034",
@@ -1002,7 +1159,19 @@
   "subtopic": "Tables",
   "flags": [],
   "images": [],
-  "in_site": true
+  "in_site": true,
+  "checked": true,
+  "needs_review": true,
+  "visual_in": [
+   "question"
+  ],
+  "visual_types": [
+   "figure_gap",
+   "table_layout",
+   "text_mentions_visual"
+  ],
+  "classification_needs_review": true,
+  "classification_note": "The extracted question needs review; verify its classification against the image."
  },
  {
   "id": "APSC-CCE-Prelims-2024-GS-II-Q035",
@@ -1062,7 +1231,9 @@
   "subtopic": "Ratio and proportion",
   "flags": [],
   "images": [],
-  "in_site": true
+  "in_site": true,
+  "checked": true,
+  "needs_review": false
  },
  {
   "id": "APSC-CCE-Prelims-2024-GS-II-Q037",
@@ -1093,7 +1264,17 @@
    "reocr"
   ],
   "images": [],
-  "in_site": true
+  "in_site": true,
+  "checked": true,
+  "needs_review": true,
+  "visual_in": [
+   "question"
+  ],
+  "visual_types": [
+   "figure_gap"
+  ],
+  "classification_needs_review": true,
+  "classification_note": "The extracted question needs review; verify its classification against the image."
  },
  {
   "id": "APSC-CCE-Prelims-2024-GS-II-Q038",
@@ -1122,7 +1303,22 @@
   "subtopic": "Linear equations",
   "flags": [],
   "images": [],
-  "in_site": true
+  "in_site": true,
+  "checked": true,
+  "needs_review": true,
+  "review_notes": [
+   "could not locate options (A)-(D)"
+  ],
+  "visual_in": [
+   "question",
+   "options"
+  ],
+  "visual_types": [
+   "figure_gap",
+   "parse_failed"
+  ],
+  "classification_needs_review": true,
+  "classification_note": "The extracted question needs review; verify its classification against the image."
  },
  {
   "id": "APSC-CCE-Prelims-2024-GS-II-Q039",
@@ -1151,7 +1347,9 @@
   "subtopic": "Coordinate geometry",
   "flags": [],
   "images": [],
-  "in_site": true
+  "in_site": true,
+  "checked": true,
+  "needs_review": false
  },
  {
   "id": "APSC-CCE-Prelims-2024-GS-II-Q040",
@@ -1182,7 +1380,20 @@
    "reocr"
   ],
   "images": [],
-  "in_site": true
+  "in_site": true,
+  "checked": true,
+  "needs_review": true,
+  "visual_in": [
+   "question",
+   "options"
+  ],
+  "visual_types": [
+   "figure_gap",
+   "option_images",
+   "table_layout"
+  ],
+  "classification_needs_review": true,
+  "classification_note": "The extracted question needs review; verify its classification against the image."
  },
  {
   "id": "APSC-CCE-Prelims-2024-GS-II-Q041",
@@ -1191,12 +1402,12 @@
   "paper": "GS-II",
   "q_no": 41,
   "context": null,
-  "question": "Study the given pie charts and answer the question : Sources of Funds for the School Government 12% NGOs 38% Internal Sources 15%\nDonations 35%\nUse of Funds by the School\nPayment 11%↑ Reserved 71 33%\nScholarship 26% School Maintenance 30% If the scholarship has to be paid out of the donations fund, then what is the percentage of donations fund used for this purpose? The entire funds that the school getsfrom different sources is 10 lakhs.",
+  "question": "Study the given pie charts and answer the question :\nSources of Funds for the School\nGovernment\n12%\nNGOs\n38%\tInternal Sources\n15%\nDonations\n35%\nUse of Funds by the School\nPayment\n11%↑\nReserved\n71 33%\nScholarship\n26%\nSchool Maintenance\n30%\nIf the scholarship has to be paid out of the donations fund, then what is the\npercentage of donations fund used for this purpose? The entire funds that the school\ngetsfrom different sources is 10 lakhs.",
   "options": {
-   "A": "74·29%",
-   "B": "72·15%",
-   "C": "80·25%",
-   "D": "DUCN-II-24/44-A (2) 14"
+   "A": "75·25%",
+   "B": "74·29%",
+   "C": "72·15%",
+   "D": "80·25%"
   },
   "answer": "B",
   "answer_text": null,
@@ -1215,7 +1426,18 @@
   "images": [
    "images/APSC-CCE-Prelims-2024-GS-II/q041.webp"
   ],
-  "in_site": true
+  "in_site": true,
+  "checked": true,
+  "needs_review": true,
+  "visual_in": [
+   "question"
+  ],
+  "visual_types": [
+   "figure_gap",
+   "table_layout"
+  ],
+  "classification_needs_review": true,
+  "classification_note": "The extracted question needs review; verify its classification against the image."
  },
  {
   "id": "APSC-CCE-Prelims-2024-GS-II-Q042",
@@ -1244,7 +1466,9 @@
   "subtopic": "Statement and conclusion",
   "flags": [],
   "images": [],
-  "in_site": true
+  "in_site": true,
+  "checked": true,
+  "needs_review": false
  },
  {
   "id": "APSC-CCE-Prelims-2024-GS-II-Q043",
@@ -1273,7 +1497,9 @@
   "subtopic": "Arrangement puzzles",
   "flags": [],
   "images": [],
-  "in_site": true
+  "in_site": true,
+  "checked": true,
+  "needs_review": false
  },
  {
   "id": "APSC-CCE-Prelims-2024-GS-II-Q044",
@@ -1282,12 +1508,12 @@
   "paper": "GS-II",
   "q_no": 44,
   "context": null,
-  "question": "\"Doramian students were right in 1995 to stage protests demanding that the university education should be made free.\"\nWhich of the following assumptions is not required for acceptance of the above situation?\n(A) Citizens of Doramy have the freedom to stage protests.",
+  "question": "\"Doramian students were right in 1995 to stage protests demanding that the\nuniversity education should be made free.\"\nWhich of the following assumptions is not required for acceptance of the above\nsituation?",
   "options": {
-   "A": "Universities of Doramy are not fully state funded, and hence they charge fee from students.",
-   "B": "Doramian universities accept enrollment of students from other countries.",
-   "C": "Students of Doramy were not happy that the university education in their country was not free.",
-   "D": "DUCN-II-24/44-A (2) 15"
+   "A": "Citizens of Doramy have the freedom to stage protests.",
+   "B": "Universities of Doramy are not fully state funded, and hence they charge fee from students.",
+   "C": "Doramian universities accept enrollment of students from other countries.",
+   "D": "Students of Doramy were not happy that the university education in their country was not free."
   },
   "answer": "C",
   "answer_text": null,
@@ -1302,7 +1528,9 @@
   "subtopic": "Statement and assumption",
   "flags": [],
   "images": [],
-  "in_site": true
+  "in_site": true,
+  "checked": true,
+  "needs_review": false
  },
  {
   "id": "APSC-CCE-Prelims-2024-GS-II-Q045",
@@ -1331,7 +1559,9 @@
   "subtopic": "Ordering puzzles",
   "flags": [],
   "images": [],
-  "in_site": true
+  "in_site": true,
+  "checked": true,
+  "needs_review": false
  },
  {
   "id": "APSC-CCE-Prelims-2024-GS-II-Q046",
@@ -1340,12 +1570,12 @@
   "paper": "GS-II",
   "q_no": 46,
   "context": null,
-  "question": "Based on the question, \"In a developing nation like ours, should the Government be engaging more in space exploration research?\", identify which of the following is a weak argument.\n(A) No, the money spent on these programmes can be used to increase the funding for education and health care, which would increase quality of life of our country's population.",
+  "question": "Based on the question, \"In a developing nation like ours, should the Government be\nengaging more in space exploration research?\", identify which of the following is a\nweak argument.",
   "options": {
-   "A": "Yes, the findings and results of these space exploration programmes have been successfully applied to industry and agriculture, thereby boosting our economy in general.",
-   "B": "Yes, space exploration research being frontier area of research has provided a boost to our military strength.",
-   "C": "No, our country has spent too much already, and any further expense would hardly provide any marginal advantage.",
-   "D": "DUCN-II-24/44-A (2) 16"
+   "A": "No, the money spent on these programmes can be used to increase the funding for education and health care, which would increase quality of life of our country's population.",
+   "B": "Yes, the findings and results of these space exploration programmes have been successfully applied to industry and agriculture, thereby boosting our economy in general. 80",
+   "C": "Yes, space exploration research being frontier area of research has provided a boost to our military strength.",
+   "D": "No, our country has spent too much already, and any further expense would hardly provide any marginal advantage."
   },
   "answer": "D",
   "answer_text": null,
@@ -1360,7 +1590,9 @@
   "subtopic": "Statement and argument",
   "flags": [],
   "images": [],
-  "in_site": true
+  "in_site": true,
+  "checked": true,
+  "needs_review": false
  },
  {
   "id": "APSC-CCE-Prelims-2024-GS-II-Q047",
@@ -1389,7 +1621,9 @@
   "subtopic": "Coding-decoding",
   "flags": [],
   "images": [],
-  "in_site": true
+  "in_site": true,
+  "checked": true,
+  "needs_review": false
  },
  {
   "id": "APSC-CCE-Prelims-2024-GS-II-Q048",
@@ -1418,7 +1652,15 @@
   "subtopic": "Essential attributes",
   "flags": [],
   "images": [],
-  "in_site": true
+  "in_site": true,
+  "checked": true,
+  "needs_review": false,
+  "visual_in": [
+   "question"
+  ],
+  "visual_types": [
+   "table_layout"
+  ]
  },
  {
   "id": "APSC-CCE-Prelims-2024-GS-II-Q049",
@@ -1449,7 +1691,9 @@
    "reocr"
   ],
   "images": [],
-  "in_site": true
+  "in_site": true,
+  "checked": true,
+  "needs_review": false
  },
  {
   "id": "APSC-CCE-Prelims-2024-GS-II-Q050",
@@ -1478,7 +1722,21 @@
   "subtopic": "Syllogisms",
   "flags": [],
   "images": [],
-  "in_site": true
+  "in_site": true,
+  "checked": true,
+  "needs_review": true,
+  "review_notes": [
+   "could not locate options (A)-(D)"
+  ],
+  "visual_in": [
+   "question",
+   "options"
+  ],
+  "visual_types": [
+   "parse_failed"
+  ],
+  "classification_needs_review": true,
+  "classification_note": "The extracted question needs review; verify its classification against the image."
  },
  {
   "id": "APSC-CCE-Prelims-2024-GS-II-Q051",
@@ -1507,7 +1765,9 @@
   "subtopic": "Truth and lies",
   "flags": [],
   "images": [],
-  "in_site": true
+  "in_site": true,
+  "checked": true,
+  "needs_review": false
  },
  {
   "id": "APSC-CCE-Prelims-2024-GS-II-Q052",
@@ -1536,7 +1796,9 @@
   "subtopic": "Set relationships",
   "flags": [],
   "images": [],
-  "in_site": true
+  "in_site": true,
+  "checked": true,
+  "needs_review": false
  },
  {
   "id": "APSC-CCE-Prelims-2024-GS-II-Q053",
@@ -1567,7 +1829,22 @@
    "reocr"
   ],
   "images": [],
-  "in_site": true
+  "in_site": true,
+  "checked": true,
+  "needs_review": true,
+  "review_notes": [
+   "could not locate options (A)-(D)"
+  ],
+  "visual_in": [
+   "question",
+   "options"
+  ],
+  "visual_types": [
+   "figure_gap",
+   "parse_failed"
+  ],
+  "classification_needs_review": true,
+  "classification_note": "The extracted question needs review; verify its classification against the image."
  },
  {
   "id": "APSC-CCE-Prelims-2024-GS-II-Q054",
@@ -1601,7 +1878,19 @@
   "images": [
    "images/APSC-CCE-Prelims-2024-GS-II/q054.webp"
   ],
-  "in_site": true
+  "in_site": true,
+  "checked": true,
+  "needs_review": true,
+  "visual_in": [
+   "question",
+   "options"
+  ],
+  "visual_types": [
+   "figure_gap",
+   "option_images"
+  ],
+  "classification_needs_review": true,
+  "classification_note": "The extracted question needs review; verify its classification against the image."
  },
  {
   "id": "APSC-CCE-Prelims-2024-GS-II-Q055",
@@ -1610,12 +1899,12 @@
   "paper": "GS-II",
   "q_no": 55,
   "context": null,
-  "question": "As an administrator of a city, you received a complaint from a lady that a stranger has rented a house in her neighbourhood and he looks very suspicious. She has never seen him around earlier. He has a strange behaviour and goes out during night at odd hours. People who come to meet him also appear to be of the same type. She is apprehensive that this man might be engaged in some terrorist activities. In such a situation, what would you do?\n(A) Go to the house and ask the suspected person to give his personal details",
+  "question": "As an administrator of a city, you received a complaint from a lady that a stranger\nhas rented a house in her neighbourhood and he looks very suspicious. She has\nnever seen him around earlier. He has a strange behaviour and goes out during night\nat odd hours. People who come to meet him also appear to be of the same type. She\nis apprehensive that this man might be engaged in some terrorist activities. In such\na situation, what would you do?",
   "options": {
-   "A": "Ask the lady, who complained, for more details and then act accordingly",
-   "B": "Tell her to keep calm and stop being apprehensive",
-   "C": "Do nothing because you have no evidence about any unlawful activities of the man",
-   "D": "DUCN-II-24/44-A (2) 19"
+   "A": "Go to the house and ask the suspected person to give his personal details",
+   "B": "Ask the lady, who complained, for more details and then act accordingly",
+   "C": "Tell her to keep calm and stop being apprehensive",
+   "D": "Do nothing because you have no evidence about any unlawful activities of the man"
   },
   "answer": "B",
   "answer_text": null,
@@ -1630,7 +1919,9 @@
   "subtopic": "Public safety",
   "flags": [],
   "images": [],
-  "in_site": true
+  "in_site": true,
+  "checked": true,
+  "needs_review": false
  },
  {
   "id": "APSC-CCE-Prelims-2024-GS-II-Q056",
@@ -1659,7 +1950,9 @@
   "subtopic": "Team management",
   "flags": [],
   "images": [],
-  "in_site": true
+  "in_site": true,
+  "checked": true,
+  "needs_review": false
  },
  {
   "id": "APSC-CCE-Prelims-2024-GS-II-Q057",
@@ -1688,7 +1981,9 @@
   "subtopic": "Environmental policy decisions",
   "flags": [],
   "images": [],
-  "in_site": true
+  "in_site": true,
+  "checked": true,
+  "needs_review": false
  },
  {
   "id": "APSC-CCE-Prelims-2024-GS-II-Q058",
@@ -1717,7 +2012,9 @@
   "subtopic": "Emergency response",
   "flags": [],
   "images": [],
-  "in_site": true
+  "in_site": true,
+  "checked": true,
+  "needs_review": false
  },
  {
   "id": "APSC-CCE-Prelims-2024-GS-II-Q059",
@@ -1726,12 +2023,12 @@
   "paper": "GS-II",
   "q_no": 59,
   "context": null,
-  "question": "You are teaching in a class. A student gets up and asks a question, whose answer you are not aware of. What will you do?\n(A) You will censure the student for disrupting the proceedings of the class",
+  "question": "You are teaching in a class. A student gets up and asks a question, whose answer\nyou are not aware of. What will you do?",
   "options": {
-   "A": "You will try to answer the question by beating around the bush so that the student may not get the impression of your ignorance about the answer",
-   "B": "Ask the student a counter-question and ask him to study more",
-   "C": "Tell the student that at the moment you do not know the answer, but you will try to find an answer for him next day",
-   "D": "DUCN-II-24/44-A (2) 20"
+   "A": "You will censure the student for disrupting the proceedings of the class",
+   "B": "You will try to answer the question by beating around the bush so that the student may not get the impression of your ignorance about the answer",
+   "C": "Ask the student a counter-question and ask him to study more",
+   "D": "Tell the student that at the moment you do not know the answer, but you will try to find an answer for him next day"
   },
   "answer": "D",
   "answer_text": null,
@@ -1746,7 +2043,9 @@
   "subtopic": "Professional responsibility",
   "flags": [],
   "images": [],
-  "in_site": true
+  "in_site": true,
+  "checked": true,
+  "needs_review": false
  },
  {
   "id": "APSC-CCE-Prelims-2024-GS-II-Q060",
@@ -1775,7 +2074,9 @@
   "subtopic": "Cybersecurity decisions",
   "flags": [],
   "images": [],
-  "in_site": true
+  "in_site": true,
+  "checked": true,
+  "needs_review": false
  },
  {
   "id": "APSC-CCE-Prelims-2024-GS-II-Q061",
@@ -1804,7 +2105,9 @@
   "subtopic": "Integrity and accountability",
   "flags": [],
   "images": [],
-  "in_site": true
+  "in_site": true,
+  "checked": true,
+  "needs_review": false
  },
  {
   "id": "APSC-CCE-Prelims-2024-GS-II-Q062",
@@ -1813,12 +2116,12 @@
   "paper": "GS-II",
   "q_no": 62,
   "context": null,
-  "question": "You are carrying about 3 kg in excess of the luggage allowance for your upcoming flight to your ancestral place. You have packed your bag with presents for relatives and friends. You plan to plead with the check-in executive in the airport to overlook the excess luggage and waive the charge for it. In the check-in counter, the executive behind the desk seems to ignore your plea and hands over a paper note which mentions the amount to be paid. You got annoyed and wanted to argue your case further. Then you noticed that the executive is\n(A) You will give a thumbs up to the executive and pay for the excess baggage with a smile",
+  "question": "You are carrying about 3 kg in excess of the luggage allowance for your upcoming\nflight to your ancestral place. You have packed your bag with presents for relatives\nand friends. You plan to plead with the check-in executive in the airport to overlook\nthe excess luggage and waive the charge for it.\nIn the check-in counter, the executive behind the desk seems to ignore your plea and\nhands over a paper note which mentions the amount to be paid. You got annoyed\nand wanted to argue your case further. Then you noticed that the executive is",
   "options": {
-   "A": "You will withdraw from the counter and move to the adjacent one",
-   "B": "You will pay for the excess baggage, but will lodge a complaint to the airline for employing a person with disability as a check-in executive",
-   "C": "You will create a scene as your pleas were not being heard",
-   "D": "DUCN-II-24/44-A (2) 21"
+   "A": "You will give a thumbs up to the executive and pay for the excess baggage with a smile",
+   "B": "You will withdraw from the counter and move to the adjacent one",
+   "C": "You will pay for the excess baggage, but will lodge a complaint to the airline for employing a person with disability as a check-in executive",
+   "D": "You will create a scene as your pleas were not being heard"
   },
   "answer": "A",
   "answer_text": null,
@@ -1833,7 +2136,9 @@
   "subtopic": "Disability inclusion",
   "flags": [],
   "images": [],
-  "in_site": true
+  "in_site": true,
+  "checked": true,
+  "needs_review": false
  },
  {
   "id": "APSC-CCE-Prelims-2024-GS-II-Q063",
@@ -1862,7 +2167,9 @@
   "subtopic": "Team management",
   "flags": [],
   "images": [],
-  "in_site": true
+  "in_site": true,
+  "checked": true,
+  "needs_review": false
  },
  {
   "id": "APSC-CCE-Prelims-2024-GS-II-Q064",
@@ -1876,7 +2183,7 @@
    "A": "You will refuse to talk to the media persons as you are extremely busy and tell them that your office will issue a press note by the evening",
    "B": "You will refuse to talk to the media persons as you are extremely busy and you will assign a junior person from your office to brief them",
    "C": "You will refuse to talk to the media persons as you are extremely busy and reprimand them for disturbing the relief and rehabilitation works",
-   "D": "DUCN-II-24/44-A (2) 22"
+   "D": ""
   },
   "answer": "A",
   "answer_text": null,
@@ -1891,7 +2198,21 @@
   "subtopic": "Crisis communication",
   "flags": [],
   "images": [],
-  "in_site": true
+  "in_site": true,
+  "checked": true,
+  "needs_review": true,
+  "review_notes": [
+   "could not locate options (A)-(D)"
+  ],
+  "visual_in": [
+   "question",
+   "options"
+  ],
+  "visual_types": [
+   "parse_failed"
+  ],
+  "classification_needs_review": true,
+  "classification_note": "The extracted question needs review; verify its classification against the image."
  },
  {
   "id": "APSC-CCE-Prelims-2024-GS-II-Q065",
@@ -1923,7 +2244,9 @@
    "reocr"
   ],
   "images": [],
-  "in_site": true
+  "in_site": true,
+  "checked": true,
+  "needs_review": false
  },
  {
   "id": "APSC-CCE-Prelims-2024-GS-II-Q066",
@@ -1952,7 +2275,21 @@
   "subtopic": "Public health outreach",
   "flags": [],
   "images": [],
-  "in_site": true
+  "in_site": true,
+  "checked": true,
+  "needs_review": true,
+  "review_notes": [
+   "could not locate options (A)-(D)"
+  ],
+  "visual_in": [
+   "question",
+   "options"
+  ],
+  "visual_types": [
+   "parse_failed"
+  ],
+  "classification_needs_review": true,
+  "classification_note": "The extracted question needs review; verify its classification against the image."
  },
  {
   "id": "APSC-CCE-Prelims-2024-GS-II-Q067",
@@ -1984,7 +2321,9 @@
    "reocr"
   ],
   "images": [],
-  "in_site": true
+  "in_site": true,
+  "checked": true,
+  "needs_review": false
  },
  {
   "id": "APSC-CCE-Prelims-2024-GS-II-Q068",
@@ -2013,7 +2352,9 @@
   "subtopic": "Syllogisms",
   "flags": [],
   "images": [],
-  "in_site": true
+  "in_site": true,
+  "checked": true,
+  "needs_review": false
  },
  {
   "id": "APSC-CCE-Prelims-2024-GS-II-Q069",
@@ -2049,7 +2390,24 @@
   "images": [
    "images/APSC-CCE-Prelims-2024-GS-II/q069.webp"
   ],
-  "in_site": true
+  "in_site": true,
+  "checked": true,
+  "needs_review": true,
+  "review_notes": [
+   "could not locate options (A)-(D)"
+  ],
+  "visual_in": [
+   "question",
+   "options"
+  ],
+  "visual_types": [
+   "figure_gap",
+   "parse_failed",
+   "table_layout",
+   "text_mentions_visual"
+  ],
+  "classification_needs_review": true,
+  "classification_note": "The extracted question needs review; verify its classification against the image."
  },
  {
   "id": "APSC-CCE-Prelims-2024-GS-II-Q070",
@@ -2078,7 +2436,9 @@
   "subtopic": "Blood relations",
   "flags": [],
   "images": [],
-  "in_site": true
+  "in_site": true,
+  "checked": true,
+  "needs_review": false
  },
  {
   "id": "APSC-CCE-Prelims-2024-GS-II-Q071",
@@ -2109,7 +2469,22 @@
    "reocr"
   ],
   "images": [],
-  "in_site": true
+  "in_site": true,
+  "checked": true,
+  "needs_review": true,
+  "review_notes": [
+   "could not locate options (A)-(D)"
+  ],
+  "visual_in": [
+   "question",
+   "options"
+  ],
+  "visual_types": [
+   "figure_gap",
+   "parse_failed"
+  ],
+  "classification_needs_review": true,
+  "classification_note": "The extracted question needs review; verify its classification against the image."
  },
  {
   "id": "APSC-CCE-Prelims-2024-GS-II-Q072",
@@ -2140,7 +2515,21 @@
    "reocr"
   ],
   "images": [],
-  "in_site": true
+  "in_site": true,
+  "checked": true,
+  "needs_review": true,
+  "review_notes": [
+   "could not locate options (A)-(D)"
+  ],
+  "visual_in": [
+   "question",
+   "options"
+  ],
+  "visual_types": [
+   "parse_failed"
+  ],
+  "classification_needs_review": true,
+  "classification_note": "The extracted question needs review; verify its classification against the image."
  },
  {
   "id": "APSC-CCE-Prelims-2024-GS-II-Q073",
@@ -2154,7 +2543,7 @@
    "A": "25X 20X",
    "B": "1X",
    "C": "1Z",
-   "D": "DUCN-II-24/44-A (2) 25"
+   "D": ""
   },
   "answer": "B",
   "answer_text": null,
@@ -2169,7 +2558,23 @@
   "subtopic": "Alphanumeric series",
   "flags": [],
   "images": [],
-  "in_site": true
+  "in_site": true,
+  "checked": true,
+  "needs_review": true,
+  "review_notes": [
+   "could not locate options (A)-(D)"
+  ],
+  "visual_in": [
+   "question",
+   "options"
+  ],
+  "visual_types": [
+   "parse_failed",
+   "table_layout",
+   "text_mentions_visual"
+  ],
+  "classification_needs_review": true,
+  "classification_note": "The extracted question needs review; verify its classification against the image."
  },
  {
   "id": "APSC-CCE-Prelims-2024-GS-II-Q074",
@@ -2198,7 +2603,17 @@
   "subtopic": "Letter series",
   "flags": [],
   "images": [],
-  "in_site": true
+  "in_site": true,
+  "checked": true,
+  "needs_review": true,
+  "visual_in": [
+   "question"
+  ],
+  "visual_types": [
+   "text_mentions_visual"
+  ],
+  "classification_needs_review": true,
+  "classification_note": "The extracted question needs review; verify its classification against the image."
  },
  {
   "id": "APSC-CCE-Prelims-2024-GS-II-Q075",
@@ -2227,7 +2642,9 @@
   "subtopic": "Number series",
   "flags": [],
   "images": [],
-  "in_site": true
+  "in_site": true,
+  "checked": true,
+  "needs_review": false
  },
  {
   "id": "APSC-CCE-Prelims-2024-GS-II-Q076",
@@ -2256,7 +2673,9 @@
   "subtopic": "Odd one out",
   "flags": [],
   "images": [],
-  "in_site": true
+  "in_site": true,
+  "checked": true,
+  "needs_review": false
  },
  {
   "id": "APSC-CCE-Prelims-2024-GS-II-Q077",
@@ -2265,12 +2684,12 @@
   "paper": "GS-II",
   "q_no": 77,
   "context": null,
-  "question": "Consider the statement and the conclusions given below : Statement : As compared to the earlier times, the weather forecasts issued by the meteorological department are fairly accurate.\nConclusions :\n(i) In recent times, the meteorological department has hired some highly qualified individuals.\n(ii) The science of meteorology has made great advances in recent years.\nChoose the correct option.\n(A) Only conclusion (i) follows",
+  "question": "Consider the statement and the conclusions given below :\nStatement :\nAs compared to the earlier times, the weather forecasts issued by the\nmeteorological department are fairly accurate.\nConclusions :\n(i) In recent times, the meteorological department has hired some highly qualified\nindividuals.\n(ii) The science of meteorology has made great advances in recent years.\nChoose the correct option.",
   "options": {
-   "A": "Only conclusion (ii) follows",
-   "B": "Both conclusion (i) and conclusion (ii) follow",
-   "C": "Neither conclusion (i) nor conclusion (ii) follows",
-   "D": "DUCN-II-24/44-A (2) 26"
+   "A": "Only conclusion (i) follows",
+   "B": "(Only conclusion (ii) follows",
+   "C": "Both conclusion (i) and conclusion (ii) follow",
+   "D": "Neither conclusion (i) nor conclusion (ii) follows"
   },
   "answer": "B",
   "answer_text": null,
@@ -2285,7 +2704,9 @@
   "subtopic": "Statement and conclusion",
   "flags": [],
   "images": [],
-  "in_site": true
+  "in_site": true,
+  "checked": true,
+  "needs_review": false
  },
  {
   "id": "APSC-CCE-Prelims-2024-GS-II-Q078",
@@ -2294,12 +2715,12 @@
   "paper": "GS-II",
   "q_no": 78,
   "context": null,
-  "question": "Consider the following statements in respect of the two distance travelled vs. time graphs for one-dimensional motion of objects : Distance travelled vs. Time graphs Graph 2 Distance travelled (in metre) 60 20 Graph 1 O 1 2 3 4 5 6 7 8 9 10 Time (in second)\nList-I:\n  (i) Graph\n  (ii) Graph\n  (iii) Graph\n  (iv) Graph Select the correct statement (statements) using the codes given below.\n  (A) Only\nList-II:\n  (i)\n  1 describes a uniform motion.\n  2 describes a uniform circular motion.\n  1 describes a motion with a constant speed of 4 m/s.\n  2 describes a motion with a variable speed.",
+  "question": "Consider the following statements in respect of the two distance travelled vs. time\ngraphs for one-dimensional motion of objects :\nDistance travelled vs. Time graphs\nGraph 2\nDistance travelled (in metre) 60\n20\tGraph 1\nO 1 2 3 4 5 6 7 8 9 10\nTime (in second)\n(i) Graph 1 describes a uniform motion.\n(ii) Graph 2 describes a uniform circular motion.\n(iii) Graph 1 describes a motion with a constant speed of 4 m/s.\n(iv) Graph 2 describes a motion with a variable speed.\nSelect the correct statement (statements) using the codes given below.",
   "options": {
-   "A": "B(i) and (ii)",
-   "B": "Only (i) and (iii)",
-   "C": "i),(iii) and (iv)",
-   "D": "DUCNII-24/44-A (2) 27 [ P.T.O."
+   "A": "Only (i)",
+   "B": "B(i) and (ii)",
+   "C": "Only (i) and (iii)",
+   "D": "(i),(iii) and (iv) DUCNII-24/44-A (2) 27"
   },
   "answer": "D",
   "answer_text": null,
@@ -2319,7 +2740,19 @@
   "images": [
    "images/APSC-CCE-Prelims-2024-GS-II/q078.webp"
   ],
-  "in_site": true
+  "in_site": true,
+  "checked": true,
+  "needs_review": true,
+  "visual_in": [
+   "question"
+  ],
+  "visual_types": [
+   "figure_gap",
+   "table_layout",
+   "text_mentions_visual"
+  ],
+  "classification_needs_review": true,
+  "classification_note": "The extracted question needs review; verify its classification against the image."
  },
  {
   "id": "APSC-CCE-Prelims-2024-GS-II-Q079",
@@ -2353,7 +2786,24 @@
   "images": [
    "images/APSC-CCE-Prelims-2024-GS-II/q079.webp"
   ],
-  "in_site": true
+  "in_site": true,
+  "checked": true,
+  "needs_review": true,
+  "review_notes": [
+   "could not locate options (A)-(D)"
+  ],
+  "visual_in": [
+   "question",
+   "options"
+  ],
+  "visual_types": [
+   "figure_gap",
+   "parse_failed",
+   "table_layout",
+   "text_mentions_visual"
+  ],
+  "classification_needs_review": true,
+  "classification_note": "The extracted question needs review; verify its classification against the image."
  },
  {
   "id": "APSC-CCE-Prelims-2024-GS-II-Q080",
@@ -2362,12 +2812,12 @@
   "paper": "GS-II",
   "q_no": 80,
   "context": null,
-  "question": "Consider the statement and the conclusions given below : Statement : All members of the Chowdhury family of Junagarh are honest. Deepika is an honest girl.\nConclusions :\n(i) Deepika lives in Junagarh.\n(ii) All honest persons are girls.\nChoose the correct option.\n(A) Only conclusion (i) follows\n(B) Only conclusion (ii) follows\n(C) Both conclusion (i) and conclusion (ii) follow\n(D) Neither conclusion (i) nor conclusion (ii) follows\nDUCN-II-24/44-A (2) 28 Illiterate Illiterate Literate Literate Male Female Illiterate Illiterate Literate Literate\nMale Female",
+  "question": "Consider the statement and the conclusions given below :\nStatement :\nhonest girl.\nConclusions :\n(i) Deepika lives in Junagarh.\n(ii) All honest persons are girls.\nChoose the correct option.",
   "options": {
-   "A": "DUCN-II-24/44-A (2) 29",
-   "B": "DUCN-II-24/44-A (2) 30",
-   "C": "DUCN-II-24/44-A (2) 31",
-   "D": "DUCN-II-24/44-A (2) 32 T25—14750×4"
+   "A": "Only conclusion (i) follows",
+   "B": "Only conclusion (ii) follows Literate Literate",
+   "C": "Both conclusion (i) and conclusion (ii) follow Male Female",
+   "D": "Neither conclusion (i) nor conclusion (ii) follows Census. Its left subdivision represents the male population while the right one represents the female population. The male and female boxes are further subdivided topwise and bottomwise to represent the illiterate and literate population of the Illiterate Illiterate Illiterate Illiterate Literate Literate Male Female All members of the Chowdhury family of Junagarh are honest. Deepika is an SEAL"
   },
   "answer": "D",
   "answer_text": null,
@@ -2382,6 +2832,16 @@
   "subtopic": "Statement and conclusion",
   "flags": [],
   "images": [],
-  "in_site": true
+  "in_site": true,
+  "checked": true,
+  "needs_review": true,
+  "visual_in": [
+   "question"
+  ],
+  "visual_types": [
+   "figure_gap"
+  ],
+  "classification_needs_review": true,
+  "classification_note": "The extracted question needs review; verify its classification against the image."
  }
 ]

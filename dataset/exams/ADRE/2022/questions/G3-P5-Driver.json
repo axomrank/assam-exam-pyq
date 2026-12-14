@@ -26,7 +26,9 @@
   "subtopic": "Olympics",
   "flags": [],
   "images": [],
-  "in_site": true
+  "in_site": true,
+  "checked": true,
+  "needs_review": false
  },
  {
   "id": "ADRE-2022-G3-P5-Driver-Q002",
@@ -55,7 +57,9 @@
   "subtopic": "World capitals",
   "flags": [],
   "images": [],
-  "in_site": true
+  "in_site": true,
+  "checked": true,
+  "needs_review": false
  },
  {
   "id": "ADRE-2022-G3-P5-Driver-Q003",
@@ -84,7 +88,9 @@
   "subtopic": "Monuments of India",
   "flags": [],
   "images": [],
-  "in_site": true
+  "in_site": true,
+  "checked": true,
+  "needs_review": false
  },
  {
   "id": "ADRE-2022-G3-P5-Driver-Q004",
@@ -113,7 +119,9 @@
   "subtopic": "Hardware",
   "flags": [],
   "images": [],
-  "in_site": true
+  "in_site": true,
+  "checked": true,
+  "needs_review": false
  },
  {
   "id": "ADRE-2022-G3-P5-Driver-Q005",
@@ -142,7 +150,9 @@
   "subtopic": "Mountain ranges",
   "flags": [],
   "images": [],
-  "in_site": true
+  "in_site": true,
+  "checked": true,
+  "needs_review": false
  },
  {
   "id": "ADRE-2022-G3-P5-Driver-Q006",
@@ -171,7 +181,9 @@
   "subtopic": "Rivers",
   "flags": [],
   "images": [],
-  "in_site": true
+  "in_site": true,
+  "checked": true,
+  "needs_review": false
  },
  {
   "id": "ADRE-2022-G3-P5-Driver-Q007",
@@ -200,7 +212,9 @@
   "subtopic": "Photosynthesis",
   "flags": [],
   "images": [],
-  "in_site": true
+  "in_site": true,
+  "checked": true,
+  "needs_review": false
  },
  {
   "id": "ADRE-2022-G3-P5-Driver-Q008",
@@ -231,7 +245,17 @@
    "reocr"
   ],
   "images": [],
-  "in_site": true
+  "in_site": true,
+  "checked": true,
+  "needs_review": true,
+  "visual_in": [
+   "question"
+  ],
+  "visual_types": [
+   "math"
+  ],
+  "classification_needs_review": true,
+  "classification_note": "The extracted question needs review; verify its classification against the image."
  },
  {
   "id": "ADRE-2022-G3-P5-Driver-Q009",
@@ -260,7 +284,9 @@
   "subtopic": "Polygons",
   "flags": [],
   "images": [],
-  "in_site": true
+  "in_site": true,
+  "checked": true,
+  "needs_review": false
  },
  {
   "id": "ADRE-2022-G3-P5-Driver-Q010",
@@ -289,7 +315,9 @@
   "subtopic": "Swimming",
   "flags": [],
   "images": [],
-  "in_site": true
+  "in_site": true,
+  "checked": true,
+  "needs_review": false
  },
  {
   "id": "ADRE-2022-G3-P5-Driver-Q011",
@@ -318,7 +346,9 @@
   "subtopic": "Birds",
   "flags": [],
   "images": [],
-  "in_site": true
+  "in_site": true,
+  "checked": true,
+  "needs_review": false
  },
  {
   "id": "ADRE-2022-G3-P5-Driver-Q012",
@@ -347,7 +377,9 @@
   "subtopic": "National symbols",
   "flags": [],
   "images": [],
-  "in_site": true
+  "in_site": true,
+  "checked": true,
+  "needs_review": false
  },
  {
   "id": "ADRE-2022-G3-P5-Driver-Q013",
@@ -376,7 +408,9 @@
   "subtopic": "Famous titles of persons",
   "flags": [],
   "images": [],
-  "in_site": true
+  "in_site": true,
+  "checked": true,
+  "needs_review": false
  },
  {
   "id": "ADRE-2022-G3-P5-Driver-Q014",
@@ -405,7 +439,9 @@
   "subtopic": "Famous titles of persons",
   "flags": [],
   "images": [],
-  "in_site": true
+  "in_site": true,
+  "checked": true,
+  "needs_review": false
  },
  {
   "id": "ADRE-2022-G3-P5-Driver-Q015",
@@ -434,7 +470,9 @@
   "subtopic": "Memory and storage",
   "flags": [],
   "images": [],
-  "in_site": true
+  "in_site": true,
+  "checked": true,
+  "needs_review": false
  },
  {
   "id": "ADRE-2022-G3-P5-Driver-Q016",
@@ -463,7 +501,9 @@
   "subtopic": "National events",
   "flags": [],
   "images": [],
-  "in_site": true
+  "in_site": true,
+  "checked": true,
+  "needs_review": false
  },
  {
   "id": "ADRE-2022-G3-P5-Driver-Q017",
@@ -492,7 +532,9 @@
   "subtopic": "Music of Assam",
   "flags": [],
   "images": [],
-  "in_site": true
+  "in_site": true,
+  "checked": true,
+  "needs_review": false
  },
  {
   "id": "ADRE-2022-G3-P5-Driver-Q018",
@@ -521,7 +563,9 @@
   "subtopic": "Ancient Indian literature",
   "flags": [],
   "images": [],
-  "in_site": true
+  "in_site": true,
+  "checked": true,
+  "needs_review": false
  },
  {
   "id": "ADRE-2022-G3-P5-Driver-Q019",
@@ -550,7 +594,9 @@
   "subtopic": "Space telescopes",
   "flags": [],
   "images": [],
-  "in_site": true
+  "in_site": true,
+  "checked": true,
+  "needs_review": false
  },
  {
   "id": "ADRE-2022-G3-P5-Driver-Q020",
@@ -579,7 +625,9 @@
   "subtopic": "Ahom-Mughal wars",
   "flags": [],
   "images": [],
-  "in_site": true
+  "in_site": true,
+  "checked": true,
+  "needs_review": false
  },
  {
   "id": "ADRE-2022-G3-P5-Driver-Q021",
@@ -608,7 +656,9 @@
   "subtopic": "Mughal rulers",
   "flags": [],
   "images": [],
-  "in_site": true
+  "in_site": true,
+  "checked": true,
+  "needs_review": false
  },
  {
   "id": "ADRE-2022-G3-P5-Driver-Q022",
@@ -637,7 +687,9 @@
   "subtopic": "Union Territories",
   "flags": [],
   "images": [],
-  "in_site": true
+  "in_site": true,
+  "checked": true,
+  "needs_review": false
  },
  {
   "id": "ADRE-2022-G3-P5-Driver-Q023",
@@ -666,7 +718,9 @@
   "subtopic": "Treaty of Yandabo",
   "flags": [],
   "images": [],
-  "in_site": true
+  "in_site": true,
+  "checked": true,
+  "needs_review": false
  },
  {
   "id": "ADRE-2022-G3-P5-Driver-Q024",
@@ -695,7 +749,9 @@
   "subtopic": "Sanskrit literature",
   "flags": [],
   "images": [],
-  "in_site": true
+  "in_site": true,
+  "checked": true,
+  "needs_review": false
  },
  {
   "id": "ADRE-2022-G3-P5-Driver-Q025",
@@ -724,7 +780,9 @@
   "subtopic": "Fairs of Assam",
   "flags": [],
   "images": [],
-  "in_site": true
+  "in_site": true,
+  "checked": true,
+  "needs_review": false
  },
  {
   "id": "ADRE-2022-G3-P5-Driver-Q026",
@@ -753,7 +811,9 @@
   "subtopic": "State symbols of Assam",
   "flags": [],
   "images": [],
-  "in_site": true
+  "in_site": true,
+  "checked": true,
+  "needs_review": false
  },
  {
   "id": "ADRE-2022-G3-P5-Driver-Q027",
@@ -782,7 +842,9 @@
   "subtopic": "Religious places of Assam",
   "flags": [],
   "images": [],
-  "in_site": true
+  "in_site": true,
+  "checked": true,
+  "needs_review": false
  },
  {
   "id": "ADRE-2022-G3-P5-Driver-Q028",
@@ -811,7 +873,9 @@
   "subtopic": "Ancient Indian scholars",
   "flags": [],
   "images": [],
-  "in_site": true
+  "in_site": true,
+  "checked": true,
+  "needs_review": false
  },
  {
   "id": "ADRE-2022-G3-P5-Driver-Q029",
@@ -840,7 +904,9 @@
   "subtopic": "Schedules of the Constitution",
   "flags": [],
   "images": [],
-  "in_site": true
+  "in_site": true,
+  "checked": true,
+  "needs_review": false
  },
  {
   "id": "ADRE-2022-G3-P5-Driver-Q030",
@@ -869,7 +935,9 @@
   "subtopic": "State symbols",
   "flags": [],
   "images": [],
-  "in_site": true
+  "in_site": true,
+  "checked": true,
+  "needs_review": false
  },
  {
   "id": "ADRE-2022-G3-P5-Driver-Q031",
@@ -898,7 +966,9 @@
   "subtopic": "World War II",
   "flags": [],
   "images": [],
-  "in_site": true
+  "in_site": true,
+  "checked": true,
+  "needs_review": false
  },
  {
   "id": "ADRE-2022-G3-P5-Driver-Q032",
@@ -927,7 +997,9 @@
   "subtopic": "Oil fields of Assam",
   "flags": [],
   "images": [],
-  "in_site": true
+  "in_site": true,
+  "checked": true,
+  "needs_review": false
  },
  {
   "id": "ADRE-2022-G3-P5-Driver-Q033",
@@ -956,7 +1028,9 @@
   "subtopic": "Koch kingdom",
   "flags": [],
   "images": [],
-  "in_site": true
+  "in_site": true,
+  "checked": true,
+  "needs_review": false
  },
  {
   "id": "ADRE-2022-G3-P5-Driver-Q034",
@@ -985,7 +1059,9 @@
   "subtopic": "Festivals of Assam",
   "flags": [],
   "images": [],
-  "in_site": true
+  "in_site": true,
+  "checked": true,
+  "needs_review": false
  },
  {
   "id": "ADRE-2022-G3-P5-Driver-Q035",
@@ -1014,7 +1090,9 @@
   "subtopic": "Crafts of Assam",
   "flags": [],
   "images": [],
-  "in_site": true
+  "in_site": true,
+  "checked": true,
+  "needs_review": false
  },
  {
   "id": "ADRE-2022-G3-P5-Driver-Q036",
@@ -1043,7 +1121,9 @@
   "subtopic": "Assamese personalities",
   "flags": [],
   "images": [],
-  "in_site": true
+  "in_site": true,
+  "checked": true,
+  "needs_review": false
  },
  {
   "id": "ADRE-2022-G3-P5-Driver-Q037",
@@ -1072,7 +1152,9 @@
   "subtopic": "Ahom monuments",
   "flags": [],
   "images": [],
-  "in_site": true
+  "in_site": true,
+  "checked": true,
+  "needs_review": false
  },
  {
   "id": "ADRE-2022-G3-P5-Driver-Q038",
@@ -1101,7 +1183,9 @@
   "subtopic": "Rivers",
   "flags": [],
   "images": [],
-  "in_site": true
+  "in_site": true,
+  "checked": true,
+  "needs_review": false
  },
  {
   "id": "ADRE-2022-G3-P5-Driver-Q039",
@@ -1130,7 +1214,9 @@
   "subtopic": "Folk songs of Assam",
   "flags": [],
   "images": [],
-  "in_site": true
+  "in_site": true,
+  "checked": true,
+  "needs_review": false
  },
  {
   "id": "ADRE-2022-G3-P5-Driver-Q040",
@@ -1159,7 +1245,9 @@
   "subtopic": "Crafts of Assam",
   "flags": [],
   "images": [],
-  "in_site": true
+  "in_site": true,
+  "checked": true,
+  "needs_review": false
  },
  {
   "id": "ADRE-2022-G3-P5-Driver-Q041",
@@ -1188,7 +1276,9 @@
   "subtopic": "Ratio and proportion",
   "flags": [],
   "images": [],
-  "in_site": true
+  "in_site": true,
+  "checked": true,
+  "needs_review": false
  },
  {
   "id": "ADRE-2022-G3-P5-Driver-Q042",
@@ -1217,7 +1307,9 @@
   "subtopic": "Successive percentage",
   "flags": [],
   "images": [],
-  "in_site": true
+  "in_site": true,
+  "checked": true,
+  "needs_review": false
  },
  {
   "id": "ADRE-2022-G3-P5-Driver-Q043",
@@ -1248,7 +1340,15 @@
    "reocr"
   ],
   "images": [],
-  "in_site": true
+  "in_site": true,
+  "checked": true,
+  "needs_review": false,
+  "visual_in": [
+   "question"
+  ],
+  "visual_types": [
+   "drawing"
+  ]
  },
  {
   "id": "ADRE-2022-G3-P5-Driver-Q044",
@@ -1277,7 +1377,9 @@
   "subtopic": "Cubes",
   "flags": [],
   "images": [],
-  "in_site": true
+  "in_site": true,
+  "checked": true,
+  "needs_review": false
  },
  {
   "id": "ADRE-2022-G3-P5-Driver-Q045",
@@ -1306,7 +1408,9 @@
   "subtopic": "Pythagoras theorem",
   "flags": [],
   "images": [],
-  "in_site": true
+  "in_site": true,
+  "checked": true,
+  "needs_review": false
  },
  {
   "id": "ADRE-2022-G3-P5-Driver-Q046",
@@ -1335,7 +1439,9 @@
   "subtopic": "Averages",
   "flags": [],
   "images": [],
-  "in_site": true
+  "in_site": true,
+  "checked": true,
+  "needs_review": false
  },
  {
   "id": "ADRE-2022-G3-P5-Driver-Q047",
@@ -1364,7 +1470,9 @@
   "subtopic": "Profit and loss",
   "flags": [],
   "images": [],
-  "in_site": true
+  "in_site": true,
+  "checked": true,
+  "needs_review": false
  },
  {
   "id": "ADRE-2022-G3-P5-Driver-Q048",
@@ -1395,7 +1503,9 @@
    "math"
   ],
   "images": [],
-  "in_site": true
+  "in_site": true,
+  "checked": true,
+  "needs_review": false
  },
  {
   "id": "ADRE-2022-G3-P5-Driver-Q049",
@@ -1424,7 +1534,9 @@
   "subtopic": "Compound growth",
   "flags": [],
   "images": [],
-  "in_site": true
+  "in_site": true,
+  "checked": true,
+  "needs_review": false
  },
  {
   "id": "ADRE-2022-G3-P5-Driver-Q050",
@@ -1453,7 +1565,9 @@
   "subtopic": "Ratio and proportion",
   "flags": [],
   "images": [],
-  "in_site": true
+  "in_site": true,
+  "checked": true,
+  "needs_review": false
  },
  {
   "id": "ADRE-2022-G3-P5-Driver-Q051",
@@ -1482,7 +1596,9 @@
   "subtopic": "Squares",
   "flags": [],
   "images": [],
-  "in_site": true
+  "in_site": true,
+  "checked": true,
+  "needs_review": false
  },
  {
   "id": "ADRE-2022-G3-P5-Driver-Q052",
@@ -1511,7 +1627,9 @@
   "subtopic": "Work and time",
   "flags": [],
   "images": [],
-  "in_site": true
+  "in_site": true,
+  "checked": true,
+  "needs_review": false
  },
  {
   "id": "ADRE-2022-G3-P5-Driver-Q053",
@@ -1540,7 +1658,9 @@
   "subtopic": "Percentage",
   "flags": [],
   "images": [],
-  "in_site": true
+  "in_site": true,
+  "checked": true,
+  "needs_review": false
  },
  {
   "id": "ADRE-2022-G3-P5-Driver-Q054",
@@ -1571,7 +1691,16 @@
    "reocr"
   ],
   "images": [],
-  "in_site": true
+  "in_site": true,
+  "checked": true,
+  "needs_review": false,
+  "visual_in": [
+   "question"
+  ],
+  "visual_types": [
+   "drawing",
+   "table_layout"
+  ]
  },
  {
   "id": "ADRE-2022-G3-P5-Driver-Q055",
@@ -1600,7 +1729,9 @@
   "subtopic": "Triangles",
   "flags": [],
   "images": [],
-  "in_site": true
+  "in_site": true,
+  "checked": true,
+  "needs_review": false
  },
  {
   "id": "ADRE-2022-G3-P5-Driver-Q056",
@@ -1631,7 +1762,19 @@
    "reocr"
   ],
   "images": [],
-  "in_site": true
+  "in_site": true,
+  "checked": true,
+  "needs_review": true,
+  "visual_in": [
+   "question"
+  ],
+  "visual_types": [
+   "drawing",
+   "math",
+   "table_layout"
+  ],
+  "classification_needs_review": true,
+  "classification_note": "The extracted question needs review; verify its classification against the image."
  },
  {
   "id": "ADRE-2022-G3-P5-Driver-Q057",
@@ -1662,7 +1805,15 @@
    "reocr"
   ],
   "images": [],
-  "in_site": true
+  "in_site": true,
+  "checked": true,
+  "needs_review": false,
+  "visual_in": [
+   "question"
+  ],
+  "visual_types": [
+   "drawing"
+  ]
  },
  {
   "id": "ADRE-2022-G3-P5-Driver-Q058",
@@ -1693,7 +1844,16 @@
    "reocr"
   ],
   "images": [],
-  "in_site": true
+  "in_site": true,
+  "checked": true,
+  "needs_review": false,
+  "visual_in": [
+   "question"
+  ],
+  "visual_types": [
+   "drawing",
+   "table_layout"
+  ]
  },
  {
   "id": "ADRE-2022-G3-P5-Driver-Q059",
@@ -1724,7 +1884,9 @@
    "math"
   ],
   "images": [],
-  "in_site": true
+  "in_site": true,
+  "checked": true,
+  "needs_review": false
  },
  {
   "id": "ADRE-2022-G3-P5-Driver-Q060",
@@ -1753,7 +1915,9 @@
   "subtopic": "Pipes and cisterns",
   "flags": [],
   "images": [],
-  "in_site": true
+  "in_site": true,
+  "checked": true,
+  "needs_review": false
  },
  {
   "id": "ADRE-2022-G3-P5-Driver-Q061",
@@ -1784,7 +1948,9 @@
    "question_short"
   ],
   "images": [],
-  "in_site": true
+  "in_site": true,
+  "checked": true,
+  "needs_review": false
  },
  {
   "id": "ADRE-2022-G3-P5-Driver-Q062",
@@ -1815,7 +1981,9 @@
    "question_short"
   ],
   "images": [],
-  "in_site": true
+  "in_site": true,
+  "checked": true,
+  "needs_review": false
  },
  {
   "id": "ADRE-2022-G3-P5-Driver-Q063",
@@ -1846,7 +2014,9 @@
    "question_short"
   ],
   "images": [],
-  "in_site": true
+  "in_site": true,
+  "checked": true,
+  "needs_review": false
  },
  {
   "id": "ADRE-2022-G3-P5-Driver-Q064",
@@ -1877,7 +2047,9 @@
    "question_short"
   ],
   "images": [],
-  "in_site": true
+  "in_site": true,
+  "checked": true,
+  "needs_review": false
  },
  {
   "id": "ADRE-2022-G3-P5-Driver-Q065",
@@ -1908,7 +2080,9 @@
    "question_short"
   ],
   "images": [],
-  "in_site": true
+  "in_site": true,
+  "checked": true,
+  "needs_review": false
  },
  {
   "id": "ADRE-2022-G3-P5-Driver-Q066",
@@ -1939,7 +2113,9 @@
    "question_short"
   ],
   "images": [],
-  "in_site": true
+  "in_site": true,
+  "checked": true,
+  "needs_review": false
  },
  {
   "id": "ADRE-2022-G3-P5-Driver-Q067",
@@ -1970,7 +2146,9 @@
    "question_short"
   ],
   "images": [],
-  "in_site": true
+  "in_site": true,
+  "checked": true,
+  "needs_review": false
  },
  {
   "id": "ADRE-2022-G3-P5-Driver-Q068",
@@ -1999,7 +2177,9 @@
   "subtopic": "One word substitution",
   "flags": [],
   "images": [],
-  "in_site": true
+  "in_site": true,
+  "checked": true,
+  "needs_review": false
  },
  {
   "id": "ADRE-2022-G3-P5-Driver-Q069",
@@ -2028,7 +2208,9 @@
   "subtopic": "One word substitution",
   "flags": [],
   "images": [],
-  "in_site": true
+  "in_site": true,
+  "checked": true,
+  "needs_review": false
  },
  {
   "id": "ADRE-2022-G3-P5-Driver-Q070",
@@ -2057,7 +2239,9 @@
   "subtopic": "One word substitution",
   "flags": [],
   "images": [],
-  "in_site": true
+  "in_site": true,
+  "checked": true,
+  "needs_review": false
  },
  {
   "id": "ADRE-2022-G3-P5-Driver-Q071",
@@ -2086,7 +2270,9 @@
   "subtopic": "Prepositions",
   "flags": [],
   "images": [],
-  "in_site": true
+  "in_site": true,
+  "checked": true,
+  "needs_review": false
  },
  {
   "id": "ADRE-2022-G3-P5-Driver-Q072",
@@ -2115,7 +2301,9 @@
   "subtopic": "Prepositions",
   "flags": [],
   "images": [],
-  "in_site": true
+  "in_site": true,
+  "checked": true,
+  "needs_review": false
  },
  {
   "id": "ADRE-2022-G3-P5-Driver-Q073",
@@ -2144,7 +2332,9 @@
   "subtopic": "Prepositions",
   "flags": [],
   "images": [],
-  "in_site": true
+  "in_site": true,
+  "checked": true,
+  "needs_review": false
  },
  {
   "id": "ADRE-2022-G3-P5-Driver-Q074",
@@ -2173,7 +2363,9 @@
   "subtopic": "Prepositions",
   "flags": [],
   "images": [],
-  "in_site": true
+  "in_site": true,
+  "checked": true,
+  "needs_review": false
  },
  {
   "id": "ADRE-2022-G3-P5-Driver-Q075",
@@ -2202,7 +2394,11 @@
   "subtopic": "Sentence correction",
   "flags": [],
   "images": [],
-  "in_site": true
+  "in_site": true,
+  "checked": true,
+  "needs_review": false,
+  "editorially_revised": true,
+  "revision_note": "Editorially revised practice question; wording/options differ from the original examination booklet. Original wording and issue are preserved in scripts/editorial_revisions.json. Source PDF/page refer to the original question."
  },
  {
   "id": "ADRE-2022-G3-P5-Driver-Q076",
@@ -2231,7 +2427,9 @@
   "subtopic": "Sentence correction",
   "flags": [],
   "images": [],
-  "in_site": true
+  "in_site": true,
+  "checked": true,
+  "needs_review": false
  },
  {
   "id": "ADRE-2022-G3-P5-Driver-Q077",
@@ -2260,7 +2458,9 @@
   "subtopic": "Sentence correction",
   "flags": [],
   "images": [],
-  "in_site": true
+  "in_site": true,
+  "checked": true,
+  "needs_review": false
  },
  {
   "id": "ADRE-2022-G3-P5-Driver-Q078",
@@ -2289,7 +2489,9 @@
   "subtopic": "Fill in the blanks",
   "flags": [],
   "images": [],
-  "in_site": true
+  "in_site": true,
+  "checked": true,
+  "needs_review": false
  },
  {
   "id": "ADRE-2022-G3-P5-Driver-Q079",
@@ -2318,7 +2520,9 @@
   "subtopic": "Fill in the blanks",
   "flags": [],
   "images": [],
-  "in_site": true
+  "in_site": true,
+  "checked": true,
+  "needs_review": false
  },
  {
   "id": "ADRE-2022-G3-P5-Driver-Q080",
@@ -2347,7 +2551,9 @@
   "subtopic": "Fill in the blanks",
   "flags": [],
   "images": [],
-  "in_site": true
+  "in_site": true,
+  "checked": true,
+  "needs_review": false
  },
  {
   "id": "ADRE-2022-G3-P5-Driver-Q081",
@@ -2378,7 +2584,22 @@
    "reocr"
   ],
   "images": [],
-  "in_site": true
+  "in_site": true,
+  "checked": true,
+  "needs_review": true,
+  "review_notes": [
+   "could not locate options (A)-(D)"
+  ],
+  "visual_in": [
+   "question",
+   "options"
+  ],
+  "visual_types": [
+   "parse_failed",
+   "table_layout"
+  ],
+  "classification_needs_review": true,
+  "classification_note": "The extracted question needs review; verify its classification against the image."
  },
  {
   "id": "ADRE-2022-G3-P5-Driver-Q082",
@@ -2407,7 +2628,9 @@
   "subtopic": "Number puzzles",
   "flags": [],
   "images": [],
-  "in_site": true
+  "in_site": true,
+  "checked": true,
+  "needs_review": false
  },
  {
   "id": "ADRE-2022-G3-P5-Driver-Q083",
@@ -2436,7 +2659,9 @@
   "subtopic": "Figure cutting",
   "flags": [],
   "images": [],
-  "in_site": true
+  "in_site": true,
+  "checked": true,
+  "needs_review": false
  },
  {
   "id": "ADRE-2022-G3-P5-Driver-Q084",
@@ -2465,7 +2690,9 @@
   "subtopic": "Number relationship",
   "flags": [],
   "images": [],
-  "in_site": true
+  "in_site": true,
+  "checked": true,
+  "needs_review": false
  },
  {
   "id": "ADRE-2022-G3-P5-Driver-Q085",
@@ -2494,7 +2721,9 @@
   "subtopic": "Number series",
   "flags": [],
   "images": [],
-  "in_site": true
+  "in_site": true,
+  "checked": true,
+  "needs_review": false
  },
  {
   "id": "ADRE-2022-G3-P5-Driver-Q086",
@@ -2523,7 +2752,9 @@
   "subtopic": "Coding-decoding",
   "flags": [],
   "images": [],
-  "in_site": true
+  "in_site": true,
+  "checked": true,
+  "needs_review": false
  },
  {
   "id": "ADRE-2022-G3-P5-Driver-Q087",
@@ -2554,7 +2785,9 @@
    "math"
   ],
   "images": [],
-  "in_site": true
+  "in_site": true,
+  "checked": true,
+  "needs_review": false
  },
  {
   "id": "ADRE-2022-G3-P5-Driver-Q088",
@@ -2583,7 +2816,9 @@
   "subtopic": "Word analogy",
   "flags": [],
   "images": [],
-  "in_site": true
+  "in_site": true,
+  "checked": true,
+  "needs_review": false
  },
  {
   "id": "ADRE-2022-G3-P5-Driver-Q089",
@@ -2612,7 +2847,9 @@
   "subtopic": "Matching pairs",
   "flags": [],
   "images": [],
-  "in_site": true
+  "in_site": true,
+  "checked": true,
+  "needs_review": false
  },
  {
   "id": "ADRE-2022-G3-P5-Driver-Q090",
@@ -2641,7 +2878,9 @@
   "subtopic": "Classification",
   "flags": [],
   "images": [],
-  "in_site": true
+  "in_site": true,
+  "checked": true,
+  "needs_review": false
  },
  {
   "id": "ADRE-2022-G3-P5-Driver-Q091",
@@ -2672,7 +2911,9 @@
    "symbols"
   ],
   "images": [],
-  "in_site": true
+  "in_site": true,
+  "checked": true,
+  "needs_review": false
  },
  {
   "id": "ADRE-2022-G3-P5-Driver-Q092",
@@ -2701,7 +2942,9 @@
   "subtopic": "Odd one out",
   "flags": [],
   "images": [],
-  "in_site": true
+  "in_site": true,
+  "checked": true,
+  "needs_review": false
  },
  {
   "id": "ADRE-2022-G3-P5-Driver-Q093",
@@ -2730,7 +2973,9 @@
   "subtopic": "Blood relations",
   "flags": [],
   "images": [],
-  "in_site": true
+  "in_site": true,
+  "checked": true,
+  "needs_review": false
  },
  {
   "id": "ADRE-2022-G3-P5-Driver-Q094",
@@ -2759,7 +3004,9 @@
   "subtopic": "Odd one out",
   "flags": [],
   "images": [],
-  "in_site": true
+  "in_site": true,
+  "checked": true,
+  "needs_review": false
  },
  {
   "id": "ADRE-2022-G3-P5-Driver-Q095",
@@ -2788,7 +3035,9 @@
   "subtopic": "Number arrangement",
   "flags": [],
   "images": [],
-  "in_site": true
+  "in_site": true,
+  "checked": true,
+  "needs_review": false
  },
  {
   "id": "ADRE-2022-G3-P5-Driver-Q096",
@@ -2819,7 +3068,22 @@
    "reocr"
   ],
   "images": [],
-  "in_site": true
+  "in_site": true,
+  "checked": true,
+  "needs_review": true,
+  "review_notes": [
+   "could not locate options (A)-(D)"
+  ],
+  "visual_in": [
+   "question",
+   "options"
+  ],
+  "visual_types": [
+   "parse_failed",
+   "table_layout"
+  ],
+  "classification_needs_review": true,
+  "classification_note": "The extracted question needs review; verify its classification against the image."
  },
  {
   "id": "ADRE-2022-G3-P5-Driver-Q097",
@@ -2848,7 +3112,9 @@
   "subtopic": "Ranking and order",
   "flags": [],
   "images": [],
-  "in_site": true
+  "in_site": true,
+  "checked": true,
+  "needs_review": false
  },
  {
   "id": "ADRE-2022-G3-P5-Driver-Q098",
@@ -2879,7 +3145,15 @@
   "images": [
    "images/ADRE-2022-G3-P5-Driver/q098.webp"
   ],
-  "in_site": true
+  "in_site": true,
+  "checked": true,
+  "needs_review": false,
+  "visual_in": [
+   "question"
+  ],
+  "visual_types": [
+   "image"
+  ]
  },
  {
   "id": "ADRE-2022-G3-P5-Driver-Q099",
@@ -2914,7 +3188,17 @@
   "images": [
    "images/ADRE-2022-G3-P5-Driver/q099.webp"
   ],
-  "in_site": true
+  "in_site": true,
+  "checked": true,
+  "needs_review": false,
+  "visual_in": [
+   "question",
+   "options"
+  ],
+  "visual_types": [
+   "image",
+   "option_images"
+  ]
  },
  {
   "id": "ADRE-2022-G3-P5-Driver-Q100",
@@ -2947,6 +3231,17 @@
   "images": [
    "images/ADRE-2022-G3-P5-Driver/q100.webp"
   ],
-  "in_site": true
+  "in_site": true,
+  "checked": true,
+  "needs_review": true,
+  "visual_in": [
+   "question"
+  ],
+  "visual_types": [
+   "image",
+   "text_mentions_visual"
+  ],
+  "classification_needs_review": true,
+  "classification_note": "The extracted question needs review; verify its classification against the image."
  }
 ]

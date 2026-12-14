@@ -165,9 +165,7 @@ def ocr_paper(e, c, p, pdf, old):
 
 def text_paper(old):
     st = collections.Counter()
-    repo = {}
-    for f in glob.glob(f"{REPO}exams/{old[0]['exam']}/{old[0]['cycle']}/data/{old[0]['paper']}.json"):
-        repo = {q['q_no']: q for q in json.load(open(f))}
+    repo = {q['q_no']: q for q in old}  # visual_types now live on the dataset records (merged from the checked bank)
     for q in old:
         ch = text_pairs(q)
         vt = set(repo.get(q['q_no'], {}).get('visual_types', []))

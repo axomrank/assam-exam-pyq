@@ -26,7 +26,9 @@
   "subtopic": "Adolescence",
   "flags": [],
   "images": [],
-  "in_site": true
+  "in_site": true,
+  "checked": true,
+  "needs_review": false
  },
  {
   "id": "HS-TET-2021-Paper-I-Q002",
@@ -55,7 +57,9 @@
   "subtopic": "Heuristic method",
   "flags": [],
   "images": [],
-  "in_site": true
+  "in_site": true,
+  "checked": true,
+  "needs_review": false
  },
  {
   "id": "HS-TET-2021-Paper-I-Q003",
@@ -84,7 +88,11 @@
   "subtopic": "Children with special needs",
   "flags": [],
   "images": [],
-  "in_site": true
+  "in_site": true,
+  "checked": true,
+  "needs_review": false,
+  "editorially_revised": true,
+  "revision_note": "Editorially revised practice question; wording/options differ from the original examination booklet. Original wording and issue are preserved in scripts/editorial_revisions.json. Source PDF/page refer to the original question."
  },
  {
   "id": "HS-TET-2021-Paper-I-Q004",
@@ -113,7 +121,9 @@
   "subtopic": "Educational objectives",
   "flags": [],
   "images": [],
-  "in_site": true
+  "in_site": true,
+  "checked": true,
+  "needs_review": false
  },
  {
   "id": "HS-TET-2021-Paper-I-Q005",
@@ -142,7 +152,9 @@
   "subtopic": "National Education Policy",
   "flags": [],
   "images": [],
-  "in_site": true
+  "in_site": true,
+  "checked": true,
+  "needs_review": false
  },
  {
   "id": "HS-TET-2021-Paper-I-Q006",
@@ -171,7 +183,9 @@
   "subtopic": "Maxims of teaching",
   "flags": [],
   "images": [],
-  "in_site": true
+  "in_site": true,
+  "checked": true,
+  "needs_review": false
  },
  {
   "id": "HS-TET-2021-Paper-I-Q007",
@@ -200,7 +214,9 @@
   "subtopic": "Guidance and counselling",
   "flags": [],
   "images": [],
-  "in_site": true
+  "in_site": true,
+  "checked": true,
+  "needs_review": false
  },
  {
   "id": "HS-TET-2021-Paper-I-Q008",
@@ -229,7 +245,15 @@
   "subtopic": "Teaching skills",
   "flags": [],
   "images": [],
-  "in_site": true
+  "in_site": true,
+  "checked": true,
+  "needs_review": false,
+  "visual_in": [
+   "question"
+  ],
+  "visual_types": [
+   "table_layout"
+  ]
  },
  {
   "id": "HS-TET-2021-Paper-I-Q009",
@@ -258,7 +282,11 @@
   "subtopic": "Juvenile delinquency",
   "flags": [],
   "images": [],
-  "in_site": true
+  "in_site": true,
+  "checked": true,
+  "needs_review": false,
+  "editorially_revised": true,
+  "revision_note": "Editorially revised practice question; wording/options differ from the original examination booklet. Original wording and issue are preserved in scripts/editorial_revisions.json. Source PDF/page refer to the original question."
  },
  {
   "id": "HS-TET-2021-Paper-I-Q010",
@@ -287,7 +315,9 @@
   "subtopic": "Intelligence",
   "flags": [],
   "images": [],
-  "in_site": true
+  "in_site": true,
+  "checked": true,
+  "needs_review": false
  },
  {
   "id": "HS-TET-2021-Paper-I-Q011",
@@ -316,7 +346,9 @@
   "subtopic": "Educational psychology",
   "flags": [],
   "images": [],
-  "in_site": true
+  "in_site": true,
+  "checked": true,
+  "needs_review": false
  },
  {
   "id": "HS-TET-2021-Paper-I-Q012",
@@ -345,7 +377,9 @@
   "subtopic": "Lesson planning",
   "flags": [],
   "images": [],
-  "in_site": true
+  "in_site": true,
+  "checked": true,
+  "needs_review": false
  },
  {
   "id": "HS-TET-2021-Paper-I-Q013",
@@ -374,7 +408,9 @@
   "subtopic": "Questioning skills",
   "flags": [],
   "images": [],
-  "in_site": true
+  "in_site": true,
+  "checked": true,
+  "needs_review": false
  },
  {
   "id": "HS-TET-2021-Paper-I-Q014",
@@ -403,7 +439,9 @@
   "subtopic": "Homework and self-study",
   "flags": [],
   "images": [],
-  "in_site": true
+  "in_site": true,
+  "checked": true,
+  "needs_review": false
  },
  {
   "id": "HS-TET-2021-Paper-I-Q015",
@@ -432,7 +470,9 @@
   "subtopic": "Instructional objectives",
   "flags": [],
   "images": [],
-  "in_site": true
+  "in_site": true,
+  "checked": true,
+  "needs_review": false
  },
  {
   "id": "HS-TET-2021-Paper-I-Q016",
@@ -461,7 +501,9 @@
   "subtopic": "Thorndike laws of learning",
   "flags": [],
   "images": [],
-  "in_site": true
+  "in_site": true,
+  "checked": true,
+  "needs_review": false
  },
  {
   "id": "HS-TET-2021-Paper-I-Q017",
@@ -490,7 +532,9 @@
   "subtopic": "Principles of teaching",
   "flags": [],
   "images": [],
-  "in_site": true
+  "in_site": true,
+  "checked": true,
+  "needs_review": false
  },
  {
   "id": "HS-TET-2021-Paper-I-Q018",
@@ -519,7 +563,9 @@
   "subtopic": "Motivation",
   "flags": [],
   "images": [],
-  "in_site": true
+  "in_site": true,
+  "checked": true,
+  "needs_review": false
  },
  {
   "id": "HS-TET-2021-Paper-I-Q019",
@@ -548,7 +594,11 @@
   "subtopic": "Creativity and intelligence",
   "flags": [],
   "images": [],
-  "in_site": true
+  "in_site": true,
+  "checked": true,
+  "needs_review": false,
+  "editorially_revised": true,
+  "revision_note": "Editorially revised practice question; wording/options differ from the original examination booklet. Original wording and issue are preserved in scripts/editorial_revisions.json. Source PDF/page refer to the original question."
  },
  {
   "id": "HS-TET-2021-Paper-I-Q020",
@@ -577,7 +627,9 @@
   "subtopic": "Guidance and counselling",
   "flags": [],
   "images": [],
-  "in_site": true
+  "in_site": true,
+  "checked": true,
+  "needs_review": false
  },
  {
   "id": "HS-TET-2021-Paper-I-Q021",
@@ -606,7 +658,9 @@
   "subtopic": "Infinitive constructions",
   "flags": [],
   "images": [],
-  "in_site": true
+  "in_site": true,
+  "checked": true,
+  "needs_review": false
  },
  {
   "id": "HS-TET-2021-Paper-I-Q022",
@@ -635,7 +689,9 @@
   "subtopic": "Modals",
   "flags": [],
   "images": [],
-  "in_site": true
+  "in_site": true,
+  "checked": true,
+  "needs_review": false
  },
  {
   "id": "HS-TET-2021-Paper-I-Q023",
@@ -664,7 +720,9 @@
   "subtopic": "Word usage",
   "flags": [],
   "images": [],
-  "in_site": true
+  "in_site": true,
+  "checked": true,
+  "needs_review": false
  },
  {
   "id": "HS-TET-2021-Paper-I-Q024",
@@ -693,7 +751,9 @@
   "subtopic": "Comparison structures",
   "flags": [],
   "images": [],
-  "in_site": true
+  "in_site": true,
+  "checked": true,
+  "needs_review": false
  },
  {
   "id": "HS-TET-2021-Paper-I-Q025",
@@ -722,7 +782,9 @@
   "subtopic": "Phrasal verbs",
   "flags": [],
   "images": [],
-  "in_site": true
+  "in_site": true,
+  "checked": true,
+  "needs_review": false
  },
  {
   "id": "HS-TET-2021-Paper-I-Q026",
@@ -751,7 +813,9 @@
   "subtopic": "Modals",
   "flags": [],
   "images": [],
-  "in_site": true
+  "in_site": true,
+  "checked": true,
+  "needs_review": false
  },
  {
   "id": "HS-TET-2021-Paper-I-Q027",
@@ -780,7 +844,9 @@
   "subtopic": "Prepositions",
   "flags": [],
   "images": [],
-  "in_site": true
+  "in_site": true,
+  "checked": true,
+  "needs_review": false
  },
  {
   "id": "HS-TET-2021-Paper-I-Q028",
@@ -809,7 +875,9 @@
   "subtopic": "Tenses and voice",
   "flags": [],
   "images": [],
-  "in_site": true
+  "in_site": true,
+  "checked": true,
+  "needs_review": false
  },
  {
   "id": "HS-TET-2021-Paper-I-Q029",
@@ -838,7 +906,9 @@
   "subtopic": "Prepositions",
   "flags": [],
   "images": [],
-  "in_site": true
+  "in_site": true,
+  "checked": true,
+  "needs_review": false
  },
  {
   "id": "HS-TET-2021-Paper-I-Q030",
@@ -867,7 +937,9 @@
   "subtopic": "Sentence structure",
   "flags": [],
   "images": [],
-  "in_site": true
+  "in_site": true,
+  "checked": true,
+  "needs_review": false
  },
  {
   "id": "HS-TET-2021-Paper-I-Q031",
@@ -896,7 +968,9 @@
   "subtopic": "Direct and indirect speech",
   "flags": [],
   "images": [],
-  "in_site": true
+  "in_site": true,
+  "checked": true,
+  "needs_review": false
  },
  {
   "id": "HS-TET-2021-Paper-I-Q032",
@@ -925,7 +999,9 @@
   "subtopic": "Indirect questions",
   "flags": [],
   "images": [],
-  "in_site": true
+  "in_site": true,
+  "checked": true,
+  "needs_review": false
  },
  {
   "id": "HS-TET-2021-Paper-I-Q033",
@@ -954,7 +1030,9 @@
   "subtopic": "Adjective and adverb order",
   "flags": [],
   "images": [],
-  "in_site": true
+  "in_site": true,
+  "checked": true,
+  "needs_review": false
  },
  {
   "id": "HS-TET-2021-Paper-I-Q034",
@@ -983,7 +1061,9 @@
   "subtopic": "Degrees of comparison",
   "flags": [],
   "images": [],
-  "in_site": true
+  "in_site": true,
+  "checked": true,
+  "needs_review": false
  },
  {
   "id": "HS-TET-2021-Paper-I-Q035",
@@ -1012,7 +1092,9 @@
   "subtopic": "Indirect questions",
   "flags": [],
   "images": [],
-  "in_site": true
+  "in_site": true,
+  "checked": true,
+  "needs_review": false
  },
  {
   "id": "HS-TET-2021-Paper-I-Q036",
@@ -1041,7 +1123,9 @@
   "subtopic": "Gerunds",
   "flags": [],
   "images": [],
-  "in_site": true
+  "in_site": true,
+  "checked": true,
+  "needs_review": false
  },
  {
   "id": "HS-TET-2021-Paper-I-Q037",
@@ -1070,7 +1154,9 @@
   "subtopic": "Prepositions",
   "flags": [],
   "images": [],
-  "in_site": true
+  "in_site": true,
+  "checked": true,
+  "needs_review": false
  },
  {
   "id": "HS-TET-2021-Paper-I-Q038",
@@ -1099,7 +1185,9 @@
   "subtopic": "Prepositions",
   "flags": [],
   "images": [],
-  "in_site": true
+  "in_site": true,
+  "checked": true,
+  "needs_review": false
  },
  {
   "id": "HS-TET-2021-Paper-I-Q039",
@@ -1128,7 +1216,9 @@
   "subtopic": "Subject-verb agreement",
   "flags": [],
   "images": [],
-  "in_site": true
+  "in_site": true,
+  "checked": true,
+  "needs_review": false
  },
  {
   "id": "HS-TET-2021-Paper-I-Q040",
@@ -1157,7 +1247,9 @@
   "subtopic": "Parallelism",
   "flags": [],
   "images": [],
-  "in_site": true
+  "in_site": true,
+  "checked": true,
+  "needs_review": false
  },
  {
   "id": "HS-TET-2021-Paper-I-Q041",
@@ -1186,7 +1278,9 @@
   "subtopic": "Tenses",
   "flags": [],
   "images": [],
-  "in_site": true
+  "in_site": true,
+  "checked": true,
+  "needs_review": false
  },
  {
   "id": "HS-TET-2021-Paper-I-Q042",
@@ -1215,7 +1309,9 @@
   "subtopic": "Prepositions",
   "flags": [],
   "images": [],
-  "in_site": true
+  "in_site": true,
+  "checked": true,
+  "needs_review": false
  },
  {
   "id": "HS-TET-2021-Paper-I-Q043",
@@ -1244,7 +1340,9 @@
   "subtopic": "Conditional sentences",
   "flags": [],
   "images": [],
-  "in_site": true
+  "in_site": true,
+  "checked": true,
+  "needs_review": false
  },
  {
   "id": "HS-TET-2021-Paper-I-Q044",
@@ -1273,7 +1371,9 @@
   "subtopic": "Infinitives",
   "flags": [],
   "images": [],
-  "in_site": true
+  "in_site": true,
+  "checked": true,
+  "needs_review": false
  },
  {
   "id": "HS-TET-2021-Paper-I-Q045",
@@ -1302,7 +1402,9 @@
   "subtopic": "Word usage",
   "flags": [],
   "images": [],
-  "in_site": true
+  "in_site": true,
+  "checked": true,
+  "needs_review": false
  },
  {
   "id": "HS-TET-2021-Paper-I-Q046",
@@ -1331,7 +1433,9 @@
   "subtopic": "Tenses",
   "flags": [],
   "images": [],
-  "in_site": true
+  "in_site": true,
+  "checked": true,
+  "needs_review": false
  },
  {
   "id": "HS-TET-2021-Paper-I-Q047",
@@ -1360,7 +1464,9 @@
   "subtopic": "Infinitives",
   "flags": [],
   "images": [],
-  "in_site": true
+  "in_site": true,
+  "checked": true,
+  "needs_review": false
  },
  {
   "id": "HS-TET-2021-Paper-I-Q048",
@@ -1389,7 +1495,11 @@
   "subtopic": "Active and passive voice",
   "flags": [],
   "images": [],
-  "in_site": true
+  "in_site": true,
+  "checked": true,
+  "needs_review": false,
+  "editorially_revised": true,
+  "revision_note": "Editorially revised practice question; wording/options differ from the original examination booklet. Original wording and issue are preserved in scripts/editorial_revisions.json. Source PDF/page refer to the original question."
  },
  {
   "id": "HS-TET-2021-Paper-I-Q049",
@@ -1418,7 +1528,9 @@
   "subtopic": "Inversion",
   "flags": [],
   "images": [],
-  "in_site": true
+  "in_site": true,
+  "checked": true,
+  "needs_review": false
  },
  {
   "id": "HS-TET-2021-Paper-I-Q050",
@@ -1447,7 +1559,9 @@
   "subtopic": "Subject-verb agreement",
   "flags": [],
   "images": [],
-  "in_site": true
+  "in_site": true,
+  "checked": true,
+  "needs_review": false
  },
  {
   "id": "HS-TET-2021-Paper-I-Q051",
@@ -1476,7 +1590,9 @@
   "subtopic": "Sentence arrangement",
   "flags": [],
   "images": [],
-  "in_site": true
+  "in_site": true,
+  "checked": true,
+  "needs_review": false
  },
  {
   "id": "HS-TET-2021-Paper-I-Q052",
@@ -1505,7 +1621,9 @@
   "subtopic": "Sentence arrangement",
   "flags": [],
   "images": [],
-  "in_site": true
+  "in_site": true,
+  "checked": true,
+  "needs_review": false
  },
  {
   "id": "HS-TET-2021-Paper-I-Q053",
@@ -1536,7 +1654,15 @@
    "reocr"
   ],
   "images": [],
-  "in_site": true
+  "in_site": true,
+  "checked": true,
+  "needs_review": false,
+  "visual_in": [
+   "question"
+  ],
+  "visual_types": [
+   "drawing"
+  ]
  },
  {
   "id": "HS-TET-2021-Paper-I-Q054",
@@ -1567,7 +1693,15 @@
    "reocr"
   ],
   "images": [],
-  "in_site": true
+  "in_site": true,
+  "checked": true,
+  "needs_review": false,
+  "visual_in": [
+   "question"
+  ],
+  "visual_types": [
+   "drawing"
+  ]
  },
  {
   "id": "HS-TET-2021-Paper-I-Q055",
@@ -1598,7 +1732,15 @@
    "reocr"
   ],
   "images": [],
-  "in_site": true
+  "in_site": true,
+  "checked": true,
+  "needs_review": false,
+  "visual_in": [
+   "question"
+  ],
+  "visual_types": [
+   "drawing"
+  ]
  },
  {
   "id": "HS-TET-2021-Paper-I-Q056",
@@ -1629,7 +1771,15 @@
    "reocr"
   ],
   "images": [],
-  "in_site": true
+  "in_site": true,
+  "checked": true,
+  "needs_review": false,
+  "visual_in": [
+   "question"
+  ],
+  "visual_types": [
+   "drawing"
+  ]
  },
  {
   "id": "HS-TET-2021-Paper-I-Q057",
@@ -1645,10 +1795,10 @@
    "C": "religiosity",
    "D": "gravity"
   },
-  "answer": "D",
+  "answer": "A,B,D",
   "answer_text": null,
   "answer_note": "Seriousness, solemnity and gravity can all contrast with levity; the printed single-choice item is not unique.",
-  "answer_source": "ai_answer",
+  "answer_source": "worked_solution",
   "has_visual": true,
   "text_source": "pdf_text",
   "page": 25,
@@ -1660,7 +1810,15 @@
    "reocr"
   ],
   "images": [],
-  "in_site": true
+  "in_site": true,
+  "checked": true,
+  "needs_review": false,
+  "visual_in": [
+   "question"
+  ],
+  "visual_types": [
+   "drawing"
+  ]
  },
  {
   "id": "HS-TET-2021-Paper-I-Q058",
@@ -1691,7 +1849,22 @@
    "reocr"
   ],
   "images": [],
-  "in_site": true
+  "in_site": true,
+  "checked": true,
+  "needs_review": true,
+  "review_notes": [
+   "could not locate options (A)-(D)"
+  ],
+  "visual_in": [
+   "question",
+   "options"
+  ],
+  "visual_types": [
+   "parse_failed",
+   "table_layout"
+  ],
+  "classification_needs_review": true,
+  "classification_note": "The extracted question needs review; verify its classification against the image."
  },
  {
   "id": "HS-TET-2021-Paper-I-Q059",
@@ -1722,7 +1895,16 @@
    "reocr"
   ],
   "images": [],
-  "in_site": true
+  "in_site": true,
+  "checked": true,
+  "needs_review": false,
+  "visual_in": [
+   "question",
+   "options"
+  ],
+  "visual_types": [
+   "option_images"
+  ]
  },
  {
   "id": "HS-TET-2021-Paper-I-Q060",
@@ -1751,7 +1933,9 @@
   "subtopic": "Confusable words",
   "flags": [],
   "images": [],
-  "in_site": true
+  "in_site": true,
+  "checked": true,
+  "needs_review": false
  },
  {
   "id": "HS-TET-2021-Paper-I-Q061",
@@ -1780,7 +1964,9 @@
   "subtopic": "Rivers of Assam",
   "flags": [],
   "images": [],
-  "in_site": true
+  "in_site": true,
+  "checked": true,
+  "needs_review": false
  },
  {
   "id": "HS-TET-2021-Paper-I-Q062",
@@ -1809,7 +1995,9 @@
   "subtopic": "Patharughat uprising",
   "flags": [],
   "images": [],
-  "in_site": true
+  "in_site": true,
+  "checked": true,
+  "needs_review": false
  },
  {
   "id": "HS-TET-2021-Paper-I-Q063",
@@ -1838,7 +2026,9 @@
   "subtopic": "Coordinate geometry",
   "flags": [],
   "images": [],
-  "in_site": true
+  "in_site": true,
+  "checked": true,
+  "needs_review": false
  },
  {
   "id": "HS-TET-2021-Paper-I-Q064",
@@ -1867,7 +2057,9 @@
   "subtopic": "Ancient inscriptions of Assam",
   "flags": [],
   "images": [],
-  "in_site": true
+  "in_site": true,
+  "checked": true,
+  "needs_review": false
  },
  {
   "id": "HS-TET-2021-Paper-I-Q065",
@@ -1896,7 +2088,9 @@
   "subtopic": "Wildlife sanctuaries of Assam",
   "flags": [],
   "images": [],
-  "in_site": true
+  "in_site": true,
+  "checked": true,
+  "needs_review": false
  },
  {
   "id": "HS-TET-2021-Paper-I-Q066",
@@ -1925,7 +2119,9 @@
   "subtopic": "Ancient inscriptions of Assam",
   "flags": [],
   "images": [],
-  "in_site": true
+  "in_site": true,
+  "checked": true,
+  "needs_review": false
  },
  {
   "id": "HS-TET-2021-Paper-I-Q067",
@@ -1954,7 +2150,9 @@
   "subtopic": "National parks of Assam",
   "flags": [],
   "images": [],
-  "in_site": true
+  "in_site": true,
+  "checked": true,
+  "needs_review": false
  },
  {
   "id": "HS-TET-2021-Paper-I-Q068",
@@ -1983,7 +2181,9 @@
   "subtopic": "Literacy in Assam",
   "flags": [],
   "images": [],
-  "in_site": true
+  "in_site": true,
+  "checked": true,
+  "needs_review": false
  },
  {
   "id": "HS-TET-2021-Paper-I-Q069",
@@ -2014,7 +2214,19 @@
    "reocr"
   ],
   "images": [],
-  "in_site": true
+  "in_site": true,
+  "checked": true,
+  "needs_review": true,
+  "visual_in": [
+   "question"
+  ],
+  "visual_types": [
+   "drawing",
+   "math",
+   "table_layout"
+  ],
+  "classification_needs_review": true,
+  "classification_note": "The extracted question needs review; verify its classification against the image."
  },
  {
   "id": "HS-TET-2021-Paper-I-Q070",
@@ -2043,7 +2255,9 @@
   "subtopic": "Varman dynasty",
   "flags": [],
   "images": [],
-  "in_site": true
+  "in_site": true,
+  "checked": true,
+  "needs_review": false
  },
  {
   "id": "HS-TET-2021-Paper-I-Q071",
@@ -2072,7 +2286,9 @@
   "subtopic": "Circles",
   "flags": [],
   "images": [],
-  "in_site": true
+  "in_site": true,
+  "checked": true,
+  "needs_review": false
  },
  {
   "id": "HS-TET-2021-Paper-I-Q072",
@@ -2101,7 +2317,9 @@
   "subtopic": "Cuboids",
   "flags": [],
   "images": [],
-  "in_site": true
+  "in_site": true,
+  "checked": true,
+  "needs_review": false
  },
  {
   "id": "HS-TET-2021-Paper-I-Q073",
@@ -2132,7 +2350,16 @@
    "reocr"
   ],
   "images": [],
-  "in_site": true
+  "in_site": true,
+  "checked": true,
+  "needs_review": false,
+  "visual_in": [
+   "question"
+  ],
+  "visual_types": [
+   "drawing",
+   "table_layout"
+  ]
  },
  {
   "id": "HS-TET-2021-Paper-I-Q074",
@@ -2161,7 +2388,9 @@
   "subtopic": "Congress sessions in Assam",
   "flags": [],
   "images": [],
-  "in_site": true
+  "in_site": true,
+  "checked": true,
+  "needs_review": false
  },
  {
   "id": "HS-TET-2021-Paper-I-Q075",
@@ -2192,7 +2421,17 @@
    "reocr"
   ],
   "images": [],
-  "in_site": true
+  "in_site": true,
+  "checked": true,
+  "needs_review": true,
+  "visual_in": [
+   "question"
+  ],
+  "visual_types": [
+   "math"
+  ],
+  "classification_needs_review": true,
+  "classification_note": "The extracted question needs review; verify its classification against the image."
  },
  {
   "id": "HS-TET-2021-Paper-I-Q076",
@@ -2223,7 +2462,17 @@
    "reocr"
   ],
   "images": [],
-  "in_site": true
+  "in_site": true,
+  "checked": true,
+  "needs_review": true,
+  "visual_in": [
+   "question"
+  ],
+  "visual_types": [
+   "math"
+  ],
+  "classification_needs_review": true,
+  "classification_note": "The extracted question needs review; verify its classification against the image."
  },
  {
   "id": "HS-TET-2021-Paper-I-Q077",
@@ -2252,7 +2501,9 @@
   "subtopic": "Quit India Movement in Assam",
   "flags": [],
   "images": [],
-  "in_site": true
+  "in_site": true,
+  "checked": true,
+  "needs_review": false
  },
  {
   "id": "HS-TET-2021-Paper-I-Q078",
@@ -2281,7 +2532,9 @@
   "subtopic": "Parallelograms",
   "flags": [],
   "images": [],
-  "in_site": true
+  "in_site": true,
+  "checked": true,
+  "needs_review": false
  },
  {
   "id": "HS-TET-2021-Paper-I-Q079",
@@ -2310,7 +2563,9 @@
   "subtopic": "Kachari kingdom",
   "flags": [],
   "images": [],
-  "in_site": true
+  "in_site": true,
+  "checked": true,
+  "needs_review": false
  },
  {
   "id": "HS-TET-2021-Paper-I-Q080",
@@ -2339,7 +2594,9 @@
   "subtopic": "Rhino conservation",
   "flags": [],
   "images": [],
-  "in_site": true
+  "in_site": true,
+  "checked": true,
+  "needs_review": false
  },
  {
   "id": "HS-TET-2021-Paper-I-Q081",
@@ -2370,7 +2627,15 @@
    "reocr"
   ],
   "images": [],
-  "in_site": true
+  "in_site": true,
+  "checked": true,
+  "needs_review": false,
+  "visual_in": [
+   "question"
+  ],
+  "visual_types": [
+   "drawing"
+  ]
  },
  {
   "id": "HS-TET-2021-Paper-I-Q082",
@@ -2399,7 +2664,9 @@
   "subtopic": "Assam Association",
   "flags": [],
   "images": [],
-  "in_site": true
+  "in_site": true,
+  "checked": true,
+  "needs_review": false
  },
  {
   "id": "HS-TET-2021-Paper-I-Q083",
@@ -2430,7 +2697,16 @@
    "reocr"
   ],
   "images": [],
-  "in_site": true
+  "in_site": true,
+  "checked": true,
+  "needs_review": false,
+  "visual_in": [
+   "question"
+  ],
+  "visual_types": [
+   "drawing",
+   "table_layout"
+  ]
  },
  {
   "id": "HS-TET-2021-Paper-I-Q084",
@@ -2459,7 +2735,9 @@
   "subtopic": "Construction of quadrilaterals",
   "flags": [],
   "images": [],
-  "in_site": true
+  "in_site": true,
+  "checked": true,
+  "needs_review": false
  },
  {
   "id": "HS-TET-2021-Paper-I-Q085",
@@ -2488,7 +2766,9 @@
   "subtopic": "Literacy in Assam",
   "flags": [],
   "images": [],
-  "in_site": true
+  "in_site": true,
+  "checked": true,
+  "needs_review": false
  },
  {
   "id": "HS-TET-2021-Paper-I-Q086",
@@ -2517,7 +2797,11 @@
   "subtopic": "Bank interest calculations",
   "flags": [],
   "images": [],
-  "in_site": true
+  "in_site": true,
+  "checked": true,
+  "needs_review": false,
+  "editorially_revised": true,
+  "revision_note": "Editorially revised practice question; wording/options differ from the original examination booklet. Original wording and issue are preserved in scripts/editorial_revisions.json. Source PDF/page refer to the original question."
  },
  {
   "id": "HS-TET-2021-Paper-I-Q087",
@@ -2548,7 +2832,15 @@
    "reocr"
   ],
   "images": [],
-  "in_site": true
+  "in_site": true,
+  "checked": true,
+  "needs_review": false,
+  "visual_in": [
+   "question"
+  ],
+  "visual_types": [
+   "drawing"
+  ]
  },
  {
   "id": "HS-TET-2021-Paper-I-Q088",
@@ -2579,7 +2871,11 @@
    "math"
   ],
   "images": [],
-  "in_site": true
+  "in_site": true,
+  "checked": true,
+  "needs_review": false,
+  "editorially_revised": true,
+  "revision_note": "Editorially revised practice question; wording/options differ from the original examination booklet. Original wording and issue are preserved in scripts/editorial_revisions.json. Source PDF/page refer to the original question."
  },
  {
   "id": "HS-TET-2021-Paper-I-Q089",
@@ -2608,7 +2904,9 @@
   "subtopic": "Elephant population",
   "flags": [],
   "images": [],
-  "in_site": true
+  "in_site": true,
+  "checked": true,
+  "needs_review": false
  },
  {
   "id": "HS-TET-2021-Paper-I-Q090",
@@ -2637,7 +2935,9 @@
   "subtopic": "Petroleum in Assam",
   "flags": [],
   "images": [],
-  "in_site": true
+  "in_site": true,
+  "checked": true,
+  "needs_review": false
  },
  {
   "id": "HS-TET-2021-Paper-I-Q091",
@@ -2666,7 +2966,9 @@
   "subtopic": "Ahom rulers",
   "flags": [],
   "images": [],
-  "in_site": true
+  "in_site": true,
+  "checked": true,
+  "needs_review": false
  },
  {
   "id": "HS-TET-2021-Paper-I-Q092",
@@ -2697,7 +2999,15 @@
    "reocr"
   ],
   "images": [],
-  "in_site": true
+  "in_site": true,
+  "checked": true,
+  "needs_review": false,
+  "visual_in": [
+   "question"
+  ],
+  "visual_types": [
+   "drawing"
+  ]
  },
  {
   "id": "HS-TET-2021-Paper-I-Q093",
@@ -2726,7 +3036,9 @@
   "subtopic": "Tea trade",
   "flags": [],
   "images": [],
-  "in_site": true
+  "in_site": true,
+  "checked": true,
+  "needs_review": false
  },
  {
   "id": "HS-TET-2021-Paper-I-Q094",
@@ -2755,7 +3067,9 @@
   "subtopic": "Sets",
   "flags": [],
   "images": [],
-  "in_site": true
+  "in_site": true,
+  "checked": true,
+  "needs_review": false
  },
  {
   "id": "HS-TET-2021-Paper-I-Q095",
@@ -2784,7 +3098,9 @@
   "subtopic": "Circles",
   "flags": [],
   "images": [],
-  "in_site": true
+  "in_site": true,
+  "checked": true,
+  "needs_review": false
  },
  {
   "id": "HS-TET-2021-Paper-I-Q096",
@@ -2813,7 +3129,9 @@
   "subtopic": "Ancient inscriptions of Assam",
   "flags": [],
   "images": [],
-  "in_site": true
+  "in_site": true,
+  "checked": true,
+  "needs_review": false
  },
  {
   "id": "HS-TET-2021-Paper-I-Q097",
@@ -2842,7 +3160,9 @@
   "subtopic": "Rivers of Assam",
   "flags": [],
   "images": [],
-  "in_site": true
+  "in_site": true,
+  "checked": true,
+  "needs_review": false
  },
  {
   "id": "HS-TET-2021-Paper-I-Q098",
@@ -2873,7 +3193,16 @@
    "reocr"
   ],
   "images": [],
-  "in_site": true
+  "in_site": true,
+  "checked": true,
+  "needs_review": false,
+  "visual_in": [
+   "question"
+  ],
+  "visual_types": [
+   "drawing",
+   "table_layout"
+  ]
  },
  {
   "id": "HS-TET-2021-Paper-I-Q099",
@@ -2905,7 +3234,9 @@
    "math"
   ],
   "images": [],
-  "in_site": true
+  "in_site": true,
+  "checked": true,
+  "needs_review": false
  },
  {
   "id": "HS-TET-2021-Paper-I-Q100",
@@ -2934,6 +3265,8 @@
   "subtopic": "Combined mean",
   "flags": [],
   "images": [],
-  "in_site": true
+  "in_site": true,
+  "checked": true,
+  "needs_review": false
  }
 ]

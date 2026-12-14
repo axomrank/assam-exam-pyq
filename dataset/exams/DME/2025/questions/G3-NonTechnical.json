@@ -26,7 +26,18 @@
   "subtopic": "Fractions",
   "flags": [],
   "images": [],
-  "in_site": true
+  "in_site": true,
+  "checked": true,
+  "needs_review": false,
+  "visual_in": [
+   "question",
+   "options"
+  ],
+  "visual_types": [
+   "option_images"
+  ],
+  "classification_needs_review": true,
+  "classification_note": "OCR merges adjacent questions; verify the primary question in the image."
  },
  {
   "id": "DME-2025-G3-NonTechnical-Q002",
@@ -86,7 +97,17 @@
    "reocr"
   ],
   "images": [],
-  "in_site": true
+  "in_site": true,
+  "checked": true,
+  "needs_review": true,
+  "visual_in": [
+   "question"
+  ],
+  "visual_types": [
+   "figure_gap"
+  ],
+  "classification_needs_review": true,
+  "classification_note": "OCR merges adjacent questions; verify the primary question in the image. The extracted question needs review; verify its classification against the image."
  },
  {
   "id": "DME-2025-G3-NonTechnical-Q005",
@@ -95,17 +116,17 @@
   "paper": "G3-NonTechnical",
   "q_no": 5,
   "context": null,
-  "question": "If the weight of 12 sheets of thick paper is 40 grams, how many sheets of the same paper would weigh 2½/2 kilograms?",
+  "question": "If 12 sheets weigh 40 grams, how many sheets weigh 2 and 2/3 kilograms?",
   "options": {
-   "A": "700 750",
-   "B": "800 850",
-   "C": "/2-B",
-   "D": "Goe Play"
+   "A": "700",
+   "B": "750",
+   "C": "800",
+   "D": "850"
   },
-  "answer": "B",
+  "answer": "C",
   "answer_text": null,
-  "answer_note": "The printed mass is 2 and 2/3 kg, giving (8000/3) times 12/40=800 sheets.",
-  "answer_source": "official_provisional_key",
+  "answer_note": "The printed mass is 2 and 2/3 kg, giving (8000/3) times 12/40=800 sheets. The official provisional key prints B, which does not match the printed options; 800 sheets is option C.",
+  "answer_source": "worked_solution",
   "has_visual": false,
   "text_source": "ocr",
   "page": 2,
@@ -115,7 +136,23 @@
   "subtopic": "Direct proportion",
   "flags": [],
   "images": [],
-  "in_site": true
+  "in_site": true,
+  "checked": true,
+  "needs_review": true,
+  "review_notes": [
+   "could not locate options (A)-(D)"
+  ],
+  "visual_in": [
+   "question",
+   "options"
+  ],
+  "visual_types": [
+   "figure_gap",
+   "parse_failed",
+   "table_layout"
+  ],
+  "classification_needs_review": true,
+  "classification_note": "The extracted question needs review; verify its classification against the image."
  },
  {
   "id": "DME-2025-G3-NonTechnical-Q006",
@@ -146,7 +183,9 @@
    "reocr"
   ],
   "images": [],
-  "in_site": true
+  "in_site": true,
+  "checked": true,
+  "needs_review": false
  },
  {
   "id": "DME-2025-G3-NonTechnical-Q007",
@@ -175,7 +214,22 @@
   "subtopic": "Arithmetic progression",
   "flags": [],
   "images": [],
-  "in_site": true
+  "in_site": true,
+  "checked": true,
+  "needs_review": true,
+  "review_notes": [
+   "could not locate options (A)-(D)"
+  ],
+  "visual_in": [
+   "question",
+   "options"
+  ],
+  "visual_types": [
+   "parse_failed",
+   "table_layout"
+  ],
+  "classification_needs_review": true,
+  "classification_note": "The extracted question needs review; verify its classification against the image."
  },
  {
   "id": "DME-2025-G3-NonTechnical-Q008",
@@ -204,7 +258,9 @@
   "subtopic": "Similar triangles",
   "flags": [],
   "images": [],
-  "in_site": true
+  "in_site": true,
+  "checked": true,
+  "needs_review": false
  },
  {
   "id": "DME-2025-G3-NonTechnical-Q009",
@@ -233,7 +289,22 @@
   "subtopic": "Indices",
   "flags": [],
   "images": [],
-  "in_site": true
+  "in_site": true,
+  "checked": true,
+  "needs_review": true,
+  "review_notes": [
+   "could not locate options (A)-(D)"
+  ],
+  "visual_in": [
+   "question",
+   "options"
+  ],
+  "visual_types": [
+   "parse_failed",
+   "table_layout"
+  ],
+  "classification_needs_review": true,
+  "classification_note": "Mathematical notation is incomplete in OCR; verify the image. The extracted question needs review; verify its classification against the image."
  },
  {
   "id": "DME-2025-G3-NonTechnical-Q010",
@@ -262,7 +333,23 @@
   "subtopic": "Cuboids",
   "flags": [],
   "images": [],
-  "in_site": true
+  "in_site": true,
+  "checked": true,
+  "needs_review": true,
+  "review_notes": [
+   "could not locate options (A)-(D)"
+  ],
+  "visual_in": [
+   "question",
+   "options"
+  ],
+  "visual_types": [
+   "figure_gap",
+   "parse_failed",
+   "table_layout"
+  ],
+  "classification_needs_review": true,
+  "classification_note": "The extracted question needs review; verify its classification against the image."
  },
  {
   "id": "DME-2025-G3-NonTechnical-Q011",
@@ -291,7 +378,21 @@
   "subtopic": "Black holes",
   "flags": [],
   "images": [],
-  "in_site": true
+  "in_site": true,
+  "checked": true,
+  "needs_review": true,
+  "review_notes": [
+   "could not locate options (A)-(D)"
+  ],
+  "visual_in": [
+   "question",
+   "options"
+  ],
+  "visual_types": [
+   "parse_failed"
+  ],
+  "classification_needs_review": true,
+  "classification_note": "The extracted question needs review; verify its classification against the image."
  },
  {
   "id": "DME-2025-G3-NonTechnical-Q012",
@@ -320,7 +421,9 @@
   "subtopic": "Rotation of the Earth",
   "flags": [],
   "images": [],
-  "in_site": true
+  "in_site": true,
+  "checked": true,
+  "needs_review": false
  },
  {
   "id": "DME-2025-G3-NonTechnical-Q013",
@@ -349,7 +452,9 @@
   "subtopic": "Tribes of Northeast India",
   "flags": [],
   "images": [],
-  "in_site": true
+  "in_site": true,
+  "checked": true,
+  "needs_review": false
  },
  {
   "id": "DME-2025-G3-NonTechnical-Q014",
@@ -378,7 +483,9 @@
   "subtopic": "Alexander invasion",
   "flags": [],
   "images": [],
-  "in_site": true
+  "in_site": true,
+  "checked": true,
+  "needs_review": false
  },
  {
   "id": "DME-2025-G3-NonTechnical-Q015",
@@ -407,7 +514,22 @@
   "subtopic": "Sanskrit literature",
   "flags": [],
   "images": [],
-  "in_site": true
+  "in_site": true,
+  "checked": true,
+  "needs_review": true,
+  "review_notes": [
+   "could not locate options (A)-(D)"
+  ],
+  "visual_in": [
+   "question",
+   "options"
+  ],
+  "visual_types": [
+   "figure_gap",
+   "parse_failed"
+  ],
+  "classification_needs_review": true,
+  "classification_note": "The extracted question needs review; verify its classification against the image."
  },
  {
   "id": "DME-2025-G3-NonTechnical-Q016",
@@ -436,7 +558,9 @@
   "subtopic": "Sher Shah Suri",
   "flags": [],
   "images": [],
-  "in_site": true
+  "in_site": true,
+  "checked": true,
+  "needs_review": false
  },
  {
   "id": "DME-2025-G3-NonTechnical-Q017",
@@ -465,7 +589,9 @@
   "subtopic": "Indian National Army",
   "flags": [],
   "images": [],
-  "in_site": true
+  "in_site": true,
+  "checked": true,
+  "needs_review": false
  },
  {
   "id": "DME-2025-G3-NonTechnical-Q018",
@@ -494,7 +620,9 @@
   "subtopic": "Swami Vivekananda",
   "flags": [],
   "images": [],
-  "in_site": true
+  "in_site": true,
+  "checked": true,
+  "needs_review": false
  },
  {
   "id": "DME-2025-G3-NonTechnical-Q019",
@@ -523,7 +651,21 @@
   "subtopic": "Dandi March",
   "flags": [],
   "images": [],
-  "in_site": true
+  "in_site": true,
+  "checked": true,
+  "needs_review": true,
+  "review_notes": [
+   "could not locate options (A)-(D)"
+  ],
+  "visual_in": [
+   "question",
+   "options"
+  ],
+  "visual_types": [
+   "parse_failed"
+  ],
+  "classification_needs_review": true,
+  "classification_note": "The extracted question needs review; verify its classification against the image."
  },
  {
   "id": "DME-2025-G3-NonTechnical-Q020",
@@ -552,7 +694,17 @@
   "subtopic": "Classical and folk dances",
   "flags": [],
   "images": [],
-  "in_site": true
+  "in_site": true,
+  "checked": true,
+  "needs_review": true,
+  "visual_in": [
+   "question"
+  ],
+  "visual_types": [
+   "figure_gap"
+  ],
+  "classification_needs_review": true,
+  "classification_note": "The extracted question needs review; verify its classification against the image."
  },
  {
   "id": "DME-2025-G3-NonTechnical-Q021",
@@ -581,7 +733,21 @@
   "subtopic": "Constitution makers",
   "flags": [],
   "images": [],
-  "in_site": true
+  "in_site": true,
+  "checked": true,
+  "needs_review": true,
+  "review_notes": [
+   "could not locate options (A)-(D)"
+  ],
+  "visual_in": [
+   "question",
+   "options"
+  ],
+  "visual_types": [
+   "parse_failed"
+  ],
+  "classification_needs_review": true,
+  "classification_note": "The extracted question needs review; verify its classification against the image."
  },
  {
   "id": "DME-2025-G3-NonTechnical-Q022",
@@ -610,7 +776,9 @@
   "subtopic": "High Courts",
   "flags": [],
   "images": [],
-  "in_site": true
+  "in_site": true,
+  "checked": true,
+  "needs_review": false
  },
  {
   "id": "DME-2025-G3-NonTechnical-Q023",
@@ -639,7 +807,9 @@
   "subtopic": "Defence aircraft",
   "flags": [],
   "images": [],
-  "in_site": true
+  "in_site": true,
+  "checked": true,
+  "needs_review": false
  },
  {
   "id": "DME-2025-G3-NonTechnical-Q024",
@@ -668,7 +838,9 @@
   "subtopic": "Defence research organisations",
   "flags": [],
   "images": [],
-  "in_site": true
+  "in_site": true,
+  "checked": true,
+  "needs_review": false
  },
  {
   "id": "DME-2025-G3-NonTechnical-Q025",
@@ -697,7 +869,23 @@
   "subtopic": "Artificial satellites",
   "flags": [],
   "images": [],
-  "in_site": true
+  "in_site": true,
+  "checked": true,
+  "needs_review": true,
+  "review_notes": [
+   "could not locate options (A)-(D)"
+  ],
+  "visual_in": [
+   "question",
+   "options"
+  ],
+  "visual_types": [
+   "figure_gap",
+   "parse_failed",
+   "table_layout"
+  ],
+  "classification_needs_review": true,
+  "classification_note": "The extracted question needs review; verify its classification against the image."
  },
  {
   "id": "DME-2025-G3-NonTechnical-Q026",
@@ -728,7 +916,16 @@
    "reocr"
   ],
   "images": [],
-  "in_site": true
+  "in_site": true,
+  "checked": true,
+  "needs_review": false,
+  "visual_in": [
+   "question",
+   "options"
+  ],
+  "visual_types": [
+   "option_images"
+  ]
  },
  {
   "id": "DME-2025-G3-NonTechnical-Q027",
@@ -757,7 +954,9 @@
   "subtopic": "Important days",
   "flags": [],
   "images": [],
-  "in_site": true
+  "in_site": true,
+  "checked": true,
+  "needs_review": false
  },
  {
   "id": "DME-2025-G3-NonTechnical-Q028",
@@ -786,7 +985,11 @@
   "subtopic": "Tennis",
   "flags": [],
   "images": [],
-  "in_site": true
+  "in_site": true,
+  "checked": true,
+  "needs_review": false,
+  "classification_needs_review": true,
+  "classification_note": "OCR merges adjacent questions; verify the primary question in the image."
  },
  {
   "id": "DME-2025-G3-NonTechnical-Q029",
@@ -824,12 +1027,12 @@
   "paper": "G3-NonTechnical",
   "q_no": 31,
   "context": null,
-  "question": "The process of conversion of sugar to",
+  "question": "Conversion of sugar to alcohol by yeast is called what?",
   "options": {
-   "A": "called",
-   "B": "biodegradation decomposition",
-   "C": "fermentation",
-   "D": "phosphorylation"
+   "A": "Biodegradation",
+   "B": "Decomposition",
+   "C": "Fermentation",
+   "D": "Phosphorylation"
   },
   "answer": "C",
   "answer_text": null,
@@ -844,7 +1047,21 @@
   "subtopic": "Fermentation",
   "flags": [],
   "images": [],
-  "in_site": true
+  "in_site": true,
+  "checked": true,
+  "needs_review": true,
+  "review_notes": [
+   "could not locate options (A)-(D)"
+  ],
+  "visual_in": [
+   "question",
+   "options"
+  ],
+  "visual_types": [
+   "parse_failed"
+  ],
+  "classification_needs_review": true,
+  "classification_note": "The extracted question needs review; verify its classification against the image."
  },
  {
   "id": "DME-2025-G3-NonTechnical-Q032",
@@ -873,7 +1090,9 @@
   "subtopic": "Immunity",
   "flags": [],
   "images": [],
-  "in_site": true
+  "in_site": true,
+  "checked": true,
+  "needs_review": false
  },
  {
   "id": "DME-2025-G3-NonTechnical-Q033",
@@ -902,7 +1121,21 @@
   "subtopic": "Communicable diseases",
   "flags": [],
   "images": [],
-  "in_site": true
+  "in_site": true,
+  "checked": true,
+  "needs_review": true,
+  "review_notes": [
+   "could not locate options (A)-(D)"
+  ],
+  "visual_in": [
+   "question",
+   "options"
+  ],
+  "visual_types": [
+   "parse_failed"
+  ],
+  "classification_needs_review": true,
+  "classification_note": "The extracted question needs review; verify its classification against the image."
  },
  {
   "id": "DME-2025-G3-NonTechnical-Q034",
@@ -931,7 +1164,9 @@
   "subtopic": "Biodegradable and non-biodegradable waste",
   "flags": [],
   "images": [],
-  "in_site": true
+  "in_site": true,
+  "checked": true,
+  "needs_review": false
  },
  {
   "id": "DME-2025-G3-NonTechnical-Q035",
@@ -960,7 +1195,17 @@
   "subtopic": "Properties of metals",
   "flags": [],
   "images": [],
-  "in_site": true
+  "in_site": true,
+  "checked": true,
+  "needs_review": true,
+  "visual_in": [
+   "question"
+  ],
+  "visual_types": [
+   "figure_gap"
+  ],
+  "classification_needs_review": true,
+  "classification_note": "The extracted question needs review; verify its classification against the image."
  },
  {
   "id": "DME-2025-G3-NonTechnical-Q036",
@@ -989,7 +1234,9 @@
   "subtopic": "Cell organelles",
   "flags": [],
   "images": [],
-  "in_site": true
+  "in_site": true,
+  "checked": true,
+  "needs_review": false
  },
  {
   "id": "DME-2025-G3-NonTechnical-Q037",
@@ -1018,7 +1265,9 @@
   "subtopic": "Human reproduction",
   "flags": [],
   "images": [],
-  "in_site": true
+  "in_site": true,
+  "checked": true,
+  "needs_review": false
  },
  {
   "id": "DME-2025-G3-NonTechnical-Q038",
@@ -1047,7 +1296,9 @@
   "subtopic": "Chemical reactions",
   "flags": [],
   "images": [],
-  "in_site": true
+  "in_site": true,
+  "checked": true,
+  "needs_review": false
  },
  {
   "id": "DME-2025-G3-NonTechnical-Q039",
@@ -1076,7 +1327,9 @@
   "subtopic": "Unsaturated carbon compounds",
   "flags": [],
   "images": [],
-  "in_site": true
+  "in_site": true,
+  "checked": true,
+  "needs_review": false
  },
  {
   "id": "DME-2025-G3-NonTechnical-Q040",
@@ -1105,7 +1358,17 @@
   "subtopic": "Excretory system",
   "flags": [],
   "images": [],
-  "in_site": true
+  "in_site": true,
+  "checked": true,
+  "needs_review": true,
+  "visual_in": [
+   "question"
+  ],
+  "visual_types": [
+   "figure_gap"
+  ],
+  "classification_needs_review": true,
+  "classification_note": "The extracted question needs review; verify its classification against the image."
  },
  {
   "id": "DME-2025-G3-NonTechnical-Q041",
@@ -1134,7 +1397,9 @@
   "subtopic": "Tenses",
   "flags": [],
   "images": [],
-  "in_site": true
+  "in_site": true,
+  "checked": true,
+  "needs_review": false
  },
  {
   "id": "DME-2025-G3-NonTechnical-Q042",
@@ -1163,7 +1428,9 @@
   "subtopic": "Pronouns",
   "flags": [],
   "images": [],
-  "in_site": true
+  "in_site": true,
+  "checked": true,
+  "needs_review": false
  },
  {
   "id": "DME-2025-G3-NonTechnical-Q043",
@@ -1192,7 +1459,21 @@
   "subtopic": "Prepositions",
   "flags": [],
   "images": [],
-  "in_site": true
+  "in_site": true,
+  "checked": true,
+  "needs_review": true,
+  "review_notes": [
+   "could not locate options (A)-(D)"
+  ],
+  "visual_in": [
+   "question",
+   "options"
+  ],
+  "visual_types": [
+   "parse_failed"
+  ],
+  "classification_needs_review": true,
+  "classification_note": "The extracted question needs review; verify its classification against the image."
  },
  {
   "id": "DME-2025-G3-NonTechnical-Q044",
@@ -1221,7 +1502,17 @@
   "subtopic": "One-word substitution",
   "flags": [],
   "images": [],
-  "in_site": true
+  "in_site": true,
+  "checked": true,
+  "needs_review": true,
+  "visual_in": [
+   "question"
+  ],
+  "visual_types": [
+   "figure_gap"
+  ],
+  "classification_needs_review": true,
+  "classification_note": "OCR merges adjacent questions; verify the primary question in the image. The extracted question needs review; verify its classification against the image."
  },
  {
   "id": "DME-2025-G3-NonTechnical-Q046",
@@ -1250,7 +1541,9 @@
   "subtopic": "Collective nouns",
   "flags": [],
   "images": [],
-  "in_site": true
+  "in_site": true,
+  "checked": true,
+  "needs_review": false
  },
  {
   "id": "DME-2025-G3-NonTechnical-Q047",
@@ -1279,7 +1572,9 @@
   "subtopic": "Synonyms",
   "flags": [],
   "images": [],
-  "in_site": true
+  "in_site": true,
+  "checked": true,
+  "needs_review": false
  },
  {
   "id": "DME-2025-G3-NonTechnical-Q048",
@@ -1308,7 +1603,9 @@
   "subtopic": "Gender words",
   "flags": [],
   "images": [],
-  "in_site": true
+  "in_site": true,
+  "checked": true,
+  "needs_review": false
  },
  {
   "id": "DME-2025-G3-NonTechnical-Q049",
@@ -1337,7 +1634,9 @@
   "subtopic": "Degrees of comparison",
   "flags": [],
   "images": [],
-  "in_site": true
+  "in_site": true,
+  "checked": true,
+  "needs_review": false
  },
  {
   "id": "DME-2025-G3-NonTechnical-Q050",
@@ -1366,6 +1665,8 @@
   "subtopic": "Antonyms",
   "flags": [],
   "images": [],
-  "in_site": true
+  "in_site": true,
+  "checked": true,
+  "needs_review": false
  }
 ]

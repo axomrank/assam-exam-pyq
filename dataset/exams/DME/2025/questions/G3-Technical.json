@@ -6,12 +6,12 @@
   "paper": "G3-Technical",
   "q_no": 1,
   "context": null,
-  "question": "sentence\"The soldiers were is in the rewarded for their bravery\"?",
+  "question": "What type of noun the word 'bravery'\nis in the sentence—\"The soldiers were\nrewarded for their bravery\"?",
   "options": {
    "A": "Common noun",
    "B": "Proper noun",
    "C": "Pronoun",
-   "D": "D] Abstract noun"
+   "D": "Abstract noun"
   },
   "answer": "D",
   "answer_text": null,
@@ -26,7 +26,9 @@
   "subtopic": "Nouns",
   "flags": [],
   "images": [],
-  "in_site": true
+  "in_site": true,
+  "checked": true,
+  "needs_review": false
  },
  {
   "id": "DME-2025-G3-Technical-Q002",
@@ -55,7 +57,9 @@
   "subtopic": "Gender words",
   "flags": [],
   "images": [],
-  "in_site": true
+  "in_site": true,
+  "checked": true,
+  "needs_review": false
  },
  {
   "id": "DME-2025-G3-Technical-Q003",
@@ -64,12 +68,12 @@
   "paper": "G3-Technical",
   "q_no": 3,
   "context": null,
-  "question": "A person whose job is to cut men's hair is called",
+  "question": "A person whose job is to cut men's hair\nis called",
   "options": {
    "A": "butcher",
-   "B": "B] dresser",
+   "B": "dresser",
    "C": "barber",
-   "D": "|D] Curator"
+   "D": "curator"
   },
   "answer": "C",
   "answer_text": null,
@@ -84,7 +88,9 @@
   "subtopic": "One-word substitution",
   "flags": [],
   "images": [],
-  "in_site": true
+  "in_site": true,
+  "checked": true,
+  "needs_review": false
  },
  {
   "id": "DME-2025-G3-Technical-Q004",
@@ -113,7 +119,9 @@
   "subtopic": "Spelling",
   "flags": [],
   "images": [],
-  "in_site": true
+  "in_site": true,
+  "checked": true,
+  "needs_review": false
  },
  {
   "id": "DME-2025-G3-Technical-Q005",
@@ -122,12 +130,12 @@
   "paper": "G3-Technical",
   "q_no": 5,
   "context": null,
-  "question": "Choose the correct idiom from below to fill in the blank : \"The rebels their arms.\" (A] laid out",
+  "question": "Choose the correct idiom from below to\nfill in the blank :\nThe rebels their arms.\"",
   "options": {
-   "A": "laid up",
-   "B": "laid by",
-   "C": "laid down",
-   "D": "D3T/A/DME/2024/1-B"
+   "A": "laid out",
+   "B": "laid up",
+   "C": "laid by",
+   "D": "laid down 3"
   },
   "answer": "D",
   "answer_text": null,
@@ -142,7 +150,9 @@
   "subtopic": "Phrasal verbs",
   "flags": [],
   "images": [],
-  "in_site": true
+  "in_site": true,
+  "checked": true,
+  "needs_review": false
  },
  {
   "id": "DME-2025-G3-Technical-Q006",
@@ -151,10 +161,10 @@
   "paper": "G3-Technical",
   "q_no": 6,
   "context": null,
-  "question": "Choose the correct option from below to complete the English proverb : \"Beauty is in the eyes of the",
+  "question": "Choose the correct option from below to\ncomplete the English proverb :\n\"Beauty is in the eyes of the n",
   "options": {
-   "A": "J beautiful",
-   "B": "B] beholder",
+   "A": "beautiful",
+   "B": "beholder",
    "C": "stranger",
    "D": "believer"
   },
@@ -171,7 +181,9 @@
   "subtopic": "Proverbs",
   "flags": [],
   "images": [],
-  "in_site": true
+  "in_site": true,
+  "checked": true,
+  "needs_review": false
  },
  {
   "id": "DME-2025-G3-Technical-Q007",
@@ -200,7 +212,9 @@
   "subtopic": "Antonyms",
   "flags": [],
   "images": [],
-  "in_site": true
+  "in_site": true,
+  "checked": true,
+  "needs_review": false
  },
  {
   "id": "DME-2025-G3-Technical-Q008",
@@ -229,7 +243,9 @@
   "subtopic": "Collective nouns",
   "flags": [],
   "images": [],
-  "in_site": true
+  "in_site": true,
+  "checked": true,
+  "needs_review": false
  },
  {
   "id": "DME-2025-G3-Technical-Q009",
@@ -258,7 +274,9 @@
   "subtopic": "Word meaning",
   "flags": [],
   "images": [],
-  "in_site": true
+  "in_site": true,
+  "checked": true,
+  "needs_review": false
  },
  {
   "id": "DME-2025-G3-Technical-Q010",
@@ -267,12 +285,12 @@
   "paper": "G3-Technical",
   "q_no": 10,
   "context": null,
-  "question": "What is the diminutive form of river?",
+  "question": "What is the diminutive form of 'river?",
   "options": {
    "A": "Rivulet",
    "B": "Riverine",
    "C": "Reverie",
-   "D": ", Rivset"
+   "D": "Rivset"
   },
   "answer": "A",
   "answer_text": null,
@@ -287,7 +305,17 @@
   "subtopic": "Diminutives",
   "flags": [],
   "images": [],
-  "in_site": true
+  "in_site": true,
+  "checked": true,
+  "needs_review": true,
+  "visual_in": [
+   "question"
+  ],
+  "visual_types": [
+   "figure_gap"
+  ],
+  "classification_needs_review": true,
+  "classification_note": "The extracted question needs review; verify its classification against the image."
  },
  {
   "id": "DME-2025-G3-Technical-Q011",
@@ -318,7 +346,17 @@
    "math"
   ],
   "images": [],
-  "in_site": true
+  "in_site": true,
+  "checked": true,
+  "needs_review": false,
+  "visual_in": [
+   "question"
+  ],
+  "visual_types": [
+   "table_layout"
+  ],
+  "classification_needs_review": true,
+  "classification_note": "OCR merges multiple questions and columns; verify the primary question in the image."
  },
  {
   "id": "DME-2025-G3-Technical-Q012",
@@ -347,7 +385,22 @@
   "subtopic": "Linear equations",
   "flags": [],
   "images": [],
-  "in_site": true
+  "in_site": true,
+  "checked": true,
+  "needs_review": true,
+  "review_notes": [
+   "could not locate options (A)-(D)"
+  ],
+  "visual_in": [
+   "question",
+   "options"
+  ],
+  "visual_types": [
+   "parse_failed",
+   "table_layout"
+  ],
+  "classification_needs_review": true,
+  "classification_note": "OCR merges multiple questions and columns; verify the primary question in the image. The extracted question needs review; verify its classification against the image."
  },
  {
   "id": "DME-2025-G3-Technical-Q013",
@@ -376,7 +429,22 @@
   "subtopic": "Rectangles",
   "flags": [],
   "images": [],
-  "in_site": true
+  "in_site": true,
+  "checked": true,
+  "needs_review": true,
+  "review_notes": [
+   "could not locate options (A)-(D)"
+  ],
+  "visual_in": [
+   "question",
+   "options"
+  ],
+  "visual_types": [
+   "parse_failed",
+   "table_layout"
+  ],
+  "classification_needs_review": true,
+  "classification_note": "OCR merges multiple questions and columns; verify the primary question in the image. The extracted question needs review; verify its classification against the image."
  },
  {
   "id": "DME-2025-G3-Technical-Q014",
@@ -385,12 +453,12 @@
   "paper": "G3-Technical",
   "q_no": 14,
   "context": null,
-  "question": "Solve the following equations : 2x+y = 23 X-y= 4",
+  "question": "Solve the following pair of linear equations: 2x + y = 23; x - y = 4.",
   "options": {
-   "A": "x= 10, y= 4",
-   "B": "B] x= 10, y=6",
-   "C": ". x=9, y=5",
-   "D": "x=6, y=2"
+   "A": "x = 10, y = 4",
+   "B": "x = 10, y = 6",
+   "C": "x = 9, y = 5",
+   "D": "x = 6, y = 2"
   },
   "answer": "C",
   "answer_text": null,
@@ -407,7 +475,18 @@
    "math"
   ],
   "images": [],
-  "in_site": true
+  "in_site": true,
+  "checked": true,
+  "needs_review": true,
+  "visual_in": [
+   "question"
+  ],
+  "visual_types": [
+   "figure_gap",
+   "table_layout"
+  ],
+  "classification_needs_review": true,
+  "classification_note": "OCR merges multiple questions and columns; verify the primary question in the image. The extracted question needs review; verify its classification against the image."
  },
  {
   "id": "DME-2025-G3-Technical-Q015",

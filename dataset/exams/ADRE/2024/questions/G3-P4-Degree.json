@@ -26,7 +26,9 @@
   "subtopic": "Countries",
   "flags": [],
   "images": [],
-  "in_site": true
+  "in_site": true,
+  "checked": true,
+  "needs_review": false
  },
  {
   "id": "ADRE-2024-G3-P4-Degree-Q002",
@@ -55,7 +57,9 @@
   "subtopic": "Hockey",
   "flags": [],
   "images": [],
-  "in_site": true
+  "in_site": true,
+  "checked": true,
+  "needs_review": false
  },
  {
   "id": "ADRE-2024-G3-P4-Degree-Q003",
@@ -86,7 +90,9 @@
    "symbols"
   ],
   "images": [],
-  "in_site": true
+  "in_site": true,
+  "checked": true,
+  "needs_review": false
  },
  {
   "id": "ADRE-2024-G3-P4-Degree-Q004",
@@ -95,7 +101,7 @@
   "paper": "G3-P4-Degree",
   "q_no": 4,
   "context": null,
-  "question": "What should correctly replace @ in the grid ?\n13 | 450 | 30\n21 | @ | 8\n32 | 782 | 23",
+  "question": "What should correctly replace @ in the grid ?\n13 450 30\n21 @ 8\n32 782 23",
   "options": {
    "A": "196",
    "B": "184",
@@ -117,7 +123,18 @@
    "reocr"
   ],
   "images": [],
-  "in_site": true
+  "in_site": true,
+  "checked": true,
+  "needs_review": true,
+  "visual_in": [
+   "question"
+  ],
+  "visual_types": [
+   "drawing",
+   "math"
+  ],
+  "classification_needs_review": true,
+  "classification_note": "The extracted question needs review; verify its classification against the image."
  },
  {
   "id": "ADRE-2024-G3-P4-Degree-Q005",
@@ -146,7 +163,9 @@
   "subtopic": "Sources of the Constitution",
   "flags": [],
   "images": [],
-  "in_site": true
+  "in_site": true,
+  "checked": true,
+  "needs_review": false
  },
  {
   "id": "ADRE-2024-G3-P4-Degree-Q006",
@@ -175,7 +194,9 @@
   "subtopic": "Sportspersons",
   "flags": [],
   "images": [],
-  "in_site": true
+  "in_site": true,
+  "checked": true,
+  "needs_review": false
  },
  {
   "id": "ADRE-2024-G3-P4-Degree-Q007",
@@ -204,7 +225,9 @@
   "subtopic": "Ancient Assam",
   "flags": [],
   "images": [],
-  "in_site": true
+  "in_site": true,
+  "checked": true,
+  "needs_review": false
  },
  {
   "id": "ADRE-2024-G3-P4-Degree-Q008",
@@ -240,7 +263,20 @@
   "images": [
    "images/ADRE-2024-G3-P4-Degree/q008.webp"
   ],
-  "in_site": true
+  "in_site": true,
+  "checked": true,
+  "needs_review": true,
+  "visual_in": [
+   "question",
+   "options"
+  ],
+  "visual_types": [
+   "drawing",
+   "option_images",
+   "text_mentions_visual"
+  ],
+  "classification_needs_review": true,
+  "classification_note": "The extracted question needs review; verify its classification against the image."
  },
  {
   "id": "ADRE-2024-G3-P4-Degree-Q009",
@@ -271,7 +307,9 @@
    "symbols"
   ],
   "images": [],
-  "in_site": true
+  "in_site": true,
+  "checked": true,
+  "needs_review": false
  },
  {
   "id": "ADRE-2024-G3-P4-Degree-Q010",
@@ -302,7 +340,19 @@
    "reocr"
   ],
   "images": [],
-  "in_site": true
+  "in_site": true,
+  "checked": true,
+  "needs_review": true,
+  "visual_in": [
+   "question"
+  ],
+  "visual_types": [
+   "drawing",
+   "math",
+   "table_layout"
+  ],
+  "classification_needs_review": true,
+  "classification_note": "The extracted question needs review; verify its classification against the image."
  },
  {
   "id": "ADRE-2024-G3-P4-Degree-Q011",
@@ -333,7 +383,19 @@
    "reocr"
   ],
   "images": [],
-  "in_site": true
+  "in_site": true,
+  "checked": true,
+  "needs_review": true,
+  "visual_in": [
+   "question"
+  ],
+  "visual_types": [
+   "drawing",
+   "math",
+   "table_layout"
+  ],
+  "classification_needs_review": true,
+  "classification_note": "The extracted question needs review; verify its classification against the image."
  },
  {
   "id": "ADRE-2024-G3-P4-Degree-Q012",
@@ -362,7 +424,9 @@
   "subtopic": "Ahom-Mughal wars",
   "flags": [],
   "images": [],
-  "in_site": true
+  "in_site": true,
+  "checked": true,
+  "needs_review": false
  },
  {
   "id": "ADRE-2024-G3-P4-Degree-Q013",
@@ -391,7 +455,9 @@
   "subtopic": "Assamese literature",
   "flags": [],
   "images": [],
-  "in_site": true
+  "in_site": true,
+  "checked": true,
+  "needs_review": false
  },
  {
   "id": "ADRE-2024-G3-P4-Degree-Q014",
@@ -420,7 +486,9 @@
   "subtopic": "LCM and HCF",
   "flags": [],
   "images": [],
-  "in_site": true
+  "in_site": true,
+  "checked": true,
+  "needs_review": false
  },
  {
   "id": "ADRE-2024-G3-P4-Degree-Q015",
@@ -449,7 +517,9 @@
   "subtopic": "Jnanpith Award",
   "flags": [],
   "images": [],
-  "in_site": true
+  "in_site": true,
+  "checked": true,
+  "needs_review": false
  },
  {
   "id": "ADRE-2024-G3-P4-Degree-Q016",
@@ -478,7 +548,9 @@
   "subtopic": "Direction sense",
   "flags": [],
   "images": [],
-  "in_site": true
+  "in_site": true,
+  "checked": true,
+  "needs_review": false
  },
  {
   "id": "ADRE-2024-G3-P4-Degree-Q017",
@@ -507,7 +579,9 @@
   "subtopic": "Hindi literature",
   "flags": [],
   "images": [],
-  "in_site": true
+  "in_site": true,
+  "checked": true,
+  "needs_review": false
  },
  {
   "id": "ADRE-2024-G3-P4-Degree-Q018",
@@ -536,7 +610,9 @@
   "subtopic": "Binary numbers",
   "flags": [],
   "images": [],
-  "in_site": true
+  "in_site": true,
+  "checked": true,
+  "needs_review": false
  },
  {
   "id": "ADRE-2024-G3-P4-Degree-Q019",
@@ -565,7 +641,9 @@
   "subtopic": "Folk dances of India",
   "flags": [],
   "images": [],
-  "in_site": true
+  "in_site": true,
+  "checked": true,
+  "needs_review": false
  },
  {
   "id": "ADRE-2024-G3-P4-Degree-Q020",
@@ -594,7 +672,9 @@
   "subtopic": "Averages",
   "flags": [],
   "images": [],
-  "in_site": true
+  "in_site": true,
+  "checked": true,
+  "needs_review": false
  },
  {
   "id": "ADRE-2024-G3-P4-Degree-Q021",
@@ -623,7 +703,9 @@
   "subtopic": "Olympics",
   "flags": [],
   "images": [],
-  "in_site": true
+  "in_site": true,
+  "checked": true,
+  "needs_review": false
  },
  {
   "id": "ADRE-2024-G3-P4-Degree-Q022",
@@ -652,7 +734,9 @@
   "subtopic": "Spheres and solids",
   "flags": [],
   "images": [],
-  "in_site": true
+  "in_site": true,
+  "checked": true,
+  "needs_review": false
  },
  {
   "id": "ADRE-2024-G3-P4-Degree-Q023",
@@ -681,7 +765,9 @@
   "subtopic": "Assamese literature",
   "flags": [],
   "images": [],
-  "in_site": true
+  "in_site": true,
+  "checked": true,
+  "needs_review": false
  },
  {
   "id": "ADRE-2024-G3-P4-Degree-Q024",
@@ -710,7 +796,9 @@
   "subtopic": "Sentence arrangement",
   "flags": [],
   "images": [],
-  "in_site": true
+  "in_site": true,
+  "checked": true,
+  "needs_review": false
  },
  {
   "id": "ADRE-2024-G3-P4-Degree-Q025",
@@ -739,7 +827,9 @@
   "subtopic": "National dress",
   "flags": [],
   "images": [],
-  "in_site": true
+  "in_site": true,
+  "checked": true,
+  "needs_review": false
  },
  {
   "id": "ADRE-2024-G3-P4-Degree-Q026",
@@ -768,7 +858,9 @@
   "subtopic": "Minerals",
   "flags": [],
   "images": [],
-  "in_site": true
+  "in_site": true,
+  "checked": true,
+  "needs_review": false
  },
  {
   "id": "ADRE-2024-G3-P4-Degree-Q027",
@@ -797,7 +889,9 @@
   "subtopic": "Earth facts",
   "flags": [],
   "images": [],
-  "in_site": true
+  "in_site": true,
+  "checked": true,
+  "needs_review": false
  },
  {
   "id": "ADRE-2024-G3-P4-Degree-Q028",
@@ -826,7 +920,9 @@
   "subtopic": "Kashmir rulers",
   "flags": [],
   "images": [],
-  "in_site": true
+  "in_site": true,
+  "checked": true,
+  "needs_review": false
  },
  {
   "id": "ADRE-2024-G3-P4-Degree-Q029",
@@ -855,7 +951,9 @@
   "subtopic": "Pattern matching",
   "flags": [],
   "images": [],
-  "in_site": true
+  "in_site": true,
+  "checked": true,
+  "needs_review": false
  },
  {
   "id": "ADRE-2024-G3-P4-Degree-Q030",
@@ -884,7 +982,9 @@
   "subtopic": "Jnanpith Award",
   "flags": [],
   "images": [],
-  "in_site": true
+  "in_site": true,
+  "checked": true,
+  "needs_review": false
  },
  {
   "id": "ADRE-2024-G3-P4-Degree-Q031",
@@ -915,7 +1015,21 @@
    "reocr"
   ],
   "images": [],
-  "in_site": true
+  "in_site": true,
+  "checked": true,
+  "needs_review": true,
+  "visual_in": [
+   "question",
+   "options"
+  ],
+  "visual_types": [
+   "drawing",
+   "math",
+   "option_images",
+   "table_layout"
+  ],
+  "classification_needs_review": true,
+  "classification_note": "The extracted question needs review; verify its classification against the image."
  },
  {
   "id": "ADRE-2024-G3-P4-Degree-Q032",
@@ -944,7 +1058,9 @@
   "subtopic": "Assamese cinema",
   "flags": [],
   "images": [],
-  "in_site": true
+  "in_site": true,
+  "checked": true,
+  "needs_review": false
  },
  {
   "id": "ADRE-2024-G3-P4-Degree-Q033",
@@ -975,7 +1091,9 @@
    "math"
   ],
   "images": [],
-  "in_site": true
+  "in_site": true,
+  "checked": true,
+  "needs_review": false
  },
  {
   "id": "ADRE-2024-G3-P4-Degree-Q034",
@@ -1004,7 +1122,9 @@
   "subtopic": "River landforms",
   "flags": [],
   "images": [],
-  "in_site": true
+  "in_site": true,
+  "checked": true,
+  "needs_review": false
  },
  {
   "id": "ADRE-2024-G3-P4-Degree-Q035",
@@ -1033,7 +1153,9 @@
   "subtopic": "Cones",
   "flags": [],
   "images": [],
-  "in_site": true
+  "in_site": true,
+  "checked": true,
+  "needs_review": false
  },
  {
   "id": "ADRE-2024-G3-P4-Degree-Q036",
@@ -1062,7 +1184,9 @@
   "subtopic": "Stock exchanges",
   "flags": [],
   "images": [],
-  "in_site": true
+  "in_site": true,
+  "checked": true,
+  "needs_review": false
  },
  {
   "id": "ADRE-2024-G3-P4-Degree-Q037",
@@ -1093,7 +1217,18 @@
    "reocr"
   ],
   "images": [],
-  "in_site": true
+  "in_site": true,
+  "checked": true,
+  "needs_review": true,
+  "visual_in": [
+   "question"
+  ],
+  "visual_types": [
+   "drawing",
+   "math"
+  ],
+  "classification_needs_review": true,
+  "classification_note": "The extracted question needs review; verify its classification against the image."
  },
  {
   "id": "ADRE-2024-G3-P4-Degree-Q038",
@@ -1124,7 +1259,19 @@
    "reocr"
   ],
   "images": [],
-  "in_site": true
+  "in_site": true,
+  "checked": true,
+  "needs_review": true,
+  "visual_in": [
+   "question"
+  ],
+  "visual_types": [
+   "drawing",
+   "math",
+   "table_layout"
+  ],
+  "classification_needs_review": true,
+  "classification_note": "The extracted question needs review; verify its classification against the image."
  },
  {
   "id": "ADRE-2024-G3-P4-Degree-Q039",
@@ -1155,7 +1302,19 @@
    "reocr"
   ],
   "images": [],
-  "in_site": true
+  "in_site": true,
+  "checked": true,
+  "needs_review": true,
+  "visual_in": [
+   "question"
+  ],
+  "visual_types": [
+   "drawing",
+   "math",
+   "table_layout"
+  ],
+  "classification_needs_review": true,
+  "classification_note": "The extracted question needs review; verify its classification against the image."
  },
  {
   "id": "ADRE-2024-G3-P4-Degree-Q040",
@@ -1189,7 +1348,18 @@
   "images": [
    "images/ADRE-2024-G3-P4-Degree/q040.webp"
   ],
-  "in_site": true
+  "in_site": true,
+  "checked": true,
+  "needs_review": true,
+  "visual_in": [
+   "question"
+  ],
+  "visual_types": [
+   "drawing",
+   "text_mentions_visual"
+  ],
+  "classification_needs_review": true,
+  "classification_note": "The extracted question needs review; verify its classification against the image."
  },
  {
   "id": "ADRE-2024-G3-P4-Degree-Q041",
@@ -1220,7 +1390,18 @@
    "reocr"
   ],
   "images": [],
-  "in_site": true
+  "in_site": true,
+  "checked": true,
+  "needs_review": true,
+  "visual_in": [
+   "question"
+  ],
+  "visual_types": [
+   "drawing",
+   "math"
+  ],
+  "classification_needs_review": true,
+  "classification_note": "The extracted question needs review; verify its classification against the image."
  },
  {
   "id": "ADRE-2024-G3-P4-Degree-Q042",
@@ -1249,7 +1430,9 @@
   "subtopic": "Hockey",
   "flags": [],
   "images": [],
-  "in_site": true
+  "in_site": true,
+  "checked": true,
+  "needs_review": false
  },
  {
   "id": "ADRE-2024-G3-P4-Degree-Q043",
@@ -1280,7 +1463,9 @@
    "symbols"
   ],
   "images": [],
-  "in_site": true
+  "in_site": true,
+  "checked": true,
+  "needs_review": false
  },
  {
   "id": "ADRE-2024-G3-P4-Degree-Q044",
@@ -1309,7 +1494,9 @@
   "subtopic": "Circles",
   "flags": [],
   "images": [],
-  "in_site": true
+  "in_site": true,
+  "checked": true,
+  "needs_review": false
  },
  {
   "id": "ADRE-2024-G3-P4-Degree-Q045",
@@ -1338,7 +1525,9 @@
   "subtopic": "Andaman and Nicobar",
   "flags": [],
   "images": [],
-  "in_site": true
+  "in_site": true,
+  "checked": true,
+  "needs_review": false
  },
  {
   "id": "ADRE-2024-G3-P4-Degree-Q046",
@@ -1367,7 +1556,9 @@
   "subtopic": "Folk dances of India",
   "flags": [],
   "images": [],
-  "in_site": true
+  "in_site": true,
+  "checked": true,
+  "needs_review": false
  },
  {
   "id": "ADRE-2024-G3-P4-Degree-Q047",
@@ -1396,7 +1587,9 @@
   "subtopic": "Circles",
   "flags": [],
   "images": [],
-  "in_site": true
+  "in_site": true,
+  "checked": true,
+  "needs_review": false
  },
  {
   "id": "ADRE-2024-G3-P4-Degree-Q048",
@@ -1425,7 +1618,9 @@
   "subtopic": "Assamese literature",
   "flags": [],
   "images": [],
-  "in_site": true
+  "in_site": true,
+  "checked": true,
+  "needs_review": false
  },
  {
   "id": "ADRE-2024-G3-P4-Degree-Q049",
@@ -1456,7 +1651,18 @@
    "reocr"
   ],
   "images": [],
-  "in_site": true
+  "in_site": true,
+  "checked": true,
+  "needs_review": true,
+  "visual_in": [
+   "question"
+  ],
+  "visual_types": [
+   "drawing",
+   "math"
+  ],
+  "classification_needs_review": true,
+  "classification_note": "The extracted question needs review; verify its classification against the image."
  },
  {
   "id": "ADRE-2024-G3-P4-Degree-Q050",
@@ -1485,7 +1691,9 @@
   "subtopic": "Odd one out",
   "flags": [],
   "images": [],
-  "in_site": true
+  "in_site": true,
+  "checked": true,
+  "needs_review": false
  },
  {
   "id": "ADRE-2024-G3-P4-Degree-Q051",
@@ -1514,7 +1722,9 @@
   "subtopic": "LCM and HCF",
   "flags": [],
   "images": [],
-  "in_site": true
+  "in_site": true,
+  "checked": true,
+  "needs_review": false
  },
  {
   "id": "ADRE-2024-G3-P4-Degree-Q052",
@@ -1545,7 +1755,9 @@
    "symbols"
   ],
   "images": [],
-  "in_site": true
+  "in_site": true,
+  "checked": true,
+  "needs_review": false
  },
  {
   "id": "ADRE-2024-G3-P4-Degree-Q053",
@@ -1574,7 +1786,9 @@
   "subtopic": "Assamese cinema",
   "flags": [],
   "images": [],
-  "in_site": true
+  "in_site": true,
+  "checked": true,
+  "needs_review": false
  },
  {
   "id": "ADRE-2024-G3-P4-Degree-Q054",
@@ -1605,7 +1819,18 @@
    "reocr"
   ],
   "images": [],
-  "in_site": true
+  "in_site": true,
+  "checked": true,
+  "needs_review": true,
+  "visual_in": [
+   "question"
+  ],
+  "visual_types": [
+   "drawing",
+   "math"
+  ],
+  "classification_needs_review": true,
+  "classification_note": "The extracted question needs review; verify its classification against the image."
  },
  {
   "id": "ADRE-2024-G3-P4-Degree-Q055",
@@ -1634,7 +1859,9 @@
   "subtopic": "Countries and states",
   "flags": [],
   "images": [],
-  "in_site": true
+  "in_site": true,
+  "checked": true,
+  "needs_review": false
  },
  {
   "id": "ADRE-2024-G3-P4-Degree-Q056",
@@ -1663,7 +1890,9 @@
   "subtopic": "Degrees of comparison",
   "flags": [],
   "images": [],
-  "in_site": true
+  "in_site": true,
+  "checked": true,
+  "needs_review": false
  },
  {
   "id": "ADRE-2024-G3-P4-Degree-Q057",
@@ -1692,7 +1921,9 @@
   "subtopic": "Deserts",
   "flags": [],
   "images": [],
-  "in_site": true
+  "in_site": true,
+  "checked": true,
+  "needs_review": false
  },
  {
   "id": "ADRE-2024-G3-P4-Degree-Q058",
@@ -1721,7 +1952,9 @@
   "subtopic": "Compound growth",
   "flags": [],
   "images": [],
-  "in_site": true
+  "in_site": true,
+  "checked": true,
+  "needs_review": false
  },
  {
   "id": "ADRE-2024-G3-P4-Degree-Q059",
@@ -1750,7 +1983,9 @@
   "subtopic": "Athletics",
   "flags": [],
   "images": [],
-  "in_site": true
+  "in_site": true,
+  "checked": true,
+  "needs_review": false
  },
  {
   "id": "ADRE-2024-G3-P4-Degree-Q060",
@@ -1781,7 +2016,18 @@
    "reocr"
   ],
   "images": [],
-  "in_site": true
+  "in_site": true,
+  "checked": true,
+  "needs_review": true,
+  "visual_in": [
+   "question"
+  ],
+  "visual_types": [
+   "drawing",
+   "math"
+  ],
+  "classification_needs_review": true,
+  "classification_note": "The extracted question needs review; verify its classification against the image."
  },
  {
   "id": "ADRE-2024-G3-P4-Degree-Q061",
@@ -1810,7 +2056,9 @@
   "subtopic": "Binary numbers",
   "flags": [],
   "images": [],
-  "in_site": true
+  "in_site": true,
+  "checked": true,
+  "needs_review": false
  },
  {
   "id": "ADRE-2024-G3-P4-Degree-Q062",
@@ -1844,7 +2092,18 @@
   "images": [
    "images/ADRE-2024-G3-P4-Degree/q062.webp"
   ],
-  "in_site": true
+  "in_site": true,
+  "checked": true,
+  "needs_review": true,
+  "visual_in": [
+   "question"
+  ],
+  "visual_types": [
+   "drawing",
+   "text_mentions_visual"
+  ],
+  "classification_needs_review": true,
+  "classification_note": "The extracted question needs review; verify its classification against the image."
  },
  {
   "id": "ADRE-2024-G3-P4-Degree-Q063",
@@ -1873,7 +2132,9 @@
   "subtopic": "Religious places of Assam",
   "flags": [],
   "images": [],
-  "in_site": true
+  "in_site": true,
+  "checked": true,
+  "needs_review": false
  },
  {
   "id": "ADRE-2024-G3-P4-Degree-Q064",
@@ -1902,7 +2163,9 @@
   "subtopic": "Nouns",
   "flags": [],
   "images": [],
-  "in_site": true
+  "in_site": true,
+  "checked": true,
+  "needs_review": false
  },
  {
   "id": "ADRE-2024-G3-P4-Degree-Q065",
@@ -1931,7 +2194,9 @@
   "subtopic": "Sanskrit epics",
   "flags": [],
   "images": [],
-  "in_site": true
+  "in_site": true,
+  "checked": true,
+  "needs_review": false
  },
  {
   "id": "ADRE-2024-G3-P4-Degree-Q066",
@@ -1960,7 +2225,9 @@
   "subtopic": "Bio-refinery",
   "flags": [],
   "images": [],
-  "in_site": true
+  "in_site": true,
+  "checked": true,
+  "needs_review": false
  },
  {
   "id": "ADRE-2024-G3-P4-Degree-Q067",
@@ -1989,7 +2256,9 @@
   "subtopic": "Remainders",
   "flags": [],
   "images": [],
-  "in_site": true
+  "in_site": true,
+  "checked": true,
+  "needs_review": false
  },
  {
   "id": "ADRE-2024-G3-P4-Degree-Q068",
@@ -2018,7 +2287,9 @@
   "subtopic": "Assamese jewellery",
   "flags": [],
   "images": [],
-  "in_site": true
+  "in_site": true,
+  "checked": true,
+  "needs_review": false
  },
  {
   "id": "ADRE-2024-G3-P4-Degree-Q069",
@@ -2047,7 +2318,9 @@
   "subtopic": "Impeachment",
   "flags": [],
   "images": [],
-  "in_site": true
+  "in_site": true,
+  "checked": true,
+  "needs_review": false
  },
  {
   "id": "ADRE-2024-G3-P4-Degree-Q070",
@@ -2076,7 +2349,9 @@
   "subtopic": "Triangles",
   "flags": [],
   "images": [],
-  "in_site": true
+  "in_site": true,
+  "checked": true,
+  "needs_review": false
  },
  {
   "id": "ADRE-2024-G3-P4-Degree-Q071",
@@ -2105,7 +2380,9 @@
   "subtopic": "Companies",
   "flags": [],
   "images": [],
-  "in_site": true
+  "in_site": true,
+  "checked": true,
+  "needs_review": false
  },
  {
   "id": "ADRE-2024-G3-P4-Degree-Q072",
@@ -2134,7 +2411,9 @@
   "subtopic": "Factorials",
   "flags": [],
   "images": [],
-  "in_site": true
+  "in_site": true,
+  "checked": true,
+  "needs_review": false
  },
  {
   "id": "ADRE-2024-G3-P4-Degree-Q073",
@@ -2163,7 +2442,9 @@
   "subtopic": "Straits and canals",
   "flags": [],
   "images": [],
-  "in_site": true
+  "in_site": true,
+  "checked": true,
+  "needs_review": false
  },
  {
   "id": "ADRE-2024-G3-P4-Degree-Q074",
@@ -2192,7 +2473,9 @@
   "subtopic": "Digestive system",
   "flags": [],
   "images": [],
-  "in_site": true
+  "in_site": true,
+  "checked": true,
+  "needs_review": false
  },
  {
   "id": "ADRE-2024-G3-P4-Degree-Q075",
@@ -2221,7 +2504,9 @@
   "subtopic": "Seas",
   "flags": [],
   "images": [],
-  "in_site": true
+  "in_site": true,
+  "checked": true,
+  "needs_review": false
  },
  {
   "id": "ADRE-2024-G3-P4-Degree-Q076",
@@ -2250,7 +2535,9 @@
   "subtopic": "Coding-decoding",
   "flags": [],
   "images": [],
-  "in_site": true
+  "in_site": true,
+  "checked": true,
+  "needs_review": false
  },
  {
   "id": "ADRE-2024-G3-P4-Degree-Q077",
@@ -2279,7 +2566,9 @@
   "subtopic": "Collective nouns",
   "flags": [],
   "images": [],
-  "in_site": true
+  "in_site": true,
+  "checked": true,
+  "needs_review": false
  },
  {
   "id": "ADRE-2024-G3-P4-Degree-Q078",
@@ -2308,7 +2597,9 @@
   "subtopic": "Pipes and cisterns",
   "flags": [],
   "images": [],
-  "in_site": true
+  "in_site": true,
+  "checked": true,
+  "needs_review": false
  },
  {
   "id": "ADRE-2024-G3-P4-Degree-Q079",
@@ -2337,7 +2628,9 @@
   "subtopic": "Blood relations",
   "flags": [],
   "images": [],
-  "in_site": true
+  "in_site": true,
+  "checked": true,
+  "needs_review": false
  },
  {
   "id": "ADRE-2024-G3-P4-Degree-Q080",
@@ -2368,7 +2661,18 @@
    "reocr"
   ],
   "images": [],
-  "in_site": true
+  "in_site": true,
+  "checked": true,
+  "needs_review": true,
+  "visual_in": [
+   "question"
+  ],
+  "visual_types": [
+   "drawing",
+   "math"
+  ],
+  "classification_needs_review": true,
+  "classification_note": "The extracted question needs review; verify its classification against the image."
  },
  {
   "id": "ADRE-2024-G3-P4-Degree-Q081",
@@ -2397,7 +2701,9 @@
   "subtopic": "Sportspersons",
   "flags": [],
   "images": [],
-  "in_site": true
+  "in_site": true,
+  "checked": true,
+  "needs_review": false
  },
  {
   "id": "ADRE-2024-G3-P4-Degree-Q082",
@@ -2426,7 +2732,9 @@
   "subtopic": "Distribution problems",
   "flags": [],
   "images": [],
-  "in_site": true
+  "in_site": true,
+  "checked": true,
+  "needs_review": false
  },
  {
   "id": "ADRE-2024-G3-P4-Degree-Q083",
@@ -2455,7 +2763,9 @@
   "subtopic": "Spelling",
   "flags": [],
   "images": [],
-  "in_site": true
+  "in_site": true,
+  "checked": true,
+  "needs_review": false
  },
  {
   "id": "ADRE-2024-G3-P4-Degree-Q084",
@@ -2484,7 +2794,9 @@
   "subtopic": "Wars of the Roses",
   "flags": [],
   "images": [],
-  "in_site": true
+  "in_site": true,
+  "checked": true,
+  "needs_review": false
  },
  {
   "id": "ADRE-2024-G3-P4-Degree-Q085",
@@ -2513,7 +2825,9 @@
   "subtopic": "States and borders",
   "flags": [],
   "images": [],
-  "in_site": true
+  "in_site": true,
+  "checked": true,
+  "needs_review": false
  },
  {
   "id": "ADRE-2024-G3-P4-Degree-Q086",
@@ -2542,7 +2856,9 @@
   "subtopic": "Martial arts",
   "flags": [],
   "images": [],
-  "in_site": true
+  "in_site": true,
+  "checked": true,
+  "needs_review": false
  },
  {
   "id": "ADRE-2024-G3-P4-Degree-Q087",
@@ -2571,7 +2887,9 @@
   "subtopic": "Levers",
   "flags": [],
   "images": [],
-  "in_site": true
+  "in_site": true,
+  "checked": true,
+  "needs_review": false
  },
  {
   "id": "ADRE-2024-G3-P4-Degree-Q088",
@@ -2600,7 +2918,9 @@
   "subtopic": "World leaders",
   "flags": [],
   "images": [],
-  "in_site": true
+  "in_site": true,
+  "checked": true,
+  "needs_review": false
  },
  {
   "id": "ADRE-2024-G3-P4-Degree-Q089",
@@ -2629,7 +2949,9 @@
   "subtopic": "Temples of India",
   "flags": [],
   "images": [],
-  "in_site": true
+  "in_site": true,
+  "checked": true,
+  "needs_review": false
  },
  {
   "id": "ADRE-2024-G3-P4-Degree-Q090",
@@ -2658,7 +2980,9 @@
   "subtopic": "Olympics",
   "flags": [],
   "images": [],
-  "in_site": true
+  "in_site": true,
+  "checked": true,
+  "needs_review": false
  },
  {
   "id": "ADRE-2024-G3-P4-Degree-Q091",
@@ -2687,7 +3011,9 @@
   "subtopic": "Maurya Empire",
   "flags": [],
   "images": [],
-  "in_site": true
+  "in_site": true,
+  "checked": true,
+  "needs_review": false
  },
  {
   "id": "ADRE-2024-G3-P4-Degree-Q092",
@@ -2716,7 +3042,9 @@
   "subtopic": "Seas",
   "flags": [],
   "images": [],
-  "in_site": true
+  "in_site": true,
+  "checked": true,
+  "needs_review": false
  },
  {
   "id": "ADRE-2024-G3-P4-Degree-Q093",
@@ -2745,7 +3073,15 @@
   "subtopic": "Number arrangement",
   "flags": [],
   "images": [],
-  "in_site": true
+  "in_site": true,
+  "checked": true,
+  "needs_review": false,
+  "visual_in": [
+   "question"
+  ],
+  "visual_types": [
+   "table_layout"
+  ]
  },
  {
   "id": "ADRE-2024-G3-P4-Degree-Q094",
@@ -2774,7 +3110,9 @@
   "subtopic": "Assam folk heroes",
   "flags": [],
   "images": [],
-  "in_site": true
+  "in_site": true,
+  "checked": true,
+  "needs_review": false
  },
  {
   "id": "ADRE-2024-G3-P4-Degree-Q095",
@@ -2803,7 +3141,9 @@
   "subtopic": "Tennis",
   "flags": [],
   "images": [],
-  "in_site": true
+  "in_site": true,
+  "checked": true,
+  "needs_review": false
  },
  {
   "id": "ADRE-2024-G3-P4-Degree-Q096",
@@ -2832,7 +3172,9 @@
   "subtopic": "Musical instruments of Assam",
   "flags": [],
   "images": [],
-  "in_site": true
+  "in_site": true,
+  "checked": true,
+  "needs_review": false
  },
  {
   "id": "ADRE-2024-G3-P4-Degree-Q097",
@@ -2861,7 +3203,9 @@
   "subtopic": "Cube and dice",
   "flags": [],
   "images": [],
-  "in_site": true
+  "in_site": true,
+  "checked": true,
+  "needs_review": false
  },
  {
   "id": "ADRE-2024-G3-P4-Degree-Q098",
@@ -2890,7 +3234,9 @@
   "subtopic": "Verbs",
   "flags": [],
   "images": [],
-  "in_site": true
+  "in_site": true,
+  "checked": true,
+  "needs_review": false
  },
  {
   "id": "ADRE-2024-G3-P4-Degree-Q099",
@@ -2919,7 +3265,9 @@
   "subtopic": "Taxation",
   "flags": [],
   "images": [],
-  "in_site": true
+  "in_site": true,
+  "checked": true,
+  "needs_review": false
  },
  {
   "id": "ADRE-2024-G3-P4-Degree-Q100",
@@ -2948,7 +3296,9 @@
   "subtopic": "Synonyms",
   "flags": [],
   "images": [],
-  "in_site": true
+  "in_site": true,
+  "checked": true,
+  "needs_review": false
  },
  {
   "id": "ADRE-2024-G3-P4-Degree-Q101",
@@ -2977,7 +3327,9 @@
   "subtopic": "English novels",
   "flags": [],
   "images": [],
-  "in_site": true
+  "in_site": true,
+  "checked": true,
+  "needs_review": false
  },
  {
   "id": "ADRE-2024-G3-P4-Degree-Q102",
@@ -3008,7 +3360,18 @@
    "reocr"
   ],
   "images": [],
-  "in_site": true
+  "in_site": true,
+  "checked": true,
+  "needs_review": true,
+  "visual_in": [
+   "question"
+  ],
+  "visual_types": [
+   "drawing",
+   "math"
+  ],
+  "classification_needs_review": true,
+  "classification_note": "The extracted question needs review; verify its classification against the image."
  },
  {
   "id": "ADRE-2024-G3-P4-Degree-Q103",
@@ -3040,7 +3403,9 @@
    "math"
   ],
   "images": [],
-  "in_site": true
+  "in_site": true,
+  "checked": true,
+  "needs_review": false
  },
  {
   "id": "ADRE-2024-G3-P4-Degree-Q104",
@@ -3069,7 +3434,9 @@
   "subtopic": "Odd one out",
   "flags": [],
   "images": [],
-  "in_site": true
+  "in_site": true,
+  "checked": true,
+  "needs_review": false
  },
  {
   "id": "ADRE-2024-G3-P4-Degree-Q105",
@@ -3098,7 +3465,9 @@
   "subtopic": "Averages",
   "flags": [],
   "images": [],
-  "in_site": true
+  "in_site": true,
+  "checked": true,
+  "needs_review": false
  },
  {
   "id": "ADRE-2024-G3-P4-Degree-Q106",
@@ -3127,7 +3496,9 @@
   "subtopic": "Glaciers",
   "flags": [],
   "images": [],
-  "in_site": true
+  "in_site": true,
+  "checked": true,
+  "needs_review": false
  },
  {
   "id": "ADRE-2024-G3-P4-Degree-Q107",
@@ -3156,7 +3527,9 @@
   "subtopic": "Mountain ranges",
   "flags": [],
   "images": [],
-  "in_site": true
+  "in_site": true,
+  "checked": true,
+  "needs_review": false
  },
  {
   "id": "ADRE-2024-G3-P4-Degree-Q108",
@@ -3187,7 +3560,19 @@
    "reocr"
   ],
   "images": [],
-  "in_site": true
+  "in_site": true,
+  "checked": true,
+  "needs_review": true,
+  "visual_in": [
+   "question"
+  ],
+  "visual_types": [
+   "drawing",
+   "math",
+   "table_layout"
+  ],
+  "classification_needs_review": true,
+  "classification_note": "The extracted question needs review; verify its classification against the image."
  },
  {
   "id": "ADRE-2024-G3-P4-Degree-Q109",
@@ -3216,7 +3601,9 @@
   "subtopic": "Popular culture",
   "flags": [],
   "images": [],
-  "in_site": true
+  "in_site": true,
+  "checked": true,
+  "needs_review": false
  },
  {
   "id": "ADRE-2024-G3-P4-Degree-Q110",
@@ -3245,7 +3632,9 @@
   "subtopic": "Sportspersons of Assam",
   "flags": [],
   "images": [],
-  "in_site": true
+  "in_site": true,
+  "checked": true,
+  "needs_review": false
  },
  {
   "id": "ADRE-2024-G3-P4-Degree-Q111",
@@ -3274,7 +3663,9 @@
   "subtopic": "Simple interest",
   "flags": [],
   "images": [],
-  "in_site": true
+  "in_site": true,
+  "checked": true,
+  "needs_review": false
  },
  {
   "id": "ADRE-2024-G3-P4-Degree-Q112",
@@ -3309,7 +3700,20 @@
   "images": [
    "images/ADRE-2024-G3-P4-Degree/q112.webp"
   ],
-  "in_site": true
+  "in_site": true,
+  "checked": true,
+  "needs_review": true,
+  "visual_in": [
+   "question",
+   "options"
+  ],
+  "visual_types": [
+   "drawing",
+   "option_images",
+   "text_mentions_visual"
+  ],
+  "classification_needs_review": true,
+  "classification_note": "The extracted question needs review; verify its classification against the image."
  },
  {
   "id": "ADRE-2024-G3-P4-Degree-Q113",
@@ -3338,7 +3742,9 @@
   "subtopic": "Music awards",
   "flags": [],
   "images": [],
-  "in_site": true
+  "in_site": true,
+  "checked": true,
+  "needs_review": false
  },
  {
   "id": "ADRE-2024-G3-P4-Degree-Q114",
@@ -3367,7 +3773,9 @@
   "subtopic": "Profit and loss",
   "flags": [],
   "images": [],
-  "in_site": true
+  "in_site": true,
+  "checked": true,
+  "needs_review": false
  },
  {
   "id": "ADRE-2024-G3-P4-Degree-Q115",
@@ -3396,7 +3804,9 @@
   "subtopic": "Form of government",
   "flags": [],
   "images": [],
-  "in_site": true
+  "in_site": true,
+  "checked": true,
+  "needs_review": false
  },
  {
   "id": "ADRE-2024-G3-P4-Degree-Q116",
@@ -3427,7 +3837,19 @@
    "reocr"
   ],
   "images": [],
-  "in_site": true
+  "in_site": true,
+  "checked": true,
+  "needs_review": true,
+  "visual_in": [
+   "question"
+  ],
+  "visual_types": [
+   "drawing",
+   "math",
+   "table_layout"
+  ],
+  "classification_needs_review": true,
+  "classification_note": "The extracted question needs review; verify its classification against the image."
  },
  {
   "id": "ADRE-2024-G3-P4-Degree-Q117",
@@ -3456,7 +3878,9 @@
   "subtopic": "Cricket",
   "flags": [],
   "images": [],
-  "in_site": true
+  "in_site": true,
+  "checked": true,
+  "needs_review": false
  },
  {
   "id": "ADRE-2024-G3-P4-Degree-Q118",
@@ -3485,7 +3909,9 @@
   "subtopic": "Explorers",
   "flags": [],
   "images": [],
-  "in_site": true
+  "in_site": true,
+  "checked": true,
+  "needs_review": false
  },
  {
   "id": "ADRE-2024-G3-P4-Degree-Q119",
@@ -3514,7 +3940,9 @@
   "subtopic": "Football",
   "flags": [],
   "images": [],
-  "in_site": true
+  "in_site": true,
+  "checked": true,
+  "needs_review": false
  },
  {
   "id": "ADRE-2024-G3-P4-Degree-Q120",
@@ -3549,7 +3977,17 @@
   "images": [
    "images/ADRE-2024-G3-P4-Degree/q120.webp"
   ],
-  "in_site": true
+  "in_site": true,
+  "checked": true,
+  "needs_review": false,
+  "visual_in": [
+   "question",
+   "options"
+  ],
+  "visual_types": [
+   "drawing",
+   "option_images"
+  ]
  },
  {
   "id": "ADRE-2024-G3-P4-Degree-Q121",
@@ -3578,7 +4016,9 @@
   "subtopic": "Assam state awards",
   "flags": [],
   "images": [],
-  "in_site": true
+  "in_site": true,
+  "checked": true,
+  "needs_review": false
  },
  {
   "id": "ADRE-2024-G3-P4-Degree-Q122",
@@ -3609,7 +4049,17 @@
    "needs_review"
   ],
   "images": [],
-  "in_site": true
+  "in_site": true,
+  "checked": true,
+  "needs_review": true,
+  "visual_in": [
+   "question"
+  ],
+  "visual_types": [
+   "text_mentions_visual"
+  ],
+  "classification_needs_review": true,
+  "classification_note": "The extracted question needs review; verify its classification against the image."
  },
  {
   "id": "ADRE-2024-G3-P4-Degree-Q123",
@@ -3638,7 +4088,9 @@
   "subtopic": "Cricket",
   "flags": [],
   "images": [],
-  "in_site": true
+  "in_site": true,
+  "checked": true,
+  "needs_review": false
  },
  {
   "id": "ADRE-2024-G3-P4-Degree-Q124",
@@ -3667,7 +4119,9 @@
   "subtopic": "Assamese cinema",
   "flags": [],
   "images": [],
-  "in_site": true
+  "in_site": true,
+  "checked": true,
+  "needs_review": false
  },
  {
   "id": "ADRE-2024-G3-P4-Degree-Q125",
@@ -3696,7 +4150,9 @@
   "subtopic": "Cricket",
   "flags": [],
   "images": [],
-  "in_site": true
+  "in_site": true,
+  "checked": true,
+  "needs_review": false
  },
  {
   "id": "ADRE-2024-G3-P4-Degree-Q126",
@@ -3725,7 +4181,9 @@
   "subtopic": "Active and passive voice",
   "flags": [],
   "images": [],
-  "in_site": true
+  "in_site": true,
+  "checked": true,
+  "needs_review": false
  },
  {
   "id": "ADRE-2024-G3-P4-Degree-Q127",
@@ -3754,7 +4212,9 @@
   "subtopic": "Active and passive voice",
   "flags": [],
   "images": [],
-  "in_site": true
+  "in_site": true,
+  "checked": true,
+  "needs_review": false
  },
  {
   "id": "ADRE-2024-G3-P4-Degree-Q128",
@@ -3783,7 +4243,9 @@
   "subtopic": "Synonyms",
   "flags": [],
   "images": [],
-  "in_site": true
+  "in_site": true,
+  "checked": true,
+  "needs_review": false
  },
  {
   "id": "ADRE-2024-G3-P4-Degree-Q129",
@@ -3812,7 +4274,9 @@
   "subtopic": "Synonyms",
   "flags": [],
   "images": [],
-  "in_site": true
+  "in_site": true,
+  "checked": true,
+  "needs_review": false
  },
  {
   "id": "ADRE-2024-G3-P4-Degree-Q130",
@@ -3841,7 +4305,9 @@
   "subtopic": "Synonyms",
   "flags": [],
   "images": [],
-  "in_site": true
+  "in_site": true,
+  "checked": true,
+  "needs_review": false
  },
  {
   "id": "ADRE-2024-G3-P4-Degree-Q131",
@@ -3870,7 +4336,9 @@
   "subtopic": "Sentence meaning",
   "flags": [],
   "images": [],
-  "in_site": true
+  "in_site": true,
+  "checked": true,
+  "needs_review": false
  },
  {
   "id": "ADRE-2024-G3-P4-Degree-Q132",
@@ -3899,7 +4367,9 @@
   "subtopic": "Tenses",
   "flags": [],
   "images": [],
-  "in_site": true
+  "in_site": true,
+  "checked": true,
+  "needs_review": false
  },
  {
   "id": "ADRE-2024-G3-P4-Degree-Q133",
@@ -3928,7 +4398,9 @@
   "subtopic": "Passage on Okapi",
   "flags": [],
   "images": [],
-  "in_site": true
+  "in_site": true,
+  "checked": true,
+  "needs_review": false
  },
  {
   "id": "ADRE-2024-G3-P4-Degree-Q134",
@@ -3957,7 +4429,9 @@
   "subtopic": "Passage on Okapi",
   "flags": [],
   "images": [],
-  "in_site": true
+  "in_site": true,
+  "checked": true,
+  "needs_review": false
  },
  {
   "id": "ADRE-2024-G3-P4-Degree-Q135",
@@ -3988,7 +4462,9 @@
    "layout"
   ],
   "images": [],
-  "in_site": true
+  "in_site": true,
+  "checked": true,
+  "needs_review": false
  },
  {
   "id": "ADRE-2024-G3-P4-Degree-Q136",
@@ -4017,7 +4493,9 @@
   "subtopic": "Passage on Okapi",
   "flags": [],
   "images": [],
-  "in_site": true
+  "in_site": true,
+  "checked": true,
+  "needs_review": false
  },
  {
   "id": "ADRE-2024-G3-P4-Degree-Q137",
@@ -4046,7 +4524,9 @@
   "subtopic": "Context-based word meaning",
   "flags": [],
   "images": [],
-  "in_site": true
+  "in_site": true,
+  "checked": true,
+  "needs_review": false
  },
  {
   "id": "ADRE-2024-G3-P4-Degree-Q138",
@@ -4075,7 +4555,9 @@
   "subtopic": "Context-based word meaning",
   "flags": [],
   "images": [],
-  "in_site": true
+  "in_site": true,
+  "checked": true,
+  "needs_review": false
  },
  {
   "id": "ADRE-2024-G3-P4-Degree-Q139",
@@ -4104,7 +4586,9 @@
   "subtopic": "Passage on bicycles",
   "flags": [],
   "images": [],
-  "in_site": true
+  "in_site": true,
+  "checked": true,
+  "needs_review": false
  },
  {
   "id": "ADRE-2024-G3-P4-Degree-Q140",
@@ -4135,7 +4619,9 @@
    "layout"
   ],
   "images": [],
-  "in_site": true
+  "in_site": true,
+  "checked": true,
+  "needs_review": false
  },
  {
   "id": "ADRE-2024-G3-P4-Degree-Q141",
@@ -4166,7 +4652,18 @@
    "reocr"
   ],
   "images": [],
-  "in_site": true
+  "in_site": true,
+  "checked": true,
+  "needs_review": true,
+  "visual_in": [
+   "question"
+  ],
+  "visual_types": [
+   "drawing",
+   "math"
+  ],
+  "classification_needs_review": true,
+  "classification_note": "The extracted question needs review; verify its classification against the image."
  },
  {
   "id": "ADRE-2024-G3-P4-Degree-Q142",
@@ -4195,7 +4692,9 @@
   "subtopic": "Passage on bicycles",
   "flags": [],
   "images": [],
-  "in_site": true
+  "in_site": true,
+  "checked": true,
+  "needs_review": false
  },
  {
   "id": "ADRE-2024-G3-P4-Degree-Q143",
@@ -4224,7 +4723,9 @@
   "subtopic": "Analogy",
   "flags": [],
   "images": [],
-  "in_site": true
+  "in_site": true,
+  "checked": true,
+  "needs_review": false
  },
  {
   "id": "ADRE-2024-G3-P4-Degree-Q144",
@@ -4253,7 +4754,9 @@
   "subtopic": "Prepositions",
   "flags": [],
   "images": [],
-  "in_site": true
+  "in_site": true,
+  "checked": true,
+  "needs_review": false
  },
  {
   "id": "ADRE-2024-G3-P4-Degree-Q145",
@@ -4282,7 +4785,9 @@
   "subtopic": "Fill in the blanks",
   "flags": [],
   "images": [],
-  "in_site": true
+  "in_site": true,
+  "checked": true,
+  "needs_review": false
  },
  {
   "id": "ADRE-2024-G3-P4-Degree-Q146",
@@ -4313,7 +4818,9 @@
    "layout"
   ],
   "images": [],
-  "in_site": true
+  "in_site": true,
+  "checked": true,
+  "needs_review": false
  },
  {
   "id": "ADRE-2024-G3-P4-Degree-Q147",
@@ -4342,7 +4849,9 @@
   "subtopic": "Prepositions",
   "flags": [],
   "images": [],
-  "in_site": true
+  "in_site": true,
+  "checked": true,
+  "needs_review": false
  },
  {
   "id": "ADRE-2024-G3-P4-Degree-Q148",
@@ -4373,7 +4882,9 @@
    "layout"
   ],
   "images": [],
-  "in_site": true
+  "in_site": true,
+  "checked": true,
+  "needs_review": false
  },
  {
   "id": "ADRE-2024-G3-P4-Degree-Q149",
@@ -4404,7 +4915,9 @@
    "layout"
   ],
   "images": [],
-  "in_site": true
+  "in_site": true,
+  "checked": true,
+  "needs_review": false
  },
  {
   "id": "ADRE-2024-G3-P4-Degree-Q150",
@@ -4435,6 +4948,8 @@
    "layout"
   ],
   "images": [],
-  "in_site": true
+  "in_site": true,
+  "checked": true,
+  "needs_review": false
  }
 ]

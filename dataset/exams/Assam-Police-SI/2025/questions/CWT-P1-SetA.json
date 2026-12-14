@@ -26,7 +26,9 @@
   "subtopic": "Assamese literature",
   "flags": [],
   "images": [],
-  "in_site": true
+  "in_site": true,
+  "checked": true,
+  "needs_review": false
  },
  {
   "id": "Assam-Police-SI-2025-CWT-P1-SetA-Q002",
@@ -55,7 +57,9 @@
   "subtopic": "Remote sensing",
   "flags": [],
   "images": [],
-  "in_site": true
+  "in_site": true,
+  "checked": true,
+  "needs_review": false
  },
  {
   "id": "Assam-Police-SI-2025-CWT-P1-SetA-Q003",
@@ -84,7 +88,9 @@
   "subtopic": "Assamese cinema",
   "flags": [],
   "images": [],
-  "in_site": true
+  "in_site": true,
+  "checked": true,
+  "needs_review": false
  },
  {
   "id": "Assam-Police-SI-2025-CWT-P1-SetA-Q004",
@@ -113,7 +119,9 @@
   "subtopic": "Noble gases",
   "flags": [],
   "images": [],
-  "in_site": true
+  "in_site": true,
+  "checked": true,
+  "needs_review": false
  },
  {
   "id": "Assam-Police-SI-2025-CWT-P1-SetA-Q005",
@@ -142,7 +150,9 @@
   "subtopic": "Election Commission",
   "flags": [],
   "images": [],
-  "in_site": true
+  "in_site": true,
+  "checked": true,
+  "needs_review": false
  },
  {
   "id": "Assam-Police-SI-2025-CWT-P1-SetA-Q006",
@@ -171,7 +181,9 @@
   "subtopic": "Indian Olympic Association",
   "flags": [],
   "images": [],
-  "in_site": true
+  "in_site": true,
+  "checked": true,
+  "needs_review": false
  },
  {
   "id": "Assam-Police-SI-2025-CWT-P1-SetA-Q007",
@@ -200,7 +212,9 @@
   "subtopic": "Uses of graphite",
   "flags": [],
   "images": [],
-  "in_site": true
+  "in_site": true,
+  "checked": true,
+  "needs_review": false
  },
  {
   "id": "Assam-Police-SI-2025-CWT-P1-SetA-Q008",
@@ -229,7 +243,9 @@
   "subtopic": "Digital payments",
   "flags": [],
   "images": [],
-  "in_site": true
+  "in_site": true,
+  "checked": true,
+  "needs_review": false
  },
  {
   "id": "Assam-Police-SI-2025-CWT-P1-SetA-Q009",
@@ -258,7 +274,9 @@
   "subtopic": "Ahom rulers",
   "flags": [],
   "images": [],
-  "in_site": true
+  "in_site": true,
+  "checked": true,
+  "needs_review": false
  },
  {
   "id": "Assam-Police-SI-2025-CWT-P1-SetA-Q010",
@@ -287,7 +305,9 @@
   "subtopic": "Olympics",
   "flags": [],
   "images": [],
-  "in_site": true
+  "in_site": true,
+  "checked": true,
+  "needs_review": false
  },
  {
   "id": "Assam-Police-SI-2025-CWT-P1-SetA-Q011",
@@ -316,7 +336,9 @@
   "subtopic": "Units of measurement",
   "flags": [],
   "images": [],
-  "in_site": true
+  "in_site": true,
+  "checked": true,
+  "needs_review": false
  },
  {
   "id": "Assam-Police-SI-2025-CWT-P1-SetA-Q012",
@@ -345,7 +367,9 @@
   "subtopic": "Rivers of Assam",
   "flags": [],
   "images": [],
-  "in_site": true
+  "in_site": true,
+  "checked": true,
+  "needs_review": false
  },
  {
   "id": "Assam-Police-SI-2025-CWT-P1-SetA-Q013",
@@ -376,7 +400,15 @@
    "reocr"
   ],
   "images": [],
-  "in_site": true
+  "in_site": true,
+  "checked": true,
+  "needs_review": false,
+  "visual_in": [
+   "question"
+  ],
+  "visual_types": [
+   "symbol_image"
+  ]
  },
  {
   "id": "Assam-Police-SI-2025-CWT-P1-SetA-Q014",
@@ -405,7 +437,9 @@
   "subtopic": "Environmental movements",
   "flags": [],
   "images": [],
-  "in_site": true
+  "in_site": true,
+  "checked": true,
+  "needs_review": false
  },
  {
   "id": "Assam-Police-SI-2025-CWT-P1-SetA-Q015",
@@ -434,7 +468,9 @@
   "subtopic": "Mobile theatre",
   "flags": [],
   "images": [],
-  "in_site": true
+  "in_site": true,
+  "checked": true,
+  "needs_review": false
  },
  {
   "id": "Assam-Police-SI-2025-CWT-P1-SetA-Q016",
@@ -463,7 +499,9 @@
   "subtopic": "Solar system",
   "flags": [],
   "images": [],
-  "in_site": true
+  "in_site": true,
+  "checked": true,
+  "needs_review": false
  },
  {
   "id": "Assam-Police-SI-2025-CWT-P1-SetA-Q017",
@@ -492,7 +530,9 @@
   "subtopic": "National Games",
   "flags": [],
   "images": [],
-  "in_site": true
+  "in_site": true,
+  "checked": true,
+  "needs_review": false
  },
  {
   "id": "Assam-Police-SI-2025-CWT-P1-SetA-Q018",
@@ -521,7 +561,9 @@
   "subtopic": "Sericulture",
   "flags": [],
   "images": [],
-  "in_site": true
+  "in_site": true,
+  "checked": true,
+  "needs_review": false
  },
  {
   "id": "Assam-Police-SI-2025-CWT-P1-SetA-Q019",
@@ -550,7 +592,9 @@
   "subtopic": "Lachit Borphukan",
   "flags": [],
   "images": [],
-  "in_site": true
+  "in_site": true,
+  "checked": true,
+  "needs_review": false
  },
  {
   "id": "Assam-Police-SI-2025-CWT-P1-SetA-Q020",
@@ -579,7 +623,9 @@
   "subtopic": "President and Parliament",
   "flags": [],
   "images": [],
-  "in_site": true
+  "in_site": true,
+  "checked": true,
+  "needs_review": false
  },
  {
   "id": "Assam-Police-SI-2025-CWT-P1-SetA-Q021",
@@ -608,7 +654,9 @@
   "subtopic": "Military training awards",
   "flags": [],
   "images": [],
-  "in_site": true
+  "in_site": true,
+  "checked": true,
+  "needs_review": false
  },
  {
   "id": "Assam-Police-SI-2025-CWT-P1-SetA-Q022",
@@ -637,7 +685,9 @@
   "subtopic": "Borders of Assam",
   "flags": [],
   "images": [],
-  "in_site": true
+  "in_site": true,
+  "checked": true,
+  "needs_review": false
  },
  {
   "id": "Assam-Police-SI-2025-CWT-P1-SetA-Q023",
@@ -666,7 +716,9 @@
   "subtopic": "Personalities of Assam",
   "flags": [],
   "images": [],
-  "in_site": true
+  "in_site": true,
+  "checked": true,
+  "needs_review": false
  },
  {
   "id": "Assam-Police-SI-2025-CWT-P1-SetA-Q024",
@@ -697,7 +749,19 @@
    "reocr"
   ],
   "images": [],
-  "in_site": true
+  "in_site": true,
+  "checked": true,
+  "needs_review": true,
+  "visual_in": [
+   "question",
+   "options"
+  ],
+  "visual_types": [
+   "option_images",
+   "text_mentions_visual"
+  ],
+  "classification_needs_review": true,
+  "classification_note": "The extracted question needs review; verify its classification against the image."
  },
  {
   "id": "Assam-Police-SI-2025-CWT-P1-SetA-Q025",
@@ -726,7 +790,9 @@
   "subtopic": "Chemical names",
   "flags": [],
   "images": [],
-  "in_site": true
+  "in_site": true,
+  "checked": true,
+  "needs_review": false
  },
  {
   "id": "Assam-Police-SI-2025-CWT-P1-SetA-Q026",
@@ -755,7 +821,9 @@
   "subtopic": "Coding-decoding",
   "flags": [],
   "images": [],
-  "in_site": true
+  "in_site": true,
+  "checked": true,
+  "needs_review": false
  },
  {
   "id": "Assam-Police-SI-2025-CWT-P1-SetA-Q027",
@@ -784,7 +852,9 @@
   "subtopic": "Set relationships",
   "flags": [],
   "images": [],
-  "in_site": true
+  "in_site": true,
+  "checked": true,
+  "needs_review": false
  },
  {
   "id": "Assam-Police-SI-2025-CWT-P1-SetA-Q028",
@@ -813,7 +883,9 @@
   "subtopic": "Natural numbers",
   "flags": [],
   "images": [],
-  "in_site": true
+  "in_site": true,
+  "checked": true,
+  "needs_review": false
  },
  {
   "id": "Assam-Police-SI-2025-CWT-P1-SetA-Q029",
@@ -842,7 +914,9 @@
   "subtopic": "Circles and triangles",
   "flags": [],
   "images": [],
-  "in_site": true
+  "in_site": true,
+  "checked": true,
+  "needs_review": false
  },
  {
   "id": "Assam-Police-SI-2025-CWT-P1-SetA-Q030",
@@ -871,7 +945,9 @@
   "subtopic": "Combinations",
   "flags": [],
   "images": [],
-  "in_site": true
+  "in_site": true,
+  "checked": true,
+  "needs_review": false
  },
  {
   "id": "Assam-Police-SI-2025-CWT-P1-SetA-Q031",
@@ -900,7 +976,9 @@
   "subtopic": "Calendar",
   "flags": [],
   "images": [],
-  "in_site": true
+  "in_site": true,
+  "checked": true,
+  "needs_review": false
  },
  {
   "id": "Assam-Police-SI-2025-CWT-P1-SetA-Q032",
@@ -929,7 +1007,9 @@
   "subtopic": "Perfect squares",
   "flags": [],
   "images": [],
-  "in_site": true
+  "in_site": true,
+  "checked": true,
+  "needs_review": false
  },
  {
   "id": "Assam-Police-SI-2025-CWT-P1-SetA-Q033",
@@ -958,7 +1038,9 @@
   "subtopic": "Percentage",
   "flags": [],
   "images": [],
-  "in_site": true
+  "in_site": true,
+  "checked": true,
+  "needs_review": false
  },
  {
   "id": "Assam-Police-SI-2025-CWT-P1-SetA-Q034",
@@ -987,7 +1069,9 @@
   "subtopic": "Direct proportion",
   "flags": [],
   "images": [],
-  "in_site": true
+  "in_site": true,
+  "checked": true,
+  "needs_review": false
  },
  {
   "id": "Assam-Police-SI-2025-CWT-P1-SetA-Q035",
@@ -1016,7 +1100,9 @@
   "subtopic": "Blood relations",
   "flags": [],
   "images": [],
-  "in_site": true
+  "in_site": true,
+  "checked": true,
+  "needs_review": false
  },
  {
   "id": "Assam-Police-SI-2025-CWT-P1-SetA-Q036",
@@ -1045,7 +1131,9 @@
   "subtopic": "Coding-decoding",
   "flags": [],
   "images": [],
-  "in_site": true
+  "in_site": true,
+  "checked": true,
+  "needs_review": false
  },
  {
   "id": "Assam-Police-SI-2025-CWT-P1-SetA-Q037",
@@ -1074,7 +1162,9 @@
   "subtopic": "Digit puzzles",
   "flags": [],
   "images": [],
-  "in_site": true
+  "in_site": true,
+  "checked": true,
+  "needs_review": false
  },
  {
   "id": "Assam-Police-SI-2025-CWT-P1-SetA-Q038",
@@ -1103,7 +1193,9 @@
   "subtopic": "Circular arrangement",
   "flags": [],
   "images": [],
-  "in_site": true
+  "in_site": true,
+  "checked": true,
+  "needs_review": false
  },
  {
   "id": "Assam-Police-SI-2025-CWT-P1-SetA-Q039",
@@ -1132,7 +1224,9 @@
   "subtopic": "Direction sense",
   "flags": [],
   "images": [],
-  "in_site": true
+  "in_site": true,
+  "checked": true,
+  "needs_review": false
  },
  {
   "id": "Assam-Police-SI-2025-CWT-P1-SetA-Q040",
@@ -1161,7 +1255,9 @@
   "subtopic": "Age problems",
   "flags": [],
   "images": [],
-  "in_site": true
+  "in_site": true,
+  "checked": true,
+  "needs_review": false
  },
  {
   "id": "Assam-Police-SI-2025-CWT-P1-SetA-Q041",
@@ -1190,7 +1286,9 @@
   "subtopic": "Clocks",
   "flags": [],
   "images": [],
-  "in_site": true
+  "in_site": true,
+  "checked": true,
+  "needs_review": false
  },
  {
   "id": "Assam-Police-SI-2025-CWT-P1-SetA-Q042",
@@ -1221,7 +1319,17 @@
    "reocr"
   ],
   "images": [],
-  "in_site": true
+  "in_site": true,
+  "checked": true,
+  "needs_review": true,
+  "visual_in": [
+   "question"
+  ],
+  "visual_types": [
+   "math"
+  ],
+  "classification_needs_review": true,
+  "classification_note": "The extracted question needs review; verify its classification against the image."
  },
  {
   "id": "Assam-Police-SI-2025-CWT-P1-SetA-Q043",
@@ -1250,7 +1358,9 @@
   "subtopic": "Ratio and proportion",
   "flags": [],
   "images": [],
-  "in_site": true
+  "in_site": true,
+  "checked": true,
+  "needs_review": false
  },
  {
   "id": "Assam-Police-SI-2025-CWT-P1-SetA-Q044",
@@ -1279,7 +1389,9 @@
   "subtopic": "Percentage change in volume",
   "flags": [],
   "images": [],
-  "in_site": true
+  "in_site": true,
+  "checked": true,
+  "needs_review": false
  },
  {
   "id": "Assam-Police-SI-2025-CWT-P1-SetA-Q045",
@@ -1310,7 +1422,17 @@
    "reocr"
   ],
   "images": [],
-  "in_site": true
+  "in_site": true,
+  "checked": true,
+  "needs_review": true,
+  "visual_in": [
+   "question"
+  ],
+  "visual_types": [
+   "math"
+  ],
+  "classification_needs_review": true,
+  "classification_note": "The extracted question needs review; verify its classification against the image."
  },
  {
   "id": "Assam-Police-SI-2025-CWT-P1-SetA-Q046",
@@ -1339,7 +1461,9 @@
   "subtopic": "Perimeter and fencing",
   "flags": [],
   "images": [],
-  "in_site": true
+  "in_site": true,
+  "checked": true,
+  "needs_review": false
  },
  {
   "id": "Assam-Police-SI-2025-CWT-P1-SetA-Q047",
@@ -1368,7 +1492,9 @@
   "subtopic": "Ranking",
   "flags": [],
   "images": [],
-  "in_site": true
+  "in_site": true,
+  "checked": true,
+  "needs_review": false
  },
  {
   "id": "Assam-Police-SI-2025-CWT-P1-SetA-Q048",
@@ -1397,7 +1523,9 @@
   "subtopic": "Mean",
   "flags": [],
   "images": [],
-  "in_site": true
+  "in_site": true,
+  "checked": true,
+  "needs_review": false
  },
  {
   "id": "Assam-Police-SI-2025-CWT-P1-SetA-Q049",
@@ -1428,7 +1556,23 @@
    "reocr"
   ],
   "images": [],
-  "in_site": true
+  "in_site": true,
+  "checked": true,
+  "needs_review": true,
+  "review_notes": [
+   "unusual number of language versions (3: beng,beng,deva)",
+   "English version found but its options were not recognised",
+   "could not locate options (A)-(D)"
+  ],
+  "visual_in": [
+   "question",
+   "options"
+  ],
+  "visual_types": [
+   "parse_failed"
+  ],
+  "classification_needs_review": true,
+  "classification_note": "The extracted question needs review; verify its classification against the image."
  },
  {
   "id": "Assam-Police-SI-2025-CWT-P1-SetA-Q050",
@@ -1457,7 +1601,9 @@
   "subtopic": "Ratio and proportion",
   "flags": [],
   "images": [],
-  "in_site": true
+  "in_site": true,
+  "checked": true,
+  "needs_review": false
  },
  {
   "id": "Assam-Police-SI-2025-CWT-P1-SetA-Q051",
@@ -1486,7 +1632,9 @@
   "subtopic": "Time and work",
   "flags": [],
   "images": [],
-  "in_site": true
+  "in_site": true,
+  "checked": true,
+  "needs_review": false
  },
  {
   "id": "Assam-Police-SI-2025-CWT-P1-SetA-Q052",
@@ -1517,7 +1665,17 @@
    "reocr"
   ],
   "images": [],
-  "in_site": true
+  "in_site": true,
+  "checked": true,
+  "needs_review": true,
+  "visual_in": [
+   "question"
+  ],
+  "visual_types": [
+   "math"
+  ],
+  "classification_needs_review": true,
+  "classification_note": "The extracted question needs review; verify its classification against the image."
  },
  {
   "id": "Assam-Police-SI-2025-CWT-P1-SetA-Q053",
@@ -1546,7 +1704,9 @@
   "subtopic": "Alphanumeric analogy",
   "flags": [],
   "images": [],
-  "in_site": true
+  "in_site": true,
+  "checked": true,
+  "needs_review": false
  },
  {
   "id": "Assam-Police-SI-2025-CWT-P1-SetA-Q054",
@@ -1575,7 +1735,9 @@
   "subtopic": "Number series",
   "flags": [],
   "images": [],
-  "in_site": true
+  "in_site": true,
+  "checked": true,
+  "needs_review": false
  },
  {
   "id": "Assam-Police-SI-2025-CWT-P1-SetA-Q055",
@@ -1604,7 +1766,9 @@
   "subtopic": "Blood relations",
   "flags": [],
   "images": [],
-  "in_site": true
+  "in_site": true,
+  "checked": true,
+  "needs_review": false
  },
  {
   "id": "Assam-Police-SI-2025-CWT-P1-SetA-Q056",
@@ -1635,7 +1799,17 @@
    "reocr"
   ],
   "images": [],
-  "in_site": true
+  "in_site": true,
+  "checked": true,
+  "needs_review": true,
+  "visual_in": [
+   "question"
+  ],
+  "visual_types": [
+   "math"
+  ],
+  "classification_needs_review": true,
+  "classification_note": "The extracted question needs review; verify its classification against the image."
  },
  {
   "id": "Assam-Police-SI-2025-CWT-P1-SetA-Q057",
@@ -1664,7 +1838,9 @@
   "subtopic": "Letter series",
   "flags": [],
   "images": [],
-  "in_site": true
+  "in_site": true,
+  "checked": true,
+  "needs_review": false
  },
  {
   "id": "Assam-Police-SI-2025-CWT-P1-SetA-Q058",
@@ -1695,7 +1871,16 @@
    "reocr"
   ],
   "images": [],
-  "in_site": true
+  "in_site": true,
+  "checked": true,
+  "needs_review": false,
+  "visual_in": [
+   "question"
+  ],
+  "visual_types": [
+   "drawing",
+   "table_layout"
+  ]
  },
  {
   "id": "Assam-Police-SI-2025-CWT-P1-SetA-Q059",
@@ -1724,7 +1909,9 @@
   "subtopic": "Average speed",
   "flags": [],
   "images": [],
-  "in_site": true
+  "in_site": true,
+  "checked": true,
+  "needs_review": false
  },
  {
   "id": "Assam-Police-SI-2025-CWT-P1-SetA-Q060",
@@ -1755,7 +1942,16 @@
    "reocr"
   ],
   "images": [],
-  "in_site": true
+  "in_site": true,
+  "checked": true,
+  "needs_review": false,
+  "visual_in": [
+   "question"
+  ],
+  "visual_types": [
+   "drawing",
+   "table_layout"
+  ]
  },
  {
   "id": "Assam-Police-SI-2025-CWT-P1-SetA-Q061",
@@ -1784,7 +1980,9 @@
   "subtopic": "Calendar",
   "flags": [],
   "images": [],
-  "in_site": true
+  "in_site": true,
+  "checked": true,
+  "needs_review": false
  },
  {
   "id": "Assam-Police-SI-2025-CWT-P1-SetA-Q062",
@@ -1815,7 +2013,15 @@
    "reocr"
   ],
   "images": [],
-  "in_site": true
+  "in_site": true,
+  "checked": true,
+  "needs_review": false,
+  "visual_in": [
+   "question"
+  ],
+  "visual_types": [
+   "drawing"
+  ]
  },
  {
   "id": "Assam-Police-SI-2025-CWT-P1-SetA-Q063",
@@ -1846,7 +2052,18 @@
    "reocr"
   ],
   "images": [],
-  "in_site": true
+  "in_site": true,
+  "checked": true,
+  "needs_review": true,
+  "visual_in": [
+   "question"
+  ],
+  "visual_types": [
+   "drawing",
+   "math"
+  ],
+  "classification_needs_review": true,
+  "classification_note": "The extracted question needs review; verify its classification against the image."
  },
  {
   "id": "Assam-Police-SI-2025-CWT-P1-SetA-Q064",
@@ -1875,7 +2092,9 @@
   "subtopic": "Mean",
   "flags": [],
   "images": [],
-  "in_site": true
+  "in_site": true,
+  "checked": true,
+  "needs_review": false
  },
  {
   "id": "Assam-Police-SI-2025-CWT-P1-SetA-Q065",
@@ -1904,7 +2123,9 @@
   "subtopic": "Passage interpretation",
   "flags": [],
   "images": [],
-  "in_site": true
+  "in_site": true,
+  "checked": true,
+  "needs_review": false
  },
  {
   "id": "Assam-Police-SI-2025-CWT-P1-SetA-Q066",
@@ -1933,7 +2154,9 @@
   "subtopic": "Passage details",
   "flags": [],
   "images": [],
-  "in_site": true
+  "in_site": true,
+  "checked": true,
+  "needs_review": false
  },
  {
   "id": "Assam-Police-SI-2025-CWT-P1-SetA-Q067",
@@ -1964,7 +2187,9 @@
    "layout"
   ],
   "images": [],
-  "in_site": true
+  "in_site": true,
+  "checked": true,
+  "needs_review": false
  },
  {
   "id": "Assam-Police-SI-2025-CWT-P1-SetA-Q068",
@@ -1995,7 +2220,9 @@
    "layout"
   ],
   "images": [],
-  "in_site": true
+  "in_site": true,
+  "checked": true,
+  "needs_review": false
  },
  {
   "id": "Assam-Police-SI-2025-CWT-P1-SetA-Q069",
@@ -2026,7 +2253,9 @@
    "layout"
   ],
   "images": [],
-  "in_site": true
+  "in_site": true,
+  "checked": true,
+  "needs_review": false
  },
  {
   "id": "Assam-Police-SI-2025-CWT-P1-SetA-Q070",
@@ -2057,7 +2286,9 @@
    "layout"
   ],
   "images": [],
-  "in_site": true
+  "in_site": true,
+  "checked": true,
+  "needs_review": false
  },
  {
   "id": "Assam-Police-SI-2025-CWT-P1-SetA-Q071",
@@ -2086,7 +2317,9 @@
   "subtopic": "Koch dynasty",
   "flags": [],
   "images": [],
-  "in_site": true
+  "in_site": true,
+  "checked": true,
+  "needs_review": false
  },
  {
   "id": "Assam-Police-SI-2025-CWT-P1-SetA-Q072",
@@ -2115,7 +2348,9 @@
   "subtopic": "Buddhism",
   "flags": [],
   "images": [],
-  "in_site": true
+  "in_site": true,
+  "checked": true,
+  "needs_review": false
  },
  {
   "id": "Assam-Police-SI-2025-CWT-P1-SetA-Q073",
@@ -2144,7 +2379,9 @@
   "subtopic": "Gupta dynasty",
   "flags": [],
   "images": [],
-  "in_site": true
+  "in_site": true,
+  "checked": true,
+  "needs_review": false
  },
  {
   "id": "Assam-Police-SI-2025-CWT-P1-SetA-Q074",
@@ -2173,7 +2410,9 @@
   "subtopic": "Assamese cinema",
   "flags": [],
   "images": [],
-  "in_site": true
+  "in_site": true,
+  "checked": true,
+  "needs_review": false
  },
  {
   "id": "Assam-Police-SI-2025-CWT-P1-SetA-Q075",
@@ -2202,7 +2441,9 @@
   "subtopic": "Swaraj Party",
   "flags": [],
   "images": [],
-  "in_site": true
+  "in_site": true,
+  "checked": true,
+  "needs_review": false
  },
  {
   "id": "Assam-Police-SI-2025-CWT-P1-SetA-Q076",
@@ -2231,7 +2472,9 @@
   "subtopic": "Ahom administration",
   "flags": [],
   "images": [],
-  "in_site": true
+  "in_site": true,
+  "checked": true,
+  "needs_review": false
  },
  {
   "id": "Assam-Police-SI-2025-CWT-P1-SetA-Q077",
@@ -2260,7 +2503,9 @@
   "subtopic": "Jallianwala Bagh Massacre",
   "flags": [],
   "images": [],
-  "in_site": true
+  "in_site": true,
+  "checked": true,
+  "needs_review": false
  },
  {
   "id": "Assam-Police-SI-2025-CWT-P1-SetA-Q078",
@@ -2289,7 +2534,9 @@
   "subtopic": "Ahom-Mughal relations",
   "flags": [],
   "images": [],
-  "in_site": true
+  "in_site": true,
+  "checked": true,
+  "needs_review": false
  },
  {
   "id": "Assam-Police-SI-2025-CWT-P1-SetA-Q079",
@@ -2318,7 +2565,9 @@
   "subtopic": "Labour Swaraj Party",
   "flags": [],
   "images": [],
-  "in_site": true
+  "in_site": true,
+  "checked": true,
+  "needs_review": false
  },
  {
   "id": "Assam-Police-SI-2025-CWT-P1-SetA-Q080",
@@ -2347,7 +2596,9 @@
   "subtopic": "Traditional dress",
   "flags": [],
   "images": [],
-  "in_site": true
+  "in_site": true,
+  "checked": true,
+  "needs_review": false
  },
  {
   "id": "Assam-Police-SI-2025-CWT-P1-SetA-Q081",
@@ -2376,7 +2627,9 @@
   "subtopic": "Reorganisation of Northeast India",
   "flags": [],
   "images": [],
-  "in_site": true
+  "in_site": true,
+  "checked": true,
+  "needs_review": false
  },
  {
   "id": "Assam-Police-SI-2025-CWT-P1-SetA-Q082",
@@ -2405,7 +2658,9 @@
   "subtopic": "Varman dynasty",
   "flags": [],
   "images": [],
-  "in_site": true
+  "in_site": true,
+  "checked": true,
+  "needs_review": false
  },
  {
   "id": "Assam-Police-SI-2025-CWT-P1-SetA-Q083",
@@ -2434,7 +2689,9 @@
   "subtopic": "Governors-General",
   "flags": [],
   "images": [],
-  "in_site": true
+  "in_site": true,
+  "checked": true,
+  "needs_review": false
  },
  {
   "id": "Assam-Police-SI-2025-CWT-P1-SetA-Q084",
@@ -2463,7 +2720,9 @@
   "subtopic": "Invasions of Kamarupa",
   "flags": [],
   "images": [],
-  "in_site": true
+  "in_site": true,
+  "checked": true,
+  "needs_review": false
  },
  {
   "id": "Assam-Police-SI-2025-CWT-P1-SetA-Q085",
@@ -2492,7 +2751,9 @@
   "subtopic": "Indian National Congress",
   "flags": [],
   "images": [],
-  "in_site": true
+  "in_site": true,
+  "checked": true,
+  "needs_review": false
  },
  {
   "id": "Assam-Police-SI-2025-CWT-P1-SetA-Q086",
@@ -2521,7 +2782,9 @@
   "subtopic": "Harshavardhana",
   "flags": [],
   "images": [],
-  "in_site": true
+  "in_site": true,
+  "checked": true,
+  "needs_review": false
  },
  {
   "id": "Assam-Police-SI-2025-CWT-P1-SetA-Q087",
@@ -2550,7 +2813,9 @@
   "subtopic": "Political organisations",
   "flags": [],
   "images": [],
-  "in_site": true
+  "in_site": true,
+  "checked": true,
+  "needs_review": false
  },
  {
   "id": "Assam-Police-SI-2025-CWT-P1-SetA-Q088",
@@ -2579,7 +2844,9 @@
   "subtopic": "Koch dynasty",
   "flags": [],
   "images": [],
-  "in_site": true
+  "in_site": true,
+  "checked": true,
+  "needs_review": false
  },
  {
   "id": "Assam-Police-SI-2025-CWT-P1-SetA-Q089",
@@ -2608,7 +2875,9 @@
   "subtopic": "Srimanta Sankardev",
   "flags": [],
   "images": [],
-  "in_site": true
+  "in_site": true,
+  "checked": true,
+  "needs_review": false
  },
  {
   "id": "Assam-Police-SI-2025-CWT-P1-SetA-Q090",
@@ -2637,7 +2906,9 @@
   "subtopic": "Mughal foreign relations",
   "flags": [],
   "images": [],
-  "in_site": true
+  "in_site": true,
+  "checked": true,
+  "needs_review": false
  },
  {
   "id": "Assam-Police-SI-2025-CWT-P1-SetA-Q091",
@@ -2666,7 +2937,9 @@
   "subtopic": "Assam Association",
   "flags": [],
   "images": [],
-  "in_site": true
+  "in_site": true,
+  "checked": true,
+  "needs_review": false
  },
  {
   "id": "Assam-Police-SI-2025-CWT-P1-SetA-Q092",
@@ -2695,7 +2968,9 @@
   "subtopic": "Governors of Assam",
   "flags": [],
   "images": [],
-  "in_site": true
+  "in_site": true,
+  "checked": true,
+  "needs_review": false
  },
  {
   "id": "Assam-Police-SI-2025-CWT-P1-SetA-Q093",
@@ -2724,7 +2999,9 @@
   "subtopic": "Resistance to British rule",
   "flags": [],
   "images": [],
-  "in_site": true
+  "in_site": true,
+  "checked": true,
+  "needs_review": false
  },
  {
   "id": "Assam-Police-SI-2025-CWT-P1-SetA-Q094",
@@ -2753,7 +3030,9 @@
   "subtopic": "Alexander invasion",
   "flags": [],
   "images": [],
-  "in_site": true
+  "in_site": true,
+  "checked": true,
+  "needs_review": false
  },
  {
   "id": "Assam-Police-SI-2025-CWT-P1-SetA-Q095",
@@ -2782,7 +3061,9 @@
   "subtopic": "Rock-cut sculpture",
   "flags": [],
   "images": [],
-  "in_site": true
+  "in_site": true,
+  "checked": true,
+  "needs_review": false
  },
  {
   "id": "Assam-Police-SI-2025-CWT-P1-SetA-Q096",
@@ -2811,7 +3092,9 @@
   "subtopic": "Assamese journalism",
   "flags": [],
   "images": [],
-  "in_site": true
+  "in_site": true,
+  "checked": true,
+  "needs_review": false
  },
  {
   "id": "Assam-Police-SI-2025-CWT-P1-SetA-Q097",
@@ -2840,7 +3123,9 @@
   "subtopic": "Civil Disobedience Movement",
   "flags": [],
   "images": [],
-  "in_site": true
+  "in_site": true,
+  "checked": true,
+  "needs_review": false
  },
  {
   "id": "Assam-Police-SI-2025-CWT-P1-SetA-Q098",
@@ -2869,7 +3154,9 @@
   "subtopic": "Vedic civilisation",
   "flags": [],
   "images": [],
-  "in_site": true
+  "in_site": true,
+  "checked": true,
+  "needs_review": false
  },
  {
   "id": "Assam-Police-SI-2025-CWT-P1-SetA-Q099",
@@ -2898,7 +3185,9 @@
   "subtopic": "Sports commemorations in Assam",
   "flags": [],
   "images": [],
-  "in_site": true
+  "in_site": true,
+  "checked": true,
+  "needs_review": false
  },
  {
   "id": "Assam-Police-SI-2025-CWT-P1-SetA-Q100",
@@ -2927,6 +3216,8 @@
   "subtopic": "Forward Bloc",
   "flags": [],
   "images": [],
-  "in_site": true
+  "in_site": true,
+  "checked": true,
+  "needs_review": false
  }
 ]
