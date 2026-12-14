@@ -1254,20 +1254,20 @@
   "cycle": "2025",
   "paper": "GScience-10-2025",
   "q_no": 42,
-  "context": null,
-  "question": "The electric potential at the centre P of the square of side length d whose four corners are occupied by charges +Q, $+Q,-Q,+4Qis +Q +Q P•\n-Q +4Q → d",
+  "context": "Diagram as text: a square of side length d. Corner charges: top-left +Q, top-right +Q, bottom-left -Q, bottom-right +4Q. P is the centre of the square.",
+  "question": "The electric potential at the centre P of the square of side length d whose four corners are occupied by charges +Q, +Q, -Q, +4Q is",
   "options": {
-   "A": "$3√sqr2}$ 4πε0d",
-   "B": "10Q 4πε0d",
-   "C": "6Q 4πε0d",
-   "D": "$5\\sqrt2}$ 4πε0d"
+   "A": "3√2 Q / (4πε0 d)",
+   "B": "10 Q / (4πε0 d)",
+   "C": "6 Q / (4πε0 d)",
+   "D": "5√2 Q / (4πε0 d)"
   },
   "answer": "D",
   "answer_text": null,
   "answer_note": null,
   "answer_source": "official_provisional_key",
   "has_visual": false,
-  "text_source": "ocr",
+  "text_source": "transcribed",
   "page": 9,
   "series": "A",
   "subject": "",
@@ -1276,11 +1276,10 @@
   "flags": [
    "image_dropped_checked",
    "math",
-   "symbols"
+   "symbols",
+   "image_transcribed"
   ],
-  "images": [
-   "images/APSC-Inspector-of-Legal-Metrology-2025-GScience-10-2025/q042.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {

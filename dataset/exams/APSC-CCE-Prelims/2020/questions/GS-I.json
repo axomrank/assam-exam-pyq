@@ -2448,18 +2448,17 @@
   "answer_note": null,
   "answer_source": "ai_answer",
   "has_visual": false,
-  "text_source": "ocr",
+  "text_source": "transcribed",
   "page": 8,
   "series": null,
   "subject": "",
   "topic": "",
   "subtopic": "",
   "flags": [
-   "symbols"
+   "symbols",
+   "image_transcribed"
   ],
-  "images": [
-   "images/APSC-CCE-Prelims-2020-GS-I/q094.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {

@@ -1063,19 +1063,19 @@
   "paper": "Paper-II-Part-II-Mathematics-AAO-APDCL",
   "q_no": 36,
   "context": null,
-  "question": "If f : R2 → R is defined by\n$$f(x_}y=$ $x^{3/(x^{2+x4if(xy≠(0,0) 0 , if$(xy=(0,0)\nthen",
+  "question": "If f : R^2 -> R is defined by\nf(x, y) = x^3 / (x^2 + x^4), if (x, y) ≠ (0, 0)\nf(x, y) = 0, if (x, y) = (0, 0)\nthen",
   "options": {
-   "A": "x(0,0)= 0andfy(0,0)= 0",
-   "B": "x(0, 0) = 0 and fy(0, 0) = 1",
-   "C": "x(0, 0) = 1 and fy(0, 0) = 0",
-   "D": "x(0, 0) = 1 and fy(0, 0)= 1"
+   "A": "f_x(0, 0) = 0 and f_y(0, 0) = 0",
+   "B": "f_x(0, 0) = 0 and f_y(0, 0) = 1",
+   "C": "f_x(0, 0) = 1 and f_y(0, 0) = 0",
+   "D": "f_x(0, 0) = 1 and f_y(0, 0) = 1"
   },
   "answer": "C",
   "answer_text": null,
   "answer_note": null,
   "answer_source": "official_provisional_key",
   "has_visual": false,
-  "text_source": "ocr",
+  "text_source": "transcribed",
   "page": 6,
   "series": "A",
   "subject": "",
@@ -1084,11 +1084,9 @@
   "flags": [
    "symbols",
    "math",
-   "low_confidence"
+   "image_transcribed"
   ],
-  "images": [
-   "images/APSC-APDCL-Assistant-Accounts-Officer-2024-Paper-II-Part-II-Mathematics-AAO-APDCL/q036.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -1412,19 +1410,19 @@
   "paper": "Paper-II-Part-II-Mathematics-AAO-APDCL",
   "q_no": 48,
   "context": null,
-  "question": "If y=sin 1x, then",
+  "question": "If y = sin^(-1) x, then",
   "options": {
-   "A": "(1-x^{2)y_n+2 +(2n+1)yn+1 $ n^{2 yn}= 0$",
-   "B": "1-)yn+2+2n+1)yn+1 + {2yn = 0",
-   "C": "(1- 2)yn+2 -(2n+1)Yn+1 - n{2yn = 0",
-   "D": "(1-)yn+2-2n+1)yn+1 +y_n}= 0$ A2 $x^{3}"
+   "A": "(1 - x^2) y_(n+2) + (2n+1) x y_(n+1) - n^2 y_n = 0",
+   "B": "(1 - x^2) y_(n+2) + (2n+1) y_(n+1) + n^2 y_n = 0",
+   "C": "(1 - x^2) y_(n+2) - (2n+1) x y_(n+1) - n^2 y_n = 0",
+   "D": "(1 - x^2) y_(n+2) - (2n+1) y_(n+1) + y_n = 0"
   },
   "answer": "C",
   "answer_text": null,
   "answer_note": null,
   "answer_source": "official_provisional_key",
   "has_visual": false,
-  "text_source": "ocr",
+  "text_source": "transcribed",
   "page": 8,
   "series": "A",
   "subject": "",
@@ -1432,13 +1430,11 @@
   "subtopic": "",
   "flags": [
    "image_dropped_checked",
-   "low_confidence",
    "math",
-   "symbols"
+   "symbols",
+   "image_transcribed"
   ],
-  "images": [
-   "images/APSC-APDCL-Assistant-Accounts-Officer-2024-Paper-II-Part-II-Mathematics-AAO-APDCL/q048.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -1634,19 +1630,19 @@
   "paper": "Paper-II-Part-II-Mathematics-AAO-APDCL",
   "q_no": 55,
   "context": null,
-  "question": "The area of the centroid r = a(1-cosθ)is 1 2",
+  "question": "The area of the centroid r = a(1 - cos θ) is",
   "options": {
-   "A": "/ πa 2",
-   "B": "3πa2 3 2",
-   "C": "πa 2",
-   "D": "2√s^rt}$"
+   "A": "(1/2) π a^2",
+   "B": "3π a^2",
+   "C": "(3/2) π a^2",
+   "D": "2√π a^2"
   },
   "answer": "C",
   "answer_text": null,
   "answer_note": null,
   "answer_source": "official_provisional_key",
   "has_visual": false,
-  "text_source": "ocr",
+  "text_source": "transcribed",
   "page": 9,
   "series": "A",
   "subject": "",
@@ -1654,11 +1650,10 @@
   "subtopic": "",
   "flags": [
    "image_dropped_checked",
-   "symbols"
+   "symbols",
+   "image_transcribed"
   ],
-  "images": [
-   "images/APSC-APDCL-Assistant-Accounts-Officer-2024-Paper-II-Part-II-Mathematics-AAO-APDCL/q055.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -2785,19 +2780,19 @@
   "paper": "Paper-II-Part-II-Mathematics-AAO-APDCL",
   "q_no": 92,
   "context": null,
-  "question": "If In dn (xn log x), then = $dx{",
+  "question": "If I_n = d^n/dx^n (x^n log x), then",
   "options": {
-   "A": "In = n_In-1 +|n",
-   "B": "In =n{n-1 +[n-1",
-   "C": "In = nIn−1",
-   "D": "In=n_{_n-1+|n+1"
+   "A": "I_n = n I_(n-1) + |n",
+   "B": "I_n = n I_(n-1) + |n-1",
+   "C": "I_n = n I_(n-1)",
+   "D": "I_n = n I_(n-1) + |n+1"
   },
   "answer": "B",
   "answer_text": null,
   "answer_note": null,
   "answer_source": "official_provisional_key",
   "has_visual": false,
-  "text_source": "ocr",
+  "text_source": "transcribed",
   "page": 15,
   "series": "A",
   "subject": "",
@@ -2805,13 +2800,11 @@
   "subtopic": "",
   "flags": [
    "image_dropped_checked",
-   "low_confidence",
    "math",
-   "symbols"
+   "symbols",
+   "image_transcribed"
   ],
-  "images": [
-   "images/APSC-APDCL-Assistant-Accounts-Officer-2024-Paper-II-Part-II-Mathematics-AAO-APDCL/q092.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {

@@ -1743,25 +1743,28 @@
   "paper": "Paper",
   "q_no": 66,
   "context": null,
-  "question": "If you will work hard you will surely get a seat in any good college in Assam. a b c d",
-  "options": {},
+  "question": "If you will work hard you will surely get a seat in any good college in Assam.",
+  "options": {
+   "A": "If you will work hard",
+   "B": "will surely",
+   "C": "a seat",
+   "D": "good college in Assam"
+  },
   "answer": null,
   "answer_text": null,
   "answer_note": null,
   "answer_source": null,
   "has_visual": false,
-  "text_source": "ocr",
+  "text_source": "transcribed",
   "page": 8,
   "series": "B",
   "subject": "",
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete"
+   "image_transcribed"
   ],
-  "images": [
-   "images/Secretariat-JAA-2018-Paper/q066.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -4862,98 +4865,6 @@
    "reocr"
   ],
   "images": [],
-  "in_site": true
- },
- {
-  "id": "Secretariat-JAA-2018-Paper-Q201",
-  "exam": "Secretariat-JAA",
-  "cycle": "2018",
-  "paper": "Paper",
-  "q_no": 201,
-  "context": null,
-  "question": "TR E P CR 2AQ? () (b) 6.5157",
-  "options": {},
-  "answer": null,
-  "answer_text": null,
-  "answer_note": null,
-  "answer_source": null,
-  "has_visual": false,
-  "text_source": "ocr",
-  "page": 22,
-  "series": "B",
-  "subject": "",
-  "topic": "",
-  "subtopic": "",
-  "flags": [
-   "options_incomplete"
-  ],
-  "images": [
-   "images/Secretariat-JAA-2018-Paper/q201.webp"
-  ],
-  "in_site": true
- },
- {
-  "id": "Secretariat-JAA-2018-Paper-Q202",
-  "exam": "Secretariat-JAA",
-  "cycle": "2018",
-  "paper": "Paper",
-  "q_no": 202,
-  "context": null,
-  "question": "=, =,=,=?\n(a) C : (b) 203. () 7 )",
-  "options": {},
-  "answer": null,
-  "answer_text": null,
-  "answer_note": null,
-  "answer_source": null,
-  "has_visual": false,
-  "text_source": "ocr",
-  "page": 22,
-  "series": "B",
-  "subject": "",
-  "topic": "",
-  "subtopic": "",
-  "flags": [
-   "options_incomplete",
-   "math"
-  ],
-  "images": [
-   "images/Secretariat-JAA-2018-Paper/q202.webp"
-  ],
-  "in_site": true
- },
- {
-  "id": "Secretariat-JAA-2018-Paper-Q204",
-  "exam": "Secretariat-JAA",
-  "cycle": "2018",
-  "paper": "Paper",
-  "q_no": 204,
-  "context": null,
-  "question": "ZI G CCQ?\n(a) To : (b) 5T 205. ?\n(a) 01 (b) CPTOTA\n(c)\nL (\n(c) 2\n(c)\n. (c) TA G\n(d)\n(c)G - TO ()\n(c)0\n()\na 1(p)\nL)\n()\n(d) C\n(c) 5\n()\n(d) S\n(d)c7160\n()\n()\n(BW LDk(p)\nLE MEL (p)\n)70\n(p)\nk(p)\nG(P)\n(p) 244. T '- 3 a1 () F () () RTER TTETT (p 245. 3 ?\n(a) \\Ts : (c) $\\r}$\n(b) : 13 1a-11(p) 246. W FIE,\n(a)ETGET : )T () () 32 247. ' ? ) 'f ()H f\n(b) fa 248. GH R H H 3 ? ) () R () 34 )ERF 249.\n(a) 3TTTT () (p 250. e e 2\n(B) : (c) F () T (d) 0 (ALTERNATIVE ENGLISH) DIRECTION: The passage given below is followed by a number of questions with answer choices marked a, b, c, d. Select the appropriate answer choice against each question. teaching of science and mathematics has over the years been upgraded, the teaching of humanities and examination system which will take them to the best technical institutions in the country. While the social sciences continues to be straight-jacketed in grotesque ways. Those areas of the Indian reality n n ul i n el\nbetween facts ensured proper system of grading. B-30 students in which of the following?\ni)Considering pros and cons of each decision iiExamining the problem minutely with proper analysis (only (i) (c) either (i) or (ii)\n(b) only (ii) : (d) not mentioned in the passage. 202. Arontial eeh following ?\ni)Understanding the real problems of people\nii)Acquiring various techniques to face the challenges of the future\n(ii) Getting admission into good technical institutions only (i) (b) only (ii) (c) only (ii) (d) only (i) and (ii) 203. h teaching of science and mathematics ?\na)Science and mathematics can solve our problem ) It inculcates proper values for becoming an ideal citizen\nc)The evaluation of these subjects is objective and critical\n(d) _Not mentioned in the passage 204. What seems to be the purpose of the author in writing this passage ?",
-  "options": {
-   "A": "To look critically into the methods of teaching science and mathematics",
-   "B": "To point out the deficiencies in the curriculum and examination system",
-   "C": "To reduce the importance of science subjects",
-   "D": "To put up a case for an improved and upgraded education system"
-  },
-  "answer": "B",
-  "answer_text": null,
-  "answer_note": null,
-  "answer_source": "ai_answer",
-  "has_visual": false,
-  "text_source": "ocr",
-  "page": 22,
-  "series": "B",
-  "subject": "",
-  "topic": "",
-  "subtopic": "",
-  "flags": [
-   "image_dropped_checked",
-   "low_confidence",
-   "symbols"
-  ],
-  "images": [
-   "images/Secretariat-JAA-2018-Paper/q204.webp"
-  ],
   "in_site": true
  },
  {

@@ -1281,7 +1281,7 @@
   "options": {
    "A": "0·9950",
    "B": "0·3350",
-   "C": "S660-0 (b)",
+   "C": "0·0995",
    "D": "0·0335"
   },
   "answer": "A",
@@ -1289,18 +1289,17 @@
   "answer_note": null,
   "answer_source": "ai_answer",
   "has_visual": false,
-  "text_source": "ocr",
+  "text_source": "transcribed",
   "page": 11,
   "series": "C",
   "subject": "",
   "topic": "",
   "subtopic": "",
   "flags": [
-   "math"
+   "math",
+   "image_transcribed"
   ],
-  "images": [
-   "images/Dibrugarh-University-BEd-CET-2019-Paper/q051.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {

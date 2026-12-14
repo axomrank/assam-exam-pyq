@@ -2047,19 +2047,19 @@
   "paper": "Forest-Ranger-Mathematics-QP-22-2025",
   "q_no": 68,
   "context": null,
-  "question": "Define = ∂ ∂ +i Then ∂x he",
+  "question": "Define ∇ ≡ ∂/∂x + i ∂/∂y. Then",
   "options": {
-   "A": "=2 ∂ =Δ ∂ ∂z ∂z",
-   "B": "= -2 ∂ =Δ ∂ ze ze",
-   "C": "= 2 ∂ = 2 ∂ $∂z}$ ze",
-   "D": "=Δ ∂ ∂ = ze ∂z"
+   "A": "∇ = 2 ∂/∂z̄, ∇̄ = ∂/∂z",
+   "B": "∇ = -2 ∂/∂z, ∇̄ = ∂/∂z̄",
+   "C": "∇ = 2 ∂/∂z̄, ∇̄ = 2 ∂/∂z",
+   "D": "∇ = ∂/∂z̄, ∇̄ = ∂/∂z"
   },
   "answer": "C",
   "answer_text": null,
   "answer_note": null,
   "answer_source": "official_provisional_key",
   "has_visual": false,
-  "text_source": "ocr",
+  "text_source": "transcribed",
   "page": 11,
   "series": "A",
   "subject": "",
@@ -2067,11 +2067,10 @@
   "subtopic": "",
   "flags": [
    "image_dropped_checked",
-   "symbols"
+   "symbols",
+   "image_transcribed"
   ],
-  "images": [
-   "images/APSC-Forest-Ranger-2025-Forest-Ranger-Mathematics-QP-22-2025/q068.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {

@@ -1,4 +1,4 @@
-# Assam Exam PYQ: 18,853 previous-year questions from 194 Assam recruitment papers
+# Assam Exam PYQ: 18,741 previous-year questions from 194 Assam recruitment papers
 
 > Previous-year questions from 194 papers of 77 Assam exams and posts (ADRE, APSC, Assam Police, TET, HS TET, DME, DHS, Gauhati High Court and more, 2012–2026), with answers, five-level topic tags, the original PDFs and the website [pyq.axomrank.com](https://pyq.axomrank.com/).
 

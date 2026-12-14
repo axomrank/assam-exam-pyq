@@ -1601,7 +1601,7 @@
   "answer_note": null,
   "answer_source": "official_provisional_key",
   "has_visual": false,
-  "text_source": "ocr",
+  "text_source": "transcribed",
   "page": 9,
   "series": "C",
   "subject": "",
@@ -1609,11 +1609,10 @@
   "subtopic": "",
   "flags": [
    "symbols",
-   "match_unverified"
+   "match_unverified",
+   "image_transcribed"
   ],
-  "images": [
-   "images/APSC-Senior-IPR-Officer-2023-SrInfoPR-18-2023/q055.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {

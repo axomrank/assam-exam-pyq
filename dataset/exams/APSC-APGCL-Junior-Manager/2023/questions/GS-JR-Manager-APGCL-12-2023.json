@@ -1023,19 +1023,19 @@
   "paper": "GS-JR-Manager-APGCL-12-2023",
   "q_no": 36,
   "context": null,
-  "question": "Choose the set of numbers from the four alternative sets, that is similar to the given set {14, 23, 32}.\n(A) {15, 23, 31}",
+  "question": "Choose the set of numbers from the four alternative sets, that is similar to the given set {14, 23, 32}.",
   "options": {
-   "A": "14, 19, 24}",
-   "B": "{13, 21, 29}",
-   "C": "12, 21, 30}",
-   "D": "Direction : In each of the following questions from 37 to 41, there is some relationship between the two terms/ numbers to the left of :: and the same relationship continues between the two terms/numbers to its right. Also in each question, one term either to the right of :: or to the left of it is missing. This term/ number is given as one of the alternatives given below. Find out the missing term."
+   "A": "{15, 23, 31}",
+   "B": "{14, 19, 24}",
+   "C": "{13, 21, 29}",
+   "D": "{12, 21, 30}"
   },
   "answer": "D",
   "answer_text": null,
   "answer_note": null,
   "answer_source": "official_provisional_key",
   "has_visual": false,
-  "text_source": "ocr",
+  "text_source": "transcribed",
   "page": 6,
   "series": "A",
   "subject": "",
@@ -1043,11 +1043,9 @@
   "subtopic": "",
   "flags": [
    "symbols",
-   "possibly_merged"
+   "image_transcribed"
   ],
-  "images": [
-   "images/APSC-APGCL-Junior-Manager-2023-GS-JR-Manager-APGCL-12-2023/q036.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {

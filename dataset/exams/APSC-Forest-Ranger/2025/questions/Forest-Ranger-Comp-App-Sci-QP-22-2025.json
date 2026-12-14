@@ -2499,19 +2499,19 @@
   "paper": "Forest-Ranger-Comp-App-Sci-QP-22-2025",
   "q_no": 86,
   "context": null,
-  "question": "Find the output of the following C code : # include <stdio.h> int main() { int num [26], temp; num[0] = 100; num [25] = 200; temp = num[25]; num [25] = num [0]; num [0] = temp; printf (\"%d, %d\\n\", num[0], num [25]); return 0 }",
+  "question": "Find the output of the following C code:\n# include <stdio.h>\nint main()\n{\n    int num[26], temp;\n    num[0] = 100;\n    num[25] = 200;\n    temp = num[25];\n    num[25] = num[0];\n    num[0] = temp;\n    printf(\"%d, %d\\n\", num[0], num[25]);\n    return 0;\n}",
   "options": {
    "A": "200, 100",
-   "B": "0,25",
+   "B": "0, 25",
    "C": "100, 200",
-   "D": "0,0"
+   "D": "0, 0"
   },
   "answer": "A",
   "answer_text": null,
   "answer_note": null,
   "answer_source": "official_provisional_key",
   "has_visual": false,
-  "text_source": "ocr",
+  "text_source": "transcribed",
   "page": 12,
   "series": "A",
   "subject": "",
@@ -2519,11 +2519,10 @@
   "subtopic": "",
   "flags": [
    "image_dropped_checked",
-   "symbols"
+   "symbols",
+   "image_transcribed"
   ],
-  "images": [
-   "images/APSC-Forest-Ranger-2025-Forest-Ranger-Comp-App-Sci-QP-22-2025/q086.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {

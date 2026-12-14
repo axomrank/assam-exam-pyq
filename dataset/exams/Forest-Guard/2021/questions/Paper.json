@@ -2391,7 +2391,7 @@
   "question": "35-6+15÷5",
   "options": {
    "A": "57",
-   "B": "32√",
+   "B": "32",
    "C": "47",
    "D": "33"
   },
@@ -2400,19 +2400,17 @@
   "answer_note": null,
   "answer_source": "ai_answer",
   "has_visual": false,
-  "text_source": "ocr",
+  "text_source": "transcribed",
   "page": 41,
   "series": null,
   "subject": "",
   "topic": "",
   "subtopic": "",
   "flags": [
-   "question_short",
-   "math"
+   "math",
+   "image_transcribed"
   ],
-  "images": [
-   "images/Forest-Guard-2021-Paper/q079.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {

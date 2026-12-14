@@ -19,12 +19,12 @@
 - Formulas: maths, physics and chemistry expressions are LaTeX between `\(` and `\)` (e.g. `\(\frac{x+1}{2}\)`); the practice site and the book render them with KaTeX. Questions with the `vision` flag in `pipeline/reocr.json` were transcribed from page images by a model and checked (four distinct options, consistent match lists, balanced LaTeX).
 - Match-the-following questions are stored as text: the lists as `List-I:` / `List-II:` lines in `question`, and the code-grid options as pairs (`a-3, b-1, c-4, d-2`), as the papers print them.
 - Written-answer papers (25) keep only their PDF: see [`pdf-only.md`](pdf-only.md).
-- `images` is filled only where text cannot carry the question (307 of 18,853): figures, diagrams and charts, chemical structures, questions printed only in Assamese, Bengali or Bodo, and a few with unclear symbols or cut-off text.
+- `images` is filled only where text cannot carry the question (179 of 18,741): figures, diagrams and charts, chemical structures, and a few with unclear symbols or cut-off text. Questions printed only in Assamese, Bengali, Bodo, Garo or Hmar were removed in December 2026 (see `pipeline/language_cleanup_2026-12.json`).
 - `in_site`: 1 if the question is usable on the website.
 - For APSC posts the cycle is the advertisement year, not the exam date.
 
 ## All questions in one table
-- `assam_pyq_all_questions.csv` and `assam_pyq.sqlite` (table `questions`): all 18,853 items, one row each. `status` is `classified` for the 18,718 real questions; the rest are exam instructions or blank items.
+- `assam_pyq_all_questions.csv` and `assam_pyq.sqlite` (table `questions`): all 18,741 items, one row each. `status` is `classified` for the 18,650 real questions; the rest are exam instructions or blank items.
 - Classification columns: `scope` (General or Specialist), `subject`, `topic`, `subtopic`, `subsubtopic`, `method` (hand label, model, rules), `model_conf`.
 - History, Geography and Polity also have `theme_group`, `theme`, `key_terms`, `entities` (Articles, amendments, schedules) and `years_mentioned`.
 - Analysis columns: `is_statement_type`, `is_match_type`, `is_negative`, `is_multistep`, `complexity`, `assam_related`, `subtopic_importance`, `subtopic_depth`.

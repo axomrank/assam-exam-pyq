@@ -2676,7 +2676,7 @@
   "paper": "GS-AE-PHE-28-2023",
   "q_no": 91,
   "context": null,
-  "question": "Match the following pairs : (Famous (Name of Musical Name) Instrument associated with)\nList-I:\n  a. Prabhat Sarma\n  b. Shivkumar Sharma\n  C.\n  d. Amjad Ali Khan\nList-II:\n  1. Violin\n  2. Sarod\n  3. Flute\n  4. Santoor\n  V. G. Jog\nSelect the correct answer using the codes given below.",
+  "question": "Match the following pairs : (Famous Name / Name of Musical Instrument associated with)\na. Prabhat Sarma\nb. Shivkumar Sharma\nc. V. G. Jog\nd. Amjad Ali Khan\n1. Violin\n2. Sarod\n3. Flute\n4. Santoor\nSelect the correct answer using the codes given below.",
   "options": {
    "A": "a-3, b-4, c-1, d-2",
    "B": "a-3, b-2, c-4, d-1",
@@ -2688,7 +2688,7 @@
   "answer_note": null,
   "answer_source": "official_provisional_key",
   "has_visual": false,
-  "text_source": "ocr",
+  "text_source": "transcribed",
   "page": 21,
   "series": "A",
   "subject": "",
@@ -2696,11 +2696,10 @@
   "subtopic": "",
   "match": true,
   "flags": [
-   "match_unverified"
+   "match_unverified",
+   "image_transcribed"
   ],
-  "images": [
-   "images/APSC-AE-PHE-2023-GS-AE-PHE-28-2023/q091.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {

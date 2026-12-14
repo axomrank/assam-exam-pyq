@@ -3309,26 +3309,28 @@
   "paper": "BTR-Graduate-Teacher",
   "q_no": 128,
   "context": null,
-  "question": "We calculate the average marks of a student in the way as we calculate HR R T R R FR GFFR G G I Arithmetic mean HFREITS\nB. Geometric mean HRTS\nC. Standard deviation\nD. Variance",
-  "options": {},
+  "question": "We calculate the average marks of a student in the way as we calculate",
+  "options": {
+   "A": "Arithmetic mean",
+   "B": "Geometric mean",
+   "C": "Standard deviation",
+   "D": "Variance"
+  },
   "answer": null,
   "answer_text": null,
   "answer_note": null,
   "answer_source": null,
   "has_visual": false,
-  "text_source": "ocr",
+  "text_source": "transcribed",
   "page": 34,
   "series": null,
   "subject": "",
   "topic": "",
   "subtopic": "",
   "flags": [
-   "options_incomplete"
+   "image_transcribed"
   ],
-  "images": [
-   "images/TET-cum-Recruitment-2024-BTR-Graduate-Teacher/q128.webp",
-   "images/TET-cum-Recruitment-2024-BTR-Graduate-Teacher/q128-1.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
