@@ -85,7 +85,7 @@ def build_download(exams):
            '<p class="axr-eyebrow">Original papers</p>',
            '<h1 class="axr-display">Download the question booklets</h1>',
            f'<p class="axr-lead">{n_files} files from {len(exams)} exams and posts: the booklets as the examining bodies printed them, '
-           f'and their answer keys where one was published. {size(total)} in all. Every file opens from the AxomRank GitHub repository.</p>',
+           f'and their answer keys where one was published. {size(total)} in all. Each page carries a light AxomRank mark and footer; the papers themselves belong to the bodies that set them.</p>',
            '<input class="dl-search" type="search" id="dl-q" placeholder="Search an exam, post or year, e.g. ADRE 2024" aria-label="Search papers">',
            '<p class="axr-small" id="dl-none" hidden>No paper matches. Try fewer words.</p>']
     for fam in FAMILY_ORDER:

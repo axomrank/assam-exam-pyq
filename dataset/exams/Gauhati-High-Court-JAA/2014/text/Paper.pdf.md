@@ -40,21 +40,6 @@ Page 1 of 14
 
 <!-- page 2 -->
 
-Test  Prime
-ALL EXAMS,
-ONE SUBSCRIPTION
-70,000+  Personalised  Unlimited
-Mock Tests  Report Card  Re-Attempt
-600+  Previous Year  500%
-Exam Covered  Papers  Refund
-Z
-IBPS  NABARD
- MDIAN RA
-igikish
-ATTEMPT FREE MOCK NOW
-
-<!-- page 3 -->
-
 Adda247  GET IT ON
 Google Play
 2
@@ -89,7 +74,7 @@ A Gil Netter  Ang Lee  David WomarkAnita Nayar
 Era  Curiosity  Discovery  Challenger
 Page 2 of 14
 
-<!-- page 4 -->
+<!-- page 3 -->
 
 Lh2eppA  GET IT ON
 Google Play
@@ -127,7 +112,7 @@ A) Islamabad  Abbottabad  )Faisalabad  Peshawar
 A) Jamnagar  Gandhinagar  )Jammu  Madurai
 Page 3 of 14
 
-<!-- page 5 -->
+<!-- page 4 -->
 
 Lh2eppA  GET IT ON
 Google Play
@@ -165,7 +150,7 @@ Sonal Man Singh associated?
 A) Kathakali  Kathak  COddisi  D)Bharat Natyam
 Page 4 of 14
 
-<!-- page 6 -->
+<!-- page 5 -->
 
 Adda247
 5
@@ -217,7 +202,7 @@ Carbon di oxideC)Hydrogen
 59. Which of the versions of BrahMos Supersonic Cruise Missile was successfully
 Page 5 of 14
 
-<!-- page 7 -->
+<!-- page 6 -->
 
 Lh2eppV
 6
@@ -277,7 +262,7 @@ Computer folows a simple principle called GIGowhih means-
 70. Under Article 226 of the Constitution of India every High Court has the power to issue
 72. Cream gets separated from milk when it is churned because of-
 
-<!-- page 8 -->
+<!-- page 7 -->
 
 Lh2eppv
 7
@@ -330,7 +315,7 @@ letter will appear in the middle -A I D M U R A?
 85. In a certain Code, COMPUTER is written as LNBVQSFU. Give us BULKHEAD
 Page 7 of 14
 
-<!-- page 9 -->
+<!-- page 8 -->
 
 Lh2eppv  GET IT ON
 Google Play
@@ -370,7 +355,7 @@ following is a square root of that number?
 )8
 Page 8 of 14
 
-<!-- page 10 -->
+<!-- page 9 -->
 
 Lhaeppv  GET IT ON
 Google Play
@@ -410,7 +395,7 @@ AD a A FC  AD and BE  AD and BC
 106. What is the profession of E?
 Page 9 of 14
 
-<!-- page 11 -->
+<!-- page 10 -->
 
 Lh2eppv  GET IT ON
 Go Play
@@ -449,7 +434,7 @@ C) Ask the lady not to travel by the crowded bus
 D) Ask someone to offer his seat to the lady
 Page 10 of 14
 
-<!-- page 12 -->
+<!-- page 11 -->
 
 Adda247
 11
@@ -495,7 +480,7 @@ letters precedes four optional words or phrases. From these four optional
 or phrasespone tnealy milr ining  th
 Page 11 of 14
 
-<!-- page 13 -->
+<!-- page 12 -->
 
 Lh2eppv
 12
@@ -548,7 +533,7 @@ that has same relationship as the original pair of words.
 his success to his father's guidance.
 134. He was arrested on a charge of theft but was later
 
-<!-- page 14 -->
+<!-- page 13 -->
 
 LhzeppA
 13
@@ -601,7 +586,7 @@ Directions: In next_TEN Questions, choose the word which best expresses the
 *******************
 Page 13 of 14
 
-<!-- page 15 -->
+<!-- page 14 -->
 
 Adda247  GET IT ON
 Gooe Play

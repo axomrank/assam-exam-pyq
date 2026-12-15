@@ -45,20 +45,6 @@ Scanned by CamScanner
 
 <!-- page 2 -->
 
-Test  Prime
-ALL EXAMS,
-ONE SUBSCRIPTION
-70,000+  Personalised  Unlimited
-Mock Tests  Report Card  Re-Attempt
-600+  Previous Year  500%
-Exam Covered  Papers  Refund
-Z
-IBPS  NABARD
-. NDIAN RA
-ATTEMPT FREE MOCK NOW
-
-<!-- page 3 -->
-
 Adda247
 Who is the founder of the South-East Asia  (b) IBRD
 Ramayana Research Centre?  c) World Bank
@@ -160,7 +146,7 @@ d) IMF Chef Christine Lagarde
 (3)
 Scanned by CamScanner
 
-<!-- page 4 -->
+<!-- page 3 -->
 
 Adda247
 The Supreme Court was set up under the  (a) Arunachal Pradesh
@@ -263,7 +249,7 @@ Disobedience Movement from  (b) Akash
 (5)
 Scanned by CamScanner
 
-<!-- page 5 -->
+<!-- page 4 -->
 
 Adda247
 (a) Taskbar  66. The WTO basically promotes
@@ -366,7 +352,7 @@ existence in which of the following ways?  d) Daughter
 (7)
 Scanned by CamScanner
 
-<!-- page 6 -->
+<!-- page 5 -->
 
 Adda247
 (c) LCVXMQ

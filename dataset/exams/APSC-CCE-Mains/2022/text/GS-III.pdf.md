@@ -22,20 +22,6 @@ CCM/04/22/102  1  [ Contd.
 
 <!-- page 2 -->
 
-Test  Prime
-ALL EXAMS,
-ONE SUBSCRIPTION
-70,000+  Personalised  Unlimited
-Mock Tests  Report Card  Re-Attempt
-600+  Previous Year  500%
-Exam Covered  Papers  Refund
-Z
-IBPS  NABARD
-. NDIAN RA
-ATTEMPT FREE MOCK NOW
-
-<!-- page 3 -->
-
 Lh2eppv  GET IT ON
 Google Play
 1. What do you mean by supply chain of agricultural produce? Explain how
@@ -74,7 +60,7 @@ examples of overcoming these barriers.  (Answer in 250 words)
 5+7+3=15
 CCM/04/22/102  2  [ Contd.
 
-<!-- page 4 -->
+<!-- page 3 -->
 
 Lh2eppA  GET IT ON
 Goelay

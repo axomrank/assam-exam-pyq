@@ -22,20 +22,6 @@ CCM/05/22/103  1  [ Contd.
 
 <!-- page 2 -->
 
-Test  Prime
-ALL EXAMS,
-ONE SUBSCRIPTION
-70,000+  Personalised  Unlimited
-Mock Tests  Report Card  Re-Attempt
-600+  Previous Year  500%
-Exam Covered  Papers  Refund
-Z
-IBPS  NABARD
-. NDIAN RA
-ATTEMPT FREE MOCK NOW
-
-<!-- page 3 -->
-
 Lh2eppV  GET IT ON
 Google Play
 Section-A
@@ -75,7 +61,7 @@ work culture. in  government departments and ensure quality of
 service delivery?  (Answer in 150 words) 10
 CCM/05/22/103  2  [ Contd.
 
-<!-- page 4 -->
+<!-- page 3 -->
 
 Lh2eppV  GET IT ON
 Googe Play
@@ -118,7 +104,7 @@ In this context, answer the following questions :
 (Answer in 250 words)
 CCM/05/22/103  3  [ Contd.
 
-<!-- page 5 -->
+<!-- page 4 -->
 
 Lhaeppv  GET IT ON
 Golay

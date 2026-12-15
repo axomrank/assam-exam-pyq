@@ -22,20 +22,6 @@ CCM/02/22/100  1  [Contd.
 
 <!-- page 2 -->
 
-Test  Prime
-ALL EXAMS,
-ONE SUBSCRIPTION
-70,000+  Personalised  Unlimited
-Mock Tests  Report Card  Re-Attempt
-600+  Previous Year  500%
-Exam Covered  Papers  Refund
-Z
-IBPS  NABARD
-. NDIAN RA
-ATTEMPT FREE MOCK NOW
-
-<!-- page 3 -->
-
 Lh2eppv  GET IT ON
 Goe Play
 1. How do the Principles of Buddhism inspire ecological mindfulness to address
@@ -73,7 +59,7 @@ in India refuses to go away. Discuss the major factors responsible for this.
 (Answer in 250 words) 15
 CCM/02/22/100  2  [ Contd.
 
-<!-- page 4 -->
+<!-- page 3 -->
 
 Lh2eppV  GET IT ON
 GoPlay

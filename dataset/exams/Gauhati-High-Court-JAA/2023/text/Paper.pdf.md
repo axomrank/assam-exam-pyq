@@ -52,20 +52,6 @@ Page 1 of 13
 
 <!-- page 2 -->
 
-Test  Prime
-ALL EXAMS,
-ONE SUBSCRIPTION
-70,000+  Personalised  Unlimited
-Mock Tests  Report Card  Re-Attempt
-600+  Previous Year  500%
-Exam Covered  Papers  Refund
-Z
-IBPS  NABARD
-. NDIAN RA
-ATTEMPT FREE MOCK NOW
-
-<!-- page 3 -->
-
 Adda247  GET IT ON
 Goe Play
 (c)  Breakfast
@@ -121,7 +107,7 @@ a-d. You have to select a word that is opposite in meaning to the word given in 
 (d)  Poisoner
 Page 2 of 13
 
-<!-- page 4 -->
+<!-- page 3 -->
 
 Adda247  GET IT ON
 Gooe Play
@@ -178,7 +164,7 @@ Select the lettered pair that expresses a relationship similar to that expressed
 (b)  Comrade
 Page 3 of 13
 
-<!-- page 5 -->
+<!-- page 4 -->
 
 Lh2eppA  GET IT ON
 Gole Play
@@ -235,7 +221,7 @@ of.......and education are best suited to a democratic regime.
 (b)  Compulsion.....persuasion
 Page 4of 13
 
-<!-- page 6 -->
+<!-- page 5 -->
 
 Lh2eppA  GET IT ON
 Google lay
@@ -288,7 +274,7 @@ releva.nc.i.......5...
 (a) quick  (b) haphazard  (c) easy  discriminating
 Page 5 of 13
 
-<!-- page 7 -->
+<!-- page 6 -->
 
 Adda247  GET IT ON
 Google lay
@@ -338,7 +324,7 @@ Constitution of India?
 (d) XV
 Page 6 of 13
 
-<!-- page 8 -->
+<!-- page 7 -->
 
 Lh2eppA  GET IT ON
 Gooe Play
@@ -391,7 +377,7 @@ a) Alexander Pope
 (b) Thomas Gray
 Page 7 of 13
 
-<!-- page 9 -->
+<!-- page 8 -->
 
 Adda247  GET IT ON
 Gooe Play
@@ -445,7 +431,7 @@ cutting, copying, pasting etc.?
 ) Menu Bar
 Page 8 of 13
 
-<!-- page 10 -->
+<!-- page 9 -->
 
 Lh2eppA  GET IT ON
 Gooe Play
@@ -496,7 +482,7 @@ Codes
 (d)  A is true, but R is false.
 Page 9 of 13
 
-<!-- page 11 -->
+<!-- page 10 -->
 
 Lh2eppA  GET IT ON
 Gooe Play
@@ -550,7 +536,7 @@ c) 78
 (d) ELIPQB
 Page 10 of 13
 
-<!-- page 12 -->
+<!-- page 11 -->
 
 Lh2eppA  GET IT ON
 Gooe Play
@@ -605,7 +591,7 @@ Bee-Honey,Cow-Milk, Teacher-?
 (b) Marks
 Page 11 of 13
 
-<!-- page 13 -->
+<!-- page 12 -->
 
 Lh2eppA  GET IT ON
 GoGoe Play
@@ -649,7 +635,7 @@ A.  210  B.44  D.144
 107. "24162 5< 414131 217,
 Page 12 of 13
 
-<!-- page 14 -->
+<!-- page 13 -->
 
 Adda247  GET IT ON
 Gooe Play

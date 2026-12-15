@@ -40,30 +40,6 @@ The candidates must keep their belonging outside the Examination Hal at their ow
 
 <!-- page 2 -->
 
-Test  ALL EXAMS,
-Prime  ONE SUBSCRIPTION
-By Adda247  Test. Analyze. Improve. Repeat.
-Don't just prepare. Perform.
-Test Prime — built only for mock tests.
-1,50,000+  25,000+
-Mock Tests  Previous Year Papers
-800+  500% Refund
-Exam Covered  on Selection
-5 lakh+  Daily  Job Alerts
-Free Quizzes  PDF  Free PDFs  Stay Updated
-Multilingual  All India
-Detailed Solution  Rankings
-Compete with lakhs.  2  3
-Strong and Weak Areas  Rank. Improve. Repeat.
-Adda247 test prime
-Rating  Editors' choice  New
-Test  Adda247 Test Prime
-Prime  Adda Education · Education
-By Adda247  Installed
-DOWNLOAD THE APP
-
-<!-- page 3 -->
-
 Lh2epp
 (A)  33  %
 C) 66  2  %
@@ -120,7 +96,7 @@ Rs. 35 to the shopkeeper. The cost of 6 cups will be
 VARANASI
 WCVESGZQ
 
-<!-- page 4 -->
+<!-- page 3 -->
 
 Lh2eppV
 (A) Sunday,  1 Jon 2096  1 Jon 1010
@@ -149,7 +125,7 @@ means A is the father of B; and A -B means A is the brother of B. Which of
 the following means T is the daughter of P?
 Find the shape to replace the '?' mark :
 
-<!-- page 5 -->
+<!-- page 4 -->
 
 Lh2eppv  GET IT ON
 Gooe Play
@@ -189,7 +165,7 @@ which of the following statements is definitely true?
 BED/D  5  [ P.T.O.
 Scanned with OKEN Scanner
 
-<!-- page 6 -->
+<!-- page 5 -->
 
 Lh2eppv  GET IT ON
 oe Play
@@ -224,7 +200,7 @@ student-centered learning environment?
 BED/D  6
 Scanned with OKEN Scanner
 
-<!-- page 7 -->
+<!-- page 6 -->
 
 Lh2eppA  GET IT ON
 Gole Play
@@ -255,7 +231,7 @@ climate change
 BED/D  7  [ P.T.O.
 Scanned with OKEN Scanner
 
-<!-- page 8 -->
+<!-- page 7 -->
 
 Lh2eppv  GET IT ON
  Gole Play
@@ -284,7 +260,7 @@ accept the proposal unconditionally
 BED/D  8
 Scanned with OKEN Scanner
 
-<!-- page 9 -->
+<!-- page 8 -->
 
 Adda247  GET IT ON
  Gole Play
@@ -315,7 +291,7 @@ Scanned with OKEN Scanner
 https://t.me/+zNM8VRVZPzA5MzVI https://testbk.co/nesm https://testbk.co/qikm  Page 8
 https://testbk.co/nesg
 
-<!-- page 10 -->
+<!-- page 9 -->
 
 Lh2eppV  GET IT ON
  Gole Play
@@ -349,7 +325,7 @@ RQPS  ROPQ
 BED/D  10
 Scanned with OKEN Scanner
 
-<!-- page 11 -->
+<!-- page 10 -->
 
 Lh2eppv  GET IT ON
 Gooe Play
@@ -379,7 +355,7 @@ China
 B/E  11  [ P.T.O.
 Scanned with OKEN Scanner
 
-<!-- page 12 -->
+<!-- page 11 -->
 
 Adda247  GET IT ON
 oe Play
@@ -417,7 +393,7 @@ BED/D
 12
 Scanned with OKEN Scanner
 
-<!-- page 13 -->
+<!-- page 12 -->
 
 Lh2eppV  GET IT ON
 Gooe Play
@@ -448,7 +424,7 @@ IV-I-II-V-III
 BED/D  13  [ P.T.O.
 Scanned with OKEN Scanner
 
-<!-- page 14 -->
+<!-- page 13 -->
 
 Lh2eppv  GET IT ON
  Gole Play
@@ -479,7 +455,7 @@ Shubman Gill
 BED/D  14
 Scanned with OKEN Scanner
 
-<!-- page 15 -->
+<!-- page 14 -->
 
 Adda247  GET IT ON
  Gole Play
@@ -517,7 +493,7 @@ iv. Provision of Honours and Research in Undergraduate level
 BED/D  15  (P.T.O.
 Scanned with OKEN Scanner
 
-<!-- page 16 -->
+<!-- page 15 -->
 
 Adda247
 of Mahatma Gandhi in 1930 ?
@@ -559,7 +535,7 @@ Which of the following states of India share their boundaries with Myanmar ?
 59. Natu Natu soundtrack of film RRR was awarded the Best Original Song Award
 at the 95th Academy Awards in Los Angeles. Who was the composer of this
 
-<!-- page 17 -->
+<!-- page 16 -->
 
 Lh2eppv
 60.  2021. He was awarded for
@@ -618,62 +594,7 @@ The smallest number that must be added to 803642 in order to obtain a
 64. The number of three-digit numbers which are multiplesqof 9 are
 The average of ten numbers is7. If eachumber is multiplied by 1, then the
 
-<!-- page 18 -->
-
-Test
-Prime
-By Adda247
-Free
-PDF
-PDF's
-High-Quality | Exam-Wise | Updated Regularly
-ATTEMPT AS
-MOCK
-Turn PDFs into real exam experience.
-Analyze. Improve. Succeed.
-Topic-wise &  Download &
-Exam-wise PDFs  Study Offline
-E
-Banking  SSC  Railway  Teaching
-on
-Bihar  UP  Punjab  WB
-Previous Year Papers PDF
-Search
-Banking  JAIIB & CAIIB  SSC  Railways
-April 2026
-11th Apr (Shift: 1)
-HINDI
-RBI Assistant Pre 2026 Mem...
-100 Ques 60 Mins
-11th Apr (Shift: 1)
-ENGLISH
-RBI Assistant Pre 2026 Mem...
- 100 Ques 60 Mins
-11th Apr (Shift: 2)
-HINDI
-RBI Assistant Pre 2026 Mem...
-100 Ques 60 Mins  MONAY CNOO
-11th Apr (Shift: 2)
-ENGLISH
-RBI Assistant Pre 2026 Mem...
-100 Ques 60 Mins
-February 2026
-22nd Feb (Shift: 1)
-ENGLISH
-BOB Office Assistant MBT (...
-Attempt as Mock  Smart Analysis
-& Track Score  & Performance
-UGC  Agriculture  Nursing
-Anih
-Odisha  TN  AP & Telangana  Haryana
-Previous Year
-Papers PDF
-PRACTICE MORE, SCORE HIGHER!
-25,000+
-AVAILABLE IN
-DOWNLOAD THE APP
-
-<!-- page 19 -->
+<!-- page 17 -->
 
 Lh2eppv  GET IT ON
  Gole Play

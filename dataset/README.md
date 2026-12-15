@@ -22,6 +22,8 @@
 - `images` is filled only where text cannot carry the question (137 of 18,699): figures, diagrams, charts and chemical structures. Questions printed only in Assamese, Bengali, Bodo, Garo or Hmar were removed in December 2026, as were 42 whose image was not a diagram and could not be read as text (see `pipeline/language_cleanup_2026-12.json`).
 - `in_site`: 1 if the question is usable on the website.
 - For APSC posts the cycle is the advertisement year, not the exam date.
+- 54 of the PDFs reached us with stamps, adverts or scanner-app footers from coaching and job sites. These were removed, and the questions themselves were left as they were: [`stamps-removed.csv`](stamps-removed.csv) lists each file with its original checksum, the advert pages deleted, and the site that typed up the paper where one did.
+- Every PDF carries a light AxomRank mark and a small footer, "Study copy from AxomRank". The papers belong to the bodies that set them. Copies without the mark are in the release [`pyq-original-pdfs-v1`](https://github.com/axomrank/assam-exam-pyq/releases/tag/pyq-original-pdfs-v1) and in git history at `7d9b781`.
 
 ## All questions in one table
 - `assam_pyq_all_questions.csv` and `assam_pyq.sqlite` (table `questions`): all 18,699 items, one row each. `status` is `classified` for the 18,622 real questions; the rest are exam instructions or blank items.

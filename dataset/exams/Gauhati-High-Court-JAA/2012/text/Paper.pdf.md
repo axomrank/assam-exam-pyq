@@ -57,20 +57,6 @@ Page 1 of 12
 
 <!-- page 2 -->
 
-Test  Prime
-ALL EXAMS,
-ONE SUBSCRIPTION
-70,000+  Personalised  Unlimited
-Mock Tests  Report Card  Re-Attempt
-600+  Previous Year  500%
-Exam Covered  Papers  Refund
-Z
-IBPS  NABARD
-. NDIAN RA
-ATTEMPT FREE MOCK NOW
-
-<!-- page 3 -->
-
 Lh2eppA  GET IT ON
 Gooe Play
 President of India- Rajya Sabha- Lok Sabha
@@ -124,7 +110,7 @@ Which of the following prominently fought for and got widow marriage legalised ?
 41Vande Matram was first sung at the session of the Indian National Congress
 Page 2 of 12
 
-<!-- page 4 -->
+<!-- page 3 -->
 
 Lh2eppA  4  GET IT ON
 GoePlay
@@ -178,7 +164,7 @@ Which of the following formulates fiscal policy?
 6The light year is the unit of
 Page 3 of 12
 
-<!-- page 5 -->
+<!-- page 4 -->
 
 Adda247  GET IT ON
 Gooe Play
@@ -232,7 +218,7 @@ was shot dead.
 (a) needs (b) need  (c) does not need (d) is needed
 Page 4 of 12
 
-<!-- page 6 -->
+<!-- page 5 -->
 
 Lh2eppA  GET IT ON
 Google Play
@@ -287,7 +273,7 @@ aggravating the situation  (d) taking advantage of troubled conditions for perso
 (a) succeeded  (b) in confusion
 Page 5 of 12
 
-<!-- page 7 -->
+<!-- page 6 -->
 
 Lh2eppA  GET IT ON
 Goe Play
@@ -343,7 +329,7 @@ promotion of this tea in the world market. In fact, apart from intensifying the 
 drinking Darjeeling tea should be 125_  as a 'concept'. But the generic __126_  of
 Page 6 of 12
 
-<!-- page 8 -->
+<!-- page 7 -->
 
 Lh2eppA  A  GET IT ON
 Goe Play
@@ -397,7 +383,7 @@ sheet.
 (b) Improve  (c) depend  (c) soften  (d)  worsen
 Page 7 of 12
 
-<!-- page 9 -->
+<!-- page 8 -->
 
 Lh2eppA  A  GET IT ON
 Goe Play
@@ -452,7 +438,7 @@ to turn again to the right to ride 4 k m more, towards which direction is he mov
 (a) North  (b) West  (c)East  (d) south
 Page 8 of 12
 
-<!-- page 10 -->
+<!-- page 9 -->
 
 Lh2eppA  GET IT ON
 GoePlay
@@ -507,7 +493,7 @@ given statements, disregarding commonly known facts. Give answer:
 (c) If neither I nor II follows and
 Page 9 of 12
 
-<!-- page 11 -->
+<!-- page 10 -->
 
 Lh2eppA  GET IT ON
 GoGoe Play
@@ -563,7 +549,7 @@ Rs. 3042. The number of members present in the' party was
 (a) 2  (b) 32  (c) 42  (d) 39
 Page 10 of 12
 
-<!-- page 12 -->
+<!-- page 11 -->
 
 Lh2eppA  4  GET IT ON
 Gooe Play
@@ -618,7 +604,7 @@ side of C and right of A. B is to the right of D. Which of the house is in the m
 (a) A (b) B  (c) D  (d) E
 Page 11 of 12
 
-<!-- page 13 -->
+<!-- page 12 -->
 
 Lheepp  GET IT ON
 Googe Play

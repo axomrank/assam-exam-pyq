@@ -54,20 +54,6 @@ Scanned by CamScanner
 
 <!-- page 2 -->
 
-Test  Prime
-ALL EXAMS,
-ONE SUBSCRIPTION
-70,000+  Personalised  Unlimited
-Mock Tests  Report Card  Re-Attempt
-600+  Previous Year  500%
-Exam Covered  Papers  Refund
-Z
-IBPS  NABARD
-. NDIAN RA
-ATTEMPT FREE MOCK NOW
-
-<!-- page 3 -->
-
 Lh2eppA
 8. What is the proportion of seats
 reserved for  women  as  the
@@ -119,7 +105,7 @@ tribal areas in Assam, Meghalaya,  Tripura and Mizoram?
 [ P.T.O.
 Scanned by CamScanner
 
-<!-- page 4 -->
+<!-- page 3 -->
 
 Adda247
 14. The Council of Ministers includes
@@ -163,7 +149,7 @@ Dynasty?
 () Dharmapala
 Scanned by CamScanner
 
-<!-- page 5 -->
+<!-- page 4 -->
 
 Adda247
 20. Which of the following is known as
@@ -224,7 +210,7 @@ Station
 [ P.T.O.
 Scanned by CamScanner
 
-<!-- page 6 -->
+<!-- page 5 -->
 
 Lh2eppA
 27. Which of the following is the major
@@ -286,7 +272,7 @@ by First Five-Year Plan in India was  the growth model developed by
 (D) None of them
 Scanned by CamScanner
 
-<!-- page 7 -->
+<!-- page 6 -->
 
 Lh2epp
 33. Which of the following was never an
@@ -354,7 +340,7 @@ Codes :
 [ P.T.O.
 Scanned by CamScanner
 
-<!-- page 8 -->
+<!-- page 7 -->
 
 Lh2eppV
 37. Which of the following is responsible
@@ -423,7 +409,7 @@ human consumption" is called
 8
 Scanned by CamScanner
 
-<!-- page 9 -->
+<!-- page 8 -->
 
 Lh2eppA
 42. Who used to give the final approval
@@ -487,7 +473,7 @@ UTVDTU
 [ P.T.O.
 Scanned by CamScanner
 
-<!-- page 10 -->
+<!-- page 9 -->
 
 Lh2epp
 50. Arun said, "This girl is the wife of the
@@ -548,7 +534,7 @@ C) 50%
 D) 75%
 Scanned by CamScanner
 
-<!-- page 11 -->
+<!-- page 10 -->
 
 Lh2epp
 56. A hill will always have
@@ -606,7 +592,7 @@ Pakistan
 [ P.T.O.
 Scanned by CamScanner
 
-<!-- page 12 -->
+<!-- page 11 -->
 
 Lh2eppA
 63. The  group of organisms which
@@ -665,7 +651,7 @@ Saudi Arabia
 (D) Afghanistan
 Scanned by CamScanner
 
-<!-- page 13 -->
+<!-- page 12 -->
 
 Lh2eppy
 6 In which city did India's first e-court
@@ -731,7 +717,7 @@ Kadambari
 (P.T.O.
 Scanned by CamScanner
 
-<!-- page 14 -->
+<!-- page 13 -->
 
 Adda247
 76. Which one of the following scholars
@@ -777,7 +763,7 @@ mothers
 14
 Scanned by CamScanner
 
-<!-- page 15 -->
+<!-- page 14 -->
 
 Adda247
 . Which Indian actor is also a recipient
@@ -825,7 +811,7 @@ French word
 Scanned by CamScanner
 Addal
 
-<!-- page 16 -->
+<!-- page 15 -->
 
 Lh2eppA
 89. The Room on the Roof was written by
@@ -871,7 +857,7 @@ Puthi?
 16
 Scanned by CamScanner
 
-<!-- page 17 -->
+<!-- page 16 -->
 
 Lh2eppA
 95. The 'Buranji' written by Ratna

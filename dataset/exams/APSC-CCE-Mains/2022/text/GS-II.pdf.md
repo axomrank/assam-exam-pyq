@@ -21,20 +21,6 @@ CCM/03/22/101  1  [ Contd.
 
 <!-- page 2 -->
 
-Test  Prime
-ALL EXAMS,
-ONE SUBSCRIPTION
-70,000+  Personalised  Unlimited
-Mock Tests  Report Card  Re-Attempt
-600+  Previous Year  500%
-Exam Covered  Papers  Refund
-Z
-IBPS  NABARD
-. NDIAN RA
-ATTEMPT FREE MOCK NOW
-
-<!-- page 3 -->
-
 Lh2eppA  GET IT ON
 Gola
 1. What do you mean by the 'basic structure' of the Constitution of India? Discuss
@@ -71,7 +57,7 @@ to-people contacts of kinship and culture." Examine critically.
 CCM/03/22/101  2  [ Contd.
 a
 
-<!-- page 4 -->
+<!-- page 3 -->
 
 Lh2eppA  GET IT ON
 Google Play

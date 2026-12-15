@@ -83,20 +83,6 @@ Scanned by CamScanner
 
 <!-- page 2 -->
 
-Test  Prime
-ALL EXAMS,
-ONE SUBSCRIPTION
-70,000+  Personalised  Unlimited
-Mock Tests  Report Card  Re-Attempt
-600+  Previous Year  500%
-Exam Covered  Papers  Refund
-Z
-IBPS  NABARD
-. NDIAN RA
-ATTEMPT FREE MOCK NOW
-
-<!-- page 3 -->
-
 Adda247
 14. Aximat Jar Heral Xeema is a  18. While  Rabindranath  Tagore
 landmark in Assamese  novel  conferred the title Mahatma' upon
@@ -177,7 +163,7 @@ The Indus  )3·8 million years ago
 RKB-I-20/71-C  5
 Scanned by CamScanner
 
-<!-- page 4 -->
+<!-- page 3 -->
 
 Lh2eppA
 30. Which water resource project covers  35. Lieutenant Commander Ms. Karabi
@@ -264,7 +250,7 @@ Atal Bihari Vajpayce  Balwant Rai Mehta Committee
 RKB-1-20/71-C
 Scanned by CamScanner
 
-<!-- page 5 -->
+<!-- page 4 -->
 
 Adda247
 47. Equal opportunity in matters of  50. As per the Tripartite Assam Accord
@@ -351,7 +337,7 @@ Jagdish Bhagwati
 RKB-I-20/71-C
 Scanned by CamScanner
 
-<!-- page 6 -->
+<!-- page 5 -->
 
 Adda247
 59. The Department of Act East Policy  63. Plants growing under direct sunlight
@@ -437,7 +423,7 @@ b  p  .() endocytosis
 RKB-1-20/71-C
 Scanned by CamScanner
 
-<!-- page 7 -->
+<!-- page 6 -->
 
 Adda247
 73. Who won the Nobel Prize in Physics  78. A washing machine works on the
@@ -516,7 +502,7 @@ Mars?  year 2020 was won by
 RKB-I-20/71-C  13  [P.T.O.
 Scanned by CamScanner
 
-<!-- page 8 -->
+<!-- page 7 -->
 
 Lh2eppA
 90. Sittwe Port in Myanmar, which is  93. Which among the following removed

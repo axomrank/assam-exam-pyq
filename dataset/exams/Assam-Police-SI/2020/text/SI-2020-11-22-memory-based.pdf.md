@@ -8,20 +8,6 @@ Memory Based Paper
 
 <!-- page 2 -->
 
-Test  Prime
-ALL EXAMS,
-ONE SUBSCRIPTION
-70,000+  Personalised  Unlimited
-Mock Tests  Report Card  Re-Attempt
-600+  Previous Year  500%
-Exam Covered  Papers  Refund
-Z
-IBPS  NABARD
-. NDIAN RA
-ATTEMPT FREE MOCK NOW
-
-<!-- page 3 -->
-
 Lh2epp  GET IT ON
 Google Play
 100 Questions
@@ -62,7 +48,7 @@ Correct Option - 2
 Que. 6  In which state of Indian in festival Pongal celebrated?
 1.  Kerala
 
-<!-- page 4 -->
+<!-- page 3 -->
 
 Lh2epp  GET IT ON
 Google Play
@@ -104,7 +90,7 @@ Que. 12  Match List I with List Il
 List - I  List - II
 (A) Kamrupa  (I)  Harishchandra
 
-<!-- page 5 -->
+<!-- page 4 -->
 
 Lh2epp  GET IT ON
 Google Play
@@ -148,7 +134,7 @@ Que. 17  The Khajuraho temple were built by which dynasty?
 1.  Chandela
 2.  Paramara
 
-<!-- page 6 -->
+<!-- page 5 -->
 
 Lh2epp  GET IT ON
 Google Play
@@ -192,7 +178,7 @@ memorable for the resolution on Fundamental Rights?
 3.  C.R Das
 4.  Sardar Vallabhbhai Patel
 
-<!-- page 7 -->
+<!-- page 6 -->
 
 Lh2epp  GET IT ON
 Google Play
@@ -236,7 +222,7 @@ Que. 29  Who were 'Paiks' in the Ahom state?
 4.  None of the above
 Correct Option - 3
 
-<!-- page 8 -->
+<!-- page 7 -->
 
 Lh2epp  GET IT ON
 Google Play
@@ -279,7 +265,7 @@ Correct Option - 2
 Que. 36  Match the List - I with List - II :
 List - I  List - II
 
-<!-- page 9 -->
+<!-- page 8 -->
 
 Lh2epp  GET IT ON
 Google Play
@@ -322,7 +308,7 @@ Correct Option - 1
 Que. 41  With reference to the North-Eastern hills, consider the following pairs:
 Hills/ Ranges  Features
 
-<!-- page 10 -->
+<!-- page 9 -->
 
 Lh2epp  GET IT ON
 Google Play
@@ -367,7 +353,7 @@ Correct Option - 4
 Que. 46  In which of the following states was the Panchayati Raj first introduced?
 1.  Rajasthan
 
-<!-- page 11 -->
+<!-- page 10 -->
 
 Lh2epp  GET IT ON
 Google Play
@@ -411,7 +397,7 @@ Que. 52  In which of the following spheres, the Mughals have greatly contributed
 2.  Painting
 3. Sculpture
 
-<!-- page 12 -->
+<!-- page 11 -->
 
 Lh2epp  GET IT ON
 Google Play
@@ -455,7 +441,7 @@ Que. 57  Who among the following became the first Indian to win grand slam title
 None of the above
 Correct Option - 2
 
-<!-- page 13 -->
+<!-- page 12 -->
 
 Lh2epp  GET IT ON
 Google Play
@@ -498,7 +484,7 @@ open for subscription up to
 Correct Option - 2
 Que. 64  Simon Commission of 1927 was boycotted because
 
-<!-- page 14 -->
+<!-- page 13 -->
 
 Lh2epp  GET IT ON
 Google Play
@@ -542,7 +528,7 @@ AGMSY, CIOUA, EKQWC, __, IOUAG, KQWCI.
 4.  GMTXE
 Correct Option - 3
 
-<!-- page 15 -->
+<!-- page 14 -->
 
 Lh2epp  GET IT ON
 Google Play
@@ -587,7 +573,7 @@ showing '2'?
 1  2  4  6
 1  5
 
-<!-- page 16 -->
+<!-- page 15 -->
 
 Lh2epp  GET IT ON
 Google Play
@@ -632,7 +618,7 @@ length of the platform is  m.
 4.  682
 Correct Option - 2
 
-<!-- page 17 -->
+<!-- page 16 -->
 
 Lh2epp  GET IT ON
 Google Play
@@ -674,7 +660,7 @@ the ratio of their ages after 3 years?
 4.  24 : 47
 Correct Option - 3
 
-<!-- page 18 -->
+<!-- page 17 -->
 
 Lh2eppA  GET IT ON
 Google Play
@@ -719,7 +705,7 @@ A stopped clock (A)/ is right (B)/ twice in a day (C)/ No error (D)/
 2. D
 3. C
 
-<!-- page 19 -->
+<!-- page 18 -->
 
 Lh2epp  GET IT ON
 Google Play
@@ -762,7 +748,7 @@ Que. 97  Select the most appropriate option to fill in the blank.
 My grandfather will come here _—_ a week.
 1. before
 
-<!-- page 20 -->
+<!-- page 19 -->
 
 Lh2epp  GET IT ON
 Google Play

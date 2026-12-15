@@ -38,30 +38,6 @@ The candidate must ensure that the OMR Sheet is signed by the Invigilator before
 
 <!-- page 2 -->
 
-Test  ALL EXAMS,
-Prime  ONE SUBSCRIPTION
-By Adda247  Test. Analyze. Improve. Repeat.
-Don't just prepare. Perform.
-Test Prime — built only for mock tests.
-1,50,000+  25,000+
-Mock Tests  Previous Year Papers
-800+  500% Refund
-Exam Covered  on Selection
-5 lakh+  Daily  Job Alerts
-Free Quizzes  PDF  Free PDFs  Stay Updated
-Multilingual  All India
-Detailed Solution  Rankings
-Compete with lakhs.  2  3
-Strong and Weak Areas  Rank. Improve. Repeat.
-Adda247 test prime
-Rating  Editors' choice  New
-Test  Adda247 Test Prime
-Prime  Adda Education · Education
-By Adda247  Installed
-DOWNLOAD THE APP
-
-<!-- page 3 -->
-
 Lh2eppv
 India and their games are given below :
 a.  TarundeepRai
@@ -113,7 +89,7 @@ IV. India has been ranked 120th position in the sustainable development report
 The names of schemes of Govt. of India and their implementation years are
 VD a-IV, b-I, c-II, d-III
 
-<!-- page 4 -->
+<!-- page 3 -->
 
 Lh2eppv  GET IT ON
 GooePlay
@@ -145,7 +121,7 @@ Find the correct match—
 ()a-IV, b-III, c-II, d−I  (Da-III, b-I, c-IV, d-II
 BED/A  4
 
-<!-- page 5 -->
+<!-- page 4 -->
 
 Lh2eppv
 Name of Assamese Poets
@@ -195,7 +171,7 @@ III. PARAKH is proposed a national assessment center.
 IV. Access, equity and quality are only the fundamental pillars of NEP 2020.
 8.The name of Covid vaccines and their developers are given below :
 
-<!-- page 6 -->
+<!-- page 5 -->
 
 Lh2eppv  GET IT ON
 Googe Play
@@ -229,7 +205,7 @@ Duty?
 (D)To abide by the Constitution and respect its ideals
 BED/A  6
 
-<!-- page 7 -->
+<!-- page 6 -->
 
 Lh2eppv  GET IT ON
 GoGoe Play
@@ -259,7 +235,7 @@ Rajasthan Royals  (Royal Challengers
 measles  diphtheria
 BED/A  7  [ P.T.O.
 
-<!-- page 8 -->
+<!-- page 7 -->
 
 Lh2eppv  GET IT ON
 Gooe Play
@@ -287,7 +263,7 @@ APadma Multipurpose Bridge  (B)Bangabandhu Bridge
 ()Private ownership of property (D) Common worship
 BED/A  8
 
-<!-- page 9 -->
+<!-- page 8 -->
 
 Lh2eppv  GET IT ON
 Gooe Play
@@ -315,7 +291,7 @@ you?
 (D)You will give clues to lead the student to the answer of the question.
 BED/A  9  [ P.T.O.
 
-<!-- page 10 -->
+<!-- page 9 -->
 
 Lh2eppv  GET IT ON
 Googe Play
@@ -347,7 +323,7 @@ may increase
 the bright pupils
 BED/A  10
 
-<!-- page 11 -->
+<!-- page 10 -->
 
 Lh2eppv  GET IT ON
 oPlay
@@ -384,7 +360,7 @@ Wister's mountains offer make it a favourite destination for vacationing
 Ballerians.
 BED/A  11  [P.T.O.
 
-<!-- page 12 -->
+<!-- page 11 -->
 
 Lh2eppv
 (A) 3
@@ -432,7 +408,7 @@ Which number should replace the question mark?
 39. FISCAL, SCRIBE, SELECT, INSIDE, MAYHEM, PURIFY, FLANGE , ?????
 Which square below should replace the question mark in the above figure ?
 
-<!-- page 13 -->
+<!-- page 12 -->
 
 Lh2eppv  GET IT ON
 Gola
@@ -458,7 +434,7 @@ Both I and II follows
 [C?] Neither I nor II follows
 BED/A  13  (P.T.O.
 
-<!-- page 14 -->
+<!-- page 13 -->
 
 Lh2eppA
 Thursday
@@ -508,7 +484,7 @@ because an old member has been replaced by a young member. Find how much
 Anil had some mangoes. He sold 40% more than he ate. If he sold 70 mangoes,
 50.Four-fifth of a number is greater than three-fourth of the number by 4. Find the
 
-<!-- page 15 -->
+<!-- page 14 -->
 
 LheeppA
 51. The average of first 50 natural numbers is
@@ -547,7 +523,7 @@ B11
 )The boy told that who dared call him a thief.
 (D)The boy wondered who dared call a thief.
 
-<!-- page 16 -->
+<!-- page 15 -->
 
 Lh2eppA  GET IT ON
 Gooe Play
@@ -573,7 +549,7 @@ can be substituted for the given words/sentences :
 Native  BEmigrant
 BED/A  16
 
-<!-- page 17 -->
+<!-- page 16 -->
 
 Lh2eppV  GET IT ON
 GoGoe Play
@@ -607,62 +583,7 @@ A hummingbird's wings flap at a rate of about 80 times per second and its tiny h
 beats more than 1000 times per minute. This is why they must consume relatively
 BED/A  17  (P.T.O.
 
-<!-- page 18 -->
-
-Test
-Prime
-By Adda247
-Free
-PDF
-PDF's
-High-Quality | Exam-Wise | Updated Regularly
-ATTEMPT AS
-MOCK
-Turn PDFs into real exam experience.
-Analyze. Improve. Succeed.
-Topic-wise &  Download &
-Exam-wise PDFs  Study Offline
-E
-Banking  SSC  Railway  Teaching
-on
-Bihar  UP  Punjab  WB
-Previous Year Papers PDF
-Search
-Banking  JAIIB & CAIIB  SSC  Railways
-April 2026
-11th Apr (Shift: 1)
-HINDI
-RBI Assistant Pre 2026 Mem...
-100 Ques 60 Mins
-11th Apr (Shift: 1)
-ENGLISH
-RBI Assistant Pre 2026 Mem...
- 100 Ques 60 Mins
-11th Apr (Shift: 2)
-HINDI
-RBI Assistant Pre 2026 Mem...
-100 Ques 60 Mins  MONAY CNOO
-11th Apr (Shift: 2)
-ENGLISH
-RBI Assistant Pre 2026 Mem...
-100 Ques 60 Mins
-February 2026
-22nd Feb (Shift: 1)
-ENGLISH
-BOB Office Assistant MBT (...
-Attempt as Mock  Smart Analysis
-& Track Score  & Performance
-UGC  Agriculture  Nursing
-Anih
-Odisha  TN  AP & Telangana  Haryana
-Previous Year
-Papers PDF
-PRACTICE MORE, SCORE HIGHER!
-25,000+
-AVAILABLE IN
-DOWNLOAD THE APP
-
-<!-- page 19 -->
+<!-- page 17 -->
 
 Lh2eppv  GET IT ON
 Google  Play

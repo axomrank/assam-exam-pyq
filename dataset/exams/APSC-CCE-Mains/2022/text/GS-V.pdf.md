@@ -22,20 +22,6 @@ CCM/06/22/104  1  [ Contd.
 
 <!-- page 2 -->
 
-Test  Prime
-ALL EXAMS,
-ONE SUBSCRIPTION
-70,000+  Personalised  Unlimited
-Mock Tests  Report Card  Re-Attempt
-600+  Previous Year  500%
-Exam Covered  Papers  Refund
-Z
-IBPS  NABARD
-. NDIAN RA
-ATTEMPT FREE MOCK NOW
-
-<!-- page 3 -->
-
 Lh2eppA  GET IT ON
 Gola
 1. Discuss the role, function and composition of the State Innovation and
@@ -73,7 +59,7 @@ climate change impacts? Briefly describe about four life actions you may take
 up to reduce your carbon footprint.  (Answer in 250 words) 15
 CCM/06/22/104  2  [ Contd.
 
-<!-- page 4 -->
+<!-- page 3 -->
 
 Lh2eppV  GET IT ON
 Golay

@@ -41,30 +41,6 @@ Page- 1
 
 <!-- page 2 -->
 
-Test  ALL EXAMS,
-Prime  ONE SUBSCRIPTION
-By Adda247  Test. Analyze. Improve. Repeat.
-Don't just prepare. Perform.
-Test Prime — built only for mock tests.
-1,50,000+  25,000+
-Mock Tests  Previous Year Papers
-800+  500% Refund
-Exam Covered  on Selection
-5 lakh+  Daily  Job Alerts
-Free Quizzes  PDF  Free PDFs  Stay Updated
-Multilingual  All India
-Detailed Solution  Rankings
-Compete with lakhs.  2  3
-Strong and Weak Areas  Rank. Improve. Repeat.
-Adda247 test prime
-Rating  Editors' choice  New
-Test  Adda247 Test Prime
-Prime  Adda Education · Education
-By Adda247  Installed
-DOWNLOAD THE APP
-
-<!-- page 3 -->
-
 Adda247  GET IT ON
 Google Play
 1.  Which of the following is not included in the Fundamental Rights in the
@@ -100,7 +76,7 @@ v (C) Above 7 years of age and can read in any language
 B/EDA  3  [ P.T.O.
 Page- 2
 
-<!-- page 4 -->
+<!-- page 3 -->
 
 Lh2eppA
 (A) Radcliffe line
@@ -152,7 +128,7 @@ Which of the following is not one of the pillars of Aatmanirbhar Bharat
 Which of the following aims to ensure 'Per Drop More Crop'?
 11. The name of ArjunaAwardees, 2020and their sports are given as
 
-<!-- page 5 -->
+<!-- page 4 -->
 
 Adda247
 as —
@@ -212,7 +188,7 @@ IV. The target year to achieve SDGs is 2030,
 14. Which of the following is not a function of Reserve Bank of India ?
 15. ICT initiatives in Indian education and their main functions are given as—
 
-<!-- page 6 -->
+<!-- page 5 -->
 
 Lh2eppv
 (A) 5+3+3+4
@@ -270,7 +246,7 @@ Immediate feedback is an essential characteristic of :
 22. The term least restrictive environment', refers to the education of :
 (A) Disabled /. Differently-abled children
 
-<!-- page 7 -->
+<!-- page 6 -->
 
 Lh2epp
 of School
@@ -328,7 +304,7 @@ Page- 6
 (ii) Try to find out the limitations of the students and take disciplinary
 (iv) Have an oral delivery that is direct, audible to all students, and free
 
-<!-- page 8 -->
+<!-- page 7 -->
 
 Lh2eppv
 effectiveness of learning ?
@@ -375,7 +351,7 @@ Page- 7
 33. The HCF and LCM of two numbers are 44 and264 respectively. If the first  number is divided by2, thequotient is 44. What isthe other number?
 The present ages of father and son are in the ratio 5:2. After 5 years, the  ratio will be 7:3. The present age of the son is —
 
-<!-- page 9 -->
+<!-- page 8 -->
 
 Lh2eppA
 to
@@ -439,7 +415,7 @@ new number is 18 less than the original number. The number is :
 a certain code,GAMESMAN is
 Insert the missing number in the following series :
 
-<!-- page 10 -->
+<!-- page 9 -->
 
 Adda247
 126, 127, 130, 135, 142, 151, 165
@@ -488,7 +464,7 @@ What should come inplace of the question mark of 4:17:: 7:?
 the following.numbers?
 49. At what time between 3 and 4 O'clock will the hands of a watch point
 
-<!-- page 11 -->
+<!-- page 10 -->
 
 Lh2eppA  GET IT ON
 Gooe Play
@@ -528,7 +504,7 @@ D
 2
 Page- 10
 
-<!-- page 12 -->
+<!-- page 11 -->
 
 Adda247
 56.
@@ -578,7 +554,7 @@ firms are having trouble with industrial relations.
 61. The word nearest in meaning to the word vindictive' is
 Someone leaving one's own country to live permanently in another country:
 
-<!-- page 13 -->
+<!-- page 12 -->
 
 Lh2eppA  GET IT ON
 Gooe Play
@@ -610,62 +586,7 @@ after a few uses.  [ P.T.O.
 BED/A
 Page- 12
 
-<!-- page 14 -->
-
-Test
-Prime
-By Adda247
-Free
-PDF
-PDF's
-High-Quality | Exam-Wise | Updated Regularly
-ATTEMPT AS
-MOCK
-Turn PDFs into real exam experience.
-Analyze. Improve. Succeed.
-Topic-wise &  Download &
-Exam-wise PDFs  Study Offline
-E
-Banking  SSC  Railway  Teaching
-on
-Bihar  UP  Punjab  WB
-Previous Year Papers PDF
-Search
-Banking  JAIIB & CAIIB  SSC  Railways
-April 2026
-11th Apr (Shift: 1)
-HINDI
-RBI Assistant Pre 2026 Mem...
-100 Ques 60 Mins
-11th Apr (Shift: 1)
-ENGLISH
-RBI Assistant Pre 2026 Mem...
- 100 Ques 60 Mins
-11th Apr (Shift: 2)
-HINDI
-RBI Assistant Pre 2026 Mem...
-100 Ques 60 Mins  MONAY CNOO
-11th Apr (Shift: 2)
-ENGLISH
-RBI Assistant Pre 2026 Mem...
-100 Ques 60 Mins
-February 2026
-22nd Feb (Shift: 1)
-ENGLISH
-BOB Office Assistant MBT (...
-Attempt as Mock  Smart Analysis
-& Track Score  & Performance
-UGC  Agriculture  Nursing
-Anih
-Odisha  TN  AP & Telangana  Haryana
-Previous Year
-Papers PDF
-PRACTICE MORE, SCORE HIGHER!
-25,000+
-AVAILABLE IN
-DOWNLOAD THE APP
-
-<!-- page 15 -->
+<!-- page 13 -->
 
 Lh2eppA  GET IT ON
 Golay

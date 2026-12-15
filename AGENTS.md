@@ -19,7 +19,7 @@ Previous-year question bank for Assam recruitment exams. Part of AxomRank: see R
 ## Rules
 
 - Never present a worked solution as an official key. Keep `answer_source` accurate
-- Keep original PDFs and images byte-for-byte
+- Do not alter original PDFs or images. One exception: `pipeline/scripts/strip_watermarks.py` removed third-party website stamps, advert pages and scanner-app footers from the PDFs listed in `dataset/stamps-removed.csv` (the untouched files are in git history at `7d9b781`). That list also credits the sites that typed up a paper (`typed_up_by`); keep it. Never remove official seals, headers, QR codes or signatures. Every PDF also carries the AxomRank mark and a "Study copy" footer from `pipeline/scripts/brand_pdfs.py`; for a new PDF run `strip_watermarks.py`, then `brand_pdfs.py`, then update sizes in the download site's `data/files.json`
 - Topic labels only come from `pipeline/taxonomy/tree/*.txt`; fix a label by editing the tree, never the CSV
 - Record every editorial change in `pipeline/checked_bank/editorial_revisions.json`, with the original wording
 - Historical current-affairs questions are answered as at the exam date

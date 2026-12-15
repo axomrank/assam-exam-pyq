@@ -10,20 +10,6 @@ Previous Year Paper
 <!-- page 2 -->
 
 Adda247
-TestPrime
-ALL EXAMS, ONE SUBSCRIPTION
-a+
-1,00,000+  Personalised  Unlimited
-Mock Tests  Report Card  Re-Attempt
-B
-600+  25,000+ Previous  500%
-Exam Covered  Year Papers  Refund
-IBPS  NABARD
-ATTEMPT FREE MOCK NOW
-
-<!-- page 3 -->
-
-Adda247
 12-
 Group A
 1.  What will be the percentage of increase in
@@ -119,7 +105,7 @@ If on entry all are wearing red caps, turn
 .Red
 simple interest, will a certain sum of money 3. CANDID
 
-<!-- page 4 -->
+<!-- page 3 -->
 
 Lh2eppv
 Gopi's cap to white
@@ -209,7 +195,7 @@ Oliver Cutter
 31.)  )Which one is the first modern Assamese
 play?
 
-<!-- page 5 -->
+<!-- page 4 -->
 
 Lh2epp
 a)Jibonor Batot  ) Ramnavami
@@ -302,7 +288,7 @@ b) Proper Resource Analysis.
  c) Participatory Rural Appraisal.
 Poverty Reduction Approach.
 
-<!-- page 6 -->
+<!-- page 5 -->
 
 Lh2eppA
 .Who is the ultimate authority for selection  (8
@@ -397,7 +383,7 @@ situated?
 Washington  London
 Geneva  d) None of these.
 
-<!-- page 7 -->
+<!-- page 6 -->
 
 Adda247
 ."My Experiments with Truth" is written by -
@@ -497,7 +483,7 @@ constituent of biogas?
 a) Mathane and carbon dioxide
 b) Methane and carbon monoxide
 
-<!-- page 8 -->
+<!-- page 7 -->
 
 Lhaeppv
 c) Hydrogen and carbon dioxide

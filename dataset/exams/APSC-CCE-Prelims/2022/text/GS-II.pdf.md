@@ -57,20 +57,6 @@ one-fourth (O·25) of the marks assigned to that question will be deducted as pe
 
 <!-- page 2 -->
 
-Test  Prime
-ALL EXAMS,
-ONE SUBSCRIPTION
-70,000+  Personalised  Unlimited
-Mock Tests  Report Card  Re-Attempt
-600+  Previous Year  500%
-Exam Covered  Papers  Refund
-Z
-IBPS  NABARD
-. NDIAN RA
-ATTEMPT FREE MOCK NOW
-
-<!-- page 3 -->
-
 Lheeppv  GET IT ON
 Gooe Play
 Read the following passage carefully and answer Question Nos. 1 and 2 :
@@ -104,7 +90,7 @@ residence. The warning was never given. As with the others who had continued to 
 in the area, it seemed that the Wodehouses did not really appreciate the extent of the
 BBDC-II-22/96-D  2
 
-<!-- page 4 -->
+<!-- page 3 -->
 
 Adda247  GET IT ON
 Gooe Play
@@ -141,7 +127,7 @@ radio and tobacco.
 radio and tobacco.
 BBDC-II-22/96-D  3  [ P.T.O.
 
-<!-- page 5 -->
+<!-- page 4 -->
 
 Lh2eppV  GET IT ON
 Gooe Play
@@ -180,7 +166,7 @@ undertake hardships and risks, extraordinary power of perseverance, endurance an
 keenness of purpose before climbing a mountain. Up there where the intention is to
 BBDC-II-22/96-D  4
 
-<!-- page 6 -->
+<!-- page 5 -->
 
 Adda247  GET IT ON
 Gooe Play
@@ -215,7 +201,7 @@ the use of Diclofenac for veterinary use in 2oo6, but it is still widely used. T
 extinction of vultures has caused diseases in the country as rats and dogs moved
 BBDC-II-22/96-D  5  [P.T.O.
 
-<!-- page 7 -->
+<!-- page 6 -->
 
 Adda247  GET IT ON
 Gooe Play
@@ -253,7 +239,7 @@ C) Right to Interference
 (D) Right to Information
 BBDC-II-22/96-D  6
 
-<!-- page 8 -->
+<!-- page 7 -->
 
 Adda247  GET IT ON
 Goe Play
@@ -290,7 +276,7 @@ of
 (D) None of the above
 BBDC-II-22/96-D  7  [ P.T.O.
 
-<!-- page 9 -->
+<!-- page 8 -->
 
 Lh2eppv  GET IT ON
 Goo Play
@@ -321,7 +307,7 @@ Both (A) and (B)
 (D) None of the above
 BBDC-II-22/96-D  8
 
-<!-- page 10 -->
+<!-- page 9 -->
 
 Adda247  GET IT ON
 Gooe Play
@@ -352,7 +338,7 @@ Select the correct answer using the codes given below.
 (Neither (i) nor (ii)
 BBDC-II-22/96-D  9  [ P.T.O.
 
-<!-- page 11 -->
+<!-- page 10 -->
 
 Lh2eppA  GET IT ON
 Goe Play
@@ -376,7 +362,7 @@ Uvij
 Ujiv
 BBDC-II22/96-D  10
 
-<!-- page 12 -->
+<!-- page 11 -->
 
 Adda247  GET IT ON
 Gooe Play
@@ -402,7 +388,7 @@ Choose the correct one from the followingalternatives.
 (D) Figure (iv) depicts the data most accurately
 BBDC-II-22/96-D  11  [ P.T.O.
 
-<!-- page 13 -->
+<!-- page 12 -->
 
 Lh2eppA  GET IT ON
 Gooe Play
@@ -416,7 +402,7 @@ above?
 (D)
 BBDCII-22/96-D  12
 
-<!-- page 14 -->
+<!-- page 13 -->
 
 Adda247  GET IT ON
 Gooe Play
@@ -448,7 +434,7 @@ Now, choose the correct one fromthe following alternatives.
 (D) Neither conclusion (i) nor conclusion (ii) is correct
 BBDC-II-22/96-D  13  a-beiss  [P.T.O.
 
-<!-- page 15 -->
+<!-- page 14 -->
 
 Adda247  GET IT ON
 Gooe Play
@@ -474,7 +460,7 @@ woVi
 (D) Neither conclusion (i) nor conclusion (i) is correct
 BBDC-II-22/96-D  14  BBDG-IPSSN
 
-<!-- page 16 -->
+<!-- page 15 -->
 
 Lh2eppA
 decade :
@@ -517,7 +503,7 @@ fromthe following alternatives.
 Both conclusions (i) and (ii) are correct
 (D) Neither conclusion (i) nor conclusion (ii) is correct
 
-<!-- page 17 -->
+<!-- page 16 -->
 
 Lh2eppv  GET IT ON
 Gooe Play
@@ -561,7 +547,7 @@ Which of the above assumptions is/are valid?
 (D) Neither assumption (i) nor assumption (ii)
 BBDC-II-22/96-D  16
 
-<!-- page 18 -->
+<!-- page 17 -->
 
 Adda247  GET IT ON
 Gooe Play
@@ -595,7 +581,7 @@ local students?
 (D06-11-09
 BBDC-II-22/96-D  17  [P.T.O.
 
-<!-- page 19 -->
+<!-- page 18 -->
 
 Lh2eppV  GET IT ON
 ole Play
@@ -623,7 +609,7 @@ Ring
 Pitch
 BBDC-II-22/96-D  18  D888
 
-<!-- page 20 -->
+<!-- page 19 -->
 
 Adda247  GET IT ON
 Gooe Play
@@ -659,7 +645,7 @@ Choose the correct alternative.
 (Neither (i) nor (ii) is correct
 BBDC-II-22/96-D  19  [ P.T.O.
 
-<!-- page 21 -->
+<!-- page 20 -->
 
 Adda247  GET IT ON
 Gooe Play
@@ -696,7 +682,7 @@ the erring driver
 (D) Wait for other people to arrive at the spot
 BBDC-II-22/96-D  20
 
-<!-- page 22 -->
+<!-- page 21 -->
 
 Adda247  GET IT ON
 Gooe Play
@@ -732,7 +718,7 @@ elsewhere. You would
 (D) shift people from riverine areas
 BBDC-II-22/96-D  21  [ P.T.O.
 
-<!-- page 23 -->
+<!-- page 22 -->
 
 Adda247  GET IT ON
 Googe Play
@@ -767,7 +753,7 @@ F
 (D) There is no such slice
 BBDC-II-22/96-D  22
 
-<!-- page 24 -->
+<!-- page 23 -->
 
 Lh2eppv  GET IT ON
 Google Py
@@ -805,7 +791,7 @@ would it take to strike eleven at 11 o'clock?
 ()12 seconds
 BBDC-II-22/96-D  23  [P.T.O.
 
-<!-- page 25 -->
+<!-- page 24 -->
 
 Lh2eppV  GET IT ON
 Goplay
@@ -841,7 +827,7 @@ and demanded compensation as she had requested the neighbour to keep an eye
 quantity of fuel consumed, and small gift as a token of gratitude.
 BBDC-II-22/96-D  24
 
-<!-- page 26 -->
+<!-- page 25 -->
 
 Lh2eppV  GET IT ON
 GoPlay
@@ -872,7 +858,7 @@ from the starting point?
 (D) None of the above
 BBDC-II-22/96-D  25  [ P.T.O.
 
-<!-- page 27 -->
+<!-- page 26 -->
 
 Adda247  GET IT ON
 Googe Play
@@ -905,7 +891,7 @@ of the boys is 40 kg, then what is the average weight of the girls?
 () 35.6 kg
 BBDC-II-22/96-D  26
 
-<!-- page 28 -->
+<!-- page 27 -->
 
 Adda247  GET IT ON
 Gooe Play
@@ -933,7 +919,7 @@ empathy
 caring
 BBDC-II-22/96-D  27  [P.T.O.
 
-<!-- page 29 -->
+<!-- page 28 -->
 
 Adda247  GET IT ON
 Gooe Play
@@ -962,7 +948,7 @@ deceptive lie
 black lie
 BBDC-II-22/96-D  28
 
-<!-- page 30 -->
+<!-- page 29 -->
 
 Adda247  GET IT ON
 Gooe Play
@@ -1003,7 +989,7 @@ f n   te s te    i
 (D) Press Council of India (PCI)  8E  (C)
 BBDC-II-22/96-D  29  a-BSS-H[ P.T.O.
 
-<!-- page 31 -->
+<!-- page 30 -->
 
 Lh2eppV  GET IT ON
 Goe Play

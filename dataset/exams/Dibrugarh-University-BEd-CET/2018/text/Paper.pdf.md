@@ -41,30 +41,6 @@ returning.
 
 <!-- page 2 -->
 
-Test  ALL EXAMS,
-Prime  ONE SUBSCRIPTION
-By Adda247  Test. Analyze. Improve. Repeat.
-Don't just prepare. Perform.
-Test Prime — built only for mock tests.
-1,50,000+  25,000+
-Mock Tests  Previous Year Papers
-800+  500% Refund
-Exam Covered  on Selection
-5 lakh+  Daily  Job Alerts
-Free Quizzes  PDF  Free PDFs  Stay Updated
-Multilingual  All India
-Detailed Solution  Rankings
-Compete with lakhs.  2  3
-Strong and Weak Areas  Rank. Improve. Repeat.
-Adda247 test prime
-Rating  Editors' choice  New
-Test  Adda247 Test Prime
-Prime  Adda Education · Education
-By Adda247  Installed
-DOWNLOAD THE APP
-
-<!-- page 3 -->
-
 Lh2eppA
 1. Which one of the following is odd
 to the others?
@@ -131,7 +107,7 @@ P.T.O.
 B.Ed. CET 2018
 la
 
-<!-- page 4 -->
+<!-- page 3 -->
 
 Lh2eppv
 8. Anil introducing a woman in a party
@@ -206,7 +182,7 @@ from 21 to 18
 4
 Addal
 
-<!-- page 5 -->
+<!-- page 4 -->
 
 Lh2eppV
 14. "Mission Indradhanush" has been
@@ -275,7 +251,7 @@ Jaicheng Jai Dohutia
 ()Himanshu Sekhar Das
 [ P.T.O.
 
-<!-- page 6 -->
+<!-- page 5 -->
 
 LheeppV
 20. Which of the following countries
@@ -354,7 +330,7 @@ of an individual in conservation
 of natural resources
 6
 
-<!-- page 7 -->
+<!-- page 6 -->
 
 LheeppA
 27. Which one of the following is not a
@@ -424,7 +400,7 @@ ab__b_aba  abab.
 (D) bbaaa
 | P.T.O.
 
-<!-- page 8 -->
+<!-- page 7 -->
 
 Lheeppv
 33. Book Cover Painting : ?
@@ -480,7 +456,7 @@ at by the boy.
 (D) The beggar was laughed at by
 the boy.
 
-<!-- page 9 -->
+<!-- page 8 -->
 
 Lh2eppA
 30, Two children and one adult
@@ -539,7 +515,7 @@ nm
 (D)  n+2
 9
 
-<!-- page 10 -->
+<!-- page 9 -->
 
 LheeppV
 47. The least number which when
@@ -596,7 +572,7 @@ the same work?
 10
 4
 
-<!-- page 11 -->
+<!-- page 10 -->
 
 Lh2eppA
 54. A man goes 24m due east and then
@@ -670,7 +646,7 @@ a national goal?
 11
 a
 
-<!-- page 12 -->
+<!-- page 11 -->
 
 Lh2eppA
 62. Who is the present Editor in Chief
@@ -741,62 +717,7 @@ industrialization will almost certainly
 prevent that.
 12
 
-<!-- page 13 -->
-
-Test
-Prime
-By Adda247
-Free
-PDF
-PDF's
-High-Quality | Exam-Wise | Updated Regularly
-ATTEMPT AS
-MOCK
-Turn PDFs into real exam experience.
-Analyze. Improve. Succeed.
-Topic-wise &  Download &
-Exam-wise PDFs  Study Offline
-E
-Banking  SSC  Railway  Teaching
-on
-Bihar  UP  Punjab  WB
-Previous Year Papers PDF
-Search
-Banking  JAIIB & CAIIB  SSC  Railways
-April 2026
-11th Apr (Shift: 1)
-HINDI
-RBI Assistant Pre 2026 Mem...
-100 Ques 60 Mins
-11th Apr (Shift: 1)
-ENGLISH
-RBI Assistant Pre 2026 Mem...
- 100 Ques 60 Mins
-11th Apr (Shift: 2)
-HINDI
-RBI Assistant Pre 2026 Mem...
-100 Ques 60 Mins  MONAY CNOO
-11th Apr (Shift: 2)
-ENGLISH
-RBI Assistant Pre 2026 Mem...
-100 Ques 60 Mins
-February 2026
-22nd Feb (Shift: 1)
-ENGLISH
-BOB Office Assistant MBT (...
-Attempt as Mock  Smart Analysis
-& Track Score  & Performance
-UGC  Agriculture  Nursing
-Anih
-Odisha  TN  AP & Telangana  Haryana
-Previous Year
-Papers PDF
-PRACTICE MORE, SCORE HIGHER!
-25,000+
-AVAILABLE IN
-DOWNLOAD THE APP
-
-<!-- page 14 -->
+<!-- page 12 -->
 
 Lh2eppA
 Shaun Marcott, a geologist at Oregon

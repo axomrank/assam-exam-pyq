@@ -83,20 +83,6 @@ Scanned by CamScanner
 
 <!-- page 2 -->
 
-Test  Prime
-ALL EXAMS,
-ONE SUBSCRIPTION
-70,000+  Personalised  Unlimited
-Mock Tests  Report Card  Re-Attempt
-600+  Previous Year  500%
-Exam Covered  Papers  Refund
-Z
-IBPS  NABARD
-. NDIAN RA
-ATTEMPT FREE MOCK NOW
-
-<!-- page 3 -->
-
 Adda247
 10. In a class of 30 students, 17 are good  13. Two statements are given below
 in Mathematics, 19 are good in  followed by two conclusions, I and II.
@@ -173,7 +159,7 @@ A
 RKB-II-20/64-C  5  [P.T.O.
 Scanned by CamScanner
 
-<!-- page 4 -->
+<!-- page 3 -->
 
 Lh2eppA
 2
@@ -255,7 +241,7 @@ snoy 66 ()
 RKB-II-20/64-C  7
 Scanned by CamScanner
 
-<!-- page 5 -->
+<!-- page 4 -->
 
 Lh2eppA
 28. The average score of John Harris  31. Each of Angel, Brenda, Colleen and
@@ -346,7 +332,7 @@ RKB-II-20/64-C  47015  90
 3 u  n01
 Scanned by CamScanner
 
-<!-- page 6 -->
+<!-- page 5 -->
 
 Lh2eppA
 42. Car A is thrice as fast as car B  Read the following information carefully and
@@ -427,7 +413,7 @@ the above square?  (e-c) is equal to
 RKB-II-20/64-C  11  [P.T.O.
 Scanned by CamScanner
 
-<!-- page 7 -->
+<!-- page 6 -->
 
 Lh2eppA
 52. The average weight of students in  54. A rectangular area of sides 9 units
@@ -491,7 +477,7 @@ In
 RKB-II-20/64-C
 Scanned by CamScanner
 
-<!-- page 8 -->
+<!-- page 7 -->
 
 Lh2epp
  last or now, to be a county o a millon tle mutines.
@@ -554,7 +540,7 @@ requires that you learn how to use the best words in the best order. To decide o
 RKB-II-20/64-C
 Scanned by CamScanner
 
-<!-- page 9 -->
+<!-- page 8 -->
 
 Adda247
 hy wecanno mashe u skll y y le ords from  icy e e
@@ -613,7 +599,7 @@ behaviour of a group of people  individual behaviour
 RKB-II-20/64-C
 Scanned by CamScanner
 
-<!-- page 10 -->
+<!-- page 9 -->
 
 Lh2epp
 Read the following passage carefully and answer Question No. 69 :
@@ -667,7 +653,7 @@ work in fields
 RKB-II-20/64-C  19
 Scanned by CamScanner
 
-<!-- page 11 -->
+<!-- page 10 -->
 
 Lh2epp
 Read the following passage carefully and answer Question No. 73:
@@ -728,7 +714,7 @@ But several hundred thousand different specis of insect and several million diff
 RKB-II-20/64-C
 Scanned by CamScanner
 
-<!-- page 12 -->
+<!-- page 11 -->
 
 Adda247  AGoogle Play  GET IT ON
 n;an y tee   ou ost  e whil ul

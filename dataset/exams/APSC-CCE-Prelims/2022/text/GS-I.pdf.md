@@ -60,20 +60,6 @@ one-fourth (O·25) of the marks assigned to that question will be deducted as pe
 
 <!-- page 2 -->
 
-Test  Prime
-ALL EXAMS,
-ONE SUBSCRIPTION
-70,000+  Personalised  Unlimited
-Mock Tests  Report Card  Re-Attempt
-600+  Previous Year  500%
-Exam Covered  Papers  Refund
-Z
-IBPS  NABARD
-. NDIAN RA
-ATTEMPT FREE MOCK NOW
-
-<!-- page 3 -->
-
 Lh2eppV
 1.  Consider the following  statements
 about tea in Assam :
@@ -150,7 +136,7 @@ codes given below.
 (D)  a  b  c  d
 2  1  4  3
 
-<!-- page 4 -->
+<!-- page 3 -->
 
 Adda247
 5. Which of the following Puranas
@@ -221,7 +207,7 @@ codes given below.
 ()Only (ii)
 [ P.T.O.
 
-<!-- page 5 -->
+<!-- page 4 -->
 
 Lh2eppA
 10. Which statements regarding  the
@@ -296,7 +282,7 @@ Selectthe correct answer using the
 (D)  a  b  c  d
 2  1  4  3
 
-<!-- page 6 -->
+<!-- page 5 -->
 
 Lh2eppA
 14. Arrange the following social reforms
@@ -369,7 +355,7 @@ Only (ii) and (iv)
 Only (ii), (iii)and (iv)
 [ P.T.O.
 
-<!-- page 7 -->
+<!-- page 6 -->
 
 Lh2eppA
 19. Consider the following statements
@@ -459,7 +445,7 @@ codes given below.
 Both (ii) and (ii)
 ()Both (i) and (iii)
 
-<!-- page 8 -->
+<!-- page 7 -->
 
 Adda247
 23. Recently  the  Assam  Cabinet
@@ -548,7 +534,7 @@ Only (ii) and (iv)
 (Only (ii)
 [ P.T.O.
 
-<!-- page 9 -->
+<!-- page 8 -->
 
 Lh2eppA
 28. Which of the following features of
@@ -623,7 +609,7 @@ codes given below.
 (C)  Only (iii)
 Both (i) and (ii)
 
-<!-- page 10 -->
+<!-- page 9 -->
 
 Lh2eppA
 33. With respect to the location
@@ -705,7 +691,7 @@ the codes given below.
 ()(ii)and(iii)
 [ P.T.O.
 
-<!-- page 11 -->
+<!-- page 10 -->
 
 Lh2eppV
 38. Match the rivers (List-I) with the
@@ -788,7 +774,7 @@ the codes given below.
 (C)  Only (i) and (iii)
 (i),(ii) and (iii)
 
-<!-- page 12 -->
+<!-- page 11 -->
 
 Lh2eppv
 42. Which of the following Fundamental
@@ -867,7 +853,7 @@ Only (i) and (ii)
 (i),(ii) and (iii)
 [ P.T.O.
 
-<!-- page 13 -->
+<!-- page 12 -->
 
 Lh2eppA
 46. In which year, Assam Region was
@@ -944,7 +930,7 @@ any time.
 of the Governor.
 dal
 
-<!-- page 14 -->
+<!-- page 13 -->
 
 Adda247
 52. Match the medicinal plants found in
@@ -1027,7 +1013,7 @@ Only (i)
 () Only (i) and (iv)
 [ P.T.O.
 
-<!-- page 15 -->
+<!-- page 14 -->
 
 Adda247
 58. Arrange the following places in
@@ -1108,7 +1094,7 @@ codes given below.
 (C)  Only (i) and (ii)
 ( (i), (ii), (ii) and (iv)
 
-<!-- page 16 -->
+<!-- page 15 -->
 
 Lh2epp  GET IT ON
 Gooe Play
@@ -1157,7 +1143,7 @@ of air, it leads to  codes given below.
 cyclone  1  2  3  4
 BBDC-I-22/95-D  15  [ P.T.O.
 
-<!-- page 17 -->
+<!-- page 16 -->
 
 Lh2eppA
 69. Consider the following statements
@@ -1226,7 +1212,7 @@ from Assam?
 () Hemoprova Chutia
 (D) Ramkuiwangbe Jene
 
-<!-- page 18 -->
+<!-- page 17 -->
 
 Adda247
 74. Which of the following clusters are
@@ -1293,7 +1279,7 @@ Only (i), (ii) and (iv)
 Only (i), (ii) and (iv)
 [ P.T.O.
 
-<!-- page 19 -->
+<!-- page 18 -->
 
 Adda247
 78. Consider the following statements
@@ -1361,7 +1347,7 @@ codes given below.
 (ii),(i), (iv),(ii)
 (v),(i), (ii),(iii)
 
-<!-- page 20 -->
+<!-- page 19 -->
 
 Adda247
 82. Assam shares her borders with
@@ -1440,7 +1426,7 @@ the codes given below.
 (i),(ii) and (iii)
 [ P.T.O.
 
-<!-- page 21 -->
+<!-- page 20 -->
 
 Lh2eppA
 87. Which of the following books is/are
@@ -1513,7 +1499,7 @@ correct
  (A) is not correct, but (R) is
 correct
 
-<!-- page 22 -->
+<!-- page 21 -->
 
 Lh2eppA
 91. Consider the following statements :
@@ -1586,7 +1572,7 @@ Honey
 Dairy, Rubber
 [ P.T.O.
 
-<!-- page 23 -->
+<!-- page 22 -->
 
 Adda247
 97.Which of the following combinations

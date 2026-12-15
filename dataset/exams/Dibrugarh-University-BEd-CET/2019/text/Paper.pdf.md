@@ -43,30 +43,6 @@ Page- 1
 
 <!-- page 2 -->
 
-Test  ALL EXAMS,
-Prime  ONE SUBSCRIPTION
-By Adda247  Test. Analyze. Improve. Repeat.
-Don't just prepare. Perform.
-Test Prime — built only for mock tests.
-1,50,000+  25,000+
-Mock Tests  Previous Year Papers
-800+  500% Refund
-Exam Covered  on Selection
-5 lakh+  Daily  Job Alerts
-Free Quizzes  PDF  Free PDFs  Stay Updated
-Multilingual  All India
-Detailed Solution  Rankings
-Compete with lakhs.  2  3
-Strong and Weak Areas  Rank. Improve. Repeat.
-Adda247 test prime
-Rating  Editors' choice  New
-Test  Adda247 Test Prime
-Prime  Adda Education · Education
-By Adda247  Installed
-DOWNLOAD THE APP
-
-<!-- page 3 -->
-
 Lh2epp
 1. The efficiency of a plarit
 by the lead it can take. Choose the
@@ -131,7 +107,7 @@ Scanned with CamScanner
 Page- 2
 B.Ed. CET 2019
 
-<!-- page 4 -->
+<!-- page 3 -->
 
 Adda247
 9  Turn the following sentence into a
@@ -194,7 +170,7 @@ Scanned with CamScanner
 Page- 3
 (A) Assam, Meghalaya, Mizoram,  IV.Jallianwalla Bagh Massacre
 
-<!-- page 5 -->
+<!-- page 4 -->
 
 Lh2epp
 14. The list of books and their authors
@@ -258,7 +234,7 @@ P.T.O.
 Scanned with CamScanner
 Page- 4
 
-<!-- page 6 -->
+<!-- page 5 -->
 
 Lh2eppv
 19 To describe the meaning of 'Body
@@ -315,7 +291,7 @@ stamps is
 Scanned with CamScanner
 Page- 5
 
-<!-- page 7 -->
+<!-- page 6 -->
 
 Adda247
 25. On January 12, 1980, it was a  29.
@@ -377,7 +353,7 @@ Sitharaman
 Scanned with CamScanner
 Page- 6
 
-<!-- page 8 -->
+<!-- page 7 -->
 
 Lh2eppA
 3. Which of the following is not correct
@@ -473,7 +449,7 @@ Literacy
 Scanned with CamScanner
 Page- 7
 
-<!-- page 9 -->
+<!-- page 8 -->
 
 Lh2eppA
 38. Which Act was enacted in 2010 to
@@ -540,7 +516,7 @@ teaching is —
 Scanned with CamScanner
 Page- 8
 
-<!-- page 10 -->
+<!-- page 9 -->
 
 Lh2epp
 43.Choose the correct statement
@@ -611,7 +587,7 @@ in examinations
 Scanned with CamScanner
 Page- 9
 
-<!-- page 11 -->
+<!-- page 10 -->
 
 Lh2eppA
 50. Who was the Chairperson of the
@@ -679,7 +655,7 @@ I P.T.O.
 Scanned with CamScanner
 Page- 10
 
-<!-- page 12 -->
+<!-- page 11 -->
 
 Lh2epp
 its value and sells it for 50% more
@@ -754,62 +730,7 @@ how can SISTER be coded ?
 Scanned with CamScanner
 Page- 11
 
-<!-- page 13 -->
-
-Test
-Prime
-By Adda247
-Free
-PDF
-PDF's
-High-Quality | Exam-Wise | Updated Regularly
-ATTEMPT AS
-MOCK
-Turn PDFs into real exam experience.
-Analyze. Improve. Succeed.
-Topic-wise &  Download &
-Exam-wise PDFs  Study Offline
-E
-Banking  SSC  Railway  Teaching
-on
-Bihar  UP  Punjab  WB
-Previous Year Papers PDF
-Search
-Banking  JAIIB & CAIIB  SSC  Railways
-April 2026
-11th Apr (Shift: 1)
-HINDI
-RBI Assistant Pre 2026 Mem...
-100 Ques 60 Mins
-11th Apr (Shift: 1)
-ENGLISH
-RBI Assistant Pre 2026 Mem...
- 100 Ques 60 Mins
-11th Apr (Shift: 2)
-HINDI
-RBI Assistant Pre 2026 Mem...
-100 Ques 60 Mins  MONAY CNOO
-11th Apr (Shift: 2)
-ENGLISH
-RBI Assistant Pre 2026 Mem...
-100 Ques 60 Mins
-February 2026
-22nd Feb (Shift: 1)
-ENGLISH
-BOB Office Assistant MBT (...
-Attempt as Mock  Smart Analysis
-& Track Score  & Performance
-UGC  Agriculture  Nursing
-Anih
-Odisha  TN  AP & Telangana  Haryana
-Previous Year
-Papers PDF
-PRACTICE MORE, SCORE HIGHER!
-25,000+
-AVAILABLE IN
-DOWNLOAD THE APP
-
-<!-- page 14 -->
+<!-- page 12 -->
 
 Lh2eppA
 Read the following passage carefully  67.

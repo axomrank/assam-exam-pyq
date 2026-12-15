@@ -79,20 +79,6 @@ Who was the captain of Indian Football team in the 1948 Summer Olympics?
 
 <!-- page 2 -->
 
-Test  Prime
-ALL EXAMS,
-ONE SUBSCRIPTION
-70,000+  Personalised  Unlimited
-Mock Tests  Report Card  Re-Attempt
-600+  Previous Year  500%
-Exam Covered  Papers  Refund
-Z
-IBPS  NABARD
-. NDIAN RA
-ATTEMPT FREE MOCK NOW
-
-<!-- page 3 -->
-
 Lh2epp
 16.
 A  New York  B  Washington
@@ -173,7 +159,7 @@ Indian rhinocerosC
 . is a group of independent computers attached to one another through communication
 .. is a process in which a user sends computer information from his computer to another
 
-<!-- page 4 -->
+<!-- page 3 -->
 
 Lh2epp
 34.  Abandon
@@ -245,7 +231,7 @@ C  Possesed  D  Posesed
 Choose the correct antonym ( question number 41 to 50)
 Choose the correct spelling from the available options( question number 51 to 60)-
 
-<!-- page 5 -->
+<!-- page 4 -->
 
 Adda247
 57.  A  Refrigeretor  B  Refrigerator
@@ -316,7 +302,7 @@ Fill up the blanks with most appropriate word (Q. No. 71-80)
 . legal aid by Gauhati High Court legal services committee.
 . views on the question of giving bonus to the employees.
 
-<!-- page 6 -->
+<!-- page 5 -->
 
 Adda247
 78.  He is  ...dancer.
@@ -393,7 +379,7 @@ Ramesh bought bananas @ half a dozen for a Rupee, how many for a rupee he should
 There is provision of food in the barrack for 1200 soldiers for 60 days. After 15 days, 200 soldiers leave the
 Ram is two years older than Shyam, who is twice as old as Rahim. If the total of the ages of Ram, Shyam
 
-<!-- page 7 -->
+<!-- page 6 -->
 
 Lh2epp
 96.
@@ -450,7 +436,7 @@ C  D  0170
 Ram's present age is two-fifth of the age of his mother. After eight years, he will be one-half of the age of
 Choose the word that is the most essential part of the underlined word.
 
-<!-- page 8 -->
+<!-- page 7 -->
 
 Lh2epp
 111.
@@ -488,7 +474,7 @@ XXXXXXX
 20 54 C. 
 =  C. = - D. 
 
-<!-- page 9 -->
+<!-- page 8 -->
 
 Adda247   Gole Play  GET IT ON
 A
