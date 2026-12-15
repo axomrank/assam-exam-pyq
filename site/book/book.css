@@ -1,4 +1,5 @@
 /* AxomRank PYQ book: screen and print */
+.bk sup{font-size:.7em;line-height:0}
 .bk-tools{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 24px}
 .bk-toc{background:var(--surface-raised);border:2px solid var(--hairline);border-radius:var(--radius-card);padding:16px 24px;margin:0 0 32px;font-size:15px;line-height:24px}
 .bk-toc>ol{columns:2 320px;column-gap:32px;margin:0;padding-left:20px}
@@ -50,7 +51,7 @@
 @media print{.bq-mt th{background:#eee;color:#000}}
 @media (max-width:560px){.bq-o.two{grid-template-columns:1fr}}
 @media print{
- @page{size:A4;margin:16mm 14mm}
+ @page{size:A4;margin:14mm 14mm 18mm}
  :root{--surface:#fff;--surface-raised:#fff}
  body{font-size:11pt;line-height:1.45}
  .axr-bar,.axr-foot,.bk-tools{display:none}

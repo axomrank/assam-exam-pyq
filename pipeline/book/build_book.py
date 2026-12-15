@@ -18,6 +18,8 @@ import sys
 from html import escape
 from pathlib import Path
 
+from book_style import maths_text
+
 ROOT = Path(__file__).resolve().parents[2]
 sys.path.insert(0, str(ROOT / 'pipeline/site'))
 sys.path.insert(0, str(ROOT / 'pipeline/taxonomy'))
@@ -53,7 +55,7 @@ def fmt(s):
             out.append(t)
         else:
             out[-1] += ' ' + t
-    return '<br>'.join(escape(x) for x in out)
+    return maths_text('<br>'.join(escape(x) for x in out))
 
 
 def paper_id(r):
@@ -175,7 +177,7 @@ def answers_html(items, ex):
         label, code = SRC.get(r['answer_source'], (r['answer_source'] or 'No key', 'na'))
         why = ex.get((paper_id(r), str(int(r['q_no'])) if r['q_no'].isdigit() else r['q_no']), '')
         rows.append(f'<li><b>{n}.</b> <span class="ans">{escape(a)}</span> <abbr class="src src-{code}" title="{escape(label)}">{code.upper()}</abbr>'
-                    + (f' <span class="why">{escape(why)}</span>' if why else '') + '</li>')
+                    + (f' <span class="why">{maths_text(escape(why), True)}</span>' if why else '') + '</li>')
     return '<details class="bk-ans" open><summary>Answers</summary><ol class="ans-list">' + ''.join(rows) + '</ol></details>'
 
 
@@ -323,6 +325,7 @@ KATEX = ('<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.1
          '{left:\'\\\\[\',right:\'\\\\]\',display:true}],throwOnError:false})"></script>\n')
 
 BOOK_CSS = '''/* AxomRank PYQ book: screen and print */
+.bk sup{font-size:.7em;line-height:0}
 .bk-tools{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 24px}
 .bk-toc{background:var(--surface-raised);border:2px solid var(--hairline);border-radius:var(--radius-card);padding:16px 24px;margin:0 0 32px;font-size:15px;line-height:24px}
 .bk-toc>ol{columns:2 320px;column-gap:32px;margin:0;padding-left:20px}
@@ -374,7 +377,7 @@ BOOK_CSS = '''/* AxomRank PYQ book: screen and print */
 @media print{.bq-mt th{background:#eee;color:#000}}
 @media (max-width:560px){.bq-o.two{grid-template-columns:1fr}}
 @media print{
- @page{size:A4;margin:16mm 14mm}
+ @page{size:A4;margin:14mm 14mm 18mm}
  :root{--surface:#fff;--surface-raised:#fff}
  body{font-size:11pt;line-height:1.45}
  .axr-bar,.axr-foot,.bk-tools{display:none}
