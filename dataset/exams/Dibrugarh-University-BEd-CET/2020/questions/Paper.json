@@ -425,12 +425,12 @@
   "paper": "Paper",
   "q_no": 15,
   "context": null,
-  "question": "ICT initiatives in Indian education and their main functions are given as— ICT initiatives in Indian Education\na. SWAYAM\nb. NISHTHA\nc. INFLIBNET\nd. SHODHGANGA Find the correct match : α(A) a—II, b—IV, c—III, d-I\n(C) a—II, b—III, c-IV, d—I BED/A 5 Gooe Play\nRelated subject matters I. Promotion of Hindi language II. Language safeguard III. Right to Education IV. Prohibition of discrimination\n(B a—II, b-I, c—IV, d—III\n(D) a—II, b—IV, c—I, d—III\nWhich of the statements are correct regarding Sustainable Development\nI. SGDs are formulated and implemented by United Nations Organization.\n(B) I, II & IV",
+  "question": "ICT initiatives in Indian education and their main functions are given as —\nICT initiatives:\na. SWAYAM\nb. NISHTHA\nc. INFLIBNET\nd. SHODHGANGA\nMain functions:\nI. Reservoir of Indian Thesis\nII. E-Learning Portal\nIII. Capacity building Programme\nIV. Library Network\nFind the correct match :",
   "options": {
-   "A": "I & IV only Main functions I. Reservoir of Indian Thesis -II. E-Learning Portal III. Capacity building Programme IV. Library Network",
+   "A": "a—II, b—IV, c—III, d—I",
    "B": "a—I, b—IV, c—II, d—III",
-   "C": "a—IV, bII, c—I, d—II",
-   "D": "Lh2eppv"
+   "C": "a—II, b—III, c—IV, d—I",
+   "D": "a—IV, b—II, c—I, d—II"
   },
   "answer": "C",
   "answer_text": null,
@@ -632,12 +632,12 @@
   "paper": "Paper",
   "q_no": 22,
   "context": null,
-  "question": "The term least restrictive environment', refers to the education of :\n(A) Disabled /. Differently-abled children",
+  "question": "The term least restrictive environment', refers to the education of :",
   "options": {
-   "A": "Gifted children",
-   "B": "Early childhood youngsters",
-   "C": "Mentally Retarded children BED/A",
-   "D": "Lh2epp Gooe Play of School"
+   "A": "Disabled / Differently-abled children",
+   "B": "Gifted children",
+   "C": "Early childhood youngsters",
+   "D": "Mentally Retarded children"
   },
   "answer": "A",
   "answer_text": null,
@@ -932,7 +932,7 @@
   "options": {
    "A": "36",
    "B": "71",
-   "C": "74 BED/A Gooe Play",
+   "C": "74",
    "D": "to"
   },
   "answer": "C",
@@ -1104,17 +1104,17 @@
   "paper": "Paper",
   "q_no": 41,
   "context": null,
-  "question": "In DISCLOSEbe writteninthat code? )IDSCOLSE, (B) IDCSOLES\n(A) e (C) IDSCOLES (D) IDSCLOSE Insert the missing number in the following series : 42. 4 11 16 2 ?, 31 13 7' 21 le 10 (B) 10",
+  "question": "In a certain code, GAMESMAN is written as AGMEMSAN. How would DISCLOSE be written in that code ?",
   "options": {
-   "A": "8 5 D 13",
-   "B": "13",
-   "C": "BED/A",
-   "D": "ooe Play"
+   "A": "IDSCOLSE",
+   "B": "IDCSOLES",
+   "C": "IDSCOLES",
+   "D": "IDSCLOSE"
   },
-  "answer": null,
+  "answer": "A",
   "answer_text": null,
   "answer_note": null,
-  "answer_source": null,
+  "answer_source": "ai_answer",
   "has_visual": false,
   "text_source": "ocr",
   "page": 8,
@@ -1315,12 +1315,12 @@
   "paper": "Paper",
   "q_no": 49,
   "context": null,
-  "question": "At what time between 3 and 4 O'clock will the hands of a watch point (D) 376821 in opposite directions?\n(A) 40 minutes past three C(B) 45 minutes past three",
+  "question": "At what time between 3 and 4 O'clock will the hands of a watch point in opposite directions ?",
   "options": {
-   "A": "50 minutes past three",
-   "B": "55 minutes past three",
-   "C": "BED/A 10",
-   "D": "Gooe Play"
+   "A": "40 minutes past three",
+   "B": "45 minutes past three",
+   "C": "50 minutes past three",
+   "D": "55 minutes past three"
   },
   "answer": null,
   "answer_text": null,
@@ -1671,14 +1671,43 @@
   "paper": "Paper",
   "q_no": 62,
   "context": null,
-  "question": "A fourteen-lined poem is called a -\n(A) Lyric : (B) Elegy\n(C) Sonnet : (D) Epilogue Someone leaving one's own country to live permanently in another country:\n(A) A migratory : (B) A nomadic man",
+  "question": "A fourteen-lined poem is called a —",
   "options": {
-   "A": "A refugee",
-   "B": "An emigrant",
-   "C": "BED/A 12",
-   "D": "Gooe Play"
+   "A": "Lyric",
+   "B": "Elegy",
+   "C": "Sonnet",
+   "D": "Epilogue"
   },
   "answer": "C",
+  "answer_text": null,
+  "answer_note": null,
+  "answer_source": "ai_answer",
+  "has_visual": false,
+  "text_source": "ocr",
+  "page": 11,
+  "series": null,
+  "subject": "",
+  "topic": "",
+  "subtopic": "",
+  "flags": [],
+  "images": [],
+  "in_site": true
+ },
+ {
+  "id": "Dibrugarh-University-BEd-CET-2020-Paper-Q063",
+  "exam": "Dibrugarh-University-BEd-CET",
+  "cycle": "2020",
+  "paper": "Paper",
+  "q_no": 63,
+  "context": null,
+  "question": "Someone leaving one's own country to live permanently in another country :",
+  "options": {
+   "A": "A migratory",
+   "B": "A nomadic man",
+   "C": "A refugee",
+   "D": "An emigrant"
+  },
+  "answer": "D",
   "answer_text": null,
   "answer_note": null,
   "answer_source": "ai_answer",
@@ -1788,7 +1817,7 @@
   "cycle": "2020",
   "paper": "Paper",
   "q_no": 67,
-  "context": "Read the passage and answer the four questions given below —\nUntil a hundred years ago, as humans, we had a simple, uncomplicated biological\nconnect. It was a straightforward equation: we drew roughly 3,000 calories each\nof energy out of the Earth for our food and life's sustenance. Today that number\nper capita to nourish has grown life itself. to 1,o0,000 Allthe calories. rest ofthis We still energyiswhatwe need only extractfrom 3,000 calories the\nEarth each for everythingelse besides keeping ourselves alive.In some countries,\nlike the Us;this percapitamumber runs at over 2,00,0oocalories. Some of us\nare concerned about this.\nof We resources. fret over Little what we things could fox and us in should the welter really of be things doing that to we soften get to this read. abuse What\nis ceremonial sustainable planting development? of green How and can getting it be people started to in run our marathons homes? Beyond of various the\nitry :\nafter a few uses.\nBED/A\nPage- 12\nTest\tPrevious Year\nPrime\tPapers\tPDF\nBy \nPRACTICE MORE, SCORE HIGHER!\nPrevious Year Papers PDF\nFree\tSearch\nBanking JAIIB & CAIIB SSC Railways\nPDF 25,000+ April 2026\n11th Apr (Shift: 1)\nHINDI\nPDF's\tRBI Assistant Pre 2026 Mem...\n100 Ques 60 Mins\n11th Apr (Shift: 1)\nENGLISH\nHigh-Quality (?) Exam-Wise (?) Updated Regularly\tRBI Assistant Pre 2026 Mem...\n100 Ques 60 Mins\n11th Apr (Shift: 2)\nHINDI\nATTEMPT AS\tRBI Assistant Pre 2026 Mem...\n100 Ques 60 Mins MONAY CNOO\nMOCK\t11th Apr (Shift: 2)\nENGLISH\nRBI Assistant Pre 2026 Mem...\n100 Ques 60 Mins\nTurn PDFs into real exam experience.\tFebruary 2026\nAnalyze. Improve. Succeed.\t22nd Feb (Shift: 1)\nENGLISH\nBOB Office Assistant MBT (...\nTopic-wise &\tDownload &\tAttempt as Mock\tSmart Analysis\nExam-wise PDFs\tStudy Offline\t& Track Score\t& Performance\nAVAILABLE IN\nE\nBanking\tSSC\tRailway Teaching\tUGC Agriculture Nursing\non\tAnih\nBihar\tUP\tPunjab\tWB\tOdisha\tTN AP & Telangana Haryana\n\n\t\nGolay\nHowever, any compromise there's on comfort, actually with quite very little a bit as more cost than incurred, you and with I financial can do without savings\nfootprint behaviour as and consumers, its disastrous but really consequences, in terms of not the merely impact in on terms the environment of our own\nthat we make. (Building green and thinking green)",
+  "context": "Read the passage and answer the four questions given below —\nUntil a hundred years ago, as humans, we had a simple, uncomplicated biological\nconnect. It was a straightforward equation: we drew roughly 3,000 calories each\nof energy out of the Earth for our food and life's sustenance. Today that number\nper capita to nourish has grown life itself. to 1,o0,000 Allthe calories. rest ofthis We still energyiswhatwe need only extractfrom 3,000 calories the\nEarth each for everythingelse besides keeping ourselves alive.In some countries,\nlike the Us;this percapitamumber runs at over 2,00,0oocalories. Some of us\nare concerned about this.\nof We resources. fret over Little what we things could fox and us in should the welter really of be things doing that to we soften get to this read. abuse What\nis ceremonial sustainable planting development? of green How and can getting it be people started to in run our marathons homes? Beyond of various the\nitry :\nafter a few uses.",
   "question": "What is the primary concern of the passage?",
   "options": {
    "A": "There is a need to save energy, especially in our future.",
@@ -1879,12 +1908,12 @@
   "paper": "Paper",
   "q_no": 70,
   "context": null,
-  "question": "A suitable title for the passage could be —\n(A) Lets Shift to Jute !",
+  "question": "A suitable title for the passage could be —",
   "options": {
-   "A": "How to Consume Few Calories ?",
-   "B": "Save Energy, Save the Earth!",
-   "C": "The Earth : Heading for a Disaster.",
-   "D": "BED/A 14"
+   "A": "Lets Shift to Jute !",
+   "B": "How to Consume Few Calories ?",
+   "C": "Save Energy, Save the Earth !",
+   "D": "The Earth : Heading for a Disaster."
   },
   "answer": "C",
   "answer_text": null,

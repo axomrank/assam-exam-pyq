@@ -538,12 +538,12 @@
   "paper": "Paper",
   "q_no": 28,
   "context": null,
-  "question": "A poem lamenting the death of near and dear ones\n(A) Sonnet",
+  "question": "A poem lamenting the death of near and dear ones",
   "options": {
-   "A": "Elegy",
-   "B": "Epic",
-   "C": "Ballad",
-   "D": "BED/D 8 Scanned with OKEN Scanner"
+   "A": "Sonnet",
+   "B": "Elegy",
+   "C": "Epic",
+   "D": "Ballad"
   },
   "answer": "B",
   "answer_text": null,
@@ -716,12 +716,43 @@
   "paper": "Paper",
   "q_no": 36,
   "context": null,
-  "question": "Frame the sentence in a proper sequence \"When he P-did not know Q-he was nervous and R-heard the hue and cry at midnight PSQK S-what to do pQ Options : RQPS ROPQ\n(B)QSPR. )SQPR\n(D)PQRS\nBED/D 10 Scanned with OKEN Scanner Lh2eppv Gooe Play\nWhich of the folowing is the major habitat of State Tree and State Bird of zξ Assam\n(A) Dibru-Saikhowa National Park\n(B) Manash National Park\n(C) Kaziranga National Park\n(D) Dehing-Patkai National Park",
+  "question": "Frame the sentence in a proper sequence\n\"When he\nP- did not know\nQ- he was nervous and\nR- heard the hue and cry at midnight\nS- what to do\"",
   "options": {
-   "A": "Manipuri",
-   "B": "Garba",
-   "C": "Kathakali",
-   "D": "Satriya"
+   "A": "RQPS",
+   "B": "QSPR",
+   "C": "SQPR",
+   "D": "PQRS"
+  },
+  "answer": "A",
+  "answer_text": null,
+  "answer_note": null,
+  "answer_source": "ai_answer",
+  "has_visual": false,
+  "text_source": "ocr",
+  "page": 9,
+  "series": null,
+  "subject": "",
+  "topic": "",
+  "subtopic": "",
+  "flags": [
+   "symbols"
+  ],
+  "images": [],
+  "in_site": true
+ },
+ {
+  "id": "Dibrugarh-University-BEd-CET-2023-Paper-Q037",
+  "exam": "Dibrugarh-University-BEd-CET",
+  "cycle": "2023",
+  "paper": "Paper",
+  "q_no": 37,
+  "context": null,
+  "question": "Which of the following is the major habitat of State Tree and State Bird of Assam ?",
+  "options": {
+   "A": "Dibru-Saikhowa National Park",
+   "B": "Manash National Park",
+   "C": "Kaziranga National Park",
+   "D": "Dehing-Patkai National Park"
   },
   "answer": "D",
   "answer_text": null,
@@ -836,12 +867,12 @@
   "paper": "Paper",
   "q_no": 43,
   "context": null,
-  "question": "The Draft National Curriculum framework for School Education' provides frame work for children of which age group A 3-18 years\n(B) 5-15 years : 6-8\n(C) 5-10 years (6-18 years 4Amendment of Indian Constitution and their related objectives are given as— Amendment of Indian Constitution RelatedObjectives\na. 22nd Amendment Reduceage for voting rights from 21 to 18\nb. 65th Amendment II. IncludeBodo, Dogri, Santali and Maithili as official languages\nc. 86th Amendment III. Provision of autonomous states within the state of Assam\nd. 92nd Amendment IV. Provides Right to Education until the age of fourteen Find the correct match— .a-IV,(b-I, c-II, d-11",
+  "question": "The Draft National Curriculum framework for 'School Education' provides frame work for children of which age group",
   "options": {
-   "A": "-I, b-II C-III, d-IV",
-   "B": "a−III,(b−I, c−IV, d−II",
-   "C": "a-II, b-IV, c-III, d-I BED/D Scanned with OKEN Scanner",
-   "D": "Lh2eppV"
+   "A": "3-18 years",
+   "B": "5-15 years",
+   "C": "5-10 years",
+   "D": "6-18 years"
   },
   "answer": "A",
   "answer_text": null,
@@ -898,17 +929,17 @@
   "paper": "Paper",
   "q_no": 46,
   "context": null,
-  "question": "The names of five Indian States are given as-\nI. West Bengal\nII. Uttar Pradesh\nIII. Bihar\nIV. Maharashtra\nV. Rajasthan\nCensus—\nList-I:\n  A)V-II-IV-III-I II-III-IV-V-I IV II-IV-III-I-V IV-I-II-V-III BED/D Lh2eppv Name of Scientists\n  a. Graham Bell\n  b. Marie Curie\n  C. Thomas Edition\n  d. Wilhelm Rontgen\nList-II:\n  I. Radioactivity\n  II. Telephone\n  III. X-Ray\n  IV. Phonograph\n  13 Gooe Play Name of the Writer Nalinibala Devi Nagen Saikia Homen Bargohain Syed Abdul Malik dda247 Arrange them from largest in population to smallest in population as per 2011 Scanned with OKEN Scanner 47. The name of Scientists and Inventions are given as- Inventions\nFind the correct match—",
+  "question": "The names of five Indian States are given as\nI. West Bengal\nII. Uttar Pradesh\nIII. Bihar\nIV. Maharashtra\nV. Rajasthan\nArrange them from largest in population to smallest in population as per 2011 Census—",
   "options": {
-   "A": "a-II, b-III, c-I, d-IV",
-   "B": "a-I, b-II, c-III, d-IV",
-   "C": "a-III, b−I, c-IV, d−II",
-   "D": "a-II, b−I, c-IV, d−III"
+   "A": "V-II-IV-III-I",
+   "B": "II-III-IV-V-I",
+   "C": "II-IV-III-I-V",
+   "D": "IV-I-II-V-III"
   },
-  "answer": null,
+  "answer": "C",
   "answer_text": null,
   "answer_note": null,
-  "answer_source": null,
+  "answer_source": "ai_answer",
   "has_visual": false,
   "text_source": "ocr",
   "page": 12,
@@ -1145,9 +1176,9 @@
   "question": "Natu Natu soundtrack of film RRR was awarded the Best Original Song Award at the 95th Academy Awards in Los Angeles. Who was the composer of this song?",
   "options": {
    "A": "S. S. Rajamouli",
-   "B": "M. M. Keravani () Rahul Siplingunj a00 A2",
-   "C": "Chandrabose 109 64 4",
-   "D": "Lh2eppv"
+   "B": "M. M. Keravani",
+   "C": "Rahul Siplingunj",
+   "D": "Chandrabose"
   },
   "answer": "B",
   "answer_text": null,
@@ -1320,17 +1351,17 @@
   "paper": "Paper",
   "q_no": 65,
   "context": null,
-  "question": "The average of ten numbers is7. If eachumber is multiplied by 1, then the average of the new set of numbers is\n(A) 7 : 10 : B) 19 ) 82 10 K84 BED/D 16 17 7365 S\n5m a 31 5 is b\nScanned with OKEN Scanner Test Previous Year Prime Papers PDF PRACTICE MORE, SCORE HIGHER!\nFree PDF 25,000+ PDF's\nHigh-Quality | Exam-Wise | Updated Regularly\nATTEMPT AS MOCK Turn PDFs into real exam experience. Analyze. Improve. Succeed. Topic-wise & Download & Exam-wise PDFs Study Offline AVAILABLE IN\nE Banking SSC Railway Teaching on Bihar UP Punjab WB Odisha DOWNLOAD THE APP Previous Year Papers PDF\nSearch\nBanking JAIIB & CAIIB SSC Railways\nApril 2026 11th Apr (Shift: 1) HINDI RBI Assistant Pre 2026 Mem... 100 Ques 60 Mins 11th Apr (Shift: 1) ENGLISH RBI Assistant Pre 2026 Mem... 100 Ques 60 Mins 11th Apr (Shift: 2) HINDI RBI Assistant Pre 2026 Mem... 100 Ques 60 Mins MONAY CNOO 11th Apr (Shift: 2) ENGLISH RBI Assistant Pre 2026 Mem... 100 Ques 60 Mins February 2026 22nd Feb (Shift: 1) ENGLISH BOB Office Assistant MBT (...\nAttempt as Mock Smart Analysis & Track Score & Performance\nUGC Agriculture Nursing Anih TN AP & Telangana Haryana Lh2eppv as\n(A) Formative assessment\n(B) Summative assessment Diagnostic assessment\n(D) Prognostic assessment\nin the NEP, 2020 as programme to be continued?",
+  "question": "The average of ten numbers is 7. If each number is multiplied by 12, then the average of the new set of numbers is",
   "options": {
-   "A": "M.Ed",
-   "B": "Two-Year B.Ed",
-   "C": "Four Year Integrated B.Ed",
-   "D": "El. Ed"
+   "A": "7",
+   "B": "19",
+   "C": "82",
+   "D": "84"
   },
-  "answer": null,
+  "answer": "D",
   "answer_text": null,
   "answer_note": null,
-  "answer_source": null,
+  "answer_source": "ai_answer",
   "has_visual": false,
   "text_source": "ocr",
   "page": 16,
@@ -1407,12 +1438,12 @@
   "paper": "Paper",
   "q_no": 70,
   "context": null,
-  "question": "The best way to address individual differences among the student in the classroom is adapting teaching methods to meet needs of all the students",
+  "question": "The best way to address individual differences among the student in the classroom is",
   "options": {
-   "A": "teaching the same content to all the students in the class in a easy way",
-   "B": "following a standardized curriculum without modifications",
-   "C": "providing remedial instruction to students who lag behind",
-   "D": "BED/D 18"
+   "A": "adapting teaching methods to meet needs of all the students",
+   "B": "teaching the same content to all the students in the class in a easy way",
+   "C": "following a standardized curriculum without modifications",
+   "D": "providing remedial instruction to students who lag behind"
   },
   "answer": "A",
   "answer_text": null,

@@ -1756,17 +1756,17 @@
   "paper": "Paper",
   "q_no": 59,
   "context": null,
-  "question": "Which of the versions of BrahMos Supersonic Cruise Missile was successfully test fired by India in March, 2013? Aircraft VersionShip version Land version Submarine Version Page 5 of 14 Lh2eppV of India in Feb. 2013?",
+  "question": "Which of the versions of BrahMos Supersonic Cruise Missile was successfully test fired by India in March, 2013?",
   "options": {
-   "A": "Prime Minister of Canada",
-   "B": "Prime Minister of Australia",
-   "C": "President of France",
-   "D": "Prime Minister of Britain"
+   "A": "Aircraft Version",
+   "B": "Ship version",
+   "C": "Land version",
+   "D": "Submarine Version"
   },
-  "answer": null,
+  "answer": "D",
   "answer_text": null,
   "answer_note": null,
-  "answer_source": null,
+  "answer_source": "ai_answer",
   "has_visual": false,
   "text_source": "ocr",
   "page": 5,
@@ -2092,7 +2092,7 @@
   "paper": "Paper",
   "q_no": 72,
   "context": null,
-  "question": "Cream gets separated from milk when it is churned because of- Page 6 of 14 Lh2eppv Google Pl",
+  "question": "Cream gets separated from milk when it is churned because of-",
   "options": {
    "A": "Gravitational Force",
    "B": "Cohesive Force",

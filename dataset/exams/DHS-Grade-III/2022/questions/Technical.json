@@ -275,12 +275,12 @@
   "paper": "Technical",
   "q_no": 10,
   "context": null,
-  "question": "Complete the following sentence with correct determiner : \"Please give us _help.\" [A] some B any [C] no [D] a\n3 [ P.T.O. Scanned with CamScanner is 64·5?",
+  "question": "Complete the following sentence with correct determiner : \"Please give us ___ help.\"",
   "options": {
-   "A": "516",
-   "B": "32",
-   "C": "528",
-   "D": "512"
+   "A": "some",
+   "B": "any",
+   "C": "no",
+   "D": "a"
   },
   "answer": "A",
   "answer_text": null,
@@ -1400,7 +1400,7 @@
    "A": "cataract",
    "B": "night blindness",
    "C": "[myopia",
-   "D": "All of the above Scanned with CamScanner www..com"
+   "D": "All of the above"
   },
   "answer": "B",
   "answer_text": null,

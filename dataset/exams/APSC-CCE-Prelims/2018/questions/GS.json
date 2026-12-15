@@ -1458,10 +1458,10 @@
   "context": null,
   "question": "In the numbers from 100 to 1000, how many times digit 1 comes at the 10's place?",
   "options": {
-   "A": "6 (∀)",
+   "A": "9",
    "B": "10",
    "C": "90",
-   "D": "GET IT ON"
+   "D": "900"
   },
   "answer": "C",
   "answer_text": null,
@@ -2348,9 +2348,38 @@
   "paper": "GS",
   "q_no": 84,
   "context": null,
-  "question": "Therukoothu is an art form of Addal () Kerala\nTamil Nadu\n(D) Maharashtra\nWho wrote the book, We, the People?",
+  "question": "Therukoothu is an art form of",
   "options": {
-   "A": "J. R. D. TATa",
+   "A": "Telangana",
+   "B": "Kerala",
+   "C": "Tamil Nadu",
+   "D": "Maharashtra"
+  },
+  "answer": "C",
+  "answer_text": null,
+  "answer_note": null,
+  "answer_source": "ai_answer",
+  "has_visual": false,
+  "text_source": "ocr",
+  "page": 14,
+  "series": "A",
+  "subject": "",
+  "topic": "",
+  "subtopic": "",
+  "flags": [],
+  "images": [],
+  "in_site": true
+ },
+ {
+  "id": "APSC-CCE-Prelims-2018-GS-Q085",
+  "exam": "APSC-CCE-Prelims",
+  "cycle": "2018",
+  "paper": "GS",
+  "q_no": 85,
+  "context": null,
+  "question": "Who wrote the book, We, the People?",
+  "options": {
+   "A": "J. R. D. Tata",
    "B": "Mahatma Gandhi",
    "C": "Jawaharlal Nehru",
    "D": "Nani Palkhivala"

@@ -312,12 +312,12 @@
   "paper": "GS-I",
   "q_no": 11,
   "context": null,
-  "question": "Assertion (A) : \"I am a minister and hence I cannot become king\", said Atan Burhagohain.\nReason (R) : The primary or absolutely indispensable qualification of kingship was possession ofblue blood.\nSelect the correct answer fromthe following options.\n(A) Both (A) and (R) are right, but\n(R) is not the correct explanation of (A) Both (A) and (R) are right, and",
+  "question": "Assertion (A) :\n\"I am a minister and hence I cannot become king\", said Atan Burhagohain.\nReason (R) :\nThe primary or absolutely indispensable qualification of kingship was possession of blue blood.\nSelect the correct answer from the following options.",
   "options": {
-   "A": "R) is the correct explanation of (A)",
-   "B": "is right and (R) is wrong",
-   "C": "is wrong and (R) is right",
-   "D": "Goe Play"
+   "A": "Both (A) and (R) are right, but (R) is not the correct explanation of (A)",
+   "B": "Both (A) and (R) are right, and (R) is the correct explanation of (A)",
+   "C": "(A) is right and (R) is wrong",
+   "D": "(A) is wrong and (R) is right"
   },
   "answer": "B",
   "answer_text": null,
@@ -825,12 +825,12 @@
   "paper": "GS-I",
   "q_no": 30,
   "context": null,
-  "question": "A writ issued by a court to some inferior authority to transfer the matter to it for its proper consideration is called\n(A) mandamus",
+  "question": "A writ issued by a court to some inferior authority to transfer the matter to it for its proper consideration is called",
   "options": {
-   "A": "quo warranto",
-   "B": "certiorari",
-   "C": "prohibition",
-   "D": "Google Py"
+   "A": "mandamus",
+   "B": "quo warranto",
+   "C": "certiorari",
+   "D": "prohibition"
   },
   "answer": "C",
   "answer_text": null,
@@ -941,12 +941,12 @@
   "paper": "GS-I",
   "q_no": 34,
   "context": null,
-  "question": "Read the following two statements :\nStatement I : Sex ratio of population in Kerala is higher than national average.\nStatement 2 : The life expectancy of female populationin Kerala is higher than male population.\nSelect the correctanswerfrom the following options.\n(A) Both 1 and 2 are correct, and 2 explains 1",
+  "question": "Read the following two statements :\nStatement I : Sex ratio of population in Kerala is higher than national average.\nStatement 2 : The life expectancy of female populationin Kerala is higher than male population.\nSelect the correctanswerfrom the following options.",
   "options": {
-   "A": "Both 1 and 2 are correct, but 2 does not explain 1",
-   "B": "Only 1 is correct, but 2 is wrong",
-   "C": "Only 1 is wrong, but 2 is correct",
-   "D": "Goe Play"
+   "A": "Both 1 and 2 are correct, and 2 explains 1",
+   "B": "Both 1 and 2 are correct, but 2 does not explain 1",
+   "C": "Only 1 is correct, but 2 is wrong",
+   "D": "Only 1 is wrong, but 2 is correct"
   },
   "answer": "B",
   "answer_text": null,
@@ -1035,7 +1035,7 @@
    "A": "Only (i)",
    "B": "(Only (i) and (ii)",
    "C": "Only (ii) and (iii)",
-   "D": "(ii)and(iii) Lh2eppV"
+   "D": "(ii)and(iii)"
   },
   "answer": "B",
   "answer_text": null,
@@ -1089,12 +1089,12 @@
   "paper": "GS-I",
   "q_no": 39,
   "context": null,
-  "question": "With reference to locations of some countries, which of the following statements is/are correct?\n(i) The Equator passes through Colombia, Kenya and Philippines.\n(ii) The Tropic of Cancer passes throughMexico, Egypt and Taiwan.\n(iii) The Tropic of Capricorn passes through Paraguay, South Africa and Australia.\nSelect the correct answer using the\ncodes given below.\n(A) Only (i)",
+  "question": "With reference to locations of some countries, which of the following statements is/are correct?\n(i) The Equator passes through Colombia, Kenya and Philippines.\n(ii) The Tropic of Cancer passes throughMexico, Egypt and Taiwan.\n(iii) The Tropic of Capricorn passes through Paraguay, South Africa and Australia.\nSelect the correct answer using the\ncodes given below.",
   "options": {
-   "A": "Only (ii) and (iii)",
-   "B": "Only (iii)",
-   "C": "i)(ii) and (ii)",
-   "D": "GoGoe Play"
+   "A": "Only (i)",
+   "B": "Only (ii) and (iii)",
+   "C": "Only (iii)",
+   "D": "(i), (ii) and (iii)"
   },
   "answer": "B",
   "answer_text": null,
@@ -1479,12 +1479,12 @@
   "paper": "GS-I",
   "q_no": 54,
   "context": null,
-  "question": "The international conventiononthe control of transboundarymovement of hazardous waste and their disposal in order to protect human health and the environment against the adverse effects of hazardous waste is called\n(A) Stockholm Convention",
+  "question": "The international conventiononthe control of transboundarymovement of hazardous waste and their disposal in order to protect human health and the environment against the adverse effects of hazardous waste is called",
   "options": {
-   "A": "Basel Convention",
-   "B": "Minamata Convention",
-   "C": "Rotterdam Convention",
-   "D": "Goe Play"
+   "A": "Stockholm Convention",
+   "B": "Basel Convention",
+   "C": "Minamata Convention",
+   "D": "Rotterdam Convention"
   },
   "answer": "B",
   "answer_text": null,
@@ -1631,9 +1631,9 @@
   "question": "Consider the following statements :\n(i) Optical fibre communication is based on the principle of refraction of light.\n(ii) Optical fibre communication is based on the principle of total internal reflectionoflight.\n(iii) In optical fibre communication, light is the carrier wave.\n(iv) Optical fibre permits communication over short distances only.\nSelect the correct statement(s) using the codes given below.",
   "options": {
    "A": "Only (i) and (ii)",
-   "B": "Only (ii) Only (ii) and (ii)",
-   "C": "Only (iii) and (iv)",
-   "D": "Goe Play"
+   "B": "Only (ii)",
+   "C": "Only (ii) and (iii)",
+   "D": "Only (iii) and (iv)"
   },
   "answer": "C",
   "answer_text": null,
@@ -1719,8 +1719,8 @@
   "options": {
    "A": "Only (i) and (iv)",
    "B": "Only (i), (ii) and (iv)",
-   "C": "Only (i) and (ii) ( (i), (ii), (ii) and (iv)",
-   "D": "Lh2epp"
+   "C": "Only (i) and (ii)",
+   "D": "(i), (ii), (iii) and (iv)"
   },
   "answer": "D",
   "answer_text": null,
@@ -1922,12 +1922,12 @@
   "paper": "GS-I",
   "q_no": 71,
   "context": null,
-  "question": "Pick the Indian film from the options givenbelow which was not nominated for Academy Awards (Oscars).\n(A) Mother India",
+  "question": "Pick the Indian film from the options givenbelow which was not nominated for Academy Awards (Oscars).",
   "options": {
-   "A": "Pather Panchali",
-   "B": "Salaam Bombay!",
-   "C": "Lagaan",
-   "D": "Googe Play"
+   "A": "Mother India",
+   "B": "Pather Panchali",
+   "C": "Salaam Bombay!",
+   "D": "Lagaan"
   },
   "answer": "B",
   "answer_text": null,
@@ -2073,12 +2073,12 @@
   "paper": "GS-I",
   "q_no": 79,
   "context": null,
-  "question": "Consider the following statements :\n(i) 2023 has been declared as the 'International Year of Millets' by the United Nations.\n(ii) India is the largest producer of millets in the world.\n(iii) India sponsored the proposal for theInternationalYear of Millets whichwasacceptedby the United Nations General Assembly.\nSelect the correct statement(s) using the codes given below.\n(A) Only (i) and (ii)",
+  "question": "Consider the following statements :\n(i) 2023 has been declared as the 'International Year of Millets' by the United Nations.\n(ii) India is the largest producer of millets in the world.\n(iii) India sponsored the proposal for theInternationalYear of Millets whichwasacceptedby the United Nations General Assembly.\nSelect the correct statement(s) using the codes given below.",
   "options": {
-   "A": "Only (i)",
-   "B": "Only (ii)",
-   "C": "i),(ii) and (iii)",
-   "D": "Gooe Play"
+   "A": "Only (i) and (ii)",
+   "B": "Only (i)",
+   "C": "Only (ii)",
+   "D": "(i), (ii) and (iii)"
   },
   "answer": "D",
   "answer_text": null,
@@ -2195,12 +2195,12 @@
   "paper": "GS-I",
   "q_no": 84,
   "context": null,
-  "question": "'One Earth, One Family,One Future' is/was the motto of the\n(A) Earth Summit, Rio de Janeiro, 1992",
+  "question": "'One Earth, One Family,One Future' is/was the motto of the",
   "options": {
-   "A": "G-20 New Delhi Summit, 2023",
-   "B": "Climate Summit, Sharm El- Sheikh, 2022",
-   "C": "World Economic Forum Annual Meeting, Davos, 2023",
-   "D": "Gooe Play"
+   "A": "Earth Summit, Rio de Janeiro, 1992",
+   "B": "G-20 New Delhi Summit, 2023",
+   "C": "Climate Summit, Sharm El-Sheikh, 2022",
+   "D": "World Economic Forum Annual Meeting, Davos, 2023"
   },
   "answer": "B",
   "answer_text": null,
@@ -2284,12 +2284,12 @@
   "paper": "GS-I",
   "q_no": 88,
   "context": null,
-  "question": "Consider the following statements about the recently held Voice of Global South Summit :\n(i) The Summit aimed at achieving Unity of Voice, Unity Purpose'.\n(ii) The Summit envisaged bringing together countries of the Global South and sharing their perspectives and priorities on a common platform.\n(ii) The Summit was held Bangkok in January 2023.\nSelect the correct statement(s) using the codes given below.\n(A) Both (i) and (ii)",
+  "question": "Consider the following statements about the recently held Voice of Global South Summit :\n(i) The Summit aimed at achieving Unity of Voice, Unity Purpose'.\n(ii) The Summit envisaged bringing together countries of the Global South and sharing their perspectives and priorities on a common platform.\n(ii) The Summit was held Bangkok in January 2023.\nSelect the correct statement(s) using the codes given below.",
   "options": {
-   "A": "Only (i)",
-   "B": "Only (ii)",
-   "C": "Both (i) and (iii)",
-   "D": "Goe Play"
+   "A": "Both (i) and (ii)",
+   "B": "Only (i)",
+   "C": "Only (ii)",
+   "D": "Both (i) and (iii)"
   },
   "answer": "A",
   "answer_text": null,
@@ -2434,12 +2434,12 @@
   "paper": "GS-I",
   "q_no": 93,
   "context": null,
-  "question": "What is the unique feature of the 'Azadi Ka Amrit Mahotsav (AKAM)' design coins, recently launched by the Prime Minister?\n(A) Visually impaired friendly coin",
+  "question": "What is the unique feature of the 'Azadi Ka Amrit Mahotsav (AKAM)' design coins, recently launched by the Prime Minister?",
   "options": {
-   "A": "Bronze coin",
-   "B": "Eight scalloped coin",
-   "C": "Aluminium-Magnesium coin",
-   "D": "Goe Play"
+   "A": "Visually impaired friendly coin",
+   "B": "Bronze coin",
+   "C": "Eight scalloped coin",
+   "D": "Aluminium-Magnesium coin"
   },
   "answer": "A",
   "answer_text": null,

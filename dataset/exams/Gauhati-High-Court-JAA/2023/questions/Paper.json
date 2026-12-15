@@ -35,12 +35,41 @@
   "paper": "Paper",
   "q_no": 7,
   "context": null,
-  "question": "Cabinet, cupboard, dresser\n(A) Cushion\n(B) Breakfront\n(?) Page 1 of 13\nTest Prime\nALL EXAMS,\nONE SUBSCRIPTION\n70,000+\tPersonalised\tUnlimited\nMock Tests\tReport Card\tRe-Attempt\n600+\tPrevious Year\t500%\nExam Covered\tPapers\tRefund\nZ\nIBPS\tNABARD\n. NDIAN RA\nATTEMPT FREE MOCK NOW\n\t\nGoe Play\n(C) Breakfast\n(D) Ante\nKnowledge, information, facts",
+  "question": "Cabinet, cupboard, dresser",
   "options": {
-   "A": "Betting Spread",
-   "B": "Analysis Roam",
-   "C": "Data Dictate",
-   "D": "Interpretation Migrate, travel, drift"
+   "A": "Cushion",
+   "B": "Breakfront",
+   "C": "Breakfast",
+   "D": "Ante"
+  },
+  "answer": "B",
+  "answer_text": null,
+  "answer_note": null,
+  "answer_source": "ai_answer",
+  "has_visual": false,
+  "text_source": "ocr",
+  "page": 1,
+  "series": null,
+  "subject": "",
+  "topic": "",
+  "subtopic": "",
+  "flags": [],
+  "images": [],
+  "in_site": true
+ },
+ {
+  "id": "Gauhati-High-Court-JAA-2023-Paper-Q008",
+  "exam": "Gauhati-High-Court-JAA",
+  "cycle": "2023",
+  "paper": "Paper",
+  "q_no": 8,
+  "context": null,
+  "question": "Knowledge, information, facts",
+  "options": {
+   "A": "Betting",
+   "B": "Analysis",
+   "C": "Data",
+   "D": "Interpretation"
   },
   "answer": "C",
   "answer_text": null,
@@ -256,7 +285,7 @@
    "A": "Dangerous",
    "B": "Reasonable",
    "C": "Hazardous",
-   "D": "Poisoner Page 2 of 13 Gooe Play"
+   "D": "Poisoner"
   },
   "answer": "B",
   "answer_text": null,
@@ -527,7 +556,7 @@
   "question": "Widow: Dowager:: Consort:",
   "options": {
    "A": "Slave",
-   "B": "Comrade Page 3 of 13",
+   "B": "Comrade",
    "C": "Companion",
    "D": "Enemy"
   },
@@ -979,18 +1008,18 @@
   "paper": "Paper",
   "q_no": 47,
   "context": null,
-  "question": "stories\tsimiles\tpicture\t)illustrations",
+  "question": "Fill in the numbered blank 47 in the passage with the most suitable word. Passage: In all compositions....41....is the most....42...virtue. You should write in a simple and.......43......manner. The choice of words should be...........44........Try not to use........45.........words merely because they are..........46.........Do not allow poetic images or.........47...........to spoil the grace of good style. It is no longer........48.........to stuff your compositions with too many.........49.........or proverbs especially if their relevance is.........50.....",
   "options": {
-   "A": "",
-   "B": "",
-   "C": "",
-   "D": ""
+   "A": "stories",
+   "B": "similes",
+   "C": "picture",
+   "D": "illustrations"
   },
-  "answer": null,
+  "answer": "B",
   "answer_text": null,
   "answer_note": null,
-  "answer_source": null,
-  "has_visual": true,
+  "answer_source": "ai_answer",
+  "has_visual": false,
   "text_source": "ocr",
   "page": 6,
   "series": null,
@@ -1001,9 +1030,7 @@
    "options_incomplete",
    "options_repeat"
   ],
-  "images": [
-   "images/Gauhati-High-Court-JAA-2023-Paper/q047.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -1251,12 +1278,12 @@
   "paper": "Paper",
   "q_no": 56,
   "context": null,
-  "question": "Services under the Union and the States are dealt under which Part of the Constitution of India?\n(a) XII () XIII",
+  "question": "Services under the Union and the States are dealt under which Part of the Constitution of India?",
   "options": {
-   "A": "XIV",
-   "B": "XV",
-   "C": "Page 6 of 13",
-   "D": "Gooe Play"
+   "A": "XII",
+   "B": "XIII",
+   "C": "XIV",
+   "D": "XV"
   },
   "answer": "C",
   "answer_text": null,
@@ -1488,7 +1515,7 @@
   "question": "(?) Justice K.N. Wanchoo\nThe popular quotation—\"For fools rush in where angels fear to tread\" is attributed to\n(?) whom?",
   "options": {
    "A": "Alexander Pope",
-   "B": "Thomas Gray Page 7 of 13 Gooe Play",
+   "B": "Thomas Gray",
    "C": "Alfred Tennyson",
    "D": "Henry James"
   },
@@ -1722,9 +1749,9 @@
   "question": "In Microsoft Word, contains tools for standard tasks like saving, printing, cutting, copying, pasting etc.?",
   "options": {
    "A": "Standard Tool Bar",
-   "B": "Menu Bar Page 8 of 13",
-   "C": "76 Go Play GETTTON",
-   "D": "cStatus Bar d) Formatting Tool Bar"
+   "B": "Menu Bar",
+   "C": "Status Bar",
+   "D": "Formatting Tool Bar"
   },
   "answer": "A",
   "answer_text": null,
@@ -1926,12 +1953,12 @@
   "paper": "Paper",
   "q_no": 81,
   "context": null,
-  "question": "Assertion (A) Population control measures do not necessarily help in checking environmental degradation.\nReasoning (R) The relationship between population growth and environmental degradation is rather complex.\nCodes {a A ls false, but R is true.\n(b) Both A and R are true and R is the correct explanation of A.",
+  "question": "Assertion (A) Population control measures do not necessarily help in checking environmental degradation.\nReasoning (R) The relationship between population growth and environmental degradation is rather complex.\nCodes",
   "options": {
-   "A": "Both A and R are true, but R is not the correct explanation of A.",
-   "B": "A is true, but R is false.",
-   "C": "Page 9 of 13",
-   "D": "Gooe Play"
+   "A": "A is false, but R is true.",
+   "B": "Both A and R are true and R is the correct explanation of A.",
+   "C": "Both A and R are true, but R is not the correct explanation of A.",
+   "D": "A is true, but R is false."
   },
   "answer": "B",
   "answer_text": null,
@@ -2160,12 +2187,12 @@
   "paper": "Paper",
   "q_no": 89,
   "context": null,
-  "question": "In a certain code MATHURA is coded as JXQEROX. The code of HOTELS will be---\n(a) LEQIBP\n(b) ELQBIP",
+  "question": "In a certain code MATHURA is coded as JXQEROX. The code of HOTELS will be---",
   "options": {
-   "A": "LEBIQP",
-   "B": "ELIPQB",
-   "C": "Page 10 of 13",
-   "D": "Gooe Play"
+   "A": "LEQIBP",
+   "B": "ELQBIP",
+   "C": "LEBIQP",
+   "D": "ELIPQB"
   },
   "answer": "B",
   "answer_text": null,
@@ -2397,7 +2424,7 @@
   "question": "Choose the proper alternative given in the codes to replace the question mark. Bee-Honey,Cow-Milk, Teacher-?",
   "options": {
    "A": "Intelligence",
-   "B": "Marks Page 11 of 13 GoGoe Play",
+   "B": "Marks",
    "C": "Lessons",
    "D": "Wisdom"
   },

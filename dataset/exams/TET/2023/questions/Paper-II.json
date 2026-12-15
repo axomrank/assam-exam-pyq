@@ -940,18 +940,18 @@
   "paper": "Paper-II",
   "q_no": 33,
   "context": null,
-  "question": "1 4 1\nArrange the numbers 2³, 5¹, 3² in ascending order.",
+  "question": "Arrange the numbers 2^(3^1), 5^(1^4), 3^(2^1) in ascending order.",
   "options": {
-   "A": "2³¹< 3²¹< 5¹⁴",
-   "B": "5¹⁴< 3²¹< 2³¹",
-   "C": "5¹⁴< 2³¹< 3²¹",
-   "D": "3²¹< 2³¹< 5¹⁴"
+   "A": "2^(3^1) < 3^(2^1) < 5^(1^4)",
+   "B": "5^(1^4) < 3^(2^1) < 2^(3^1)",
+   "C": "5^(1^4) < 2^(3^1) < 3^(2^1)",
+   "D": "3^(2^1) < 2^(3^1) < 5^(1^4)"
   },
-  "answer": null,
+  "answer": "C",
   "answer_text": null,
   "answer_note": null,
-  "answer_source": null,
-  "has_visual": true,
+  "answer_source": "ai_answer",
+  "has_visual": false,
   "text_source": "pdf_text",
   "page": 26,
   "series": "A",
@@ -961,9 +961,7 @@
   "flags": [
    "symbols"
   ],
-  "images": [
-   "images/TET-2023-Paper-II/q033.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {

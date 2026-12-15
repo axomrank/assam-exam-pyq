@@ -209,18 +209,18 @@
   "paper": "Paper-I",
   "q_no": 8,
   "context": null,
-  "question": "Intelligence Quotient (IQ)\nIQ =\tMental age\tIQ = Mental age × 100",
+  "question": "Intelligence Quotient (IQ) is defined as –",
   "options": {
-   "A": "Chronological age IQ = Chronological age × 100",
-   "B": "Chronological age IQ = Chronological age",
-   "C": "Mental age",
-   "D": "Mental age 12"
+   "A": "IQ = Mental age / Chronological age",
+   "B": "IQ = (Mental age / Chronological age) × 100",
+   "C": "IQ = (Chronological age / Mental age) × 100",
+   "D": "IQ = Chronological age / Mental age"
   },
-  "answer": null,
+  "answer": "B",
   "answer_text": null,
   "answer_note": null,
-  "answer_source": null,
-  "has_visual": true,
+  "answer_source": "ai_answer",
+  "has_visual": false,
   "text_source": "pdf_text",
   "page": 12,
   "series": "E",
@@ -230,9 +230,7 @@
   "flags": [
    "math"
   ],
-  "images": [
-   "images/TET-2019-Paper-I/q008.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -447,7 +445,7 @@
   "paper": "Paper-I",
   "q_no": 16,
   "context": null,
-  "question": "Maslow theory of motivation\t“needs”",
+  "question": "The correct order of needs in Maslow's theory of motivation is –",
   "options": {
    "A": "Safety needs → Love and belongingness needs → Physiological needs → Esteem needs → Self-actualization needs",
    "B": "Physiological needs → Safety needs → Love and belongingness needs → Esteem needs → Self-actualization needs",
@@ -458,7 +456,7 @@
   "answer_text": null,
   "answer_note": null,
   "answer_source": "ai_answer",
-  "has_visual": true,
+  "has_visual": false,
   "text_source": "pdf_text",
   "page": 19,
   "series": "E",
@@ -466,9 +464,7 @@
   "topic": "",
   "subtopic": "",
   "flags": [],
-  "images": [
-   "images/TET-2019-Paper-I/q016.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -739,7 +735,7 @@
   "paper": "Paper-I",
   "q_no": 26,
   "context": null,
-  "question": "",
+  "question": "The correct order of Piaget's stages of cognitive development is –",
   "options": {
    "A": "Sensorimotor stage → Preoperational stage → Concrete operational stage → Formal operational stage",
    "B": "Preoperational stage → Sensorimotor stage → Concrete operational stage → Formal operational stage",
@@ -750,7 +746,7 @@
   "answer_text": null,
   "answer_note": null,
   "answer_source": "ai_answer",
-  "has_visual": true,
+  "has_visual": false,
   "text_source": "pdf_text",
   "page": 26,
   "series": "E",
@@ -760,9 +756,7 @@
   "flags": [
    "question_short"
   ],
-  "images": [
-   "images/TET-2019-Paper-I/q026.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -3543,42 +3537,6 @@
   "subtopic": "",
   "flags": [],
   "images": [],
-  "in_site": true
- },
- {
-  "id": "TET-2019-Paper-I-Q150",
-  "exam": "TET",
-  "cycle": "2019",
-  "paper": "Paper-I",
-  "q_no": 150,
-  "context": null,
-  "question": "(A)\t(B)\n(C)\t(D)\n(G A R O)\n121. Sing.anina ke.gipa kattako basee aganchakbo.\n‘Jhonny, Jhonny, iachire. babo aro angni sambao asongbo’ sako ia bimungchi minge okamaha.\n(A) Rev. Gilberth ko\t(B) Rev. E.G. Philips ko\n(C) Rev. Ramke ko\t(D) Rev. Thangkan ko\n122. Sing anirangoniko mingsa ong.ako basee anganchakbo.\nBadia minggni consonantrangko vowel dake jakkatna man.a ?\n(A) E aro Q\t(B) M aro N\t(C) H aro Z\t(D) W aro Y\n123. On.sogimin sing anirangoni mingsa ke.gipa kattako ra.e aganchakbo.\nPoraiachi ku.uko skie ra.ani badita bakrang dong.a ?\n(A) Minggni bakrang\t(B) Minggittam bakrang\n(C) Mingbri bakrang\t(D) Mingbong bakrang\n124. Ka.mao on.sogimin sing.anirangoni mingsa ke.gipa kattako seoke aganchakbo.\nNasimang ia kattako aganbewalo senaba agana.gita mai chinko on.a nanga ?\n(A).\t(B) ;\t(C) :\t(D) ?\n125. Ka.mao on.sogiminrangoni ming.sa ke.gipa kattako basee sing.anina aganchakbo.\n‘The Garo Jungle Book’, ia ki.tapko seaha.\n(A) Rev. Willam Carey\t(B) Rev. E.G. Philips\n(C) Howard W. Momin\t(D) Rev. Gilberth K. Marak\n126. On.sogimin kattarangoni mingsa ke.gipa kattako seoke sing.anina aganchakbo.\nA.Chikrangoni skanggipa Greek Ku-sikko skie ra.chenggipa.\n(A) Howard Denison W. Momin\t(B) Thangkan K. Sangma\n(C) Rev. Gilberth K. Marak\t(D) Rev. Ramke.W. Momin\n127. Ka.mao on.sogimin kattarangoni badia ke.gipa gam.dringipa katta ong.a ?\n(A) Bil + ak + bat + srang + gip + a (B) Bilak + bat + srang + gipa\n(C) Bilak + bat + srang + gi + pa\t(D) Bil + akbat + srang gipa\n128. Ka.mao sing.anirangoniko mingsa ke.gipa kattako basee ra.e aganchakbo.\n“Ang’ Gisik Ku.rang” ia ki.tapko sauea seaha.\n(A) Kosan G. Momin\t(B) Karnesh R. Marak\n(C) Monensing R. Sangma\t(D) Rev. Gilberth K. Marak\nMPT-19/P-I/E\t76\n129. Mingsa ong.a katta ko ra.e sing-anina aganchakbo.\n1960 bilsini daligipa tombimonga.ni Bakrapur mondolio sawa Reverend songako man.aha.\n(A) Rev. Rodonath D. Momin\t(B) Rev. Karben D. Sangma\n(C) Rev. Gilberth K. Marak\t(D) Rev. Thangkan K. Sangma\n130. Sing anirangoni mingsa ke.gipa kattako seoke aganchakbo.\nEnglish ba gipin ku.uko seanirango spelling rango gualani ortoara mai ?\n(A) Gipin ku.uko name skie ra.jani gimin\n(B) Gipin ku.uko grammer ko name ma.singoni gimin\n(C) Gipin ku.u ong.ani gimin\n(D) Ku.tang ong.gijani gimin\n131. Sing.anina ong.a kattako ra.e aganchakbo.\n‘Chadambe’, ian mai ong.a ?\n(A) Bi-sani dal.bamitingni sal\t(B) Ki.tap\n(C) Poedo\t(D) Magazine\n132. On.sogiminrangoni mingsako basee sing.anina aganchakbo.\nSea jotani bidingo sako gnigipa Howard Denison Momin ine mingna kra.achim ?\n(A) Lindrid D. Shira\t(B) Rev. Gilberth K. Marak\n(C) Keneth M. Momin\t(D) Gonmoni D. Shira\n133. Ka.mao on.sogimin sing.anirangoni mingsa ong.gipa kattako basee aganchakbo.\n‘Poedo’ ian ku.uko shiera.ani bakrangoni mingsa ong.a\n(A) Knatimachi skie ra.ani\t(B) Aganachi skie ra.ani\n(C) Poraichi skie ra.ani\t(D) Seachi skie ra.ani\n134 Ka.mao sing.anirangoni mingsa ong.gipa kattako seoke aganchakbo.\nBadia ku.uko ma.ani k.u.u ineminga ?\n(A) A.chik mande Americao atchie English ku.sik.\n(B) Chinao A.chik mandeuno songdonge Chinise ku.sik.\n(C) Japano A.chik mandeuno songdonge Japanese ku.sik.\n(D) Je a.songoba dongbo A.chikrangni maini ku.u A.chik ku.sik.\n135. Ka.mao on.sogiminrangoni mingsa ong.ako basee sing.anina aganchakbo.\nBadia aganani bakrangoni mingsa bakko ra.e ‘Number’ ba ‘Numberang’ ko bikotna jakkala ?\n(A) Noun\t(B) Pronoun\t(C) Verb\t(D) Adverb\n136. Ka.mao on.sogimin sentence-rangoni badia batianggimin kamko mesokgipa ‘Tense’ ong.a\n(A) Rambang antichina re.a\n(B) Rambang antichina re.angna tarienga\n(C) Rambang antichine re.angnahakon\n(D) Rambang antichi re.angaha\n137. Ka.mao on.sogiminrangoni badia ong.a mingsako basee sing.anina aganchakbo.\nSauea ‘Man.rikani, Poedoko seaha\n(A) Howard Denison W. Momin\t(B) Karnesh R. Marak\n(C) Surendra S. Marak\t(D) Koplane G. Momin\n138. Ka.mao on.sogiminrangoniko ong.gipa mingsako ra.e sing.anina aganchakbo.\nGinigipa Dal.gipa Dakgrikanio Sauea Civil Peoneer Force-ni Lieutenantni Kamona doatako\nman.aha ?\n(A) Togan N. Sangma\t(B) Janggin A. Sangma\n(C) Karnesh R. Marak\t(D) Jobang D. Marak\n139. Sing.anirangna on.sogiminrangoniko ke.ako basee aganchakbo.\nChingchetgipa asikirang aro chasongna salba dakgipa rugipako Isol ko mai ine miteta ?\n(A) Jehova nama\t(B) Christo nama\n(C) Abraham Isolonama\t(D) Isol nama\n140. Ka.mao on.sogimain number.rangoni badia ke.e jakkalgipa sentenceni number ong.a\n(A) Bi.sa jima an.tangtangni ba.rarangko am.tokenga.\n(B) Bi.sarang an.tang langni ba.rarangko am.tokenga.\n(C) Plak bi.sarang an.tang tongni ba.rarangko am.tokenga.\n(D) Bi.sa gimikan an.tangtangni ba.rarangko am.tokenga.\n141. Ka.mao on.sogimin sentence rangoniko Gri gender sentence ko basee aganchakbo.\n(A) Anga saksa me.a bi.sa ong\n(B) Ua saksa nitobegipa me.chik bi.sa onga\n(C) Do.bok rang bakrao cha.amenga\n(D) Me ‘Cha.ani kuturio nitogipa choki-toble rang donga.\nMPT-19/P-I/E\t78\n142. Iarangoni badia ma.rapipa kattajikse ong.a ?\n‘A.bri’ ia kattana ma.rapgipa kattako seoke aganchakbo.\n(A) A.chu\t(B) A.kong\t(C) A.kawe\t(D) A.kimbri\n143. Iarangoni mingsa ke.gipa kattako basee sing.anina aganchakbo.\nA. Chikrang badia jatrangoni dolsa ong.achim.\n(A) Asiatic\t(B) Indo-Tibetan (C) Mauryan\t(D) Mongolian\n144. Mongsonggipa Alphabetrang badita ming donga ? On.sogimin sing anirangoni ke.gipako seoke\naganchakbo.\n(A) 22 ming\t(B) 24 ming\t(C) 26 ming\t(D) 28 ming\n145. Sing.anirangoniko mingsa ke.gipa kattako basee aganchakbo.\nRev. Ramke Isolna ring.mitelani gitrangko seaha.\n(A) 21 ming\t(B) 24 ming\t(C) 27 ming\t(D) 30 ming\n146. Sing.anina sronggipa sentence-ko seoke aganchakbo.\nSentence-o mingsa aganani bakni kam ka.aniko parakataniko ‘T’ ine minga.\n(A) Noun\t(B) Pronoun\t(C) Verb\t(D) Adjective\n147. Ka.mao on.sogimin agan me.ap kattarangko ‘Bimchipe kam ka.ani’, ia kattarangni miksong anina\njakkala.\n(A) Korek bal bal, Korek dim.dim\t(B) A.min, jakmin\n(C) Rongsik, rongdoka\t(D) Tobaria, mindinia\n148. Sing-anirangoniko mingsa ke.gipa kattako seoke anan chakbo.\nHoward Denison W. Momin ia bilsio Turao atchiaha.\n(A) 1989\t(B) 1907\t(C) 1913\t(D) 1918\n149. Ka.mao on.sogimin kattarangoni ke.gipa ming.sako ra.e sing.anina aganchakbo. Keneth Momin\nAdministative Allied Serviceni kamko ka.ahama ?",
-  "options": {
-   "A": "Ka.aha",
-   "B": "Ka.jaha",
-   "C": "Ka.nareangjaha",
-   "D": "Ka.na reangengachom"
-  },
-  "answer": null,
-  "answer_text": null,
-  "answer_note": null,
-  "answer_source": null,
-  "has_visual": true,
-  "text_source": "pdf_text",
-  "page": 75,
-  "series": "E",
-  "subject": "",
-  "topic": "",
-  "subtopic": "",
-  "flags": [
-   "possibly_merged"
-  ],
-  "images": [
-   "images/TET-2019-Paper-I/q150.webp",
-   "images/TET-2019-Paper-I/q150-1.webp",
-   "images/TET-2019-Paper-I/q150-2.webp",
-   "images/TET-2019-Paper-I/q150-3.webp"
-  ],
   "in_site": true
  }
 ]

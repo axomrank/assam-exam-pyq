@@ -1605,18 +1605,18 @@
   "cycle": "2026",
   "paper": "Special-Paper-II",
   "q_no": 55,
-  "context": null,
-  "question": "If the total expenditure during a year is ! 65 lakhs, then what are the expenses on cultural\nevents (in lakhs)?",
+  "context": "Study the pie chart given below. It gives breakup of expenses of an education institute.",
+  "question": "If the total expenditure during a year is ₹65 lakhs, then what are the expenses on cultural events (in lakhs)?",
   "options": {
    "A": "1 ·67",
    "B": "2 ·65",
    "C": "3 ·25",
    "D": "4 ·25"
   },
-  "answer": null,
+  "answer": "C",
   "answer_text": null,
   "answer_note": null,
-  "answer_source": null,
+  "answer_source": "ai_answer",
   "has_visual": true,
   "text_source": "pdf_text",
   "page": 38,
@@ -1636,19 +1636,19 @@
   "cycle": "2026",
   "paper": "Special-Paper-II",
   "q_no": 56,
-  "context": null,
-  "question": "What is the angle extended at the centre by a combination of miscellaneous and cultural\nevents expenses at the centre (in degrees)?",
+  "context": "Study the pie chart given below. It gives breakup of expenses of an education institute.",
+  "question": "What is the angle extended at the centre by a combination of miscellaneous and cultural events expenses (in degrees)?",
   "options": {
    "A": "65",
    "B": "72",
    "C": "78",
    "D": "84"
   },
-  "answer": null,
+  "answer": "B",
   "answer_text": null,
   "answer_note": null,
-  "answer_source": null,
-  "has_visual": false,
+  "answer_source": "ai_answer",
+  "has_visual": true,
   "text_source": "pdf_text",
   "page": 39,
   "series": "A",
@@ -1656,7 +1656,9 @@
   "topic": "",
   "subtopic": "",
   "flags": [],
-  "images": [],
+  "images": [
+   "images/TET-2026-Special-Paper-II/q055.webp"
+  ],
   "in_site": true
  },
  {

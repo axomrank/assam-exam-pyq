@@ -2363,12 +2363,12 @@
   "paper": "GS-II",
   "q_no": 69,
   "context": null,
-  "question": "The following Venn diagram shows, out of 200 people, how many own smartphones,\nlaptops and tablets. What is the number of people who own both smartphones and\nlaptops?\nSmartphones\n60\t10 30 ←Tablets\n30 20\n↑\nLaptops\n120\t60\n50\t30",
+  "question": "The following Venn diagram shows, out of 200 people, how many own smartphones, laptops and tablets. What is the number of people who own both smartphones and laptops?",
   "options": {
-   "A": "",
-   "B": "",
-   "C": "",
-   "D": ""
+   "A": "120",
+   "B": "60",
+   "C": "50",
+   "D": "30"
   },
   "answer": "C",
   "answer_text": null,
@@ -2715,12 +2715,12 @@
   "paper": "GS-II",
   "q_no": 78,
   "context": null,
-  "question": "Consider the following statements in respect of the two distance travelled vs. time\ngraphs for one-dimensional motion of objects :\nDistance travelled vs. Time graphs\nGraph 2\nDistance travelled (in metre) 60\n20\tGraph 1\nO 1 2 3 4 5 6 7 8 9 10\nTime (in second)\n(i) Graph 1 describes a uniform motion.\n(ii) Graph 2 describes a uniform circular motion.\n(iii) Graph 1 describes a motion with a constant speed of 4 m/s.\n(iv) Graph 2 describes a motion with a variable speed.\nSelect the correct statement (statements) using the codes given below.",
+  "question": "Consider the following statements in respect of the two distance travelled vs. time graphs for one-dimensional motion of objects :\n(i) Graph 1 describes a uniform motion.\n(ii) Graph 2 describes a uniform circular motion.\n(iii) Graph 1 describes a motion with a constant speed of 4 m/s.\n(iv) Graph 2 describes a motion with a variable speed.\nSelect the correct statement (statements) using the codes given below.",
   "options": {
    "A": "Only (i)",
-   "B": "B(i) and (ii)",
+   "B": "(i) and (ii)",
    "C": "Only (i) and (iii)",
-   "D": "(i),(iii) and (iv) DUCNII-24/44-A (2) 27"
+   "D": "(i), (iii) and (iv)"
   },
   "answer": "D",
   "answer_text": null,
@@ -2761,12 +2761,12 @@
   "paper": "GS-II",
   "q_no": 79,
   "context": null,
-  "question": "In the figures below, the outer box represents the population of Assam as per 2011 Census. Its left subdivision represents the male population while the right one represents the female population. The male and female boxes are further subdivided topwise and bottomwise to represent the illiterate and literate population of the respective sexes. Which one of the following is closest to the actual data? Illiterate Illiterate",
+  "question": "In the figures below, the outer box represents the population of Assam as per 2011 Census. Its left subdivision represents the male population while the right one represents the female population. The male and female boxes are further subdivided topwise and bottomwise to represent the illiterate and literate population of the respective sexes. Which one of the following is closest to the actual data?",
   "options": {
-   "A": "Literate Literate Male Female Illiterate Illiterate",
-   "B": "",
-   "C": "Literate Literate Male Female",
-   "D": ""
+   "A": "Figure A",
+   "B": "Figure B",
+   "C": "Figure C",
+   "D": "Figure D"
   },
   "answer": "C",
   "answer_text": null,
@@ -2812,12 +2812,12 @@
   "paper": "GS-II",
   "q_no": 80,
   "context": null,
-  "question": "Consider the statement and the conclusions given below :\nStatement :\nhonest girl.\nConclusions :\n(i) Deepika lives in Junagarh.\n(ii) All honest persons are girls.\nChoose the correct option.",
+  "question": "Consider the statement and the conclusions given below :\nStatement :\nAll members of the Chowdhury family of Junagarh are honest. Deepika is an honest girl.\nConclusions :\n(i) Deepika lives in Junagarh.\n(ii) All honest persons are girls.\nChoose the correct option.",
   "options": {
    "A": "Only conclusion (i) follows",
-   "B": "Only conclusion (ii) follows Literate Literate",
-   "C": "Both conclusion (i) and conclusion (ii) follow Male Female",
-   "D": "Neither conclusion (i) nor conclusion (ii) follows Census. Its left subdivision represents the male population while the right one represents the female population. The male and female boxes are further subdivided topwise and bottomwise to represent the illiterate and literate population of the Illiterate Illiterate Illiterate Illiterate Literate Literate Male Female All members of the Chowdhury family of Junagarh are honest. Deepika is an SEAL"
+   "B": "Only conclusion (ii) follows",
+   "C": "Both conclusion (i) and conclusion (ii) follow",
+   "D": "Neither conclusion (i) nor conclusion (ii) follows"
   },
   "answer": "D",
   "answer_text": null,

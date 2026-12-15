@@ -1221,13 +1221,13 @@
   "cycle": "2025",
   "paper": "QP-Insp-Stat-GK-03-2025",
   "q_no": 44,
-  "context": null,
+  "context": "The following figure consists of three intersecting circles that represents the students of class X of a school. The students who like the subjects Computer, Mathematics and Biology are represented by circles P, Q and R respectively as shown below.",
   "question": "Which letter in the figure represents the student who likes both Computer and Mathematics but not Biology?",
   "options": {
    "A": "b",
    "B": "c",
    "C": "d",
-   "D": ""
+   "D": "f"
   },
   "answer": "C",
   "answer_text": null,
@@ -1254,10 +1254,10 @@
   "cycle": "2025",
   "paper": "QP-Insp-Stat-GK-03-2025",
   "q_no": 45,
-  "context": null,
+  "context": "The following figure consists of three intersecting circles that represents the students of class X of a school. The students who like the subjects Computer, Mathematics and Biology are represented by circles P, Q and R respectively as shown below.",
   "question": "Which letter in the figure represents the student who likes only Computer but does not like Mathematics and Biology?",
   "options": {
-   "A": "",
+   "A": "c",
    "B": "a",
    "C": "b",
    "D": "d"
@@ -1277,7 +1277,7 @@
    "options_incomplete"
   ],
   "images": [
-   "images/APSC-Inspector-of-Statistics-2025-QP-Insp-Stat-GK-03-2025/q045.webp"
+   "images/APSC-Inspector-of-Statistics-2025-QP-Insp-Stat-GK-03-2025/q044.webp"
   ],
   "in_site": true
  },

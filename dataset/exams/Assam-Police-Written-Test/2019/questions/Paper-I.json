@@ -118,40 +118,6 @@
   "in_site": true
  },
  {
-  "id": "Assam-Police-Written-Test-2019-Paper-I-Q005",
-  "exam": "Assam-Police-Written-Test",
-  "cycle": "2019",
-  "paper": "Paper-I",
-  "q_no": 5,
-  "context": null,
-  "question": "OMR ID is available in the OMR answer sheet and Question Booklet ID is available in the Question\nBooklet. You will have to write down the OMR ID and Question Booklet ID on the attendance sheet.",
-  "options": {
-   "A": "",
-   "B": "",
-   "C": "",
-   "D": ""
-  },
-  "answer": null,
-  "answer_text": null,
-  "answer_note": null,
-  "answer_source": null,
-  "has_visual": true,
-  "text_source": "pdf_text",
-  "page": 1,
-  "series": "A",
-  "subject": "",
-  "topic": "",
-  "subtopic": "",
-  "flags": [
-   "options_incomplete",
-   "options_repeat"
-  ],
-  "images": [
-   "images/Assam-Police-Written-Test-2019-Paper-I/q005.webp"
-  ],
-  "in_site": true
- },
- {
   "id": "Assam-Police-Written-Test-2019-Paper-I-Q006",
   "exam": "Assam-Police-Written-Test",
   "cycle": "2019",
@@ -1345,18 +1311,18 @@
   "cycle": "2019",
   "paper": "Paper-I",
   "q_no": 48,
-  "context": "Q. 47 & 48 : Select the Venn Diagram\t47 - 48 :\nwhich best illustrates the relationship\namong the items given below :",
-  "question": "Police Constable, Peon, People\n48.\t,,\n(A)\t(B)",
+  "context": null,
+  "question": "Select the Venn Diagram which best illustrates the relationship among the items given below :\nPolice Constable, Peon, People",
   "options": {
-   "A": "",
-   "B": "",
-   "C": "",
-   "D": ""
+   "A": "Figure A",
+   "B": "Figure B",
+   "C": "Figure C",
+   "D": "Figure D"
   },
-  "answer": null,
+  "answer": "A",
   "answer_text": null,
   "answer_note": null,
-  "answer_source": null,
+  "answer_source": "ai_answer",
   "has_visual": true,
   "text_source": "pdf_text",
   "page": 15,
@@ -1380,18 +1346,18 @@
   "paper": "Paper-I",
   "q_no": 49,
   "context": null,
-  "question": "& 50 Answer the following\nquestions based on the diagram :\nfigures ?",
+  "question": "Answer the following question based on the diagram :\nWhich number is in all 3 figures ?",
   "options": {
    "A": "5",
    "B": "2",
    "C": "4",
    "D": "7"
   },
-  "answer": null,
+  "answer": "A",
   "answer_text": null,
   "answer_note": null,
-  "answer_source": null,
-  "has_visual": false,
+  "answer_source": "ai_answer",
+  "has_visual": true,
   "text_source": "pdf_text",
   "page": 15,
   "series": "A",
@@ -1401,7 +1367,9 @@
   "flags": [
    "layout"
   ],
-  "images": [],
+  "images": [
+   "images/Assam-Police-Written-Test-2019-Paper-I/q050.webp"
+  ],
   "in_site": true
  },
  {
@@ -1410,18 +1378,18 @@
   "cycle": "2019",
   "paper": "Paper-I",
   "q_no": 50,
-  "context": "Q. 49 & 50 Answer the following\t49 - 50\nquestions based on the diagram :\t:",
-  "question": "What is the product of numbers 50.\nwhich are laying only in\t?\nrectangle ?\n6\n6\n7\t7\n72\t72\n74\t74\nQ1\t15\tSeries-A\nSeries-A\t16\tQ1",
+  "context": null,
+  "question": "Answer the following question based on the diagram :\nWhat is the product of numbers which are laying only in rectangle ?",
   "options": {
-   "A": "",
-   "B": "",
-   "C": "",
-   "D": ""
+   "A": "6",
+   "B": "7",
+   "C": "72",
+   "D": "74"
   },
-  "answer": null,
+  "answer": "A",
   "answer_text": null,
   "answer_note": null,
-  "answer_source": null,
+  "answer_source": "ai_answer",
   "has_visual": true,
   "text_source": "pdf_text",
   "page": 15,
@@ -1434,9 +1402,7 @@
    "options_repeat"
   ],
   "images": [
-   "images/Assam-Police-Written-Test-2019-Paper-I/q050.webp",
-   "images/Assam-Police-Written-Test-2019-Paper-I/q050-1.webp",
-   "images/Assam-Police-Written-Test-2019-Paper-I/q050-2.webp"
+   "images/Assam-Police-Written-Test-2019-Paper-I/q050.webp"
   ],
   "in_site": true
  }

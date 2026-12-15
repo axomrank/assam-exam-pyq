@@ -1175,12 +1175,12 @@
   "paper": "GS-II",
   "q_no": 48,
   "context": null,
-  "question": "Consider the square given below : 4 9 20 8 5 14 10 3 ?",
+  "question": "Consider the square given below :\n4\t9\t20\n8\t5\t14\n10\t3\t?\nWhich number should replace '?' in the above square?",
   "options": {
-   "A": "Which number should replace ?' in the above square?",
+   "A": "8",
    "B": "10",
    "C": "12",
-   "D": "Goe Play"
+   "D": "14"
   },
   "answer": null,
   "answer_text": null,
@@ -1506,8 +1506,37 @@
   "cycle": "2020",
   "paper": "GS-II",
   "q_no": 60,
-  "context": null,
-  "question": "above?\n)In India's case, freedom is spiritual and independence is political.\n(In India's case, independence from foreign rule was meaningless as there was no\neconomic freedom.\nIndia owes her idpendence to her laders bu thespirit of freedom that followed\nis seen and felt among the ordinary masses.\nRea he u Question No. 61 :\nEatiol potential, developing an equitable and\ning universal access to quality\nship on the global stage in terms\nivancement, national integration\nand cultural preservation.\n4 \nGoo Play\nOn the basis of the above passage, the following assumptions have been made :\nI. An equitable and just society is established by educated people.\nII. Education helps in creating national integration and cultural preservation.\n6 Which of the above assumptions is/are valid?",
+  "context": "Read the following passage carefully and answer Question Nos. 59 and 60 :\nIn the last one and half centuries or so, since the First War of Independence was fought in 1857—say, the last 90 years British Raj and the first 60 years of India's Independence—the ideas of a freedom and nationalism have combined in ways that one could not have imagined before. Independence was worked for by people more or less at the top. The freedom it brought has worked its way down. People everywhere have ideas now of who they are and what they owe themselves. The process quickened with economic development that came after Independence. What was hidden in the early years of a young nation, or was perhaps only in a state of becoming, has become clearer. The liberation of spirit that has come to India could not come as release alone. In India, with its layer below layer of distress and cruelty, it had to come as disturbance. It had to come as rage and revolt. India seemed, at least for now, to be a country of a million little mutinies.",
+  "question": "What is the difference between freedom and independence, as seen from the passage above?",
+  "options": {
+   "A": "In India's case, freedom is spiritual and independence is political.",
+   "B": "In India's case, independence from foreign rule was meaningless as there was no economic freedom.",
+   "C": "India owes her independence to her leaders but the spirit of freedom that followed is seen and felt among the ordinary masses.",
+   "D": "In India, patriotism is linked to wars against foreign rule."
+  },
+  "answer": "C",
+  "answer_text": null,
+  "answer_note": null,
+  "answer_source": "ai_answer",
+  "has_visual": false,
+  "text_source": "ocr",
+  "page": 7,
+  "series": null,
+  "subject": "",
+  "topic": "",
+  "subtopic": "",
+  "flags": [],
+  "images": [],
+  "in_site": true
+ },
+ {
+  "id": "APSC-CCE-Prelims-2020-GS-II-Q061",
+  "exam": "APSC-CCE-Prelims",
+  "cycle": "2020",
+  "paper": "GS-II",
+  "q_no": 61,
+  "context": "Read the following passage carefully :\nEducation is fundamental for achieving full human potential, developing an equitable and just society, and promoting national development. Providing universal access to quality education is the key to India's continued ascent, and leadership on the global stage in terms of economic growth, social justice and equality, scientific advancement, national integration, and cultural preservation.",
+  "question": "On the basis of the above passage, the following assumptions have been made :\nI. An equitable and just society is established by educated people.\nII. Education helps in creating national integration and cultural preservation.\nWhich of the above assumptions is/are valid?",
   "options": {
    "A": "Only I",
    "B": "Only II",
@@ -1597,7 +1626,7 @@
   "cycle": "2020",
   "paper": "GS-II",
   "q_no": 67,
-  "context": "Read the following passage carefully and answer Question No. 65 :\nVoltare, he reat French thinker, once wrote, \"While w weehuntergatherr roi\noest roeIndad some the worlds eats nrs hat\nsudents from a r the civilied world to acquire wisdom. It ds not behoous ty\noo\nthe supremacy of Europe over India\nnothing in particular\n4 \nGoe Play\nR thefultio\npl\ts\tu m\nTeuo pot bo ssghoin\nil and grasslands canvei under plow\tet u he\n(has forced people to abandon their settlements\n)can become a more serious problem in the future\t.e3\noccurs only in areas with no vegetation\n\nRead the following passage carefully and answer Question No. 67:\n(A) Their diet of meat imposes some major ecological constraints on predators. Even an old or\n(B) disabled herbivore can prolong its survival by feeding on available forage and survive longer.\n(C) A vast majority of India's cattle are living examples of this process. On the contrary,\n(D) a disabled predator, unable to hunt, meets a brutal death from immediate starvation.",
+  "context": null,
   "question": "Read the following passage carefully and answer Question No. 67 :\nTheir diet of meat imposes some major ecological constraints on predators. Even an old or disabled herbivore can prolong its survival by feeding on available forage and survive longer. A vast majority of India's cattle are living examples of this process. On the contrary, a disabled predator, unable to hunt, meets a brutal death from immediate starvation.\n\nThe above passage implies that",
   "options": {
    "A": "carnivores, like tiger, would live long after being disabled or badly injured",
@@ -1660,12 +1689,12 @@
   "paper": "GS-II",
   "q_no": 70,
   "context": null,
-  "question": "Which statement(s) below capture(s) the idea of the above passage properly?\n(A) Science is universal and for entre humanity.\n. Both (A) and (C) 4 GGoe Play",
+  "question": "Which statement(s) below capture(s) the idea of the above passage properly?",
   "options": {
-   "A": "Read the following passage carefully and answer Question No. 71:",
-   "B": "George Bernard Shaw wrote, \"If you have an apple and I have an apple, and we exchange",
-   "C": "app, then you nd I will still have e app But if you have n ea and I have",
-   "D": "and we exchange these ideas, then each of us will have two ideas.\""
+   "A": "Science is universal and for entire humanity.",
+   "B": "Science is selective, high-end and not for all.",
+   "C": "Science must serve as social and public good.",
+   "D": "Both (A) and (C)"
   },
   "answer": "D",
   "answer_text": null,
@@ -1688,7 +1717,7 @@
   "cycle": "2020",
   "paper": "GS-II",
   "q_no": 71,
-  "context": "Read the following passage carefully and answer Question No. 69 :\nquality in itself.\nWho\tt\tlpy\nthe above passage?\n(A) ()The power of greatness is always ineffective.\n(B) Inherent energy is inconsequential in matters of greatness.\n(C) History plays an important role in determining greatness.\n(D) ()Greatness as a quality is never visible in public mind.\n\nRead the following passage carefully and answer Question No. 70 :\nWhat is social is public and what is public is governed by public interest or public wel-being.\nPublic good or good for all would be its foundation. Science, therefore, cannot be amoral,\nunethical or anti-human. Maximum good for minimum number cannot be the founding\nblock of science. Science becomes slave and loses its public character the moment it\nbecomes instrument of few selfish people or societies.\n70Which statement(s) below capture(s) the idea of the above passage properly?\n(A) Science is universal and for entre humanity.\n(?).\n(?) Both (A) and (C)\n4 \nGGoe Play\n\nRead the following passage carefully and answer Question No. 71:\nGeorge Bernard Shaw wrote, \"If you have an apple and I have an apple, and we exchange\napp, then you nd I will still have e app But if you have n ea and I have\nand we exchange these ideas, then each of us will have two ideas.\"",
+  "context": null,
   "question": "George Bernard Shaw wrote, \"If you have an apple and I have an apple, and we exchange apples, then you and I will still have one apple. But if you have an idea and I have an idea, and we exchange these ideas, then each of us will have two ideas.\"\nThe basic philosophy inherent in the above quote of George Bernard Shaw can be captured as",
   "options": {
    "A": "exchange of commodities and products creates a strong economy",
@@ -1719,13 +1748,13 @@
   "cycle": "2020",
   "paper": "GS-II",
   "q_no": 73,
-  "context": "Read the following passage carefully and answer Question No. 72:\nThe school dropout rate in many districts of the country has increased sharply in the last\nfew years, because the parents of these children make them work in the fields owned by\nlandlords to carn some additional money to earn two square meals in the house. In this\nsituation, the remedial action may be\nI.\nthrough PDS to encourage them to send their children to school\nthe government should close down some of these schools and deploy the teachers and\nstudents in other nearby schools with sufficient students\nIII.the government should issue arrest warrants for al parents who force their children to\nwork in fields\n7. Basedon the givenpassage, find the correct choice from the above options.\n(A) Only I\n(B) Only II\n(?))Only II\n(?) ()None of the above\nScanned by CamScanner\n\n\nRead the following passage carefully and answer Question No. 73:\ns\na\tattgy",
-  "question": "The above passage seems to argue that i hke os\nB)books tend to shatter all our convictions as we grow old\n(C) books are of no use to the adults\nRead the following passage carefully and answer Question No. 74 : Everyone is sensible that there is more bravery and disdain in subduing an enemy than",
+  "context": "Read the following passage carefully and answer Question No. 73 :\nPerhaps it is only in childhood that books have any deep influence on our lives. In later life we admire, we are entertained, we may modify some views we already hold, but we are more likely to find in books merely a confirmation of what is in our minds already; as in a love affair it is our own features that we see reflected flatteringly back.",
+  "question": "The above passage seems to argue that",
   "options": {
-   "A": "in cutting his throat; and making him yield, than in putting him to the sword : besides that",
-   "B": "felt. And this is the reason why do not fall upon a beast or a stone when they hurt us,",
-   "C": "because they are not capable of being sensible of our revenge; and to kill a man is to save",
-   "D": "him from the injury and offence we intend him."
+   "A": "childhood is the period of life that is most likely to be influenced by books",
+   "B": "books tend to shatter all our convictions as we grow old",
+   "C": "books are of no use to the adults",
+   "D": "children are most likely to be misled by books"
   },
   "answer": "A",
   "answer_text": null,
@@ -1751,13 +1780,13 @@
   "cycle": "2020",
   "paper": "GS-II",
   "q_no": 74,
-  "context": "Read the following passage carefully and answer Question No. 74 :\nEveryone is sensible that there is more bravery and disdain in subduing an enemy than\nin cutting his throat; and making him yield, than in putting him to the sword : besides that\nfelt. And this is the reason why do not fall upon a beast or a stone when they hurt us,\nbecause they are not capable of being sensible of our revenge; and to kill a man is to save\nhim from the injury and offence we intend him.",
-  "question": "Which one of the following is the most logical message conveyed by the above passage? effect of the revenge.\n(B) It is impossible to take revenge on a beast as it is capable of striking back.\n(C) To kill an enemy is the best form of revenge. ()Subduing an enemy rather than kiling is an act of cowardice. Read the folowing passage carefully and answer Question No. 75: A son should be lovingly reared up to his fourth year; should be educated till he is sixteen.",
+  "context": "Read the following passage carefully and answer Question No. 74 :\nEveryone is sensible that there is more bravery and disdain in subduing an enemy than in cutting his throat; and making him yield, than in putting him to the sword : besides that the appetite of revenge is better satisfied and pleased because its only aim is to make itself felt. And this is the reason why we do not fall upon a beast or a stone when they hurt us, because they are not capable of being sensible of our revenge; and to kill a man is to save him from the injury and offence we intend him.",
+  "question": "Which one of the following is the most logical message conveyed by the above passage?",
   "options": {
-   "A": "In twenties, he should be employed in some work; he should then be treated affectionately",
-   "B": "by his father as his equal. Exactly in the same manner, the daughtershould be brought up",
-   "C": "and should be educated with the greatest care. And when she marries,the father ought to",
-   "D": "give her jewels and wealth."
+   "A": "The end of revenge is best realized when the enemy in question gets to feel the effect of the revenge.",
+   "B": "It is impossible to take revenge on a beast as it is capable of striking back.",
+   "C": "To kill an enemy is the best form of revenge.",
+   "D": "Subduing an enemy rather than killing is an act of cowardice."
   },
   "answer": "A",
   "answer_text": null,
@@ -1842,19 +1871,19 @@
   "cycle": "2020",
   "paper": "GS-II",
   "q_no": 79,
-  "context": "Read the following passage carefully and answer Question No. 78:\n(A) must be admitted atothat certain branches of science ae almost closed to the\n(B) It\n(C) But several hundred thousand different specis of insect and several million different stars\n(D) Scanned by CamScanner\n\t\nAGoogle Play\nn;an y tee\tou ost\te whil ul\nrepay study.\nWhich mong the folowing is the most logical and ratinal assuption that cn e\nmade from the above passage?\n()There is a great deal of things to know for a researcher beyond the laboratory\nexperiments.\n(B) The researcher can learn only from laboratory experiments.\n(C) Chemistry is the best branch of science.\n(?) In order to understand human body, the researcher must also know the other\nspecies.\nRead the following passage carefully and answer Question No. 79 :\nWe are all aware of certain remarkable discoveries in the medical sciences. For instance,\nwe know about the discovery of vaccines. We can appreciate the prevention of such diseases\nas smallpox and polio. We also know about many common antibiotics. The knowledge that\nwe can control the spread of syphilis with penicillin and tuberculosis with isoniazid is\nsomewhat comforting. We could, in fact, become lulled into the belief that infectious diseases\nno longer pose a threat. This, of course, is not true and recent reports in newspapers and",
-  "question": "Which among the following is the most crucial message conveyed by the above passage?\n(A) Medical science is capable to control any sort of infectious diseases.\n(B) Common antibiotics can control the spread of infectious diseases.\n(C) It is established that infectious diseases no longer pose a threat. ) We are to be always ready for new threatsof infectious diseases.",
+  "context": "Read the following passage carefully and answer Question No. 79 :\nWe are all aware of certain remarkable discoveries in the medical sciences. For instance, we know about the discovery of vaccines. We can appreciate the prevention of such diseases as smallpox and polio. We also know about many common antibiotics. The knowledge that we can control the spread of syphilis with penicillin and tuberculosis with isoniazid is somewhat comforting. We could, in fact, become lulled into the belief that infectious diseases no longer pose a threat. This, of course, is not true and recent reports in newspapers and medical journals remind us of the various and sometimes 'new' threats of infectious diseases.",
+  "question": "Which among the following is the most crucial message conveyed by the above passage?",
   "options": {
-   "A": "Read the following passage carefully and answer QuestionNo. 80 :",
-   "B": "we often dwell upon our old remembrances and try to visualize the pictures of childhood When our childhood has passed and appears to us fascinating because of having away far,",
-   "C": "Everything appears to be so dim and our efforts to recollect the events of our childhood early days. They are gone away so far from us without leaving any print behind them.",
-   "D": "do not succeed."
+   "A": "Medical science is capable to control any sort of infectious diseases.",
+   "B": "Common antibiotics can control the spread of infectious diseases.",
+   "C": "It is established that infectious diseases no longer pose a threat.",
+   "D": "We are to be always ready for new threats of infectious diseases."
   },
   "answer": "D",
   "answer_text": null,
   "answer_note": null,
   "answer_source": "ai_answer",
-  "has_visual": true,
+  "has_visual": false,
   "text_source": "ocr",
   "page": 11,
   "series": null,
@@ -1862,9 +1891,7 @@
   "topic": "",
   "subtopic": "",
   "flags": [],
-  "images": [
-   "images/APSC-CCE-Prelims-2020-GS-II/q079.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {

@@ -1714,18 +1714,18 @@
   "paper": "Paper-II",
   "q_no": 59,
   "context": null,
-  "question": "= ?",
+  "question": "√8/√2 = ?",
   "options": {
    "A": "2",
-   "B": "2",
-   "C": "3",
-   "D": "6"
+   "B": "√2",
+   "C": "√3",
+   "D": "√6"
   },
-  "answer": null,
+  "answer": "A",
   "answer_text": null,
   "answer_note": null,
-  "answer_source": null,
-  "has_visual": true,
+  "answer_source": "ai_answer",
+  "has_visual": false,
   "text_source": "pdf_text",
   "page": 51,
   "series": "A",
@@ -1737,9 +1737,7 @@
    "question_short",
    "math"
   ],
-  "images": [
-   "images/TET-2021-Paper-II/q059.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {

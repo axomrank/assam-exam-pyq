@@ -2531,7 +2531,7 @@
   "answer_text": null,
   "answer_note": "Part IV should use to reduce rather than for reducing. Source: https://testbook.com/question-answer/the-following-sentence-is-divided-into-four-parts--67c46d0e7423074517d7ca04/amp",
   "answer_source": "worked_solution",
-  "has_visual": true,
+  "has_visual": false,
   "text_source": "pdf_text",
   "page": 48,
   "series": "A",
@@ -2539,18 +2539,10 @@
   "topic": "Usage & Sentence Structure",
   "subtopic": "Error spotting",
   "flags": [],
-  "images": [
-   "images/ADRE-2022-G3-P3-HSSLC/q078.webp"
-  ],
+  "images": [],
   "in_site": true,
   "checked": true,
-  "needs_review": false,
-  "visual_in": [
-   "question"
-  ],
-  "visual_types": [
-   "drawing"
-  ]
+  "needs_review": false
  },
  {
   "id": "ADRE-2022-G3-P3-HSSLC-Q079",

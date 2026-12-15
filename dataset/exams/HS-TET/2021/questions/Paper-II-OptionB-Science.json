@@ -367,17 +367,17 @@
   "paper": "Paper-II-OptionB-Science",
   "q_no": 13,
   "context": null,
-  "question": "In the circuit shown below, the key K is closed at t= 0. The current through the battery is :\nV\tV(R₁+ R ₂)\tV\tV R ₁R₂",
+  "question": "In the circuit shown below, the key K is closed at t = 0. The current through the battery is :",
   "options": {
-   "A": "R at t= 0, at t= ∞ 2 R1 R2 V(R₁+ R ₂) V",
-   "B": "R at t= 0, R2₊R2 at t= ∞ 2 1 2 V R ₁R₂ V",
-   "C": "at t= 0, R at t= ∞ R ₁R₂ 2",
-   "D": "R2₊R2 at t= 0, R at t= ∞ 1 2 2"
+   "A": "\\(\\frac{V}{R_2}\\) at t = 0, \\(\\frac{V(R_1+R_2)}{R_1R_2}\\) at t = ∞",
+   "B": "\\(\\frac{V}{R_2}\\) at t = 0, \\(\\frac{VR_1R_2}{\\sqrt{R_1^2+R_2^2}}\\) at t = ∞",
+   "C": "\\(\\frac{V(R_1+R_2)}{R_1R_2}\\) at t = 0, \\(\\frac{V}{R_2}\\) at t = ∞",
+   "D": "\\(\\frac{VR_1R_2}{\\sqrt{R_1^2+R_2^2}}\\) at t = 0, \\(\\frac{V}{R_2}\\) at t = ∞"
   },
-  "answer": null,
+  "answer": "A",
   "answer_text": null,
   "answer_note": null,
-  "answer_source": null,
+  "answer_source": "ai_answer",
   "has_visual": true,
   "text_source": "pdf_text",
   "page": 14,
@@ -392,8 +392,7 @@
    "needs_review"
   ],
   "images": [
-   "images/HS-TET-2021-Paper-II-OptionB-Science/q013.webp",
-   "images/HS-TET-2021-Paper-II-OptionB-Science/q013-1.webp"
+   "images/HS-TET-2021-Paper-II-OptionB-Science/q013.webp"
   ],
   "in_site": true
  },
@@ -1784,18 +1783,18 @@
   "paper": "Paper-II-OptionB-Science",
   "q_no": 59,
   "context": null,
-  "question": "Relationship between equilibrium constants K₁ and K₂ for the two reactions 2NO ⇌ N₂+ O₂\nand 2N₂+ 2O₂ ⇌ 4NO is :\n₂\tK = 1\tK = 1",
+  "question": "Relationship between equilibrium constants K₁ and K₂ for the two reactions 2NO ⇌ N₂ + O₂ and 2N₂ + 2O₂ ⇌ 4NO is :",
   "options": {
-   "A": "K₂=K₁",
-   "B": "¹ K²₂",
-   "C": "K₁= 2K₂",
-   "D": "² K₁²"
+   "A": "K₂ = K₁²",
+   "B": "K₁ = 1/K₂²",
+   "C": "K₁ = 2K₂",
+   "D": "K₂ = 1/K₁²"
   },
   "answer": "D",
   "answer_text": null,
   "answer_note": null,
   "answer_source": "ai_answer",
-  "has_visual": true,
+  "has_visual": false,
   "text_source": "pdf_text",
   "page": 47,
   "series": "A",
@@ -1807,9 +1806,7 @@
    "math",
    "needs_review"
   ],
-  "images": [
-   "images/HS-TET-2021-Paper-II-OptionB-Science/q059.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -2508,7 +2505,7 @@
   "paper": "Paper-II-OptionB-Science",
   "q_no": 83,
   "context": null,
-  "question": "In the following example, water acts as :\nr\ts\nHCl(aq)+ H ₂O(l) ⇌ H ₃O (aq)+ Cl (aq)",
+  "question": "In the following example, water acts as :\nHCl(aq) + H₂O(l) ⇌ H₃O⁺(aq) + Cl⁻(aq)",
   "options": {
    "A": "Arhenius Base",
    "B": "Bronsted Base",
@@ -2519,7 +2516,7 @@
   "answer_text": null,
   "answer_note": null,
   "answer_source": "ai_answer",
-  "has_visual": true,
+  "has_visual": false,
   "text_source": "pdf_text",
   "page": 58,
   "series": "A",
@@ -2529,9 +2526,7 @@
   "flags": [
    "symbols"
   ],
-  "images": [
-   "images/HS-TET-2021-Paper-II-OptionB-Science/q083.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -2541,18 +2536,18 @@
   "paper": "Paper-II-OptionB-Science",
   "q_no": 84,
   "context": null,
-  "question": "KP : KC for the following reaction is :\nCO(g)+ 1 O ₂(g)⇌ CO ₂(g)",
+  "question": "K_P : K_C for the following reaction is :\nCO(g) + ½O₂(g) ⇌ CO₂(g)",
   "options": {
-   "A": "RT OHT-21/ P-II/ Option-B/ A",
-   "B": "RT 58",
-   "C": "RT",
+   "A": "RT",
+   "B": "1/√(RT)",
+   "C": "√(RT)",
    "D": "1"
   },
   "answer": "B",
   "answer_text": null,
   "answer_note": null,
   "answer_source": "ai_answer",
-  "has_visual": true,
+  "has_visual": false,
   "text_source": "pdf_text",
   "page": 58,
   "series": "A",
@@ -2563,9 +2558,7 @@
    "symbols",
    "needs_review"
   ],
-  "images": [
-   "images/HS-TET-2021-Paper-II-OptionB-Science/q084.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -4682,18 +4675,18 @@
   "paper": "Paper-II-OptionB-Science",
   "q_no": 157,
   "context": null,
-  "question": "The area enclosed within the curve ?x?+ ?y?= 1 is :",
+  "question": "The area enclosed within the curve |x| + |y| = 1 is :",
   "options": {
-   "A": "2",
+   "A": "√2",
    "B": "1",
-   "C": "3",
+   "C": "√3",
    "D": "2"
   },
-  "answer": "A",
+  "answer": "D",
   "answer_text": null,
   "answer_note": null,
   "answer_source": "ai_answer",
-  "has_visual": true,
+  "has_visual": false,
   "text_source": "pdf_text",
   "page": 89,
   "series": "A",
@@ -4705,9 +4698,7 @@
    "math",
    "needs_review"
   ],
-  "images": [
-   "images/HS-TET-2021-Paper-II-OptionB-Science/q157.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {
@@ -4993,18 +4984,18 @@
   "paper": "Paper-II-OptionB-Science",
   "q_no": 167,
   "context": null,
-  "question": "There is a square table and 16 chairs are uniformly put along the sides of it. In how many\nways can 16 people sit around it ?",
+  "question": "There is a square table and 16 chairs are uniformly put along the sides of it. In how many ways can 16 people sit around it ?",
   "options": {
-   "A": "15",
-   "B": "15 × 4",
-   "C": "4 × 15",
-   "D": "6 × 15"
+   "A": "15!",
+   "B": "15! × 4!",
+   "C": "4 × 15!",
+   "D": "6 × 15!"
   },
-  "answer": null,
+  "answer": "C",
   "answer_text": null,
   "answer_note": null,
-  "answer_source": null,
-  "has_visual": true,
+  "answer_source": "ai_answer",
+  "has_visual": false,
   "text_source": "pdf_text",
   "page": 93,
   "series": "A",
@@ -5014,9 +5005,7 @@
   "flags": [
    "needs_review"
   ],
-  "images": [
-   "images/HS-TET-2021-Paper-II-OptionB-Science/q167.webp"
-  ],
+  "images": [],
   "in_site": true
  },
  {

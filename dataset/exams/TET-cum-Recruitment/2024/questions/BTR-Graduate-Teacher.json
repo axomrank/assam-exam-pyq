@@ -711,12 +711,12 @@
   "paper": "BTR-Graduate-Teacher",
   "q_no": 25,
   "context": null,
-  "question": "Which river is Gandhamou located near? S?\n(v) Ganges\n(B) Brahmaputra GIE",
+  "question": "Which river is Gandhamou located near?",
   "options": {
-   "A": "Yamuna",
-   "B": "Godavari TGTOR",
-   "C": "STMTA",
-   "D": "FRESHERS NOW"
+   "A": "Ganges",
+   "B": "Brahmaputra",
+   "C": "Yamuna",
+   "D": "Godavari"
   },
   "answer": "B",
   "answer_text": null,
@@ -3400,17 +3400,17 @@
   "paper": "BTR-Graduate-Teacher",
   "q_no": 131,
   "context": null,
-  "question": "In teaching, experienced members guide the immature ones for? h h MA KN K R AX Qualification $1$",
+  "question": "In teaching, experienced members guide the immature ones for?",
   "options": {
-   "A": "Spending time",
-   "B": "LO2D9 BRK Quality of life",
-   "C": "LD N .D. Adjustment of life",
-   "D": "FRESHERS NOW"
+   "A": "Qualification",
+   "B": "Spending time",
+   "C": "Quality of life",
+   "D": "Adjustment of life"
   },
-  "answer": null,
+  "answer": "D",
   "answer_text": null,
   "answer_note": null,
-  "answer_source": null,
+  "answer_source": "ai_answer",
   "has_visual": false,
   "text_source": "ocr",
   "page": 35,
